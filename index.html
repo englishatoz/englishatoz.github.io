@@ -142,6 +142,7 @@ pages.home=function(){
   h+='<h2>الحروف A إلى Z</h2><p class="note">٢٦ حرف، كل حرف: اسمه وصوته وكلمات ومعناها ونطق وكويز. الحروف اللي عليها <span class="vd">▶</span> ليها فيديو على القناة.</p><div class="grid ltr">';
   D.letters.forEach(function(l){var sc=p['l:'+l.id];h+=tile('#l/'+l.id,l.letter,(l.video?'▶ فيديو · ':'')+(sc!=null?sc+' من '+(l.words.length+1):l.words.length+' كلمات'),sc!=null&&sc>=l.words.length+1)});
   h+='</div>';
+  if(D.wb){var wt=0;for(var kk in D.wb)wt+=D.wb[kk];h+='<h2>بنك الكلمات</h2><p class="note">'+wt+' كلمة من قوائم Cambridge الرسمية، من A1 لـ C2: كل كلمة معناها بالمصري وجملة مثال ونطق، وكويز في آخر كل مستوى. مفتوح كله.</p><div class="grid">';D.levels.forEach(function(l){if(D.wb[l.code])h+=tile('#w/'+l.code,l.code,D.wb[l.code]+' كلمة')});h+='</div>'}
   h+='<h2>المفردات بالموضوع</h2><div class="list">';
   D.topics.forEach(function(t){h+='<a class="li" href="#t/'+t.id+'"><span>'+bd(t.title)+'</span><small>'+lvBadge(t.level)+' '+t.words.length+' كلمة</small></a>'});
   h+='</div><h2>القواعد</h2><div class="list">';
