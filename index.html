@@ -149,7 +149,7 @@ pages.home=function(){
   D.grammar.forEach(function(t){h+='<a class="li" href="#g/'+t.id+'"><span>'+bd(t.title)+'</span><small>'+lvBadge(t.level)+'</small></a>'});
   h+='</div><h2>حسب المستوى</h2><div class="grid">';
   D.levels.forEach(function(l){h+=tile('#lv/'+l.code,l.code,l.title)});
-  h+='</div><h2>إزاي تذاكر؟</h2><ol class="steps"><li>اسمع الكلمة أو الجملة بضغطة ▶ وكررها بصوت عالي.</li><li>اقرا المعنى والمثال.</li><li>اعمل الكويز في آخر الدرس، ولو غلطت اسمع تاني.</li><li>اعمل ٣٠ دقيقة في اليوم أحسن من ٣ ساعات في الأسبوع.</li></ol><p class="note">تقدمك بيتحفظ على الجهاز ده فقط. كل النطق ملفات صوت حقيقية بتشتغل على أي موبايل.</p><p><a href="'+esc(D.site.channel)+'">قناة اليوتيوب</a></p>';
+  h+='</div><h2>إزاي تذاكر؟</h2><ol class="steps"><li>اسمع الكلمة أو الجملة بضغطة ▶ وكررها بصوت عالي.</li><li>اقرا المعنى والمثال.</li><li>اعمل الكويز في آخر الدرس، ولو غلطت اسمع تاني.</li><li>اعمل ٣٠ دقيقة في اليوم أحسن من ٣ ساعات في الأسبوع.</li></ol><p class="note">موقع مستقل، مش تابع لكامبريدج ولا معتمد منها. اختيار كلمات بنك الكلمات مبني على قوائم مفردات كامبريدج المنشورة لمستويات A1 وA2 وB1، أما المعاني بالعربي والأمثلة فكلها من كتابتنا.</p><p class="note">تقدمك بيتحفظ على الجهاز ده فقط. كل النطق ملفات صوت حقيقية بتشتغل على أي موبايل.</p><p><a href="'+esc(D.site.channel)+'">قناة اليوتيوب</a></p>';
   return h;
 };
 pages.map=function(){return '<h1>كل الدروس</h1><p class="lead">كل حاجة مفتوحة، من غير ما تفتح حاجة قبل التانية.</p>'+pages.home().replace(/^<h1>.*?<\/p>/,'').replace(/<div class="hero">.*?<\/div>/,'')};
@@ -222,7 +222,7 @@ function wbLoad(code,cb){if(WB[code])return cb(WB[code]);fetch('data/words-'+cod
 var POSAR={n:'اسم',v:'فعل',adj:'صفة',adv:'ظرف','phr v':'فعل مركّب',exclam:'تعبير',dis:'تعبير',prep:'حرف جر',pron:'ضمير',conj:'حرف ربط'};
 pages.words=function(code){
   var lv=D.levels.filter(function(l){return l.code===code})[0],n=(D.wb||{})[code];if(!lv||!n)return notFound();
-  var h=crumb(['home','الرئيسية'],'بنك الكلمات')+'<h1>كلمات مستوى <span class="en">'+code+'</span> <span class="note">('+n+' كلمة)</span></h1><p class="lead">كلمات من قوائم Cambridge الرسمية، كل كلمة بمعناها بالمصري وجملة مثال ونطق. اضغط ▶ واسمع. كل الكلمات مفتوحة.</p>';
+  var h=crumb(['home','الرئيسية'],'بنك الكلمات')+'<h1>كلمات مستوى <span class="en">'+code+'</span> <span class="note">('+n+' كلمة)</span></h1><p class="lead">كلمات من قوائم Cambridge الرسمية، كل كلمة بمعناها بالمصري وجملة مثال ونطق. اضغط ▶ واسمع. كل الكلمات مفتوحة.</p><p class="note">موقع مستقل مش تابع لكامبريدج. اختيار الكلمات على قوائم كامبريدج المنشورة، والمعاني والأمثلة من كتابتنا.</p>';
   h+='<input type="search" id="wq" placeholder="دوّر على كلمة (إنجليزي أو عربي)" style="width:100%;box-sizing:border-box;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:17px;margin:8px 0"><div class="card" id="wl"><p class="note">بيحمّل الكلمات...</p></div><div id="wm"></div><h2>كويز الكلمات</h2><div class="card" id="quiz"><p class="note">بيحمّل...</p></div>';
   var i=D.levels.map(function(l){return l.code}).indexOf(code);
   h+='<div class="pager">'+(i?'<a class="btn ghost" href="#lv/'+D.levels[i-1].code+'">← '+D.levels[i-1].code+'</a>':'<span></span>')+(i<D.levels.length-1?'<a class="btn" href="#lv/'+D.levels[i+1].code+'">'+D.levels[i+1].code+' →</a>':'<span></span>')+'</div>';
@@ -237,7 +237,7 @@ pages.words=function(code){
   })}};
 };
 pages.test=function(){
-  return {html:'<h1>اختبار تحديد المستوى</h1><p class="lead">٤٠ سؤال من A1 لـ C2: قواعد ومفردات وقراءة قصيرة، وستة أسئلة سمع. مرتبين من الأسهل للأصعب. جاوب اللي تعرفه، ولو مش عارف اختار «مش عارف» وكمّل. في الآخر بنقولك مستواك، وتقييم كل مستوى لوحده، وتبدأ منين.</p><div class="card"><p class="note">مفيش وقت محسوب. الأسئلة السمعية محتاجة الصوت شغال.</p><button type="button" class="btn" id="tstart">ابدأ الاختبار · 40 سؤال</button></div><div id="placement"></div>',after:function(){var b=document.getElementById('tstart');if(b)b.addEventListener('click',function(){startTest()})}};
+  return {html:'<h1>اختبار تحديد المستوى</h1><p class="lead">٤٠ سؤال من A1 لـ C2: قواعد ومفردات وقراءة قصيرة، وستة أسئلة سمع. مرتبين من الأسهل للأصعب. النتيجة اقتراح لمستوى البداية، مش شهادة: الاختبار مافيهوش كلام ولا كتابة. جاوب اللي تعرفه، ولو مش عارف اختار «مش عارف» وكمّل. في الآخر بنقولك مستواك، وتقييم كل مستوى لوحده، وتبدأ منين.</p><div class="card"><p class="note">مفيش وقت محسوب. الأسئلة السمعية محتاجة الصوت شغال.</p><button type="button" class="btn" id="tstart">ابدأ الاختبار · 40 سؤال</button></div><div id="placement"></div>',after:function(){var b=document.getElementById('tstart');if(b)b.addEventListener('click',function(){startTest()})}};
 };
 var TBAND=[6,12,19,26,33,40];
 function startTest(){
@@ -269,11 +269,19 @@ function startTest(){
     T.forEach(function(q,k){var ok=ans[k]===q.a;if(ok)score++;
       per[q.lv]=per[q.lv]||[0,0];per[q.lv][1]++;if(ok)per[q.lv][0]++;
       pt[q.t]=pt[q.t]||[0,0];pt[q.t][1]++;if(ok)pt[q.t][0]++;});
+    var answered=ans.filter(function(x){return x>=0}).length,skipped=T.length-answered;
+    if(answered<20){
+      var s0=load();s0.testIncomplete=true;save(s0);
+      var hh='<p class="note">نتيجة اختبار تحديد المستوى</p><h1>مفيش إجابات كفاية</h1><p class="lead">جاوبت '+answered+' سؤال من '+T.length+'، وسيبت '+skipped+'. بالمقدار ده مش ممكن نحدد مستوى بداية بشكل مفيد.</p><div class="card"><p>كمّل الأسئلة اللي تعرفها، ولو مش عارف حاجة اختار «مش عارف» وسيبها. محتاجين على الأقل ٢٠ إجابة عشان النتيجة تبقى معقولة.</p><button type="button" class="btn" id="again">ابدأ الاختبار تاني</button> <a class="btn ghost" href="#lv/A1">اتفرج على دروس A1</a></div>';
+      box.innerHTML=hh;
+      var ag=document.getElementById('again');if(ag)ag.addEventListener('click',function(){i=0;ans=[];ask()});
+      box.scrollIntoView({behavior:'smooth',block:'start'});return;
+    }
     var code=ORDER[bandFor(score,per)],info=LV.filter(function(l){return l.code===code})[0];
     var s=load();s.level=code;s.testScore=score;s.testAt=Date.now();save(s);
-    var h='<p class="note">نتيجة اختبار تحديد المستوى</p><h1>مستواك: <span class="en" style="color:var(--gold)">'+esc(code)+'</span>'+(info?' · '+esc(info.title):'')+'</h1>';
+    var h='<p class="note">نتيجة اختبار تحديد المستوى</p><h1>البداية المقترحة ليك: <span class="en" style="color:var(--gold)">'+esc(code)+'</span>'+(info?' · '+esc(info.title):'')+'</h1><p class="note">ده اقتراح لمستوى البداية من ٤٠ سؤال على الموقع ده، مش شهادة: الاختبار مافيهوش كلام ولا كتابة، فمستواك الحقيقي ممكن يكون أعلى أو أقل.</p>';
     h+='<p class="lead">'+esc(info?info.desc:'')+'</p>';
-    h+='<div class="card"><b>نتيجتك: '+score+' من '+T.length+'</b><p class="note">ده تقدير على مقياس CEFR، مش شهادة رسمية.</p><div class="list">';
+    h+='<div class="card"><b>نتيجتك: '+score+' من '+T.length+'</b><p class="note">سيبت '+skipped+' سؤال. التقدير مبني على المقياس الأوروبي (CEFR) بس ده تقدير تقريبي، ومش شهادة معتمدة.</p><div class="list">';
     ORDER.forEach(function(c){var p=per[c];if(!p)return;var pct=Math.round(100*p[0]/p[1]);h+='<div class="li"><span class="en">'+c+'</span><small>'+p[0]+' / '+p[1]+' · '+pct+'%</small></div>'});
     h+='</div><p class="note">قواعد '+pt.g[0]+'/'+pt.g[1]+' · مفردات '+pt.v[0]+'/'+pt.v[1]+' · قراءة '+pt.r[0]+'/'+pt.r[1]+' · سمع '+pt.l[0]+'/'+pt.l[1]+'</p></div>';
     h+='<div class="card"><b>ابدأ من هنا:</b><p>افتح دروس مستوى <b class="en">'+code+'</b> الأول: القواعد والمفردات اللي على مستواك. وكل المستويات التانية مفتوحة لو حبيت ترجع لورا أو تسبق.</p><a class="btn" href="#lv/'+code+'">دروس مستوى '+code+' ←</a> <a class="btn ghost" href="#w/'+code+'">بنك كلمات '+code+'</a> <a class="btn ghost" href="#map">كل الدروس</a></div>';
