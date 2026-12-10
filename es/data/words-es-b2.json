@@ -5,11 +5,12 @@
 "source": {
 "name": "Instituto Cervantes — Plan Curricular del Instituto Cervantes (PCIC), inventarios de nociones específicas y generales",
 "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/",
-"officialItems": 2902,
-"note": "الترتيب من الأكثر استخداماً للأقل. لما القائمة الرسمية تخلص، بنكمّل من قائمة تكرار (frequency list) لحد الهدف."
+"officialItems": 2589,
+"note": "الترتيب من الأكثر استخداماً للأقل. عدد العناصر الرسمي هو عدد العناصر القابلة للاستخدام في مخزون PCIC للمستوى بعد استبعاد المكرر والعناصر الناقصة في القائمة نفسها. ولو القائمة الرسمية ما غطّتش كلام شائع، بنكمّل من قائمة تكرار (frequency list) وبنقول ده في الصفحة."
 },
 "log": [
-"batch 1: 10 topics, 120 words (first B2 build). total 120"
+"batch 1: 10 topics, 120 words (first B2 build). total 120",
+"batch 2 (official PCIC B2 items): 10 topics, 110 words. total 230"
 ],
 "topics": [
 {
@@ -25,7 +26,8 @@
 "ex": "La negociación con el cliente duró tres horas.",
 "exar": "التفاوض مع العميل خد تلات ساعات.",
 "a": "w-la-negociacion",
-"s": "s-la-negociacion-con-el-cliente-duro-tres-horas"
+"s": "s-la-negociacion-con-el-cliente-duro-tres-horas",
+"src": "freq"
 },
 {
 "es": "la plantilla",
@@ -35,7 +37,8 @@
 "ex": "La empresa aumentó la plantilla este año.",
 "exar": "الشركة زوّدت عدد العاملين السنة دي.",
 "a": "w-la-plantilla",
-"s": "s-la-empresa-aumento-la-plantilla-este-ano"
+"s": "s-la-empresa-aumento-la-plantilla-este-ano",
+"src": "pcic"
 },
 {
 "es": "el desempeño",
@@ -45,7 +48,8 @@
 "ex": "Su desempeño ha mejorado mucho.",
 "exar": "أدائه اتحسن كتير.",
 "a": "w-el-desempeno",
-"s": "s-su-desempeno-ha-mejorado-mucho"
+"s": "s-su-desempeno-ha-mejorado-mucho",
+"src": "freq"
 },
 {
 "es": "asumir",
@@ -55,7 +59,8 @@
 "ex": "Asumí la responsabilidad del proyecto.",
 "exar": "تحمّلت مسؤولية المشروع.",
 "a": "w-asumir",
-"s": "s-asumi-la-responsabilidad-del-proyecto"
+"s": "s-asumi-la-responsabilidad-del-proyecto",
+"src": "pcic"
 },
 {
 "es": "delegar",
@@ -65,7 +70,8 @@
 "ex": "Un buen jefe sabe delegar.",
 "exar": "المدير الشاطر يعرف يفوّض.",
 "a": "w-delegar",
-"s": "s-un-buen-jefe-sabe-delegar"
+"s": "s-un-buen-jefe-sabe-delegar",
+"src": "pcic"
 },
 {
 "es": "la competencia",
@@ -75,7 +81,8 @@
 "ex": "Hay mucha competencia en este sector.",
 "exar": "فيه منافسة كبيرة في المجال ده.",
 "a": "w-la-competencia",
-"s": "s-hay-mucha-competencia-en-este-sector"
+"s": "s-hay-mucha-competencia-en-este-sector",
+"src": "pcic"
 },
 {
 "es": "el plazo de entrega",
@@ -85,7 +92,8 @@
 "ex": "El plazo de entrega es demasiado corto.",
 "exar": "مدة التسليم قصيرة أوي.",
 "a": "w-el-plazo-de-entrega",
-"s": "s-el-plazo-de-entrega-es-demasiado-corto"
+"s": "s-el-plazo-de-entrega-es-demasiado-corto",
+"src": "freq"
 },
 {
 "es": "la evaluación",
@@ -95,7 +103,8 @@
 "ex": "La evaluación anual será en diciembre.",
 "exar": "التقييم السنوي في ديسمبر.",
 "a": "w-la-evaluacion",
-"s": "s-la-evaluacion-anual-sera-en-diciembre"
+"s": "s-la-evaluacion-anual-sera-en-diciembre",
+"src": "pcic"
 },
 {
 "es": "el convenio",
@@ -105,7 +114,8 @@
 "ex": "Firmaron un convenio con otra empresa.",
 "exar": "وقّعوا اتفاقية مع شركة تانية.",
 "a": "w-el-convenio",
-"s": "s-firmaron-un-convenio-con-otra-empresa"
+"s": "s-firmaron-un-convenio-con-otra-empresa",
+"src": "freq"
 },
 {
 "es": "la carga de trabajo",
@@ -115,7 +125,8 @@
 "ex": "La carga de trabajo es alta en verano.",
 "exar": "حجم الشغل عالي في الصيف.",
 "a": "w-la-carga-de-trabajo",
-"s": "s-la-carga-de-trabajo-es-alta-en-verano"
+"s": "s-la-carga-de-trabajo-es-alta-en-verano",
+"src": "freq"
 },
 {
 "es": "rentable",
@@ -125,7 +136,8 @@
 "ex": "El proyecto no es rentable a corto plazo.",
 "exar": "المشروع مش مربح على المدى القصير.",
 "a": "w-rentable",
-"s": "s-el-proyecto-no-es-rentable-a-corto-plazo"
+"s": "s-el-proyecto-no-es-rentable-a-corto-plazo",
+"src": "freq"
 },
 {
 "es": "la renuncia",
@@ -135,7 +147,8 @@
 "ex": "Presentó su renuncia sin explicaciones.",
 "exar": "قدّم استقالته من غير توضيح.",
 "a": "w-la-renuncia",
-"s": "s-presento-su-renuncia-sin-explicaciones"
+"s": "s-presento-su-renuncia-sin-explicaciones",
+"src": "freq"
 }
 ]
 },
@@ -152,7 +165,8 @@
 "ex": "La inflación ha subido en toda Europa.",
 "exar": "التضخم زاد في أوروبا كلها.",
 "a": "w-la-inflacion",
-"s": "s-la-inflacion-ha-subido-en-toda-europa"
+"s": "s-la-inflacion-ha-subido-en-toda-europa",
+"src": "pcic"
 },
 {
 "es": "el mercado laboral",
@@ -162,7 +176,8 @@
 "ex": "El mercado laboral es difícil para los jóvenes.",
 "exar": "سوق العمل صعب على الشباب.",
 "a": "w-el-mercado-laboral",
-"s": "s-el-mercado-laboral-es-dificil-para-los-jovenes"
+"s": "s-el-mercado-laboral-es-dificil-para-los-jovenes",
+"src": "freq"
 },
 {
 "es": "la oferta y la demanda",
@@ -172,7 +187,8 @@
 "ex": "El precio depende de la oferta y la demanda.",
 "exar": "السعر بيعتمد على العرض والطلب.",
 "a": "w-la-oferta-y-la-demanda",
-"s": "s-el-precio-depende-de-la-oferta-y-la-demanda"
+"s": "s-el-precio-depende-de-la-oferta-y-la-demanda",
+"src": "freq"
 },
 {
 "es": "invertir",
@@ -182,7 +198,8 @@
 "ex": "Prefiero invertir en formación que en coches.",
 "exar": "بفضّل أستثمر في التدريب مش في العربيات.",
 "a": "w-invertir",
-"s": "s-prefiero-invertir-en-formacion-que-en-coches"
+"s": "s-prefiero-invertir-en-formacion-que-en-coches",
+"src": "pcic"
 },
 {
 "es": "la crisis",
@@ -192,7 +209,8 @@
 "ex": "La crisis afectó a muchas familias.",
 "exar": "الأزمة أثّرت على عيل كتير.",
 "a": "w-la-crisis",
-"s": "s-la-crisis-afecto-a-muchas-familias"
+"s": "s-la-crisis-afecto-a-muchas-familias",
+"src": "pcic"
 },
 {
 "es": "el crecimiento",
@@ -202,7 +220,8 @@
 "ex": "El crecimiento del país fue del tres por ciento.",
 "exar": "نمو البلد كان تلات في المية.",
 "a": "w-el-crecimiento",
-"s": "s-el-crecimiento-del-pais-fue-del-tres-por-ciento"
+"s": "s-el-crecimiento-del-pais-fue-del-tres-por-ciento",
+"src": "pcic"
 },
 {
 "es": "los impuestos",
@@ -212,7 +231,8 @@
 "ex": "Subieron los impuestos a las rentas altas.",
 "exar": "زوّدوا الضرايب على الدخول العالية.",
 "a": "w-los-impuestos",
-"s": "s-subieron-los-impuestos-a-las-rentas-altas"
+"s": "s-subieron-los-impuestos-a-las-rentas-altas",
+"src": "freq"
 },
 {
 "es": "la deuda pública",
@@ -222,7 +242,8 @@
 "ex": "La deuda pública preocupa al gobierno.",
 "exar": "الدين العام بيقلق الحكومة.",
 "a": "w-la-deuda-publica",
-"s": "s-la-deuda-publica-preocupa-al-gobierno"
+"s": "s-la-deuda-publica-preocupa-al-gobierno",
+"src": "pcic"
 },
 {
 "es": "el presupuesto",
@@ -232,7 +253,8 @@
 "ex": "El presupuesto anual se aprobó ayer.",
 "exar": "الميزانية السنوية اتوافقت امبارح.",
 "a": "w-el-presupuesto",
-"s": "s-el-presupuesto-anual-se-aprobo-ayer"
+"s": "s-el-presupuesto-anual-se-aprobo-ayer",
+"src": "pcic"
 },
 {
 "es": "la subvención",
@@ -242,7 +264,8 @@
 "ex": "Recibieron una subvención para el proyecto.",
 "exar": "أخدوا دعم مالي للمشروع.",
 "a": "w-la-subvencion",
-"s": "s-recibieron-una-subvencion-para-el-proyecto"
+"s": "s-recibieron-una-subvencion-para-el-proyecto",
+"src": "freq"
 },
 {
 "es": "el desempleo juvenil",
@@ -252,7 +275,8 @@
 "ex": "El desempleo juvenil es el doble de la media.",
 "exar": "بطالة الشباب ضعف المتوسط.",
 "a": "w-el-desempleo-juvenil",
-"s": "s-el-desempleo-juvenil-es-el-doble-de-la-media"
+"s": "s-el-desempleo-juvenil-es-el-doble-de-la-media",
+"src": "freq"
 },
 {
 "es": "sostenible",
@@ -262,7 +286,8 @@
 "ex": "Necesitamos un crecimiento sostenible.",
 "exar": "محتاجين نمو مستدام.",
 "a": "w-sostenible",
-"s": "s-necesitamos-un-crecimiento-sostenible"
+"s": "s-necesitamos-un-crecimiento-sostenible",
+"src": "freq"
 }
 ]
 },
@@ -279,7 +304,8 @@
 "ex": "El gobierno anunció nuevas medidas.",
 "exar": "الحكومة أعلنت إجراءات جديدة.",
 "a": "w-el-gobierno",
-"s": "s-el-gobierno-anuncio-nuevas-medidas"
+"s": "s-el-gobierno-anuncio-nuevas-medidas",
+"src": "pcic"
 },
 {
 "es": "la medida",
@@ -289,7 +315,8 @@
 "ex": "Esta medida afecta a los estudiantes.",
 "exar": "الإجراء ده بيأثر على الطلبة.",
 "a": "w-la-medida",
-"s": "s-esta-medida-afecta-a-los-estudiantes"
+"s": "s-esta-medida-afecta-a-los-estudiantes",
+"src": "pcic"
 },
 {
 "es": "el debate",
@@ -299,7 +326,8 @@
 "ex": "El debate fue muy intenso.",
 "exar": "النقاش كان حاد أوي.",
 "a": "w-el-debate",
-"s": "s-el-debate-fue-muy-intenso"
+"s": "s-el-debate-fue-muy-intenso",
+"src": "pcic"
 },
 {
 "es": "el voto",
@@ -309,7 +337,8 @@
 "ex": "Cada voto cuenta en estas elecciones.",
 "exar": "كل صوت بيفرق في الانتخابات دي.",
 "a": "w-el-voto",
-"s": "s-cada-voto-cuenta-en-estas-elecciones"
+"s": "s-cada-voto-cuenta-en-estas-elecciones",
+"src": "pcic"
 },
 {
 "es": "la corrupción",
@@ -319,7 +348,8 @@
 "ex": "La corrupción es un problema estructural.",
 "exar": "الفساد مشكلة هيكلية.",
 "a": "w-la-corrupcion",
-"s": "s-la-corrupcion-es-un-problema-estructural"
+"s": "s-la-corrupcion-es-un-problema-estructural",
+"src": "pcic"
 },
 {
 "es": "los derechos humanos",
@@ -329,7 +359,8 @@
 "ex": "Las ONG defienden los derechos humanos.",
 "exar": "المنظمات بيدافعوا عن حقوق الإنسان.",
 "a": "w-los-derechos-humanos",
-"s": "s-las-ong-defienden-los-derechos-humanos"
+"s": "s-las-ong-defienden-los-derechos-humanos",
+"src": "freq"
 },
 {
 "es": "la reforma",
@@ -339,7 +370,8 @@
 "ex": "La reforma educativa se debate ahora.",
 "exar": "الإصلاح التعليمي بيتناقش دلوقتي.",
 "a": "w-la-reforma",
-"s": "s-la-reforma-educativa-se-debate-ahora"
+"s": "s-la-reforma-educativa-se-debate-ahora",
+"src": "pcic"
 },
 {
 "es": "exigir",
@@ -349,7 +381,8 @@
 "ex": "Los ciudadanos exigen más transparencia.",
 "exar": "المواطنين بيطالبوا بشفافية أكتر.",
 "a": "w-exigir",
-"s": "s-los-ciudadanos-exigen-mas-transparencia"
+"s": "s-los-ciudadanos-exigen-mas-transparencia",
+"src": "freq"
 },
 {
 "es": "el acuerdo",
@@ -359,7 +392,8 @@
 "ex": "Los partidos llegaron a un acuerdo.",
 "exar": "الأحزاب وصلوا لاتفاق.",
 "a": "w-el-acuerdo",
-"s": "s-los-partidos-llegaron-a-un-acuerdo"
+"s": "s-los-partidos-llegaron-a-un-acuerdo",
+"src": "pcic"
 },
 {
 "es": "la igualdad",
@@ -369,7 +403,8 @@
 "ex": "Todavía falta igualdad salarial.",
 "exar": "لسه ناقص مساواة في المرتبات.",
 "a": "w-la-igualdad",
-"s": "s-todavia-falta-igualdad-salarial"
+"s": "s-todavia-falta-igualdad-salarial",
+"src": "pcic"
 },
 {
 "es": "la participación",
@@ -379,7 +414,8 @@
 "ex": "La participación en las elecciones fue alta.",
 "exar": "المشاركة في الانتخابات كانت عالية.",
 "a": "w-la-participacion",
-"s": "s-la-participacion-en-las-elecciones-fue-alta"
+"s": "s-la-participacion-en-las-elecciones-fue-alta",
+"src": "pcic"
 },
 {
 "es": "el ciudadano",
@@ -389,7 +425,8 @@
 "ex": "El ciudadano tiene derecho a la información.",
 "exar": "المواطن عنده حق في المعلومة.",
 "a": "w-el-ciudadano",
-"s": "s-el-ciudadano-tiene-derecho-a-la-informacion"
+"s": "s-el-ciudadano-tiene-derecho-a-la-informacion",
+"src": "pcic"
 }
 ]
 },
@@ -406,7 +443,8 @@
 "ex": "La investigación científica necesita financiación.",
 "exar": "البحث العلمي محتاج تمويل.",
 "a": "w-la-investigacion-cientifica",
-"s": "s-la-investigacion-cientifica-necesita-financiacion"
+"s": "s-la-investigacion-cientifica-necesita-financiacion",
+"src": "freq"
 },
 {
 "es": "el estudio",
@@ -416,7 +454,8 @@
 "ex": "Un estudio reciente confirma la relación.",
 "exar": "دراسة حديثة تأكد العلاقة.",
 "a": "w-el-estudio",
-"s": "s-un-estudio-reciente-confirma-la-relacion"
+"s": "s-un-estudio-reciente-confirma-la-relacion",
+"src": "pcic"
 },
 {
 "es": "la prueba",
@@ -426,7 +465,8 @@
 "ex": "Los resultados de la prueba fueron positivos.",
 "exar": "نتايج الاختبار كانت إيجابية.",
 "a": "w-la-prueba",
-"s": "s-los-resultados-de-la-prueba-fueron-positivos"
+"s": "s-los-resultados-de-la-prueba-fueron-positivos",
+"src": "pcic"
 },
 {
 "es": "el hallazgo",
@@ -436,7 +476,8 @@
 "ex": "El hallazgo cambió las teorías anteriores.",
 "exar": "الاكتشاف غيّر النظريات القديمة.",
 "a": "w-el-hallazgo",
-"s": "s-el-hallazgo-cambio-las-teorias-anteriores"
+"s": "s-el-hallazgo-cambio-las-teorias-anteriores",
+"src": "freq"
 },
 {
 "es": "la muestra",
@@ -446,7 +487,8 @@
 "ex": "La muestra era de dos mil personas.",
 "exar": "العينة كانت ألفين شخص.",
 "a": "w-la-muestra",
-"s": "s-la-muestra-era-de-dos-mil-personas"
+"s": "s-la-muestra-era-de-dos-mil-personas",
+"src": "pcic"
 },
 {
 "es": "comprobar",
@@ -456,7 +498,8 @@
 "ex": "Hay que comprobar los datos.",
 "exar": "لازم نتحقق من البيانات.",
 "a": "w-comprobar",
-"s": "s-hay-que-comprobar-los-datos"
+"s": "s-hay-que-comprobar-los-datos",
+"src": "pcic"
 },
 {
 "es": "la enfermedad",
@@ -466,7 +509,8 @@
 "ex": "La enfermedad se detecta a tiempo.",
 "exar": "المرض بيتكشف بدري.",
 "a": "w-la-enfermedad",
-"s": "s-la-enfermedad-se-detecta-a-tiempo"
+"s": "s-la-enfermedad-se-detecta-a-tiempo",
+"src": "pcic"
 },
 {
 "es": "el tratamiento",
@@ -476,7 +520,8 @@
 "ex": "El tratamiento dura seis meses.",
 "exar": "العلاج مدته ست شهور.",
 "a": "w-el-tratamiento",
-"s": "s-el-tratamiento-dura-seis-meses"
+"s": "s-el-tratamiento-dura-seis-meses",
+"src": "pcic"
 },
 {
 "es": "la prevención",
@@ -486,7 +531,8 @@
 "ex": "La prevención es más barata que el tratamiento.",
 "exar": "الوقاية أرخص من العلاج.",
 "a": "w-la-prevencion",
-"s": "s-la-prevencion-es-mas-barata-que-el-tratamiento"
+"s": "s-la-prevencion-es-mas-barata-que-el-tratamiento",
+"src": "pcic"
 },
 {
 "es": "el avance",
@@ -496,7 +542,8 @@
 "ex": "Los avances en medicina han sido enormes.",
 "exar": "التقدم في الطب كان ضخم.",
 "a": "w-el-avance",
-"s": "s-los-avances-en-medicina-han-sido-enormes"
+"s": "s-los-avances-en-medicina-han-sido-enormes",
+"src": "pcic"
 },
 {
 "es": "riesgoso",
@@ -506,7 +553,8 @@
 "ex": "Es un método riesgoso pero eficaz.",
 "exar": "طريقة محفوفة بالمخاطر بس فعالة.",
 "a": "w-riesgoso",
-"s": "s-es-un-metodo-riesgoso-pero-eficaz"
+"s": "s-es-un-metodo-riesgoso-pero-eficaz",
+"src": "freq"
 },
 {
 "es": "la vacuna",
@@ -516,7 +564,8 @@
 "ex": "La vacuna redujo los contagios.",
 "exar": "التطعيم قلّل العدوى.",
 "a": "w-la-vacuna",
-"s": "s-la-vacuna-redujo-los-contagios"
+"s": "s-la-vacuna-redujo-los-contagios",
+"src": "pcic"
 }
 ]
 },
@@ -533,7 +582,8 @@
 "ex": "Las emisiones de CO2 deben bajar.",
 "exar": "انبعاثات ثاني أكسيد الكربون لازم تقل.",
 "a": "w-las-emisiones",
-"s": "s-las-emisiones-de-co2-deben-bajar"
+"s": "s-las-emisiones-de-co2-deben-bajar",
+"src": "freq"
 },
 {
 "es": "el recurso natural",
@@ -543,7 +593,8 @@
 "ex": "El agua es un recurso natural limitado.",
 "exar": "الماية مورد طبيعي محدود.",
 "a": "w-el-recurso-natural",
-"s": "s-el-agua-es-un-recurso-natural-limitado"
+"s": "s-el-agua-es-un-recurso-natural-limitado",
+"src": "freq"
 },
 {
 "es": "la huella de carbono",
@@ -553,7 +604,8 @@
 "ex": "Reducir la huella de carbono es urgente.",
 "exar": "تقليل البصمة الكربونية أمر عاجل.",
 "a": "w-la-huella-de-carbono",
-"s": "s-reducir-la-huella-de-carbono-es-urgente"
+"s": "s-reducir-la-huella-de-carbono-es-urgente",
+"src": "freq"
 },
 {
 "es": "la deforestación",
@@ -563,7 +615,8 @@
 "ex": "La deforestación afecta a la biodiversidad.",
 "exar": "إزالة الغابات بتأثر على التنوع الحيوي.",
 "a": "w-la-deforestacion",
-"s": "s-la-deforestacion-afecta-a-la-biodiversidad"
+"s": "s-la-deforestacion-afecta-a-la-biodiversidad",
+"src": "freq"
 },
 {
 "es": "la biodiversidad",
@@ -573,7 +626,8 @@
 "ex": "Proteger la biodiversidad es proteger el futuro.",
 "exar": "حماية التنوع الحيوي حماية للمستقبل.",
 "a": "w-la-biodiversidad",
-"s": "s-proteger-la-biodiversidad-es-proteger-el-futuro"
+"s": "s-proteger-la-biodiversidad-es-proteger-el-futuro",
+"src": "pcic"
 },
 {
 "es": "el consumo responsable",
@@ -583,7 +637,8 @@
 "ex": "El consumo responsable empieza en casa.",
 "exar": "الاستهلاك المسؤول بيبدأ من البيت.",
 "a": "w-el-consumo-responsable",
-"s": "s-el-consumo-responsable-empieza-en-casa"
+"s": "s-el-consumo-responsable-empieza-en-casa",
+"src": "freq"
 },
 {
 "es": "la política ambiental",
@@ -593,7 +648,8 @@
 "ex": "La política ambiental del país es reciente.",
 "exar": "السياسة البيئية للبلد حديثة.",
 "a": "w-la-politica-ambiental",
-"s": "s-la-politica-ambiental-del-pais-es-reciente"
+"s": "s-la-politica-ambiental-del-pais-es-reciente",
+"src": "freq"
 },
 {
 "es": "el impacto",
@@ -603,7 +659,8 @@
 "ex": "El impacto del turismo en la costa es enorme.",
 "exar": "أثر السياحة على الساحل ضخم.",
 "a": "w-el-impacto",
-"s": "s-el-impacto-del-turismo-en-la-costa-es-enorme"
+"s": "s-el-impacto-del-turismo-en-la-costa-es-enorme",
+"src": "pcic"
 },
 {
 "es": "la energía solar",
@@ -613,7 +670,8 @@
 "ex": "La energía solar crece cada año.",
 "exar": "الطاقة الشمسية بتزيد كل سنة.",
 "a": "w-la-energia-solar",
-"s": "s-la-energia-solar-crece-cada-ano"
+"s": "s-la-energia-solar-crece-cada-ano",
+"src": "freq"
 },
 {
 "es": "agotar",
@@ -623,7 +681,8 @@
 "ex": "No debemos agotar los recursos del planeta.",
 "exar": "ماينفعش نستنزف موارد الكوكب.",
 "a": "w-agotar",
-"s": "s-no-debemos-agotar-los-recursos-del-planeta"
+"s": "s-no-debemos-agotar-los-recursos-del-planeta",
+"src": "pcic"
 },
 {
 "es": "la sobreexplotación",
@@ -633,7 +692,8 @@
 "ex": "La sobreexplotación de acuíferos es grave.",
 "exar": "الاستغلال الجائر للمياه الجوفية خطير.",
 "a": "w-la-sobreexplotacion",
-"s": "s-la-sobreexplotacion-de-acuiferos-es-grave"
+"s": "s-la-sobreexplotacion-de-acuiferos-es-grave",
+"src": "freq"
 },
 {
 "es": "el vertido tóxico",
@@ -643,7 +703,8 @@
 "ex": "El vertido tóxico dañó el río.",
 "exar": "التسرب السام بوّظ النهر.",
 "a": "w-el-vertido-toxico",
-"s": "s-el-vertido-toxico-dano-el-rio"
+"s": "s-el-vertido-toxico-dano-el-rio",
+"src": "freq"
 }
 ]
 },
@@ -660,7 +721,8 @@
 "ex": "La inteligencia artificial cambia el trabajo.",
 "exar": "الذكاء الاصطناعي بيغيّر الشغل.",
 "a": "w-la-inteligencia-artificial",
-"s": "s-la-inteligencia-artificial-cambia-el-trabajo"
+"s": "s-la-inteligencia-artificial-cambia-el-trabajo",
+"src": "pcic"
 },
 {
 "es": "los datos personales",
@@ -670,7 +732,8 @@
 "ex": "Las empresas guardan nuestros datos personales.",
 "exar": "الشركات بتحفظ بياناتنا الشخصية.",
 "a": "w-los-datos-personales",
-"s": "s-las-empresas-guardan-nuestros-datos-personales"
+"s": "s-las-empresas-guardan-nuestros-datos-personales",
+"src": "freq"
 },
 {
 "es": "la privacidad",
@@ -680,7 +743,8 @@
 "ex": "La privacidad en internet preocupa a muchos.",
 "exar": "الخصوصية على النت بتقلق كتير من الناس.",
 "a": "w-la-privacidad",
-"s": "s-la-privacidad-en-internet-preocupa-a-muchos"
+"s": "s-la-privacidad-en-internet-preocupa-a-muchos",
+"src": "freq"
 },
 {
 "es": "la brecha digital",
@@ -690,7 +754,8 @@
 "ex": "La brecha digital afecta a las zonas rurales.",
 "exar": "الفجوة الرقمية بتأثر على الريف.",
 "a": "w-la-brecha-digital",
-"s": "s-la-brecha-digital-afecta-a-las-zonas-rurales"
+"s": "s-la-brecha-digital-afecta-a-las-zonas-rurales",
+"src": "freq"
 },
 {
 "es": "automatizar",
@@ -700,7 +765,8 @@
 "ex": "Van a automatizar parte del proceso.",
 "exar": "هيؤتمتوا جزء من العملية.",
 "a": "w-automatizar",
-"s": "s-van-a-automatizar-parte-del-proceso"
+"s": "s-van-a-automatizar-parte-del-proceso",
+"src": "freq"
 },
 {
 "es": "la herramienta",
@@ -710,7 +776,8 @@
 "ex": "Esta herramienta ahorra mucho tiempo.",
 "exar": "الأداة دي بتوفر وقت كتير.",
 "a": "w-la-herramienta",
-"s": "s-esta-herramienta-ahorra-mucho-tiempo"
+"s": "s-esta-herramienta-ahorra-mucho-tiempo",
+"src": "pcic"
 },
 {
 "es": "el avance tecnológico",
@@ -720,7 +787,8 @@
 "ex": "El avance tecnológico es muy rápido.",
 "exar": "التقدم التقني سريع أوي.",
 "a": "w-el-avance-tecnologico",
-"s": "s-el-avance-tecnologico-es-muy-rapido"
+"s": "s-el-avance-tecnologico-es-muy-rapido",
+"src": "freq"
 },
 {
 "es": "la dependencia",
@@ -730,7 +798,8 @@
 "ex": "Existe una dependencia total del móvil.",
 "exar": "فيه اعتماد كامل على الموبايل.",
 "a": "w-la-dependencia",
-"s": "s-existe-una-dependencia-total-del-movil"
+"s": "s-existe-una-dependencia-total-del-movil",
+"src": "freq"
 },
 {
 "es": "el algoritmo",
@@ -740,7 +809,8 @@
 "ex": "El algoritmo decide qué vídeos ves.",
 "exar": "الخوارزمية بتقرر تشوف أنهي فيديوهات.",
 "a": "w-el-algoritmo",
-"s": "s-el-algoritmo-decide-que-videos-ves"
+"s": "s-el-algoritmo-decide-que-videos-ves",
+"src": "freq"
 },
 {
 "es": "actualizarse",
@@ -750,7 +820,8 @@
 "ex": "Hay que actualizarse profesionalmente.",
 "exar": "لازم الواحد يواكب شغله.",
 "a": "w-actualizarse",
-"s": "s-hay-que-actualizarse-profesionalmente"
+"s": "s-hay-que-actualizarse-profesionalmente",
+"src": "freq"
 },
 {
 "es": "la innovación",
@@ -760,7 +831,8 @@
 "ex": "La innovación requiere inversión.",
 "exar": "الابتكار محتاج استثمار.",
 "a": "w-la-innovacion",
-"s": "s-la-innovacion-requiere-inversion"
+"s": "s-la-innovacion-requiere-inversion",
+"src": "pcic"
 },
 {
 "es": "la huella digital",
@@ -770,7 +842,8 @@
 "ex": "Tu huella digital dura para siempre.",
 "exar": "بصمتك الرقمية بتفضل للأبد.",
 "a": "w-la-huella-digital",
-"s": "s-tu-huella-digital-dura-para-siempre"
+"s": "s-tu-huella-digital-dura-para-siempre",
+"src": "freq"
 }
 ]
 },
@@ -787,7 +860,8 @@
 "ex": "La obra mezcla humor y crítica social.",
 "exar": "العمل بيمزج بين الكوميديا والنقد الاجتماعي.",
 "a": "w-la-obra",
-"s": "s-la-obra-mezcla-humor-y-critica-social"
+"s": "s-la-obra-mezcla-humor-y-critica-social",
+"src": "pcic"
 },
 {
 "es": "el guion",
@@ -797,7 +871,8 @@
 "ex": "El guion es lo más fuerte de la película.",
 "exar": "السيناريو هو أقوى حاجة في الفيلم.",
 "a": "w-el-guion",
-"s": "s-el-guion-es-lo-mas-fuerte-de-la-pelicula"
+"s": "s-el-guion-es-lo-mas-fuerte-de-la-pelicula",
+"src": "pcic"
 },
 {
 "es": "la crítica",
@@ -807,7 +882,8 @@
 "ex": "La crítica habló muy bien del libro.",
 "exar": "النقد قال كلام حلو أوي عن الكتاب.",
 "a": "w-la-critica",
-"s": "s-la-critica-hablo-muy-bien-del-libro"
+"s": "s-la-critica-hablo-muy-bien-del-libro",
+"src": "pcic"
 },
 {
 "es": "el medio de comunicación",
@@ -817,7 +893,8 @@
 "ex": "Los medios de comunicación influyen mucho.",
 "exar": "وسايل الإعلام بتأثر كتير.",
 "a": "w-el-medio-de-comunicacion",
-"s": "s-los-medios-de-comunicacion-influyen-mucho"
+"s": "s-los-medios-de-comunicacion-influyen-mucho",
+"src": "freq"
 },
 {
 "es": "la audiencia",
@@ -827,7 +904,8 @@
 "ex": "La audiencia prefiere contenidos cortos.",
 "exar": "الجمهور بيفضّل محتوى قصير.",
 "a": "w-la-audiencia",
-"s": "s-la-audiencia-prefiere-contenidos-cortos"
+"s": "s-la-audiencia-prefiere-contenidos-cortos",
+"src": "pcic"
 },
 {
 "es": "transmitir",
@@ -837,7 +915,8 @@
 "ex": "La serie transmite un mensaje claro.",
 "exar": "المسلسل بينقل رسالة واضحة.",
 "a": "w-transmitir",
-"s": "s-la-serie-transmite-un-mensaje-claro"
+"s": "s-la-serie-transmite-un-mensaje-claro",
+"src": "pcic"
 },
 {
 "es": "el género",
@@ -847,7 +926,8 @@
 "ex": "Es un género que mezcla realidad y ficción.",
 "exar": "ده نوع بيمزج الواقع بالخيال.",
 "a": "w-el-genero",
-"s": "s-es-un-genero-que-mezcla-realidad-y-ficcion"
+"s": "s-es-un-genero-que-mezcla-realidad-y-ficcion",
+"src": "pcic"
 },
 {
 "es": "la trama",
@@ -857,17 +937,19 @@
 "ex": "La trama es predecible pero entretenida.",
 "exar": "الحبكة متوقعة بس ممتعة.",
 "a": "w-la-trama",
-"s": "s-la-trama-es-predecible-pero-entretenida"
+"s": "s-la-trama-es-predecible-pero-entretenida",
+"src": "pcic"
 },
 {
 "es": "destacar por",
 "pron": "ديستاكار بور",
 "pos": "تعبير",
-"ar": "يتميز بـ",
+"ar": "يتميز ب",
 "ex": "La película destaca por su fotografía.",
 "exar": "الفيلم بيتميز بتصويره.",
 "a": "w-destacar-por",
-"s": "s-la-pelicula-destaca-por-su-fotografia"
+"s": "s-la-pelicula-destaca-por-su-fotografia",
+"src": "freq"
 },
 {
 "es": "la obra maestra",
@@ -877,17 +959,19 @@
 "ex": "Muchos la consideran una obra maestra.",
 "exar": "كتير بيعتبروها تحفة فنية.",
 "a": "w-la-obra-maestra",
-"s": "s-muchos-la-consideran-una-obra-maestra"
+"s": "s-muchos-la-consideran-una-obra-maestra",
+"src": "freq"
 },
 {
 "es": "el prejuicio",
-"pron": "إل بريخويـسيو",
+"pron": "إل بريخويسيو",
 "pos": "اسم",
 "ar": "التحيّز",
 "ex": "La serie rompe varios prejuicios.",
 "exar": "المسلسل بيكسر تحيّزات كتير.",
 "a": "w-el-prejuicio",
-"s": "s-la-serie-rompe-varios-prejuicios"
+"s": "s-la-serie-rompe-varios-prejuicios",
+"src": "freq"
 },
 {
 "es": "influyente",
@@ -897,7 +981,8 @@
 "ex": "Es una figura muy influyente en la cultura.",
 "exar": "شخصية مؤثرة جداً في الثقافة.",
 "a": "w-influyente",
-"s": "s-es-una-figura-muy-influyente-en-la-cultura"
+"s": "s-es-una-figura-muy-influyente-en-la-cultura",
+"src": "freq"
 }
 ]
 },
@@ -914,7 +999,8 @@
 "ex": "La migración tiene causas económicas y políticas.",
 "exar": "الهجرة ليها أسباب اقتصادية وسياسية.",
 "a": "w-la-migracion",
-"s": "s-la-migracion-tiene-causas-economicas-y-politicas"
+"s": "s-la-migracion-tiene-causas-economicas-y-politicas",
+"src": "pcic"
 },
 {
 "es": "la integración",
@@ -924,7 +1010,8 @@
 "ex": "La integración requiere tiempo y apoyo.",
 "exar": "الاندماج محتاج وقت ودعم.",
 "a": "w-la-integracion",
-"s": "s-la-integracion-requiere-tiempo-y-apoyo"
+"s": "s-la-integracion-requiere-tiempo-y-apoyo",
+"src": "pcic"
 },
 {
 "es": "el envejecimiento",
@@ -934,7 +1021,8 @@
 "ex": "El envejecimiento de la población es un reto.",
 "exar": "شيخوخة السكان تحدي.",
 "a": "w-el-envejecimiento",
-"s": "s-el-envejecimiento-de-la-poblacion-es-un-reto"
+"s": "s-el-envejecimiento-de-la-poblacion-es-un-reto",
+"src": "pcic"
 },
 {
 "es": "la desigualdad social",
@@ -944,7 +1032,8 @@
 "ex": "La desigualdad social ha aumentado.",
 "exar": "عدم المساواة الاجتماعية زاد.",
 "a": "w-la-desigualdad-social",
-"s": "s-la-desigualdad-social-ha-aumentado"
+"s": "s-la-desigualdad-social-ha-aumentado",
+"src": "freq"
 },
 {
 "es": "la vivienda",
@@ -954,7 +1043,8 @@
 "ex": "El precio de la vivienda es un problema grave.",
 "exar": "سعر السكن مشكلة خطيرة.",
 "a": "w-la-vivienda",
-"s": "s-el-precio-de-la-vivienda-es-un-problema-grave"
+"s": "s-el-precio-de-la-vivienda-es-un-problema-grave",
+"src": "pcic"
 },
 {
 "es": "la conciliación",
@@ -964,7 +1054,8 @@
 "ex": "La conciliación familiar sigue siendo difícil.",
 "exar": "التوفيق بين العيلة والشغل لسه صعب.",
 "a": "w-la-conciliacion",
-"s": "s-la-conciliacion-familiar-sigue-siendo-dificil"
+"s": "s-la-conciliacion-familiar-sigue-siendo-dificil",
+"src": "pcic"
 },
 {
 "es": "el estereotipo",
@@ -974,7 +1065,8 @@
 "ex": "Los medios repiten ciertos estereotipos.",
 "exar": "الإعلام بيكرر صور نمطية معينة.",
 "a": "w-el-estereotipo",
-"s": "s-los-medios-repiten-ciertos-estereotipos"
+"s": "s-los-medios-repiten-ciertos-estereotipos",
+"src": "freq"
 },
 {
 "es": "la discriminación",
@@ -984,7 +1076,8 @@
 "ex": "La discriminación por edad existe en el trabajo.",
 "exar": "التمييز بالسن موجود في الشغل.",
 "a": "w-la-discriminacion",
-"s": "s-la-discriminacion-por-edad-existe-en-el-trabajo"
+"s": "s-la-discriminacion-por-edad-existe-en-el-trabajo",
+"src": "pcic"
 },
 {
 "es": "la solidaridad",
@@ -994,7 +1087,8 @@
 "ex": "La solidaridad entre vecinos fue enorme.",
 "exar": "التضامن بين الجيران كان ضخم.",
 "a": "w-la-solidaridad",
-"s": "s-la-solidaridad-entre-vecinos-fue-enorme"
+"s": "s-la-solidaridad-entre-vecinos-fue-enorme",
+"src": "pcic"
 },
 {
 "es": "la tasa de natalidad",
@@ -1004,7 +1098,8 @@
 "ex": "La tasa de natalidad ha bajado.",
 "exar": "معدل المواليد قل.",
 "a": "w-la-tasa-de-natalidad",
-"s": "s-la-tasa-de-natalidad-ha-bajado"
+"s": "s-la-tasa-de-natalidad-ha-bajado",
+"src": "freq"
 },
 {
 "es": "el conflicto",
@@ -1014,7 +1109,8 @@
 "ex": "El conflicto generacional es menos grave de lo que parece.",
 "exar": "الصراع بين الأجيال أقل خطورة مما يبدو.",
 "a": "w-el-conflicto",
-"s": "s-el-conflicto-generacional-es-menos-grave-de-lo-que-parece"
+"s": "s-el-conflicto-generacional-es-menos-grave-de-lo-que-parece",
+"src": "pcic"
 },
 {
 "es": "la brecha salarial",
@@ -1024,7 +1120,8 @@
 "ex": "La brecha salarial sigue siendo enorme.",
 "exar": "فجوة الأجور لسه ضخمة.",
 "a": "w-la-brecha-salarial",
-"s": "s-la-brecha-salarial-sigue-siendo-enorme"
+"s": "s-la-brecha-salarial-sigue-siendo-enorme",
+"src": "freq"
 }
 ]
 },
@@ -1041,7 +1138,8 @@
 "ex": "Perdona, estaba en las nubes.",
 "exar": "معلش، كنت سرحان.",
 "a": "w-estar-en-las-nubes",
-"s": "s-perdona-estaba-en-las-nubes"
+"s": "s-perdona-estaba-en-las-nubes",
+"src": "freq"
 },
 {
 "es": "meter la pata",
@@ -1051,7 +1149,8 @@
 "ex": "Metí la pata en la reunión.",
 "exar": "عملت غلطة محرجة في الاجتماع.",
 "a": "w-meter-la-pata",
-"s": "s-meti-la-pata-en-la-reunion"
+"s": "s-meti-la-pata-en-la-reunion",
+"src": "pcic"
 },
 {
 "es": "costar un ojo de la cara",
@@ -1061,7 +1160,8 @@
 "ex": "Ese piso cuesta un ojo de la cara.",
 "exar": "الشقة دي غالية جداً.",
 "a": "w-costar-un-ojo-de-la-cara",
-"s": "s-ese-piso-cuesta-un-ojo-de-la-cara"
+"s": "s-ese-piso-cuesta-un-ojo-de-la-cara",
+"src": "freq"
 },
 {
 "es": "dar en el clavo",
@@ -1071,7 +1171,8 @@
 "ex": "Diste en el clavo con esa pregunta.",
 "exar": "إنت جبتها صح بالسؤال ده.",
 "a": "w-dar-en-el-clavo",
-"s": "s-diste-en-el-clavo-con-esa-pregunta"
+"s": "s-diste-en-el-clavo-con-esa-pregunta",
+"src": "pcic"
 },
 {
 "es": "ponerse las botas",
@@ -1081,7 +1182,8 @@
 "ex": "Nos pusimos las botas en la boda.",
 "exar": "أكلنا كتير أوي في الفرح.",
 "a": "w-ponerse-las-botas",
-"s": "s-nos-pusimos-las-botas-en-la-boda"
+"s": "s-nos-pusimos-las-botas-en-la-boda",
+"src": "freq"
 },
 {
 "es": "tomar el pelo",
@@ -1091,7 +1193,8 @@
 "ex": "¿Me estás tomando el pelo?",
 "exar": "إنت بتهزر معايا؟",
 "a": "w-tomar-el-pelo",
-"s": "s-me-estas-tomando-el-pelo"
+"s": "s-me-estas-tomando-el-pelo",
+"src": "freq"
 },
 {
 "es": "irse de las manos",
@@ -1101,7 +1204,8 @@
 "ex": "La situación se fue de las manos.",
 "exar": "الموقف خرج عن السيطرة.",
 "a": "w-irse-de-las-manos",
-"s": "s-la-situacion-se-fue-de-las-manos"
+"s": "s-la-situacion-se-fue-de-las-manos",
+"src": "freq"
 },
 {
 "es": "echar una mano",
@@ -1111,7 +1215,8 @@
 "ex": "¿Me echas una mano con esto?",
 "exar": "تساعدني في ده؟",
 "a": "w-echar-una-mano",
-"s": "s-me-echas-una-mano-con-esto"
+"s": "s-me-echas-una-mano-con-esto",
+"src": "freq"
 },
 {
 "es": "no tener pelos en la lengua",
@@ -1121,7 +1226,8 @@
 "ex": "Mi tía no tiene pelos en la lengua.",
 "exar": "خالتي بتقول اللي في دماغها.",
 "a": "w-no-tener-pelos-en-la-lengua",
-"s": "s-mi-tia-no-tiene-pelos-en-la-lengua"
+"s": "s-mi-tia-no-tiene-pelos-en-la-lengua",
+"src": "freq"
 },
 {
 "es": "quedarse en blanco",
@@ -1131,7 +1237,8 @@
 "ex": "En el examen me quedé en blanco.",
 "exar": "في الامتحان تلخمت ونسيت كل حاجة.",
 "a": "w-quedarse-en-blanco",
-"s": "s-en-el-examen-me-quede-en-blanco"
+"s": "s-en-el-examen-me-quede-en-blanco",
+"src": "pcic"
 },
 {
 "es": "ir al grano",
@@ -1141,7 +1248,8 @@
 "ex": "Vamos al grano, no tenemos tiempo.",
 "exar": "ندخل في الموضوع، معانا وقتش.",
 "a": "w-ir-al-grano",
-"s": "s-vamos-al-grano-no-tenemos-tiempo"
+"s": "s-vamos-al-grano-no-tenemos-tiempo",
+"src": "pcic"
 },
 {
 "es": "estar hecho polvo",
@@ -1151,7 +1259,8 @@
 "ex": "Después del viaje estoy hecho polvo.",
 "exar": "بعد السفر أنا تعبان خالص.",
 "a": "w-estar-hecho-polvo",
-"s": "s-despues-del-viaje-estoy-hecho-polvo"
+"s": "s-despues-del-viaje-estoy-hecho-polvo",
+"src": "freq"
 }
 ]
 },
@@ -1168,7 +1277,8 @@
 "ex": "La enseñanza pública necesita más recursos.",
 "exar": "التعليم الحكومي محتاج موارد أكتر.",
 "a": "w-la-ensenanza",
-"s": "s-la-ensenanza-publica-necesita-mas-recursos"
+"s": "s-la-ensenanza-publica-necesita-mas-recursos",
+"src": "pcic"
 },
 {
 "es": "el alumnado",
@@ -1178,7 +1288,8 @@
 "ex": "El alumnado pidió cambios en el horario.",
 "exar": "الطلبة طلبوا تغييرات في الجدول.",
 "a": "w-el-alumnado",
-"s": "s-el-alumnado-pidio-cambios-en-el-horario"
+"s": "s-el-alumnado-pidio-cambios-en-el-horario",
+"src": "pcic"
 },
 {
 "es": "la nota de corte",
@@ -1188,7 +1299,8 @@
 "ex": "La nota de corte subió este año.",
 "exar": "الحد الأدنى للقبول زاد السنة دي.",
 "a": "w-la-nota-de-corte",
-"s": "s-la-nota-de-corte-subio-este-ano"
+"s": "s-la-nota-de-corte-subio-este-ano",
+"src": "freq"
 },
 {
 "es": "el posgrado",
@@ -1198,7 +1310,8 @@
 "ex": "Hizo un posgrado en el extranjero.",
 "exar": "عمل دراسات عليا برّه.",
 "a": "w-el-posgrado",
-"s": "s-hizo-un-posgrado-en-el-extranjero"
+"s": "s-hizo-un-posgrado-en-el-extranjero",
+"src": "freq"
 },
 {
 "es": "la tesis",
@@ -1208,7 +1321,8 @@
 "ex": "Está escribiendo la tesis doctoral.",
 "exar": "بيكتب رسالة الدكتوراه.",
 "a": "w-la-tesis",
-"s": "s-esta-escribiendo-la-tesis-doctoral"
+"s": "s-esta-escribiendo-la-tesis-doctoral",
+"src": "pcic"
 },
 {
 "es": "el enfoque",
@@ -1218,7 +1332,8 @@
 "ex": "El enfoque del curso es práctico.",
 "exar": "منهج الكورس عملي.",
 "a": "w-el-enfoque",
-"s": "s-el-enfoque-del-curso-es-practico"
+"s": "s-el-enfoque-del-curso-es-practico",
+"src": "pcic"
 },
 {
 "es": "la metodología",
@@ -1228,7 +1343,8 @@
 "ex": "La metodología ha cambiado mucho.",
 "exar": "المنهجية اتغيرت كتير.",
 "a": "w-la-metodologia",
-"s": "s-la-metodologia-ha-cambiado-mucho"
+"s": "s-la-metodologia-ha-cambiado-mucho",
+"src": "pcic"
 },
 {
 "es": "el rendimiento",
@@ -1238,7 +1354,8 @@
 "ex": "El rendimiento académico mejoró.",
 "exar": "التحصيل الدراسي اتحسن.",
 "a": "w-el-rendimiento",
-"s": "s-el-rendimiento-academico-mejoro"
+"s": "s-el-rendimiento-academico-mejoro",
+"src": "pcic"
 },
 {
 "es": "la formación profesional",
@@ -1248,7 +1365,8 @@
 "ex": "La formación profesional tiene buena salida laboral.",
 "exar": "التعليم المهني فرصه كويسة في الشغل.",
 "a": "w-la-formacion-profesional",
-"s": "s-la-formacion-profesional-tiene-buena-salida-laboral"
+"s": "s-la-formacion-profesional-tiene-buena-salida-laboral",
+"src": "pcic"
 },
 {
 "es": "la carga lectiva",
@@ -1258,7 +1376,8 @@
 "ex": "La carga lectiva es muy alta este curso.",
 "exar": "العبء الدراسي عالي أوي السنة دي.",
 "a": "w-la-carga-lectiva",
-"s": "s-la-carga-lectiva-es-muy-alta-este-curso"
+"s": "s-la-carga-lectiva-es-muy-alta-este-curso",
+"src": "freq"
 },
 {
 "es": "exigente",
@@ -1268,7 +1387,8 @@
 "ex": "Es un profesor muy exigente.",
 "exar": "ده مدرس متطلب جداً.",
 "a": "w-exigente",
-"s": "s-es-un-profesor-muy-exigente"
+"s": "s-es-un-profesor-muy-exigente",
+"src": "freq"
 },
 {
 "es": "la investigación aplicada",
@@ -1278,7 +1398,1288 @@
 "ex": "La investigación aplicada resuelve problemas reales.",
 "exar": "البحث التطبيقي بيحل مشاكل حقيقية.",
 "a": "w-la-investigacion-aplicada",
-"s": "s-la-investigacion-aplicada-resuelve-problemas-reales"
+"s": "s-la-investigacion-aplicada-resuelve-problemas-reales",
+"src": "freq"
+}
+]
+},
+{
+"id": "b2-justicia-1",
+"title": "قضاء ومحاكم",
+"intro": "كلام المحاكم: محاكمة، شاهد، هيئة محلفين، ومدعي.",
+"words": [
+{
+"es": "el juicio",
+"pron": "إل خويثيو",
+"pos": "اسم",
+"ar": "المحاكمة",
+"ex": "El juicio empieza el lunes.",
+"exar": "المحاكمة بتبدأ الاثنين.",
+"a": "w-el-juicio",
+"s": "s-el-juicio-empieza-el-lunes",
+"src": "pcic"
+},
+{
+"es": "el testigo",
+"pron": "إل تيستيغو",
+"pos": "اسم",
+"ar": "الشاهد",
+"ex": "El testigo recordó todo.",
+"exar": "الشاهد افتكر كل حاجة.",
+"a": "w-el-testigo",
+"s": "s-el-testigo-recordo-todo",
+"src": "pcic"
+},
+{
+"es": "el jurado",
+"pron": "إل خورادو",
+"pos": "اسم",
+"ar": "هيئة المحلفين",
+"ex": "El jurado decidió por unanimidad.",
+"exar": "هيئة المحلفين قررت بالإجماع.",
+"a": "w-el-jurado",
+"s": "s-el-jurado-decidio-por-unanimidad",
+"src": "pcic"
+},
+{
+"es": "el tribunal",
+"pron": "إل تريبونال",
+"pos": "اسم",
+"ar": "المحكمة",
+"ex": "El tribunal escuchó a las dos partes.",
+"exar": "المحكمة سمعت الطرفين.",
+"a": "w-el-tribunal",
+"s": "s-el-tribunal-escucho-a-las-dos-partes",
+"src": "pcic"
+},
+{
+"es": "el fiscal",
+"pron": "إل فيسكال",
+"pos": "اسم",
+"ar": "المدعي العام",
+"ex": "El fiscal pidió diez años.",
+"exar": "المدعي العام طلب عشر سنين.",
+"a": "w-el-fiscal",
+"s": "s-el-fiscal-pidio-diez-anos",
+"src": "pcic"
+},
+{
+"es": "el criminal",
+"pron": "إل كريمينال",
+"pos": "اسم",
+"ar": "المجرم",
+"ex": "El criminal confesó al final.",
+"exar": "المجرم اعترف في الآخر.",
+"a": "w-el-criminal",
+"s": "s-el-criminal-confeso-al-final",
+"src": "pcic"
+},
+{
+"es": "el acusado",
+"pron": "إل أكوسادو",
+"pos": "اسم",
+"ar": "المتهم",
+"ex": "El acusado negó todo.",
+"exar": "المتهم أنكر كل حاجة.",
+"a": "w-el-acusado",
+"s": "s-el-acusado-nego-todo",
+"src": "pcic"
+},
+{
+"es": "el delito",
+"pron": "إل ديليتو",
+"pos": "اسم",
+"ar": "الجريمة",
+"ex": "Es un delito grave.",
+"exar": "دي جريمة كبيرة.",
+"a": "w-el-delito",
+"s": "s-es-un-delito-grave",
+"src": "pcic"
+},
+{
+"es": "la evidencia",
+"pron": "لا إيبيدينثيا",
+"pos": "اسم",
+"ar": "الدليل",
+"ex": "No hay evidencia suficiente.",
+"exar": "مفيش دليل كفاية.",
+"a": "w-la-evidencia",
+"s": "s-no-hay-evidencia-suficiente",
+"src": "pcic"
+},
+{
+"es": "la amenaza",
+"pron": "لا أميناثا",
+"pos": "اسم",
+"ar": "التهديد",
+"ex": "Recibió una amenaza por teléfono.",
+"exar": "جاله تهديد بالتليفون.",
+"a": "w-la-amenaza",
+"s": "s-recibio-una-amenaza-por-telefono",
+"src": "pcic"
+},
+{
+"es": "el sospechoso",
+"pron": "إل سوسبيتشوسو",
+"pos": "اسم",
+"ar": "المشتبه فيه",
+"ex": "La policía busca al sospechoso.",
+"exar": "الشرطة بتدوّر على المشتبه فيه.",
+"a": "w-el-sospechoso",
+"s": "s-la-policia-busca-al-sospechoso",
+"src": "pcic"
+},
+{
+"es": "el comisario",
+"pron": "إل كوميساريو",
+"pos": "اسم",
+"ar": "مدير الأمن/المفوض",
+"ex": "El comisario habló con la prensa.",
+"exar": "مدير الأمن اتكلم مع الصحافة.",
+"a": "w-el-comisario",
+"s": "s-el-comisario-hablo-con-la-prensa",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-justicia-2",
+"title": "عنف ونجاة",
+"intro": "كلام الخطر والنجاة: رصاصة، سيف، يهرب، وينجو.",
+"words": [
+{
+"es": "la bala",
+"pron": "لا بالا",
+"pos": "اسم",
+"ar": "الرصاصة",
+"ex": "Encontraron una bala en la pared.",
+"exar": "لقوا رصاصة في الحيطة.",
+"a": "w-la-bala",
+"s": "s-encontraron-una-bala-en-la-pared",
+"src": "pcic"
+},
+{
+"es": "la espada",
+"pron": "لا إسبادا",
+"pos": "اسم",
+"ar": "السيف",
+"ex": "La espada está en el museo.",
+"exar": "السيف في المتحف.",
+"a": "w-la-espada",
+"s": "s-la-espada-esta-en-el-museo",
+"src": "pcic"
+},
+{
+"es": "disparar",
+"pron": "ديسبرار",
+"pos": "فعل",
+"ar": "يضرب بالنار",
+"ex": "No dispares dentro de casa.",
+"exar": "ماتضربش نار جوه البيت.",
+"a": "w-disparar",
+"s": "s-no-dispares-dentro-de-casa",
+"src": "pcic"
+},
+{
+"es": "detener",
+"pron": "ديتينير",
+"pos": "فعل",
+"ar": "يوقف/يقبض على",
+"ex": "La policía detuvo al ladrón.",
+"exar": "الشرطة قبضت على الحرامي.",
+"a": "w-detener",
+"s": "s-la-policia-detuvo-al-ladron",
+"src": "pcic"
+},
+{
+"es": "huir",
+"pron": "أوير",
+"pos": "فعل",
+"ar": "يهرب",
+"ex": "Intentó huir por la ventana.",
+"exar": "حاول يهرب من الشباك.",
+"a": "w-huir",
+"s": "s-intento-huir-por-la-ventana",
+"src": "pcic"
+},
+{
+"es": "sobrevivir",
+"pron": "سوبريبيبیر",
+"pos": "فعل",
+"ar": "ينجو/يعيش",
+"ex": "Sobrevivió al accidente.",
+"exar": "نجا من الحادثة.",
+"a": "w-sobrevivir",
+"s": "s-sobrevivio-al-accidente",
+"src": "pcic"
+},
+{
+"es": "atacar",
+"pron": "أتاكار",
+"pos": "فعل",
+"ar": "يهجم",
+"ex": "El perro atacó al cartero.",
+"exar": "الكلب هجم على عامل البريد.",
+"a": "w-atacar",
+"s": "s-el-perro-ataco-al-cartero",
+"src": "pcic"
+},
+{
+"es": "luchar",
+"pron": "لوتشار",
+"pos": "فعل",
+"ar": "يقاوم/يحارب",
+"ex": "Hay que luchar por los derechos.",
+"exar": "لازم نحارب عشان الحقوق.",
+"a": "w-luchar",
+"s": "s-hay-que-luchar-por-los-derechos",
+"src": "pcic"
+},
+{
+"es": "la tumba",
+"pron": "لا تومبا",
+"pos": "اسم",
+"ar": "القبر",
+"ex": "Visitó la tumba de su abuelo.",
+"exar": "زار قبر جده.",
+"a": "w-la-tumba",
+"s": "s-visito-la-tumba-de-su-abuelo",
+"src": "pcic"
+},
+{
+"es": "el asesinato",
+"pron": "إل أسيسيناتو",
+"pos": "اسم",
+"ar": "القتل",
+"ex": "La policía investiga el asesinato.",
+"exar": "الشرطة بتحقق في القتل.",
+"a": "w-el-asesinato",
+"s": "s-la-policia-investiga-el-asesinato",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-trabajo-12",
+"title": "شغل ومسؤولية",
+"intro": "كلام الشغل المتقدم: وظيفة، مسؤولية، وقدرة.",
+"words": [
+{
+"es": "el empleo",
+"pron": "إل إمبليو",
+"pos": "اسم",
+"ar": "الوظيفة/التشغيل",
+"ex": "Busca empleo en otra ciudad.",
+"exar": "بيدوّر على وظيفة في مدينة تانية.",
+"a": "w-el-empleo",
+"s": "s-busca-empleo-en-otra-ciudad",
+"src": "pcic"
+},
+{
+"es": "el pago",
+"pron": "إل باغو",
+"pos": "اسم",
+"ar": "الدفع",
+"ex": "El pago se hace cada mes.",
+"exar": "الدفع بيتم كل شهر.",
+"a": "w-el-pago",
+"s": "s-el-pago-se-hace-cada-mes",
+"src": "pcic"
+},
+{
+"es": "la responsabilidad",
+"pron": "لا ريسبونسابيليداد",
+"pos": "اسم",
+"ar": "المسؤولية",
+"ex": "Es una responsabilidad grande.",
+"exar": "دي مسؤولية كبيرة.",
+"a": "w-la-responsabilidad",
+"s": "s-es-una-responsabilidad-grande",
+"src": "pcic"
+},
+{
+"es": "el proceso",
+"pron": "إل بروسيسو",
+"pos": "اسم",
+"ar": "العملية/المسار",
+"ex": "El proceso dura tres semanas.",
+"exar": "العملية بتاخد تلات أسابيع.",
+"a": "w-el-proceso",
+"s": "s-el-proceso-dura-tres-semanas",
+"src": "pcic"
+},
+{
+"es": "el aspecto",
+"pron": "إل أسبيكتو",
+"pos": "اسم",
+"ar": "الجانب/المظهر",
+"ex": "El aspecto más importante es la calidad.",
+"exar": "أهم جانب هو الجودة.",
+"a": "w-el-aspecto",
+"s": "s-el-aspecto-mas-importante-es-la-calidad",
+"src": "pcic"
+},
+{
+"es": "la propiedad",
+"pron": "لا بروبييداد",
+"pos": "اسم",
+"ar": "الملكية/الخاصية",
+"ex": "La propiedad tiene dos pisos.",
+"exar": "الملكية فيها شقتين.",
+"a": "w-la-propiedad",
+"s": "s-la-propiedad-tiene-dos-pisos",
+"src": "pcic"
+},
+{
+"es": "el conocimiento",
+"pron": "إل كونوثيمينتو",
+"pos": "اسم",
+"ar": "المعرفة",
+"ex": "Tiene mucho conocimiento del tema.",
+"exar": "عنده معرفة كبيرة بالموضوع.",
+"a": "w-el-conocimiento",
+"s": "s-tiene-mucho-conocimiento-del-tema",
+"src": "pcic"
+},
+{
+"es": "la capacidad",
+"pron": "لا كاباثيداد",
+"pos": "اسم",
+"ar": "القدرة/السعة",
+"ex": "La sala tiene capacidad para cien personas.",
+"exar": "القاعة بتشيل مية شخص.",
+"a": "w-la-capacidad",
+"s": "s-la-sala-tiene-capacidad-para-cien-personas",
+"src": "pcic"
+},
+{
+"es": "la habilidad",
+"pron": "لا أبيلیداد",
+"pos": "اسم",
+"ar": "المهارة",
+"ex": "Es una habilidad muy útil.",
+"exar": "دي مهارة مفيدة أوي.",
+"a": "w-la-habilidad",
+"s": "s-es-una-habilidad-muy-util",
+"src": "pcic"
+},
+{
+"es": "la meta",
+"pron": "لا ميتا",
+"pos": "اسم",
+"ar": "الهدف",
+"ex": "Mi meta es terminar este año.",
+"exar": "هدفي أخلص السنة دي.",
+"a": "w-la-meta",
+"s": "s-mi-meta-es-terminar-este-ano",
+"src": "pcic"
+},
+{
+"es": "el experto",
+"pron": "إل إكسبيرتو",
+"pos": "اسم",
+"ar": "الخبير",
+"ex": "El experto explicó el problema.",
+"exar": "الخبير شرح المشكلة.",
+"a": "w-el-experto",
+"s": "s-el-experto-explico-el-problema",
+"src": "pcic"
+},
+{
+"es": "el asistente",
+"pron": "إل أسيستينتي",
+"pos": "اسم",
+"ar": "المساعد",
+"ex": "El asistente prepara las reuniones.",
+"exar": "المساعد بيجهّز الاجتماعات.",
+"a": "w-el-asistente",
+"s": "s-el-asistente-prepara-las-reuniones",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-trabajo-13",
+"title": "شغل وأفعاله",
+"intro": "أفعال الشغل: يوصل، يحقق، يلتزم، ويتعامل.",
+"words": [
+{
+"es": "profesional",
+"pron": "بروفيسيونال",
+"pos": "صفة",
+"ar": "محترف",
+"ex": "Su trabajo es muy profesional.",
+"exar": "شغله محترف أوي.",
+"a": "w-profesional",
+"s": "s-su-trabajo-es-muy-profesional",
+"src": "pcic"
+},
+{
+"es": "comercial",
+"pron": "كوميرثيال",
+"pos": "صفة",
+"ar": "تجاري",
+"ex": "Es un centro comercial grande.",
+"exar": "ده مول تجاري كبير.",
+"a": "w-comercial",
+"s": "s-es-un-centro-comercial-grande",
+"src": "pcic"
+},
+{
+"es": "disponible",
+"pron": "ديسبونيبيلي",
+"pos": "صفة",
+"ar": "متاح",
+"ex": "El médico no está disponible hoy.",
+"exar": "الدكتور مش متاح النهارده.",
+"a": "w-disponible",
+"s": "s-el-medico-no-esta-disponible-hoy",
+"src": "pcic"
+},
+{
+"es": "mejorar",
+"pron": "ميخورار",
+"pos": "فعل",
+"ar": "يحسّن/يتحسن",
+"ex": "Quiero mejorar mi español.",
+"exar": "عايز أحسّن إسبانيتي.",
+"a": "w-mejorar",
+"s": "s-quiero-mejorar-mi-espanol",
+"src": "pcic"
+},
+{
+"es": "lograr",
+"pron": "لوغرار",
+"pos": "فعل",
+"ar": "يحقق/ينجح في",
+"ex": "Logró el primer puesto.",
+"exar": "حقق المركز الأول.",
+"a": "w-lograr",
+"s": "s-logro-el-primer-puesto",
+"src": "pcic"
+},
+{
+"es": "cumplir",
+"pron": "كومبليمير",
+"pos": "فعل",
+"ar": "يلتزم/يتمّم",
+"ex": "Cumplió su palabra.",
+"exar": "التزم بكلامه.",
+"a": "w-cumplir",
+"s": "s-cumplio-su-palabra",
+"src": "pcic"
+},
+{
+"es": "manejar",
+"pron": "مانيخار",
+"pos": "فعل",
+"ar": "يتعامل مع/يسوق",
+"ex": "Sabe manejar bien el dinero.",
+"exar": "بيعرف يتعامل مع الفلوس كويس.",
+"a": "w-manejar",
+"s": "s-sabe-manejar-bien-el-dinero",
+"src": "pcic"
+},
+{
+"es": "el modelo",
+"pron": "إل موديلو",
+"pos": "اسم",
+"ar": "الموديل/النموذج",
+"ex": "Este modelo es más nuevo.",
+"exar": "الموديل ده أحدث.",
+"a": "w-el-modelo",
+"s": "s-este-modelo-es-mas-nuevo",
+"src": "pcic"
+},
+{
+"es": "la entrega",
+"pron": "لا إنترِيغا",
+"pos": "اسم",
+"ar": "التسليم",
+"ex": "La entrega es gratis.",
+"exar": "التسليم مجاني.",
+"a": "w-la-entrega",
+"s": "s-la-entrega-es-gratis",
+"src": "pcic"
+},
+{
+"es": "la vigilancia",
+"pron": "لا بيخيلانثيا",
+"pos": "اسم",
+"ar": "المراقبة",
+"ex": "Hay vigilancia las veinticuatro horas.",
+"exar": "في مراقبة ٢٤ ساعة.",
+"a": "w-la-vigilancia",
+"s": "s-hay-vigilancia-las-veinticuatro-horas",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-abstracto-6",
+"title": "كلام مجرّد 3",
+"intro": "كلام مجرّد: معنى، ذاكرة، سعادة، وجمال.",
+"words": [
+{
+"es": "el sentido",
+"pron": "إل سينتيدو",
+"pos": "اسم",
+"ar": "المعنى/الإحساس",
+"ex": "No tiene sentido discutir.",
+"exar": "مفيش معنى للجدال.",
+"a": "w-el-sentido",
+"s": "s-no-tiene-sentido-discutir",
+"src": "pcic"
+},
+{
+"es": "la memoria",
+"pron": "لا ميموريا",
+"pos": "اسم",
+"ar": "الذاكرة",
+"ex": "Tiene buena memoria para los nombres.",
+"exar": "ذاكرته حلوة في الأسماء.",
+"a": "w-la-memoria",
+"s": "s-tiene-buena-memoria-para-los-nombres",
+"src": "pcic"
+},
+{
+"es": "el pensamiento",
+"pron": "إل بينساميينتو",
+"pos": "اسم",
+"ar": "التفكير/الفكرة",
+"ex": "El pensamiento positivo ayuda.",
+"exar": "التفكير الإيجابي بيساعد.",
+"a": "w-el-pensamiento",
+"s": "s-el-pensamiento-positivo-ayuda",
+"src": "pcic"
+},
+{
+"es": "la inteligencia",
+"pron": "لا إنتيليخينثيا",
+"pos": "اسم",
+"ar": "الذكاء",
+"ex": "La inteligencia artificial cambia todo.",
+"exar": "الذكاء الاصطناعي بيغير كل حاجة.",
+"a": "w-la-inteligencia",
+"s": "s-la-inteligencia-artificial-cambia-todo",
+"src": "pcic"
+},
+{
+"es": "la felicidad",
+"pron": "لا فيليثيداد",
+"pos": "اسم",
+"ar": "السعادة",
+"ex": "La felicidad no es dinero.",
+"exar": "السعادة مش فلوس.",
+"a": "w-la-felicidad",
+"s": "s-la-felicidad-no-es-dinero",
+"src": "pcic"
+},
+{
+"es": "la belleza",
+"pron": "لا بيييثا",
+"pos": "اسم",
+"ar": "الجمال",
+"ex": "La belleza del lugar es increíble.",
+"exar": "جمال المكان مذهل.",
+"a": "w-la-belleza",
+"s": "s-la-belleza-del-lugar-es-increible",
+"src": "pcic"
+},
+{
+"es": "la curiosidad",
+"pron": "لا كوريوثيداد",
+"pos": "اسم",
+"ar": "الفضول",
+"ex": "La curiosidad mató al gato.",
+"exar": "الفضول قتل القطة.",
+"a": "w-la-curiosidad",
+"s": "s-la-curiosidad-mato-al-gato",
+"src": "pcic"
+},
+{
+"es": "la coincidencia",
+"pron": "لا كوئينثيدينثيا",
+"pos": "اسم",
+"ar": "الصدفة/التوافق",
+"ex": "Fue una coincidencia rara.",
+"exar": "كانت صدفة غريبة.",
+"a": "w-la-coincidencia",
+"s": "s-fue-una-coincidencia-rara",
+"src": "pcic"
+},
+{
+"es": "la casualidad",
+"pron": "لا كاسوالييداد",
+"pos": "اسم",
+"ar": "الصدفة",
+"ex": "Por casualidad la vi en la calle.",
+"exar": "بالصدفة شفتها في الشارع.",
+"a": "w-la-casualidad",
+"s": "s-por-casualidad-la-vi-en-la-calle",
+"src": "pcic"
+},
+{
+"es": "la presencia",
+"pron": "لا بريسينثيا",
+"pos": "اسم",
+"ar": "الحضور/الوجود",
+"ex": "Su presencia me tranquiliza.",
+"exar": "حضوره بيطمنني.",
+"a": "w-la-presencia",
+"s": "s-su-presencia-me-tranquiliza",
+"src": "pcic"
+},
+{
+"es": "la altura",
+"pron": "لا ألتورا",
+"pos": "اسم",
+"ar": "الطول/الارتفاع",
+"ex": "La torre tiene cien metros de altura.",
+"exar": "البرج طوله مية متر.",
+"a": "w-la-altura",
+"s": "s-la-torre-tiene-cien-metros-de-altura",
+"src": "pcic"
+},
+{
+"es": "la superficie",
+"pron": "لا سوبيرفيثي",
+"pos": "اسم",
+"ar": "السطح/المساحة",
+"ex": "La superficie del piso es pequeña.",
+"exar": "مساحة الشقة صغيرة.",
+"a": "w-la-superficie",
+"s": "s-la-superficie-del-piso-es-pequena",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-abstracto-7",
+"title": "كلام مجرّد 4",
+"intro": "كلام مجرّد كمان: تأثير، وصول، استخدام، وحمل.",
+"words": [
+{
+"es": "el efecto",
+"pron": "إل إفيكتو",
+"pos": "اسم",
+"ar": "التأثير",
+"ex": "El medicamento hace efecto rápido.",
+"exar": "الدوا بيأثر بسرعة.",
+"a": "w-el-efecto",
+"s": "s-el-medicamento-hace-efecto-rapido",
+"src": "pcic"
+},
+{
+"es": "el acceso",
+"pron": "إل أكثيسو",
+"pos": "اسم",
+"ar": "الوصول/الدخول",
+"ex": "El acceso al edificio es por detrás.",
+"exar": "الدخول للمبنى من ورا.",
+"a": "w-el-acceso",
+"s": "s-el-acceso-al-edificio-es-por-detras",
+"src": "pcic"
+},
+{
+"es": "el uso",
+"pron": "إل أوسو",
+"pos": "اسم",
+"ar": "الاستخدام",
+"ex": "El uso del móvil en clase no se permite.",
+"exar": "استخدام الموبايل في الفصل مش مسموح.",
+"a": "w-el-uso",
+"s": "s-el-uso-del-movil-en-clase-no-se-permite",
+"src": "pcic"
+},
+{
+"es": "la carga",
+"pron": "لا كارغا",
+"pos": "اسم",
+"ar": "الحمل/الشحنة",
+"ex": "La carga del camión es pesada.",
+"exar": "حمل العربية تقيل.",
+"a": "w-la-carga",
+"s": "s-la-carga-del-camion-es-pesada",
+"src": "pcic"
+},
+{
+"es": "el acto",
+"pron": "إل أكتو",
+"pos": "اسم",
+"ar": "الحدث/الفعل",
+"ex": "El acto empieza a las siete.",
+"exar": "الحدث بيبدأ الساعة سبعة.",
+"a": "w-el-acto",
+"s": "s-el-acto-empieza-a-las-siete",
+"src": "pcic"
+},
+{
+"es": "el comienzo",
+"pron": "إل كوميينثو",
+"pos": "اسم",
+"ar": "البداية",
+"ex": "El comienzo del curso es en octubre.",
+"exar": "بداية الكورس في أكتوبر.",
+"a": "w-el-comienzo",
+"s": "s-el-comienzo-del-curso-es-en-octubre",
+"src": "pcic"
+},
+{
+"es": "el material",
+"pron": "إل ماتيريال",
+"pos": "اسم",
+"ar": "المادة/الخامة",
+"ex": "El material del curso es gratis.",
+"exar": "مادة الكورس مجانية.",
+"a": "w-el-material",
+"s": "s-el-material-del-curso-es-gratis",
+"src": "pcic"
+},
+{
+"es": "el discurso",
+"pron": "إل ديسكورسو",
+"pos": "اسم",
+"ar": "الخطاب/الكلمة",
+"ex": "El discurso duró veinte minutos.",
+"exar": "الكلمة استمرت عشرين دقيقة.",
+"a": "w-el-discurso",
+"s": "s-el-discurso-duro-veinte-minutos",
+"src": "pcic"
+},
+{
+"es": "la cura",
+"pron": "لا كورا",
+"pos": "اسم",
+"ar": "العلاج/الشفا",
+"ex": "No hay cura para este virus.",
+"exar": "مفيش علاج للفيروس ده.",
+"a": "w-la-cura",
+"s": "s-no-hay-cura-para-este-virus",
+"src": "pcic"
+},
+{
+"es": "las condiciones",
+"pron": "لاس كونديثيونيس",
+"pos": "اسم",
+"ar": "الظروف/الشروط",
+"ex": "Las condiciones del contrato son claras.",
+"exar": "شروط العقد واضحة.",
+"a": "w-las-condiciones",
+"s": "s-las-condiciones-del-contrato-son-claras",
+"src": "pcic"
+},
+{
+"es": "el pecado",
+"pron": "إل بيكادو",
+"pos": "اسم",
+"ar": "الذنب/الخطيئة",
+"ex": "Para él mentir es un pecado.",
+"exar": "بالنسبة له الكدب خطيئة.",
+"a": "w-el-pecado",
+"s": "s-para-el-mentir-es-un-pecado",
+"src": "pcic"
+},
+{
+"es": "la ceremonia",
+"pron": "لا ثيريمونيا",
+"pos": "اسم",
+"ar": "الحفل/المراسم",
+"ex": "La ceremonia fue en la mezquita.",
+"exar": "الحفل كان في الجامع.",
+"a": "w-la-ceremonia",
+"s": "s-la-ceremonia-fue-en-la-mezquita",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-personas-9",
+"title": "ناس وحياة",
+"intro": "كلام الناس والحياة: أستاذ، عضو، قبيلة، وقرية.",
+"words": [
+{
+"es": "el maestro",
+"pron": "إل مايسترو",
+"pos": "اسم",
+"ar": "المعلم/الأسطى",
+"ex": "El maestro explica muy bien.",
+"exar": "الأسطى بيشرح حلو أوي.",
+"a": "w-el-maestro",
+"s": "s-el-maestro-explica-muy-bien",
+"src": "pcic"
+},
+{
+"es": "el senador",
+"pron": "إل سينادور",
+"pos": "اسم",
+"ar": "عضو مجلس الشيوخ",
+"ex": "El senador votó a favor.",
+"exar": "عضو مجلس الشيوخ صوّت مع.",
+"a": "w-el-senador",
+"s": "s-el-senador-voto-a-favor",
+"src": "pcic"
+},
+{
+"es": "el miembro",
+"pron": "إل مييمبرو",
+"pos": "اسم",
+"ar": "العضو",
+"ex": "Es miembro del club.",
+"exar": "هو عضو في النادي.",
+"a": "w-el-miembro",
+"s": "s-es-miembro-del-club",
+"src": "pcic"
+},
+{
+"es": "la tribu",
+"pron": "لا تريبو",
+"pos": "اسم",
+"ar": "القبيلة",
+"ex": "Viven en una tribu del desierto.",
+"exar": "عايشين في قبيلة في الصحرا.",
+"a": "w-la-tribu",
+"s": "s-viven-en-una-tribu-del-desierto",
+"src": "pcic"
+},
+{
+"es": "el familiar",
+"pron": "إل فاميليار",
+"pos": "اسم",
+"ar": "القريب/الفرد من العيلة",
+"ex": "Vino un familiar de mi padre.",
+"exar": "جه قريب لأبويا.",
+"a": "w-el-familiar",
+"s": "s-vino-un-familiar-de-mi-padre",
+"src": "pcic"
+},
+{
+"es": "el gigante",
+"pron": "إل خيغانتي",
+"pos": "اسم",
+"ar": "العملاق",
+"ex": "Es un gigante de dos metros.",
+"exar": "ده عملاق مترين.",
+"a": "w-el-gigante",
+"s": "s-es-un-gigante-de-dos-metros",
+"src": "pcic"
+},
+{
+"es": "el ciego",
+"pron": "إل ثييغو",
+"pos": "اسم",
+"ar": "الكفيف",
+"ex": "El ciego caminaba con bastón.",
+"exar": "الكفيف كان بيمشي بعصاية.",
+"a": "w-el-ciego",
+"s": "s-el-ciego-caminaba-con-baston",
+"src": "pcic"
+},
+{
+"es": "el nacimiento",
+"pron": "إل ناثيمينتو",
+"pos": "اسم",
+"ar": "الميلاد/الولادة",
+"ex": "El nacimiento del niño fue en casa.",
+"exar": "ولادة الطفل كانت في البيت.",
+"a": "w-el-nacimiento",
+"s": "s-el-nacimiento-del-nino-fue-en-casa",
+"src": "pcic"
+},
+{
+"es": "amar",
+"pron": "أمار",
+"pos": "فعل",
+"ar": "يحب",
+"ex": "Ama su trabajo.",
+"exar": "بيحب شغله.",
+"a": "w-amar",
+"s": "s-ama-su-trabajo",
+"src": "pcic"
+},
+{
+"es": "disfrutar",
+"pron": "ديسفروتار",
+"pos": "فعل",
+"ar": "يستمتع",
+"ex": "Disfruto del silencio por la mañana.",
+"exar": "بستمتع بالسكوت الصبح.",
+"a": "w-disfrutar",
+"s": "s-disfruto-del-silencio-por-la-manana",
+"src": "pcic"
+},
+{
+"es": "investigar",
+"pron": "إنبيستيغار",
+"pos": "فعل",
+"ar": "يبحث/يحقق",
+"ex": "Investigan el caso desde ayer.",
+"exar": "بيحققوا في القضية من امبارح.",
+"a": "w-investigar",
+"s": "s-investigan-el-caso-desde-ayer",
+"src": "pcic"
+},
+{
+"es": "el mono",
+"pron": "إل مونو",
+"pos": "اسم",
+"ar": "القرد",
+"ex": "El mono come plátanos.",
+"exar": "القرد بياكل موز.",
+"a": "w-el-mono",
+"s": "s-el-mono-come-platanos",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-adjetivos-11",
+"title": "صفات 9",
+"intro": "صفات B2: معيّن، رائع، سعيد، وعادل.",
+"words": [
+{
+"es": "cierto",
+"pron": "ثييرتو",
+"pos": "صفة",
+"ar": "معيّن/صحيح",
+"ex": "En cierto momento lo entendí.",
+"exar": "في لحظة معينة فهمت.",
+"a": "w-cierto",
+"s": "s-en-cierto-momento-lo-entendi",
+"src": "pcic"
+},
+{
+"es": "genial",
+"pron": "خينيال",
+"pos": "صفة",
+"ar": "رائع",
+"ex": "Tu idea es genial.",
+"exar": "فكرتك رائعة.",
+"a": "w-genial",
+"s": "s-tu-idea-es-genial",
+"src": "pcic"
+},
+{
+"es": "feliz",
+"pron": "فيليث",
+"pos": "صفة",
+"ar": "سعيد",
+"ex": "Estoy feliz con el resultado.",
+"exar": "أنا سعيد بالنتيجة.",
+"a": "w-feliz",
+"s": "s-estoy-feliz-con-el-resultado",
+"src": "pcic"
+},
+{
+"es": "justo",
+"pron": "خوستو",
+"pos": "صفة",
+"ar": "عادل",
+"ex": "El reparto no fue justo.",
+"exar": "التوزيع مكانش عادل.",
+"a": "w-justo",
+"s": "s-el-reparto-no-fue-justo",
+"src": "pcic"
+},
+{
+"es": "suficiente",
+"pron": "سوفيثيينتي",
+"pos": "صفة",
+"ar": "كافي",
+"ex": "No hay tiempo suficiente.",
+"exar": "مفيش وقت كافي.",
+"a": "w-suficiente",
+"s": "s-no-hay-tiempo-suficiente",
+"src": "pcic"
+},
+{
+"es": "listo",
+"pron": "ليستو",
+"pos": "صفة",
+"ar": "جاهز/شاطر",
+"ex": "¿Estás listo para salir?",
+"exar": "جاهز تخرج؟",
+"a": "w-listo",
+"s": "s-estas-listo-para-salir",
+"src": "pcic"
+},
+{
+"es": "capaz",
+"pron": "كاباث",
+"pos": "صفة",
+"ar": "قادر",
+"ex": "Es capaz de hacerlo solo.",
+"exar": "قادر يعملها لوحده.",
+"a": "w-capaz",
+"s": "s-es-capaz-de-hacerlo-solo",
+"src": "pcic"
+},
+{
+"es": "equivocado",
+"pron": "إكيبوكادو",
+"pos": "صفة",
+"ar": "غلطان",
+"ex": "Estás equivocado en eso.",
+"exar": "إنت غلطان في ده.",
+"a": "w-equivocado",
+"s": "s-estas-equivocado-en-eso",
+"src": "pcic"
+},
+{
+"es": "exacto",
+"pron": "إكساكتو",
+"pos": "صفة",
+"ar": "بالظبط/دقيق",
+"ex": "Ese es el precio exacto.",
+"exar": "ده السعر بالظبط.",
+"a": "w-exacto",
+"s": "s-ese-es-el-precio-exacto",
+"src": "pcic"
+},
+{
+"es": "grave",
+"pron": "غرابي",
+"pos": "صفة",
+"ar": "خطير/جسيم",
+"ex": "Fue un error grave.",
+"exar": "كان غلط جسيم.",
+"a": "w-grave",
+"s": "s-fue-un-error-grave",
+"src": "pcic"
+},
+{
+"es": "firme",
+"pron": "فيرمي",
+"pos": "صفة",
+"ar": "ثابت/حاسم",
+"ex": "Su decisión es firme.",
+"exar": "قراره ثابت.",
+"a": "w-firme",
+"s": "s-su-decision-es-firme",
+"src": "pcic"
+},
+{
+"es": "encantador",
+"pron": "إنكانتادور",
+"pos": "صفة",
+"ar": "ساحر/جميل",
+"ex": "Es un pueblo encantador.",
+"exar": "دي قرية ساحرة.",
+"a": "w-encantador",
+"s": "s-es-un-pueblo-encantador",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-adverbios-4",
+"title": "ظروف 4",
+"intro": "ظروف B2: تماماً، بوضوح، ومؤخراً.",
+"words": [
+{
+"es": "totalmente",
+"pron": "توتالمنتي",
+"pos": "ظرف",
+"ar": "تماماً",
+"ex": "Estoy totalmente de acuerdo.",
+"exar": "أنا موافق تماماً.",
+"a": "w-totalmente",
+"s": "s-estoy-totalmente-de-acuerdo",
+"src": "pcic"
+},
+{
+"es": "perfectamente",
+"pron": "بيرفيكتامنتي",
+"pos": "ظرف",
+"ar": "بشكل ممتاز",
+"ex": "Entiendo perfectamente.",
+"exar": "فاهم بشكل ممتاز.",
+"a": "w-perfectamente",
+"s": "s-entiendo-perfectamente",
+"src": "pcic"
+},
+{
+"es": "claramente",
+"pron": "كلارامنتي",
+"pos": "ظرف",
+"ar": "بوضوح",
+"ex": "Se ve claramente en la foto.",
+"exar": "بيبان بوضوح في الصورة.",
+"a": "w-claramente",
+"s": "s-se-ve-claramente-en-la-foto",
+"src": "pcic"
+},
+{
+"es": "aparentemente",
+"pron": "أبارينتيمنتي",
+"pos": "ظرف",
+"ar": "على ما يبدو",
+"ex": "Aparentemente todo está bien.",
+"exar": "على ما يبدو كل حاجة تمام.",
+"a": "w-aparentemente",
+"s": "s-aparentemente-todo-esta-bien",
+"src": "pcic"
+},
+{
+"es": "anteriormente",
+"pron": "أنتيريورمنتي",
+"pos": "ظرف",
+"ar": "سابقاً",
+"ex": "Anteriormente vivía en El Cairo.",
+"exar": "سابقاً كنت عايش في القاهرة.",
+"a": "w-anteriormente",
+"s": "s-anteriormente-vivia-en-el-cairo",
+"src": "pcic"
+},
+{
+"es": "nuevamente",
+"pron": "نويبامنتي",
+"pos": "ظرف",
+"ar": "من جديد",
+"ex": "Nuevamente llegó tarde.",
+"exar": "اتأخر من جديد.",
+"a": "w-nuevamente",
+"s": "s-nuevamente-llego-tarde",
+"src": "pcic"
+},
+{
+"es": "recientemente",
+"pron": "ريثيينتيمنتي",
+"pos": "ظرف",
+"ar": "مؤخراً",
+"ex": "Recientemente cambié de trabajo.",
+"exar": "مؤخراً غيرت شغلي.",
+"a": "w-recientemente",
+"s": "s-recientemente-cambie-de-trabajo",
+"src": "pcic"
+},
+{
+"es": "aun",
+"pron": "أون",
+"pos": "ظرف",
+"ar": "حتى/مع ذلك",
+"ex": "Aun así, quiero intentarlo.",
+"exar": "ومع كده عايز أحاول.",
+"a": "w-aun",
+"s": "s-aun-asi-quiero-intentarlo",
+"src": "pcic"
+},
+{
+"es": "afuera",
+"pron": "أفويرا",
+"pos": "ظرف",
+"ar": "برّه",
+"ex": "Los niños juegan afuera.",
+"exar": "العيال بيلعبوا برّه.",
+"a": "w-afuera",
+"s": "s-los-ninos-juegan-afuera",
+"src": "pcic"
+},
+{
+"es": "adentro",
+"pron": "أدينترو",
+"pos": "ظرف",
+"ar": "جوه",
+"ex": "Entra adentro, hace frío.",
+"exar": "ادخل جوه، في برد.",
+"a": "w-adentro",
+"s": "s-entra-adentro-hace-frio",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-casa-15",
+"title": "حاجات وتنبيهات",
+"intro": "حاجات وتنبيهات: شبكة، كابل، مكتب، وخيال.",
+"words": [
+{
+"es": "la red",
+"pron": "لا ريد",
+"pos": "اسم",
+"ar": "الشبكة",
+"ex": "La red del wifi es lenta.",
+"exar": "شبكة الواي فاي بطيئة.",
+"a": "w-la-red",
+"s": "s-la-red-del-wifi-es-lenta",
+"src": "pcic"
+},
+{
+"es": "el cable",
+"pron": "إل كابلي",
+"pos": "اسم",
+"ar": "الكابل",
+"ex": "El cable del cargador no funciona.",
+"exar": "كابل الشاحن مش شغال.",
+"a": "w-el-cable",
+"s": "s-el-cable-del-cargador-no-funciona",
+"src": "pcic"
+},
+{
+"es": "el escritorio",
+"pron": "إل إسكريتوريو",
+"pos": "اسم",
+"ar": "المكتب",
+"ex": "Los papeles están en el escritorio.",
+"exar": "الورق على المكتب.",
+"a": "w-el-escritorio",
+"s": "s-los-papeles-estan-en-el-escritorio",
+"src": "pcic"
+},
+{
+"es": "la sombra",
+"pron": "لا سومبرا",
+"pos": "اسم",
+"ar": "الظل",
+"ex": "Nos sentamos en la sombra.",
+"exar": "قعدنا في الظل.",
+"a": "w-la-sombra",
+"s": "s-nos-sentamos-en-la-sombra",
+"src": "pcic"
+},
+{
+"es": "el aviso",
+"pron": "إل أبيسو",
+"pos": "اسم",
+"ar": "التنبيه/الإعلان",
+"ex": "Puse un aviso en la puerta.",
+"exar": "حطيت تنبيه على الباب.",
+"a": "w-el-aviso",
+"s": "s-puse-un-aviso-en-la-puerta",
+"src": "pcic"
+},
+{
+"es": "la alarma",
+"pron": "لا ألارما",
+"pos": "اسم",
+"ar": "الإنذار/المنبه",
+"ex": "La alarma suena a las seis.",
+"exar": "المنبه بيرن الساعة ستة.",
+"a": "w-la-alarma",
+"s": "s-la-alarma-suena-a-las-seis",
+"src": "pcic"
+},
+{
+"es": "los dientes",
+"pron": "لوس ديينتيس",
+"pos": "اسم",
+"ar": "السنان",
+"ex": "Me lavo los dientes tres veces al día.",
+"exar": "بغسل سناني تلات مرات في اليوم.",
+"a": "w-los-dientes",
+"s": "s-me-lavo-los-dientes-tres-veces-al-dia",
+"src": "pcic"
+},
+{
+"es": "el tono",
+"pron": "إل تونو",
+"pos": "اسم",
+"ar": "النبرة/الدرجة",
+"ex": "Habla en un tono bajo.",
+"exar": "بيتكلم بنبرة واطية.",
+"a": "w-el-tono",
+"s": "s-habla-en-un-tono-bajo",
+"src": "pcic"
 }
 ]
 }
