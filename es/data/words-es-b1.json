@@ -18,7 +18,8 @@
 "batch 6 (official PCIC B1 items): 10 topics, 86 words. total 717",
 "batch 7 (official PCIC B1 items): 11 topics, 116 words. total 833",
 "batch 8 (official PCIC B1 items): 12 topics, 117 words. total 950",
-"batch 9 (official PCIC B1 items): 9 topics, 93 words. total 1043"
+"batch 9 (official PCIC B1 items): 9 topics, 93 words. total 1043",
+"batch 10 (official PCIC B1 items): 9 topics, 99 words. total 1142"
 ],
 "topics": [
 {
@@ -12295,6 +12296,1158 @@
 "exar": "القطر وصل في الوقت.",
 "a": "w-llegar-a-tiempo",
 "s": "s-el-tren-llego-a-tiempo",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-ciudad-4",
+"title": "مدينة وإدارة",
+"intro": "كلام المدينة والإدارة: قناة، مرور، طابور، حضانة، وفريق.",
+"words": [
+{
+"es": "el canal",
+"pron": "إل كانال",
+"pos": "اسم",
+"ar": "القناة",
+"ex": "El canal pasa por el centro de la ciudad.",
+"exar": "القناة بتعدّي في وسط المدينة.",
+"a": "w-el-canal",
+"s": "s-el-canal-pasa-por-el-centro-de-la-ciudad",
+"src": "pcic"
+},
+{
+"es": "la circulación",
+"pron": "لا ثيركولاثيون",
+"pos": "اسم",
+"ar": "المرور/الدوران",
+"ex": "La circulación está difícil por la mañana.",
+"exar": "المرور صعب الصبح.",
+"a": "w-la-circulacion",
+"s": "s-la-circulacion-esta-dificil-por-la-manana",
+"src": "pcic"
+},
+{
+"es": "la cola",
+"pron": "لا كولا",
+"pos": "اسم",
+"ar": "الطابور",
+"ex": "Hay una cola larga en el banco.",
+"exar": "في طابور طويل في البنك.",
+"a": "w-la-cola",
+"s": "s-hay-una-cola-larga-en-el-banco",
+"src": "pcic"
+},
+{
+"es": "el grado",
+"pron": "إل غرادو",
+"pos": "اسم",
+"ar": "الدرجة",
+"ex": "Hoy estamos a treinta grados.",
+"exar": "النهارده إحنا على تلاتين درجة.",
+"a": "w-el-grado",
+"s": "s-hoy-estamos-a-treinta-grados",
+"src": "pcic"
+},
+{
+"es": "el grito",
+"pron": "إل غريتو",
+"pos": "اسم",
+"ar": "الصرخة",
+"ex": "Oí un grito en la calle.",
+"exar": "سمعت صرخة في الشارع.",
+"a": "w-el-grito",
+"s": "s-oi-un-grito-en-la-calle",
+"src": "pcic"
+},
+{
+"es": "la guardería",
+"pron": "لا غوارديريا",
+"pos": "اسم",
+"ar": "الحضانة",
+"ex": "El niño va a la guardería.",
+"exar": "الطفل بيروح الحضانة.",
+"a": "w-la-guarderia",
+"s": "s-el-nino-va-a-la-guarderia",
+"src": "pcic"
+},
+{
+"es": "el equipo",
+"pron": "إل إكيبو",
+"pos": "اسم",
+"ar": "الفريق",
+"ex": "Nuestro equipo ganó el partido.",
+"exar": "فريقنا كسب الماتش.",
+"a": "w-el-equipo",
+"s": "s-nuestro-equipo-gano-el-partido",
+"src": "pcic"
+},
+{
+"es": "el estado",
+"pron": "إل إستادو",
+"pos": "اسم",
+"ar": "الحالة/الولاية",
+"ex": "El estado del paciente es bueno.",
+"exar": "حالة المريض كويسة.",
+"a": "w-el-estado",
+"s": "s-el-estado-del-paciente-es-bueno",
+"src": "pcic"
+},
+{
+"es": "el exterior",
+"pron": "إل إكستيريور",
+"pos": "اسم",
+"ar": "الخارج",
+"ex": "El exterior de la casa es blanco.",
+"exar": "برّه البيت أبيض.",
+"a": "w-el-exterior",
+"s": "s-el-exterior-de-la-casa-es-blanco",
+"src": "pcic"
+},
+{
+"es": "la recepción",
+"pron": "لا ريثيبثيون",
+"pos": "اسم",
+"ar": "الاستقبال",
+"ex": "Deja la llave en la recepción.",
+"exar": "سيب المفتاح في الاستقبال.",
+"a": "w-la-recepcion",
+"s": "s-deja-la-llave-en-la-recepcion",
+"src": "pcic"
+},
+{
+"es": "los recursos",
+"pron": "لوس ريكورسوس",
+"pos": "اسم",
+"ar": "الموارد",
+"ex": "La empresa tiene pocos recursos.",
+"exar": "الشركة مواردها قليلة.",
+"a": "w-los-recursos",
+"s": "s-la-empresa-tiene-pocos-recursos",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-ciencia-3",
+"title": "علم ومختبر",
+"intro": "كلام العلم: فيزياء، جينات، تجربة، معمل، وحديد.",
+"words": [
+{
+"es": "la física",
+"pron": "لا فيسيكا",
+"pos": "اسم",
+"ar": "الفيزياء",
+"ex": "Estudio física en la universidad.",
+"exar": "بدرس فيزياء في الجامعة.",
+"a": "w-la-fisica",
+"s": "s-estudio-fisica-en-la-universidad",
+"src": "pcic"
+},
+{
+"es": "la genética",
+"pron": "لا خينيتيكا",
+"pos": "اسم",
+"ar": "علم الجينات",
+"ex": "La genética explica muchas cosas.",
+"exar": "علم الجينات بيشرح حاجات كتير.",
+"a": "w-la-genetica",
+"s": "s-la-genetica-explica-muchas-cosas",
+"src": "pcic"
+},
+{
+"es": "el experimento",
+"pron": "إل إكسبيريمينتو",
+"pos": "اسم",
+"ar": "التجربة",
+"ex": "El experimento salió bien.",
+"exar": "التجربة طلعت كويسة.",
+"a": "w-el-experimento",
+"s": "s-el-experimento-salio-bien",
+"src": "pcic"
+},
+{
+"es": "el laboratorio",
+"pron": "إل لابوراتوريو",
+"pos": "اسم",
+"ar": "المعمل",
+"ex": "Trabajo en un laboratorio.",
+"exar": "بشتغل في معمل.",
+"a": "w-el-laboratorio",
+"s": "s-trabajo-en-un-laboratorio",
+"src": "pcic"
+},
+{
+"es": "la fibra",
+"pron": "لا فيبرا",
+"pos": "اسم",
+"ar": "الألياف",
+"ex": "La fruta tiene mucha fibra.",
+"exar": "الفاكهة فيها ألياف كتير.",
+"a": "w-la-fibra",
+"s": "s-la-fruta-tiene-mucha-fibra",
+"src": "pcic"
+},
+{
+"es": "el hierro",
+"pron": "إل ييرو",
+"pos": "اسم",
+"ar": "الحديد",
+"ex": "Esta verja es de hierro.",
+"exar": "البوابة دي من حديد.",
+"a": "w-el-hierro",
+"s": "s-esta-verja-es-de-hierro",
+"src": "pcic"
+},
+{
+"es": "el líquido",
+"pron": "إل ليكيدو",
+"pos": "اسم",
+"ar": "السائل",
+"ex": "Bebe mucho líquido en verano.",
+"exar": "اشرب سوائل كتير في الصيف.",
+"a": "w-el-liquido",
+"s": "s-bebe-mucho-liquido-en-verano",
+"src": "pcic"
+},
+{
+"es": "el satélite",
+"pron": "إل ساتيليتي",
+"pos": "اسم",
+"ar": "القمر الصناعي",
+"ex": "El satélite da internet al pueblo.",
+"exar": "القمر الصناعي بيوصل نت للقرية.",
+"a": "w-el-satelite",
+"s": "s-el-satelite-da-internet-al-pueblo",
+"src": "pcic"
+},
+{
+"es": "el progreso",
+"pron": "إل بروغريزو",
+"pos": "اسم",
+"ar": "التقدم",
+"ex": "Hay mucho progreso en la ciudad.",
+"exar": "في تقدم كبير في المدينة.",
+"a": "w-el-progreso",
+"s": "s-hay-mucho-progreso-en-la-ciudad",
+"src": "pcic"
+},
+{
+"es": "la producción",
+"pron": "لا برودوكثيون",
+"pos": "اسم",
+"ar": "الإنتاج",
+"ex": "La producción de aceite subió.",
+"exar": "إنتاج الزيت زاد.",
+"a": "w-la-produccion",
+"s": "s-la-produccion-de-aceite-subio",
+"src": "pcic"
+},
+{
+"es": "el método",
+"pron": "إل ميتودو",
+"pos": "اسم",
+"ar": "الطريقة/المنهج",
+"ex": "Este método es más rápido.",
+"exar": "الطريقة دي أسرع.",
+"a": "w-el-metodo",
+"s": "s-este-metodo-es-mas-rapido",
+"src": "pcic"
+},
+{
+"es": "el invento",
+"pron": "إل إنبينتو",
+"pos": "اسم",
+"ar": "الاختراع",
+"ex": "La rueda fue un gran invento.",
+"exar": "العجلة كانت اختراع عظيم.",
+"a": "w-el-invento",
+"s": "s-la-rueda-fue-un-gran-invento",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-economia-2",
+"title": "اقتصاد وشغل",
+"intro": "كلام الاقتصاد: زراعة، صناعة، تجارة، استيراد، وتصدير.",
+"words": [
+{
+"es": "la agricultura",
+"pron": "لا أغريكولتورا",
+"pos": "اسم",
+"ar": "الزراعة",
+"ex": "La agricultura da trabajo a mucha gente.",
+"exar": "الزراعة بتشغّل ناس كتير.",
+"a": "w-la-agricultura",
+"s": "s-la-agricultura-da-trabajo-a-mucha-gente",
+"src": "pcic"
+},
+{
+"es": "el comercio",
+"pron": "إل كوميرثيو",
+"pos": "اسم",
+"ar": "التجارة",
+"ex": "El comercio del barrio está abierto.",
+"exar": "تجارة الحي شغالة.",
+"a": "w-el-comercio",
+"s": "s-el-comercio-del-barrio-esta-abierto",
+"src": "pcic"
+},
+{
+"es": "la compra",
+"pron": "لا كومبرا",
+"pos": "اسم",
+"ar": "الشراء/التسوق",
+"ex": "Hago la compra los sábados.",
+"exar": "بعمل السوق يوم السبت.",
+"a": "w-la-compra",
+"s": "s-hago-la-compra-los-sabados",
+"src": "pcic"
+},
+{
+"es": "la importación",
+"pron": "لا إمبورتاثيون",
+"pos": "اسم",
+"ar": "الاستيراد",
+"ex": "La importación de coches bajó.",
+"exar": "استيراد العربيات قلّ.",
+"a": "w-la-importacion",
+"s": "s-la-importacion-de-coches-bajo",
+"src": "pcic"
+},
+{
+"es": "la exportación",
+"pron": "لا إكسبورتاثيون",
+"pos": "اسم",
+"ar": "التصدير",
+"ex": "La exportación de fruta es importante.",
+"exar": "تصدير الفاكهة مهم.",
+"a": "w-la-exportacion",
+"s": "s-la-exportacion-de-fruta-es-importante",
+"src": "pcic"
+},
+{
+"es": "la fabricación",
+"pron": "لا فابريكاثيون",
+"pos": "اسم",
+"ar": "التصنيع",
+"ex": "La fabricación empieza en enero.",
+"exar": "التصنيع بيبدأ في يناير.",
+"a": "w-la-fabricacion",
+"s": "s-la-fabricacion-empieza-en-enero",
+"src": "pcic"
+},
+{
+"es": "la necesidad",
+"pron": "لا نيثيسيداد",
+"pos": "اسم",
+"ar": "الحاجة",
+"ex": "No hay necesidad de correr.",
+"exar": "مفيش حاجة للعَدو.",
+"a": "w-la-necesidad",
+"s": "s-no-hay-necesidad-de-correr",
+"src": "pcic"
+},
+{
+"es": "la cantidad",
+"pron": "لا كانتيداد",
+"pos": "اسم",
+"ar": "الكمية",
+"ex": "Necesito esa cantidad de azúcar.",
+"exar": "محتاج الكمية دي من السكر.",
+"a": "w-la-cantidad",
+"s": "s-necesito-esa-cantidad-de-azucar",
+"src": "pcic"
+},
+{
+"es": "la década",
+"pron": "لا ديكادا",
+"pos": "اسم",
+"ar": "العقد (عشر سنين)",
+"ex": "En la última década cambió todo.",
+"exar": "في العشر سنين الأخيرة كل حاجة اتغيرت.",
+"a": "w-la-decada",
+"s": "s-en-la-ultima-decada-cambio-todo",
+"src": "pcic"
+},
+{
+"es": "el gasoil",
+"pron": "إل غاسويل",
+"pos": "اسم",
+"ar": "السولار",
+"ex": "El gasoil está más caro este mes.",
+"exar": "السولار أغلى الشهر ده.",
+"a": "w-el-gasoil",
+"s": "s-el-gasoil-esta-mas-caro-este-mes",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-personas-6",
+"title": "مهن وناس",
+"intro": "كلام المهن: بيولوجي، مدرّب، مذيع؟ لا: مُحاوَر، مُحاوِر، ومتسلق.",
+"words": [
+{
+"es": "el biólogo",
+"pron": "إل بيولوغو",
+"pos": "اسم",
+"ar": "عالم الأحياء",
+"ex": "El biólogo estudia los animales.",
+"exar": "عالم الأحياء بيدرس الحيوانات.",
+"a": "w-el-biologo",
+"s": "s-el-biologo-estudia-los-animales",
+"src": "pcic"
+},
+{
+"es": "el entrenador",
+"pron": "إل إنترينادور",
+"pos": "اسم",
+"ar": "المدرّب",
+"ex": "El entrenador habló con el equipo.",
+"exar": "المدرّب اتكلم مع الفريق.",
+"a": "w-el-entrenador",
+"s": "s-el-entrenador-hablo-con-el-equipo",
+"src": "pcic"
+},
+{
+"es": "el entrevistado",
+"pron": "إل إنتربيستادو",
+"pos": "اسم",
+"ar": "اللي بيتحاور",
+"ex": "El entrevistado respondió con calma.",
+"exar": "اللي بيتحاور رد بهدوء.",
+"a": "w-el-entrevistado",
+"s": "s-el-entrevistado-respondio-con-calma",
+"src": "pcic"
+},
+{
+"es": "el entrevistador",
+"pron": "إل إنتربيستادور",
+"pos": "اسم",
+"ar": "المُحاوِر",
+"ex": "El entrevistador hizo preguntas difíciles.",
+"exar": "المحاوِر سأل أسئلة صعبة.",
+"a": "w-el-entrevistador",
+"s": "s-el-entrevistador-hizo-preguntas-dificiles",
+"src": "pcic"
+},
+{
+"es": "el escalador",
+"pron": "إل إسكالادور",
+"pos": "اسم",
+"ar": "المتسلق",
+"ex": "El escalador subió la montaña en dos días.",
+"exar": "المتسلق طلع الجبل في يومين.",
+"a": "w-el-escalador",
+"s": "s-el-escalador-subio-la-montana-en-dos-dias",
+"src": "pcic"
+},
+{
+"es": "el senderista",
+"pron": "إل سينديريستا",
+"pos": "اسم",
+"ar": "اللي بيمشي في الدروب",
+"ex": "Los senderistas caminan por el valle.",
+"exar": "اللي بيمشوا في الدروب بيمشوا في الوادي.",
+"a": "w-el-senderista",
+"s": "s-los-senderistas-caminan-por-el-valle",
+"src": "pcic"
+},
+{
+"es": "el usuario",
+"pron": "إل أوسواريو",
+"pos": "اسم",
+"ar": "المستخدم",
+"ex": "El usuario debe poner su contraseña.",
+"exar": "المستخدم لازم يحط الباسورد.",
+"a": "w-el-usuario",
+"s": "s-el-usuario-debe-poner-su-contrasena",
+"src": "pcic"
+},
+{
+"es": "el republicano",
+"pron": "إل ريبوبليكانو",
+"pos": "اسم",
+"ar": "الجمهوري",
+"ex": "El republicano ganó las elecciones.",
+"exar": "الجمهوري كسب الانتخابات.",
+"a": "w-el-republicano",
+"s": "s-el-republicano-gano-las-elecciones",
+"src": "pcic"
+},
+{
+"es": "el socialista",
+"pron": "إل سوثياليستا",
+"pos": "اسم",
+"ar": "الاشتراكي",
+"ex": "El socialista votó en contra.",
+"exar": "الاشتراكي صوّت ضد.",
+"a": "w-el-socialista",
+"s": "s-el-socialista-voto-en-contra",
+"src": "pcic"
+},
+{
+"es": "el liberal",
+"pron": "إل ليبرال",
+"pos": "اسم",
+"ar": "الليبرالي",
+"ex": "Es un partido liberal.",
+"exar": "ده حزب ليبرالي.",
+"a": "w-el-liberal",
+"s": "s-es-un-partido-liberal",
+"src": "pcic"
+},
+{
+"es": "el protestante",
+"pron": "إل بروتيستانتي",
+"pos": "اسم",
+"ar": "البروتستانتي",
+"ex": "La iglesia protestante está cerca.",
+"exar": "الكنيسة البروتستانتية قريبة.",
+"a": "w-el-protestante",
+"s": "s-la-iglesia-protestante-esta-cerca",
+"src": "pcic"
+},
+{
+"es": "el creyente",
+"pron": "إل كرييييتي",
+"pos": "اسم",
+"ar": "المؤمن",
+"ex": "Es una persona creyente.",
+"exar": "ده شخص مؤمن.",
+"a": "w-el-creyente",
+"s": "s-es-una-persona-creyente",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-sociedad-9",
+"title": "صفات وكلام مجرّد",
+"intro": "كلام عن الناس والمواقف: صفة، صبر، تفاؤل، وتشاؤم.",
+"words": [
+{
+"es": "la cualidad",
+"pron": "لا كواليداد",
+"pos": "اسم",
+"ar": "الصفة/الميزة",
+"ex": "La paciencia es una buena cualidad.",
+"exar": "الصبر صفة حلوة.",
+"a": "w-la-cualidad",
+"s": "s-la-paciencia-es-una-buena-cualidad",
+"src": "pcic"
+},
+{
+"es": "la paciencia",
+"pron": "لا باثيينثيا",
+"pos": "اسم",
+"ar": "الصبر",
+"ex": "Necesitas paciencia con los niños.",
+"exar": "محتاج صبر مع العيال.",
+"a": "w-la-paciencia",
+"s": "s-necesitas-paciencia-con-los-ninos",
+"src": "pcic"
+},
+{
+"es": "el optimismo",
+"pron": "إل أوبتيميسمو",
+"pos": "اسم",
+"ar": "التفاؤل",
+"ex": "Su optimismo me ayuda mucho.",
+"exar": "تفاؤله بيساعدني أوي.",
+"a": "w-el-optimismo",
+"s": "s-su-optimismo-me-ayuda-mucho",
+"src": "pcic"
+},
+{
+"es": "el pesimismo",
+"pron": "إل بيسيميسمو",
+"pos": "اسم",
+"ar": "التشاؤم",
+"ex": "El pesimismo no cambia nada.",
+"exar": "التشاؤم مش بيغير حاجة.",
+"a": "w-el-pesimismo",
+"s": "s-el-pesimismo-no-cambia-nada",
+"src": "pcic"
+},
+{
+"es": "la separación",
+"pron": "لا سيبيراثيون",
+"pos": "اسم",
+"ar": "الانفصال",
+"ex": "La separación fue difícil para los dos.",
+"exar": "الانفصال كان صعب على الاتنين.",
+"a": "w-la-separacion",
+"s": "s-la-separacion-fue-dificil-para-los-dos",
+"src": "pcic"
+},
+{
+"es": "el robo",
+"pron": "إل روبو",
+"pos": "اسم",
+"ar": "السرقة",
+"ex": "El robo fue por la noche.",
+"exar": "السرقة كانت بالليل.",
+"a": "w-el-robo",
+"s": "s-el-robo-fue-por-la-noche",
+"src": "pcic"
+},
+{
+"es": "el resultado",
+"pron": "إل ريسولتادو",
+"pos": "اسم",
+"ar": "النتيجة",
+"ex": "El resultado del examen sale mañana.",
+"exar": "نتيجة الامتحان بتطلع بكرة.",
+"a": "w-el-resultado",
+"s": "s-el-resultado-del-examen-sale-manana",
+"src": "pcic"
+},
+{
+"es": "la posdata",
+"pron": "لا بوستاتا",
+"pos": "اسم",
+"ar": "ملحوظة بعد التوقيع (PS)",
+"ex": "Puse una posdata al final de la carta.",
+"exar": "حطيت ملحوظة في آخر الجواب.",
+"a": "w-la-posdata",
+"s": "s-puse-una-posdata-al-final-de-la-carta",
+"src": "pcic"
+},
+{
+"es": "la postura",
+"pron": "لا بوستورا",
+"pos": "اسم",
+"ar": "الوضعية/الموقف",
+"ex": "Duerme en una postura cómoda.",
+"exar": "نام في وضعية مريحة.",
+"a": "w-la-postura",
+"s": "s-duerme-en-una-postura-comoda",
+"src": "pcic"
+},
+{
+"es": "el remitente",
+"pron": "إل ريميتينتي",
+"pos": "اسم",
+"ar": "المرسِل",
+"ex": "El remitente vive en El Cairo.",
+"exar": "المرسِل عايش في القاهرة.",
+"a": "w-el-remitente",
+"s": "s-el-remitente-vive-en-el-cairo",
+"src": "pcic"
+},
+{
+"es": "el interés",
+"pron": "إل إنترريس",
+"pos": "اسم",
+"ar": "الاهتمام/الفايدة",
+"ex": "Tiene interés en aprender árabe.",
+"exar": "عنده اهتمام يتعلم عربي.",
+"a": "w-el-interes",
+"s": "s-tiene-interes-en-aprender-arabe",
+"src": "pcic"
+},
+{
+"es": "la idea",
+"pron": "لا إيديا",
+"pos": "اسم",
+"ar": "الفكرة",
+"ex": "Tu idea es muy buena.",
+"exar": "فكرتك حلوة أوي.",
+"a": "w-la-idea",
+"s": "s-tu-idea-es-muy-buena",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-casa-11",
+"title": "أشياء شخصية",
+"intro": "حاجات شخصية: أعمال يدوية، جنينة، شنطة عربية، ودهان؟ لا: تسريحة.",
+"words": [
+{
+"es": "el bricolaje",
+"pron": "إل بريكولاخي",
+"pos": "اسم",
+"ar": "الأعمال اليدوية في البيت",
+"ex": "Hago bricolaje los domingos.",
+"exar": "بعمل أعمال يدوية يوم الحد.",
+"a": "w-el-bricolaje",
+"s": "s-hago-bricolaje-los-domingos",
+"src": "pcic"
+},
+{
+"es": "la jardinería",
+"pron": "لا خاردينيريا",
+"pos": "اسم",
+"ar": "البستنة",
+"ex": "La jardinería me relaja.",
+"exar": "البستنة بترّيحني.",
+"a": "w-la-jardineria",
+"s": "s-la-jardineria-me-relaja",
+"src": "pcic"
+},
+{
+"es": "el maletero",
+"pron": "إل ماليتيرو",
+"pos": "اسم",
+"ar": "صندوق العربية",
+"ex": "Pon las maletas en el maletero.",
+"exar": "حطّ الشنط في صندوق العربية.",
+"a": "w-el-maletero",
+"s": "s-pon-las-maletas-en-el-maletero",
+"src": "pcic"
+},
+{
+"es": "el peinado",
+"pron": "إل بينادو",
+"pos": "اسم",
+"ar": "التسريحة",
+"ex": "Me gusta tu peinado nuevo.",
+"exar": "عاجبني تسريحتك الجديدة.",
+"a": "w-el-peinado",
+"s": "s-me-gusta-tu-peinado-nuevo",
+"src": "pcic"
+},
+{
+"es": "los pendientes",
+"pron": "لوس بينديينتيس",
+"pos": "اسم",
+"ar": "الحلق",
+"ex": "Perdí un pendiente en el coche.",
+"exar": "ضعت حلق في العربية.",
+"a": "w-los-pendientes",
+"s": "s-perdi-un-pendiente-en-el-coche",
+"src": "pcic"
+},
+{
+"es": "el perfume",
+"pron": "إل بيرفومي",
+"pos": "اسم",
+"ar": "البرفان",
+"ex": "Este perfume huele muy bien.",
+"exar": "البرفان ده ريحته حلوة أوي.",
+"a": "w-el-perfume",
+"s": "s-este-perfume-huele-muy-bien",
+"src": "pcic"
+},
+{
+"es": "la pulsera",
+"pron": "لا بولسيرا",
+"pos": "اسم",
+"ar": "الغويشة",
+"ex": "Me regaló una pulsera de plata.",
+"exar": "أهداني غويشة فضة.",
+"a": "w-la-pulsera",
+"s": "s-me-regalo-una-pulsera-de-plata",
+"src": "pcic"
+},
+{
+"es": "la raqueta",
+"pron": "لا راكيتا",
+"pos": "اسم",
+"ar": "المضرب",
+"ex": "Necesito una raqueta nueva.",
+"exar": "محتاج مضرب جديد.",
+"a": "w-la-raqueta",
+"s": "s-necesito-una-raqueta-nueva",
+"src": "pcic"
+},
+{
+"es": "los esquíes",
+"pron": "لوس إسكييس",
+"pos": "اسم",
+"ar": "سكي",
+"ex": "Alquilamos esquíes en la montaña.",
+"exar": "أجرنا سكي في الجبل.",
+"a": "w-los-esquies",
+"s": "s-alquilamos-esquies-en-la-montana",
+"src": "pcic"
+},
+{
+"es": "la minifalda",
+"pron": "لا مينيفالدا",
+"pos": "اسم",
+"ar": "الجيبة القصيرة",
+"ex": "No llevo minifalda al trabajo.",
+"exar": "مش بلبس جيبة قصيرة في الشغل.",
+"a": "w-la-minifalda",
+"s": "s-no-llevo-minifalda-al-trabajo",
+"src": "pcic"
+},
+{
+"es": "las zapatillas",
+"pron": "لاس ثاباتياس",
+"pos": "اسم",
+"ar": "الشبشب الرياضي",
+"ex": "Mis zapatillas están sucias.",
+"exar": "الشبشب الرياضي بتاعي وسخ.",
+"a": "w-las-zapatillas",
+"s": "s-mis-zapatillas-estan-sucias",
+"src": "pcic"
+},
+{
+"es": "la moto",
+"pron": "لا موتو",
+"pos": "اسم",
+"ar": "الموتوسيكل",
+"ex": "Voy al trabajo en moto.",
+"exar": "بروح الشغل بالموتوسيكل.",
+"a": "w-la-moto",
+"s": "s-voy-al-trabajo-en-moto",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-adjetivos-10",
+"title": "صفات 8",
+"intro": "صفات من العلم والوصف: غير عضوي، عضوي، سام، وقديم جداً.",
+"words": [
+{
+"es": "inorgánico",
+"pron": "إنورغانيكو",
+"pos": "صفة",
+"ar": "غير عضوي",
+"ex": "La basura inorgánica va en otro contenedor.",
+"exar": "الزبالة غير العضوية بتروح في حاوية تانية.",
+"a": "w-inorganico",
+"s": "s-la-basura-inorganica-va-en-otro-contenedor",
+"src": "pcic"
+},
+{
+"es": "orgánico",
+"pron": "أورغانيكو",
+"pos": "صفة",
+"ar": "عضوي",
+"ex": "Compro tomates orgánicos.",
+"exar": "بشتري طماطم عضوي.",
+"a": "w-organico",
+"s": "s-compro-tomates-organicos",
+"src": "pcic"
+},
+{
+"es": "tóxico",
+"pron": "توكسيكو",
+"pos": "صفة",
+"ar": "سام",
+"ex": "Ese producto es tóxico.",
+"exar": "المنتج ده سام.",
+"a": "w-toxico",
+"s": "s-ese-producto-es-toxico",
+"src": "pcic"
+},
+{
+"es": "prehistórico",
+"pron": "بريستوريكو",
+"pos": "صفة",
+"ar": "قبل التاريخ",
+"ex": "En el museo hay pinturas prehistóricas.",
+"exar": "في المتحف في رسومات قبل التاريخ.",
+"a": "w-prehistorico",
+"s": "s-en-el-museo-hay-pinturas-prehistoricas",
+"src": "pcic"
+},
+{
+"es": "geográfico",
+"pron": "خيوغرافيكو",
+"pos": "صفة",
+"ar": "جغرافي",
+"ex": "Estudiamos el mapa geográfico de España.",
+"exar": "بندرس الخريطة الجغرافية لإسبانيا.",
+"a": "w-geografico",
+"s": "s-estudiamos-el-mapa-geografico-de-espana",
+"src": "pcic"
+},
+{
+"es": "recto",
+"pron": "ريكتو",
+"pos": "صفة",
+"ar": "مستقيم",
+"ex": "Escribe en una línea recta.",
+"exar": "اكتب على خط مستقيم.",
+"a": "w-recto",
+"s": "s-escribe-en-una-linea-recta",
+"src": "pcic"
+},
+{
+"es": "liso",
+"pron": "ليسو",
+"pos": "صفة",
+"ar": "ناعم/مفرود",
+"ex": "Tiene el pelo liso.",
+"exar": "شعره مفرود.",
+"a": "w-liso",
+"s": "s-tiene-el-pelo-liso",
+"src": "pcic"
+},
+{
+"es": "masculino",
+"pron": "ماسكولينو",
+"pos": "صفة",
+"ar": "مذكّر",
+"ex": "Esta palabra es masculina.",
+"exar": "الكلمة دي مذكّر.",
+"a": "w-masculino",
+"s": "s-esta-palabra-es-masculina",
+"src": "pcic"
+},
+{
+"es": "menor",
+"pron": "مينور",
+"pos": "صفة",
+"ar": "أصغر",
+"ex": "Mi hermana menor tiene diez años.",
+"exar": "أختي الصغيرة عندها عشر سنين.",
+"a": "w-menor",
+"s": "s-mi-hermana-menor-tiene-diez-anos",
+"src": "pcic"
+},
+{
+"es": "natural",
+"pron": "ناتورال",
+"pos": "صفة",
+"ar": "طبيعي",
+"ex": "Prefiero el zumo natural.",
+"exar": "بفضّل العصير الطبيعي.",
+"a": "w-natural",
+"s": "s-prefiero-el-zumo-natural",
+"src": "pcic"
+},
+{
+"es": "imaginario",
+"pron": "إماخيناريو",
+"pos": "صفة",
+"ar": "خيالي",
+"ex": "El amigo imaginario del niño tiene nombre.",
+"exar": "صاحب الطفل الخيالي ليه اسم.",
+"a": "w-imaginario",
+"s": "s-el-amigo-imaginario-del-nino-tiene-nombre",
+"src": "pcic"
+},
+{
+"es": "mundial",
+"pron": "مونديال",
+"pos": "صفة",
+"ar": "عالمي",
+"ex": "Es un problema mundial.",
+"exar": "دي مشكلة عالمية.",
+"a": "w-mundial",
+"s": "s-es-un-problema-mundial",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-cultura-6",
+"title": "إعلام وكلام",
+"intro": "كلام الإعلام: جورنال، نص، اختبار، برجك، ومسلسل.",
+"words": [
+{
+"es": "el diario",
+"pron": "إل دياريو",
+"pos": "اسم",
+"ar": "الجورنال اليومي",
+"ex": "Leo el diario en el café.",
+"exar": "بقرا الجورنال في القهوة.",
+"a": "w-el-diario",
+"s": "s-leo-el-diario-en-el-cafe",
+"src": "pcic"
+},
+{
+"es": "el test",
+"pron": "إل تيست",
+"pos": "اسم",
+"ar": "الاختبار",
+"ex": "Hice un test de nivel.",
+"exar": "عملت اختبار مستوى.",
+"a": "w-el-test",
+"s": "s-hice-un-test-de-nivel",
+"src": "pcic"
+},
+{
+"es": "el horóscopo",
+"pron": "إل أوروسكوبو",
+"pos": "اسم",
+"ar": "برجك",
+"ex": "No creo en el horóscopo.",
+"exar": "مش مؤمن بالأبراج.",
+"a": "w-el-horoscopo",
+"s": "s-no-creo-en-el-horoscopo",
+"src": "pcic"
+},
+{
+"es": "la imaginación",
+"pron": "لا إماخيناثيون",
+"pos": "اسم",
+"ar": "الخيال",
+"ex": "Los niños tienen mucha imaginación.",
+"exar": "العيال عندهم خيال كبير.",
+"a": "w-la-imaginacion",
+"s": "s-los-ninos-tienen-mucha-imaginacion",
+"src": "pcic"
+},
+{
+"es": "la explicación",
+"pron": "لا إكسبليكاثيون",
+"pos": "اسم",
+"ar": "الشرح",
+"ex": "Tu explicación fue muy clara.",
+"exar": "شرحك كان واضح أوي.",
+"a": "w-la-explicacion",
+"s": "s-tu-explicacion-fue-muy-clara",
+"src": "pcic"
+},
+{
+"es": "el tipo",
+"pron": "إل تيبو",
+"pos": "اسم",
+"ar": "النوع/الراجل",
+"ex": "Ese tipo de problema es común.",
+"exar": "النوع ده من المشاكل شائع.",
+"a": "w-el-tipo",
+"s": "s-ese-tipo-de-problema-es-comun",
+"src": "pcic"
+},
+{
+"es": "el flash",
+"pron": "إل فلاش",
+"pos": "اسم",
+"ar": "الفلاش",
+"ex": "Saca la foto sin flash.",
+"exar": "صوّر من غير فلاش.",
+"a": "w-el-flash",
+"s": "s-saca-la-foto-sin-flash",
+"src": "pcic"
+},
+{
+"es": "el culebrón",
+"pron": "إل كوليبريون",
+"pos": "اسم",
+"ar": "المسلسل الطويل",
+"ex": "Mi madre ve un culebrón turco.",
+"exar": "أمي بتتفرج على مسلسل تركي.",
+"a": "w-el-culebron",
+"s": "s-mi-madre-ve-un-culebron-turco",
+"src": "pcic"
+},
+{
+"es": "las notas",
+"pron": "لاس نوتاس",
+"pos": "اسم",
+"ar": "الدرجات/الملاحظات",
+"ex": "Saqué buenas notas este curso.",
+"exar": "جبت درجات حلوة السنة دي.",
+"a": "w-las-notas",
+"s": "s-saque-buenas-notas-este-curso",
+"src": "pcic"
+},
+{
+"es": "el DNI",
+"pron": "إل دي إيني",
+"pos": "اسم",
+"ar": "البطاقة الشخصية",
+"ex": "Lleva el DNI al banco.",
+"exar": "خد البطاقة معاك للبنك.",
+"a": "w-el-dni",
+"s": "s-lleva-el-dni-al-banco",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-expresiones-5",
+"title": "تعبيرات 5",
+"intro": "تعبيرات بتتقال كتير: بقاله، هناك، الخريطة، والإجازة.",
+"words": [
+{
+"es": "hace + tiempo",
+"pron": "أثي + تييمبو",
+"pos": "تعبير",
+"ar": "بقاله (مدة)",
+"ex": "Hace dos años que vivo aquí.",
+"exar": "بقالي سنتين عايش هنا.",
+"a": "w-hace-tiempo",
+"s": "s-hace-dos-anos-que-vivo-aqui",
+"src": "pcic"
+},
+{
+"es": "ahí",
+"pron": "آإي",
+"pos": "ظرف",
+"ar": "هناك/جنبك",
+"ex": "Pon la bolsa ahí, gracias.",
+"exar": "حطّ الشنطة هناك، شكراً.",
+"a": "w-ahi",
+"s": "s-pon-la-bolsa-ahi-gracias",
+"src": "pcic"
+},
+{
+"es": "el paso",
+"pron": "إل باسو",
+"pos": "اسم",
+"ar": "الخطوة/الممر",
+"ex": "Da un paso a la derecha.",
+"exar": "خد خطوة على اليمين.",
+"a": "w-el-paso",
+"s": "s-da-un-paso-a-la-derecha",
+"src": "pcic"
+},
+{
+"es": "la bajada",
+"pron": "لا باخادا",
+"pos": "اسم",
+"ar": "النزلة",
+"ex": "La bajada al río es empinada.",
+"exar": "النزلة للنهر شديدة.",
+"a": "w-la-bajada",
+"s": "s-la-bajada-al-rio-es-empinada",
+"src": "pcic"
+},
+{
+"es": "la vuelta",
+"pron": "لا بويلتا",
+"pos": "اسم",
+"ar": "الرجعة/اللفة",
+"ex": "Vuelvo de la vuelta al trabajo a las seis.",
+"exar": "برجع من لفة الشغل الساعة ستة.",
+"a": "w-la-vuelta",
+"s": "s-vuelvo-de-la-vuelta-al-trabajo-a-las-seis",
+"src": "pcic"
+},
+{
+"es": "el presente",
+"pron": "إل بريزينتي",
+"pos": "اسم",
+"ar": "الحاضر",
+"ex": "Vive el presente, no el pasado.",
+"exar": "عيش الحاضر مش الماضي.",
+"a": "w-el-presente",
+"s": "s-vive-el-presente-no-el-pasado",
+"src": "pcic"
+},
+{
+"es": "el final",
+"pron": "إل فينال",
+"pos": "اسم",
+"ar": "النهاية",
+"ex": "El final de la película es triste.",
+"exar": "نهاية الفيلم حزينة.",
+"a": "w-el-final",
+"s": "s-el-final-de-la-pelicula-es-triste",
+"src": "pcic"
+},
+{
+"es": "la copa",
+"pron": "لا كوبا",
+"pos": "اسم",
+"ar": "الكوباية (كاس)",
+"ex": "¿Quieres una copa de vino?",
+"exar": "عايز كاس نبيت؟",
+"a": "w-la-copa",
+"s": "s-quieres-una-copa-de-vino",
 "src": "pcic"
 }
 ]
