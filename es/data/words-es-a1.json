@@ -10,7 +10,8 @@
 "note": "الترتيب من الأكثر استخداماً للأقل. لما القائمة الرسمية تخلص، بنكمّل من قائمة تكرار (frequency list) لحد الهدف."
 },
 "log": [
-"batch 1: 10 topics, 120 words (migrated from the first A1 build). total 120/700"
+"batch 1: 10 topics, 120 words (migrated from the first A1 build). total 120/700",
+"batch 2: 9 topics, 100 words. total 220"
 ],
 "topics": [
 {
@@ -141,6 +142,768 @@
 ]
 },
 {
+"id": "verbos-basicos",
+"title": "أفعال لازم تعرفها من أول يوم",
+"intro": "عشرة أفعال بتشوفها في كل جملة إسباني. لو عرفتهم، تقدر تعمل حوار كامل من غير ما تحفظ كلام جاهز.",
+"words": [
+{
+"es": "ser",
+"pron": "سير",
+"pos": "فعل",
+"ar": "يكون (صفة ثابتة)",
+"ex": "Soy estudiante.",
+"exar": "أنا طالب.",
+"a": "w-ser",
+"s": "s-soy-estudiante"
+},
+{
+"es": "estar",
+"pron": "إستار",
+"pos": "فعل",
+"ar": "يكون (حالة أو مكان)",
+"ex": "Estoy en casa.",
+"exar": "أنا في البيت.",
+"a": "w-estar",
+"s": "s-estoy-en-casa"
+},
+{
+"es": "tener",
+"pron": "تينير",
+"pos": "فعل",
+"ar": "عنده",
+"ex": "Tengo dos hermanos.",
+"exar": "عندي أخين.",
+"a": "w-tener",
+"s": "s-tengo-dos-hermanos"
+},
+{
+"es": "ir",
+"pron": "إير",
+"pos": "فعل",
+"ar": "يروح",
+"ex": "Voy al trabajo.",
+"exar": "بروح الشغل.",
+"a": "w-ir",
+"s": "s-voy-al-trabajo"
+},
+{
+"es": "venir",
+"pron": "بينير",
+"pos": "فعل",
+"ar": "يجي",
+"ex": "¿Vienes conmigo?",
+"exar": "هتيجي معايا؟",
+"a": "w-venir",
+"s": "s-vienes-conmigo"
+},
+{
+"es": "querer",
+"pron": "كيرير",
+"pos": "فعل",
+"ar": "عايز",
+"ex": "Quiero un café.",
+"exar": "عايز قهوة.",
+"a": "w-querer",
+"s": "s-quiero-un-cafe"
+},
+{
+"es": "poder",
+"pron": "بودير",
+"pos": "فعل",
+"ar": "يقدر",
+"ex": "¿Puedes ayudarme?",
+"exar": "تقدر تساعدني؟",
+"a": "w-poder",
+"s": "s-puedes-ayudarme"
+},
+{
+"es": "hacer",
+"pron": "أثير",
+"pos": "فعل",
+"ar": "يعمل",
+"ex": "Hago la comida.",
+"exar": "بعمل الأكل.",
+"a": "w-hacer",
+"s": "s-hago-la-comida"
+},
+{
+"es": "decir",
+"pron": "ديسير",
+"pos": "فعل",
+"ar": "يقول",
+"ex": "¿Qué dices?",
+"exar": "بتقول إيه؟",
+"a": "w-decir",
+"s": "s-que-dices"
+},
+{
+"es": "hablar",
+"pron": "أبلار",
+"pos": "فعل",
+"ar": "يتكلم",
+"ex": "Hablo un poco de español.",
+"exar": "بتكلم إسباني شوية.",
+"a": "w-hablar",
+"s": "s-hablo-un-poco-de-espanol"
+},
+{
+"es": "ver",
+"pron": "بير",
+"pos": "فعل",
+"ar": "يشوف",
+"ex": "No veo nada.",
+"exar": "مش شايف حاجة.",
+"a": "w-ver",
+"s": "s-no-veo-nada"
+},
+{
+"es": "dar",
+"pron": "دار",
+"pos": "فعل",
+"ar": "يدّي",
+"ex": "Dame el libro.",
+"exar": "ادّيني الكتاب.",
+"a": "w-dar",
+"s": "s-dame-el-libro"
+},
+{
+"es": "saber",
+"pron": "سابير",
+"pos": "فعل",
+"ar": "يعرف",
+"ex": "No sé.",
+"exar": "مش عارف.",
+"a": "w-saber",
+"s": "s-no-se"
+},
+{
+"es": "poner",
+"pron": "بونير",
+"pos": "فعل",
+"ar": "يحط",
+"ex": "Ponlo en la mesa.",
+"exar": "حطه على الترابيزة.",
+"a": "w-poner",
+"s": "s-ponlo-en-la-mesa"
+},
+{
+"es": "salir",
+"pron": "سالير",
+"pos": "فعل",
+"ar": "يخرج",
+"ex": "Salgo a las ocho.",
+"exar": "بخرج الساعة تمانية.",
+"a": "w-salir",
+"s": "s-salgo-a-las-ocho"
+},
+{
+"es": "llegar",
+"pron": "ييغار",
+"pos": "فعل",
+"ar": "يوصل",
+"ex": "Llego tarde.",
+"exar": "بوصل متأخر.",
+"a": "w-llegar",
+"s": "s-llego-tarde"
+}
+]
+},
+{
+"id": "preguntas",
+"title": "أدوات السؤال",
+"intro": "أدوات السؤال هي مفتاح المحادثة. بالتمانيات دول تقدر تسأل عن أي حاجة، وكلهم بياخدوا علامة ¿ في الأول و? في الآخر.",
+"words": [
+{
+"es": "qué",
+"pron": "كي",
+"pos": "أداة سؤال",
+"ar": "إيه",
+"ex": "¿Qué es esto?",
+"exar": "ده إيه؟",
+"a": "w-que",
+"s": "s-que-es-esto"
+},
+{
+"es": "quién",
+"pron": "كيين",
+"pos": "أداة سؤال",
+"ar": "مين",
+"ex": "¿Quién es?",
+"exar": "مين ده؟",
+"a": "w-quien",
+"s": "s-quien-es"
+},
+{
+"es": "dónde",
+"pron": "دوندي",
+"pos": "أداة سؤال",
+"ar": "فين",
+"ex": "¿Dónde vives?",
+"exar": "ساكن فين؟",
+"a": "w-donde",
+"s": "s-donde-vives"
+},
+{
+"es": "cuándo",
+"pron": "كواندو",
+"pos": "أداة سؤال",
+"ar": "إمتى",
+"ex": "¿Cuándo llegas?",
+"exar": "بتوصل إمتى؟",
+"a": "w-cuando",
+"s": "s-cuando-llegas"
+},
+{
+"es": "cómo",
+"pron": "كومو",
+"pos": "أداة سؤال",
+"ar": "إزاي",
+"ex": "¿Cómo se dice?",
+"exar": "بتتقال إزاي؟",
+"a": "w-como",
+"s": "s-como-se-dice"
+},
+{
+"es": "por qué",
+"pron": "بور كي",
+"pos": "أداة سؤال",
+"ar": "ليه",
+"ex": "¿Por qué no vienes?",
+"exar": "ليه مجايش؟",
+"a": "w-por-que",
+"s": "s-por-que-no-vienes"
+},
+{
+"es": "cuánto",
+"pron": "كوانتو",
+"pos": "أداة سؤال",
+"ar": "قد إيه",
+"ex": "¿Cuánto cuesta?",
+"exar": "بكام؟",
+"a": "w-cuanto",
+"s": "s-cuanto-cuesta"
+},
+{
+"es": "cuál",
+"pron": "كوال",
+"pos": "أداة سؤال",
+"ar": "أنهي",
+"ex": "¿Cuál prefieres?",
+"exar": "بتفضّل أنهي؟",
+"a": "w-cual",
+"s": "s-cual-prefieres"
+}
+]
+},
+{
+"id": "pronombres",
+"title": "الضمائر وضمائر الملكية",
+"intro": "الضمائر بتخليك تتكلم عن نفسك وعن غيرك من غير ما تعيد الأسماء. وضمائر الملكية بتقول «بتاعي» و«بتاعك».",
+"words": [
+{
+"es": "yo",
+"pron": "يو",
+"pos": "ضمير",
+"ar": "أنا",
+"ex": "Yo trabajo aquí.",
+"exar": "أنا بشتغل هنا.",
+"a": "w-yo",
+"s": "s-yo-trabajo-aqui"
+},
+{
+"es": "tú",
+"pron": "تو",
+"pos": "ضمير",
+"ar": "إنت",
+"ex": "Tú eres mi amigo.",
+"exar": "إنت صاحبي.",
+"a": "w-tu",
+"s": "s-tu-eres-mi-amigo"
+},
+{
+"es": "él",
+"pron": "إل",
+"pos": "ضمير",
+"ar": "هو",
+"ex": "Él es mi hermano.",
+"exar": "هو أخويا.",
+"a": "w-el",
+"s": "s-el-es-mi-hermano"
+},
+{
+"es": "ella",
+"pron": "إيا",
+"pos": "ضمير",
+"ar": "هي",
+"ex": "Ella es profesora.",
+"exar": "هي مدرسة.",
+"a": "w-ella",
+"s": "s-ella-es-profesora"
+},
+{
+"es": "nosotros",
+"pron": "نوسوتروس",
+"pos": "ضمير",
+"ar": "إحنا",
+"ex": "Nosotros vivimos aquí.",
+"exar": "إحنا عايشين هنا.",
+"a": "w-nosotros",
+"s": "s-nosotros-vivimos-aqui"
+},
+{
+"es": "ellos",
+"pron": "إيوس",
+"pos": "ضمير",
+"ar": "هم",
+"ex": "Ellos son estudiantes.",
+"exar": "هم طلبة.",
+"a": "w-ellos",
+"s": "s-ellos-son-estudiantes"
+},
+{
+"es": "mi",
+"pron": "مي",
+"pos": "صفة ملكية",
+"ar": "بتاعي",
+"ex": "Mi casa es pequeña.",
+"exar": "بيتي صغير.",
+"a": "w-mi",
+"s": "s-mi-casa-es-pequena"
+},
+{
+"es": "tu",
+"pron": "تو",
+"pos": "صفة ملكية",
+"ar": "بتاعك",
+"ex": "Tu coche es nuevo.",
+"exar": "عربيتك جديدة.",
+"a": "w-tu-posesivo",
+"s": "s-tu-coche-es-nuevo"
+},
+{
+"es": "su",
+"pron": "سو",
+"pos": "صفة ملكية",
+"ar": "بتاعه",
+"ex": "Su madre es médica.",
+"exar": "أمه دكتورة.",
+"a": "w-su",
+"s": "s-su-madre-es-medica"
+}
+]
+},
+{
+"id": "numeros",
+"title": "الأرقام والوقت",
+"intro": "الأرقام اللي محتاجها كل يوم، وكلمات الوقت. الأرقام من ١ لـ ٢٠ مشروحة كاملة في درس القواعد «الأرقام والساعة».",
+"words": [
+{
+"es": "uno",
+"pron": "أونو",
+"pos": "رقم",
+"ar": "واحد",
+"ex": "Solo tengo uno.",
+"exar": "معايا واحد بس.",
+"a": "w-uno",
+"s": "s-solo-tengo-uno"
+},
+{
+"es": "dos",
+"pron": "دوس",
+"pos": "رقم",
+"ar": "اتنين",
+"ex": "Tengo dos hermanos.",
+"exar": "عندي أخين.",
+"a": "w-dos",
+"s": "s-tengo-dos-hermanos"
+},
+{
+"es": "tres",
+"pron": "تريس",
+"pos": "رقم",
+"ar": "تلاتة",
+"ex": "Necesito tres billetes.",
+"exar": "محتاج تلات تذاكر.",
+"a": "w-tres",
+"s": "s-necesito-tres-billetes"
+},
+{
+"es": "diez",
+"pron": "دياس",
+"pos": "رقم",
+"ar": "عشرة",
+"ex": "Cuesta diez euros.",
+"exar": "تمنه عشرة يورو.",
+"a": "w-diez",
+"s": "s-cuesta-diez-euros"
+},
+{
+"es": "veinte",
+"pron": "بينتي",
+"pos": "رقم",
+"ar": "عشرين",
+"ex": "Mi hermana tiene veinte años.",
+"exar": "أختي عندها عشرين سنة.",
+"a": "w-veinte",
+"s": "s-mi-hermana-tiene-veinte-anos"
+},
+{
+"es": "cien",
+"pron": "ثيين",
+"pos": "رقم",
+"ar": "مية",
+"ex": "Hay cien personas en la sala.",
+"exar": "فيه مية شخص في القاعة.",
+"a": "w-cien",
+"s": "s-hay-cien-personas-en-la-sala"
+},
+{
+"es": "el número",
+"pron": "إل نوميرو",
+"pos": "اسم",
+"ar": "رقم",
+"ex": "¿Cuál es tu número de teléfono?",
+"exar": "رقم تليفونك كام؟",
+"a": "w-el-numero",
+"s": "s-cual-es-tu-numero-de-telefono"
+},
+{
+"es": "la hora",
+"pron": "لا أورا",
+"pos": "اسم",
+"ar": "ساعة (الوقت)",
+"ex": "¿Qué hora es?",
+"exar": "الساعة كام؟",
+"a": "w-la-hora",
+"s": "s-que-hora-es"
+},
+{
+"es": "el día",
+"pron": "إل ديا",
+"pos": "اسم",
+"ar": "يوم",
+"ex": "Hoy es un día muy largo.",
+"exar": "النهاردة يوم طويل جدًا.",
+"a": "w-el-dia",
+"s": "s-hoy-es-un-dia-muy-largo"
+},
+{
+"es": "la semana",
+"pron": "لا سيمانا",
+"pos": "اسم",
+"ar": "أسبوع",
+"ex": "La semana tiene siete días.",
+"exar": "الأسبوع فيه سبع أيام.",
+"a": "w-la-semana",
+"s": "s-la-semana-tiene-siete-dias"
+},
+{
+"es": "el mes",
+"pron": "إل ميس",
+"pos": "اسم",
+"ar": "شهر",
+"ex": "Este mes trabajo mucho.",
+"exar": "الشهر ده بشتغل كتير.",
+"a": "w-el-mes",
+"s": "s-este-mes-trabajo-mucho"
+},
+{
+"es": "el año",
+"pron": "إل أنيو",
+"pos": "اسم",
+"ar": "سنة",
+"ex": "El año que viene viajo a España.",
+"exar": "السنة الجاية هسافر إسبانيا.",
+"a": "w-el-ano",
+"s": "s-el-ano-que-viene-viajo-a-espana"
+}
+]
+},
+{
+"id": "numeros-2",
+"title": "أرقام تانية وتواريخ",
+"intro": "بعد ١ و٢ و٣ و١٠ و٢٠ و١٠٠، دي بقية الأرقام اللي بتستخدمها في السعر والمواعيد والتواريخ.",
+"words": [
+{
+"es": "cuatro",
+"pron": "كواترو",
+"pos": "عدد",
+"ar": "أربعة",
+"ex": "Cuatro personas.",
+"exar": "أربع أشخاص.",
+"a": "w-cuatro",
+"s": "s-cuatro-personas"
+},
+{
+"es": "cinco",
+"pron": "سينكو",
+"pos": "عدد",
+"ar": "خمسة",
+"ex": "Cinco minutos.",
+"exar": "خمس دقايق.",
+"a": "w-cinco",
+"s": "s-cinco-minutos"
+},
+{
+"es": "seis",
+"pron": "سيس",
+"pos": "عدد",
+"ar": "ستة",
+"ex": "Seis euros.",
+"exar": "ستة يورو.",
+"a": "w-seis",
+"s": "s-seis-euros"
+},
+{
+"es": "siete",
+"pron": "سياتي",
+"pos": "عدد",
+"ar": "سبعة",
+"ex": "Siete días.",
+"exar": "سبع أيام.",
+"a": "w-siete",
+"s": "s-siete-dias"
+},
+{
+"es": "ocho",
+"pron": "أوتشو",
+"pos": "عدد",
+"ar": "تمانية",
+"ex": "Ocho horas.",
+"exar": "تمانية ساعات.",
+"a": "w-ocho",
+"s": "s-ocho-horas"
+},
+{
+"es": "nueve",
+"pron": "نويبي",
+"pos": "عدد",
+"ar": "تسعة",
+"ex": "Nueve meses.",
+"exar": "تسع شهور.",
+"a": "w-nueve",
+"s": "s-nueve-meses"
+},
+{
+"es": "once",
+"pron": "أونسي",
+"pos": "عدد",
+"ar": "حداشر",
+"ex": "Once alumnos.",
+"exar": "حداشر طالب.",
+"a": "w-once",
+"s": "s-once-alumnos"
+},
+{
+"es": "doce",
+"pron": "دوسي",
+"pos": "عدد",
+"ar": "اتناشر",
+"ex": "Doce meses.",
+"exar": "اتناشر شهر.",
+"a": "w-doce",
+"s": "s-doce-meses"
+},
+{
+"es": "treinta",
+"pron": "ترينتا",
+"pos": "عدد",
+"ar": "تلاتين",
+"ex": "Treinta euros.",
+"exar": "تلاتين يورو.",
+"a": "w-treinta",
+"s": "s-treinta-euros"
+},
+{
+"es": "cincuenta",
+"pron": "سينكوينتا",
+"pos": "عدد",
+"ar": "خمسين",
+"ex": "Cincuenta personas.",
+"exar": "خمسين شخص.",
+"a": "w-cincuenta",
+"s": "s-cincuenta-personas"
+},
+{
+"es": "mil",
+"pron": "ميل",
+"pos": "عدد",
+"ar": "ألف",
+"ex": "Mil euros.",
+"exar": "ألف يورو.",
+"a": "w-mil",
+"s": "s-mil-euros"
+},
+{
+"es": "primero",
+"pron": "بريميرو",
+"pos": "صفة",
+"ar": "الأول",
+"ex": "El primero de mayo.",
+"exar": "أول مايو.",
+"a": "w-primero",
+"s": "s-el-primero-de-mayo"
+}
+]
+},
+{
+"id": "tiempo-2",
+"title": "الوقت وأيام الأسبوع",
+"intro": "كلمات الوقت هي أكتر حاجة هتستخدمها في الحجز والمواعيد. خد بالك: «mañana» معناها بكرة، و«la mañana» معناها الصبح.",
+"words": [
+{
+"es": "hoy",
+"pron": "أوي",
+"pos": "ظرف",
+"ar": "النهارده",
+"ex": "Hoy trabajo.",
+"exar": "النهارده بشتغل.",
+"a": "w-hoy",
+"s": "s-hoy-trabajo"
+},
+{
+"es": "mañana",
+"pron": "مانيانا",
+"pos": "ظرف",
+"ar": "بكرة",
+"ex": "Mañana nos vemos.",
+"exar": "بكرة نتقابل.",
+"a": "w-manana",
+"s": "s-manana-nos-vemos"
+},
+{
+"es": "ayer",
+"pron": "أيير",
+"pos": "ظرف",
+"ar": "امبارح",
+"ex": "Ayer llovió.",
+"exar": "امبارح شتت.",
+"a": "w-ayer",
+"s": "s-ayer-llovio"
+},
+{
+"es": "ahora",
+"pron": "أهورا",
+"pos": "ظرف",
+"ar": "دلوقتي",
+"ex": "Ahora no puedo.",
+"exar": "دلوقتي مش قادر.",
+"a": "w-ahora",
+"s": "s-ahora-no-puedo"
+},
+{
+"es": "después",
+"pron": "ديسبويس",
+"pos": "ظرف",
+"ar": "بعدين",
+"ex": "Después hablamos.",
+"exar": "بعدين نتكلم.",
+"a": "w-despues",
+"s": "s-despues-hablamos"
+},
+{
+"es": "antes",
+"pron": "أنتيس",
+"pos": "ظرف",
+"ar": "قبل",
+"ex": "Antes vivía aquí.",
+"exar": "زمان كنت عايش هنا.",
+"a": "w-antes",
+"s": "s-antes-vivia-aqui"
+},
+{
+"es": "siempre",
+"pron": "سيامبري",
+"pos": "ظرف",
+"ar": "دايماً",
+"ex": "Siempre desayuno.",
+"exar": "دايماً بفطر.",
+"a": "w-siempre",
+"s": "s-siempre-desayuno"
+},
+{
+"es": "nunca",
+"pron": "نونكا",
+"pos": "ظرف",
+"ar": "أبداً",
+"ex": "Nunca llega tarde.",
+"exar": "أبداً ما بيتأخر.",
+"a": "w-nunca",
+"s": "s-nunca-llega-tarde"
+},
+{
+"es": "el lunes",
+"pron": "إل لونيس",
+"pos": "اسم",
+"ar": "الاتنين",
+"ex": "El lunes empiezo.",
+"exar": "الاتنين هبدأ.",
+"a": "w-el-lunes",
+"s": "s-el-lunes-empiezo"
+},
+{
+"es": "el viernes",
+"pron": "إل بييرنيس",
+"pos": "اسم",
+"ar": "الجمعة",
+"ex": "El viernes salimos.",
+"exar": "الجمعة بنخرج.",
+"a": "w-el-viernes",
+"s": "s-el-viernes-salimos"
+},
+{
+"es": "el sábado",
+"pron": "إل سابادو",
+"pos": "اسم",
+"ar": "السبت",
+"ex": "El sábado descanso.",
+"exar": "السبت برتاح.",
+"a": "w-el-sabado",
+"s": "s-el-sabado-descanso"
+},
+{
+"es": "el domingo",
+"pron": "إل دومينغو",
+"pos": "اسم",
+"ar": "الحد",
+"ex": "El domingo voy al parque.",
+"exar": "الحد بروح الجنينة.",
+"a": "w-el-domingo",
+"s": "s-el-domingo-voy-al-parque"
+},
+{
+"es": "la mañana",
+"pron": "لا مانيانا",
+"pos": "اسم",
+"ar": "الصبح",
+"ex": "Por la mañana corro.",
+"exar": "الصبح بجري.",
+"a": "w-la-manana",
+"s": "s-por-la-manana-corro"
+},
+{
+"es": "la tarde",
+"pron": "لا تاردي",
+"pos": "اسم",
+"ar": "بعد الضهر",
+"ex": "Por la tarde estudio.",
+"exar": "بعد الضهر بذاكر.",
+"a": "w-la-tarde",
+"s": "s-por-la-tarde-estudio"
+},
+{
+"es": "la noche",
+"pron": "لا نوتشي",
+"pos": "اسم",
+"ar": "الليل",
+"ex": "Por la noche leo.",
+"exar": "بالليل بقرا.",
+"a": "w-la-noche",
+"s": "s-por-la-noche-leo"
+}
+]
+},
+{
 "id": "comida",
 "title": "الأكل والشرب",
 "intro": "كلمات المطبخ والمطعم. لو مسافر إسبانيا، دي أكتر كلمات هتستخدمها في أول أسبوع.",
@@ -264,6 +1027,113 @@
 "exar": "بشرب مياه كتير في الصيف.",
 "a": "w-beber",
 "s": "s-bebo-mucha-agua-en-verano"
+}
+]
+},
+{
+"id": "cocina",
+"title": "أدوات المطبخ والسفرة",
+"intro": "أسماء الحاجات اللي على الترابيزة وفي المطبخ. بتلزمك في المطعم وفي بيتك.",
+"words": [
+{
+"es": "la nevera",
+"pron": "لا نيبيـرا",
+"pos": "اسم",
+"ar": "التلاجة",
+"ex": "La leche está en la nevera.",
+"exar": "اللبن في التلاجة.",
+"a": "w-la-nevera",
+"s": "s-la-leche-esta-en-la-nevera"
+},
+{
+"es": "el plato",
+"pron": "إل بلاتو",
+"pos": "اسم",
+"ar": "الطبق",
+"ex": "Este plato está sucio.",
+"exar": "الطبق ده وسخ.",
+"a": "w-el-plato",
+"s": "s-este-plato-esta-sucio"
+},
+{
+"es": "el vaso",
+"pron": "إل باسو",
+"pos": "اسم",
+"ar": "الكوباية",
+"ex": "Un vaso de agua, por favor.",
+"exar": "كوباية ماية لو سمحت.",
+"a": "w-el-vaso",
+"s": "s-un-vaso-de-agua-por-favor"
+},
+{
+"es": "la cuchara",
+"pron": "لا كوتشارا",
+"pos": "اسم",
+"ar": "المعلقة",
+"ex": "Falta una cuchara.",
+"exar": "ناقصة معلقة.",
+"a": "w-la-cuchara",
+"s": "s-falta-una-cuchara"
+},
+{
+"es": "el tenedor",
+"pron": "إل تينيدور",
+"pos": "اسم",
+"ar": "الشوكة",
+"ex": "El tenedor está aquí.",
+"exar": "الشوكة هنا.",
+"a": "w-el-tenedor",
+"s": "s-el-tenedor-esta-aqui"
+},
+{
+"es": "el cuchillo",
+"pron": "إل كوتشييو",
+"pos": "اسم",
+"ar": "السكينة",
+"ex": "Necesito un cuchillo.",
+"exar": "محتاج سكينة.",
+"a": "w-el-cuchillo",
+"s": "s-necesito-un-cuchillo"
+},
+{
+"es": "la toalla",
+"pron": "لا توايا",
+"pos": "اسم",
+"ar": "الفوطة",
+"ex": "La toalla está limpia.",
+"exar": "الفوطة نضيفة.",
+"a": "w-la-toalla",
+"s": "s-la-toalla-esta-limpia"
+},
+{
+"es": "el espejo",
+"pron": "إل إسبيخو",
+"pos": "اسم",
+"ar": "المراية",
+"ex": "Mírate en el espejo.",
+"exar": "بص في المراية.",
+"a": "w-el-espejo",
+"s": "s-mirate-en-el-espejo"
+},
+{
+"es": "el suelo",
+"pron": "إل سويـلو",
+"pos": "اسم",
+"ar": "الأرضية",
+"ex": "El suelo está mojado.",
+"exar": "الأرضية مبلولة.",
+"a": "w-el-suelo",
+"s": "s-el-suelo-esta-mojado"
+},
+{
+"es": "la pared",
+"pron": "لا باريد",
+"pos": "اسم",
+"ar": "الحيطة",
+"ex": "La pared es blanca.",
+"exar": "الحيطة بيضا.",
+"a": "w-la-pared",
+"s": "s-la-pared-es-blanca"
 }
 ]
 },
@@ -522,133 +1392,6 @@
 ]
 },
 {
-"id": "numeros",
-"title": "الأرقام والوقت",
-"intro": "الأرقام اللي محتاجها كل يوم، وكلمات الوقت. الأرقام من ١ لـ ٢٠ مشروحة كاملة في درس القواعد «الأرقام والساعة».",
-"words": [
-{
-"es": "uno",
-"pron": "أونو",
-"pos": "رقم",
-"ar": "واحد",
-"ex": "Solo tengo uno.",
-"exar": "معايا واحد بس.",
-"a": "w-uno",
-"s": "s-solo-tengo-uno"
-},
-{
-"es": "dos",
-"pron": "دوس",
-"pos": "رقم",
-"ar": "اتنين",
-"ex": "Tengo dos hermanos.",
-"exar": "عندي أخين.",
-"a": "w-dos",
-"s": "s-tengo-dos-hermanos"
-},
-{
-"es": "tres",
-"pron": "تريس",
-"pos": "رقم",
-"ar": "تلاتة",
-"ex": "Necesito tres billetes.",
-"exar": "محتاج تلات تذاكر.",
-"a": "w-tres",
-"s": "s-necesito-tres-billetes"
-},
-{
-"es": "diez",
-"pron": "دياس",
-"pos": "رقم",
-"ar": "عشرة",
-"ex": "Cuesta diez euros.",
-"exar": "تمنه عشرة يورو.",
-"a": "w-diez",
-"s": "s-cuesta-diez-euros"
-},
-{
-"es": "veinte",
-"pron": "بينتي",
-"pos": "رقم",
-"ar": "عشرين",
-"ex": "Mi hermana tiene veinte años.",
-"exar": "أختي عندها عشرين سنة.",
-"a": "w-veinte",
-"s": "s-mi-hermana-tiene-veinte-anos"
-},
-{
-"es": "cien",
-"pron": "ثيين",
-"pos": "رقم",
-"ar": "مية",
-"ex": "Hay cien personas en la sala.",
-"exar": "فيه مية شخص في القاعة.",
-"a": "w-cien",
-"s": "s-hay-cien-personas-en-la-sala"
-},
-{
-"es": "el número",
-"pron": "إل نوميرو",
-"pos": "اسم",
-"ar": "رقم",
-"ex": "¿Cuál es tu número de teléfono?",
-"exar": "رقم تليفونك كام؟",
-"a": "w-el-numero",
-"s": "s-cual-es-tu-numero-de-telefono"
-},
-{
-"es": "la hora",
-"pron": "لا أورا",
-"pos": "اسم",
-"ar": "ساعة (الوقت)",
-"ex": "¿Qué hora es?",
-"exar": "الساعة كام؟",
-"a": "w-la-hora",
-"s": "s-que-hora-es"
-},
-{
-"es": "el día",
-"pron": "إل ديا",
-"pos": "اسم",
-"ar": "يوم",
-"ex": "Hoy es un día muy largo.",
-"exar": "النهاردة يوم طويل جدًا.",
-"a": "w-el-dia",
-"s": "s-hoy-es-un-dia-muy-largo"
-},
-{
-"es": "la semana",
-"pron": "لا سيمانا",
-"pos": "اسم",
-"ar": "أسبوع",
-"ex": "La semana tiene siete días.",
-"exar": "الأسبوع فيه سبع أيام.",
-"a": "w-la-semana",
-"s": "s-la-semana-tiene-siete-dias"
-},
-{
-"es": "el mes",
-"pron": "إل ميس",
-"pos": "اسم",
-"ar": "شهر",
-"ex": "Este mes trabajo mucho.",
-"exar": "الشهر ده بشتغل كتير.",
-"a": "w-el-mes",
-"s": "s-este-mes-trabajo-mucho"
-},
-{
-"es": "el año",
-"pron": "إل أنيو",
-"pos": "اسم",
-"ar": "سنة",
-"ex": "El año que viene viajo a España.",
-"exar": "السنة الجاية هسافر إسبانيا.",
-"a": "w-el-ano",
-"s": "s-el-ano-que-viene-viajo-a-espana"
-}
-]
-},
-{
 "id": "colores",
 "title": "الألوان والوصف",
 "intro": "الألوان وأشهر صفات الوصف. الصفة في الإسباني بتطابق الاسم في الجنس والعدد، وده مشروح في درس القواعد «الصفات».",
@@ -772,6 +1515,454 @@
 "exar": "معايا موبايل جديد.",
 "a": "w-nuevo",
 "s": "s-tengo-un-movil-nuevo"
+}
+]
+},
+{
+"id": "adjetivos-2",
+"title": "صفات بتوصف بيها كل حاجة",
+"intro": "صفات بتحتاجها كل يوم: بتوصف الأكل والجو والناس والامتحان. بعضها بياخد ser وبعضها بياخد estar.",
+"words": [
+{
+"es": "bueno",
+"pron": "بوينو",
+"pos": "صفة",
+"ar": "كويس",
+"ex": "Es un buen libro.",
+"exar": "الكتاب ده كويس.",
+"a": "w-bueno",
+"s": "s-es-un-buen-libro"
+},
+{
+"es": "malo",
+"pron": "مالو",
+"pos": "صفة",
+"ar": "وحش",
+"ex": "Es una mala idea.",
+"exar": "دي فكرة وحشة.",
+"a": "w-malo",
+"s": "s-es-una-mala-idea"
+},
+{
+"es": "fácil",
+"pron": "فاسيل",
+"pos": "صفة",
+"ar": "سهل",
+"ex": "El examen es fácil.",
+"exar": "الامتحان سهل.",
+"a": "w-facil",
+"s": "s-el-examen-es-facil"
+},
+{
+"es": "difícil",
+"pron": "ديفيسيل",
+"pos": "صفة",
+"ar": "صعب",
+"ex": "El español no es difícil.",
+"exar": "الإسباني مش صعب.",
+"a": "w-dificil",
+"s": "s-el-espanol-no-es-dificil"
+},
+{
+"es": "rápido",
+"pron": "رابيدو",
+"pos": "صفة",
+"ar": "سريع",
+"ex": "El tren es rápido.",
+"exar": "القطر سريع.",
+"a": "w-rapido",
+"s": "s-el-tren-es-rapido"
+},
+{
+"es": "lento",
+"pron": "لينتو",
+"pos": "صفة",
+"ar": "بطيء",
+"ex": "El autobús es lento.",
+"exar": "الأتوبيس بطيء.",
+"a": "w-lento",
+"s": "s-el-autobus-es-lento"
+},
+{
+"es": "frío",
+"pron": "فريو",
+"pos": "صفة",
+"ar": "بارد",
+"ex": "El agua está fría.",
+"exar": "الماية ساقعة.",
+"a": "w-frio",
+"s": "s-el-agua-esta-fria"
+},
+{
+"es": "caliente",
+"pron": "كاليينتي",
+"pos": "صفة",
+"ar": "سخن",
+"ex": "El café está caliente.",
+"exar": "القهوة سخنة.",
+"a": "w-caliente",
+"s": "s-el-cafe-esta-caliente"
+},
+{
+"es": "contento",
+"pron": "كونتينتو",
+"pos": "صفة",
+"ar": "مبسوط",
+"ex": "Estoy contento hoy.",
+"exar": "أنا مبسوط النهارده.",
+"a": "w-contento",
+"s": "s-estoy-contento-hoy"
+},
+{
+"es": "triste",
+"pron": "تريستي",
+"pos": "صفة",
+"ar": "زعلان",
+"ex": "¿Por qué estás triste?",
+"exar": "إنت زعلان ليه؟",
+"a": "w-triste",
+"s": "s-por-que-estas-triste"
+}
+]
+},
+{
+"id": "cuerpo",
+"title": "الجسم والصحة",
+"intro": "أعضاء الجسم وأهم كلمات الصحة. التعبير «me duele» معناها «بيوجعني»، وبنقولها مع العضو نفسه: me duele la cabeza.",
+"words": [
+{
+"es": "el cuerpo",
+"pron": "إل كويربو",
+"pos": "اسم",
+"ar": "جسم",
+"ex": "Me duele todo el cuerpo.",
+"exar": "جسمي كله بيوجعني.",
+"a": "w-el-cuerpo",
+"s": "s-me-duele-todo-el-cuerpo"
+},
+{
+"es": "la cabeza",
+"pron": "لا كابيثا",
+"pos": "اسم",
+"ar": "راس",
+"ex": "Me duele la cabeza.",
+"exar": "راسي بتوجعني.",
+"a": "w-la-cabeza",
+"s": "s-me-duele-la-cabeza"
+},
+{
+"es": "el ojo",
+"pron": "إل أوخو",
+"pos": "اسم",
+"ar": "عين",
+"ex": "Tengo los ojos marrones.",
+"exar": "عيوني بني.",
+"a": "w-el-ojo",
+"s": "s-tengo-los-ojos-marrones"
+},
+{
+"es": "la mano",
+"pron": "لا مانو",
+"pos": "اسم",
+"ar": "إيد",
+"ex": "Lávate las manos antes de comer.",
+"exar": "اغسل إيديك قبل الأكل.",
+"a": "w-la-mano",
+"s": "s-lavate-las-manos-antes-de-comer"
+},
+{
+"es": "el pie",
+"pron": "إل بييه",
+"pos": "اسم",
+"ar": "رجل",
+"ex": "Me duelen los pies.",
+"exar": "رجليا بتوجعني.",
+"a": "w-el-pie",
+"s": "s-me-duelen-los-pies"
+},
+{
+"es": "la boca",
+"pron": "لا بوكا",
+"pos": "اسم",
+"ar": "بق",
+"ex": "Abre la boca, por favor.",
+"exar": "افتح بقك، لو سمحت.",
+"a": "w-la-boca",
+"s": "s-abre-la-boca-por-favor"
+},
+{
+"es": "el diente",
+"pron": "إل ديينتي",
+"pos": "اسم",
+"ar": "سنّة",
+"ex": "Me duele un diente.",
+"exar": "سنّة من سناني بتوجعني.",
+"a": "w-el-diente",
+"s": "s-me-duele-un-diente"
+},
+{
+"es": "el médico",
+"pron": "إل ميديكو",
+"pos": "اسم",
+"ar": "دكتور",
+"ex": "Voy al médico mañana.",
+"exar": "بروح للدكتور بكرة.",
+"a": "w-el-medico",
+"s": "s-voy-al-medico-manana"
+},
+{
+"es": "la salud",
+"pron": "لا سالود",
+"pos": "اسم",
+"ar": "صحة",
+"ex": "La salud es importante.",
+"exar": "الصحة مهمة.",
+"a": "w-la-salud",
+"s": "s-la-salud-es-importante"
+},
+{
+"es": "enfermo",
+"pron": "إنفيرمو",
+"pos": "صفة",
+"ar": "عيان",
+"ex": "Estoy enfermo hoy.",
+"exar": "أنا عيان النهاردة.",
+"a": "w-enfermo",
+"s": "s-estoy-enfermo-hoy"
+},
+{
+"es": "cansado",
+"pron": "كانسادو",
+"pos": "صفة",
+"ar": "تعبان",
+"ex": "Estoy cansado después del trabajo.",
+"exar": "أنا تعبان بعد الشغل.",
+"a": "w-cansado",
+"s": "s-estoy-cansado-despues-del-trabajo"
+},
+{
+"es": "dormir",
+"pron": "دورمير",
+"pos": "فعل",
+"ar": "ينام",
+"ex": "Duermo ocho horas.",
+"exar": "بنام تمن ساعات.",
+"a": "w-dormir",
+"s": "s-duermo-ocho-horas"
+}
+]
+},
+{
+"id": "compras",
+"title": "التسوق والفلوس",
+"intro": "كلمات المحل والسوق والسعر. السؤال «¿cuánto cuesta?» هو أهم جملة في التسوق.",
+"words": [
+{
+"es": "la tienda",
+"pron": "لا تييندا",
+"pos": "اسم",
+"ar": "محل",
+"ex": "La tienda abre a las diez.",
+"exar": "المحل بيفتح الساعة عشرة.",
+"a": "w-la-tienda",
+"s": "s-la-tienda-abre-a-las-diez"
+},
+{
+"es": "el mercado",
+"pron": "إل ميركادو",
+"pos": "اسم",
+"ar": "سوق",
+"ex": "Compro fruta en el mercado.",
+"exar": "بشتري فاكهة من السوق.",
+"a": "w-el-mercado",
+"s": "s-compro-fruta-en-el-mercado"
+},
+{
+"es": "el precio",
+"pron": "إل بريثيو",
+"pos": "اسم",
+"ar": "سعر",
+"ex": "El precio es muy alto.",
+"exar": "السعر عالي جدًا.",
+"a": "w-el-precio",
+"s": "s-el-precio-es-muy-alto"
+},
+{
+"es": "el dinero",
+"pron": "إل دينيرو",
+"pos": "اسم",
+"ar": "فلوس",
+"ex": "No tengo dinero.",
+"exar": "معنديش فلوس.",
+"a": "w-el-dinero",
+"s": "s-no-tengo-dinero"
+},
+{
+"es": "el euro",
+"pron": "إل إيرو",
+"pos": "اسم",
+"ar": "يورو",
+"ex": "Cuesta cinco euros.",
+"exar": "تمنه خمسة يورو.",
+"a": "w-el-euro",
+"s": "s-cuesta-cinco-euros"
+},
+{
+"es": "la ropa",
+"pron": "لا روبا",
+"pos": "اسم",
+"ar": "هدوم",
+"ex": "Esta ropa es barata.",
+"exar": "الهدوم دي رخيصة.",
+"a": "w-la-ropa",
+"s": "s-esta-ropa-es-barata"
+},
+{
+"es": "el vestido",
+"pron": "إل بيستيدو",
+"pos": "اسم",
+"ar": "فستان",
+"ex": "El vestido azul es bonito.",
+"exar": "الفستان الأزرق حلو.",
+"a": "w-el-vestido",
+"s": "s-el-vestido-azul-es-bonito"
+},
+{
+"es": "la camisa",
+"pron": "لا كاميسا",
+"pos": "اسم",
+"ar": "قميص",
+"ex": "Busco una camisa blanca.",
+"exar": "بدوّر على قميص أبيض.",
+"a": "w-la-camisa",
+"s": "s-busco-una-camisa-blanca"
+},
+{
+"es": "los zapatos",
+"pron": "لوس ثاباتوس",
+"pos": "اسم",
+"ar": "جزمة",
+"ex": "Estos zapatos son cómodos.",
+"exar": "الجزمة دي مريحة.",
+"a": "w-los-zapatos",
+"s": "s-estos-zapatos-son-comodos"
+},
+{
+"es": "comprar",
+"pron": "كومبرار",
+"pos": "فعل",
+"ar": "يشتري",
+"ex": "Voy a comprar pan.",
+"exar": "هشتري عيش.",
+"a": "w-comprar",
+"s": "s-voy-a-comprar-pan"
+},
+{
+"es": "vender",
+"pron": "بيندير",
+"pos": "فعل",
+"ar": "يبيع",
+"ex": "Venden fruta muy fresca.",
+"exar": "بيبيعوا فاكهة طازة جدًا.",
+"a": "w-vender",
+"s": "s-venden-fruta-muy-fresca"
+},
+{
+"es": "barato",
+"pron": "باراتو",
+"pos": "صفة",
+"ar": "رخيص",
+"ex": "Este libro es barato.",
+"exar": "الكتاب ده رخيص.",
+"a": "w-barato",
+"s": "s-este-libro-es-barato"
+}
+]
+},
+{
+"id": "ciudad",
+"title": "في المدينة",
+"intro": "أماكن بتمر بيها كل يوم. الأسماء دي هتلاقيها على اللافتات وفي الخرايط.",
+"words": [
+{
+"es": "la calle",
+"pron": "لا كايي",
+"pos": "اسم",
+"ar": "الشارع",
+"ex": "Vivo en esta calle.",
+"exar": "ساكن في الشارع ده.",
+"a": "w-la-calle",
+"s": "s-vivo-en-esta-calle"
+},
+{
+"es": "la plaza",
+"pron": "لا بلازا",
+"pos": "اسم",
+"ar": "الميدان",
+"ex": "La plaza está cerca.",
+"exar": "الميدان قريب.",
+"a": "w-la-plaza",
+"s": "s-la-plaza-esta-cerca"
+},
+{
+"es": "el banco",
+"pron": "إل بانكو",
+"pos": "اسم",
+"ar": "البنك",
+"ex": "El banco abre a las nueve.",
+"exar": "البنك بيفتح الساعة تسعة.",
+"a": "w-el-banco",
+"s": "s-el-banco-abre-a-las-nueve"
+},
+{
+"es": "el hospital",
+"pron": "إل أوسبيتال",
+"pos": "اسم",
+"ar": "المستشفى",
+"ex": "El hospital es grande.",
+"exar": "المستشفى كبير.",
+"a": "w-el-hospital",
+"s": "s-el-hospital-es-grande"
+},
+{
+"es": "la farmacia",
+"pron": "لا فارماسيا",
+"pos": "اسم",
+"ar": "الصيدلية",
+"ex": "¿Hay una farmacia aquí?",
+"exar": "فيه صيدلية هنا؟",
+"a": "w-la-farmacia",
+"s": "s-hay-una-farmacia-aqui"
+},
+{
+"es": "el restaurante",
+"pron": "إل ريستاورانتي",
+"pos": "اسم",
+"ar": "المطعم",
+"ex": "El restaurante está lleno.",
+"exar": "المطعم مليان.",
+"a": "w-el-restaurante",
+"s": "s-el-restaurante-esta-lleno"
+},
+{
+"es": "el parque",
+"pron": "إل باركي",
+"pos": "اسم",
+"ar": "الجنينة",
+"ex": "Vamos al parque.",
+"exar": "تعال الجنينة.",
+"a": "w-el-parque",
+"s": "s-vamos-al-parque"
+},
+{
+"es": "el supermercado",
+"pron": "إل سوبرميركادو",
+"pos": "اسم",
+"ar": "السوبر ماركت",
+"ex": "Compro en el supermercado.",
+"exar": "بشتري من السوبر ماركت.",
+"a": "w-el-supermercado",
+"s": "s-compro-en-el-supermercado"
 }
 ]
 },
@@ -1030,256 +2221,129 @@
 ]
 },
 {
-"id": "cuerpo",
-"title": "الجسم والصحة",
-"intro": "أعضاء الجسم وأهم كلمات الصحة. التعبير «me duele» معناها «بيوجعني»، وبنقولها مع العضو نفسه: me duele la cabeza.",
+"id": "verbos-rutina",
+"title": "يومك من الصبح لبالليل",
+"intro": "أفعال الروتين اليومي. لو حفظتهم، تقدر تحكي يومك كله بالإسباني في عشر جمل.",
 "words": [
 {
-"es": "el cuerpo",
-"pron": "إل كويربو",
-"pos": "اسم",
-"ar": "جسم",
-"ex": "Me duele todo el cuerpo.",
-"exar": "جسمي كله بيوجعني.",
-"a": "w-el-cuerpo",
-"s": "s-me-duele-todo-el-cuerpo"
-},
-{
-"es": "la cabeza",
-"pron": "لا كابيثا",
-"pos": "اسم",
-"ar": "راس",
-"ex": "Me duele la cabeza.",
-"exar": "راسي بتوجعني.",
-"a": "w-la-cabeza",
-"s": "s-me-duele-la-cabeza"
-},
-{
-"es": "el ojo",
-"pron": "إل أوخو",
-"pos": "اسم",
-"ar": "عين",
-"ex": "Tengo los ojos marrones.",
-"exar": "عيوني بني.",
-"a": "w-el-ojo",
-"s": "s-tengo-los-ojos-marrones"
-},
-{
-"es": "la mano",
-"pron": "لا مانو",
-"pos": "اسم",
-"ar": "إيد",
-"ex": "Lávate las manos antes de comer.",
-"exar": "اغسل إيديك قبل الأكل.",
-"a": "w-la-mano",
-"s": "s-lavate-las-manos-antes-de-comer"
-},
-{
-"es": "el pie",
-"pron": "إل بييه",
-"pos": "اسم",
-"ar": "رجل",
-"ex": "Me duelen los pies.",
-"exar": "رجليا بتوجعني.",
-"a": "w-el-pie",
-"s": "s-me-duelen-los-pies"
-},
-{
-"es": "la boca",
-"pron": "لا بوكا",
-"pos": "اسم",
-"ar": "بق",
-"ex": "Abre la boca, por favor.",
-"exar": "افتح بقك، لو سمحت.",
-"a": "w-la-boca",
-"s": "s-abre-la-boca-por-favor"
-},
-{
-"es": "el diente",
-"pron": "إل ديينتي",
-"pos": "اسم",
-"ar": "سنّة",
-"ex": "Me duele un diente.",
-"exar": "سنّة من سناني بتوجعني.",
-"a": "w-el-diente",
-"s": "s-me-duele-un-diente"
-},
-{
-"es": "el médico",
-"pron": "إل ميديكو",
-"pos": "اسم",
-"ar": "دكتور",
-"ex": "Voy al médico mañana.",
-"exar": "بروح للدكتور بكرة.",
-"a": "w-el-medico",
-"s": "s-voy-al-medico-manana"
-},
-{
-"es": "la salud",
-"pron": "لا سالود",
-"pos": "اسم",
-"ar": "صحة",
-"ex": "La salud es importante.",
-"exar": "الصحة مهمة.",
-"a": "w-la-salud",
-"s": "s-la-salud-es-importante"
-},
-{
-"es": "enfermo",
-"pron": "إنفيرمو",
-"pos": "صفة",
-"ar": "عيان",
-"ex": "Estoy enfermo hoy.",
-"exar": "أنا عيان النهاردة.",
-"a": "w-enfermo",
-"s": "s-estoy-enfermo-hoy"
-},
-{
-"es": "cansado",
-"pron": "كانسادو",
-"pos": "صفة",
-"ar": "تعبان",
-"ex": "Estoy cansado después del trabajo.",
-"exar": "أنا تعبان بعد الشغل.",
-"a": "w-cansado",
-"s": "s-estoy-cansado-despues-del-trabajo"
-},
-{
-"es": "dormir",
-"pron": "دورمير",
+"es": "levantarse",
+"pron": "ليبيانتارسي",
 "pos": "فعل",
-"ar": "ينام",
-"ex": "Duermo ocho horas.",
-"exar": "بنام تمن ساعات.",
-"a": "w-dormir",
-"s": "s-duermo-ocho-horas"
-}
-]
+"ar": "يصحى/يقوم",
+"ex": "Me levanto a las siete.",
+"exar": "بصحى الساعة سبعة.",
+"a": "w-levantarse",
+"s": "s-me-levanto-a-las-siete"
 },
 {
-"id": "compras",
-"title": "التسوق والفلوس",
-"intro": "كلمات المحل والسوق والسعر. السؤال «¿cuánto cuesta?» هو أهم جملة في التسوق.",
-"words": [
-{
-"es": "la tienda",
-"pron": "لا تييندا",
-"pos": "اسم",
-"ar": "محل",
-"ex": "La tienda abre a las diez.",
-"exar": "المحل بيفتح الساعة عشرة.",
-"a": "w-la-tienda",
-"s": "s-la-tienda-abre-a-las-diez"
-},
-{
-"es": "el mercado",
-"pron": "إل ميركادو",
-"pos": "اسم",
-"ar": "سوق",
-"ex": "Compro fruta en el mercado.",
-"exar": "بشتري فاكهة من السوق.",
-"a": "w-el-mercado",
-"s": "s-compro-fruta-en-el-mercado"
-},
-{
-"es": "el precio",
-"pron": "إل بريثيو",
-"pos": "اسم",
-"ar": "سعر",
-"ex": "El precio es muy alto.",
-"exar": "السعر عالي جدًا.",
-"a": "w-el-precio",
-"s": "s-el-precio-es-muy-alto"
-},
-{
-"es": "el dinero",
-"pron": "إل دينيرو",
-"pos": "اسم",
-"ar": "فلوس",
-"ex": "No tengo dinero.",
-"exar": "معنديش فلوس.",
-"a": "w-el-dinero",
-"s": "s-no-tengo-dinero"
-},
-{
-"es": "el euro",
-"pron": "إل إيرو",
-"pos": "اسم",
-"ar": "يورو",
-"ex": "Cuesta cinco euros.",
-"exar": "تمنه خمسة يورو.",
-"a": "w-el-euro",
-"s": "s-cuesta-cinco-euros"
-},
-{
-"es": "la ropa",
-"pron": "لا روبا",
-"pos": "اسم",
-"ar": "هدوم",
-"ex": "Esta ropa es barata.",
-"exar": "الهدوم دي رخيصة.",
-"a": "w-la-ropa",
-"s": "s-esta-ropa-es-barata"
-},
-{
-"es": "el vestido",
-"pron": "إل بيستيدو",
-"pos": "اسم",
-"ar": "فستان",
-"ex": "El vestido azul es bonito.",
-"exar": "الفستان الأزرق حلو.",
-"a": "w-el-vestido",
-"s": "s-el-vestido-azul-es-bonito"
-},
-{
-"es": "la camisa",
-"pron": "لا كاميسا",
-"pos": "اسم",
-"ar": "قميص",
-"ex": "Busco una camisa blanca.",
-"exar": "بدوّر على قميص أبيض.",
-"a": "w-la-camisa",
-"s": "s-busco-una-camisa-blanca"
-},
-{
-"es": "los zapatos",
-"pron": "لوس ثاباتوس",
-"pos": "اسم",
-"ar": "جزمة",
-"ex": "Estos zapatos son cómodos.",
-"exar": "الجزمة دي مريحة.",
-"a": "w-los-zapatos",
-"s": "s-estos-zapatos-son-comodos"
-},
-{
-"es": "comprar",
-"pron": "كومبرار",
+"es": "desayunar",
+"pron": "ديسايونار",
 "pos": "فعل",
-"ar": "يشتري",
-"ex": "Voy a comprar pan.",
-"exar": "هشتري عيش.",
-"a": "w-comprar",
-"s": "s-voy-a-comprar-pan"
+"ar": "يفطر",
+"ex": "Desayuno café y pan.",
+"exar": "بفطر قهوة وعيش.",
+"a": "w-desayunar",
+"s": "s-desayuno-cafe-y-pan"
 },
 {
-"es": "vender",
-"pron": "بيندير",
+"es": "cenar",
+"pron": "سينار",
 "pos": "فعل",
-"ar": "يبيع",
-"ex": "Venden fruta muy fresca.",
-"exar": "بيبيعوا فاكهة طازة جدًا.",
-"a": "w-vender",
-"s": "s-venden-fruta-muy-fresca"
+"ar": "يتعشى",
+"ex": "Cenamos a las nueve.",
+"exar": "بنعشى الساعة تسعة.",
+"a": "w-cenar",
+"s": "s-cenamos-a-las-nueve"
 },
 {
-"es": "barato",
-"pron": "باراتو",
-"pos": "صفة",
-"ar": "رخيص",
-"ex": "Este libro es barato.",
-"exar": "الكتاب ده رخيص.",
-"a": "w-barato",
-"s": "s-este-libro-es-barato"
+"es": "volver",
+"pron": "بولبير",
+"pos": "فعل",
+"ar": "يرجع",
+"ex": "Vuelvo a casa tarde.",
+"exar": "برجع البيت متأخر.",
+"a": "w-volver",
+"s": "s-vuelvo-a-casa-tarde"
+},
+{
+"es": "empezar",
+"pron": "إمبيزار",
+"pos": "فعل",
+"ar": "يبدأ",
+"ex": "La clase empieza ahora.",
+"exar": "الحصة بتبدأ دلوقتي.",
+"a": "w-empezar",
+"s": "s-la-clase-empieza-ahora"
+},
+{
+"es": "terminar",
+"pron": "تيرمينار",
+"pos": "فعل",
+"ar": "يخلص",
+"ex": "Termino a las cinco.",
+"exar": "بخلص الساعة خمسة.",
+"a": "w-terminar",
+"s": "s-termino-a-las-cinco"
+},
+{
+"es": "ayudar",
+"pron": "أيودار",
+"pos": "فعل",
+"ar": "يساعد",
+"ex": "¿Me ayudas?",
+"exar": "تساعدني؟",
+"a": "w-ayudar",
+"s": "s-me-ayudas"
+},
+{
+"es": "escuchar",
+"pron": "إسكوتشار",
+"pos": "فعل",
+"ar": "يسمع",
+"ex": "Escucho música.",
+"exar": "بسمع موسيقى.",
+"a": "w-escuchar",
+"s": "s-escucho-musica"
+},
+{
+"es": "leer",
+"pron": "ليير",
+"pos": "فعل",
+"ar": "يقرا",
+"ex": "Leo un libro.",
+"exar": "بقرا كتاب.",
+"a": "w-leer",
+"s": "s-leo-un-libro"
+},
+{
+"es": "escribir",
+"pron": "إسكريبير",
+"pos": "فعل",
+"ar": "يكتب",
+"ex": "Escribo una carta.",
+"exar": "بكتب جواب.",
+"a": "w-escribir",
+"s": "s-escribo-una-carta"
+},
+{
+"es": "abrir",
+"pron": "أبرير",
+"pos": "فعل",
+"ar": "يفتح",
+"ex": "Abre la ventana.",
+"exar": "افتح الشباك.",
+"a": "w-abrir",
+"s": "s-abre-la-ventana"
+},
+{
+"es": "cerrar",
+"pron": "ثيرار",
+"pos": "فعل",
+"ar": "يقفل",
+"ex": "Cierra la puerta.",
+"exar": "اقفل الباب.",
+"a": "w-cerrar",
+"s": "s-cierra-la-puerta"
 }
 ]
 }
