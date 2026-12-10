@@ -10,7 +10,8 @@
 },
 "log": [
 "batch 1: 10 topics, 120 words (first B1 build). total 120",
-"batch 1 (official PCIC B1 items): 13 topics, 100 words. total 220"
+"batch 1 (official PCIC B1 items): 13 topics, 100 words. total 220",
+"batch 2 (official PCIC B1 items): 10 topics, 60 words. total 280"
 ],
 "topics": [
 {
@@ -2371,6 +2372,676 @@
 "exar": "الفراخ المسلوقة أصح.",
 "a": "w-cocido",
 "s": "s-el-pollo-cocido-es-mas-sano"
+}
+]
+},
+{
+"id": "b1-cuerpo",
+"title": "جسم وصحة",
+"intro": "أعضاء الجسم اللي محتاجها في الدكتور: الكتف، الركبة، الظهر، والقلب.",
+"words": [
+{
+"es": "el hombro",
+"pron": "إل أومبرو",
+"pos": "اسم",
+"ar": "الكتف",
+"ex": "Me duele el hombro derecho.",
+"exar": "كتفي اليمين بيوجعني.",
+"a": "w-el-hombro",
+"s": "s-me-duele-el-hombro-derecho"
+},
+{
+"es": "la rodilla",
+"pron": "لا رودييا",
+"pos": "اسم",
+"ar": "الركبة",
+"ex": "Me operaron de la rodilla.",
+"exar": "عملوا لي عملية في الركبة.",
+"a": "w-la-rodilla",
+"s": "s-me-operaron-de-la-rodilla"
+},
+{
+"es": "el tobillo",
+"pron": "إل توبييو",
+"pos": "اسم",
+"ar": "الكاحل",
+"ex": "Me torcí el tobillo.",
+"exar": "لويّت كاحلي.",
+"a": "w-el-tobillo",
+"s": "s-me-torci-el-tobillo"
+},
+{
+"es": "el pecho",
+"pron": "إل بيتشو",
+"pos": "اسم",
+"ar": "الصدر",
+"ex": "Siento presión en el pecho.",
+"exar": "حاسس بضغط في صدري.",
+"a": "w-el-pecho",
+"s": "s-siento-presion-en-el-pecho"
+},
+{
+"es": "el hueso",
+"pron": "إل أويسو",
+"pos": "اسم",
+"ar": "العظمة",
+"ex": "Se rompió un hueso del pie.",
+"exar": "عظمة رجله اتكسرت.",
+"a": "w-el-hueso",
+"s": "s-se-rompio-un-hueso-del-pie"
+},
+{
+"es": "la sangre",
+"pron": "لا سانغري",
+"pos": "اسم",
+"ar": "الدم",
+"ex": "Necesitan sangre del mismo grupo.",
+"exar": "محتاجين دم من نفس الفصيلة.",
+"a": "w-la-sangre",
+"s": "s-necesitan-sangre-del-mismo-grupo"
+},
+{
+"es": "el pulmón",
+"pron": "إل بولمون",
+"pos": "اسم",
+"ar": "الرئة",
+"ex": "Fumar daña los pulmones.",
+"exar": "التدخين بيضر الرئتين.",
+"a": "w-el-pulmon",
+"s": "s-fumar-dana-los-pulmones"
+}
+]
+},
+{
+"id": "b1-emociones-2",
+"title": "مشاعر وأحاسيس",
+"intro": "أسماء المشاعر: الخجل، الفخر، الحسد، الفرحة، والغضب. كلمات بتستخدمها في الكلام عن نفسك.",
+"words": [
+{
+"es": "la vergüenza",
+"pron": "لا بيرغوينثا",
+"pos": "اسم",
+"ar": "الخجل",
+"ex": "Me da vergüenza hablar en público.",
+"exar": "بحس بخجل أتكلم قدام الناس.",
+"a": "w-la-verguenza",
+"s": "s-me-da-verguenza-hablar-en-publico"
+},
+{
+"es": "el orgullo",
+"pron": "إل أورغويو",
+"pos": "اسم",
+"ar": "الفخر",
+"ex": "Habla de su hijo con orgullo.",
+"exar": "بيتكلم عن ابنه بفخر.",
+"a": "w-el-orgullo",
+"s": "s-habla-de-su-hijo-con-orgullo"
+},
+{
+"es": "la envidia",
+"pron": "لا إنبيديا",
+"pos": "اسم",
+"ar": "الحسد",
+"ex": "No tengo envidia de nadie.",
+"exar": "مش بحسد حد.",
+"a": "w-la-envidia",
+"s": "s-no-tengo-envidia-de-nadie"
+},
+{
+"es": "el miedo",
+"pron": "إل مييدو",
+"pos": "اسم",
+"ar": "الخوف",
+"ex": "El miedo no me deja dormir.",
+"exar": "الخوف مانعني أنام.",
+"a": "w-el-miedo",
+"s": "s-el-miedo-no-me-deja-dormir"
+},
+{
+"es": "la esperanza",
+"pron": "لا إسبيرانثا",
+"pos": "اسم",
+"ar": "الأمل",
+"ex": "No pierdas la esperanza.",
+"exar": "ماتفقدش الأمل.",
+"a": "w-la-esperanza",
+"s": "s-no-pierdas-la-esperanza"
+},
+{
+"es": "la tristeza",
+"pron": "لا تريستيثا",
+"pos": "اسم",
+"ar": "الحزن",
+"ex": "La tristeza se le nota en la cara.",
+"exar": "الحزن باين على وشه.",
+"a": "w-la-tristeza",
+"s": "s-la-tristeza-se-le-nota-en-la-cara"
+},
+{
+"es": "la alegría",
+"pron": "لا أليغريا",
+"pos": "اسم",
+"ar": "الفرحة",
+"ex": "Su alegría es contagiosa.",
+"exar": "فرحته معدية.",
+"a": "w-la-alegria",
+"s": "s-su-alegria-es-contagiosa"
+},
+{
+"es": "el enfado",
+"pron": "إل إنفادو",
+"pos": "اسم",
+"ar": "الغضب",
+"ex": "Se le pasó el enfado rápido.",
+"exar": "غضبه عدّى بسرعة.",
+"a": "w-el-enfado",
+"s": "s-se-le-paso-el-enfado-rapido"
+}
+]
+},
+{
+"id": "b1-trabajo-3",
+"title": "شغل ومرتّب",
+"intro": "كلام الشغل الرسمي: المرتّب، العقد، الوردية، الإنذار، والترقية.",
+"words": [
+{
+"es": "la nómina",
+"pron": "لا نومينا",
+"pos": "اسم",
+"ar": "قسيمة المرتّب",
+"ex": "La nómina llega el día veinticinco.",
+"exar": "قسيمة المرتّب بتوصل يوم ٢٥.",
+"a": "w-la-nomina",
+"s": "s-la-nomina-llega-el-dia-veinticinco"
+},
+{
+"es": "el despido",
+"pron": "إل ديسبيدو",
+"pos": "اسم",
+"ar": "الفصل من الشغل",
+"ex": "El despido fue una sorpresa.",
+"exar": "الفصل كان مفاجأة.",
+"a": "w-el-despido",
+"s": "s-el-despido-fue-una-sorpresa"
+}
+]
+},
+{
+"id": "b1-educacion",
+"title": "تعليم وجامعة",
+"intro": "كلام الدراسة العليا: الماجستير، الدكتوراه، الرسالة، والمؤتمر.",
+"words": [
+{
+"es": "el doctorado",
+"pron": "إل دكتورادو",
+"pos": "اسم",
+"ar": "الدكتوراه",
+"ex": "Empezó el doctorado este año.",
+"exar": "بدأ الدكتوراه السنة دي.",
+"a": "w-el-doctorado",
+"s": "s-empezo-el-doctorado-este-ano"
+},
+{
+"es": "la tesis",
+"pron": "لا تيسيس",
+"pos": "اسم",
+"ar": "الرسالة العلمية",
+"ex": "Escribe la tesis sobre el agua.",
+"exar": "بيكتب الرسالة عن الماية.",
+"a": "w-la-tesis",
+"s": "s-escribe-la-tesis-sobre-el-agua"
+},
+{
+"es": "la conferencia",
+"pron": "لا كونفيرينثيا",
+"pos": "اسم",
+"ar": "المحاضرة/المؤتمر",
+"ex": "La conferencia es a las seis.",
+"exar": "المحاضرة الساعة ستة.",
+"a": "w-la-conferencia",
+"s": "s-la-conferencia-es-a-las-seis"
+},
+{
+"es": "el tutor",
+"pron": "إل توتور",
+"pos": "اسم",
+"ar": "المشرف/المعلم الخاص",
+"ex": "Mi tutor revisa el trabajo.",
+"exar": "المشرف بيراجع الشغل.",
+"a": "w-el-tutor",
+"s": "s-mi-tutor-revisa-el-trabajo"
+},
+{
+"es": "el intercambio",
+"pron": "إل إنتركامبيو",
+"pos": "اسم",
+"ar": "التبادل الطلابي",
+"ex": "Hice un intercambio en Italia.",
+"exar": "عملت تبادل طلابي في إيطاليا.",
+"a": "w-el-intercambio",
+"s": "s-hice-un-intercambio-en-italia"
+},
+{
+"es": "el idioma extranjero",
+"pron": "إل إيديوما إكسترانخيرو",
+"pos": "تعبير",
+"ar": "اللغة الأجنبية",
+"ex": "Habla tres idiomas extranjeros.",
+"exar": "بيتكلم تلات لغات أجنبية.",
+"a": "w-el-idioma-extranjero",
+"s": "s-habla-tres-idiomas-extranjeros"
+}
+]
+},
+{
+"id": "b1-vivienda-2",
+"title": "بيت وأجهزة",
+"intro": "كلام البيت العملي: القرض العقاري، النقلة، التلاجة، الغسالة، والحنفية.",
+"words": [
+{
+"es": "la hipoteca",
+"pron": "لا إبوتيكا",
+"pos": "اسم",
+"ar": "قرض السكن",
+"ex": "Pagan la hipoteca cada mes.",
+"exar": "بيدفعوا قرض الشقة كل شهر.",
+"a": "w-la-hipoteca",
+"s": "s-pagan-la-hipoteca-cada-mes"
+},
+{
+"es": "el contrato de alquiler",
+"pron": "إل كونتراتو دي ألكيلير",
+"pos": "تعبير",
+"ar": "عقد الإيجار",
+"ex": "Firmamos el contrato de alquiler ayer.",
+"exar": "وقّعنا عقد الإيجار امبارح.",
+"a": "w-el-contrato-de-alquiler",
+"s": "s-firmamos-el-contrato-de-alquiler-ayer"
+},
+{
+"es": "la comunidad de vecinos",
+"pron": "لا كومونيداد دي بيثينوس",
+"pos": "تعبير",
+"ar": "اتحاد السكان",
+"ex": "La comunidad de vecinos paga el ascensor.",
+"exar": "اتحاد السكان بيدفع الأسانسير.",
+"a": "w-la-comunidad-de-vecinos",
+"s": "s-la-comunidad-de-vecinos-paga-el-ascensor"
+},
+{
+"es": "la mudanza",
+"pron": "لا مودانثا",
+"pos": "اسم",
+"ar": "النقلة",
+"ex": "La mudanza nos costó dos días.",
+"exar": "النقلة خدت مننا يومين.",
+"a": "w-la-mudanza",
+"s": "s-la-mudanza-nos-costo-dos-dias"
+},
+{
+"es": "el horno",
+"pron": "إل أورنو",
+"pos": "اسم",
+"ar": "الفرن",
+"ex": "El horno no calienta bien.",
+"exar": "الفرن مش بيسخّن كويس.",
+"a": "w-el-horno",
+"s": "s-el-horno-no-calienta-bien"
+}
+]
+},
+{
+"id": "b1-servicios",
+"title": "محلات وخدمات",
+"intro": "محلات الخدمة في الحي: الكوافير، المكوجي، الورشة، والبنزينة.",
+"words": [
+{
+"es": "la tintorería",
+"pron": "لا تينتوريريا",
+"pos": "اسم",
+"ar": "المكوجي/التنظيف الجاف",
+"ex": "Llevé el traje a la tintorería.",
+"exar": "ودّيت البدلة للمكوجي.",
+"a": "w-la-tintoreria",
+"s": "s-lleve-el-traje-a-la-tintoreria"
+},
+{
+"es": "el taller",
+"pron": "إل تايير",
+"pos": "اسم",
+"ar": "الورشة",
+"ex": "El coche está en el taller.",
+"exar": "العربية في الورشة.",
+"a": "w-el-taller",
+"s": "s-el-coche-esta-en-el-taller"
+},
+{
+"es": "la gasolinera",
+"pron": "لا غاسولينيرا",
+"pos": "اسم",
+"ar": "محطة البنزين",
+"ex": "Para en la próxima gasolinera.",
+"exar": "قف في محطة البنزين اللي جاية.",
+"a": "w-la-gasolinera",
+"s": "s-para-en-la-proxima-gasolinera"
+},
+{
+"es": "la ferretería",
+"pron": "لا فيريتيريا",
+"pos": "اسم",
+"ar": "محل العدد والأدوات",
+"ex": "Necesito clavos de la ferretería.",
+"exar": "محتاج مسامير من محل العدد.",
+"a": "w-la-ferreteria",
+"s": "s-necesito-clavos-de-la-ferreteria"
+},
+{
+"es": "la pescadería",
+"pron": "لا بيسكاديريا",
+"pos": "اسم",
+"ar": "محل السمك",
+"ex": "El pescado lo compro en la pescadería.",
+"exar": "السمك بشتريه من محل السمك.",
+"a": "w-la-pescaderia",
+"s": "s-el-pescado-lo-compro-en-la-pescaderia"
+}
+]
+},
+{
+"id": "b1-transporte-2",
+"title": "سفر ومواصلات",
+"intro": "كلام السفر العملي: تذكرة رايح جاي، تغيير القطر، التأخير، والإضراب.",
+"words": [
+{
+"es": "el transbordo",
+"pron": "إل ترانسبوردو",
+"pos": "اسم",
+"ar": "تغيير القطر",
+"ex": "Hay un transbordo en Valencia.",
+"exar": "فيه تغيير في ڤالنسيا.",
+"a": "w-el-transbordo",
+"s": "s-hay-un-transbordo-en-valencia"
+},
+{
+"es": "el seguro del coche",
+"pron": "إل سيغورو ديل كوتشي",
+"pos": "تعبير",
+"ar": "تأمين العربية",
+"ex": "Renovamos el seguro del coche.",
+"exar": "جدّدنا تأمين العربية.",
+"a": "w-el-seguro-del-coche",
+"s": "s-renovamos-el-seguro-del-coche"
+},
+{
+"es": "la grúa",
+"pron": "لا غروا",
+"pos": "اسم",
+"ar": "الونش",
+"ex": "Tuvieron que llamar a la grúa.",
+"exar": "اضطروا ينادوا الونش.",
+"a": "w-la-grua",
+"s": "s-tuvieron-que-llamar-a-la-grua"
+},
+{
+"es": "el horario de trenes",
+"pron": "إل أوراريو دي ترينيس",
+"pos": "تعبير",
+"ar": "جدول القطارات",
+"ex": "Consulta el horario de trenes.",
+"exar": "بص على جدول القطارات.",
+"a": "w-el-horario-de-trenes",
+"s": "s-consulta-el-horario-de-trenes"
+}
+]
+},
+{
+"id": "b1-medio-ambiente-2",
+"title": "بيئة ومخاطر",
+"intro": "كلام البيئة والمخاطر الطبيعية: إعادة التدوير، الجفاف، الفيضان، والانقراض.",
+"words": [
+{
+"es": "el reciclaje",
+"pron": "إل ريثيكلاخي",
+"pos": "اسم",
+"ar": "إعادة التدوير",
+"ex": "El reciclaje empieza en casa.",
+"exar": "إعادة التدوير بتبدأ من البيت.",
+"a": "w-el-reciclaje",
+"s": "s-el-reciclaje-empieza-en-casa"
+},
+{
+"es": "el contenedor",
+"pron": "إل كونتينيدور",
+"pos": "اسم",
+"ar": "حاوية الزبالة",
+"ex": "Tira el vidrio en el contenedor verde.",
+"exar": "ارمي الإزاز في الحاوية الخضرا.",
+"a": "w-el-contenedor",
+"s": "s-tira-el-vidrio-en-el-contenedor-verde"
+},
+{
+"es": "la energía solar",
+"pron": "لا إنيرخيا سولار",
+"pos": "تعبير",
+"ar": "الطاقة الشمسية",
+"ex": "Instalaron energía solar en el tejado.",
+"exar": "ركّبوا طاقة شمسية على السطح.",
+"a": "w-la-energia-solar",
+"s": "s-instalaron-energia-solar-en-el-tejado"
+},
+{
+"es": "el combustible",
+"pron": "إل كومبوستيبلي",
+"pos": "اسم",
+"ar": "الوقود",
+"ex": "El combustible está más caro.",
+"exar": "الوقود بقى أغلى.",
+"a": "w-el-combustible",
+"s": "s-el-combustible-esta-mas-caro"
+},
+{
+"es": "la inundación",
+"pron": "لا إينونداثيون",
+"pos": "اسم",
+"ar": "الفيضان",
+"ex": "La inundación cortó la carretera.",
+"exar": "الفيضان قطع الطريق.",
+"a": "w-la-inundacion",
+"s": "s-la-inundacion-corto-la-carretera"
+},
+{
+"es": "el terremoto",
+"pron": "إل تيريموتو",
+"pos": "اسم",
+"ar": "الزلزال",
+"ex": "El terremoto fue de noche.",
+"exar": "الزلزال كان بالليل.",
+"a": "w-el-terremoto",
+"s": "s-el-terremoto-fue-de-noche"
+},
+{
+"es": "la extinción",
+"pron": "لا إكستينثيون",
+"pos": "اسم",
+"ar": "الانقراض",
+"ex": "La extinción de los osos preocupa.",
+"exar": "انقراض الدببة بيقلق.",
+"a": "w-la-extincion",
+"s": "s-la-extincion-de-los-osos-preocupa"
+}
+]
+},
+{
+"id": "b1-politica-2",
+"title": "سياسة واقتصاد",
+"intro": "كلام السياسة والاقتصاد: الانتخابات، القانون، الضرايب، والأزمة.",
+"words": [
+{
+"es": "la elección",
+"pron": "لا إليكثيون",
+"pos": "اسم",
+"ar": "الانتخابات",
+"ex": "Las elecciones son en mayo.",
+"exar": "الانتخابات في مايو.",
+"a": "w-la-eleccion",
+"s": "s-las-elecciones-son-en-mayo"
+},
+{
+"es": "el voto",
+"pron": "إل بوتو",
+"pos": "اسم",
+"ar": "الصوت الانتخابي",
+"ex": "Su voto es importante.",
+"exar": "صوته مهم.",
+"a": "w-el-voto",
+"s": "s-su-voto-es-importante"
+},
+{
+"es": "votar",
+"pron": "بوتار",
+"pos": "فعل",
+"ar": "ينتخب",
+"ex": "Votamos por la mañana.",
+"exar": "بننتخب الصبح.",
+"a": "w-votar",
+"s": "s-votamos-por-la-manana"
+},
+{
+"es": "el impuesto",
+"pron": "إل إمبوستو",
+"pos": "اسم",
+"ar": "الضريبة",
+"ex": "Bajaron el impuesto de la renta.",
+"exar": "قللوا ضريبة الدخل.",
+"a": "w-el-impuesto",
+"s": "s-bajaron-el-impuesto-de-la-renta"
+},
+{
+"es": "el sindicato",
+"pron": "إل سينديكاتو",
+"pos": "اسم",
+"ar": "النقابة",
+"ex": "El sindicato pide mejores sueldos.",
+"exar": "النقابة بتطالب بمرتبات أحسن.",
+"a": "w-el-sindicato",
+"s": "s-el-sindicato-pide-mejores-sueldos"
+},
+{
+"es": "el paro",
+"pron": "إل بارو",
+"pos": "اسم",
+"ar": "البطالة",
+"ex": "El paro subió en enero.",
+"exar": "البطالة زادت في يناير.",
+"a": "w-el-paro",
+"s": "s-el-paro-subio-en-enero"
+},
+{
+"es": "la crisis",
+"pron": "لا كريسيس",
+"pos": "اسم",
+"ar": "الأزمة",
+"ex": "La crisis afectó a muchas familias.",
+"exar": "الأزمة أثّرت على عيلات كتير.",
+"a": "w-la-crisis",
+"s": "s-la-crisis-afecto-a-muchas-familias"
+}
+]
+},
+{
+"id": "b1-adjetivos-2",
+"title": "صفات للطبع والشغل",
+"intro": "صفات بتحكم بيها على الناس: شغّال، كسّول، صادق، كدّاب، جبان، ومطالب.",
+"words": [
+{
+"es": "trabajador",
+"pron": "تراباخادور",
+"pos": "صفة",
+"ar": "شغّال/مجتهد",
+"ex": "Es un empleado trabajador.",
+"exar": "هو موظف مجتهد.",
+"a": "w-trabajador",
+"s": "s-es-un-empleado-trabajador"
+},
+{
+"es": "vago",
+"pron": "باغو",
+"pos": "صفة",
+"ar": "كسّول",
+"ex": "No seas vago, estudia.",
+"exar": "ماتكونش كسّول، ادرس.",
+"a": "w-vago",
+"s": "s-no-seas-vago-estudia"
+},
+{
+"es": "honesto",
+"pron": "أونيستو",
+"pos": "صفة",
+"ar": "صادق",
+"ex": "Prefiero ser honesto contigo.",
+"exar": "بفضّل أكون صادق معاك.",
+"a": "w-honesto",
+"s": "s-prefiero-ser-honesto-contigo"
+},
+{
+"es": "mentiroso",
+"pron": "مينتيروسو",
+"pos": "صفة",
+"ar": "كدّاب",
+"ex": "No te fíes de él, es mentiroso.",
+"exar": "ماتثقش فيه، ده كدّاب.",
+"a": "w-mentiroso",
+"s": "s-no-te-fies-de-el-es-mentiroso"
+},
+{
+"es": "valiente",
+"pron": "باليينتي",
+"pos": "صفة",
+"ar": "شجاع",
+"ex": "Fue valiente al decirlo.",
+"exar": "كان شجاع إنه قالها.",
+"a": "w-valiente",
+"s": "s-fue-valiente-al-decirlo"
+},
+{
+"es": "cobarde",
+"pron": "كوباردي",
+"pos": "صفة",
+"ar": "جبان",
+"ex": "Es cobarde con los débiles.",
+"exar": "هو جبان مع الضعيف.",
+"a": "w-cobarde",
+"s": "s-es-cobarde-con-los-debiles"
+},
+{
+"es": "exigente",
+"pron": "إسيخينتي",
+"pos": "صفة",
+"ar": "مطالب/صعب الإرضاء",
+"ex": "Mi profesora es muy exigente.",
+"exar": "مدرستي مطالبّة أوي.",
+"a": "w-exigente",
+"s": "s-mi-profesora-es-muy-exigente"
+},
+{
+"es": "paciente",
+"pron": "باثيينتي",
+"pos": "صفة",
+"ar": "صبور",
+"ex": "El profesor es paciente.",
+"exar": "المدرس صبور.",
+"a": "w-paciente",
+"s": "s-el-profesor-es-paciente"
+},
+{
+"es": "responsable",
+"pron": "ريسبونسابلي",
+"pos": "صفة",
+"ar": "مسؤول/جدير",
+"ex": "Es responsable de tres personas.",
+"exar": "هو مسؤول عن تلات أشخاص.",
+"a": "w-responsable",
+"s": "s-es-responsable-de-tres-personas"
 }
 ]
 }
