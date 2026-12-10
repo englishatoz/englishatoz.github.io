@@ -19,7 +19,8 @@
 "batch 7 (official PCIC B1 items): 11 topics, 116 words. total 833",
 "batch 8 (official PCIC B1 items): 12 topics, 117 words. total 950",
 "batch 9 (official PCIC B1 items): 9 topics, 93 words. total 1043",
-"batch 10 (official PCIC B1 items): 9 topics, 99 words. total 1142"
+"batch 10 (official PCIC B1 items): 9 topics, 99 words. total 1142",
+"batch 11 (official PCIC B1 items, expressions): 8 topics, 81 words. total 1223"
 ],
 "topics": [
 {
@@ -13448,6 +13449,953 @@
 "exar": "عايز كاس نبيت؟",
 "a": "w-la-copa",
 "s": "s-quieres-una-copa-de-vino",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-gestiones-3",
+"title": "ورق ومصالح",
+"intro": "تعبيرات الورق والمصالح: يفتح صندوق البريد، يقفل ظرف، وقسم الشرطة.",
+"words": [
+{
+"es": "abrir el buzón",
+"pron": "أبري إل بوثون",
+"pos": "تعبير",
+"ar": "يفتح صندوق البريد",
+"ex": "Abro el buzón cada mañana.",
+"exar": "بفتح صندوق البريد كل صبح.",
+"a": "w-abrir-el-buzon",
+"s": "s-abro-el-buzon-cada-manana",
+"src": "pcic"
+},
+{
+"es": "cerrar un sobre",
+"pron": "ثيررار أون سوبري",
+"pos": "تعبير",
+"ar": "يقفل ظرف",
+"ex": "Cierra el sobre con cuidado.",
+"exar": "اقفل الظرف بحرص.",
+"a": "w-cerrar-un-sobre",
+"s": "s-cierra-el-sobre-con-cuidado",
+"src": "pcic"
+},
+{
+"es": "la comisaría de policía",
+"pron": "لا كوميساريا دي بوليثيا",
+"pos": "تعبير",
+"ar": "قسم الشرطة",
+"ex": "La comisaría de policía está cerca.",
+"exar": "قسم الشرطة قريب.",
+"a": "w-la-comisaria-de-policia",
+"s": "s-la-comisaria-de-policia-esta-cerca",
+"src": "pcic"
+},
+{
+"es": "el documento nacional de identidad",
+"pron": "إل دوكومينتو ناثيونال دي إيدنتيداد",
+"pos": "تعبير",
+"ar": "البطاقة القومية",
+"ex": "Lleva el documento nacional de identidad.",
+"exar": "خد البطاقة القومية معاك.",
+"a": "w-el-documento-nacional-de-identidad",
+"s": "s-lleva-el-documento-nacional-de-identidad",
+"src": "pcic"
+},
+{
+"es": "devolver la matrícula",
+"pron": "ديبولبير لا ماتريكولا",
+"pos": "تعبير",
+"ar": "يرجّع رسوم التسجيل",
+"ex": "Hay que devolver la matrícula si dejas el curso.",
+"exar": "لازم ترجّع رسوم التسجيل لو سيبت الكورس.",
+"a": "w-devolver-la-matricula",
+"s": "s-hay-que-devolver-la-matricula-si-dejas-el-curso",
+"src": "pcic"
+},
+{
+"es": "el empleado de banca",
+"pron": "إل إمبليادو دي بانكا",
+"pos": "تعبير",
+"ar": "موظف البنك",
+"ex": "El empleado de banca me ayudó.",
+"exar": "موظف البنك ساعدني.",
+"a": "w-el-empleado-de-banca",
+"s": "s-el-empleado-de-banca-me-ayudo",
+"src": "pcic"
+},
+{
+"es": "el empleado de correos",
+"pron": "إل إمبليادو دي كورريوس",
+"pos": "تعبير",
+"ar": "موظف البريد",
+"ex": "El empleado de correos pesó el paquete.",
+"exar": "موظف البريد وزن الباكيت.",
+"a": "w-el-empleado-de-correos",
+"s": "s-el-empleado-de-correos-peso-el-paquete",
+"src": "pcic"
+},
+{
+"es": "la guía telefónica",
+"pron": "لا غيا تيليفونيكا",
+"pos": "تعبير",
+"ar": "دليل التليفون",
+"ex": "Busca el número en la guía telefónica.",
+"exar": "دوّر على الرقم في دليل التليفون.",
+"a": "w-la-guia-telefonica",
+"s": "s-busca-el-numero-en-la-guia-telefonica",
+"src": "pcic"
+},
+{
+"es": "marcar un número de teléfono",
+"pron": "ماركار أون نوميرو دي تيليفونو",
+"pos": "تعبير",
+"ar": "يطلب رقم تليفون",
+"ex": "Marca el número de teléfono otra vez.",
+"exar": "اطلب الرقم تاني.",
+"a": "w-marcar-un-numero-de-telefono",
+"s": "s-marca-el-numero-de-telefono-otra-vez",
+"src": "pcic"
+},
+{
+"es": "el centro de recursos",
+"pron": "إل ثينترو دي ريكورسوس",
+"pos": "تعبير",
+"ar": "مركز المصادر",
+"ex": "Estudia en el centro de recursos.",
+"exar": "بيدرس في مركز المصادر.",
+"a": "w-el-centro-de-recursos",
+"s": "s-estudia-en-el-centro-de-recursos",
+"src": "pcic"
+},
+{
+"es": "el aula multimedia",
+"pron": "إل أولا مولتيميديا",
+"pos": "تعبير",
+"ar": "قاعة الوسائط",
+"ex": "La clase es en el aula multimedia.",
+"exar": "الحصة في قاعة الوسائط.",
+"a": "w-el-aula-multimedia",
+"s": "s-la-clase-es-en-el-aula-multimedia",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-trabajo-11",
+"title": "شغل وإدارة",
+"intro": "تعبيرات الشغل: مدير الموارد البشرية، مواعيد مرنة، وتوظيف فوري.",
+"words": [
+{
+"es": "el director de recursos humanos",
+"pron": "إل ديريكتور دي ريكورسوس أومانوس",
+"pos": "تعبير",
+"ar": "مدير الموارد البشرية",
+"ex": "El director de recursos humanos me llamó.",
+"exar": "مدير الموارد البشرية كلمني.",
+"a": "w-el-director-de-recursos-humanos",
+"s": "s-el-director-de-recursos-humanos-me-llamo",
+"src": "pcic"
+},
+{
+"es": "la formación a cargo de la empresa",
+"pron": "لا فورماثيون آ كارغو دي لا إمبريسا",
+"pos": "تعبير",
+"ar": "تدريب على حساب الشركة",
+"ex": "La formación a cargo de la empresa dura un mes.",
+"exar": "التدريب على حساب الشركة بياخد شهر.",
+"a": "w-la-formacion-a-cargo-de-la-empresa",
+"s": "s-la-formacion-a-cargo-de-la-empresa-dura-un-mes",
+"src": "pcic"
+},
+{
+"es": "el horario flexible",
+"pron": "إل أوراريو فليكسيبيلي",
+"pos": "تعبير",
+"ar": "مواعيد مرنة",
+"ex": "Busco un trabajo con horario flexible.",
+"exar": "بدوّر على شغل بمواعيد مرنة.",
+"a": "w-el-horario-flexible",
+"s": "s-busco-un-trabajo-con-horario-flexible",
+"src": "pcic"
+},
+{
+"es": "la incorporación inmediata",
+"pron": "لا إنكوربوراثيون إنميدياتا",
+"pos": "تعبير",
+"ar": "بدء فوري",
+"ex": "La oferta dice incorporación inmediata.",
+"exar": "الإعلان بيقول بدء فوري.",
+"a": "w-la-incorporacion-inmediata",
+"s": "s-la-oferta-dice-incorporacion-inmediata",
+"src": "pcic"
+},
+{
+"es": "la falta de puntualidad",
+"pron": "لا فالطا دي بونتواليداد",
+"pos": "تعبير",
+"ar": "عدم الالتزام بالمواعيد",
+"ex": "La falta de puntualidad es un problema.",
+"exar": "عدم الالتزام بالمواعيد مشكلة.",
+"a": "w-la-falta-de-puntualidad",
+"s": "s-la-falta-de-puntualidad-es-un-problema",
+"src": "pcic"
+},
+{
+"es": "trabajar para una empresa",
+"pron": "تراباخار بارا أونا إمبريسا",
+"pos": "تعبير",
+"ar": "يشتغل في شركة",
+"ex": "Trabajo para una empresa de transporte.",
+"exar": "بشتغل في شركة مواصلات.",
+"a": "w-trabajar-para-una-empresa",
+"s": "s-trabajo-para-una-empresa-de-transporte",
+"src": "pcic"
+},
+{
+"es": "deber dinero",
+"pron": "ديبير دينيرو",
+"pos": "تعبير",
+"ar": "عليه فلوس",
+"ex": "Le debo dinero a mi hermano.",
+"exar": "عليّا فلوس لأخويا.",
+"a": "w-deber-dinero",
+"s": "s-le-debo-dinero-a-mi-hermano",
+"src": "pcic"
+},
+{
+"es": "tener garantía",
+"pron": "تينير غارانتييا",
+"pos": "تعبير",
+"ar": "تحت الضمان",
+"ex": "Este reloj tiene dos años de garantía.",
+"exar": "الساعة دي ضمانها سنتين.",
+"a": "w-tener-garantia",
+"s": "s-este-reloj-tiene-dos-anos-de-garantia",
+"src": "pcic"
+},
+{
+"es": "hacer una copia",
+"pron": "اثير أونا كوبيا",
+"pos": "تعبير",
+"ar": "يعمل نسخة",
+"ex": "Haz una copia del contrato.",
+"exar": "اعمل نسخة من العقد.",
+"a": "w-hacer-una-copia",
+"s": "s-haz-una-copia-del-contrato",
+"src": "pcic"
+},
+{
+"es": "hacer una actividad",
+"pron": "اثير أونا أكتيبيداد",
+"pos": "تعبير",
+"ar": "يعمل نشاط",
+"ex": "Hacemos una actividad en grupo.",
+"exar": "بنعمل نشاط في جروب.",
+"a": "w-hacer-una-actividad",
+"s": "s-hacemos-una-actividad-en-grupo",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-ocio-5",
+"title": "خروجات ومناسبات",
+"intro": "تعبيرات الخروج: نزهة، سياحة، شغل، وفرح.",
+"words": [
+{
+"es": "hacer un picnic",
+"pron": "اثير أون بيكنيك",
+"pos": "تعبير",
+"ar": "يعمل نزهة",
+"ex": "Hacemos un picnic en el parque.",
+"exar": "بنعمل نزهة في الجنينة.",
+"a": "w-hacer-un-picnic",
+"s": "s-hacemos-un-picnic-en-el-parque",
+"src": "pcic"
+},
+{
+"es": "hacer turismo",
+"pron": "اثير توريسمو",
+"pos": "تعبير",
+"ar": "يتفسّح",
+"ex": "Hacemos turismo por la costa.",
+"exar": "بنتفسّح على الساحل.",
+"a": "w-hacer-turismo",
+"s": "s-hacemos-turismo-por-la-costa",
+"src": "pcic"
+},
+{
+"es": "hacer crucigramas",
+"pron": "اثير كروسيغراماس",
+"pos": "تعبير",
+"ar": "يحل الكلمات المتقاطعة",
+"ex": "Mi abuelo hace crucigramas cada día.",
+"exar": "جدي بيحل كلمات متقاطعة كل يوم.",
+"a": "w-hacer-crucigramas",
+"s": "s-mi-abuelo-hace-crucigramas-cada-dia",
+"src": "pcic"
+},
+{
+"es": "hacer escala",
+"pron": "اثير إسكالا",
+"pos": "تعبير",
+"ar": "يعمل ترانزيت",
+"ex": "El vuelo hace escala en Estambul.",
+"exar": "الطيرانة بتعمل ترانزيت في إستنبول.",
+"a": "w-hacer-escala",
+"s": "s-el-vuelo-hace-escala-en-estambul",
+"src": "pcic"
+},
+{
+"es": "hacer transbordo",
+"pron": "اثير ترانسبوردو",
+"pos": "تعبير",
+"ar": "يغيّر مواصلة",
+"ex": "Hay que hacer transbordo en la siguiente estación.",
+"exar": "لازم تغيّر مواصلة في المحطة الجاية.",
+"a": "w-hacer-transbordo",
+"s": "s-hay-que-hacer-transbordo-en-la-siguiente-estacion",
+"src": "pcic"
+},
+{
+"es": "ir de camping",
+"pron": "إير دي كامبينغ",
+"pos": "تعبير",
+"ar": "يروح تخييم",
+"ex": "Vamos de camping el fin de semana.",
+"exar": "بنروح تخييم آخر الأسبوع.",
+"a": "w-ir-de-camping",
+"s": "s-vamos-de-camping-el-fin-de-semana",
+"src": "pcic"
+},
+{
+"es": "ir de tapas",
+"pron": "إير دي تاباس",
+"pos": "تعبير",
+"ar": "يخرج ياكل مقبلات",
+"ex": "Nos gusta ir de tapas por el centro.",
+"exar": "بنحب نخرج ناكل مقبلات في الوسط.",
+"a": "w-ir-de-tapas",
+"s": "s-nos-gusta-ir-de-tapas-por-el-centro",
+"src": "pcic"
+},
+{
+"es": "ir a misa",
+"pron": "إير آ ميسا",
+"pos": "تعبير",
+"ar": "يروح القداس",
+"ex": "Mi tía va a misa los domingos.",
+"exar": "خالتي بتروح القداس يوم الحد.",
+"a": "w-ir-a-misa",
+"s": "s-mi-tia-va-a-misa-los-domingos",
+"src": "pcic"
+},
+{
+"es": "celebrar una boda",
+"pron": "ثيليبْرار أونا بودا",
+"pos": "تعبير",
+"ar": "يعمل فرح",
+"ex": "Celebran una boda en el jardín.",
+"exar": "بيعملوا فرح في الجنينة.",
+"a": "w-celebrar-una-boda",
+"s": "s-celebran-una-boda-en-el-jardin",
+"src": "pcic"
+},
+{
+"es": "la despedida de soltero",
+"pron": "لا ديس بيديدا دي سولتيرو",
+"pos": "تعبير",
+"ar": "حفلة وداع العزوبية",
+"ex": "La despedida de soltero fue en la playa.",
+"exar": "حفلة وداع العزوبية كانت على الشط.",
+"a": "w-la-despedida-de-soltero",
+"s": "s-la-despedida-de-soltero-fue-en-la-playa",
+"src": "pcic"
+},
+{
+"es": "el día del espectador",
+"pron": "إل ديا ديل إسبيكتادور",
+"pos": "تعبير",
+"ar": "يوم تخفيض السينما",
+"ex": "El día del espectador es el miércoles.",
+"exar": "يوم تخفيض السينما يوم الأربع.",
+"a": "w-el-dia-del-espectador",
+"s": "s-el-dia-del-espectador-es-el-miercoles",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-casa-12",
+"title": "حاجات البيت والتصليح",
+"intro": "تعبيرات التصليح والتنظيم: يصلّح العربية، يقصّ شعره، ويغيّر مكان.",
+"words": [
+{
+"es": "arreglar el coche",
+"pron": "أريغلار إل كوتشي",
+"pos": "تعبير",
+"ar": "يصلّح العربية",
+"ex": "Tengo que arreglar el coche.",
+"exar": "لازم أصلّح العربية.",
+"a": "w-arreglar-el-coche",
+"s": "s-tengo-que-arreglar-el-coche",
+"src": "pcic"
+},
+{
+"es": "cortarse el pelo",
+"pron": "كورتارسي إل بيلو",
+"pos": "تعبير",
+"ar": "يقصّ شعره",
+"ex": "Me corto el pelo cada mes.",
+"exar": "بقصّ شعري كل شهر.",
+"a": "w-cortarse-el-pelo",
+"s": "s-me-corto-el-pelo-cada-mes",
+"src": "pcic"
+},
+{
+"es": "el corte de pelo",
+"pron": "إل كورتيه دي بيلو",
+"pos": "تعبير",
+"ar": "قصة الشعر",
+"ex": "Me gusta tu corte de pelo.",
+"exar": "عاجبني قصة شعرك.",
+"a": "w-el-corte-de-pelo",
+"s": "s-me-gusta-tu-corte-de-pelo",
+"src": "pcic"
+},
+{
+"es": "cortar una flor",
+"pron": "كورتار أونا فلور",
+"pos": "تعبير",
+"ar": "يقطع وردة",
+"ex": "No cortes una flor del jardín.",
+"exar": "ماتقطعش وردة من الجنينة.",
+"a": "w-cortar-una-flor",
+"s": "s-no-cortes-una-flor-del-jardin",
+"src": "pcic"
+},
+{
+"es": "plantar un árbol",
+"pron": "بلانتار أون أربول",
+"pos": "تعبير",
+"ar": "يزرع شجرة",
+"ex": "Vamos a plantar un árbol aquí.",
+"exar": "يلا نزرع شجرة هنا.",
+"a": "w-plantar-un-arbol",
+"s": "s-vamos-a-plantar-un-arbol-aqui",
+"src": "pcic"
+},
+{
+"es": "cambiar de sitio",
+"pron": "كامبيار دي سيتيو",
+"pos": "تعبير",
+"ar": "يغيّر مكان",
+"ex": "Cambia de sitio la mesa.",
+"exar": "غيّر مكان الترابيزة.",
+"a": "w-cambiar-de-sitio",
+"s": "s-cambia-de-sitio-la-mesa",
+"src": "pcic"
+},
+{
+"es": "cambiar de forma",
+"pron": "كامبيار دي فورما",
+"pos": "تعبير",
+"ar": "يغيّر شكله",
+"ex": "La nube cambia de forma.",
+"exar": "السحابة بتغيّر شكلها.",
+"a": "w-cambiar-de-forma",
+"s": "s-la-nube-cambia-de-forma",
+"src": "pcic"
+},
+{
+"es": "cambiar de dirección",
+"pron": "كامبيار دي ديريكثيون",
+"pos": "تعبير",
+"ar": "يغيّر العنوان/الاتجاه",
+"ex": "Cambié de dirección el mes pasado.",
+"exar": "غيّرت عنواني الشهر اللي فات.",
+"a": "w-cambiar-de-direccion",
+"s": "s-cambie-de-direccion-el-mes-pasado",
+"src": "pcic"
+},
+{
+"es": "el agua oxigenada",
+"pron": "إل أغوا أوكسيهينادا",
+"pos": "تعبير",
+"ar": "ماء الأكسجين",
+"ex": "Pon agua oxigenada en la herida.",
+"exar": "حطّ ماء أكسجين على الجرح.",
+"a": "w-el-agua-oxigenada",
+"s": "s-pon-agua-oxigenada-en-la-herida",
+"src": "pcic"
+},
+{
+"es": "medir la temperatura",
+"pron": "ميدير لا تيمبيراتورا",
+"pos": "تعبير",
+"ar": "يقيس الحرارة",
+"ex": "El médico mide la temperatura.",
+"exar": "الدكتور بيقيس الحرارة.",
+"a": "w-medir-la-temperatura",
+"s": "s-el-medico-mide-la-temperatura",
+"src": "pcic"
+},
+{
+"es": "las escaleras mecánicas",
+"pron": "لاس إسكاليراس ميكانيكاس",
+"pos": "تعبير",
+"ar": "السلم الكهربائي",
+"ex": "Sube por las escaleras mecánicas.",
+"exar": "اطلع بالسلم الكهربائي.",
+"a": "w-las-escaleras-mecanicas",
+"s": "s-sube-por-las-escaleras-mecanicas",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-personas-7",
+"title": "ناس وعلاقات",
+"intro": "تعبيرات عن الناس: ابن ناس، يربّي ولد، ويساعد الكبار.",
+"words": [
+{
+"es": "buena persona",
+"pron": "بوينا بيرسونا",
+"pos": "تعبير",
+"ar": "ابن ناس/شخص طيب",
+"ex": "Es una buena persona.",
+"exar": "ده شخص طيب.",
+"a": "w-buena-persona",
+"s": "s-es-una-buena-persona",
+"src": "pcic"
+},
+{
+"es": "educar a un hijo",
+"pron": "إدوكار آ أون إيخو",
+"pos": "تعبير",
+"ar": "يربّي ولد",
+"ex": "Educar a un hijo no es fácil.",
+"exar": "تربية ولد مش سهلة.",
+"a": "w-educar-a-un-hijo",
+"s": "s-educar-a-un-hijo-no-es-facil",
+"src": "pcic"
+},
+{
+"es": "atender a personas mayores",
+"pron": "أتيندير آ بيرسوناس مايوريس",
+"pos": "تعبير",
+"ar": "يساعد الكبار",
+"ex": "Trabaja atendiendo a personas mayores.",
+"exar": "بيشتغل في مساعدة الكبار.",
+"a": "w-atender-a-personas-mayores",
+"s": "s-trabaja-atendiendo-a-personas-mayores",
+"src": "pcic"
+},
+{
+"es": "comunicarse con alguien",
+"pron": "كومونيكارسي كون ألغيين",
+"pos": "تعبير",
+"ar": "يتواصل مع حد",
+"ex": "Es difícil comunicarse con él.",
+"exar": "صعب تتواصل معاه.",
+"a": "w-comunicarse-con-alguien",
+"s": "s-es-dificil-comunicarse-con-el",
+"src": "pcic"
+},
+{
+"es": "levantar la mano",
+"pron": "ليبانتار لا مانو",
+"pos": "تعبير",
+"ar": "يرفع إيده",
+"ex": "Levanta la mano para hablar.",
+"exar": "ارفع إيدك عشان تتكلم.",
+"a": "w-levantar-la-mano",
+"s": "s-levanta-la-mano-para-hablar",
+"src": "pcic"
+},
+{
+"es": "tener una relación",
+"pron": "تينير أونا ريلاثيون",
+"pos": "تعبير",
+"ar": "عنده علاقة",
+"ex": "Tienen una relación muy buena.",
+"exar": "علاقتهم حلوة أوي.",
+"a": "w-tener-una-relacion",
+"s": "s-tienen-una-relacion-muy-buena",
+"src": "pcic"
+},
+{
+"es": "el recién nacido",
+"pron": "إل ريثيين ناثيدو",
+"pos": "تعبير",
+"ar": "الطفل المولود جديد",
+"ex": "El recién nacido duerme mucho.",
+"exar": "الطفل المولود جديد بينام كتير.",
+"a": "w-el-recien-nacido",
+"s": "s-el-recien-nacido-duerme-mucho",
+"src": "pcic"
+},
+{
+"es": "el jardín de infancia",
+"pron": "إل خاردين دي إنفانثيا",
+"pos": "تعبير",
+"ar": "الحضانة/الروضة",
+"ex": "Mi hija va al jardín de infancia.",
+"exar": "بنتي بتروح الروضة.",
+"a": "w-el-jardin-de-infancia",
+"s": "s-mi-hija-va-al-jardin-de-infancia",
+"src": "pcic"
+},
+{
+"es": "el voluntario de una ONG",
+"pron": "إل بولونتاريو دي أونا أوني",
+"pos": "تعبير",
+"ar": "متطوع في منظمة",
+"ex": "Es voluntario de una ONG.",
+"exar": "هو متطوع في منظمة.",
+"a": "w-el-voluntario-de-una-ong",
+"s": "s-es-voluntario-de-una-ong",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-media-3",
+"title": "تليفون وإعلام",
+"intro": "تعبيرات التليفون: يحوّل مكالمة، مشغول، ورسالة.",
+"words": [
+{
+"es": "poner una película",
+"pron": "بونير أونا بيليكولا",
+"pos": "تعبير",
+"ar": "يشغّل فيلم",
+"ex": "Vamos a poner una película.",
+"exar": "يلا نشغّل فيلم.",
+"a": "w-poner-una-pelicula",
+"s": "s-vamos-a-poner-una-pelicula",
+"src": "pcic"
+},
+{
+"es": "hacer una película",
+"pron": "اثير أونا بيليكولا",
+"pos": "تعبير",
+"ar": "يعمل فيلم",
+"ex": "Hicieron una película en el pueblo.",
+"exar": "عملوا فيلم في القرية.",
+"a": "w-hacer-una-pelicula",
+"s": "s-hicieron-una-pelicula-en-el-pueblo",
+"src": "pcic"
+},
+{
+"es": "el equipo de música",
+"pron": "إل إكيبو دي موزيكا",
+"pos": "تعبير",
+"ar": "جهاز الصوت",
+"ex": "El equipo de música es viejo.",
+"exar": "جهاز الصوت قديم.",
+"a": "w-el-equipo-de-musica",
+"s": "s-el-equipo-de-musica-es-viejo",
+"src": "pcic"
+},
+{
+"es": "consultar la programación",
+"pron": "كونسولتار لا بروغراماثيون",
+"pos": "تعبير",
+"ar": "يشوف جدول البث",
+"ex": "Consulta la programación del teatro.",
+"exar": "شوف جدول عروض المسرح.",
+"a": "w-consultar-la-programacion",
+"s": "s-consulta-la-programacion-del-teatro",
+"src": "pcic"
+},
+{
+"es": "la conversación telefónica",
+"pron": "لا كونبيرساثيون تيليفونيكا",
+"pos": "تعبير",
+"ar": "المكالمة التليفونية",
+"ex": "La conversación telefónica duró una hora.",
+"exar": "المكالمة استمرت ساعة.",
+"a": "w-la-conversacion-telefonica",
+"s": "s-la-conversacion-telefonica-duro-una-hora",
+"src": "pcic"
+},
+{
+"es": "estar comunicando",
+"pron": "إستار كومونيكاندو",
+"pos": "تعبير",
+"ar": "الخط مشغول",
+"ex": "Está comunicando, llama luego.",
+"exar": "الخط مشغول، كلمه بعدين.",
+"a": "w-estar-comunicando",
+"s": "s-esta-comunicando-llama-luego",
+"src": "pcic"
+},
+{
+"es": "¿quieres dejar algún recado?",
+"pron": "كييريس ديخار ألغن ريكادو",
+"pos": "تعبير",
+"ar": "عايز تسيب رسالة؟",
+"ex": "¿Quieres dejar algún recado?",
+"exar": "عايز تسيب رسالة؟",
+"a": "w-quieres-dejar-algun-recado",
+"s": "s-quieres-dejar-algun-recado",
+"src": "pcic"
+},
+{
+"es": "ala delta",
+"pron": "ألا ديلتا",
+"pos": "تعبير",
+"ar": "الطيران الشراعي",
+"ex": "Practica ala delta en la montaña.",
+"exar": "بيتمرن طيران شراعي في الجبل.",
+"a": "w-ala-delta",
+"s": "s-practica-ala-delta-en-la-montana",
+"src": "pcic"
+},
+{
+"es": "buscar diferencias",
+"pron": "بوسكار ديفيرينثياس",
+"pos": "تعبير",
+"ar": "يدوّر على الفروق",
+"ex": "Busca las diferencias entre las dos fotos.",
+"exar": "دوّر على الفروق بين الصورتين.",
+"a": "w-buscar-diferencias",
+"s": "s-busca-las-diferencias-entre-las-dos-fotos",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-expresiones-6",
+"title": "تعبيرات 6",
+"intro": "تعبيرات تربط الكلام: أولاً، ثانياً، وأخيراً.",
+"words": [
+{
+"es": "estar de + nombre",
+"pron": "إستار دي",
+"pos": "تعبير",
+"ar": "شغّال في/في وضع",
+"ex": "Está de camarero este verano.",
+"exar": "شغّال ويتر الصيف ده.",
+"a": "w-estar-de-nombre",
+"s": "s-esta-de-camarero-este-verano",
+"src": "pcic"
+},
+{
+"es": "en primer lugar",
+"pron": "إن بريمير لوغار",
+"pos": "تعبير",
+"ar": "في المقام الأول",
+"ex": "En primer lugar, gracias a todos.",
+"exar": "في المقام الأول، شكراً للكل.",
+"a": "w-en-primer-lugar",
+"s": "s-en-primer-lugar-gracias-a-todos",
+"src": "pcic"
+},
+{
+"es": "en segundo lugar",
+"pron": "إن سيغوندو لوغار",
+"pos": "تعبير",
+"ar": "ثانياً",
+"ex": "En segundo lugar, el precio.",
+"exar": "ثانياً، السعر.",
+"a": "w-en-segundo-lugar",
+"s": "s-en-segundo-lugar-el-precio",
+"src": "pcic"
+},
+{
+"es": "en el medio",
+"pron": "إن إل ميديو",
+"pos": "تعبير",
+"ar": "في النص",
+"ex": "Pon la silla en el medio.",
+"exar": "حطّ الكرسي في النص.",
+"a": "w-en-el-medio",
+"s": "s-pon-la-silla-en-el-medio",
+"src": "pcic"
+},
+{
+"es": "en el interior",
+"pron": "إن إل إنتيريور",
+"pos": "تعبير",
+"ar": "من جوه",
+"ex": "En el interior hace más calor.",
+"exar": "من جوه الحر أكتر.",
+"a": "w-en-el-interior",
+"s": "s-en-el-interior-hace-mas-calor",
+"src": "pcic"
+},
+{
+"es": "en el exterior",
+"pron": "إن إل إكستيريور",
+"pos": "تعبير",
+"ar": "من برّه",
+"ex": "En el exterior hay mesas.",
+"exar": "من برّه في ترابيزات.",
+"a": "w-en-el-exterior",
+"s": "s-en-el-exterior-hay-mesas",
+"src": "pcic"
+},
+{
+"es": "no saber a nada",
+"pron": "نو سابير آ نادا",
+"pos": "تعبير",
+"ar": "مليان طعمه مايل/مش طايق",
+"ex": "Esta sopa no sabe a nada.",
+"exar": "الشوربة دي طعمها مايل.",
+"a": "w-no-saber-a-nada",
+"s": "s-esta-sopa-no-sabe-a-nada",
+"src": "pcic"
+},
+{
+"es": "ser obligatorio",
+"pron": "سير أوبليغاتوريو",
+"pos": "تعبير",
+"ar": "إجباري",
+"ex": "Es obligatorio llevar casco.",
+"exar": "لبس الخوذة إجباري.",
+"a": "w-ser-obligatorio",
+"s": "s-es-obligatorio-llevar-casco",
+"src": "pcic"
+},
+{
+"es": "ser un éxito",
+"pron": "سير أون إكسيتو",
+"pos": "تعبير",
+"ar": "ينجح جداً",
+"ex": "La fiesta fue un éxito.",
+"exar": "الحفلة كانت نجاح كبير.",
+"a": "w-ser-un-exito",
+"s": "s-la-fiesta-fue-un-exito",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b1-viaje-10",
+"title": "سفر وحياة",
+"intro": "تعبيرات السفر والحياة اليومية: خريطة الطرق، محطة جاية، وإجازة.",
+"words": [
+{
+"es": "el mapa de carreteras",
+"pron": "إل مابا دي كاريتيراس",
+"pos": "تعبير",
+"ar": "خريطة الطرق",
+"ex": "Compra un mapa de carreteras.",
+"exar": "اشتري خريطة طرق.",
+"a": "w-el-mapa-de-carreteras",
+"s": "s-compra-un-mapa-de-carreteras",
+"src": "pcic"
+},
+{
+"es": "la próxima estación",
+"pron": "لا بروكسيما إستاثيون",
+"pos": "تعبير",
+"ar": "المحطة الجاية",
+"ex": "Bájate en la próxima estación.",
+"exar": "انزل في المحطة الجاية.",
+"a": "w-la-proxima-estacion",
+"s": "s-bajate-en-la-proxima-estacion",
+"src": "pcic"
+},
+{
+"es": "irse de vacaciones",
+"pron": "إيرسي دي باكاثيونيس",
+"pos": "تعبير",
+"ar": "يسافر إجازة",
+"ex": "Nos vamos de vacaciones en julio.",
+"exar": "بنسافر إجازة في يوليو.",
+"a": "w-irse-de-vacaciones",
+"s": "s-nos-vamos-de-vacaciones-en-julio",
+"src": "pcic"
+},
+{
+"es": "pasar por caja",
+"pron": "باسار بور كاخا",
+"pos": "تعبير",
+"ar": "يعدّي على الكاشير",
+"ex": "Pasa por caja, por favor.",
+"exar": "عدّي على الكاشير لو سمحت.",
+"a": "w-pasar-por-caja",
+"s": "s-pasa-por-caja-por-favor",
+"src": "pcic"
+},
+{
+"es": "haber plazas libres",
+"pron": "أبير بلاثاس ليبريس",
+"pos": "تعبير",
+"ar": "في أماكن فاضية",
+"ex": "¿Hay plazas libres en el curso?",
+"exar": "في أماكن فاضية في الكورس؟",
+"a": "w-haber-plazas-libres",
+"s": "s-hay-plazas-libres-en-el-curso",
+"src": "pcic"
+},
+{
+"es": "el vaso de agua",
+"pron": "إل باسو دي أغوا",
+"pos": "تعبير",
+"ar": "كوباية ماية",
+"ex": "Un vaso de agua, por favor.",
+"exar": "كوباية ماية لو سمحت.",
+"a": "w-el-vaso-de-agua",
+"s": "s-un-vaso-de-agua-por-favor",
+"src": "pcic"
+},
+{
+"es": "hacer régimen",
+"pron": "اثير ريخيمين",
+"pos": "تعبير",
+"ar": "يعمل رجيم",
+"ex": "Hace régimen desde enero.",
+"exar": "بيعمل رجيم من يناير.",
+"a": "w-hacer-regimen",
+"s": "s-hace-regimen-desde-enero",
+"src": "pcic"
+},
+{
+"es": "tener un sueño",
+"pron": "تينير أون سويينيو",
+"pos": "تعبير",
+"ar": "عنده حلم",
+"ex": "Tiene un sueño: vivir en España.",
+"exar": "عنده حلم: يعيش في إسبانيا.",
+"a": "w-tener-un-sueno",
+"s": "s-tiene-un-sueno-vivir-en-espana",
+"src": "pcic"
+},
+{
+"es": "ir a la cárcel",
+"pron": "إير آ لا كارثيل",
+"pos": "تعبير",
+"ar": "يدخل السجن",
+"ex": "El ladrón fue a la cárcel.",
+"exar": "الحرامي دخل السجن.",
+"a": "w-ir-a-la-carcel",
+"s": "s-el-ladron-fue-a-la-carcel",
+"src": "pcic"
+},
+{
+"es": "hacer huelga",
+"pron": "اثير أويلغا",
+"pos": "تعبير",
+"ar": "يعمل إضراب",
+"ex": "Los empleados hacen huelga hoy.",
+"exar": "الموظفين بيعملوا إضراب النهارده.",
+"a": "w-hacer-huelga",
+"s": "s-los-empleados-hacen-huelga-hoy",
+"src": "pcic"
+},
+{
+"es": "cortar la comunicación",
+"pron": "كورتار لا كومونيكاثيون",
+"pos": "تعبير",
+"ar": "يقطع الاتصال",
+"ex": "Cortaron la comunicación con el pueblo.",
+"exar": "قطعوا الاتصال بالقرية.",
+"a": "w-cortar-la-comunicacion",
+"s": "s-cortaron-la-comunicacion-con-el-pueblo",
 "src": "pcic"
 }
 ]
