@@ -534,7 +534,7 @@ var KINDS=['vocab','grammar','listen','speak','read','write','test'];
 KINDS.forEach(function(k){LV.forEach(function(l){FILES.push(k==='vocab'?'words-es-'+l.toLowerCase():k+'-'+l)})});
 function boot(){
   Promise.all(FILES.map(function(f){
-    return fetch('data/'+f+'.json').then(function(r){return r.json()}).then(function(j){DB[f]=j}).catch(function(){DB[f]=null});
+    return fetch('data/'+f+'.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){DB[f]=j}).catch(function(){DB[f]=null});
   })).then(function(){
     KINDS.forEach(function(k){
       if(k==='test'){
