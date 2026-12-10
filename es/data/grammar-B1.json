@@ -1,0 +1,1986 @@
+[
+{
+"id": "subjuntivo-presente",
+"title": "صيغة الشك والرغبة: el subjuntivo",
+"lv": "B1",
+"summary": "الصيغة اللي بتظهر لما تتكلم عن رغبة أو شك أو حاجة مش مؤكدة. أول مرة تسمع عنها بتحس إنها غريبة، بس قاعدتها سهلة.",
+"blocks": [
+[
+"h",
+"إزاي بتتكوّن"
+],
+[
+"p",
+"خد تصريف «أنا» في المضارع، شيل النهاية (o)، وحط النهاية المعاكسة: أفعال ar تاخد e، وأفعال er/ir تاخد a."
+],
+[
+"t",
+[
+[
+"الفاعل",
+"hablar",
+"comer",
+"tener"
+],
+[
+"أنا",
+"hable",
+"coma",
+"tenga"
+],
+[
+"إنت",
+"hables",
+"comas",
+"tengas"
+],
+[
+"هو/هي",
+"hable",
+"coma",
+"tenga"
+],
+[
+"إحنا",
+"hablemos",
+"comamos",
+"tengamos"
+],
+[
+"هم",
+"hablen",
+"coman",
+"tengan"
+]
+]
+],
+[
+"h",
+"إمتى بنستخدمها"
+],
+[
+"p",
+"مع الرغبة: Quiero que vengas (عايزك تيجي). لاحظ إن الفاعلين مختلفين: أنا عايز، وإنت اللي تيجي."
+],
+[
+"p",
+"مع الرأي والنصيحة: Es importante que estudies (مهم إنك تذاكر)."
+],
+[
+"p",
+"مع الشك: No creo que sea verdad (مش فاكر إنه صح)."
+],
+[
+"p",
+"مع المشاعر: Me alegra que estés bien (أنا مبسوط إنك كويس)."
+],
+[
+"h",
+"قاعدة الإنقاذ"
+],
+[
+"p",
+"لو الفاعل واحد، مفيش subjuntivo: Quiero venir (عايز أجي) مش «quiero que venga». ولو الفاعلين مختلفين، بييجي que + subjuntivo."
+],
+[
+"ex",
+[
+[
+"Quiero que me llames mañana.",
+"عايزك تكلمني بكرة."
+],
+[
+"Es necesario que descanses.",
+"لازم ترتاح."
+],
+[
+"No creo que tenga razón.",
+"مش فاكر إنه معاه حق."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«عايزك تيجي معانا»",
+"opts": [
+"Quiero que vengas con nosotros.",
+"Quiero que vienes con nosotros.",
+"Quiero vengas con nosotros."
+],
+"a": 0,
+"why": "بعد «quiero que» لازم subjuntivo: vengas، مش vienes."
+},
+{
+"q": "«مهم إنك تذاكر كل يوم»",
+"opts": [
+"Es importante que estudies todos los días.",
+"Es importante que estudias todos los días.",
+"Es importante estudies todos los días."
+],
+"a": 0,
+"why": "بعد التعبير «es importante que» بنستخدم subjuntivo: estudies."
+},
+{
+"q": "subjuntivo «tener» مع «هو»",
+"opts": [
+"tenga",
+"tiene",
+"tenga (بنفس المضارع)"
+],
+"a": 0,
+"why": "tener في subjuntivo: tenga. و«tiene» مضارع عادي."
+},
+{
+"q": "«مش فاكر إنه صح»",
+"opts": [
+"No creo que sea verdad.",
+"No creo que es verdad.",
+"No creo que está verdad."
+],
+"a": 0,
+"why": "الشك والنفي بياخدوا subjuntivo: no creo que sea."
+},
+{
+"q": "«عايز أروح البيت» (نفس الفاعل)",
+"opts": [
+"Quiero ir a casa.",
+"Quiero que voy a casa.",
+"Quiero que vaya a casa."
+],
+"a": 0,
+"why": "لو الفاعل واحد مفيش subjuntivo ولا que: quiero ir."
+}
+]
+},
+{
+"id": "subjuntivo-usos",
+"title": "ojalá, quizá, cuando",
+"lv": "B1",
+"summary": "كلمات صغيرة بتفتح باب الـ subjuntivo: أتمنى، يمكن، ولما. القاعدة: أي حاجة مش مؤكدة أو مستقبلية بتاخد subjuntivo.",
+"blocks": [
+[
+"h",
+"الكلمات المفتاحية"
+],
+[
+"t",
+[
+[
+"التعبير",
+"المعنى",
+"مثال"
+],
+[
+"ojalá",
+"يا رب/أتمنى",
+"Ojalá llueva pronto."
+],
+[
+"quizá / tal vez",
+"يمكن",
+"Quizá venga más tarde."
+],
+[
+"espero que",
+"أتمنى إن",
+"Espero que tengas suerte."
+],
+[
+"cuando + مستقبل",
+"لما",
+"Cuando llegues, llámame."
+],
+[
+"antes de que",
+"قبل ما",
+"Sal antes de que llueva."
+],
+[
+"para que",
+"عشان",
+"Te lo digo para que lo sepas."
+]
+]
+],
+[
+"h",
+"خد بالك من «cuando»"
+],
+[
+"p",
+"لو الكلام عن حاجة بتحصل عادة أو في الماضي، بنستخدم المضارع العادي: Cuando llego a casa, como. لكن لو عن المستقبل، subjuntivo: Cuando llegue, comeré."
+],
+[
+"p",
+"نفس الفكرة مع «en cuanto» و«hasta que» و«mientras»."
+],
+[
+"ex",
+[
+[
+"Ojalá tengamos buen tiempo mañana.",
+"يا رب الجو يبقى حلو بكرة."
+],
+[
+"Cuando termines, avísame.",
+"لما تخلص، قولّي."
+],
+[
+"Te lo explico para que lo entiendas.",
+"بشرحلك عشان تفهم."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«يا رب تمطر بكرة»",
+"opts": [
+"Ojalá llueva mañana.",
+"Ojalá llueve mañana.",
+"Ojalá que llover mañana."
+],
+"a": 0,
+"why": "بعد ojalá بنستخدم subjuntivo: llueva."
+},
+{
+"q": "«لما توصل، كلمني»",
+"opts": [
+"Cuando llegues, llámame.",
+"Cuando llegas, llámame.",
+"Cuando llegarás, llámame."
+],
+"a": 0,
+"why": "cuando + مستقبل بتاخد subjuntivo: llegues."
+},
+{
+"q": "«يمكن يجي بعدين»",
+"opts": [
+"Quizá venga más tarde.",
+"Quizá viene más tarde.",
+"Quizá vendrá más tarde (بعد quizá)"
+],
+"a": 0,
+"why": "quizá بتحبّذ subjuntivo venga، خصوصاً في إسبانيا."
+},
+{
+"q": "«بقولك عشان تعرف»",
+"opts": [
+"Te lo digo para que lo sepas.",
+"Te lo digo para que lo sabes.",
+"Te lo digo para saberlo tú."
+],
+"a": 0,
+"why": "para que + فاعل مختلف = subjuntivo: sepas."
+},
+{
+"q": "«لما بوصل البيت، باكل» (عادة)",
+"opts": [
+"Cuando llego a casa, como.",
+"Cuando llegue a casa, como.",
+"Cuando llegara a casa, como."
+],
+"a": 0,
+"why": "العادة في المضارع بتاخد المضارع العادي: cuando llego."
+}
+]
+},
+{
+"id": "condicionales",
+"title": "لو: si + presente ولا si + imperfecto",
+"lv": "B1",
+"summary": "الجمل الشرطية على نوعين في B1: حاجة ممكنة في المستقبل، وحاجة خيالية أو مستبعدة.",
+"blocks": [
+[
+"h",
+"النوع الأول: ممكن"
+],
+[
+"p",
+"si + مضارع → مستقبل أو أمر: Si llueve, nos quedamos en casa (لو شتت، نقعد في البيت). Si estudias, aprobarás (لو ذاكرت، هتنجح)."
+],
+[
+"h",
+"النوع التاني: خيالي"
+],
+[
+"p",
+"si + imperfecto de subjuntivo → condicional: Si tuviera dinero, viajaría (لو كان معايا فلوس، كنت سافرت)."
+],
+[
+"p",
+"لاحظ إن «si» ما بتاخدش مضارع subjuntivo ولا مستقبل: «si tendré» و«si tenga» غلط."
+],
+[
+"h",
+"جدول سريع"
+],
+[
+"t",
+[
+[
+"الحالة",
+"si +",
+"النتيجة"
+],
+[
+"ممكنة",
+"presente",
+"futuro / imperativo"
+],
+[
+"خيالية",
+"imperfecto de subjuntivo",
+"condicional"
+],
+[
+"مستحيلة في الماضي",
+"pluscuamperfecto de subjuntivo",
+"condicional compuesto"
+]
+]
+],
+[
+"ex",
+[
+[
+"Si tengo tiempo, te llamo.",
+"لو عندي وقت، هكلمك."
+],
+[
+"Si fuera tú, hablaría con ella.",
+"لو كنت مكانك، هتكلم معاها."
+],
+[
+"Si hubiera estudiado, habría aprobado.",
+"لو كنت ذاكرت، كنت نجحت."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«لو شتت، نقعد في البيت»",
+"opts": [
+"Si llueve, nos quedamos en casa.",
+"Si llueva, nos quedamos en casa.",
+"Si lloverá, nos quedamos en casa."
+],
+"a": 0,
+"why": "si + حاجة ممكنة في المستقبل = مضارع عادي: si llueve."
+},
+{
+"q": "«لو كان معايا فلوس، كنت سافرت»",
+"opts": [
+"Si tuviera dinero, viajaría.",
+"Si tengo dinero, viajaría.",
+"Si tuviera dinero, viajo."
+],
+"a": 0,
+"why": "الشرط الخيالي: si + imperfecto de subjuntivo + condicional."
+},
+{
+"q": "«لو كنت ذاكرت، كنت نجحت»",
+"opts": [
+"Si hubiera estudiado, habría aprobado.",
+"Si estudiara, habría aprobado.",
+"Si hubiera estudiado, aprobaba."
+],
+"a": 0,
+"why": "الماضي المستحيل = pluscuamperfecto de subjuntivo + condicional compuesto."
+},
+{
+"q": "أي جملة غلط؟",
+"opts": [
+"Si tendré tiempo, iré.",
+"Si tengo tiempo, iré.",
+"Si tuviera tiempo, iría."
+],
+"a": 0,
+"why": "بعد si ممنوع المستقبل: «si tendré» غلط."
+},
+{
+"q": "«لو كنت مكانك، مكنتش قلت كده»",
+"opts": [
+"Si fuera tú, no lo diría.",
+"Si soy tú, no lo diría.",
+"Si fuera tú, no lo digo."
+],
+"a": 0,
+"why": "si + imperfecto de subjuntivo + condicional: si fuera tú, no lo diría."
+}
+]
+},
+{
+"id": "pluscuamperfecto",
+"title": "الماضي الأسبق: había hablado",
+"lv": "B1",
+"summary": "لما تحكي عن حاجة حصلت قبل حاجة تانية في الماضي. مهم جداً في الحكي والقصة.",
+"blocks": [
+[
+"h",
+"إزاي بيتكوّن"
+],
+[
+"p",
+"haber في الماضي الناقص (había, habías, había, habíamos, habíais, habían) + اسم المفعول."
+],
+[
+"t",
+[
+[
+"الفاعل",
+"haber",
+"مثال"
+],
+[
+"أنا",
+"había",
+"había comido"
+],
+[
+"إنت",
+"habías",
+"habías visto"
+],
+[
+"هو/هي",
+"había",
+"había salido"
+],
+[
+"إحنا",
+"habíamos",
+"habíamos terminado"
+],
+[
+"هم",
+"habían",
+"habían llegado"
+]
+]
+],
+[
+"h",
+"إمتى بنستخدمه"
+],
+[
+"p",
+"لحاجة حصلت قبل واقعة تانية في الماضي: Cuando llegué, ella ya había salido (لما وصلت، هي كانت خرجت خلاص)."
+],
+[
+"p",
+"مع ya (خلاص)، todavía no، nunca antes: Nunca había visto algo así (عمري ما شوفت حاجة زي كده)."
+],
+[
+"p",
+"وبيستخدم كتير في الحكي: La película había empezado cuando entramos (الفيلم كان بدأ لما دخلنا)."
+],
+[
+"ex",
+[
+[
+"Cuando llegué, ya habían comido.",
+"لما وصلت، كانوا أكلوا خلاص."
+],
+[
+"Nunca había estado en España.",
+"عمري ما كنت في إسبانيا."
+],
+[
+"No había terminado el informe.",
+"مكنتش خلصت التقرير."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«لما وصلت، هي كانت خرجت خلاص»",
+"opts": [
+"Cuando llegué, ella ya había salido.",
+"Cuando llegué, ella ya ha salido.",
+"Cuando llegué, ella ya salió (بمعنى الأسبق)"
+],
+"a": 0,
+"why": "الحاجة اللي حصلت قبل واقعة ماضية = había salido."
+},
+{
+"q": "«عمري ما كنت في إسبانيا» (قبل كده)",
+"opts": [
+"Nunca había estado en España.",
+"Nunca he estado en España ayer.",
+"Nunca había estuve en España."
+],
+"a": 0,
+"why": "في الحكي الماضي: nunca había estado. و«he estado» بتربط بالحاضر."
+},
+{
+"q": "تصريف haber مع «إحنا» في الماضي الأسبق",
+"opts": [
+"habíamos",
+"habemos",
+"hemos"
+],
+"a": 0,
+"why": "«إحنا» = habíamos. و«habemos» مش موجودة في الفصحى."
+},
+{
+"q": "«الفيلم كان بدأ لما دخلنا»",
+"opts": [
+"La película había empezado cuando entramos.",
+"La película había empieza cuando entramos.",
+"La película ha empezado cuando entramos."
+],
+"a": 0,
+"why": "بعد haber لازم participio: había empezado."
+},
+{
+"q": "«مكنتش خلصت التقرير قبل الاجتماع»",
+"opts": [
+"No había terminado el informe antes de la reunión.",
+"No he terminado el informe antes de la reunión.",
+"No había terminar el informe antes de la reunión."
+],
+"a": 0,
+"why": "الحاجة الأسبق في الماضي = había terminado."
+}
+]
+},
+{
+"id": "estilo-indirecto",
+"title": "الحكي غير المباشر: dijo que...",
+"lv": "B1",
+"summary": "إزاي تنقل كلام حد تاني. الفكرة: بنغيّر الزمن والفاعل والضمائر.",
+"blocks": [
+[
+"h",
+"القاعدة الأساسية"
+],
+[
+"t",
+[
+[
+"الكلام المباشر",
+"غير المباشر"
+],
+[
+"«Estoy cansado»",
+"Dijo que estaba cansado."
+],
+[
+"«Voy a salir»",
+"Dijo que iba a salir."
+],
+[
+"«He terminado»",
+"Dijo que había terminado."
+],
+[
+"«Llegaré tarde»",
+"Dijo que llegaría tarde."
+],
+[
+"«¿Dónde vives?»",
+"Preguntó dónde vivía."
+]
+]
+],
+[
+"p",
+"المضارع بيتحول لماضي ناقص، والماضي القريب لـ había + participio، والمستقبل لشرطية."
+],
+[
+"h",
+"تغييرات مهمة"
+],
+[
+"p",
+"الضمائر بتتغير: «mi casa» تبقى «su casa» لو اللي بيتكلم حد تاني. والأزمنة بتتحرك خطوة للماضي."
+],
+[
+"p",
+"مع السؤال: Dime dónde vives ← Me preguntó dónde vivía. لاحظ إن علامة السؤال بتتشال."
+],
+[
+"ex",
+[
+[
+"Dijo que estaba enfermo.",
+"قال إنه عيان."
+],
+[
+"Me preguntó si tenía tiempo.",
+"سألني لو عندي وقت."
+],
+[
+"Explicó que había perdido el tren.",
+"شرح إنه كان راح عليه القطر."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«قال إنه عيان» (من «estoy enfermo»)",
+"opts": [
+"Dijo que estaba enfermo.",
+"Dijo que está enfermo.",
+"Dijo que enfermo estaba."
+],
+"a": 0,
+"why": "المضارع بيتحول لماضي ناقص في الحكي غير المباشر: estaba."
+},
+{
+"q": "«سألني لو عندي وقت»",
+"opts": [
+"Me preguntó si tenía tiempo.",
+"Me preguntó que tenía tiempo.",
+"Me preguntó si tengo tiempo ayer."
+],
+"a": 0,
+"why": "السؤال غير المباشر بياخد si، والفعل بيتحول لماضي: tenía."
+},
+{
+"q": "«قال إنه هيتأخر» (من «llegaré tarde»)",
+"opts": [
+"Dijo que llegaría tarde.",
+"Dijo que llegará tarde.",
+"Dijo que llegaba tarde."
+],
+"a": 0,
+"why": "المستقبل بيتحول لشرطية: llegaría."
+},
+{
+"q": "«قال إنه خلص» (من «he terminado»)",
+"opts": [
+"Dijo que había terminado.",
+"Dijo que ha terminado.",
+"Dijo que terminaba."
+],
+"a": 0,
+"why": "الماضي القريب بيتحول لـ había + participio."
+},
+{
+"q": "«سألني إمتى هروح»",
+"opts": [
+"Me preguntó cuándo iba a ir.",
+"Me preguntó cuándo voy a ir.",
+"Me preguntó cuándo iré."
+],
+"a": 0,
+"why": "في الحكي غير المباشر: cuándo iba a ir."
+}
+]
+},
+{
+"id": "ser-estar-adjetivos",
+"title": "ser ولا estar مع الصفة؟",
+"lv": "B1",
+"summary": "بعض الصفات بتغيّر معناها خالص حسب ser ولا estar. دي من أشهر حاجات بيلخبط فيها الطلبة.",
+"blocks": [
+[
+"h",
+"الصفات اللي بتغيّر معناها"
+],
+[
+"t",
+[
+[
+"الصفة",
+"ser",
+"estar"
+],
+[
+"listo",
+"شاطر",
+"جاهز"
+],
+[
+"aburrido",
+"ممل (طبعه)",
+"زهقان"
+],
+[
+"rico",
+"غني",
+"لذيذ"
+],
+[
+"vivo",
+"ذكي/حي",
+"عايش"
+],
+[
+"despierto",
+"فطين",
+"صاحي"
+],
+[
+"seguro",
+"آمن",
+"متأكد"
+],
+[
+"orgulloso",
+"مغرور",
+"فخور"
+]
+]
+],
+[
+"h",
+"القاعدة العامة"
+],
+[
+"p",
+"ser للصفة الثابتة اللي جزء من الشخص: Es muy listo (هو شاطر). estar للحالة المؤقتة: Está listo (هو جاهز)."
+],
+[
+"p",
+"خد بالك: «Está muy listo» ممكن تبقى جاهز، ولو قصدك شاطر قول «es muy listo»."
+],
+[
+"ex",
+[
+[
+"Es rico: عنده فلوس كتير.",
+"Está rico: الأكل لذيذ."
+],
+[
+"Es aburrido: شخصيته مملة.",
+"Está aburrido: زهقان دلوقتي."
+],
+[
+"Es seguro: المكان آمن.",
+"Estoy seguro: أنا متأكد."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«الأكل ده لذيذ»",
+"opts": [
+"La comida está muy rica.",
+"La comida es muy rica (بمعنى الطعم)",
+"La comida está muy rico."
+],
+"a": 0,
+"why": "مع الطعم بنستخدم estar + rica، ومطابقة المؤنث واجبة."
+},
+{
+"q": "«أنا متأكد إنه صح»",
+"opts": [
+"Estoy seguro de que es verdad.",
+"Soy seguro de que es verdad (بمعنى متأكد)",
+"Estoy seguro que es verdad."
+],
+"a": 0,
+"why": "«متأكد» = estar seguro، ومع de que."
+},
+{
+"q": "«هو شاطر أوي» (ذكي)",
+"opts": [
+"Es muy listo.",
+"Está muy listo (بمعنى شاطر)",
+"Es muy listo él está."
+],
+"a": 0,
+"why": "«شاطر» صفة ثابتة = ser. «está listo» معناها جاهز."
+},
+{
+"q": "«هو زهقان من الفيلم»",
+"opts": [
+"Está aburrido con la película.",
+"Es aburrido con la película.",
+"Está aburrido la película."
+],
+"a": 0,
+"why": "«زهقان» حالة مؤقتة = estar aburrido."
+},
+{
+"q": "«هي مغرورة»",
+"opts": [
+"Ella es muy orgullosa.",
+"Ella está muy orgullosa.",
+"Ella es muy orgulloso."
+],
+"a": 0,
+"why": "«مغرور» كطبع = ser orgulloso، والصفة لازم تطابق المؤنث."
+}
+]
+},
+{
+"id": "verbos-cambio",
+"title": "أفعال التغيير: ponerse, volverse, hacerse",
+"lv": "B1",
+"summary": "الإسباني عندها ٤ أفعال لـ«بقى». كل واحد بيوصف نوع تغيير مختلف، ودي حاجة بتميّز اللي بيتكلم كويس.",
+"blocks": [
+[
+"h",
+"الأفعال"
+],
+[
+"t",
+[
+[
+"الفعل",
+"التغيير",
+"مثال"
+],
+[
+"ponerse",
+"حالة مؤقتة",
+"Se puso triste."
+],
+[
+"volverse",
+"تغيير عميق في الطبع",
+"Se volvió muy serio."
+],
+[
+"hacerse",
+"تغيير بالإرادة أو المهنة",
+"Se hizo médico."
+],
+[
+"llegar a ser",
+"وصل لدرجة",
+"Llegó a ser director."
+]
+]
+],
+[
+"h",
+"أمثلة توضّح الفرق"
+],
+[
+"p",
+"Se puso rojo (اتكسف/وشه احمر) — حالة لحظية."
+],
+[
+"p",
+"Se volvió muy reservado (بقى متحفظ) — تغيير في الشخصية على المدى الطويل."
+],
+[
+"p",
+"Se hizo rico con su empresa (بقى غني) — نتيجة مجهود وإرادة."
+],
+[
+"p",
+"وبيستخدم «quedarse» للتغيير المفاجئ اللي مش بإرادته: Se quedó sin trabajo (بقى من غير شغل)."
+],
+[
+"ex",
+[
+[
+"Se puso nervioso antes del examen.",
+"اتوتر قبل الامتحان."
+],
+[
+"Se hizo famoso con una canción.",
+"بقى مشهور بأغنية."
+],
+[
+"Se volvió muy callado después del viaje.",
+"بقى هادي أوي بعد السفر."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«بقى دكتور» (بمجهوده)",
+"opts": [
+"Se hizo médico.",
+"Se puso médico.",
+"Se volvió médico (بمعنى بقى دكتور)"
+],
+"a": 0,
+"why": "المهنة اللي وصلها بمجهوده = hacerse: se hizo médico."
+},
+{
+"q": "«وشه احمر من الكسوف»",
+"opts": [
+"Se puso rojo de vergüenza.",
+"Se hizo rojo de vergüenza.",
+"Se volvió rojo de vergüenza."
+],
+"a": 0,
+"why": "الحالة اللحظية = ponerse: se puso rojo."
+},
+{
+"q": "«بقى متحفظ بعد التجربة»",
+"opts": [
+"Se volvió muy reservado.",
+"Se puso muy reservado (بمعنى دائم)",
+"Se hizo reservado ayer."
+],
+"a": 0,
+"why": "التغيير في الطبع على المدى الطويل = volverse."
+},
+{
+"q": "«بقى من غير شغل» (حاجة مش بإرادته)",
+"opts": [
+"Se quedó sin trabajo.",
+"Se puso sin trabajo.",
+"Se hizo sin trabajo."
+],
+"a": 0,
+"why": "الفقدان المفاجئ = quedarse: se quedó sin trabajo."
+},
+{
+"q": "«بقى مدير بعد سنين»",
+"opts": [
+"Llegó a ser director.",
+"Llegó ser director.",
+"Se puso director."
+],
+"a": 0,
+"why": "الوصول لدرجة = llegar a ser."
+}
+]
+},
+{
+"id": "perifrasis",
+"title": "تراكيب الفعل: estoy haciendo, acabo de llegar",
+"lv": "B1",
+"summary": "تراكيب من فعلين بتدّي معنى دقيق: مستمر، لسه حاصل، متكرر، أو عادة. دي اللي بتخلي كلامك طبيعي.",
+"blocks": [
+[
+"h",
+"أشهر التراكيب"
+],
+[
+"t",
+[
+[
+"التركيب",
+"المعنى",
+"مثال"
+],
+[
+"estar + gerundio",
+"بيعمل كذا دلوقتي",
+"Estoy estudiando."
+],
+[
+"llevar + gerundio",
+"بقاله فترة بيعمل كذا",
+"Llevo dos horas esperando."
+],
+[
+"acabar de + مصدر",
+"لسه عمل كذا",
+"Acabo de llegar."
+],
+[
+"volver a + مصدر",
+"يعمل كذا تاني",
+"Volvió a llamar."
+],
+[
+"soler + مصدر",
+"عادة بيعمل كذا",
+"Suelo desayunar temprano."
+],
+[
+"ir a + مصدر",
+"هيعمل كذا",
+"Voy a salir."
+]
+]
+],
+[
+"h",
+"اسم الفاعل (gerundio)"
+],
+[
+"p",
+"أفعال ar بتاخد ando: hablando. أفعال er/ir بتاخد iendo: comiendo, viviendo. وشواذ: leyendo, oyendo, durmiendo, pidiendo."
+],
+[
+"h",
+"خد بالك"
+],
+[
+"p",
+"«llevar + gerundio» بيوصف مدة مستمرة: Llevo tres años trabajando aquí (بقالي تلات سنين بشتغل هنا)."
+],
+[
+"p",
+"«acabar de» في المضارع معناها «لسه»، وفي الماضي معناها «كان لسه»: Acababa de salir (كان لسه خارج)."
+],
+[
+"ex",
+[
+[
+"Llevo una hora esperando el autobús.",
+"بقالي ساعة مستني الأتوبيس."
+],
+[
+"Acabo de terminar el trabajo.",
+"لسه خلصت الشغل."
+],
+[
+"Suelo ir al gimnasio los lunes.",
+"عادةً بروح الجيم يوم الاثنين."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«بقالي ساعتين بذاكر»",
+"opts": [
+"Llevo dos horas estudiando.",
+"Llevo dos horas estudio.",
+"Estoy dos horas estudiando."
+],
+"a": 0,
+"why": "المدة المستمرة = llevar + gerundio: llevo dos horas estudiando."
+},
+{
+"q": "«لسه وصلت»",
+"opts": [
+"Acabo de llegar.",
+"Acabo llegar.",
+"Acabo de llego."
+],
+"a": 0,
+"why": "acabar de + مصدر: acabo de llegar."
+},
+{
+"q": "«رجع اتصل تاني»",
+"opts": [
+"Volvió a llamar.",
+"Volvió llamar.",
+"Volvió a llamó."
+],
+"a": 0,
+"why": "volver a + مصدر: volvió a llamar."
+},
+{
+"q": "اسم الفاعل بتاع «dormir»",
+"opts": [
+"durmiendo",
+"dormiendo",
+"durmiendo (بضم الدال)"
+],
+"a": 0,
+"why": "dormir شاذة: durmiendo، مش dormiendo."
+},
+{
+"q": "«عادةً بفطر برّه»",
+"opts": [
+"Suelo desayunar fuera.",
+"Suelo desayuno fuera.",
+"Suelo a desayunar fuera."
+],
+"a": 0,
+"why": "soler + مصدر مباشرة: suelo desayunar."
+}
+]
+},
+{
+"id": "pronombres-combinados",
+"title": "ضميرين مع بعض: me lo, se lo",
+"lv": "B1",
+"summary": "لما تجمع مفعول غير مباشر ومباشر: «هو جابهولي» = me lo trajo. القاعدة فيها تغيير واحد مهم.",
+"blocks": [
+[
+"h",
+"الترتيب"
+],
+[
+"p",
+"الأول المفعول غير المباشر (me, te, le, nos, os, les)، وبعده المباشر (lo, la, los, las)."
+],
+[
+"t",
+[
+[
+"الجملة",
+"بالضمائر"
+],
+[
+"Me trajo el libro.",
+"Me lo trajo."
+],
+[
+"Le di las llaves.",
+"Se las di."
+],
+[
+"Nos explicó la regla.",
+"Nos la explicó."
+]
+]
+],
+[
+"h",
+"القاعدة الذهبية"
+],
+[
+"p",
+"لو الاتنين هيبقوا L (le/les + lo/la/los/las)، الأول بيتحول لـ se: le lo ← se lo. مفيش «le lo» في الإسباني."
+],
+[
+"p",
+"وبنضيف a + الشخص للتوضيح: Se lo dije a María (قلتلها هي)."
+],
+[
+"ex",
+[
+[
+"Me lo dijo ayer.",
+"قالهولي امبارح."
+],
+[
+"Se las mandé por correo.",
+"بعتهالهم بالإيميل."
+],
+[
+"¿Me lo puedes explicar otra vez?",
+"ممكن تشرحهولي تاني؟"
+]
+]
+]
+],
+"ex": [
+{
+"q": "«قلتله الحقيقة»",
+"opts": [
+"Se la dije.",
+"Le la dije.",
+"Le lo dije."
+],
+"a": 0,
+"why": "le + la بتتحول لـ se la. «le la» ممنوعة في الإسباني."
+},
+{
+"q": "«جابلي الكتب»",
+"opts": [
+"Me los trajo.",
+"Me les trajo.",
+"Me lo trajo."
+],
+"a": 0,
+"why": "الكتب جمع مذكر فالمباشر los، وغير المباشر me."
+},
+{
+"q": "«بعتهالهم بالإيميل» (الرسائل)",
+"opts": [
+"Se las mandé por correo.",
+"Les las mandé por correo.",
+"Se los mandé por correo."
+],
+"a": 0,
+"why": "les + las ← se las، والرسائل جمع مؤنث فـ las."
+},
+{
+"q": "«شرحهولنا»",
+"opts": [
+"Nos lo explicó.",
+"Nos le explicó.",
+"Se lo explicó a nosotros."
+],
+"a": 0,
+"why": "إحنا = nos، والحاجة مفرد مذكر = lo."
+},
+{
+"q": "إمتى بنستخدم se بدل le؟",
+"opts": [
+"لما المباشر يبقى lo/la/los/las",
+"دايماً مع كل الأفعال",
+"في الماضي بس"
+],
+"a": 0,
+"why": "القاعدة: le/les + lo/la/los/las = se + lo/la/los/las."
+}
+]
+},
+{
+"id": "relativos",
+"title": "الوصل: que, quien, cuyo",
+"lv": "B1",
+"summary": "الكلمات اللي بتربط جملتين ببعض بدل ما تعيد الاسم. بتخلي كلامك مترابط مش جمل صغيرة.",
+"blocks": [
+[
+"h",
+"الأدوات"
+],
+[
+"t",
+[
+[
+"الأداة",
+"الاستخدام",
+"مثال"
+],
+[
+"que",
+"أي حاجة (الأشهر)",
+"El libro que compré es bueno."
+],
+[
+"quien",
+"للأشخاص بعد فاصلة",
+"Mi hermano, quien vive en Madrid, viene."
+],
+[
+"el que / la que",
+"للتوضيح",
+"El que llegó tarde era Juan."
+],
+[
+"cuyo / cuya",
+"اللي بتاعه",
+"El hombre cuyo hijo estudia aquí."
+],
+[
+"donde",
+"للمكان",
+"La casa donde nací."
+]
+]
+],
+[
+"h",
+"ملاحظات"
+],
+[
+"p",
+"«que» هي الافتراضي، وبتشتغل للفاعل وللمفعول: El chico que habla (فاعل)، El chico que vi (مفعول)."
+],
+[
+"p",
+"«cuyo» لازم تطابق الاسم اللي بعدها: cuyo hijo، cuya hija، cuyos hijos."
+],
+[
+"p",
+"مفيش «que» بعد حرف جر مع شخص، بنستخدم quien: La persona con quien hablé."
+],
+[
+"ex",
+[
+[
+"La película que vimos era larga.",
+"الفيلم اللي شوفناه كان طويل."
+],
+[
+"El barrio donde vivo es tranquilo.",
+"الحي اللي ساكن فيه هادي."
+],
+[
+"La chica cuya madre es médica.",
+"البنت اللي أمها دكتورة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«الفيلم اللي شوفناه كان طويل»",
+"opts": [
+"La película que vimos era larga.",
+"La película quien vimos era larga.",
+"La película que vimos fue larga ayer."
+],
+"a": 0,
+"why": "للأشياء بنستخدم que، ووصف الحالة بياخد imperfecto era."
+},
+{
+"q": "«الحي اللي ساكن فيه»",
+"opts": [
+"El barrio donde vivo.",
+"El barrio que vivo.",
+"El barrio donde vivo en él."
+],
+"a": 0,
+"why": "للمكان بنستخدم donde، وما بنكررش «en él»."
+},
+{
+"q": "«الراجل اللي ابنه بيدرس هنا»",
+"opts": [
+"El hombre cuyo hijo estudia aquí.",
+"El hombre que su hijo estudia aquí.",
+"El hombre cuyo hijo estudia aquí (بالفعل نفسه)"
+],
+"a": 0,
+"why": "«اللي بتاعه» = cuyo، ومطابقة مع hijo."
+},
+{
+"q": "«الشخص اللي اتكلمت معاه»",
+"opts": [
+"La persona con quien hablé.",
+"La persona con que hablé.",
+"La persona quien hablé."
+],
+"a": 0,
+"why": "بعد حرف جر مع شخص بنستخدم quien، ولازم حرف الجر."
+},
+{
+"q": "«البنت اللي أمها دكتورة»",
+"opts": [
+"La chica cuya madre es médica.",
+"La chica cuyo madre es médica.",
+"La chica que su madre es médica."
+],
+"a": 0,
+"why": "cuyo بتطابق الاسم بعدها (madre مؤنث) فتبقى cuya."
+}
+]
+},
+{
+"id": "conectores",
+"title": "روابط الكلام: sin embargo, aunque, por lo tanto",
+"lv": "B1",
+"summary": "الروابط اللي بتخلي كلامك منطقي ومترابط. الفرق بين مستوى B1 وA2 غالباً في الكلمات دي.",
+"blocks": [
+[
+"h",
+"الروابط ومعناها"
+],
+[
+"t",
+[
+[
+"الرابط",
+"المعنى",
+"مثال"
+],
+[
+"además",
+"وكمان",
+"Es barato; además, está cerca."
+],
+[
+"sin embargo",
+"بس/مع ذلك",
+"Es caro; sin embargo, vale la pena."
+],
+[
+"por lo tanto",
+"وعليه/لذلك",
+"No estudió; por lo tanto, suspendió."
+],
+[
+"aunque",
+"رغم إن",
+"Aunque llueve, salimos."
+],
+[
+"ya que",
+"بما إن",
+"No fui ya que estaba enfermo."
+],
+[
+"por ejemplo",
+"مثلاً",
+"Ciudades como Sevilla, por ejemplo."
+]
+]
+],
+[
+"h",
+"فروق مهمة"
+],
+[
+"p",
+"«pero» بسيطة وبتيجي في نص الجملة، «sin embargo» رسمية وبتيجي بعد نقطة أو فاصلة منقوطة."
+],
+[
+"p",
+"«aunque» + indicativo لو الحاجة حقيقية: Aunque llueve, salgo. و«aunque» + subjuntivo لو الحاجة مش مؤكدة: Aunque llueva, saldré."
+],
+[
+"ex",
+[
+[
+"Es caro; sin embargo, lo compré.",
+"غالي؛ مع ذلك اشتريته."
+],
+[
+"No vino porque estaba enfermo.",
+"مجاش لأنه كان عيان."
+],
+[
+"Aunque estudió mucho, no aprobó.",
+"رغم إنه ذاكر كتير، ما نجحش."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«غالي، مع ذلك اشتريته»",
+"opts": [
+"Es caro; sin embargo, lo compré.",
+"Es caro; sin embargo, lo compro.",
+"Es caro; por lo tanto, lo compré."
+],
+"a": 0,
+"why": "sin embargo = مع ذلك، والفعل في الماضي لو الحكاية ماضية."
+},
+{
+"q": "«مجاش بما إنه كان عيان»",
+"opts": [
+"No vino ya que estaba enfermo.",
+"No vino ya que está enfermo ayer.",
+"No vino ya que enfermo estaba."
+],
+"a": 0,
+"why": "ya que = بما إن، والخلفية في الماضي بتاخد imperfecto."
+},
+{
+"q": "«رغم إنه ذاكر كتير، ما نجحش»",
+"opts": [
+"Aunque estudió mucho, no aprobó.",
+"Aunque estudie mucho, no aprobó.",
+"Aunque estudió mucho, no aprueba ayer."
+],
+"a": 0,
+"why": "الحاجة حقيقية في الماضي، فأستخدام indicativo: aunque estudió."
+},
+{
+"q": "«الشقة رخيصة وكمان قريبة»",
+"opts": [
+"El piso es barato; además, está cerca.",
+"El piso es barato; por lo tanto, está cerca.",
+"El piso es barato; sin embargo, está cerca."
+],
+"a": 0,
+"why": "además = وكمان (إضافة). «por lo tanto» نتيجة، و«sin embargo» تعارض."
+},
+{
+"q": "«مذاكرش، فسقط»",
+"opts": [
+"No estudió; por lo tanto, suspendió.",
+"No estudió; además, suspendió.",
+"No estudió; sin embargo, suspendió."
+],
+"a": 0,
+"why": "النتيجة المترتبة = por lo tanto."
+}
+]
+},
+{
+"id": "futuro-probabilidad",
+"title": "المستقبل للتخمين: serán las cinco",
+"lv": "B1",
+"summary": "المستقبل في الإسباني مش بس للمستقبل، بيستخدم كمان للتخمين في الحاضر: «غالباً الساعة خمسة».",
+"blocks": [
+[
+"h",
+"التخمين بالمستقبل"
+],
+[
+"p",
+"Serán las cinco (غالباً الساعة خمسة). Estará durmiendo (غالباً بينام). Tendrá unos cuarenta años (غالباً عنده حوالي أربعين سنة)."
+],
+[
+"p",
+"بالعربي بنقول «غالباً» أو «أكيد»، وبالإسباني المستقبل بيعمل الشغل ده لوحده."
+],
+[
+"h",
+"المستقبل المركب"
+],
+[
+"p",
+"haber في المستقبل (habré, habrás, habrá, habremos, habréis, habrán) + participio: A las diez ya habré terminado (الساعة عشرة هكون خلصت)."
+],
+[
+"h",
+"إشارات"
+],
+[
+"p",
+"مع «supongo que» و«probablemente» التخمين بيبان أوضح: Supongo que estará en casa."
+],
+[
+"ex",
+[
+[
+"Serán las tres, más o menos.",
+"غالباً الساعة تلاتة تقريباً."
+],
+[
+"Estará trabajando ahora.",
+"غالباً بيشتغل دلوقتي."
+],
+[
+"A las nueve ya habremos llegado.",
+"الساعة تسعة هكون وصلنا خلاص."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«غالباً الساعة خمسة»",
+"opts": [
+"Serán las cinco.",
+"Son las cinco (بمعنى التخمين)",
+"Estarán las cinco."
+],
+"a": 0,
+"why": "التخمين في الوقت بالمستقبل: serán las cinco. «son» تأكيد مش تخمين."
+},
+{
+"q": "«غالباً بينام دلوقتي»",
+"opts": [
+"Estará durmiendo ahora.",
+"Está durmiendo ahora (تخمين)",
+"Estará dormido ahora mismo (بمعنى مستمر)"
+],
+"a": 0,
+"why": "التخمين على حاجة شغالة = estará + gerundio."
+},
+{
+"q": "«الساعة عشرة هكون خلصت»",
+"opts": [
+"A las diez ya habré terminado.",
+"A las diez ya he terminado.",
+"A las diez ya habría terminado."
+],
+"a": 0,
+"why": "المستقبل المركب: habré + participio."
+},
+{
+"q": "«غالباً عنده أربعين سنة»",
+"opts": [
+"Tendrá unos cuarenta años.",
+"Tiene unos cuarenta años (تخمين)",
+"Tendría unos cuarenta años."
+],
+"a": 0,
+"why": "التخمين في الحاضر = tendrá."
+},
+{
+"q": "تصريف haber في المستقبل مع «إحنا»",
+"opts": [
+"habremos",
+"habíamos",
+"hemos"
+],
+"a": 0,
+"why": "«إحنا» في المستقبل = habremos."
+}
+]
+},
+{
+"id": "imperativo-negativo",
+"title": "الأمر المنفي: no hables",
+"lv": "B1",
+"summary": "النفي في الأمر ليه شكل مختلف عن الأمر العادي، ودي حاجة لازم تتقنها عشان تدي نصيحة أو تحذير.",
+"blocks": [
+[
+"h",
+"القاعدة"
+],
+[
+"p",
+"الأمر المنفي مع tú بياخد subjuntivo: no hables، no comas، no vengas، no lo hagas."
+],
+[
+"p",
+"مع usted: no hable، no coma. مع nosotros: no hablemos. مع vosotros: no habléis."
+],
+[
+"h",
+"الضمائر في النفي"
+],
+[
+"p",
+"الضمير بييجي قبل الفعل: No me lo digas (ماتقولّهوليش)، No se lo cuentes (ماتحكيهولوش)."
+],
+[
+"h",
+"أوامر شاذة (مع tú)"
+],
+[
+"t",
+[
+[
+"الفعل",
+"الإثبات",
+"النفي"
+],
+[
+"hacer",
+"haz",
+"no hagas"
+],
+[
+"ir",
+"ve",
+"no vayas"
+],
+[
+"ser",
+"sé",
+"no seas"
+],
+[
+"tener",
+"ten",
+"no tengas"
+],
+[
+"dar",
+"da",
+"no des"
+],
+[
+"saber",
+"sabe",
+"no sepas"
+]
+]
+],
+[
+"ex",
+[
+[
+"No hables tan rápido.",
+"ماتتكلمش بسرعة كده."
+],
+[
+"No te preocupes por eso.",
+"ماتقلقش من ده."
+],
+[
+"No se lo digas a nadie.",
+"ماتقولّهوش لحد."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«ماتتكلمش بسرعة»",
+"opts": [
+"No hables tan rápido.",
+"No hablas tan rápido.",
+"No hablar tan rápido."
+],
+"a": 0,
+"why": "الأمر المنفي مع tú بياخد subjuntivo: no hables."
+},
+{
+"q": "«ماتقلقش»",
+"opts": [
+"No te preocupes.",
+"No te preocupas.",
+"No preocupes."
+],
+"a": 0,
+"why": "preocuparse انعكاسي، والنفي: no te preocupes."
+},
+{
+"q": "«ماتحكيهولوش»",
+"opts": [
+"No se lo cuentes.",
+"No le lo cuentes.",
+"No cuentes se lo."
+],
+"a": 0,
+"why": "الضمائر قبل الفعل في النفي، وle + lo = se lo."
+},
+{
+"q": "نفي الأمر من «ir» مع tú",
+"opts": [
+"no vayas",
+"no vas",
+"no ve"
+],
+"a": 0,
+"why": "ir شاذ في النفي: no vayas."
+},
+{
+"q": "«متخافش» (من tener miedo)",
+"opts": [
+"No tengas miedo.",
+"No tienes miedo.",
+"No tener miedo."
+],
+"a": 0,
+"why": "الأمر المنفي من tener مع tú = no tengas."
+}
+]
+},
+{
+"id": "verbos-preposicion",
+"title": "أفعال بحرف جر ثابت: pensar en, depender de",
+"lv": "B1",
+"summary": "كل فعل ليه حرف جر بيلزمه. الغلط في الحرف بيلخبط المعنى، والحفظ هنا ضروري.",
+"blocks": [
+[
+"h",
+"أشهر الأفعال"
+],
+[
+"t",
+[
+[
+"الفعل",
+"الحرف",
+"المعنى"
+],
+[
+"pensar en",
+"en",
+"يفكر في"
+],
+[
+"depender de",
+"de",
+"يعتمد على"
+],
+[
+"insistir en",
+"en",
+"يصر على"
+],
+[
+"soñar con",
+"con",
+"يحلم بـ"
+],
+[
+"casarse con",
+"con",
+"يتجوز"
+],
+[
+"confiar en",
+"en",
+"يثق في"
+],
+[
+"acordarse de",
+"de",
+"يفتكر"
+],
+[
+"olvidarse de",
+"de",
+"ينسى"
+]
+]
+],
+[
+"h",
+"نماذج"
+],
+[
+"p",
+"Estoy pensando en cambiar de trabajo (بفكر أغيّر شغلي)."
+],
+[
+"p",
+"Todo depende del tiempo (كله بيعتمد على الجو). لاحظ de + el = del."
+],
+[
+"p",
+"Me acuerdo de aquel verano (فاكر الصيف ده)."
+],
+[
+"ex",
+[
+[
+"Depende del precio.",
+"بيعتمد على السعر."
+],
+[
+"Sueño con viajar a Japón.",
+"بحلم أسافر اليابان."
+],
+[
+"Confío en ti.",
+"بثق فيك."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«بيعتمد على السعر»",
+"opts": [
+"Depende del precio.",
+"Depende en el precio.",
+"Depende de el precio."
+],
+"a": 0,
+"why": "depender de + el = del، والحرف de مش en."
+},
+{
+"q": "«بفكر أغيّر شغلي»",
+"opts": [
+"Estoy pensando en cambiar de trabajo.",
+"Estoy pensando de cambiar de trabajo.",
+"Estoy pensando cambiar de trabajo."
+],
+"a": 0,
+"why": "pensar en + مصدر: pensando en cambiar."
+},
+{
+"q": "«بحلم أسافر اليابان»",
+"opts": [
+"Sueño con viajar a Japón.",
+"Sueño de viajar a Japón.",
+"Sueño en viajar a Japón."
+],
+"a": 0,
+"why": "soñar con: sueño con viajar."
+},
+{
+"q": "«فاكر الصيف ده»",
+"opts": [
+"Me acuerdo de aquel verano.",
+"Me acuerdo aquel verano.",
+"Me recuerdo de aquel verano."
+],
+"a": 0,
+"why": "acordarse de + اسم. و«recordar» بتاخد المفعول من غير de."
+},
+{
+"q": "«بثق فيك»",
+"opts": [
+"Confío en ti.",
+"Confío de ti.",
+"Confío a ti."
+],
+"a": 0,
+"why": "confiar en: confío en ti."
+}
+]
+},
+{
+"id": "cada-vez",
+"title": "التدرج: cada vez más, cada vez menos",
+"lv": "B1",
+"summary": "إزاي تقول «بقى أكتر وأكتر» أو «كل ما... كل ما». تراكيب بتخلي وصفك أدق.",
+"blocks": [
+[
+"h",
+"التراكيب"
+],
+[
+"t",
+[
+[
+"التركيب",
+"المعنى",
+"مثال"
+],
+[
+"cada vez más",
+"بقى أكتر وأكتر",
+"El español es cada vez más fácil."
+],
+[
+"cada vez menos",
+"بقى أقل وأقل",
+"Salgo cada vez menos."
+],
+[
+"cuanto más... más",
+"كل ما... أكتر",
+"Cuanto más practico, mejor hablo."
+],
+[
+"cada vez mejor",
+"بقى أحسن",
+"Hablo cada vez mejor."
+]
+]
+],
+[
+"h",
+"ملاحظات"
+],
+[
+"p",
+"«cada vez» لوحدها معناها «كل مرة»: Cada vez que vengo, hay más gente (كل مرة باجي، الناس بتزيد)."
+],
+[
+"p",
+"«cuanto más... más» لازم يكون في الجزء التاني صفة مقارنة: cuanto más leo, más aprendo."
+],
+[
+"ex",
+[
+[
+"Cada vez hablo mejor español.",
+"بقيت بتكلم إسباني أحسن."
+],
+[
+"Cuanto más leo, más aprendo.",
+"كل ما أقرا أكتر، أتعلم أكتر."
+],
+[
+"Cada vez hay más turistas.",
+"بقى فيه سياح أكتر وأكتر."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«بقيت بتكلم إسباني أحسن»",
+"opts": [
+"Cada vez hablo mejor español.",
+"Cada vez hablo más bueno español.",
+"Cada vez hablo mejor español cada día."
+],
+"a": 0,
+"why": "«أحسن» = mejor، مش «más bueno»، و«cada vez» كافية من غير تكرار."
+},
+{
+"q": "«كل ما أقرا أكتر، أتعلم أكتر»",
+"opts": [
+"Cuanto más leo, más aprendo.",
+"Cuanto leo más, aprendo más.",
+"Cuanto más leo, mucho aprendo."
+],
+"a": 0,
+"why": "التركيب: cuanto más + فعل، más + فعل."
+},
+{
+"q": "«بقى فيه سياح أكتر»",
+"opts": [
+"Cada vez hay más turistas.",
+"Cada vez hay muchos turistas.",
+"Cada vez hay más turista."
+],
+"a": 0,
+"why": "cada vez + más + اسم جمع: más turistas."
+},
+{
+"q": "«كل مرة باجي، الناس بتزيد»",
+"opts": [
+"Cada vez que vengo, hay más gente.",
+"Cada vez vengo, hay más gente.",
+"Cada vez que vengo, hay mucha gente."
+],
+"a": 0,
+"why": "«كل مرة» = cada vez que + فعل."
+},
+{
+"q": "«بقيت بخرج أقل»",
+"opts": [
+"Salgo cada vez menos.",
+"Salgo cada vez poco.",
+"Salgo menos cada vez más."
+],
+"a": 0,
+"why": "cada vez menos = بقى أقل وأقل."
+}
+]
+}
+]

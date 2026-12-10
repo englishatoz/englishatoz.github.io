@@ -1,0 +1,494 @@
+[
+{
+"id": "entrevista",
+"title": "مقابلة شغل",
+"intro": "مستوى B1: مقابلة عمل قصيرة. ركّز على الخبرة والمهارات والجواب عن الأسئلة الصعبة.",
+"lv": "B1",
+"lines": [
+{
+"es": "Buenos días, siéntese. Cuénteme un poco sobre usted.",
+"ar": "صباح الخير، اتفضل اقعد. احكيلي شوية عن نفسك.",
+"a": "t-buenos-dias-sientese-cuenteme-un-poco-sobre-usted",
+"s": "t-buenos-dias-sientese-cuenteme-un-poco-sobre-usted-slow"
+},
+{
+"es": "Llevo cinco años trabajando en atención al cliente.",
+"ar": "بقالي خمس سنين بشتغل في خدمة العملاء.",
+"a": "t-llevo-cinco-anos-trabajando-en-atencion-al-cliente",
+"s": "t-llevo-cinco-anos-trabajando-en-atencion-al-cliente-slow"
+},
+{
+"es": "¿Por qué quiere cambiar de trabajo?",
+"ar": "ليه عايز تغيّر شغلك؟",
+"a": "t-por-que-quiere-cambiar-de-trabajo",
+"s": "t-por-que-quiere-cambiar-de-trabajo-slow"
+},
+{
+"es": "Porque busco nuevos retos y quiero aprender más.",
+"ar": "لأني بدور على تحديات جديدة وعايز أتعلم أكتر.",
+"a": "t-porque-busco-nuevos-retos-y-quiero-aprender-mas",
+"s": "t-porque-busco-nuevos-retos-y-quiero-aprender-mas-slow"
+},
+{
+"es": "¿Cuáles son sus puntos fuertes?",
+"ar": "إيه نقاط قوتك؟",
+"a": "t-cuales-son-sus-puntos-fuertes",
+"s": "t-cuales-son-sus-puntos-fuertes-slow"
+},
+{
+"es": "Soy organizado y trabajo bien en equipo.",
+"ar": "أنا منظّم وبشتغل كويس في فريق.",
+"a": "t-soy-organizado-y-trabajo-bien-en-equipo",
+"s": "t-soy-organizado-y-trabajo-bien-en-equipo-slow"
+},
+{
+"es": "Muy bien. Le llamaremos la semana que viene.",
+"ar": "تمام أوي. هنتصل بيك الأسبوع الجاي.",
+"a": "t-muy-bien-le-llamaremos-la-semana-que-viene",
+"s": "t-muy-bien-le-llamaremos-la-semana-que-viene-slow"
+}
+],
+"qs": [
+{
+"q": "المتقدم بقاله قد إيه بيشتغل في خدمة العملاء؟",
+"opts": [
+"خمس سنين",
+"سنتين",
+"عشر سنين"
+],
+"a": 0,
+"why": "قال «Llevo cinco años trabajando» يعني بقاله خمس سنين."
+},
+{
+"q": "ليه عايز يغيّر شغله؟",
+"opts": [
+"عشان عايز تحديات جديدة ويتعلم أكتر",
+"عشان المرتب بس",
+"عشان زمايله"
+],
+"a": 0,
+"why": "قال «busco nuevos retos y quiero aprender más» يعني تحديات جديدة وتعلم أكتر."
+},
+{
+"q": "الشركة هترد إمتى؟",
+"opts": [
+"الأسبوع الجاي",
+"بكرة",
+"الشهر الجاي"
+],
+"a": 0,
+"why": "قال «Le llamaremos la semana que viene» يعني هنتصل الأسبوع الجاي."
+}
+],
+"full": {
+"a": "f-buenos-dias-sientese-cuenteme-un-poco",
+"s": "f-buenos-dias-sientese-cuenteme-un-poco-slow"
+}
+},
+{
+"id": "banco",
+"title": "في البنك",
+"intro": "مستوى B1: تفتح حساب أو تطلب قرض وتفهم الشروط. مفردات مالية عملية.",
+"lv": "B1",
+"lines": [
+{
+"es": "Buenos días, quería abrir una cuenta.",
+"ar": "صباح الخير، كنت عايز أفتح حساب.",
+"a": "t-buenos-dias-queria-abrir-una-cuenta",
+"s": "t-buenos-dias-queria-abrir-una-cuenta-slow"
+},
+{
+"es": "¿Es para nómina o una cuenta normal?",
+"ar": "حساب مرتب ولا حساب عادي؟",
+"a": "t-es-para-nomina-o-una-cuenta-normal",
+"s": "t-es-para-nomina-o-una-cuenta-normal-slow"
+},
+{
+"es": "Para nómina, porque mi empresa paga ahí.",
+"ar": "حساب مرتب، لأن شركتي بتحوّل عليه.",
+"a": "t-para-nomina-porque-mi-empresa-paga-ahi",
+"s": "t-para-nomina-porque-mi-empresa-paga-ahi-slow"
+},
+{
+"es": "Muy bien. ¿Quiere tarjeta de débito?",
+"ar": "تمام. عايز كارت خصم؟",
+"a": "t-muy-bien-quiere-tarjeta-de-debito",
+"s": "t-muy-bien-quiere-tarjeta-de-debito-slow"
+},
+{
+"es": "Sí, pero sin comisiones si es posible.",
+"ar": "أيوه، بس من غير عمولات لو ممكن.",
+"a": "t-si-pero-sin-comisiones-si-es-posible",
+"s": "t-si-pero-sin-comisiones-si-es-posible-slow"
+},
+{
+"es": "Puede sacar dinero gratis en todos nuestros cajeros.",
+"ar": "تقدر تسحب فلوس مجاناً من كل ماكيناتنا.",
+"a": "t-puede-sacar-dinero-gratis-en-todos-nuestros-cajeros",
+"s": "t-puede-sacar-dinero-gratis-en-todos-nuestros-cajeros-slow"
+}
+],
+"qs": [
+{
+"q": "العميل بيفتح حساب إيه؟",
+"opts": [
+"حساب مرتب",
+"حساب توفير",
+"حساب مشترك"
+],
+"a": 0,
+"why": "قال «Para nómina» يعني حساب مرتب."
+},
+{
+"q": "طلب إيه في الكارت؟",
+"opts": [
+"من غير عمولات",
+"بتأمين",
+"بحد سحب عالي"
+],
+"a": 0,
+"why": "قال «sin comisiones si es posible» يعني من غير عمولات."
+},
+{
+"q": "السحب المجاني فين؟",
+"opts": [
+"في كل ماكينات البنك",
+"في أي ماكينة في العالم",
+"في الفرع بس"
+],
+"a": 0,
+"why": "قال «en todos nuestros cajeros» يعني في كل ماكيناتهم."
+}
+],
+"full": {
+"a": "f-buenos-dias-queria-abrir-una-cuenta-e",
+"s": "f-buenos-dias-queria-abrir-una-cuenta-e-slow"
+}
+},
+{
+"id": "reclamacion",
+"title": "شكوى في فندق",
+"intro": "مستوى B1: تشتكي من مشكلة في الفندق وتطلب حل واضح من غير ما تفقد أعصابك.",
+"lv": "B1",
+"lines": [
+{
+"es": "Buenas tardes, ¿en qué puedo ayudarle?",
+"ar": "مساء الخير، أقدر أساعدك في إيه؟",
+"a": "t-buenas-tardes-en-que-puedo-ayudarle",
+"s": "t-buenas-tardes-en-que-puedo-ayudarle-slow"
+},
+{
+"es": "La habitación tiene un problema: el aire acondicionado no funciona.",
+"ar": "الأوضة فيها مشكلة: التكييف مش شغال.",
+"a": "t-la-habitacion-tiene-un-problema-el-aire-acondicionado-no-f",
+"s": "t-la-habitacion-tiene-un-problema-el-aire-acondicionado-no-f-slow"
+},
+{
+"es": "Lo siento mucho. ¿Ha intentado encenderlo otra vez?",
+"ar": "معلش جداً. حاولت تشغّله تاني؟",
+"a": "t-lo-siento-mucho-ha-intentado-encenderlo-otra-vez",
+"s": "t-lo-siento-mucho-ha-intentado-encenderlo-otra-vez-slow"
+},
+{
+"es": "Sí, y he hablado con recepción hace una hora.",
+"ar": "أيوه، واتكلمت مع الريسبشن من ساعة.",
+"a": "t-si-y-he-hablado-con-recepcion-hace-una-hora",
+"s": "t-si-y-he-hablado-con-recepcion-hace-una-hora-slow"
+},
+{
+"es": "Le ofrezco cambiar de habitación ahora mismo.",
+"ar": "أعرض عليك تغيّر أوضتك دلوقتي.",
+"a": "t-le-ofrezco-cambiar-de-habitacion-ahora-mismo",
+"s": "t-le-ofrezco-cambiar-de-habitacion-ahora-mismo-slow"
+},
+{
+"es": "Me parece bien, pero necesito ayuda con las maletas.",
+"ar": "ده كويس، بس محتاج مساعدة في الشنط.",
+"a": "t-me-parece-bien-pero-necesito-ayuda-con-las-maletas",
+"s": "t-me-parece-bien-pero-necesito-ayuda-con-las-maletas-slow"
+}
+],
+"qs": [
+{
+"q": "المشكلة في الأوضة إيه؟",
+"opts": [
+"التكييف مش شغال",
+"الماية مقطوعة",
+"الشباك مكسور"
+],
+"a": 0,
+"why": "قال «el aire acondicionado no funciona» يعني التكييف مش شغال."
+},
+{
+"q": "اشتكى قبل كده؟",
+"opts": [
+"أيوه، اتكلم مع الريسبشن من ساعة",
+"لأ، دي أول مرة",
+"اتكلم مع المدير"
+],
+"a": 0,
+"why": "قال «he hablado con recepción hace una hora» يعني اتكلم مع الريسبشن من ساعة."
+},
+{
+"q": "الحل اللي اتعرض إيه؟",
+"opts": [
+"تغيير الأوضة",
+"خصم على الفاتورة",
+"إلغاء الحجز"
+],
+"a": 0,
+"why": "قال «Le ofrezco cambiar de habitación» يعني يغيّر الأوضة."
+}
+],
+"full": {
+"a": "f-buenas-tardes-en-que-puedo-ayudarle-l",
+"s": "f-buenas-tardes-en-que-puedo-ayudarle-l-slow"
+}
+},
+{
+"id": "curso",
+"title": "تليفون عن كورس",
+"intro": "مستوى B1: بتسأل عن كورس: المواعيد، السعر، والمستوى المطلوب.",
+"lv": "B1",
+"lines": [
+{
+"es": "Academia Cervantes, ¿dígame?",
+"ar": "أكاديمية ثيربانتس، ألو؟",
+"a": "t-academia-cervantes-digame",
+"s": "t-academia-cervantes-digame-slow"
+},
+{
+"es": "Hola, llamo para pedir información sobre el curso de español.",
+"ar": "أهلاً، بتصل أسأل عن كورس الإسباني.",
+"a": "t-hola-llamo-para-pedir-informacion-sobre-el-curso-de-espano",
+"s": "t-hola-llamo-para-pedir-informacion-sobre-el-curso-de-espano-slow"
+},
+{
+"es": "Tenemos cursos intensivos y cursos de dos días por semana.",
+"ar": "عندنا كورسات مكثفة وكورسات يومين في الأسبوع.",
+"a": "t-tenemos-cursos-intensivos-y-cursos-de-dos-dias-por-semana",
+"s": "t-tenemos-cursos-intensivos-y-cursos-de-dos-dias-por-semana-slow"
+},
+{
+"es": "Me interesa el intensivo. ¿Cuánto dura?",
+"ar": "بيهمّني المكثف. مدته قد إيه؟",
+"a": "t-me-interesa-el-intensivo-cuanto-dura",
+"s": "t-me-interesa-el-intensivo-cuanto-dura-slow"
+},
+{
+"es": "Dura seis semanas y son cuatro horas al día.",
+"ar": "مدته ست أسابيع وأربع ساعات في اليوم.",
+"a": "t-dura-seis-semanas-y-son-cuatro-horas-al-dia",
+"s": "t-dura-seis-semanas-y-son-cuatro-horas-al-dia-slow"
+},
+{
+"es": "¿Hay que hacer una prueba de nivel?",
+"ar": "لازم أعمل اختبار مستوى؟",
+"a": "t-hay-que-hacer-una-prueba-de-nivel",
+"s": "t-hay-que-hacer-una-prueba-de-nivel-slow"
+},
+{
+"es": "Sí, es gratuita y dura veinte minutos.",
+"ar": "أيوه، مجاني ومدته عشرين دقيقة.",
+"a": "t-si-es-gratuita-y-dura-veinte-minutos",
+"s": "t-si-es-gratuita-y-dura-veinte-minutos-slow"
+}
+],
+"qs": [
+{
+"q": "المتصل مهتم بأنهي كورس؟",
+"opts": [
+"المكثف",
+"يومين في الأسبوع",
+"كورس الأطفال"
+],
+"a": 0,
+"why": "قال «Me interesa el intensivo» يعني بيهمّه المكثف."
+},
+{
+"q": "الكورس المكثف مدته قد إيه؟",
+"opts": [
+"ست أسابيع",
+"أربع أسابيع",
+"ست أيام"
+],
+"a": 0,
+"why": "قال «Dura seis semanas» يعني ست أسابيع."
+},
+{
+"q": "اختبار المستوى بكام؟",
+"opts": [
+"مجاني",
+"عشرين يورو",
+"أربعين يورو"
+],
+"a": 0,
+"why": "قال «es gratuita» يعني مجاني، والعشرين دي مدة الاختبار بالدقايق."
+}
+],
+"full": {
+"a": "f-academia-cervantes-digame-hola-llamo",
+"s": "f-academia-cervantes-digame-hola-llamo-slow"
+}
+},
+{
+"id": "mudanza",
+"title": "قرار الانتقال لمدينة تانية",
+"intro": "مستوى B1: حوار بين اتنين عن الانتقال للشغل: الإيجابيات والسلبيات والقرار.",
+"lv": "B1",
+"lines": [
+{
+"es": "¿Has pensado ya si vas a aceptar el trabajo en Bilbao?",
+"ar": "فكرت خلاص لو هتقبل الشغل في بلباو؟",
+"a": "t-has-pensado-ya-si-vas-a-aceptar-el-trabajo-en-bilbao",
+"s": "t-has-pensado-ya-si-vas-a-aceptar-el-trabajo-en-bilbao-slow"
+},
+{
+"es": "Todavía no. Por un lado, el sueldo es mejor; por otro, hace mucho frío.",
+"ar": "لسه. من ناحية المرتب أحسن، ومن ناحية تانية الجو برد أوي.",
+"a": "t-todavia-no-por-un-lado-el-sueldo-es-mejor-por-otro-hace-mu",
+"s": "t-todavia-no-por-un-lado-el-sueldo-es-mejor-por-otro-hace-mu-slow"
+},
+{
+"es": "¿Y tu familia qué dice?",
+"ar": "وعيلتك بتقول إيه؟",
+"a": "t-y-tu-familia-que-dice",
+"s": "t-y-tu-familia-que-dice-slow"
+},
+{
+"es": "Mi mujer está de acuerdo, pero los niños tendrían que cambiar de colegio.",
+"ar": "مراتي موافقة، بس العيال لازم يغيّروا المدرسة.",
+"a": "t-mi-mujer-esta-de-acuerdo-pero-los-ninos-tendrian-que-cambi",
+"s": "t-mi-mujer-esta-de-acuerdo-pero-los-ninos-tendrian-que-cambi-slow"
+},
+{
+"es": "Eso es lo más difícil, sobre todo para el pequeño.",
+"ar": "دي أصعب حاجة، خصوصاً للصغير.",
+"a": "t-eso-es-lo-mas-dificil-sobre-todo-para-el-pequeno",
+"s": "t-eso-es-lo-mas-dificil-sobre-todo-para-el-pequeno-slow"
+},
+{
+"es": "Ya, pero si no lo intentamos, nunca lo sabremos.",
+"ar": "أيوه، بس لو ما حاولناش، مش هنعرف أبداً.",
+"a": "t-ya-pero-si-no-lo-intentamos-nunca-lo-sabremos",
+"s": "t-ya-pero-si-no-lo-intentamos-nunca-lo-sabremos-slow"
+}
+],
+"qs": [
+{
+"q": "الشغل الجديد فيه إيه أحسن؟",
+"opts": [
+"المرتب",
+"الجو",
+"المواصلات"
+],
+"a": 0,
+"why": "قال «el sueldo es mejor» يعني المرتب أحسن."
+},
+{
+"q": "المشكلة الأساسية إيه؟",
+"opts": [
+"العيال لازم يغيّروا المدرسة",
+"المرتب قليل",
+"مفيش شقة"
+],
+"a": 0,
+"why": "قال «los niños tendrían que cambiar de colegio» يعني العيال لازم يغيّروا المدرسة."
+},
+{
+"q": "قراره النهائي إيه؟",
+"opts": [
+"لسه ما قررش، بس ميال يجرب",
+"رافض خلاص",
+"قبل خلاص"
+],
+"a": 0,
+"why": "قال «si no lo intentamos, nunca lo sabremos» يعني لسه بيشجع الفكرة، والقرار مش نهائي."
+}
+],
+"full": {
+"a": "f-has-pensado-ya-si-vas-a-aceptar-el-trab",
+"s": "f-has-pensado-ya-si-vas-a-aceptar-el-trab-slow"
+}
+},
+{
+"id": "medio-ambiente",
+"title": "نقاش عن البيئة",
+"intro": "مستوى B1: نقاش هادي عن التلوث والحلول. جمل بتستخدمها في أي حوار عن موضوع عام.",
+"lv": "B1",
+"lines": [
+{
+"es": "¿Tú crees que la situación del medio ambiente está mejorando?",
+"ar": "شايف إن حالة البيئة بتتحسن؟",
+"a": "t-tu-crees-que-la-situacion-del-medio-ambiente-esta-mejorand",
+"s": "t-tu-crees-que-la-situacion-del-medio-ambiente-esta-mejorand-slow"
+},
+{
+"es": "En algunas cosas sí, pero la contaminación de las ciudades sigue igual.",
+"ar": "في حاجات أيوه، بس تلوث المدن زي ما هو.",
+"a": "t-en-algunas-cosas-si-pero-la-contaminacion-de-las-ciudades-",
+"s": "t-en-algunas-cosas-si-pero-la-contaminacion-de-las-ciudades--slow"
+},
+{
+"es": "¿Y qué se puede hacer?",
+"ar": "وإيه اللي ينفع نعمله؟",
+"a": "t-y-que-se-puede-hacer",
+"s": "t-y-que-se-puede-hacer-slow"
+},
+{
+"es": "En mi opinión, hay que invertir más en transporte público.",
+"ar": "في رأيي، لازم نستثمر أكتر في المواصلات العامة.",
+"a": "t-en-mi-opinion-hay-que-invertir-mas-en-transporte-publico",
+"s": "t-en-mi-opinion-hay-que-invertir-mas-en-transporte-publico-slow"
+},
+{
+"es": "Estoy de acuerdo, aunque también depende de cada persona.",
+"ar": "موافق، رغم إن ده كمان بيعتمد على كل شخص.",
+"a": "t-estoy-de-acuerdo-aunque-tambien-depende-de-cada-persona",
+"s": "t-estoy-de-acuerdo-aunque-tambien-depende-de-cada-persona-slow"
+},
+{
+"es": "Claro, si todos recicláramos, sería más fácil.",
+"ar": "أكيد، لو كلنا نعمل إعادة تدوير، كان أسهل.",
+"a": "t-claro-si-todos-reciclaramos-seria-mas-facil",
+"s": "t-claro-si-todos-reciclaramos-seria-mas-facil-slow"
+}
+],
+"qs": [
+{
+"q": "رأيه في تلوث المدن إيه؟",
+"opts": [
+"لسه زي ما هو",
+"اتحسن كتير",
+"بقى أخطر من الأول"
+],
+"a": 0,
+"why": "قال «la contaminación de las ciudades sigue igual» يعني لسه زي ما هو."
+},
+{
+"q": "اقترح حل إيه؟",
+"opts": [
+"الاستثمار في المواصلات العامة",
+"زيادة المصانع",
+"منع السيارات خالص"
+],
+"a": 0,
+"why": "قال «hay que invertir más en transporte público» يعني استثمار أكتر في المواصلات العامة."
+},
+{
+"q": "الاتنين متفقين على إيه؟",
+"opts": [
+"إن الموضوع بيعتمد على كل شخص كمان",
+"إن الحل في أوروبا بس",
+"إن مفيش حل"
+],
+"a": 0,
+"why": "قال «también depende de cada persona» يعني بيعتمد على كل شخص."
+}
+],
+"full": {
+"a": "f-tu-crees-que-la-situacion-del-medio-amb",
+"s": "f-tu-crees-que-la-situacion-del-medio-amb-slow"
+}
+}
+]

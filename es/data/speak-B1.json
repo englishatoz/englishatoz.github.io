@@ -1,0 +1,490 @@
+[
+{
+"id": "opinion",
+"title": "تعبر عن رأيك",
+"intro": "مستوى B1: إزاي تدّي رأيك وتوافق أو تختلف بأدب، وده أهم مهارة في محادثة مستوى B1.",
+"lv": "B1",
+"phrases": [
+{
+"es": "En mi opinión, es una buena idea.",
+"ar": "في رأيي، دي فكرة حلوة.",
+"tip": "«en mi opinión» أسهل مقدمة لرأي، وبتشتغل في أي موضوع.",
+"a": "p-en-mi-opinion-es-una-buena-idea",
+"s": "p-en-mi-opinion-es-una-buena-idea-slow"
+},
+{
+"es": "Estoy de acuerdo hasta cierto punto.",
+"ar": "موافق لحد معين.",
+"tip": "«hasta cierto punto» بتخليك توافق جزئياً من غير ما ترفض خالص.",
+"a": "p-estoy-de-acuerdo-hasta-cierto-punto",
+"s": "p-estoy-de-acuerdo-hasta-cierto-punto-slow"
+},
+{
+"es": "No estoy seguro de eso, pero entiendo tu punto.",
+"ar": "مش متأكد من ده، بس فاهم وجهة نظرك.",
+"tip": "الاختلاف المهذب بيبدأ بالاعتراف برأي التاني.",
+"a": "p-no-estoy-seguro-de-eso-pero-entiendo-tu-punto",
+"s": "p-no-estoy-seguro-de-eso-pero-entiendo-tu-punto-slow"
+},
+{
+"es": "Por un lado..., por otro lado...",
+"ar": "من ناحية... ومن ناحية تانية...",
+"tip": "ده التركيب اللي بيبني إجابة متوازنة في الامتحان والمحادثة.",
+"a": "p-por-un-lado-por-otro-lado",
+"s": "p-por-un-lado-por-otro-lado-slow"
+}
+],
+"tips": [
+"«creo que» + indicativo: creo que es verdad. أما «no creo que» + subjuntivo: no creo que sea verdad."
+],
+"qs": [
+{
+"q": "إزاي تقول رأيك في موضوع؟",
+"opts": [
+"En mi opinión, es una buena idea.",
+"Yo soy la opinión.",
+"Para mí idea es."
+],
+"a": 0,
+"why": "«en mi opinión» هي الصيغة الصح."
+},
+{
+"q": "إزاي توافق جزئياً؟",
+"opts": [
+"Estoy de acuerdo hasta cierto punto.",
+"Estoy completamente no.",
+"No estoy nada de acuerdo contigo."
+],
+"a": 0,
+"why": "«hasta cierto punto» = لحد معين، ودي صيغة موافقة جزئية."
+}
+]
+},
+{
+"id": "disculparse",
+"title": "تعتذر وتشرح",
+"intro": "مستوى B1: اعتذار مقنع: تعتذر، تشرح السبب، وتقترح حل.",
+"lv": "B1",
+"phrases": [
+{
+"es": "Perdona por llegar tarde, había mucho tráfico.",
+"ar": "معلش إني اتأخرت، كان فيه زحمة كتير.",
+"tip": "الاعتذار + السبب في جملة واحدة أسلوب طبيعي جداً.",
+"a": "p-perdona-por-llegar-tarde-habia-mucho-trafico",
+"s": "p-perdona-por-llegar-tarde-habia-mucho-trafico-slow"
+},
+{
+"es": "No fue mi intención molestarte.",
+"ar": "مكانش قصدي أضايقك.",
+"tip": "«no fue mi intención» بتخفف الموقف أكتر من «perdón» لوحدها.",
+"a": "p-no-fue-mi-intencion-molestarte",
+"s": "p-no-fue-mi-intencion-molestarte-slow"
+},
+{
+"es": "Te pido disculpas por el malentendido.",
+"ar": "بعتذرلك عن سوء الفهم.",
+"tip": "«te pido disculpas» رسمية شوية ومناسبة للشغل.",
+"a": "p-te-pido-disculpas-por-el-malentendido",
+"s": "p-te-pido-disculpas-por-el-malentendido-slow"
+},
+{
+"es": "Para compensarte, invito yo esta vez.",
+"ar": "عشان أعوّضك، أنا اللي هحاسب المرة دي.",
+"tip": "«para compensarte» بتقفل الاعتذار بفعل مش بكلام.",
+"a": "p-para-compensarte-invito-yo-esta-vez",
+"s": "p-para-compensarte-invito-yo-esta-vez-slow"
+}
+],
+"tips": [
+"الاعتذار في الإسباني بيبقى أقوى لو فيه فعل: «perdona», «disculpa», مش بس كلمة «perdón»."
+],
+"qs": [
+{
+"q": "إزاي تعتذر عن التأخير وتشرح السبب؟",
+"opts": [
+"Perdona por llegar tarde, había mucho tráfico.",
+"Perdona llegar tarde, hay tráfico.",
+"Lo siento el tráfico tarde."
+],
+"a": 0,
+"why": "«perdona por + مصدر» + السبب في الماضي: había mucho tráfico."
+},
+{
+"q": "إزاي تقول مكانش قصدي؟",
+"opts": [
+"No fue mi intención molestarte.",
+"No fue mi intensión molestarte.",
+"No quise no molestarte."
+],
+"a": 0,
+"why": "«intención» بالـ c، و«no fue mi intención» هي الصيغة الصح."
+}
+]
+},
+{
+"id": "consejo",
+"title": "تنصح حد",
+"intro": "مستوى B1: تدّي نصيحة لصاحبك بتراكيب مختلفة، من اللطيف للصريح.",
+"lv": "B1",
+"phrases": [
+{
+"es": "Yo en tu lugar hablaría con ella.",
+"ar": "أنا لو مكانك هتكلم معاها.",
+"tip": "«yo en tu lugar» + شرطية = أسهل طريقة لنصيحة من غير أمر.",
+"a": "p-yo-en-tu-lugar-hablaria-con-ella",
+"s": "p-yo-en-tu-lugar-hablaria-con-ella-slow"
+},
+{
+"es": "¿Has pensado en cambiar de trabajo?",
+"ar": "فكرت تغيّر شغلك؟",
+"tip": "السؤال نصيحة مؤدبة، مش أمر مباشر.",
+"a": "p-has-pensado-en-cambiar-de-trabajo",
+"s": "p-has-pensado-en-cambiar-de-trabajo-slow"
+},
+{
+"es": "Deberías descansar un poco más.",
+"ar": "لازم ترتاح شوية أكتر.",
+"tip": "«deberías» = لازم/الأحسن، أهدى من «tienes que».",
+"a": "p-deberias-descansar-un-poco-mas",
+"s": "p-deberias-descansar-un-poco-mas-slow"
+},
+{
+"es": "Si yo fuera tú, no lo haría.",
+"ar": "أنا لو كنت مكانك، مكنتش عملته.",
+"tip": "«si yo fuera tú» + شرطية، بتقدر تنصح وتختلف بأدب.",
+"a": "p-si-yo-fuera-tu-no-lo-haria",
+"s": "p-si-yo-fuera-tu-no-lo-haria-slow"
+}
+],
+"tips": [
+"«tienes que» أمر، و«deberías» نصيحة. الفرق بسيط في الكلمات وكبير في النبرة."
+],
+"qs": [
+{
+"q": "إزاي تنصح صاحبك بأدب؟",
+"opts": [
+"Yo en tu lugar hablaría con ella.",
+"Habla con ella ahora.",
+"Tienes que hablar con ella."
+],
+"a": 0,
+"why": "«yo en tu lugar + شرطية» أهدى نصيحة، والباقي أوامر."
+},
+{
+"q": "إيه الفرق بين deberías وtienes que؟",
+"opts": [
+"deberías نصيحة، tienes que إلزام",
+"مفيش فرق",
+"tienes que أهدى"
+],
+"a": 0,
+"why": "deberías ألطف، وtienes que إلزام مباشر."
+}
+]
+},
+{
+"id": "quejarse-formal",
+"title": "شكوى رسمية بالتليفون",
+"intro": "مستوى B1: شكوى رسمية: تعرّف بنفسك، تشرح المشكلة، وتطلب إجراء بميعاد.",
+"lv": "B1",
+"phrases": [
+{
+"es": "Buenos días, llamo por el pedido número 3402.",
+"ar": "صباح الخير، بتصل بخصوص الطلب رقم ٣٤٠٢.",
+"tip": "في الشكوى الرسمية ابدأ بالرقم أو المرجع فوراً.",
+"a": "p-buenos-dias-llamo-por-el-pedido-numero-3402",
+"s": "p-buenos-dias-llamo-por-el-pedido-numero-3402-slow"
+},
+{
+"es": "Hice el pedido hace dos semanas y todavía no ha llegado.",
+"ar": "عملت الطلب من أسبوعين ولسه ما وصلش.",
+"tip": "الماضي البسيط + todavía no = شرح مشكلة مستمرة.",
+"a": "p-hice-el-pedido-hace-dos-semanas-y-todavia-no-ha-llegado",
+"s": "p-hice-el-pedido-hace-dos-semanas-y-todavia-no-ha-llegado-slow"
+},
+{
+"es": "Me gustaría saber cuándo lo van a enviar.",
+"ar": "كنت عايز أعرف هتبعتوه إمتى.",
+"tip": "«me gustaría saber» طلب معلومات بأدب رسمي.",
+"a": "p-me-gustaria-saber-cuando-lo-van-a-enviar",
+"s": "p-me-gustaria-saber-cuando-lo-van-a-enviar-slow"
+},
+{
+"es": "Si no llega esta semana, tendré que cancelarlo.",
+"ar": "لو ما وصلش الأسبوع ده، هضطر ألغيه.",
+"tip": "التهديد المؤدب: si + presente، tendré que + مصدر.",
+"a": "p-si-no-llega-esta-semana-tendre-que-cancelarlo",
+"s": "p-si-no-llega-esta-semana-tendre-que-cancelarlo-slow"
+}
+],
+"tips": [
+"في الشكوى الرسمية، استخدم «usted» مش «tú»: ¿puede decirme...? مش ¿puedes decirme...?"
+],
+"qs": [
+{
+"q": "إزاي تبدأ شكوى رسمية بالتليفون؟",
+"opts": [
+"Buenos días, llamo por el pedido número 3402.",
+"¡Hola! Mi pedido no está.",
+"Dame mi pedido ahora."
+],
+"a": 0,
+"why": "البداية الرسمية: تحية + سبب المكالمة بالمرجع."
+},
+{
+"q": "إزاي تطلب إجراء بلطف؟",
+"opts": [
+"Me gustaría saber cuándo lo van a enviar.",
+"¿Cuándo lo enviáis? Ya.",
+"Enviádmelo ya."
+],
+"a": 0,
+"why": "«me gustaría saber» صيغة طلب معلومات مؤدبة ورسمية."
+}
+]
+},
+{
+"id": "contar-anecdota",
+"title": "تحكي موقف حصل",
+"intro": "مستوى B1: تحكي قصة قصيرة حصلت لك بترتيب واضح: البداية، المشكلة، والنهاية.",
+"lv": "B1",
+"phrases": [
+{
+"es": "El otro día me pasó algo curioso.",
+"ar": "اليوم التاني حصلي حاجة غريبة.",
+"tip": "«el otro día» بداية طبيعية لحكاية من غير تاريخ محدد.",
+"a": "p-el-otro-dia-me-paso-algo-curioso",
+"s": "p-el-otro-dia-me-paso-algo-curioso-slow"
+},
+{
+"es": "Estaba esperando el autobús cuando empezó a llover.",
+"ar": "كنت مستني الأتوبيس لما بدأت تشتي.",
+"tip": "الناقص + البسيط = خلفية وحدث، وده قلب الحكي الإسباني.",
+"a": "p-estaba-esperando-el-autobus-cuando-empezo-a-llover",
+"s": "p-estaba-esperando-el-autobus-cuando-empezo-a-llover-slow"
+},
+{
+"es": "Al final, tuve que volver a casa andando.",
+"ar": "في الآخر اضطريت أرجع البيت ماشي.",
+"tip": "«al final» بتقفل الحكاية وتقول النتيجة.",
+"a": "p-al-final-tuve-que-volver-a-casa-andando",
+"s": "p-al-final-tuve-que-volver-a-casa-andando-slow"
+},
+{
+"es": "Fue un día horrible, pero ahora me río.",
+"ar": "كان يوم وحش، بس دلوقتي بضحك.",
+"tip": "خاتمة بتعبير عن الإحساس بتخلي الحكاية طبيعية.",
+"a": "p-fue-un-dia-horrible-pero-ahora-me-rio",
+"s": "p-fue-un-dia-horrible-pero-ahora-me-rio-slow"
+}
+],
+"tips": [
+"لما تحكي، استخدم «estaba + gerundio» للخلفية و«de repente» أو «cuando» للحدث اللي قطعها."
+],
+"qs": [
+{
+"q": "إزاي تبدأ حكاية عن موقف حصل؟",
+"opts": [
+"El otro día me pasó algo curioso.",
+"Ayer pasará algo.",
+"Un día es curioso."
+],
+"a": 0,
+"why": "«el otro día me pasó algo» بداية طبيعية للحكاية."
+},
+{
+"q": "إزاي تصف الخلفية والحدث مع بعض؟",
+"opts": [
+"Estaba esperando cuando empezó a llover.",
+"Esperé cuando empezaba llover.",
+"Esperaba cuando empieza llover."
+],
+"a": 0,
+"why": "الخلفية بـ estaba + gerundio، والحدث بالماضي البسيط."
+}
+]
+},
+{
+"id": "negociar",
+"title": "تفاوض على سعر",
+"intro": "مستوى B1: تفاوض على سعر أو شرط بشكل مؤدب، وده مفيد في السوق والعقود.",
+"lv": "B1",
+"phrases": [
+{
+"es": "¿Sería posible un descuento si compro dos?",
+"ar": "ممكن خصم لو اشتريت اتنين؟",
+"tip": "«¿sería posible...?» تفاوض مؤدب جداً.",
+"a": "p-seria-posible-un-descuento-si-compro-dos",
+"s": "p-seria-posible-un-descuento-si-compro-dos-slow"
+},
+{
+"es": "Es un poco más de lo que quería gastar.",
+"ar": "ده أكتر شوية من اللي كنت عايز أصرفه.",
+"tip": "بتقول الميزانية من غير ما تقول رقم صريح.",
+"a": "p-es-un-poco-mas-de-lo-que-queria-gastar",
+"s": "p-es-un-poco-mas-de-lo-que-queria-gastar-slow"
+},
+{
+"es": "Si me lo deja en sesenta, me lo llevo.",
+"ar": "لو سيبتهولي بستين، هاخده.",
+"tip": "عرض شرطي واضح: si + presente، me lo llevo.",
+"a": "p-si-me-lo-deja-en-sesenta-me-lo-llevo",
+"s": "p-si-me-lo-deja-en-sesenta-me-lo-llevo-slow"
+},
+{
+"es": "Entonces lo dejamos, gracias de todas formas.",
+"ar": "يبقى نسيبه، شكراً على كل حال.",
+"tip": "الانسحاب المؤدب أقوى من الجدل، وبيحرّك السعر.",
+"a": "p-entonces-lo-dejamos-gracias-de-todas-formas",
+"s": "p-entonces-lo-dejamos-gracias-de-todas-formas-slow"
+}
+],
+"tips": [
+"في التفاوض ماتبدأش بالسعر اللي في دماغك، ابدأ أقل شوية وسيب مساحة."
+],
+"qs": [
+{
+"q": "إزاي تسأل عن خصم بأدب؟",
+"opts": [
+"¿Sería posible un descuento si compro dos?",
+"Descuento ahora.",
+"Es demasiado caro, baja el precio."
+],
+"a": 0,
+"why": "«¿sería posible...?» هي الصيغة المؤدبة للتفاوض."
+},
+{
+"q": "إزاي تعرض سعر نهائي؟",
+"opts": [
+"Si me lo deja en sesenta, me lo llevo.",
+"Sesenta o nada.",
+"Quiero sesenta euros."
+],
+"a": 0,
+"why": "العرض الشرطي: si + presente + التزام."
+}
+]
+},
+{
+"id": "presentar-queja-vecino",
+"title": "كلام مع الجار عن مشكلة",
+"intro": "مستوى B1: تتفاهم مع جارك عن مشكلة (دوشة، تسريب) من غير ما تفتح خناقة.",
+"lv": "B1",
+"phrases": [
+{
+"es": "Perdona que te moleste, ¿tienes un momento?",
+"ar": "معلش إني بضايقك، عندك لحظة؟",
+"tip": "البداية المؤدبة بتفرق جداً في مشاكل الجيران.",
+"a": "p-perdona-que-te-moleste-tienes-un-momento",
+"s": "p-perdona-que-te-moleste-tienes-un-momento-slow"
+},
+{
+"es": "He notado que por la noche hay bastante ruido.",
+"ar": "لاحظت إن فيه دوشة كتير بالليل.",
+"tip": "«he notado que» بتوصف المشكلة بهدوء من غير اتهام.",
+"a": "p-he-notado-que-por-la-noche-hay-bastante-ruido",
+"s": "p-he-notado-que-por-la-noche-hay-bastante-ruido-slow"
+},
+{
+"es": "No sé si es de tu casa, pero quería hablarlo contigo.",
+"ar": "مش عارف إذا كانت من شقتك، بس حبيت أتكلم معاك.",
+"tip": "الاعتراف بعدم التأكد بيقلل التوتر.",
+"a": "p-no-se-si-es-de-tu-casa-pero-queria-hablarlo-contigo",
+"s": "p-no-se-si-es-de-tu-casa-pero-queria-hablarlo-contigo-slow"
+},
+{
+"es": "Si podemos encontrar una solución, mejor para todos.",
+"ar": "لو نقدر نلاقي حل، ده أحسن للكل.",
+"tip": "خاتمة بتدور على حل مش على لوم.",
+"a": "p-si-podemos-encontrar-una-solucion-mejor-para-todos",
+"s": "p-si-podemos-encontrar-una-solucion-mejor-para-todos-slow"
+}
+],
+"tips": [
+"ابدأ بـ «perdona que te moleste» وبعدها «he notado que»، مش «tú haces mucho ruido»."
+],
+"qs": [
+{
+"q": "إزاي تبدأ كلام مع الجار عن مشكلة؟",
+"opts": [
+"Perdona que te moleste, ¿tienes un momento?",
+"Oye, tienes un problema.",
+"Tu casa hace ruido."
+],
+"a": 0,
+"why": "البداية المؤدبة بتفتح الحوار من غير مواجهة."
+},
+{
+"q": "إزاي تصف المشكلة بهدوء؟",
+"opts": [
+"He notado que por la noche hay bastante ruido.",
+"Tú haces ruido todas las noches.",
+"Hay ruido, para ya."
+],
+"a": 0,
+"why": "«he notado que» وصف هادي من غير اتهام مباشر."
+}
+]
+},
+{
+"id": "pedir-favor",
+"title": "تطلب خدمة من حد",
+"intro": "مستوى B1: تطلب خدمة أو مساعدة من زميل أو صاحب بتراكيب مؤدبة ومتنوعة.",
+"lv": "B1",
+"phrases": [
+{
+"es": "¿Te importaría echarme una mano con esto?",
+"ar": "هتضايق لو ساعدتني في ده؟",
+"tip": "«¿te importaría...?» طلب مؤدب جداً.",
+"a": "p-te-importaria-echarme-una-mano-con-esto",
+"s": "p-te-importaria-echarme-una-mano-con-esto-slow"
+},
+{
+"es": "¿Podrías enviarlo antes del viernes?",
+"ar": "ممكن تبعته قبل الجمعة؟",
+"tip": "تحديد ميعاد في الطلب بيخليه أوضح.",
+"a": "p-podrias-enviarlo-antes-del-viernes",
+"s": "p-podrias-enviarlo-antes-del-viernes-slow"
+},
+{
+"es": "Si no puedes, no pasa nada, ya buscaré otra forma.",
+"ar": "لو مش هتقدر، مفيش مشكلة، هدور على طريقة تانية.",
+"tip": "تسيب مجال للرفض من غير إحراج.",
+"a": "p-si-no-puedes-no-pasa-nada-ya-buscare-otra-forma",
+"s": "p-si-no-puedes-no-pasa-nada-ya-buscare-otra-forma-slow"
+},
+{
+"es": "Te lo agradezco mucho, de verdad.",
+"ar": "شكراً جداً، بجد.",
+"tip": "«te lo agradezco» أقوى من «gracias» في الطلبات.",
+"a": "p-te-lo-agradezco-mucho-de-verdad",
+"s": "p-te-lo-agradezco-mucho-de-verdad-slow"
+}
+],
+"tips": [
+"«¿me puedes...?» عادية، و«¿te importaría...?» و«¿sería posible...?» أرسم. اختار حسب اللي بتكلمه."
+],
+"qs": [
+{
+"q": "إزاي تطلب خدمة بأدب؟",
+"opts": [
+"¿Te importaría echarme una mano con esto?",
+"Ayúdame ahora.",
+"Tienes que ayudarme."
+],
+"a": 0,
+"why": "«¿te importaría...?» هي الصيغة المؤدبة."
+},
+{
+"q": "إزاي تسيب مجال للرفض؟",
+"opts": [
+"Si no puedes, no pasa nada, ya buscaré otra forma.",
+"Tienes que hacerlo.",
+"No puedes decir no."
+],
+"a": 0,
+"why": "«si no puedes, no pasa nada» بتدّي مساحة للرفض."
+}
+]
+}
+]

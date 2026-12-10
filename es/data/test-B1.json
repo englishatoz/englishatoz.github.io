@@ -1,0 +1,354 @@
+{
+"lv": "B1",
+"qs": [
+{
+"t": "g",
+"q": "«Quiero que ___ conmigo.» — «عايزك تيجي معايا»",
+"opts": [
+"vengas",
+"vienes",
+"venir"
+],
+"a": 0,
+"why": "بعد quiero que لازم subjuntivo: vengas."
+},
+{
+"t": "g",
+"q": "«Si ___ dinero, viajaría.»",
+"opts": [
+"tuviera",
+"tengo",
+"tendré"
+],
+"a": 0,
+"why": "الشرط الخيالي: si + imperfecto de subjuntivo."
+},
+{
+"t": "g",
+"q": "«Cuando ___ a casa, te llamo.» — «لما أوصل البيت هكلمك»",
+"opts": [
+"llegue",
+"llego",
+"llegaré"
+],
+"a": 0,
+"why": "cuando + مستقبل بتاخد subjuntivo: llegue."
+},
+{
+"t": "g",
+"q": "«Llevo dos horas ___ .»",
+"opts": [
+"esperando",
+"espero",
+"esperar"
+],
+"a": 0,
+"why": "llevar + gerundio للمدة المستمرة."
+},
+{
+"t": "g",
+"q": "«___ lo dije a María.» — «قلتلها هي»",
+"opts": [
+"Se",
+"Le",
+"Me"
+],
+"a": 0,
+"why": "le + lo بتتحول لـ se lo."
+},
+{
+"t": "g",
+"q": "«El libro ___ compré es interesante.»",
+"opts": [
+"que",
+"quien",
+"cuyo"
+],
+"a": 0,
+"why": "للأشياء بنستخدم que."
+},
+{
+"t": "g",
+"q": "«Es caro; ___ , lo compré.»",
+"opts": [
+"sin embargo",
+"por lo tanto",
+"además"
+],
+"a": 0,
+"why": "التعارض بياخد sin embargo."
+},
+{
+"t": "g",
+"q": "«___ las cinco, más o menos.» — «غالباً الساعة خمسة»",
+"opts": [
+"Serán",
+"Son",
+"Eran"
+],
+"a": 0,
+"why": "التخمين في الوقت بالمستقبل: serán."
+},
+{
+"t": "g",
+"q": "«No ___ tan rápido.» — «ماتتكلمش بسرعة»",
+"opts": [
+"hables",
+"hablas",
+"hablar"
+],
+"a": 0,
+"why": "الأمر المنفي مع tú = subjuntivo: no hables."
+},
+{
+"t": "g",
+"q": "«Depende ___ precio.»",
+"opts": [
+"del",
+"de el",
+"en el"
+],
+"a": 0,
+"why": "depender de + el = del."
+},
+{
+"t": "g",
+"q": "«Aunque ___ mucho, no aprobó.» — «رغم إنه ذاكر كتير»",
+"opts": [
+"estudió",
+"estudie",
+"estudiará"
+],
+"a": 0,
+"why": "الحاجة الحقيقية في الماضي بتاخد indicativo: aunque estudió."
+},
+{
+"t": "g",
+"q": "«Cuando llegué, ya ___ salido.»",
+"opts": [
+"habían",
+"han",
+"habrán"
+],
+"a": 0,
+"why": "الحاجة الأسبق في الماضي = había/habían + participio."
+},
+{
+"t": "g",
+"q": "«Dijo que ___ cansado.» (من «estoy cansado»)",
+"opts": [
+"estaba",
+"está",
+"estará"
+],
+"a": 0,
+"why": "الحكي غير المباشر بيحوّل المضارع لماضي ناقص."
+},
+{
+"t": "g",
+"q": "«Se ___ médico después de muchos años.»",
+"opts": [
+"hizo",
+"puso",
+"volvió"
+],
+"a": 0,
+"why": "المهنة اللي وصلها بمجهوده = hacerse: se hizo médico."
+},
+{
+"t": "g",
+"q": "«La comida ___ muy rica.»",
+"opts": [
+"está",
+"es",
+"están"
+],
+"a": 0,
+"why": "الطعم بياخد estar: la comida está rica."
+},
+{
+"t": "v",
+"q": "«el alquiler» معناها إيه؟",
+"opts": [
+"الإيجار",
+"المرتب",
+"الفاتورة"
+],
+"a": 0,
+"why": "«alquiler» = الإيجار، و«sueldo» مرتب، و«factura» فاتورة."
+},
+{
+"t": "v",
+"q": "«el plazo» معناها إيه؟",
+"opts": [
+"المدة النهائية",
+"المنصب",
+"العقد"
+],
+"a": 0,
+"why": "«plazo» = المدة/الموعد النهائي. و«puesto» منصب، و«contrato» عقد."
+},
+{
+"t": "v",
+"q": "«el medio ambiente» معناها إيه؟",
+"opts": [
+"البيئة",
+"الاحتباس الحراري",
+"التلوث"
+],
+"a": 0,
+"why": "«medio ambiente» = البيئة. و«contaminación» تلوث، و«calentamiento» احتباس."
+},
+{
+"t": "v",
+"q": "«ahorrar» معناها إيه؟",
+"opts": [
+"يوفّر/يدّخر",
+"يصرف",
+"يقترض"
+],
+"a": 0,
+"why": "«ahorrar» = يوفّر. و«gastar» يصرف، و«pedir un préstamo» يقترض."
+},
+{
+"t": "v",
+"q": "«la pantalla» معناها إيه؟",
+"opts": [
+"الشاشة",
+"الشاحن",
+"الملف"
+],
+"a": 0,
+"why": "«pantalla» = الشاشة. و«cargador» شاحن، و«archivo» ملف."
+},
+{
+"t": "v",
+"q": "«echar de menos» معناها إيه؟",
+"opts": [
+"يشتاق",
+"يلاقي",
+"يودّع"
+],
+"a": 0,
+"why": "«echar de menos» = يشتاق لحد."
+},
+{
+"t": "v",
+"q": "«la deuda» معناها إيه؟",
+"opts": [
+"الدين",
+"المدخرات",
+"القرض"
+],
+"a": 0,
+"why": "«deuda» = الدين. و«ahorro» مدخرات، و«préstamo» قرض."
+},
+{
+"t": "v",
+"q": "«destacar» معناها إيه؟",
+"opts": [
+"يبرز",
+"يخفي",
+"يقلد"
+],
+"a": 0,
+"why": "«destacar» = يبرز/يتميز."
+},
+{
+"t": "r",
+"q": "«Llevo cinco años trabajando en atención al cliente.» — بقاله قد إيه؟",
+"opts": [
+"خمس سنين",
+"خمس شهور",
+"خمس أسابيع"
+],
+"a": 0,
+"why": "«cinco años» = خمس سنين."
+},
+{
+"t": "r",
+"q": "«Aunque llueve, salimos.» — معناها إيه؟",
+"opts": [
+"رغم إنها بتشتي، بنخرج",
+"لأنها بتشتي، بنخرج",
+"لو شتت، هنخرج"
+],
+"a": 0,
+"why": "aunque = رغم إن."
+},
+{
+"t": "r",
+"q": "«Si hubiera estudiado, habría aprobado.» — ده كلام عن إيه؟",
+"opts": [
+"حاجة ما حصلتش في الماضي",
+"حاجة ممكنة في المستقبل",
+"حاجة بتحصل كل يوم"
+],
+"a": 0,
+"why": "الشرط المستحيل في الماضي: ما ذاكرش فما نجحش."
+},
+{
+"t": "r",
+"q": "«El ayuntamiento ha aprobado un proyecto.» — مين اللي وافق؟",
+"opts": [
+"البلدية",
+"الشركة",
+"الجيران"
+],
+"a": 0,
+"why": "«el ayuntamiento» = البلدية."
+},
+{
+"t": "l",
+"q": "المتقدم في المقابلة بقاله قد إيه في خدمة العملاء؟",
+"opts": [
+"خمس سنين",
+"تلات سنين",
+"عشر سنين"
+],
+"a": 0,
+"why": "قال «Llevo cinco años trabajando en atención al cliente».",
+"audio": "t-llevo-cinco-anos-trabajando-en-atencion-al-cliente",
+"txt": "Llevo cinco años trabajando en atención al cliente."
+},
+{
+"t": "l",
+"q": "العميل في البنك طلب إيه؟",
+"opts": [
+"حساب من غير عمولات",
+"قرض كبير",
+"بطاقة ائتمان بس"
+],
+"a": 0,
+"why": "قال «sin comisiones si es posible» يعني من غير عمولات.",
+"audio": "t-si-pero-sin-comisiones-si-es-posible",
+"txt": "Sí, pero sin comisiones si es posible."
+},
+{
+"t": "l",
+"q": "المشكلة في الفندق إيه؟",
+"opts": [
+"التكييف مش شغال",
+"الماية مقطوعة",
+"الأوضة صغيرة"
+],
+"a": 0,
+"why": "قال «el aire acondicionado no funciona» يعني التكييف مش شغال.",
+"audio": "t-la-habitacion-tiene-un-problema-el-aire-acondicionado-no-f",
+"txt": "La habitación tiene un problema: el aire acondicionado no funciona."
+},
+{
+"t": "l",
+"q": "اختبار المستوى في الأكاديمية مدته قد إيه؟",
+"opts": [
+"عشرين دقيقة",
+"ست أسابيع",
+"أربع ساعات"
+],
+"a": 0,
+"why": "قال «dura veinte minutos» يعني عشرين دقيقة.",
+"audio": "t-si-es-gratuita-y-dura-veinte-minutos",
+"txt": "Sí, es gratuita y dura veinte minutos."
+}
+]
+}

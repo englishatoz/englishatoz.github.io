@@ -1,0 +1,74 @@
+[
+{
+"id": "carta-oficial",
+"title": "اكتب إيميل رسمي",
+"intro": "اكتب إيميل رسمي لشركة تسأل فيه عن وظيفة أو تشرح مشكلة. استخدم التحية الرسمية والنبرة المحترمة.",
+"lv": "B1",
+"model": [
+[
+"Estimados señores:\nLes escribo en relación con el anuncio de la semana pasada. Tengo tres años de experiencia en el sector y disponibilidad inmediata.\nAdjunto mi currículum y quedo a su disposición para ampliar cualquier información.\nLes agradezco de antemano su atención.\nAtentamente,\nKarim Mostafa",
+"السادة المحترمين:\nبكتبلكم بخصوص إعلان الأسبوع اللي فات. عندي تلات سنين خبرة في المجال ومتاح فوراً.\nمرفق السي في وانا تحت أمركم لأي تفاصيل إضافية.\nشكراً مقدماً على اهتمامكم.\nمع تحياتي،\nكريم مصطفى"
+]
+],
+"checks": [
+"بدأت بتحية رسمية (Estimados señores / Estimada señora).",
+"ذكرت سبب الرسالة في أول جملتين.",
+"استخدمت صيغة رسمية (les escribo، quedo a su disposición).",
+"قفلت بـ Atentamente + الاسم."
+]
+},
+{
+"id": "opinion-articulo",
+"title": "اكتب رأيك في موضوع",
+"intro": "اكتب فقرة تعبّر فيها عن رأيك في موضوع (المواصلات، الدراسة أونلاين، السوشيال ميديا). ادّي رأي وسببين ومثال.",
+"lv": "B1",
+"model": [
+[
+"En mi opinión, estudiar en línea tiene ventajas y desventajas. Por un lado, es más flexible: puedes organizar tu tiempo y estudiar desde casa. Por otro, hace falta mucha disciplina, porque es fácil distraerse. En mi caso, he estudiado dos cursos en línea y me han funcionado bien, aunque prefiero las clases presenciales para practicar con otras personas. Por lo tanto, creo que es una buena opción para quien ya sabe organizarse.",
+"في رأيي، الدراسة أونلاين ليها مزايا وعيوب. من ناحية هي أمرن: تقدر تنظم وقتك وتذاكر من البيت. من ناحية تانية، محتاجة انضباط كبير، لأن السهولة إنك تتشتت. في حالتي، درست كورسين أونلاين وجابوا نتيجة كويسة معايا، رغم إني بفضّل الحصص الحضورية عشان أتمرن مع ناس تانية. وعليه، أظن إنها خيار كويس للي عارف ينظم نفسه."
+]
+],
+"checks": [
+"قلت رأي واضح في الأول (en mi opinión).",
+"استخدمت «por un lado / por otro» لتوازن الفكرة.",
+"ضفت مثال شخصي (en mi caso).",
+"قفلت بنتيجة (por lo tanto)."
+]
+},
+{
+"id": "anecdota",
+"title": "اكتب موقف حصل لك",
+"intro": "اكتب قصة قصيرة حصلت لك: البداية، المشكلة، والنهاية. استخدم الماضي البسيط والناقص مع بعض.",
+"lv": "B1",
+"model": [
+[
+"El mes pasado perdí el móvil en el metro. Estaba escuchando música cuando el tren se paró de golpe y todo el mundo se puso de pie. Bajé rápido y, cuando quise llamar a mi hermano, no encontré el teléfono. Volví a la estación y hablé con el personal. Al final, una señora lo había entregado en la oficina. Ese día aprendí a no llevarlo en el bolsillo de fuera.",
+"الشهر اللي فات ضيّعت الموبايل في المترو. كنت بسمع موسيقى لما القطر وقف فجأة والناس كلها قامت. نزلت بسرعة، ولما حبيت أكلم أخويا، ما لقيتش التليفون. رجعت المحطة واتكلمت مع الموظفين. في الآخر، ست كانت سلمته للمكتب. اليوم ده اتعلمت إني ما شيلهوش في الجيب البراني."
+]
+],
+"checks": [
+"فيها خلفية بـ estaba + gerundio وحدث بالماضي البسيط.",
+"استخدمت الماضي الأسبق لحاجة حصلت قبل (había entregado).",
+"فيها ترتيب واضح: البداية، المشكلة، النهاية.",
+"فيها درس أو نتيجة في الآخر."
+]
+},
+{
+"id": "reclamacion-escrita",
+"title": "اكتب شكوى مكتوبة",
+"intro": "اكتب شكوى مكتوبة لشركة أو فندق: المشكلة، إيه اللي حصل بالترتيب، وإيه اللي عايزه.",
+"lv": "B1",
+"model": [
+[
+"Estimados señores:\nEl pasado 3 de mayo reservé una habitación en su hotel, pero al llegar me dijeron que no había reserva a mi nombre. Esperé más de una hora y, al final, me dieron una habitación más pequeña por el mismo precio.\nLes escribo porque considero que no es un trato justo. Les pido una explicación y, si es posible, la devolución de parte del importe.\nQuedo a la espera de su respuesta.\nAtentamente, Karim Mostafa",
+"السادة المحترمين:\nفي ٣ مايو اللي فات حجزت أوضة في فندقكم، بس لما وصلت قالولي مفيش حجز باسمي. استنيت أكتر من ساعة، وفي الآخر إدوني أوضة أصغر بنفس السعر.\nبكتبلكم لأني شايف إن ده مش تعامل عادل. بطلب تفسير، ولو ممكن، رجوع جزء من المبلغ.\nفي انتظار ردكم.\nمع تحياتي، كريم مصطفى"
+]
+],
+"checks": [
+"ذكرت التاريخ والواقعة بالترتيب.",
+"شرحت المشكلة من غير إهانة أو نبرة غاضبة.",
+"طلبت حل واضح (تفسير + تعويض).",
+"قفلت بصيغة رسمية."
+]
+}
+]

@@ -1,0 +1,277 @@
+[
+{
+"id": "vivir-fuera",
+"title": "تجربة العيش برّه",
+"intro": "نص فيه رأي وتجربة شخصية. ركّز على الأسباب والنتيجة.",
+"lv": "B1",
+"text": "Cuando terminé la carrera, decidí irme a vivir a Alemania durante un año. Al principio fue duro: no hablaba bien el idioma y echaba de menos a mi familia. Sin embargo, aprendí a resolver los problemas solo y conocí a gente de muchos países. Lo que más me sorprendió fue la puntualidad: si un tren sale a las ocho, sale a las ocho. Ahora que he vuelto, creo que aquella experiencia me cambió: soy más paciente y valoro más mi tiempo. Si pudiera, lo repetiría.",
+"gloss": [
+[
+"echaba de menos",
+"كنت بشتاق"
+],
+[
+"puntualidad",
+"الالتزام بالميعاد"
+],
+[
+"valoro",
+"بقدر"
+]
+],
+"qs": [
+{
+"q": "ليه قرر يسافر ألمانيا؟",
+"opts": [
+"بعد ما خلص الكلية",
+"عشان الشغل بس",
+"عشان يتعلم ألماني في مدرسة"
+],
+"a": 0,
+"why": "النص بيقول «Cuando terminé la carrera, decidí irme» يعني بعد التخرج قرر يسافر."
+},
+{
+"q": "أصعب حاجة في الأول كانت إيه؟",
+"opts": [
+"اللغة والشوق للعيلة",
+"الجو",
+"الفلوس"
+],
+"a": 0,
+"why": "مكتوب «no hablaba bien el idioma y echaba de menos a mi familia» يعني اللغة والشوق."
+},
+{
+"q": "إيه اللي اتغير فيه؟",
+"opts": [
+"بقى أكتر صبراً وبيقدّر وقته",
+"بقى غني",
+"بقى بيتكلم ألماني بس"
+],
+"a": 0,
+"why": "مكتوب «soy más paciente y valoro más mi tiempo» يعني بقى أكتر صبراً وبيقدّر وقته."
+}
+],
+"a": "rt-vivir-fuera",
+"s": "rt-vivir-fuera-slow"
+},
+{
+"id": "correo-trabajo",
+"title": "إيميل رسمي للشغل",
+"intro": "إيميل رسمي قصير. لاحظ الفرق بينه وبين الإيميل الشخصي في التحية والنبرة.",
+"lv": "B1",
+"text": "Estimada señora Ruiz: Le escribo en relación con la oferta de empleo publicada en su página web. Tengo cinco años de experiencia en administración y hablo español, inglés y árabe. Adjunto mi currículum y quedo a su disposición para una entrevista cuando lo consideren oportuno. Muchas gracias por su tiempo. Atentamente, Karim Mostafa.",
+"gloss": [
+[
+"en relación con",
+"بخصوص"
+],
+[
+"adjunto",
+"مرفق"
+],
+[
+"a su disposición",
+"تحت أمركم"
+]
+],
+"qs": [
+{
+"q": "الإيميل بخصوص إيه؟",
+"opts": [
+"وظيفة معروضة على موقع الشركة",
+"شكوى",
+"طلب إجازة"
+],
+"a": 0,
+"why": "مكتوب «en relación con la oferta de empleo publicada en su página web» يعني بخصوص وظيفة معلنة على موقعهم."
+},
+{
+"q": "كام لغة بيتكلم؟",
+"opts": [
+"تلاتة",
+"اتنين",
+"أربعة"
+],
+"a": 0,
+"why": "مكتوب «español, inglés y árabe» يعني تلات لغات."
+},
+{
+"q": "الإيميل فيه إيه مرفق؟",
+"opts": [
+"السيرة الذاتية",
+"شهادة التخرج",
+"صورة"
+],
+"a": 0,
+"why": "مكتوب «Adjunto mi currículum» يعني مرفق السي في."
+}
+],
+"a": "rt-correo-trabajo",
+"s": "rt-correo-trabajo-slow"
+},
+{
+"id": "noticia-barrio",
+"title": "خبر عن الحي",
+"intro": "خبر قصير عن تغيير في الحي. نصوص الأخبار بتديك مفردات المؤسسات والخدمات.",
+"lv": "B1",
+"text": "El ayuntamiento ha aprobado un proyecto para cambiar la plaza del mercado. Según el proyecto, habrá más zonas verdes y una nueva biblioteca, pero también se cerrará el aparcamiento durante las obras. Los vecinos están divididos: algunos creen que es una buena noticia, mientras que otros piensan que el barrio perderá sitio para aparcar. Las obras empezarán en marzo y durarán unos ocho meses.",
+"gloss": [
+[
+"zonas verdes",
+"مساحات خضراء"
+],
+[
+"aparcamiento",
+"موقف سيارات"
+],
+[
+"divididos",
+"منقسمين"
+]
+],
+"qs": [
+{
+"q": "المشروع بيعمل إيه؟",
+"opts": [
+"بيغير ميدان السوق",
+"بيهد مكتبة",
+"بيوسّع الموقف"
+],
+"a": 0,
+"why": "مكتوب «cambiar la plaza del mercado» يعني تغيير ميدان السوق."
+},
+{
+"q": "إيه اللي هيقفل أثناء الأعمال؟",
+"opts": [
+"الموقف",
+"المكتبة",
+"السوق"
+],
+"a": 0,
+"why": "مكتوب «se cerrará el aparcamiento durante las obras» يعني الموقف هيقفل."
+},
+{
+"q": "السكان رأيهم إيه؟",
+"opts": [
+"منقسمين",
+"موافقين كلهم",
+"رافضين كلهم"
+],
+"a": 0,
+"why": "مكتوب «Los vecinos están divididos» يعني منقسمين."
+}
+],
+"a": "rt-noticia-barrio",
+"s": "rt-noticia-barrio-slow"
+},
+{
+"id": "consejos-viaje",
+"title": "نصايح سفر",
+"intro": "نص فيه نصايح. لاحظ صيغ النصيحة والأمر.",
+"lv": "B1",
+"text": "Si vas a viajar por el norte de España en invierno, lleva ropa de abrigo y un paraguas. No reserves solo el hotel: mira también el transporte, porque los autobuses se llenan rápido. Es mejor comprar los billetes con dos semanas de antelación. Y algo importante: aunque hable inglés, intenta usar el español; la gente te tratará mejor. Si tienes poco tiempo, elige dos ciudades y no tres.",
+"gloss": [
+[
+"abrigo",
+"لبس تقيل"
+],
+[
+"antelación",
+"وقت مسبق"
+],
+[
+"elige",
+"اختار"
+]
+],
+"qs": [
+{
+"q": "إيه اللي لازم ياخده معاه؟",
+"opts": [
+"لبس تقيل وشمسية",
+"لبس صيف",
+"أكل"
+],
+"a": 0,
+"why": "مكتوب «lleva ropa de abrigo y un paraguas» يعني لبس تقيل وشمسية."
+},
+{
+"q": "إمتى يشتري التذاكر؟",
+"opts": [
+"قبل أسبوعين",
+"في نفس اليوم",
+"قبل شهر"
+],
+"a": 0,
+"why": "مكتوب «con dos semanas de antelación» يعني قبل أسبوعين."
+},
+{
+"q": "ليه يستخدم الإسباني؟",
+"opts": [
+"لأن الناس هتعامله أحسن",
+"لأنه أرخص",
+"لأنه إجباري"
+],
+"a": 0,
+"why": "مكتوب «la gente te tratará mejor» يعني الناس هتعامله أحسن."
+}
+],
+"a": "rt-consejos-viaje",
+"s": "rt-consejos-viaje-slow"
+},
+{
+"id": "resena-libro",
+"title": "تقييم كتاب",
+"intro": "تقييم قصير فيه رأي وأسباب. نصوص من النوع ده بتظهر في امتحانات B1.",
+"lv": "B1",
+"text": "He terminado «La sombra del viento» y tengo sentimientos encontrados. Por un lado, la historia es muy interesante y los personajes están muy bien construidos. Por otro, hay partes demasiado largas y el final me pareció previsible. Aun así, lo recomendaría a quien le gusten las novelas de misterio, sobre todo si tiene paciencia para las primeras cien páginas. No es un libro para leer con prisa.",
+"gloss": [
+[
+"sentimientos encontrados",
+"إحساس متضارب"
+],
+[
+"previsible",
+"متوقع"
+],
+[
+"aun así",
+"مع كل ده"
+]
+],
+"qs": [
+{
+"q": "رأيه في القصة إيه؟",
+"opts": [
+"مثيرة وشخصياتها قوية",
+"مملة من الأول",
+"قصيرة أوي"
+],
+"a": 0,
+"why": "مكتوب «la historia es muy interesante y los personajes están muy bien construidos»."
+},
+{
+"q": "إيه اللي ما عجبوش؟",
+"opts": [
+"أجزاء طويلة والنهاية متوقعة",
+"اللغة صعبة",
+"السعر"
+],
+"a": 0,
+"why": "مكتوب «hay partes demasiado largas y el final me pareció previsible»."
+},
+{
+"q": "بينصح مين يقراه؟",
+"opts": [
+"اللي بيحبوا الروايات البوليسية",
+"الأطفال",
+"اللي بيحبوا الشعر"
+],
+"a": 0,
+"why": "مكتوب «a quien le gusten las novelas de misterio» يعني محبي الروايات البوليسية."
+}
+],
+"a": "rt-resena-libro",
+"s": "rt-resena-libro-slow"
+}
+]
