@@ -1,0 +1,2164 @@
+[
+{
+"id": "perfecto",
+"title": "الماضي القريب: he hablado",
+"lv": "A2",
+"summary": "الحاجة اللي لسه حصلت أو ليها علاقة بالوقت الحالي. في إسبانيا ده الماضي رقم واحد في الكلام اليومي.",
+"blocks": [
+[
+"h",
+"إزاي بيتكوّن"
+],
+[
+"p",
+"فعل مساعد haber + اسم المفعول (participio). الفعل المساعد بيتصرف مع الفاعل، واسم المفعول ثابت: he, has, ha, hemos, habéis, han."
+],
+[
+"t",
+[
+[
+"الفاعل",
+"haber",
+"مثال"
+],
+[
+"أنا",
+"he",
+"he comido"
+],
+[
+"إنت",
+"has",
+"has comido"
+],
+[
+"هو/هي",
+"ha",
+"ha comido"
+],
+[
+"إحنا",
+"hemos",
+"hemos comido"
+],
+[
+"إنتو",
+"habéis",
+"habéis comido"
+],
+[
+"هم",
+"han",
+"han comido"
+]
+]
+],
+[
+"h",
+"اسم المفعول"
+],
+[
+"p",
+"أفعال ar بتاخد ado: hablar ← hablado. أفعال er وir بتاخد ido: comer ← comido، vivir ← vivido."
+],
+[
+"p",
+"فيه شوية شاذة لازم تحفظها: hacer ← hecho، decir ← dicho، ver ← visto، poner ← puesto، escribir ← escrito، volver ← vuelto، abrir ← abierto، romper ← roto."
+],
+[
+"h",
+"إمتى بتستخدمه"
+],
+[
+"p",
+"مع كلمات زي hoy (النهاردة)، esta semana (الأسبوع ده)، este año (السنة دي)، ya (خلاص)، todavía no (لسه ما)، alguna vez (عمرك)، nunca (أبداً)، hace un rato (من شوية)."
+],
+[
+"p",
+"مثال: Hoy he trabajado mucho (النهاردة اشتغلت كتير). اليوم ما خلصش، فالفعل ده لسه جزء من النهاردة."
+],
+[
+"h",
+"أخطاء شائعة"
+],
+[
+"p",
+"ممنوع تحط ظرف ماضي منتهي معاه: «ayer he comido» غلط، والصح «ayer comí». كلمة ayer معناها اليوم خلص، فبتاخد الماضي البسيط."
+],
+[
+"p",
+"الفعل المساعد ما بيتشالش: «yo he comido» مش «yo comido»، وما بينهمش فاعل: «he yo comido» غلط."
+],
+[
+"ex",
+[
+[
+"He desayunado a las ocho.",
+"فطرت الساعة تمانية (النهاردة)."
+],
+[
+"¿Has visto esta película?",
+"شوفت الفيلم ده؟"
+],
+[
+"Todavía no hemos terminado.",
+"لسه ما خلصنا."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«النهاردة فطرت في البيت» — اختار الصح",
+"opts": [
+"Hoy he desayunado en casa.",
+"Hoy desayuné en casa.",
+"Ayer he desayunado en casa."
+],
+"a": 0,
+"why": "كلمة hoy بتخلي الفعل في الماضي القريب (he desayunado). و«ayer» مع الماضي القريب غلط خالص."
+},
+{
+"q": "«لسه ما خلصتش الشغل»",
+"opts": [
+"Todavía no he terminado el trabajo.",
+"Todavía no terminé el trabajo.",
+"Todavía no he termino el trabajo."
+],
+"a": 0,
+"why": "مع todavía no بنستخدم الماضي القريب: he terminado. و«he termino» غلط لأن اسم المفعول لازم يكون terminado."
+},
+{
+"q": "اسم المفعول بتاع «hacer» إيه؟",
+"opts": [
+"hecho",
+"hacido",
+"hacado"
+],
+"a": 0,
+"why": "«hacer» شاذة: participio بتاعها hecho، مش hacido زي ما بيغلط الناس."
+},
+{
+"q": "«شوفت الفيلم ده؟» (بضمير إنت)",
+"opts": [
+"¿Has visto esta película?",
+"¿Has veído esta película?",
+"¿He visto esta película?"
+],
+"a": 0,
+"why": "«ver» participio بتاعها visto مش veído، والفاعل إنت فالفعل المساعد has."
+},
+{
+"q": "«إحنا سافرنا مرتين السنة دي»",
+"opts": [
+"Este año hemos viajado dos veces.",
+"Este año hemos viajar dos veces.",
+"Este año habemos viajado dos veces."
+],
+"a": 0,
+"why": "«hemos» هي الصح لـ«إحنا»، و«habemos» مش موجودة في الفصحى. وبعد الفعل المساعد لازم participio: viajado."
+}
+]
+},
+{
+"id": "indefinido",
+"title": "الماضي البسيط: hablé, comí",
+"lv": "A2",
+"summary": "الحاجة اللي حصلت وخلصت في وقت معروف ومش مربوطة بالحاضر. ده الماضي اللي بيحكي القصة.",
+"blocks": [
+[
+"h",
+"التصريف"
+],
+[
+"t",
+[
+[
+"الفاعل",
+"hablar",
+"comer",
+"vivir"
+],
+[
+"أنا",
+"hablé",
+"comí",
+"viví"
+],
+[
+"إنت",
+"hablaste",
+"comiste",
+"viviste"
+],
+[
+"هو/هي",
+"habló",
+"comió",
+"vivió"
+],
+[
+"إحنا",
+"hablamos",
+"comimos",
+"vivimos"
+],
+[
+"إنتو",
+"hablasteis",
+"comisteis",
+"vivisteis"
+],
+[
+"هم",
+"hablaron",
+"comieron",
+"vivieron"
+]
+]
+],
+[
+"p",
+"أفعال ar وer/ir ليهم نهايات مختلفة، ما عدا «أنا» و«إحنا»: hablé/comí، hablamos/comimos."
+],
+[
+"h",
+"إمتى بتستخدمه"
+],
+[
+"p",
+"مع وقت معروف وخلص: ayer (امبارح)، anoche (امبارح بالليل)، la semana pasada (الأسبوع اللي فات)، el año pasado (السنة اللي فاتت)، en 2019، hace dos días (من يومين)."
+],
+[
+"p",
+"وكمان في حكي متسلسل: Entré en la tienda, vi una chaqueta y la compré (دخلت المحل، شوفت جاكيت، واشتريته)."
+],
+[
+"h",
+"إشارة مهمة"
+],
+[
+"p",
+"«hablamos» بنفس الشكل في المضارع (إحنا بنتكلم) وفي الماضي (إحنا اتكلمنا). السياق هو اللي بيحدد: Ayer hablamos por teléfono / Hablamos español en clase."
+],
+[
+"ex",
+[
+[
+"Ayer comí en casa de mi madre.",
+"امبارح أكلت عند أمي."
+],
+[
+"La semana pasada viajé a Sevilla.",
+"الأسبوع اللي فات سافرت إشبيلية."
+],
+[
+"Viví en El Cairo diez años.",
+"عشت في القاهرة عشر سنين."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«امبارح اشتغلت لحد تسعة»",
+"opts": [
+"Ayer trabajé hasta las nueve.",
+"Ayer he trabajado hasta las nueve.",
+"Ayer trabajaba hasta las nueve."
+],
+"a": 0,
+"why": "كلمة ayer بتاخد الماضي البسيط trabajé. الماضي القريب ممنوع مع ayer، وtrabajaba للعادة في الماضي مش لواقعة خلصت."
+},
+{
+"q": "«إحنا أكلنا في مطعم جديد الأسبوع اللي فات»",
+"opts": [
+"La semana pasada comimos en un restaurante nuevo.",
+"La semana pasada hemos comido en un restaurante nuevo.",
+"La semana pasada comíamos en un restaurante nuevo."
+],
+"a": 0,
+"why": "«الأسبوع اللي فات» وقت منتهي، فالماضي البسيط comimos. وcomíamos معناها كنا بناكل بشكل متكرر مش واقعة واحدة."
+},
+{
+"q": "تصريف «vivir» مع «هم» في الماضي البسيط",
+"opts": [
+"vivieron",
+"vivían",
+"vivieron (بشدة)"
+],
+"a": 0,
+"why": "هم = vivieron. النهاية ron لأفعال er/ir، وvivían دي الماضي الناقص (imperfecto)."
+},
+{
+"q": "«إنت كتبت الإيميل؟»",
+"opts": [
+"¿Escribiste el correo?",
+"¿Escribías el correo?",
+"¿Has escribido el correo?"
+],
+"a": 0,
+"why": "الواقعة خلصت، فالماضي البسيط escribiste. و«has escribido» غلط لأن participio بتاع escribir هو escrito."
+},
+{
+"q": "«سنة 2019 سافرت لمراكش»",
+"opts": [
+"En 2019 viajé a Marrakech.",
+"En 2019 he viajado a Marrakech.",
+"En 2019 viajaba a Marrakech."
+],
+"a": 0,
+"why": "سنة محددة وخلصت = ماضي بسيط viajé. الماضي القريب ما بيجيش مع سنة منتهية."
+}
+]
+},
+{
+"id": "indefinido-irreg",
+"title": "ماضي شاذ: fui, tuve, hice",
+"lv": "A2",
+"summary": "أشهر أفعال إسباني كلها شاذة في الماضي البسيط، ومفيش مفر من حفظها. الحلو إن النهايات واحدة لكل الأفعال دي.",
+"blocks": [
+[
+"h",
+"الأفعال اللي لازم تحفظها"
+],
+[
+"t",
+[
+[
+"الفعل",
+"أنا",
+"هو/هي",
+"المعنى"
+],
+[
+"ser / ir",
+"fui",
+"fue",
+"كنت / رحت"
+],
+[
+"tener",
+"tuve",
+"tuvo",
+"كان عندي"
+],
+[
+"estar",
+"estuve",
+"estuvo",
+"كنت (حالة)"
+],
+[
+"hacer",
+"hice",
+"hizo",
+"عملت"
+],
+[
+"poder",
+"pude",
+"pudo",
+"قدرت"
+],
+[
+"poner",
+"puse",
+"puso",
+"حطيت"
+],
+[
+"saber",
+"supe",
+"supo",
+"عرفت"
+],
+[
+"venir",
+"vine",
+"vino",
+"جيت"
+],
+[
+"querer",
+"quise",
+"quiso",
+"أردت"
+],
+[
+"decir",
+"dije",
+"dijo",
+"قلت"
+],
+[
+"dar",
+"di",
+"dio",
+"إديت"
+],
+[
+"traer",
+"traje",
+"trajo",
+"جبت"
+]
+]
+],
+[
+"h",
+"قاعدة بتسهّل الحفظ"
+],
+[
+"p",
+"كل الأفعال دي بتاخد نفس النهايات: e, iste, o, imos, isteis, ieron، ومن غير أكسنت على «أنا» و«هو». يعني لو حفظت tuve، تعمل estuve وpude."
+],
+[
+"p",
+"ser وir ليهم نفس التصريف بالظبط: fui = كنت أو رحت. السياق هو اللي يفرّق: Fui profesor (كنت مدرس) / Fui al mercado (رحت السوق)."
+],
+[
+"ex",
+[
+[
+"Ayer fui al médico.",
+"امبارح رحت للدكتور."
+],
+[
+"Tuve un examen muy difícil.",
+"كان عندي امتحان صعب أوي."
+],
+[
+"Hice la comida para toda la familia.",
+"عملت الأكل للعيلة كلها."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«امبارح رحت للسوق»",
+"opts": [
+"Ayer fui al mercado.",
+"Ayer fue al mercado.",
+"Ayer iba al mercado."
+],
+"a": 0,
+"why": "«أنا» بتاخد fui. «fue» للفاعل هو/هي، و«iba» للماضي الناقص مش لواقعة منتهية."
+},
+{
+"q": "«عملت الواجب امبارح بالليل»",
+"opts": [
+"Anoche hice los deberes.",
+"Anoche he hecho los deberes.",
+"Anoche hacía los deberes."
+],
+"a": 0,
+"why": "hice هي تصريف «أنا» من hacer في الماضي البسيط، و«anoche» وقت منتهي فبتاخد الماضي البسيط."
+},
+{
+"q": "«ما قدرتش أفتح الباب»",
+"opts": [
+"No pude abrir la puerta.",
+"No podía abrir la puerta.",
+"No puedo abrir la puerta ayer."
+],
+"a": 0,
+"why": "«ما قدرتش» في واقعة واحدة = no pude. و«no podía» معناها ما كنتش قادر (حالة مستمرة)."
+},
+{
+"q": "«كان عندي امتحان صعب»",
+"opts": [
+"Tuve un examen difícil.",
+"Tenía un examen difícil ayer.",
+"Tuve un examen difícil (بالفعل) tuve"
+],
+"a": 0,
+"why": "لو الحكاية عن واقعة محددة خلصت، tuve. و«tenía» تصلح لوصف الخلفية مش للحدث نفسه."
+},
+{
+"q": "«قلت له الحقيقة»",
+"opts": [
+"Le dije la verdad.",
+"Le decía la verdad.",
+"Le di la verdad."
+],
+"a": 0,
+"why": "«dije» تصريف «أنا» من decir في الماضي البسيط. و«di» من dar يعني إديت، مش قلت."
+}
+]
+},
+{
+"id": "imperfecto",
+"title": "الماضي الناقص: hablaba",
+"lv": "A2",
+"summary": "الماضي اللي بيوصف: كان فيه إيه، وشكله إيه، وإيه اللي كان بيتكرر. مش بيحكي حدث، بيحكي خلفية.",
+"blocks": [
+[
+"h",
+"التصريف"
+],
+[
+"t",
+[
+[
+"الفاعل",
+"hablar",
+"comer",
+"vivir"
+],
+[
+"أنا",
+"hablaba",
+"comía",
+"vivía"
+],
+[
+"إنت",
+"hablabas",
+"comías",
+"vivías"
+],
+[
+"هو/هي",
+"hablaba",
+"comía",
+"vivía"
+],
+[
+"إحنا",
+"hablábamos",
+"comíamos",
+"vivíamos"
+],
+[
+"إنتو",
+"hablabais",
+"comíais",
+"vivíais"
+],
+[
+"هم",
+"hablaban",
+"comían",
+"vivían"
+]
+]
+],
+[
+"p",
+"أفعال er وir ليهم نفس النهايات (ía, ías, ía, íamos, íais, ían)، وأفعال ar ليها نهايات بـ aba."
+],
+[
+"h",
+"شواذ قليلة"
+],
+[
+"p",
+"ser: era, eras, era, éramos, erais, eran. ir: iba, ibas, iba, íbamos, ibais, iban. ver: veía, veías, veía..."
+],
+[
+"h",
+"إمتى بتستخدمه"
+],
+[
+"p",
+"للوصف في الماضي: La casa era grande y tenía un jardín (البيت كان كبير وكان فيه جنينة)."
+],
+[
+"p",
+"للعادات: Cuando era niño, jugaba al fútbol todos los días (وأنا صغير كنت بلعب كورة كل يوم)."
+],
+[
+"p",
+"للحالة اللي كانت شغالة: Estaba cansado, así que no salí (كنت تعبان فمخرجتش)."
+],
+[
+"p",
+"للوقت والجو في الخلفية: Eran las ocho y hacía frío (كانت الساعة تمانية وكان الجو برد)."
+],
+[
+"ex",
+[
+[
+"Antes vivía en El Cairo.",
+"زمان كنت ساكن في القاهرة."
+],
+[
+"Cuando era pequeño, tenía un perro.",
+"وأنا صغير كان عندي كلب."
+],
+[
+"Eran las diez y llovía.",
+"كانت الساعة عشرة وكانت بتشتي."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«وأنا صغير كنت بلعب كورة كل يوم»",
+"opts": [
+"Cuando era niño, jugaba al fútbol todos los días.",
+"Cuando era niño, jugué al fútbol todos los días.",
+"Cuando fui niño, jugaba al fútbol todos los días."
+],
+"a": 0,
+"why": "العادة المتكررة في الماضي = imperfecto (jugaba). و«fui niño» غلط لأن ser في الوصف بيبقى era."
+},
+{
+"q": "«البيت كان كبير وفيه جنينة»",
+"opts": [
+"La casa era grande y tenía un jardín.",
+"La casa fue grande y tuvo un jardín.",
+"La casa estaba grande y tenía un jardín."
+],
+"a": 0,
+"why": "الوصف الثابت في الماضي بياخد era/tenía. و«estaba grande» بتستعمل للحالة المؤقتة مش للحجم."
+},
+{
+"q": "تصريف «ir» مع «إحنا» في الماضي الناقص",
+"opts": [
+"íbamos",
+"ibamos",
+"fuimos"
+],
+"a": 0,
+"why": "íbamos بأكسنت على الـ i. من غير الأكسنت غلط إملائي، وfuimos ماضي بسيط."
+},
+{
+"q": "«كانت الساعة تمانية وكان الجو برد»",
+"opts": [
+"Eran las ocho y hacía frío.",
+"Fueron las ocho e hizo frío.",
+"Eran las ocho y hizo frío."
+],
+"a": 0,
+"why": "الوقت والطقس في الخلفية بياخدوا imperfecto: eran / hacía."
+},
+{
+"q": "«زمان كنت ساكن في القاهرة»",
+"opts": [
+"Antes vivía en El Cairo.",
+"Antes viví en El Cairo.",
+"Antes he vivido en El Cairo."
+],
+"a": 0,
+"why": "«زمان» حالة مستمرة في الماضي = vivía. «viví» لواقعة محددة، و«he vivido» مربوط بالحاضر."
+}
+]
+},
+{
+"id": "imperfecto-vs-indefinido",
+"title": "الناقص ولا البسيط؟",
+"lv": "A2",
+"summary": "أشهر سؤال في القواعد الإسباني. القاعدة بسيطة: الناقص بيوصف الخلفية، والبسيط بيحكي الحدث اللي حصل في الخلفية دي.",
+"blocks": [
+[
+"h",
+"الصورة"
+],
+[
+"p",
+"تخيل مسرح: الناقص هو الديكور والإضاءة (كان الجو، كان الناس، كان شكل المكان)، والبسيط هو الممثلين وهم بيعملوا حاجة."
+],
+[
+"t",
+[
+[
+"السؤال",
+"الإجابة",
+"مثال"
+],
+[
+"كانت الحاجة بتتكرر؟",
+"imperfecto",
+"Todos los veranos íbamos a la playa."
+],
+[
+"كانت خلفية أو وصف؟",
+"imperfecto",
+"La calle estaba vacía."
+],
+[
+"واقعة واحدة خلصت؟",
+"indefinido",
+"De repente, sonó el teléfono."
+],
+[
+"سلسلة أحداث؟",
+"indefinido",
+"Entré, me senté y pedí un café."
+]
+]
+],
+[
+"h",
+"الاتنين في جملة واحدة"
+],
+[
+"p",
+"Mientras yo cocinaba, mi hermano llamó (أنا كنت بطخ، وأخويا اتصل). الطخ كان مستمر = imperfecto، والاتصال واقعة = indefinido."
+],
+[
+"p",
+"Cuando llegué a casa, mi madre estaba viendo la tele (لما وصلت البيت، أمي كانت بتتفرج على التليفزيون)."
+],
+[
+"ex",
+[
+[
+"Estaba lloviendo cuando salí.",
+"كانت بتشتي لما خرجت."
+],
+[
+"Ayer fui al cine con Sara.",
+"امبارح رحت السينما مع سارة."
+],
+[
+"Antes fumaba, ahora no.",
+"زمان كنت بدخن، دلوقتي لأ."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«لما وصلت، كانوا بياكلوا»",
+"opts": [
+"Cuando llegué, estaban comiendo.",
+"Cuando llegaba, estaban comiendo.",
+"Cuando llegué, estuvieron comiendo."
+],
+"a": 0,
+"why": "«وصلت» واقعة = llegué. و«كانوا بياكلوا» كان شغال في الخلفية = estaban comiendo."
+},
+{
+"q": "«كل صيف كنا بنروح البحر»",
+"opts": [
+"Todos los veranos íbamos a la playa.",
+"Todos los veranos fuimos a la playa.",
+"Todos los veranos hemos ido a la playa."
+],
+"a": 0,
+"why": "العادة المتكررة = íbamos. «fuimos» لواقعة واحدة، و«hemos ido» بيعدّ لحد النهاردة مش عادة قديمة."
+},
+{
+"q": "«دخلت، قعدت، وطلبت قهوة»",
+"opts": [
+"Entré, me senté y pedí un café.",
+"Entraba, me sentaba y pedía un café.",
+"Entré, me sentaba y pedí un café."
+],
+"a": 0,
+"why": "سلسلة أحداث منتهية = ماضي بسيط في الأفعال التلاتة."
+},
+{
+"q": "«الشارع كان فاضي لما خرجت»",
+"opts": [
+"La calle estaba vacía cuando salí.",
+"La calle estuvo vacía cuando salí.",
+"La calle era vacía cuando salí."
+],
+"a": 0,
+"why": "الوصف في الخلفية = estaba. و«era vacía» غلط لأن الفراغ حالة مش صفة ثابتة زي اللون."
+},
+{
+"q": "«وأنا بطخ، أخويا اتصل»",
+"opts": [
+"Mientras cocinaba, mi hermano llamó.",
+"Mientras cociné, mi hermano llamó.",
+"Mientras cocinaba, mi hermano llamaba."
+],
+"a": 0,
+"why": "mientras + الحاجة المستمرة = imperfecto (cocinaba)، والواقعة اللي قطعتها = indefinido (llamó)."
+}
+]
+},
+{
+"id": "ir-a",
+"title": "المستقبل القريب: voy a + مصدر",
+"lv": "A2",
+"summary": "أسهل طريقة تتكلم بيها عن المستقبل في الكلام اليومي: فعل ir + a + مصدر. مفيش تصريف غريب، بتصرف ir وبس.",
+"blocks": [
+[
+"h",
+"الشكل"
+],
+[
+"p",
+"voy / vas / va / vamos / vais / van + a + المصدر. مثال: voy a estudiar (هذاكر)، vamos a salir (هنخرج)."
+],
+[
+"t",
+[
+[
+"الفاعل",
+"ir",
+"مثال"
+],
+[
+"أنا",
+"voy",
+"voy a llamar"
+],
+[
+"إنت",
+"vas",
+"vas a venir"
+],
+[
+"هو/هي",
+"va",
+"va a llover"
+],
+[
+"إحنا",
+"vamos",
+"vamos a comer"
+],
+[
+"إنتو",
+"vais",
+"vais a ver"
+],
+[
+"هم",
+"van",
+"van a llegar"
+]
+]
+],
+[
+"h",
+"إمتى تستخدمه"
+],
+[
+"p",
+"للقرار والخطة القريبة: Mañana voy a levantarme temprano (بكرة هصحى بدري)."
+],
+[
+"p",
+"للتنبؤ الواضح من دليل: Mira esas nubes, va a llover (بص على السحاب، هتمطر)."
+],
+[
+"p",
+"وبيستخدم كمان للأمر غير المباشر: ¡Vas a hacerlo ahora! (هتعملها دلوقتي!)."
+],
+[
+"h",
+"خد بالك"
+],
+[
+"p",
+"«a» دي أساسية: «voy estudiar» غلط."
+],
+[
+"ex",
+[
+[
+"Voy a llamar a mi madre.",
+"هتصل بأمي."
+],
+[
+"¿Vas a venir a la fiesta?",
+"هتيجي الحفلة؟"
+],
+[
+"Vamos a pedir una pizza.",
+"هنطلب بيتزا."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«بكرة هصحى بدري»",
+"opts": [
+"Mañana voy a levantarme temprano.",
+"Mañana voy levantarme temprano.",
+"Mañana voy a me levanto temprano."
+],
+"a": 0,
+"why": "لازم «a» بين ir والمصدر: voy a levantarme. و«a me levanto» غلط لأن بعد a بيجي مصدر مش فعل مصروف."
+},
+{
+"q": "«هتمطر، بص على السحاب»",
+"opts": [
+"Va a llover, mira las nubes.",
+"Va llover, mira las nubes.",
+"Va a llueve, mira las nubes."
+],
+"a": 0,
+"why": "التنبؤ من دليل واضح = va a + مصدر (llover). و«va a llueve» غلط لأن llover مصدر مش مصروف."
+},
+{
+"q": "«هنخرج الساعة تسعة»",
+"opts": [
+"Vamos a salir a las nueve.",
+"Vamos salir a las nueve.",
+"Vamos a salimos a las nueve."
+],
+"a": 0,
+"why": "vamos + a + salir. مفيش «a» في «vamos salir»، ومفيش تصريف تاني للمصدر في «a salimos»."
+},
+{
+"q": "تصريف ir مع «إنتو» إيه؟",
+"opts": [
+"vais",
+"vas",
+"van"
+],
+"a": 0,
+"why": "«إنتو» = vais. «vas» لإنت، و«van» لهم."
+},
+{
+"q": "«هتشتري الحاجة دي؟» (بضمير إنت)",
+"opts": [
+"¿Vas a comprar esto?",
+"¿Vas comprar esto?",
+"¿Vas a compras esto?"
+],
+"a": 0,
+"why": "التركيب vas a + مصدر. حرف a لازم، والفعل بعدها مصدر comprar."
+}
+]
+},
+{
+"id": "futuro",
+"title": "المستقبل البسيط: hablaré",
+"lv": "A2",
+"summary": "المستقبل الرسمي شوية: تنبؤات ووعود وقرارات مش أكيدة. بيتكوّن بإضافة النهايات على المصدر نفسه.",
+"blocks": [
+[
+"h",
+"إزاي بيتكوّن"
+],
+[
+"p",
+"بتاخد المصدر زي ما هو وتضيف: é, ás, á, emos, éis, án. hablar ← hablaré, hablarás, hablará, hablaremos, hablaréis, hablarán."
+],
+[
+"t",
+[
+[
+"الفاعل",
+"hablar",
+"comer"
+],
+[
+"أنا",
+"hablaré",
+"comeré"
+],
+[
+"إنت",
+"hablarás",
+"comerás"
+],
+[
+"هو/هي",
+"hablará",
+"comerá"
+],
+[
+"إحنا",
+"hablaremos",
+"comeremos"
+],
+[
+"إنتو",
+"hablaréis",
+"comeréis"
+],
+[
+"هم",
+"hablarán",
+"comerán"
+]
+]
+],
+[
+"h",
+"شواذ في الجذر"
+],
+[
+"p",
+"أفعال بتشيل الحرف الأخير من المصدر قبل النهايات: tener ← tendré، poder ← podré، hacer ← haré، decir ← diré، salir ← saldré، poner ← pondré، venir ← vendré، querer ← querré."
+],
+[
+"h",
+"إمتى تستخدمه"
+],
+[
+"p",
+"للتنبؤ: Mañana lloverá en el norte (بكرة هتمطر في الشمال)."
+],
+[
+"p",
+"للوعد: Te llamaré esta noche (هكلمك بالليل)."
+],
+[
+"p",
+"مع كلمات زي quizá (يمكن)، probablemente (غالباً)، seguramente (أكيد)."
+],
+[
+"p",
+"في الكلام اليومي الإسبان بيستخدموا «voy a» أكتر بكتير. المستقبل البسيط بيدّي نبرة أكتر رسمية أو تأكيد."
+],
+[
+"ex",
+[
+[
+"Mañana iré al médico.",
+"بكرة هروح للدكتور."
+],
+[
+"Te escribiré cuando llegue.",
+"هكتبلك لما أوصل."
+],
+[
+"Quizá no podré venir.",
+"يمكن ما أقدرش أجي."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«هكلمك بالليل»",
+"opts": [
+"Te llamaré esta noche.",
+"Te llamaría esta noche.",
+"Te llamo esta noche (وعد)"
+],
+"a": 0,
+"why": "الوعد بالمستقبل = llamaré. و«llamaría» دي شرطية مش مستقبل، و«te llamo» بتتكلم عن الحاضر أو المستقبل القريب جداً."
+},
+{
+"q": "مستقبل «hacer» مع «أنا»",
+"opts": [
+"haré",
+"haceré",
+"hacré"
+],
+"a": 0,
+"why": "hacer من الشواذ: haré. و«haceré» غلط لأن الجذر بيقص لـ har."
+},
+{
+"q": "«بكرة هتمطر في الشمال»",
+"opts": [
+"Mañana lloverá en el norte.",
+"Mañana va a lloverá en el norte.",
+"Mañana lloveré en el norte."
+],
+"a": 0,
+"why": "التنبؤ بالمستقبل البسيط = lloverá. و«va a lloverá» بتجمع تركيبين مع بعض وده غلط."
+},
+{
+"q": "مستقبل «poder» مع «هم»",
+"opts": [
+"podrán",
+"poderán",
+"pueden (مستقبل)"
+],
+"a": 0,
+"why": "poder ← podr + án = podrán. و«poderán» بتحتفظ بالـ e وده غلط."
+},
+{
+"q": "«أكيد هتنجح في الامتحان»",
+"opts": [
+"Seguramente aprobarás el examen.",
+"Seguramente apruebas el examen.",
+"Seguramente aprobarías el examen."
+],
+"a": 0,
+"why": "seguramente + المستقبل البسيط للتأكيد على المستقبل: aprobarás."
+}
+]
+},
+{
+"id": "condicional",
+"title": "الشرطية: hablaría",
+"lv": "A2",
+"summary": "بتستخدمها للتأدب في الطلبات، وللحاجات اللي كانت هتحصل لو الظروف اتغيرت. نهاياتها زي المستقبل بس بـ ía.",
+"blocks": [
+[
+"h",
+"إزاي بتتكوّن"
+],
+[
+"p",
+"نفس جذر المستقبل + ía, ías, ía, íamos, íais, ían. hablar ← hablaría, hablarías, hablaría, hablaríamos, hablaríais, hablarían."
+],
+[
+"p",
+"والشواذ نفس شواذ المستقبل: tendría، podría، haría، diría، saldría، pondría، vendría، querría."
+],
+[
+"h",
+"الاستخدامات"
+],
+[
+"p",
+"تأدب في الطلب: ¿Podría hablar con el director? (ممكن أتكلم مع المدير؟) — أرقى من ¿Puedo...؟"
+],
+[
+"p",
+"نصيحة: Yo en tu lugar hablaría con ella (أنا لو مكانك هتكلم معاها)."
+],
+[
+"p",
+"حاجة كانت هتحصل: Con más tiempo, lo haría mejor (بوقت أكتر كنت هعمله أحسن)."
+],
+[
+"p",
+"في الحكي العادي: Me gustaría un café (كنت عايز قهوة) — دي أهم جملة في المطعم."
+],
+[
+"ex",
+[
+[
+"Me gustaría un café, por favor.",
+"كنت عايز قهوة لو سمحت."
+],
+[
+"¿Podrías ayudarme?",
+"ممكن تساعدني؟"
+],
+[
+"Yo no lo haría.",
+"أنا مكنتش هعمل كده."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«ممكن تساعدني؟» بأسلوب مؤدب",
+"opts": [
+"¿Podrías ayudarme?",
+"¿Podrás ayudarme?",
+"¿Puedes ayudarme ahora?"
+],
+"a": 0,
+"why": "الأدب في الطلب = podría/podrías. و«podrás» بتتكلم عن المستقبل، و«puedes» أقل تأدب في الطلب."
+},
+{
+"q": "«كنت عايز قهوة لو سمحت»",
+"opts": [
+"Me gustaría un café, por favor.",
+"Me gusta un café, por favor.",
+"Querría un café, por favor."
+],
+"a": 0,
+"why": "«gustaría» هي الصيغة المؤدبة اللي بتتقال في المطاعم. و«me gusta» مضارع، و«querría» مش مستخدمة في الطلبات."
+},
+{
+"q": "شرطية «hacer» مع «أنا»",
+"opts": [
+"haría",
+"hacería",
+"hacía"
+],
+"a": 0,
+"why": "hacer ← har + ía = haría. و«hacía» دي الماضي الناقص مش شرطية."
+},
+{
+"q": "«أنا لو مكانك هكلم المدير»",
+"opts": [
+"Yo en tu lugar hablaría con el director.",
+"Yo en tu lugar hablo con el director.",
+"Yo en tu lugar hablaré con el director."
+],
+"a": 0,
+"why": "النصيحة بشرطية: hablaría. المضارع بيدي أمر، والمستقبل بيدي وعد."
+},
+{
+"q": "«كان معانا وقت أكتر كنا عملنا أحسن»",
+"opts": [
+"Con más tiempo, lo habríamos hecho mejor.",
+"Con más tiempo, lo habíamos hecho mejor.",
+"Con más tiempo, lo haríamos hecho mejor."
+],
+"a": 0,
+"why": "الحاجة اللي ما حصلتش في الماضي = شرطية مركبة: habríamos hecho."
+}
+]
+},
+{
+"id": "desde-hace",
+"title": "من امتى وقد إيه: desde, desde hace, hace",
+"lv": "A2",
+"summary": "تلات كلمات بيتبهدلوا مع الطلبة، وهم اللي بيخلوك تقول «ساكن هنا من سنتين» أو «من 2020» صح.",
+"blocks": [
+[
+"h",
+"الفرق ببساطة"
+],
+[
+"t",
+[
+[
+"الكلمة",
+"المعنى",
+"مثال"
+],
+[
+"desde",
+"من (وقت محدد)",
+"Vivo aquí desde 2020."
+],
+[
+"desde hace",
+"من (مدة) لحد دلوقتي",
+"Vivo aquí desde hace dos años."
+],
+[
+"hace",
+"قبل (مدة) — واقعة خلصت",
+"Llegué hace dos años."
+]
+]
+],
+[
+"h",
+"الشرح"
+],
+[
+"p",
+"desde + وقت محدد في التقويم (سنة، شهر، يوم): desde enero، desde el lunes، desde 2019. والفعل بيكون في المضارع لو الحالة مستمرة."
+],
+[
+"p",
+"desde hace + مدة: desde hace tres meses (من تلات شهور لحد دلوقتي). الحالة لسه شغالة."
+],
+[
+"p",
+"hace + مدة (من غير desde): معناها «من ... فات» والواقعة خلصت: hace dos años (من سنتين)، والفعل في الماضي."
+],
+[
+"h",
+"سؤالين مهمين"
+],
+[
+"p",
+"¿Desde cuándo...? (من امتى؟) — الجواب بـ desde. ¿Cuánto tiempo hace que...? (بقالك قد إيه؟) — الجواب بـ desde hace أو hace."
+],
+[
+"p",
+"¿Cuánto tiempo hace que estudias español? — Estudio español desde hace un año. (بقالي سنة بدرس إسباني)."
+],
+[
+"ex",
+[
+[
+"Vivo en Madrid desde 2021.",
+"ساكن في مدريد من 2021."
+],
+[
+"Trabajo aquí desde hace seis meses.",
+"بشتغل هنا من ست شهور."
+],
+[
+"Empecé el curso hace tres semanas.",
+"بدأت الكورس من تلات أسابيع."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«ساكن هنا من سنتين» (والحالة مستمرة)",
+"opts": [
+"Vivo aquí desde hace dos años.",
+"Vivo aquí hace dos años.",
+"Vivo aquí desde dos años."
+],
+"a": 0,
+"why": "الحالة مستمرة والمدة مذكورة، فالصح desde hace. و«desde + مدة» غلط لأن desde بياخد وقت محدد زي 2020."
+},
+{
+"q": "«بدأت الشغل من شهر» (واقعة خلصت)",
+"opts": [
+"Empecé a trabajar hace un mes.",
+"Empecé a trabajar desde hace un mes.",
+"Empecé a trabajar desde un mes."
+],
+"a": 0,
+"why": "الواقعة خلصت في الماضي، فبنستخدم hace + المدة: hace un mes."
+},
+{
+"q": "«بدرس إسباني من 2020»",
+"opts": [
+"Estudio español desde 2020.",
+"Estudio español desde hace 2020.",
+"Estudio español hace 2020."
+],
+"a": 0,
+"why": "سنة محددة = desde من غير hace. و«desde hace» بتيجي مع مدة زي سنتين، مش مع سنة في التقويم."
+},
+{
+"q": "«بقالك قد إيه بتشتغل هنا؟»",
+"opts": [
+"¿Cuánto tiempo hace que trabajas aquí?",
+"¿Desde cuánto trabajas aquí?",
+"¿Cuánto hace que trabajaste aquí?"
+],
+"a": 0,
+"why": "السؤال عن مدة مستمرة: hace que + مضارع. و«trabajaste» ماضي فبيتكلم عن حاجة خلصت."
+},
+{
+"q": "«الامتحان كان من يومين»",
+"opts": [
+"El examen fue hace dos días.",
+"El examen fue desde hace dos días.",
+"El examen fue desde dos días."
+],
+"a": 0,
+"why": "واقعة منتهية في الماضي = hace dos días، من غير desde."
+}
+]
+},
+{
+"id": "comparativos",
+"title": "المقارنة: más... que، tan... como",
+"lv": "A2",
+"summary": "إزاي تقول أكبر من، أقل من، زي، وأحسن واحد في المجموعة. القاعدة قصيرة والاستثناءات قليلة.",
+"blocks": [
+[
+"h",
+"أنواع المقارنة"
+],
+[
+"t",
+[
+[
+"النوع",
+"الشكل",
+"مثال"
+],
+[
+"أكبر من",
+"más + صفة + que",
+"Mi casa es más grande que la tuya."
+],
+[
+"أصغر من",
+"menos + صفة + que",
+"Este piso es menos caro que el otro."
+],
+[
+"زي",
+"tan + صفة + como",
+"Eres tan alto como yo."
+],
+[
+"زي (باسم)",
+"tanto/a/os/as + اسم + como",
+"Tengo tanto trabajo como tú."
+]
+]
+],
+[
+"h",
+"شواذ لازم تحفظها"
+],
+[
+"p",
+"bueno ← mejor (أحسن)، malo ← peor (وحش أكتر)، grande ← mayor (أكبر سنّاً)، pequeño ← menor (أصغر سنّاً)."
+],
+[
+"p",
+"خد بالك: «más grande» للجحم، و«mayor» للسن. أخوك الكبير = mi hermano mayor."
+],
+[
+"h",
+"التفضيل (أحسن واحد)"
+],
+[
+"p",
+"el/la/los/las + más + صفة: Es el mejor restaurante del barrio (ده أحسن مطعم في الحي)."
+],
+[
+"p",
+"مع الأفعال: cuanto más estudias, más aprendes (كل ما تذاكر أكتر، تتعلم أكتر)."
+],
+[
+"ex",
+[
+[
+"Madrid es más grande que Sevilla.",
+"مدريد أكبر من إشبيلية."
+],
+[
+"Mi hermano es mayor que yo.",
+"أخويا أكبر مني."
+],
+[
+"Es la mejor película del año.",
+"ده أحسن فيلم في السنة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«ده أحسن مطعم في الحي»",
+"opts": [
+"Es el mejor restaurante del barrio.",
+"Es el más bueno restaurante del barrio.",
+"Es el mejor restaurante en el barrio."
+],
+"a": 0,
+"why": "التفضيل الشاذ: el mejor، مش «el más bueno». وكلمة del لأن de + el = del."
+},
+{
+"q": "«أخويا أكبر مني» (في السن)",
+"opts": [
+"Mi hermano es mayor que yo.",
+"Mi hermano es más grande que yo.",
+"Mi hermano es más mayor que yo."
+],
+"a": 0,
+"why": "للسن بنستخدم mayor. و«más mayor» غلط لأن mayor أصلاً مقارنة."
+},
+{
+"q": "«أنا مش طويل زي أخويا»",
+"opts": [
+"No soy tan alto como mi hermano.",
+"No soy tan alto que mi hermano.",
+"No soy más alto como mi hermano."
+],
+"a": 0,
+"why": "المساواة: tan + صفة + como. و«tan... que» معناها «لدرجة إن» مش مساواة."
+},
+{
+"q": "«عندي شغل قد شغلك»",
+"opts": [
+"Tengo tanto trabajo como tú.",
+"Tengo tan trabajo como tú.",
+"Tengo tanto trabajo que tú."
+],
+"a": 0,
+"why": "مع الاسم بنستخدم tanto (وبيطابق: tanta agua، tantos libros)، ومع الصفة tan."
+},
+{
+"q": "«ده أغلى من اللي كنت متوقع»",
+"opts": [
+"Es más caro de lo que pensaba.",
+"Es más caro que pensaba.",
+"Es más caro de que pensaba."
+],
+"a": 0,
+"why": "قبل الجملة الكاملة بعد المقارنة بنستخدم «de lo que»: más caro de lo que pensaba."
+}
+]
+},
+{
+"id": "objeto-directo",
+"title": "ضمائر المفعول المباشر: lo, la, los, las",
+"lv": "A2",
+"summary": "بدل ما تعيد الاسم تاني، بتستبدله بضمير. ده اللي بيخلي كلامك طبيعي زي أهل البلد.",
+"blocks": [
+[
+"h",
+"الضمائر"
+],
+[
+"t",
+[
+[
+"الاسم",
+"الضمير",
+"مثال"
+],
+[
+"مذكر مفرد (el libro)",
+"lo",
+"Lo tengo en casa."
+],
+[
+"مؤنث مفرد (la llave)",
+"la",
+"La busco desde ayer."
+],
+[
+"مذكر جمع (los libros)",
+"los",
+"Los compré ayer."
+],
+[
+"مؤنث جمع (las llaves)",
+"las",
+"Las dejé en la mesa."
+]
+]
+],
+[
+"h",
+"مكانها في الجملة"
+],
+[
+"p",
+"الضمير بييجي قبل الفعل المصروف: ¿El pan? Lo compro yo (العيش؟ أنا هجيبه)."
+],
+[
+"p",
+"مع المصدر والأمر بييجي بعدهم وملزوق فيهم: Voy a comprarlo (هجيبه)، Cómpralo (جيبه)."
+],
+[
+"p",
+"مع الماضي القريب والمستقبل، الضمير ييجي قبل الفعل المساعد أو يتلزق بالمصدر: Lo he comprado / He comprado lo? غلط."
+],
+[
+"h",
+"خد بالك"
+],
+[
+"p",
+"لو الفاعل عاقل ومذكر، إسباني بتستخدم le بدل lo في إسبانيا: A mi padre le veo los domingos. لكن lo مفهومة وبتتستخدم برضه."
+],
+[
+"ex",
+[
+[
+"¿La llave? La tengo yo.",
+"المفتاح؟ أنا اللي معايا."
+],
+[
+"Voy a comprarlo mañana.",
+"هجيبه بكرة."
+],
+[
+"Los deberes, los hice ayer.",
+"الواجب عملته امبارح."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«الكتاب؟ جبته امبارح»",
+"opts": [
+"¿El libro? Lo compré ayer.",
+"¿El libro? La compré ayer.",
+"¿El libro? Le compré ayer."
+],
+"a": 0,
+"why": "libro مذكر مفرد فالضمير lo. و«la» للمؤنث، و«le» للمفعول غير المباشر."
+},
+{
+"q": "«هيشتريها بكرة» (الحاجة مؤنث)",
+"opts": [
+"Va a comprarla mañana.",
+"Va a la comprar mañana.",
+"Va a comprarlo mañana."
+],
+"a": 0,
+"why": "مع المصدر الضمير بيتلزق في آخره: comprarla. ومؤنث فـ la."
+},
+{
+"q": "«المفاتيح سيبتها على الترابيزة»",
+"opts": [
+"Las llaves las dejé en la mesa.",
+"Las llaves los dejé en la mesa.",
+"Las llaves les dejé en la mesa."
+],
+"a": 0,
+"why": "llaves جمع مؤنث فالضمير las."
+},
+{
+"q": "«الواجب عملته خلاص»",
+"opts": [
+"Los deberes ya los hice.",
+"Los deberes ya las hice.",
+"Los deberes ya les hice."
+],
+"a": 0,
+"why": "deberes جمع مذكر فالضمير los."
+},
+{
+"q": "«بتشوف أبوك يوم الحد؟» (بأسلوب إسبانيا)",
+"opts": [
+"¿A tu padre le ves los domingos?",
+"¿A tu padre lo ves los domingos? (غلط خالص)",
+"¿A tu padre les ves los domingos?"
+],
+"a": 0,
+"why": "مع الفاعل العاقل المذكر إسبانيا بتفضّل le (leísmo). «lo» مسموعة بس le أفصح هنا."
+}
+]
+},
+{
+"id": "objeto-indirecto",
+"title": "المفعول غير المباشر و«بيعجبني»",
+"lv": "A2",
+"summary": "الضمائر me, te, le, nos, os, les هي مفتاح أفعال زي gustar وdoler وparecer، ودي أفعال يومية جداً.",
+"blocks": [
+[
+"h",
+"الضمائر"
+],
+[
+"t",
+[
+[
+"الضمير",
+"لمين",
+"مثال"
+],
+[
+"me",
+"ليّا",
+"Me gusta el café."
+],
+[
+"te",
+"ليك",
+"¿Te duele la cabeza?"
+],
+[
+"le",
+"ليه/ليها",
+"Le parece bien."
+],
+[
+"nos",
+"لينا",
+"Nos encanta viajar."
+],
+[
+"os",
+"ليكو",
+"Os gusta el fútbol."
+],
+[
+"les",
+"ليهم",
+"Les duele la espalda."
+]
+]
+],
+[
+"h",
+"أفعال شبه gustar"
+],
+[
+"p",
+"gustar (يعجب)، encantar (يعشق)، doler (يوجع)، parecer (يبدو)، interesar (يهتم)، faltar (ينقص)، quedar (يفضل)."
+],
+[
+"p",
+"الفاعل في الجملة دي هو الحاجة نفسها، مش الشخص: Me gustan los libros (الفاعل los libros، واللي بيحبه هو أنا)."
+],
+[
+"h",
+"مفرد وجمع"
+],
+[
+"p",
+"الحاجة مفردة ← gusta: Me gusta el café. الحاجة جمع ← gustan: Me gustan los cafés."
+],
+[
+"p",
+"وللتوضيح بنضيف a + الشخص: A Juan le gusta el cine (خوان بيحب السينما)."
+],
+[
+"ex",
+[
+[
+"Me gusta mucho esta canción.",
+"الأغنية دي عاجباني أوي."
+],
+[
+"¿Te duele la cabeza?",
+"دماغك بتوجعك؟"
+],
+[
+"A mis padres les encanta la playa.",
+"أهلي بيعشقوا البحر."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«بيعجبوني الأفلام دي»",
+"opts": [
+"Me gustan estas películas.",
+"Me gusta estas películas.",
+"Me gustan esta películas."
+],
+"a": 0,
+"why": "الحاجة اللي بتعجبني جمع (películas) فالفعل يبقى gustan."
+},
+{
+"q": "«خوان بيحب السينما»",
+"opts": [
+"A Juan le gusta el cine.",
+"A Juan lo gusta el cine.",
+"A Juan le gustan el cine."
+],
+"a": 0,
+"why": "مع gustar بنستخدم le للشخص، والفاعل هو el cine (مفرد) فـ gusta."
+},
+{
+"q": "«دماغك بتوجعك؟»",
+"opts": [
+"¿Te duele la cabeza?",
+"¿Te duelen la cabeza?",
+"¿Tú duele la cabeza?"
+],
+"a": 0,
+"why": "doler بيتصرف مع الحاجة اللي بتوجع (la cabeza مفرد) فـ duele، والضمير te للشخص."
+},
+{
+"q": "«بيناكلنا عايزين نسافر» (إحنا)",
+"opts": [
+"Nos encanta viajar.",
+"Nos encantan viajar.",
+"Nuestro encanta viajar."
+],
+"a": 0,
+"why": "مع المصدر بنستخدم encanta (مفرد)، والضمير nos لـ«إحنا»."
+},
+{
+"q": "«أصحابي بيعجبهم الأكل المصري»",
+"opts": [
+"A mis amigos les gusta la comida egipcia.",
+"A mis amigos les gustan la comida egipcia.",
+"A mis amigos los gusta la comida egipcia."
+],
+"a": 0,
+"why": "les للشخص الجمع، والفاعل la comida مفرد فـ gusta."
+}
+]
+},
+{
+"id": "reflexivos",
+"title": "الأفعال الانعكاسية: me levanto",
+"lv": "A2",
+"summary": "أفعال اليوم الروتيني كلها انعكاسية: بتصحى، بتستحمى، بتلبس، بتنيم. الضمير بيرجع على الفاعل نفسه.",
+"blocks": [
+[
+"h",
+"الضمائر الانعكاسية"
+],
+[
+"t",
+[
+[
+"الفاعل",
+"الضمير",
+"مثال"
+],
+[
+"أنا",
+"me",
+"me levanto"
+],
+[
+"إنت",
+"te",
+"te levantas"
+],
+[
+"هو/هي",
+"se",
+"se levanta"
+],
+[
+"إحنا",
+"nos",
+"nos levantamos"
+],
+[
+"إنتو",
+"os",
+"os levantáis"
+],
+[
+"هم",
+"se",
+"se levantan"
+]
+]
+],
+[
+"h",
+"أفعال يومية شائعة"
+],
+[
+"p",
+"levantarse (يقوم)، ducharse (يستحمى)، vestirse (يلبس)، acostarse (ينام)، despertarse (يصحى)، sentarse (يقعد)، llamarse (اسمه)، quedarse (يفضل)، irse (يمشي)."
+],
+[
+"p",
+"مثال على اليوم كله: Me despierto a las siete, me ducho, me visto y desayuno (بصحى سبعة، أستحمى، ألبس، وأفطر)."
+],
+[
+"h",
+"إشارات مهمة"
+],
+[
+"p",
+"أوقات الضمير بيغيّر المعنى: ir (يروح) / irse (يمشي)، dormir (ينام) / dormirse (يغرق في النوم)، poner (يحط) / ponerse (يلبس/يبقى)."
+],
+[
+"p",
+"في الماضي القريب الضمير بييجي قبل الفعل المساعد: Me he levantado tarde (صحيت متأخر)."
+],
+[
+"ex",
+[
+[
+"Me levanto a las siete.",
+"بصحى الساعة سبعة."
+],
+[
+"Se ducha después de comer.",
+"بيستحمى بعد الأكل."
+],
+[
+"Nos acostamos tarde los viernes.",
+"بننام متأخر يوم الجمعة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«بصحى الساعة سبعة»",
+"opts": [
+"Me levanto a las siete.",
+"Levanto a las siete.",
+"Se levanto a las siete."
+],
+"a": 0,
+"why": "الفعل انعكاسي وبيحتاج الضمير me مع «أنا». من غير الضمير معناه «برفع»."
+},
+{
+"q": "«هو بيستحمى بعد الأكل»",
+"opts": [
+"Se ducha después de comer.",
+"Le ducha después de comer.",
+"Se duchas después de comer."
+],
+"a": 0,
+"why": "«هو» بتاخد se، والفعل بيتصرف في المضارع مع هو: ducha مش duchas."
+},
+{
+"q": "«النهاردة صحيت متأخر»",
+"opts": [
+"Hoy me he levantado tarde.",
+"Hoy he me levantado tarde.",
+"Hoy me he levanto tarde."
+],
+"a": 0,
+"why": "في الماضي القريب الضمير قبل الفعل المساعد: me he levantado. والـ participio ثابت levantado."
+},
+{
+"q": "«بننام متأخر يوم الجمعة»",
+"opts": [
+"Los viernes nos acostamos tarde.",
+"Los viernes se acostamos tarde.",
+"Los viernes nos acostan tarde."
+],
+"a": 0,
+"why": "«إحنا» بتاخد nos، والفعل مع إحنا: acostamos."
+},
+{
+"q": "الفرق بين «voy» و«me voy»",
+"opts": [
+"«voy» = بروح مكان، «me voy» = بمشي/بسيب المكان.",
+"الاتنين نفس المعنى بالظبط",
+"«me voy» معناها بروح كمان"
+],
+"a": 0,
+"why": "الضمير بيغيّر المعنى: ir = يروح لجهة، irse = يمشي من المكان."
+}
+]
+},
+{
+"id": "imperativo",
+"title": "الأمر: ¡habla! ¡come!",
+"lv": "A2",
+"summary": "إزاي تدّي أمر أو نصيحة بشكل مباشر. مهم في المطاعم والشغل والتعليمات، وفي المصطلحات اليومية.",
+"blocks": [
+[
+"h",
+"الأمر مع «إنت» (tú)"
+],
+[
+"p",
+"أفعال ar بتاخد a: hablar ← ¡habla! أفعال er بتاخد e: comer ← ¡come! أفعال ir بتاخد e: vivir ← ¡vive!"
+],
+[
+"t",
+[
+[
+"المصدر",
+"الأمر (tú)",
+"مثال"
+],
+[
+"hablar",
+"¡habla!",
+"Habla más despacio."
+],
+[
+"comer",
+"¡come!",
+"Come un poco más."
+],
+[
+"abrir",
+"¡abre!",
+"Abre la ventana."
+],
+[
+"hacer",
+"¡haz!",
+"Haz los deberes."
+],
+[
+"poner",
+"¡pon!",
+"Pon la mesa."
+],
+[
+"venir",
+"¡ven!",
+"Ven aquí."
+],
+[
+"tener",
+"¡ten!",
+"Ten cuidado."
+],
+[
+"ir",
+"¡ve!",
+"Ve al supermercado."
+],
+[
+"ser",
+"¡sé!",
+"Sé puntual."
+]
+]
+],
+[
+"h",
+"الشواذ القصيرة"
+],
+[
+"p",
+"دي أشهر شواذ في الأمر: haz, pon, ven, ten, ve, sé, di, sal, haz."
+],
+[
+"h",
+"الأمر المؤدب (usted)"
+],
+[
+"p",
+"مع usted بناخد صيغة المضارع المخاطب ونبدّل النهاية: hablar ← hable، comer ← coma، abrir ← abra. مثال: Pase, por favor (اتفضل، لو سمحت)."
+],
+[
+"p",
+"النفي ليه شكل مختلف: No hables tan rápido (ماتتكلمش بسرعة كده)."
+],
+[
+"ex",
+[
+[
+"Habla más despacio, por favor.",
+"اتكلم أهدى شوية لو سمحت."
+],
+[
+"Pon la mesa, por favor.",
+"حط السفرة لو سمحت."
+],
+[
+"No comas tanto azúcar.",
+"ما تاكلش سكر كتير كده."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«اتكلم أهدى» (مع إنت)",
+"opts": [
+"Habla más despacio.",
+"Hablas más despacio.",
+"Hable más despacio."
+],
+"a": 0,
+"why": "الأمر مع tú من hablar = habla. «hablas» مضارع مش أمر، و«hable» لـ usted."
+},
+{
+"q": "أمر «hacer» مع «إنت»",
+"opts": [
+"¡Haz los deberes!",
+"¡Hace los deberes!",
+"¡Haces los deberes!"
+],
+"a": 0,
+"why": "hacer من الشواذ: haz. و«hace» مضارع للفاعل هو."
+},
+{
+"q": "«اتفضل، ادخل» (بأسلوب مؤدب مع usted)",
+"opts": [
+"Pase, por favor.",
+"Pasa, por favor. (مع usted)",
+"Pasar, por favor."
+],
+"a": 0,
+"why": "مع usted بنقول pase. و«pasa» مع tú، و«pasar» مصدر مش أمر."
+},
+{
+"q": "«ما تاكلش سكر كتير»",
+"opts": [
+"No comas tanto azúcar.",
+"No come tanto azúcar.",
+"No comer tanto azúcar."
+],
+"a": 0,
+"why": "النفي مع tú بياخد صيغة تانية: no comas. و«no come» للفاعل هو."
+},
+{
+"q": "أمر «ir» مع «إنت»",
+"opts": [
+"¡Ve al médico!",
+"¡Va al médico!",
+"¡Vas al médico!"
+],
+"a": 0,
+"why": "ir من الشواذ في الأمر: ve. و«va» و«vas» مضارع."
+}
+]
+},
+{
+"id": "por-para",
+"title": "por ولا para؟",
+"lv": "A2",
+"summary": "الكلمتين معناهم «لـ» بالعربي، وده اللي بيلخبط. الفرق إن para للهدف والوجهة، وpor للسبب والوسيلة.",
+"blocks": [
+[
+"h",
+"para: الهدف"
+],
+[
+"p",
+"الغرض: Estudio para aprender (بدرس عشان أتعلم)."
+],
+[
+"p",
+"الوجهة: Salgo para Madrid (بخرج ناحية مدريد)."
+],
+[
+"p",
+"الميعاد النهائي: Es para el lunes (ده للاتنين)."
+],
+[
+"p",
+"المستفيد: Este regalo es para ti (الهدية دي ليك)."
+],
+[
+"h",
+"por: السبب والطريق"
+],
+[
+"p",
+"السبب: Gracias por tu ayuda (شكراً على مساعدتك)."
+],
+[
+"p",
+"الطريق والمرور: Paso por el centro (بعدّي من السنتر)."
+],
+[
+"p",
+"المدة: Estudié por dos horas (ذاكرت لمدة ساعتين)."
+],
+[
+"p",
+"السعر والتبادل: Lo compré por veinte euros (اشتريته بعشرين يورو)."
+],
+[
+"p",
+"والتعبيرات: por la mañana (الصبح)، por teléfono (بالتليفون)، por favor (لو سمحت)، por eso (عشان كده)."
+],
+[
+"ex",
+[
+[
+"Este regalo es para mi madre.",
+"الهدية دي لأمي."
+],
+[
+"Gracias por todo.",
+"شكراً على كل حاجة."
+],
+[
+"Voy a Egipto para ver a mi familia.",
+"مسافر مصر عشان أشوف عيلتي."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«الهدية دي لأمي»",
+"opts": [
+"Este regalo es para mi madre.",
+"Este regalo es por mi madre.",
+"Este regalo es a mi madre."
+],
+"a": 0,
+"why": "المستفيد بياخد para. و«por» هنا تبقى «بسبب أمي» وده مش المقصود."
+},
+{
+"q": "«شكراً على مساعدتك»",
+"opts": [
+"Gracias por tu ayuda.",
+"Gracias para tu ayuda.",
+"Gracias de tu ayuda."
+],
+"a": 0,
+"why": "الشكر بيكون على السبب، والسبب بياخد por: gracias por."
+},
+{
+"q": "«بذاكر عشان أنجح»",
+"opts": [
+"Estudio para aprobar.",
+"Estudio por aprobar.",
+"Estudio para aprobo."
+],
+"a": 0,
+"why": "الهدف بياخد para + مصدر: para aprobar. و«para aprobo» غلط لأن بعد para بيجي مصدر."
+},
+{
+"q": "«عدّيت من السنتر»",
+"opts": [
+"Pasé por el centro.",
+"Pasé para el centro.",
+"Pasé en el centro."
+],
+"a": 0,
+"why": "المرور من مكان بياخد por. و«para el centro» معناها رايح ناحية السنتر مش عدّيت منه."
+},
+{
+"q": "«اشتريته بعشرين يورو»",
+"opts": [
+"Lo compré por veinte euros.",
+"Lo compré para veinte euros.",
+"Lo compré de veinte euros."
+],
+"a": 0,
+"why": "التبادل والسعر بياخدوا por."
+}
+]
+}
+]
