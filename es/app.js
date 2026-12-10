@@ -508,14 +508,22 @@ function route(){
   if(r&&r.after)r.after();
 }
 /* ---------- boot ---------- */
-var FILES=['letters','vocab-A1','grammar-A1','listen-A1','speak-A1','read-A1','write-A1','test-A1','placement'];
+var FILES=['letters','placement'];
+var KINDS=['vocab','grammar','listen','speak','read','write','test'];
+KINDS.forEach(function(k){LV.forEach(function(l){FILES.push(k+'-'+l)})});
 function boot(){
   Promise.all(FILES.map(function(f){
     return fetch('data/'+f+'.json').then(function(r){return r.json()}).then(function(j){DB[f]=j}).catch(function(){DB[f]=null});
   })).then(function(){
-    DB.grammar=DB['grammar-A1'];DB.vocab=DB['vocab-A1'];DB.listen=DB['listen-A1'];
-    DB.speak=DB['speak-A1'];DB.read=DB['read-A1'];DB.write=DB['write-A1'];
-    DB.test={A1:DB['test-A1']};
+    KINDS.forEach(function(k){
+      if(k==='test'){
+        DB.test={};
+        LV.forEach(function(l){if(DB['test-'+l])DB.test[l]=DB['test-'+l]});
+      }else{
+        DB[k]=[];
+        LV.forEach(function(l){var j=DB[k+'-'+l];if(j&&j.length)DB[k]=DB[k].concat(j)});
+      }
+    });
     window.addEventListener('hashchange',route);
     route();
   });
