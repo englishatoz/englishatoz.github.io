@@ -1,0 +1,73 @@
+[
+{
+"id": "sobre-mi",
+"title": "اكتب ٥ جمل عن نفسك",
+"intro": "اكتب اسمك، بلدك، شغلك، حاجة بتحبها، وحاجة بتعملها كل يوم. استخدم الأفعال اللي اتعلمتها: soy, vivo, trabajo, me gusta.",
+"lv": "A1",
+"model": [
+[
+"Me llamo Karim. Soy de Egipto y vivo en El Cairo. Trabajo en una oficina. Me gusta mucho la música y los libros. Todos los días estudio español una hora.",
+"اسمي كريم. أنا من مصر وساكن في القاهرة. بشتغل في مكتب. بحب الموسيقى والكتب جدًا. كل يوم بذاكر إسباني ساعة."
+]
+],
+"checks": [
+"كل جملة فيها فعل مصرّف صح مع الفاعل (soy, vivo, trabajo).",
+"استخدمت أداة صح قبل كل اسم (el/la/un/una).",
+"الصفة بتطابق الاسم لو استخدمت صفة.",
+"علامات الترقيم: ¿ في أول السؤال و ؟ في آخره."
+]
+},
+{
+"id": "rutina",
+"title": "اكتب روتين يومك",
+"intro": "اكتب ٦ جمل عن يومك من الصبح للليل: بتصحى إمتى، بتفطر إيه، بتروح فين، وبترجع إمتى.",
+"lv": "A1",
+"model": [
+[
+"Me levanto a las siete. Desayuno pan y café. Voy al trabajo en autobús. Trabajo de nueve a cinco. Por la noche ceno con mi familia y veo la tele. Duermo a las once.",
+"بصحى الساعة سبعة. بفطر عيش وقهوة. بروح الشغل بالأتوبيس. بشتغل من تسعة لخمسة. بالليل بتعشى مع عيلتي وبتفرج على التليفزيون. بنام الساعة حداشر."
+]
+],
+"checks": [
+"الوقت بـ «a las + رقم» للصح والليل.",
+"الأفعال الشاذة اللي استخدمتها مظبوطة (me levanto, voy, duermo).",
+"حروف الجر صح: en autobús، de nueve a cinco، por la noche."
+]
+},
+{
+"id": "mensaje",
+"title": "ابعت رسالة لصاحبك",
+"intro": "اكتب رسالة قصيرة لصاحبك تدعوه فيها تخرجوا يوم السبت. قول فين وامتى، واسأله لو عايز ييجي.",
+"lv": "A1",
+"model": [
+[
+"Hola Ana, ¿qué tal? El sábado voy al centro. ¿Quieres venir conmigo? Podemos comer en un restaurante y después ir al cine. La película empieza a las ocho. ¿Te gusta la idea? Un abrazo, Karim.",
+"أهلاً آنا، إيه الأخبار؟ يوم السبت أنا رايح وسط البلد. تحبي تيجي معايا؟ ممكن ناكل في مطعم وبعدها نروح السينما. الفيلم بيبدأ الساعة تمانية. الفكرة عجبتك؟ تحياتي، كريم."
+]
+],
+"checks": [
+"بدأت بتحية وسألت عن الحال.",
+"حددت اليوم والساعة.",
+"استخدمت «¿Quieres...?» أو «¿Te gusta...?» للسؤال.",
+"قفلت الرسالة بتحية (un abrazo / hasta luego)."
+]
+},
+{
+"id": "pedido",
+"title": "اطلب حاجة في مطعم",
+"intro": "اكتب ٤ جمل: تطلب ترابيزة، تطلب أكل، تسأل عن الحساب، وتشكر.",
+"lv": "A1",
+"model": [
+[
+"Buenas noches, una mesa para tres, por favor. Quiero arroz con pollo y una botella de agua. La cuenta, por favor. Muchas gracias.",
+"مساء الخير، ترابيزة لتلاتة لو سمحت. عايز رز بفراخ وزجاجة مياه. الحساب لو سمحت. شكرًا جزيلًا."
+]
+],
+"checks": [
+"بدأت بتحية.",
+"استخدمت «para + رقم» للعدد.",
+"الطلب بـ «quiero» أو «para mí» مظبوط.",
+"شكرت في الآخر."
+]
+}
+]

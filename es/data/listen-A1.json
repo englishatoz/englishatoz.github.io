@@ -1,0 +1,476 @@
+[
+{
+"id": "cafe",
+"title": "في الكافيه",
+"intro": "حوار قصير بين الجرسون والعميل. اسمعه مرة بالسرعة العادية ومرة بالبطيء، وبعدين جاوب.",
+"lv": "A1",
+"lines": [
+{
+"es": "Buenos días, ¿qué desea?",
+"ar": "صباح الخير، تحب تطلب إيه؟",
+"a": "t-buenos-dias-que-desea",
+"s": "t-buenos-dias-que-desea-slow"
+},
+{
+"es": "Un café con leche, por favor.",
+"ar": "قهوة باللبن، لو سمحت.",
+"a": "t-un-cafe-con-leche-por-favor",
+"s": "t-un-cafe-con-leche-por-favor-slow"
+},
+{
+"es": "¿Algo más?",
+"ar": "حاجة تانية؟",
+"a": "t-algo-mas",
+"s": "t-algo-mas-slow"
+},
+{
+"es": "Sí, un vaso de agua.",
+"ar": "أيوه، كوباية مياه.",
+"a": "t-si-un-vaso-de-agua",
+"s": "t-si-un-vaso-de-agua-slow"
+},
+{
+"es": "Son dos euros con cincuenta.",
+"ar": "الحساب اتنين يورو وخمسين.",
+"a": "t-son-dos-euros-con-cincuenta",
+"s": "t-son-dos-euros-con-cincuenta-slow"
+},
+{
+"es": "Aquí tiene. Gracias.",
+"ar": "اتفضل. شكرًا.",
+"a": "t-aqui-tiene-gracias",
+"s": "t-aqui-tiene-gracias-slow"
+}
+],
+"qs": [
+{
+"q": "العميل طلب إيه؟",
+"opts": [
+"قهوة باللبن وكوباية مياه",
+"شاي وساندويتش",
+"عصير برتقان"
+],
+"a": 0,
+"why": "العميل قال «Un café con leche» وبعدها «un vaso de agua». مفيش ذكر لأي حاجة تانية في الحوار."
+},
+{
+"q": "الحساب كام؟",
+"opts": [
+"اتنين يورو وخمسين",
+"خمسة يورو",
+"عشرة يورو"
+],
+"a": 0,
+"why": "الجرسون قال «Son dos euros con cincuenta» يعني ٢٫٥٠ يورو. الرقم «cinco» مش موجود في الحوار."
+},
+{
+"q": "«¿Algo más?» معناها إيه؟",
+"opts": [
+"حاجة تانية؟",
+"الحساب كام؟",
+"فين الحمام؟"
+],
+"a": 0,
+"why": "«algo» = حاجة، و«más» = أكتر. الجرسون بيسأل لو عايز حاجة تانية."
+}
+],
+"full": {
+"a": "f-cafe",
+"s": "f-cafe-slow"
+}
+},
+{
+"id": "estacion",
+"title": "في المحطة",
+"intro": "بتشتري تذكرة قطر وتسأل عن الساعة. ركّز على الأرقام وأسماء المدن.",
+"lv": "A1",
+"lines": [
+{
+"es": "Hola, un billete para Sevilla, por favor.",
+"ar": "أهلاً، تذكرة لإشبيلية، لو سمحت.",
+"a": "t-hola-un-billete-para-sevilla-por-favor",
+"s": "t-hola-un-billete-para-sevilla-por-favor-slow"
+},
+{
+"es": "¿De ida o de ida y vuelta?",
+"ar": "رايح بس ولا رايح جاي؟",
+"a": "t-de-ida-o-de-ida-y-vuelta",
+"s": "t-de-ida-o-de-ida-y-vuelta-slow"
+},
+{
+"es": "De ida y vuelta.",
+"ar": "رايح جاي.",
+"a": "t-de-ida-y-vuelta",
+"s": "t-de-ida-y-vuelta-slow"
+},
+{
+"es": "El tren sale a las diez y media.",
+"ar": "القطر بيقوم الساعة عشرة ونص.",
+"a": "t-el-tren-sale-a-las-diez-y-media",
+"s": "t-el-tren-sale-a-las-diez-y-media-slow"
+},
+{
+"es": "¿De qué vía?",
+"ar": "من أي رصيف؟",
+"a": "t-de-que-via",
+"s": "t-de-que-via-slow"
+},
+{
+"es": "De la vía tres.",
+"ar": "من الرصيف التلاتة.",
+"a": "t-de-la-via-tres",
+"s": "t-de-la-via-tres-slow"
+}
+],
+"qs": [
+{
+"q": "الرحلة رايحة بس ولا رايحة جاية؟",
+"opts": [
+"رايح جاي",
+"رايح بس",
+"رايح تلات مرات"
+],
+"a": 0,
+"why": "الموظف سأل «¿De ida o de ida y vuelta?» والعميل رد «De ida y vuelta» يعني رايح جاي."
+},
+{
+"q": "القطر بيقوم الساعة كام؟",
+"opts": [
+"عشرة ونص",
+"تلاتة",
+"عشرة إلا ربع"
+],
+"a": 0,
+"why": "الموظف قال «a las diez y media» يعني عشرة ونص. و«menos cuarto» معناها إلا ربع، ومش موجودة هنا."
+},
+{
+"q": "الرصيف رقم كام؟",
+"opts": [
+"تلاتة",
+"عشرة",
+"اتنين"
+],
+"a": 0,
+"why": "«De la vía tres» يعني الرصيف التلاتة. والرقم عشرة كان للساعة مش للرصيف."
+}
+],
+"full": {
+"a": "f-estacion",
+"s": "f-estacion-slow"
+}
+},
+{
+"id": "supermercado",
+"title": "في السوبرماركت",
+"intro": "أسعار وأرقام. خد بالك من «cuesta» و«cuestan»: واحدة للحاجة الواحدة وواحدة للجمع.",
+"lv": "A1",
+"lines": [
+{
+"es": "¿Cuánto cuesta el kilo de manzanas?",
+"ar": "الكيلو تفاح بكام؟",
+"a": "t-cuanto-cuesta-el-kilo-de-manzanas",
+"s": "t-cuanto-cuesta-el-kilo-de-manzanas-slow"
+},
+{
+"es": "Cuesta dos euros.",
+"ar": "بـ اتنين يورو.",
+"a": "t-cuesta-dos-euros",
+"s": "t-cuesta-dos-euros-slow"
+},
+{
+"es": "¿Y las naranjas?",
+"ar": "والبرتقان؟",
+"a": "t-y-las-naranjas",
+"s": "t-y-las-naranjas-slow"
+},
+{
+"es": "Las naranjas cuestan tres euros el kilo.",
+"ar": "البرتقان بـ تلات يورو الكيلو.",
+"a": "t-las-naranjas-cuestan-tres-euros-el-kilo",
+"s": "t-las-naranjas-cuestan-tres-euros-el-kilo-slow"
+},
+{
+"es": "Entonces un kilo de cada uno.",
+"ar": "يبقى كيلو من كل نوع.",
+"a": "t-entonces-un-kilo-de-cada-uno",
+"s": "t-entonces-un-kilo-de-cada-uno-slow"
+},
+{
+"es": "Son cinco euros en total.",
+"ar": "الحساب خمسة يورو إجمالي.",
+"a": "t-son-cinco-euros-en-total",
+"s": "t-son-cinco-euros-en-total-slow"
+}
+],
+"qs": [
+{
+"q": "التفاح بكام الكيلو؟",
+"opts": [
+"اتنين يورو",
+"تلات يورو",
+"خمسة يورو"
+],
+"a": 0,
+"why": "«Cuesta dos euros» للتفاح. وتلاتة للبرتقان، وخمسة الإجمالي."
+},
+{
+"q": "العميل اشترى إيه؟",
+"opts": [
+"كيلو تفاح وكيلو برتقان",
+"كيلو تفاح بس",
+"تلات كيلو برتقان"
+],
+"a": 0,
+"why": "«un kilo de cada uno» يعني كيلو من كل نوع، يعني الاتنين."
+},
+{
+"q": "«cuestan» بتتقال إمتى؟",
+"opts": [
+"مع الجمع",
+"مع المفرد",
+"مع السؤال بس"
+],
+"a": 0,
+"why": "«cuesta» للمفرد و«cuestan» للجمع، زي «las naranjas cuestan»."
+}
+],
+"full": {
+"a": "f-supermercado",
+"s": "f-supermercado-slow"
+}
+},
+{
+"id": "hotel",
+"title": "في الفندق",
+"intro": "تسجيل وصول في فندق. ركّز على السؤال عن الاسم والغرفة.",
+"lv": "A1",
+"lines": [
+{
+"es": "Buenas tardes, tengo una reserva.",
+"ar": "مساء الخير، عندي حجز.",
+"a": "t-buenas-tardes-tengo-una-reserva",
+"s": "t-buenas-tardes-tengo-una-reserva-slow"
+},
+{
+"es": "¿Su nombre, por favor?",
+"ar": "اسم حضرتك، لو سمحت.",
+"a": "t-su-nombre-por-favor",
+"s": "t-su-nombre-por-favor-slow"
+},
+{
+"es": "Karim Mostafa.",
+"ar": "كريم مصطفى.",
+"a": "t-karim-mostafa",
+"s": "t-karim-mostafa-slow"
+},
+{
+"es": "Sí, una habitación doble por tres noches.",
+"ar": "أيوه، أوضة دوبل لتلات ليالي.",
+"a": "t-si-una-habitacion-doble-por-tres-noches",
+"s": "t-si-una-habitacion-doble-por-tres-noches-slow"
+},
+{
+"es": "¿El desayuno está incluido?",
+"ar": "الفطار شامل؟",
+"a": "t-el-desayuno-esta-incluido",
+"s": "t-el-desayuno-esta-incluido-slow"
+},
+{
+"es": "Sí, de siete a diez.",
+"ar": "أيوه، من سبعة لعشرة.",
+"a": "t-si-de-siete-a-diez",
+"s": "t-si-de-siete-a-diez-slow"
+}
+],
+"qs": [
+{
+"q": "الحجز لمدة قد إيه؟",
+"opts": [
+"تلات ليالي",
+"ليلتين",
+"أسبوع"
+],
+"a": 0,
+"why": "الموظف قال «por tres noches» يعني تلات ليالي."
+},
+{
+"q": "الفطار شامل؟",
+"opts": [
+"أيوه، من سبعة لعشرة",
+"لأ، مش شامل",
+"أيوه، من عشرة لسبعة"
+],
+"a": 0,
+"why": "الموظف قال «Sí, de siete a diez» يعني أيوه من سبعة لعشرة الصبح."
+},
+{
+"q": "نوع الأوضة إيه؟",
+"opts": [
+"دوبل",
+"فردية",
+"جناح"
+],
+"a": 0,
+"why": "«una habitación doble» يعني أوضة دوبل. و«individual» هي الفردية ومش مذكورة."
+}
+],
+"full": {
+"a": "f-hotel",
+"s": "f-hotel-slow"
+}
+},
+{
+"id": "madrid",
+"title": "قصة: يوم في مدريد",
+"intro": "خمس جمل بتحكي يوم كامل. اسمع الجملة، افهمها، وبعدين اسمع القصة كلها مرة واحدة.",
+"lv": "A1",
+"lines": [
+{
+"es": "El sábado me levanto a las ocho.",
+"ar": "يوم السبت بصحى الساعة تمانية.",
+"a": "t-el-sabado-me-levanto-a-las-ocho",
+"s": "t-el-sabado-me-levanto-a-las-ocho-slow"
+},
+{
+"es": "Desayuno en un café cerca de mi casa.",
+"ar": "بفطر في كافيه قريب من بيتي.",
+"a": "t-desayuno-en-un-cafe-cerca-de-mi-casa",
+"s": "t-desayuno-en-un-cafe-cerca-de-mi-casa-slow"
+},
+{
+"es": "Después voy al museo con mi amiga Ana.",
+"ar": "بعدها بروح المتحف مع صاحبتي آنا.",
+"a": "t-despues-voy-al-museo-con-mi-amiga-ana",
+"s": "t-despues-voy-al-museo-con-mi-amiga-ana-slow"
+},
+{
+"es": "Comemos en un restaurante del centro.",
+"ar": "بنتغدى في مطعم في وسط البلد.",
+"a": "t-comemos-en-un-restaurante-del-centro",
+"s": "t-comemos-en-un-restaurante-del-centro-slow"
+},
+{
+"es": "Por la noche volvemos a casa cansados.",
+"ar": "بالليل بنرجع البيت تعبانين.",
+"a": "t-por-la-noche-volvemos-a-casa-cansados",
+"s": "t-por-la-noche-volvemos-a-casa-cansados-slow"
+}
+],
+"qs": [
+{
+"q": "بيصحى الساعة كام؟",
+"opts": [
+"تمانية",
+"سبعة",
+"عشرة"
+],
+"a": 0,
+"why": "«me levanto a las ocho» يعني بصحى الساعة تمانية."
+},
+{
+"q": "بيروح المتحف مع مين؟",
+"opts": [
+"مع آنا",
+"مع أخوه",
+"لوحده"
+],
+"a": 0,
+"why": "«con mi amiga Ana» يعني مع صاحبته آنا."
+},
+{
+"q": "«volvemos» معناها إيه؟",
+"opts": [
+"بنرجع",
+"بنروح",
+"بنصحى"
+],
+"a": 0,
+"why": "«volver» يعني يرجع. و«volvemos» = بنرجع، ودي من أفعال A1 اللي بتتكرر كتير."
+}
+],
+"full": {
+"a": "f-madrid",
+"s": "f-madrid-slow"
+}
+},
+{
+"id": "mercado",
+"title": "في السوق",
+"intro": "سؤال عن مكان حاجة في السوق. لاحظ الفرق بين «¿dónde está?» و«¿hay?».",
+"lv": "A1",
+"lines": [
+{
+"es": "Perdón, ¿dónde está el mercado?",
+"ar": "عذرًا، فين السوق؟",
+"a": "t-perdon-donde-esta-el-mercado",
+"s": "t-perdon-donde-esta-el-mercado-slow"
+},
+{
+"es": "Está cerca, a cinco minutos.",
+"ar": "قريب، على خمس دقايق.",
+"a": "t-esta-cerca-a-cinco-minutos",
+"s": "t-esta-cerca-a-cinco-minutos-slow"
+},
+{
+"es": "¿Hay una farmacia también?",
+"ar": "فيه صيدلية كمان؟",
+"a": "t-hay-una-farmacia-tambien",
+"s": "t-hay-una-farmacia-tambien-slow"
+},
+{
+"es": "Sí, hay una al lado del mercado.",
+"ar": "أيوه، فيه واحدة جنب السوق.",
+"a": "t-si-hay-una-al-lado-del-mercado",
+"s": "t-si-hay-una-al-lado-del-mercado-slow"
+},
+{
+"es": "Muchas gracias.",
+"ar": "شكرًا جزيلًا.",
+"a": "t-muchas-gracias",
+"s": "t-muchas-gracias-slow"
+},
+{
+"es": "De nada, ¡buen día!",
+"ar": "العفو، يوم سعيد!",
+"a": "t-de-nada-buen-dia",
+"s": "t-de-nada-buen-dia-slow"
+}
+],
+"qs": [
+{
+"q": "السوق بعيد ولا قريب؟",
+"opts": [
+"قريب، خمس دقايق",
+"بعيد، ساعة",
+"قريب، دقيقة واحدة"
+],
+"a": 0,
+"why": "«Está cerca, a cinco minutos» يعني قريب على خمس دقايق."
+},
+{
+"q": "فيه صيدلية فين؟",
+"opts": [
+"جنب السوق",
+"جوه السوق",
+"مفيش صيدلية"
+],
+"a": 0,
+"why": "«hay una al lado del mercado» يعني فيه واحدة جنب السوق."
+},
+{
+"q": "«De nada» بتتقال إمتى؟",
+"opts": [
+"ردًا على الشكر",
+"وقت السلام",
+"وقت السؤال عن الطريق"
+],
+"a": 0,
+"why": "«De nada» = العفو، ودي الرد الطبيعي على «gracias»."
+}
+],
+"full": {
+"a": "f-mercado",
+"s": "f-mercado-slow"
+}
+}
+]

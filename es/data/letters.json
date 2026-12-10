@@ -1,0 +1,785 @@
+[
+{
+"id": "a",
+"l": "A",
+"name": "a",
+"ipa": "/a/",
+"ar": "آ",
+"tip": "الحرف A اسمه «a» وصوته /a/ مفتوح زي «آ» في «باب». في الإسباني كل حرف متحرك ليه صوت واحد ثابت، مفيش زي الإنجليزي اللي فيه أكتر من صوت.",
+"a": "l-a",
+"words": [
+{
+"es": "agua",
+"pron": "أجوا",
+"ar": "مياه",
+"ex": "Bebo agua todos los días.",
+"exar": "بشرب مياه كل يوم.",
+"a": "w-agua",
+"s": "s-bebo-agua-todos-los-dias"
+},
+{
+"es": "amigo",
+"pron": "أميجو",
+"ar": "صاحب",
+"ex": "Mi amigo vive en Madrid.",
+"exar": "صاحبي عايش في مدريد.",
+"a": "w-amigo",
+"s": "s-mi-amigo-vive-en-madrid"
+}
+]
+},
+{
+"id": "b",
+"l": "B",
+"name": "be",
+"ipa": "/b/",
+"ar": "بي",
+"tip": "اسمه «be». صوته زي الباء العربي. حرف V بينطق زيه بالظبط في الإسباني الحديث، فـ «baca» و«vaca» نطقهم واحد.",
+"a": "l-b",
+"words": [
+{
+"es": "bueno",
+"pron": "بوينو",
+"ar": "كويس",
+"ex": "El café está bueno.",
+"exar": "القهوة كويسة.",
+"a": "w-bueno",
+"s": "s-el-cafe-esta-bueno"
+},
+{
+"es": "bebé",
+"pron": "بيبيه",
+"ar": "طفل صغير",
+"ex": "El bebé duerme ahora.",
+"exar": "الطفل نايم دلوقتي.",
+"a": "w-bebe",
+"s": "s-el-bebe-duerme-ahora"
+}
+]
+},
+{
+"id": "c",
+"l": "C",
+"name": "ce",
+"ipa": "/k/, /θ/",
+"ar": "ثي",
+"tip": "اسمه «ce». قبل a, o, u بينطق «ك» زي casa. وقبل e, i بينطق «ث» زي الفرشاة بين الأسنان في إسبانيا، و«س» في أمريكا اللاتينية. الاتنين صح.",
+"a": "l-c",
+"words": [
+{
+"es": "casa",
+"pron": "كاسا",
+"ar": "بيت",
+"ex": "Mi casa está cerca.",
+"exar": "بيتي قريب.",
+"a": "w-casa",
+"s": "s-mi-casa-esta-cerca"
+},
+{
+"es": "cine",
+"pron": "ثيني / سيني",
+"ar": "سينما",
+"ex": "Vamos al cine el sábado.",
+"exar": "بنروح السينما السبت.",
+"a": "w-cine",
+"s": "s-vamos-al-cine-el-sabado"
+}
+]
+},
+{
+"id": "d",
+"l": "D",
+"name": "de",
+"ipa": "/d/",
+"ar": "دي",
+"tip": "اسمه «de». صوته زي الدال. في آخر الكلمة بينطق خفيف جدًا زي «مدريث» في Madrid.",
+"a": "l-d",
+"words": [
+{
+"es": "día",
+"pron": "ديا",
+"ar": "يوم",
+"ex": "Hoy es un día bonito.",
+"exar": "النهاردة يوم جميل.",
+"a": "w-dia",
+"s": "s-hoy-es-un-dia-bonito"
+},
+{
+"es": "dinero",
+"pron": "دينيرو",
+"ar": "فلوس",
+"ex": "No tengo dinero ahora.",
+"exar": "معنديش فلوس دلوقتي.",
+"a": "w-dinero",
+"s": "s-no-tengo-dinero-ahora"
+}
+]
+},
+{
+"id": "e",
+"l": "E",
+"name": "e",
+"ipa": "/e/",
+"ar": "إيه",
+"tip": "اسمه «e». صوته «إيه» قصيرة زي «بيت» من غير ياء طويلة. مش بيتقلب أبدًا زي ما بيحصل في الإنجليزي.",
+"a": "l-e",
+"words": [
+{
+"es": "escuela",
+"pron": "إسكويْلا",
+"ar": "مدرسة",
+"ex": "Los niños van a la escuela.",
+"exar": "الأطفال بيروحوا المدرسة.",
+"a": "w-escuela",
+"s": "s-los-ninos-van-a-la-escuela"
+},
+{
+"es": "enero",
+"pron": "إينيرو",
+"ar": "يناير",
+"ex": "Mi birthday في enero.",
+"exar": "عيد ميلادي في يناير.",
+"a": "w-enero",
+"s": "s-mi-birthday-enero"
+}
+]
+},
+{
+"id": "f",
+"l": "F",
+"name": "efe",
+"ipa": "/f/",
+"ar": "إيفي",
+"tip": "اسمه «efe». صوته زي الفاء العربي بالظبط.",
+"a": "l-f",
+"words": [
+{
+"es": "familia",
+"pron": "فاميليا",
+"ar": "عيلة",
+"ex": "Mi familia es pequeña.",
+"exar": "عيلتي صغيرة.",
+"a": "w-familia",
+"s": "s-mi-familia-es-pequena"
+},
+{
+"es": "fruta",
+"pron": "فروتا",
+"ar": "فاكهة",
+"ex": "Como fruta cada mañana.",
+"exar": "باكل فاكهة كل صباح.",
+"a": "w-fruta",
+"s": "s-como-fruta-cada-manana"
+}
+]
+},
+{
+"id": "g",
+"l": "G",
+"name": "ge",
+"ipa": "/g/, /x/",
+"ar": "خي",
+"tip": "اسمه «ge». قبل a, o, u بينطق «ج» المصرية زي gato. وقبل e, i بينطق «خ» زي «خروف».",
+"a": "l-g",
+"words": [
+{
+"es": "gato",
+"pron": "جاتو",
+"ar": "قط",
+"ex": "El gato duerme en la silla.",
+"exar": "القط نايم على الكرسي.",
+"a": "w-gato",
+"s": "s-el-gato-duerme-en-la-silla"
+},
+{
+"es": "gente",
+"pron": "خينتي",
+"ar": "ناس",
+"ex": "Hay mucha gente en la calle.",
+"exar": "في ناس كتير في الشارع.",
+"a": "w-gente",
+"s": "s-hay-mucha-gente-en-la-calle"
+}
+]
+},
+{
+"id": "h",
+"l": "H",
+"name": "hache",
+"ipa": "-",
+"ar": "آتشي",
+"tip": "اسمه «hache» وصوته صامت تمامًا، بيتكتب وما بينطقش: hola بتنطق «أولا». الاستثناء الوحيد كلمة من أصل أجنبي زي hotel في بعض اللهجات.",
+"a": "l-h",
+"words": [
+{
+"es": "hola",
+"pron": "أولا",
+"ar": "أهلاً",
+"ex": "Hola, ¿cómo estás?",
+"exar": "أهلاً، إزيك؟",
+"a": "w-hola",
+"s": "s-hola-como-estas"
+},
+{
+"es": "hermano",
+"pron": "إيرمانو",
+"ar": "أخ",
+"ex": "Mi hermano tiene veinte años.",
+"exar": "أخويا عنده عشرين سنة.",
+"a": "w-hermano",
+"s": "s-mi-hermano-tiene-veinte-anos"
+}
+]
+},
+{
+"id": "i",
+"l": "I",
+"name": "i",
+"ipa": "/i/",
+"ar": "إي",
+"tip": "اسمه «i». صوته «إي» قصيرة زي «فيل» من غير مد.",
+"a": "l-i",
+"words": [
+{
+"es": "idea",
+"pron": "إيديا",
+"ar": "فكرة",
+"ex": "Es una buena idea.",
+"exar": "دي فكرة كويسة.",
+"a": "w-idea",
+"s": "s-es-una-buena-idea"
+},
+{
+"es": "invierno",
+"pron": "إنبييرنو",
+"ar": "شتا",
+"ex": "En invierno hace frío.",
+"exar": "في الشتا الجو برد.",
+"a": "w-invierno",
+"s": "s-en-invierno-hace-frio"
+}
+]
+},
+{
+"id": "j",
+"l": "J",
+"name": "jota",
+"ipa": "/x/",
+"ar": "خوتا",
+"tip": "اسمه «jota». صوته «خ» زي «خروف» في مصر، من أصل الحلق.",
+"a": "l-j",
+"words": [
+{
+"es": "jamón",
+"pron": "خامون",
+"ar": "جمبون",
+"ex": "El jamón está en la mesa.",
+"exar": "الجمبون على الترابيزة.",
+"a": "w-jamon",
+"s": "s-el-jamon-esta-en-la-mesa"
+},
+{
+"es": "jueves",
+"pron": "خويبيس",
+"ar": "الخميس",
+"ex": "El jueves trabajo hasta tarde.",
+"exar": "يوم الخميس بشتغل لحد متأخر.",
+"a": "w-jueves",
+"s": "s-el-jueves-trabajo-hasta-tarde"
+}
+]
+},
+{
+"id": "k",
+"l": "K",
+"name": "ka",
+"ipa": "/k/",
+"ar": "كا",
+"tip": "اسمه «ka». صوته «ك» زي الكاف، وبيظهر بس في كلمات أجنبية.",
+"a": "l-k",
+"words": [
+{
+"es": "kilo",
+"pron": "كيلو",
+"ar": "كيلو",
+"ex": "Un kilo de arroz, por favor.",
+"exar": "كيلو رز، لو سمحت.",
+"a": "w-kilo",
+"s": "s-un-kilo-de-arroz-por-favor"
+},
+{
+"es": "kiwi",
+"pron": "كيوي",
+"ar": "كيوي",
+"ex": "Me gusta el kiwi.",
+"exar": "بحب الكيوي.",
+"a": "w-kiwi",
+"s": "s-me-gusta-el-kiwi"
+}
+]
+},
+{
+"id": "l",
+"l": "L",
+"name": "ele",
+"ipa": "/l/",
+"ar": "إيلي",
+"tip": "اسمه «ele». صوته زي اللام العربي، خفيف ومش غليظ.",
+"a": "l-l",
+"words": [
+{
+"es": "libro",
+"pron": "ليبْرو",
+"ar": "كتاب",
+"ex": "Este libro es interesante.",
+"exar": "الكتاب ده مشوّق.",
+"a": "w-libro",
+"s": "s-este-libro-es-interesante"
+},
+{
+"es": "leche",
+"pron": "ليتشي",
+"ar": "لبن",
+"ex": "Bebo leche con el desayuno.",
+"exar": "بشرب لبن مع الفطار.",
+"a": "w-leche",
+"s": "s-bebo-leche-con-el-desayuno"
+}
+]
+},
+{
+"id": "m",
+"l": "M",
+"name": "eme",
+"ipa": "/m/",
+"ar": "إيمي",
+"tip": "اسمه «eme». صوته زي الميم العربي.",
+"a": "l-m",
+"words": [
+{
+"es": "mesa",
+"pron": "ميسا",
+"ar": "ترابيزة",
+"ex": "El plato está en la mesa.",
+"exar": "الطبق على الترابيزة.",
+"a": "w-mesa",
+"s": "s-el-plato-esta-en-la-mesa"
+},
+{
+"es": "madre",
+"pron": "مادري",
+"ar": "أم",
+"ex": "Mi madre cocina muy bien.",
+"exar": "أمي بتطبخ كويس جدًا.",
+"a": "w-madre",
+"s": "s-mi-madre-cocina-muy-bien"
+}
+]
+},
+{
+"id": "n",
+"l": "N",
+"name": "ene",
+"ipa": "/n/",
+"ar": "إيني",
+"tip": "اسمه «ene». صوته زي النون. لكن حرف Ñ حاجة تانية خالص.",
+"a": "l-n",
+"words": [
+{
+"es": "naranja",
+"pron": "نارانخا",
+"ar": "برتقانة",
+"ex": "Como una naranja cada día.",
+"exar": "باكل برتقانة كل يوم.",
+"a": "w-naranja",
+"s": "s-como-una-naranja-cada-dia"
+},
+{
+"es": "número",
+"pron": "نوميرو",
+"ar": "رقم",
+"ex": "¿Cuál es tu número de teléfono?",
+"exar": "رقم تليفونك إيه؟",
+"a": "w-numero",
+"s": "s-cual-es-tu-numero-de-telefono"
+}
+]
+},
+{
+"id": "ñ",
+"l": "Ñ",
+"name": "eñe",
+"ipa": "/ɲ/",
+"ar": "إينيي",
+"tip": "اسمه «eñe». صوته «ن» مدغومة في «ي» في نفس اللحظة، زي «نيا» في «نيابة» لكن بنفس واحد. ده الحرف اللي بيميّز الإسباني.",
+"a": "l-ñ",
+"words": [
+{
+"es": "año",
+"pron": "أنيو",
+"ar": "سنة",
+"ex": "El año que viene viajo a España.",
+"exar": "السنة الجاية هسافر إسبانيا.",
+"a": "w-ano",
+"s": "s-el-ano-que-viene-viajo-a-espana"
+},
+{
+"es": "niño",
+"pron": "نينيو",
+"ar": "ولد",
+"ex": "El niño tiene cinco años.",
+"exar": "الولد عنده خمس سنين.",
+"a": "w-nino",
+"s": "s-el-nino-tiene-cinco-anos"
+}
+]
+},
+{
+"id": "o",
+"l": "O",
+"name": "o",
+"ipa": "/o/",
+"ar": "أو",
+"tip": "اسمه «o». صوته «أو» مضمومة زي «أو» في «نور».",
+"a": "l-o",
+"words": [
+{
+"es": "ojo",
+"pron": "أوخو",
+"ar": "عين",
+"ex": "Tiene los ojos verdes.",
+"exar": "عنده عيون خضرا.",
+"a": "w-ojo",
+"s": "s-tiene-los-ojos-verdes"
+},
+{
+"es": "ocho",
+"pron": "أوتشو",
+"ar": "تمانية",
+"ex": "Tengo ocho euros.",
+"exar": "معايا تمانية يورو.",
+"a": "w-ocho",
+"s": "s-tengo-ocho-euros"
+}
+]
+},
+{
+"id": "p",
+"l": "P",
+"name": "pe",
+"ipa": "/p/",
+"ar": "بي",
+"tip": "اسمه «pe». صوته زي الباء لكن من غير رجّة الحبال الصوتية، يعني «پ» خفيفة من الشفتين.",
+"a": "l-p",
+"words": [
+{
+"es": "padre",
+"pron": "بادري",
+"ar": "أب",
+"ex": "Mi padre trabaja en un banco.",
+"exar": "أبويا بيشتغل في بنك.",
+"a": "w-padre",
+"s": "s-mi-padre-trabaja-en-un-banco"
+},
+{
+"es": "perro",
+"pron": "بيرو",
+"ar": "كلب",
+"ex": "El perro corre en el parque.",
+"exar": "الكلب بيجري في الحديقة.",
+"a": "w-perro",
+"s": "s-el-perro-corre-en-el-parque"
+}
+]
+},
+{
+"id": "q",
+"l": "Q",
+"name": "cu",
+"ipa": "/k/",
+"ar": "كو",
+"tip": "اسمه «cu». دايمًا بييجي مع u صامتة: que = «كي»، qui = «كي». لو عايز صوت «كو» بتكتب cu.",
+"a": "l-q",
+"words": [
+{
+"es": "queso",
+"pron": "كيسو",
+"ar": "جبنة",
+"ex": "Me gusta el queso fresco.",
+"exar": "بحب الجبنة الطازة.",
+"a": "w-queso",
+"s": "s-me-gusta-el-queso-fresco"
+},
+{
+"es": "quince",
+"pron": "كينثي / كينسي",
+"ar": "خمستاشر",
+"ex": "Mi hermana tiene quince años.",
+"exar": "أختي عندها خمستاشر سنة.",
+"a": "w-quince",
+"s": "s-mi-hermana-tiene-quince-anos"
+}
+]
+},
+{
+"id": "r",
+"l": "R",
+"name": "erre",
+"ipa": "/ɾ/",
+"ar": "إيري",
+"tip": "اسمه «erre». في أول الكلمة أو بعد n/l بتتكرر وتترعش: rojo = «روجو» بالراء مشددة. في وسط الكلمة راء خفيفة بضربة واحدة.",
+"a": "l-r",
+"words": [
+{
+"es": "rojo",
+"pron": "روجو",
+"ar": "أحمر",
+"ex": "El coche es rojo.",
+"exar": "العربية حمرا.",
+"a": "w-rojo",
+"s": "s-el-coche-es-rojo"
+},
+{
+"es": "radio",
+"pron": "راديو",
+"ar": "راديو",
+"ex": "Escucho la radio por la mañana.",
+"exar": "بسمع الراديو الصبح.",
+"a": "w-radio",
+"s": "s-escucho-la-radio-por-la-manana"
+}
+]
+},
+{
+"id": "s",
+"l": "S",
+"name": "ese",
+"ipa": "/s/",
+"ar": "إيسي",
+"tip": "اسمه «ese». صوته زي السين العربي، وفي إسبانيا بيبقى أرفع شوية زي الصفير.",
+"a": "l-s",
+"words": [
+{
+"es": "sol",
+"pron": "سول",
+"ar": "شمس",
+"ex": "Hoy hace sol.",
+"exar": "النهاردة الشمس طالعة.",
+"a": "w-sol",
+"s": "s-hoy-hace-sol"
+},
+{
+"es": "silla",
+"pron": "سييا",
+"ar": "كرسي",
+"ex": "La silla está libre.",
+"exar": "الكرسي فاضي.",
+"a": "w-silla",
+"s": "s-la-silla-esta-libre"
+}
+]
+},
+{
+"id": "t",
+"l": "T",
+"name": "te",
+"ipa": "/t/",
+"ar": "تي",
+"tip": "اسمه «te». صوته زي التاء، من غير النفس الزيادة اللي في الإنجليزي.",
+"a": "l-t",
+"words": [
+{
+"es": "tiempo",
+"pron": "تييمبو",
+"ar": "وقت / جو",
+"ex": "No tengo tiempo hoy.",
+"exar": "معنديش وقت النهاردة.",
+"a": "w-tiempo",
+"s": "s-no-tengo-tiempo-hoy"
+},
+{
+"es": "trabajo",
+"pron": "تراباخو",
+"ar": "شغل",
+"ex": "Mi trabajo está cerca de casa.",
+"exar": "شغلي قريب من البيت.",
+"a": "w-trabajo",
+"s": "s-mi-trabajo-esta-cerca-de-casa"
+}
+]
+},
+{
+"id": "u",
+"l": "U",
+"name": "u",
+"ipa": "/u/",
+"ar": "أو",
+"tip": "اسمه «u». صوته «أو» قصيرة زي «نور». وصامت في que, qui, gue, gui.",
+"a": "l-u",
+"words": [
+{
+"es": "uno",
+"pron": "أونو",
+"ar": "واحد",
+"ex": "Quiero uno, por favor.",
+"exar": "عايز واحد، لو سمحت.",
+"a": "w-uno",
+"s": "s-quiero-uno-por-favor"
+},
+{
+"es": "uva",
+"pron": "أوبا",
+"ar": "عنب",
+"ex": "La uva está dulce.",
+"exar": "العنب حلو.",
+"a": "w-uva",
+"s": "s-la-uva-esta-dulce"
+}
+]
+},
+{
+"id": "v",
+"l": "V",
+"name": "uve",
+"ipa": "/b/",
+"ar": "أوبي",
+"tip": "اسمه «uve». في الإسباني الحديث بينطق زي B بالظبط. مفيش فرق في الصوت، الفرق في الكتابة بس.",
+"a": "l-v",
+"words": [
+{
+"es": "vaca",
+"pron": "باكا",
+"ar": "بقرة",
+"ex": "La vaca está en el campo.",
+"exar": "البقرة في الأرض.",
+"a": "w-vaca",
+"s": "s-la-vaca-esta-en-el-campo"
+},
+{
+"es": "verano",
+"pron": "بيرانو",
+"ar": "صيف",
+"ex": "En verano hace mucho calor.",
+"exar": "في الصيف الحر شديد.",
+"a": "w-verano",
+"s": "s-en-verano-hace-mucho-calor"
+}
+]
+},
+{
+"id": "w",
+"l": "W",
+"name": "uve doble",
+"ipa": "/w/",
+"ar": "أوبي دوبلي",
+"tip": "اسمه «uve doble». صوته «و» زي الواو، وبيظهر في كلمات من لغات تانية زي wifi وsándwich.",
+"a": "l-w",
+"words": [
+{
+"es": "sándwich",
+"pron": "ساندويتش",
+"ar": "ساندويتش",
+"ex": "Quiero un sándwich de pollo.",
+"exar": "عايز ساندويتش فراخ.",
+"a": "w-sandwich",
+"s": "s-quiero-un-sandwich-de-pollo"
+},
+{
+"es": "wifi",
+"pron": "واي فاي",
+"ar": "واي فاي",
+"ex": "¿Cuál es la clave del wifi?",
+"exar": "باسورد الواي فاي إيه؟",
+"a": "w-wifi",
+"s": "s-cual-es-la-clave-del-wifi"
+}
+]
+},
+{
+"id": "x",
+"l": "X",
+"name": "equis",
+"ipa": "/ks/",
+"ar": "إيكيس",
+"tip": "اسمه «equis». صوته «كس» زي «إكسترا». في اسم المكسيك بينطق «خ».",
+"a": "l-x",
+"words": [
+{
+"es": "examen",
+"pron": "إكسامين",
+"ar": "امتحان",
+"ex": "Tengo un examen el lunes.",
+"exar": "عندي امتحان الاثنين.",
+"a": "w-examen",
+"s": "s-tengo-un-examen-el-lunes"
+},
+{
+"es": "taxi",
+"pron": "تاكسي",
+"ar": "تاكسي",
+"ex": "Voy en taxi al aeropuerto.",
+"exar": "بروح المطار بالتاكسي.",
+"a": "w-taxi",
+"s": "s-voy-en-taxi-al-aeropuerto"
+}
+]
+},
+{
+"id": "y",
+"l": "Y",
+"name": "ye",
+"ipa": "/ʝ/",
+"ar": "يي",
+"tip": "اسمه «ye». لوحده بينطق «ي» (زي «أنا» في yo)، وفي وسط الكلمة ممكن يطلع «ج» خفيفة زي «يويو».",
+"a": "l-y",
+"words": [
+{
+"es": "yo",
+"pron": "يو",
+"ar": "أنا",
+"ex": "Yo soy de Egipto.",
+"exar": "أنا من مصر.",
+"a": "w-yo",
+"s": "s-yo-soy-de-egipto"
+},
+{
+"es": "playa",
+"pron": "بلايا",
+"ar": "بحر / شاطئ",
+"ex": "En verano vamos a la playa.",
+"exar": "في الصيف بنروح البحر.",
+"a": "w-playa",
+"s": "s-en-verano-vamos-a-la-playa"
+}
+]
+},
+{
+"id": "z",
+"l": "Z",
+"name": "zeta",
+"ipa": "/θ/",
+"ar": "ثيتا",
+"tip": "اسمه «zeta». في إسبانيا بينطق «ث» زي الفرشاة بين الأسنان، وفي أمريكا اللاتينية «س». الاتنين مقبولين.",
+"a": "l-z",
+"words": [
+{
+"es": "zapato",
+"pron": "ثاباتو / ساباتو",
+"ar": "جزمة",
+"ex": "Mis zapatos son negros.",
+"exar": "جزمتي سودا.",
+"a": "w-zapato",
+"s": "s-mis-zapatos-son-negros"
+},
+{
+"es": "zumo",
+"pron": "ثومو / سومو",
+"ar": "عصير",
+"ex": "Un zumo de naranja, por favor.",
+"exar": "عصير برتقان، لو سمحت.",
+"a": "w-zumo",
+"s": "s-un-zumo-de-naranja-por-favor"
+}
+]
+}
+]

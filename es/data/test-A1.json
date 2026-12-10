@@ -1,0 +1,356 @@
+{
+"lv": "A1",
+"qs": [
+{
+"t": "g",
+"q": "«___ casa es grande» — «البيت كبير»",
+"opts": [
+"La",
+"El",
+"Los"
+],
+"a": 0,
+"why": "«casa» مؤنث مفرد فبتاخد la."
+},
+{
+"t": "g",
+"q": "«Mi hermana ___ en Madrid» — «أختي عايشة في مدريد»",
+"opts": [
+"vive",
+"vivo",
+"vives"
+],
+"a": 0,
+"why": "الفاعل «هي» فالفعل بياخد e: vive."
+},
+{
+"t": "g",
+"q": "«___ dos hermanos» — «عندي أخين»",
+"opts": [
+"Tengo",
+"Soy",
+"Estoy"
+],
+"a": 0,
+"why": "الملكية بـ tener: tengo. و«soy» للهوية."
+},
+{
+"t": "g",
+"q": "«El libro ___ en la mesa» — «الكتاب على الترابيزة»",
+"opts": [
+"está",
+"es",
+"hay"
+],
+"a": 0,
+"why": "مكان حاجة معروفة بـ estar."
+},
+{
+"t": "g",
+"q": "«¿___ años tienes?» — «عندك كام سنة؟»",
+"opts": [
+"Cuántos",
+"Cuántas",
+"Cuánto"
+],
+"a": 0,
+"why": "«años» مذكر جمع فبتاخد cuántos."
+},
+{
+"t": "g",
+"q": "جمع «la ciudad»؟",
+"opts": [
+"las ciudades",
+"las ciudads",
+"las ciudad"
+],
+"a": 0,
+"why": "الاسم اللي بيخلص بحرف ساكن بياخد es: ciudades."
+},
+{
+"t": "g",
+"q": "«Me ___ los gatos» — «بحب القطط»",
+"opts": [
+"gustan",
+"gusta",
+"gusto"
+],
+"a": 0,
+"why": "«gatos» جمع فالفعل بيبقى gustan."
+},
+{
+"t": "g",
+"q": "«___ de Egipto» — «أنا من مصر»",
+"opts": [
+"Soy",
+"Estoy",
+"Tengo"
+],
+"a": 0,
+"why": "الأصل بـ ser: soy."
+},
+{
+"t": "g",
+"q": "«No ___ tiempo hoy» — «مفيش وقت النهاردة»",
+"opts": [
+"hay",
+"está",
+"es"
+],
+"a": 0,
+"why": "النفي مع hay: no hay."
+},
+{
+"t": "g",
+"q": "«Voy ___ mercado» — «بروح السوق»",
+"opts": [
+"al",
+"a el",
+"del"
+],
+"a": 0,
+"why": "a + el = al."
+},
+{
+"t": "g",
+"q": "«Es una casa ___» — «ده بيت كبير»",
+"opts": [
+"grande",
+"granda",
+"grandes"
+],
+"a": 0,
+"why": "«grande» مابتتغيرش مع الجنس، والاسم مفرد فمفيش s."
+},
+{
+"t": "g",
+"q": "«¿___ te llamas?» — «اسمك إيه؟»",
+"opts": [
+"Cómo",
+"Qué",
+"Quién"
+],
+"a": 0,
+"why": "السؤال عن الاسم بـ ¿Cómo te llamas?"
+},
+{
+"t": "v",
+"q": "«el pan» معناها إيه؟",
+"opts": [
+"عيش",
+"لبن",
+"مياه"
+],
+"a": 0,
+"why": "«pan» = عيش. و«leche» لبن، و«agua» مياه."
+},
+{
+"t": "v",
+"q": "إيه الكلمة الإسباني لـ«مطار»؟",
+"opts": [
+"el aeropuerto",
+"el hotel",
+"el billete"
+],
+"a": 0,
+"why": "«aeropuerto» مطار، و«hotel» فندق، و«billete» تذكرة."
+},
+{
+"t": "v",
+"q": "«la cabeza» إيه؟",
+"opts": [
+"الراس",
+"الإيد",
+"الرجل"
+],
+"a": 0,
+"why": "«cabeza» = راس. و«mano» إيد، و«pie» رجل."
+},
+{
+"t": "v",
+"q": "«barato» معناها إيه؟",
+"opts": [
+"رخيص",
+"غالي",
+"جديد"
+],
+"a": 0,
+"why": "«barato» رخيص، وضدها «caro» غالي."
+},
+{
+"t": "v",
+"q": "إيه الكلمة الإسباني لـ«أسبوع»؟",
+"opts": [
+"la semana",
+"el mes",
+"el día"
+],
+"a": 0,
+"why": "«semana» أسبوع، و«mes» شهر، و«día» يوم."
+},
+{
+"t": "v",
+"q": "«el trabajo» إيه؟",
+"opts": [
+"الشغل",
+"المدرسة",
+"البيت"
+],
+"a": 0,
+"why": "«trabajo» = شغل. و«escuela» مدرسة."
+},
+{
+"t": "v",
+"q": "«verde» لون إيه؟",
+"opts": [
+"أخضر",
+"أزرق",
+"أحمر"
+],
+"a": 0,
+"why": "«verde» أخضر، و«azul» أزرق، و«rojo» أحمر."
+},
+{
+"t": "v",
+"q": "إيه الكلمة الإسباني لـ«دكتور»؟",
+"opts": [
+"el médico",
+"el profesor",
+"el estudiante"
+],
+"a": 0,
+"why": "«médico» دكتور، و«profesor» مدرّس."
+},
+{
+"t": "v",
+"q": "«comprar» معناها إيه؟",
+"opts": [
+"يشتري",
+"يبيع",
+"يأكل"
+],
+"a": 0,
+"why": "«comprar» يشتري، و«vender» يبيع."
+},
+{
+"t": "r",
+"q": "«Vivo en un piso pequeño con mi hermano. Trabajo cerca, a diez minutos.» — فين بيسكن؟",
+"opts": [
+"في شقة صغيرة",
+"في بيت كبير",
+"في فندق"
+],
+"a": 0,
+"why": "«un piso pequeño» يعني شقة صغيرة."
+},
+{
+"t": "r",
+"q": "نفس النص: الشغل بعيد قد إيه؟",
+"opts": [
+"عشر دقايق",
+"ساعة",
+"جنب البيت بالظبط"
+],
+"a": 0,
+"why": "«a diez minutos» يعني على عشر دقايق."
+},
+{
+"t": "r",
+"q": "«Me levanto a las siete y desayuno café.» — بيعمل إيه الأول؟",
+"opts": [
+"بيصحى",
+"بيفطر",
+"بيروح الشغل"
+],
+"a": 0,
+"why": "«me levanto» بصحى، وبعدها «desayuno» بفطر، فالأول الصح."
+},
+{
+"t": "r",
+"q": "«Los sábados no trabajo. Voy a la playa con mis amigos.» — بيعمل إيه السبت؟",
+"opts": [
+"بيروح البحر",
+"بيشتغل",
+"بيذاكر"
+],
+"a": 0,
+"why": "«no trabajo... voy a la playa» يعني مابيشتغلش وبيروح البحر."
+},
+{
+"t": "r",
+"q": "«El restaurante abre a las doce y cierra a las once.» — المطعم بيفتح إمتى؟",
+"opts": [
+"الساعة اتناشر",
+"حداشر",
+"تلاتة"
+],
+"a": 0,
+"why": "«abre a las doce» يعني بيفتح الساعة اتناشر."
+},
+{
+"t": "l",
+"q": "إيه اللي الجرسون بيقوله؟",
+"opts": [
+"بيسأل العميل عايز إيه",
+"بيقول الحساب",
+"بيسلم ويمشي"
+],
+"a": 0,
+"why": "«¿Qué desea?» سؤال عن الطلب.",
+"audio": "q-buenos-dias-que-desea",
+"txt": "Buenos días, ¿qué desea?"
+},
+{
+"t": "l",
+"q": "الرقم اللي اتقال كام؟",
+"opts": [
+"تلاتة",
+"اتنين",
+"خمسة"
+],
+"a": 0,
+"why": "«tres» = تلاتة.",
+"audio": "q-son-tres-euros",
+"txt": "Son tres euros."
+},
+{
+"t": "l",
+"q": "القطر بيقوم الساعة كام؟",
+"opts": [
+"تمانية ونص",
+"تمانية",
+"سبعة ونص"
+],
+"a": 0,
+"why": "«ocho y media» = تمانية ونص.",
+"audio": "q-el-tren-sale-a-las-ocho-y-media",
+"txt": "El tren sale a las ocho y media."
+},
+{
+"t": "l",
+"q": "إيه اللي بيوجعه؟",
+"opts": [
+"راسه",
+"بطنه",
+"رجله"
+],
+"a": 0,
+"why": "«la cabeza» = الراس.",
+"audio": "q-me-duele-la-cabeza",
+"txt": "Me duele la cabeza."
+},
+{
+"t": "l",
+"q": "بيسأل عن إيه؟",
+"opts": [
+"صيدلية قريبة",
+"مطعم",
+"محطة"
+],
+"a": 0,
+"why": "«farmacia» صيدلية، و«cerca» قريبة.",
+"audio": "q-hay-una-farmacia-cerca",
+"txt": "¿Hay una farmacia cerca?"
+}
+]
+}

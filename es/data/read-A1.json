@@ -1,0 +1,297 @@
+[
+{
+"id": "mi-dia",
+"title": "يومي",
+"intro": "نص قصير عن يوم عادي. اقرا مرة بسرعة، ومرة تانية وأنت بتدور على تفاصيل الأسئلة.",
+"lv": "A1",
+"text": "Me llamo Nuria y vivo en Valencia. Trabajo en una oficina pequeña, cerca de mi casa. Me levanto a las siete y desayuno café con pan. A las ocho voy andando al trabajo. Como a las dos con mis compañeros y por la tarde estudio inglés dos horas. Los viernes no trabajo: voy a la playa con mi familia.",
+"gloss": [
+[
+"me levanto",
+"بصحى"
+],
+[
+"andando",
+"ماشي على رجليا"
+],
+[
+"compañeros",
+"زمايلي"
+],
+[
+"por la tarde",
+"بعد الضهر"
+]
+],
+"qs": [
+{
+"q": "نوريا بتشتغل فين؟",
+"opts": [
+"في مكتب صغير",
+"في مدرسة",
+"في مطعم"
+],
+"a": 0,
+"why": "النص بيقول «Trabajo en una oficina pequeña» يعني بتشتغل في مكتب صغير."
+},
+{
+"q": "بتروح الشغل إزاي؟",
+"opts": [
+"ماشية على رجليها",
+"بالأتوبيس",
+"بالعربية"
+],
+"a": 0,
+"why": "«voy andando al trabajo» يعني بتروح ماشية. و«andando» من «andar» = يمشي."
+},
+{
+"q": "بتعمل إيه يوم الجمعة؟",
+"opts": [
+"بتروح البحر مع عيلتها",
+"بتشتغل من الصبح",
+"بتدرس إنجليزي"
+],
+"a": 0,
+"why": "«Los viernes no trabajo: voy a la playa con mi familia» يعني الجمعة مش بتشتغل وبتروح البحر."
+}
+],
+"a": "rt-mi-dia",
+"s": "rt-mi-dia-slow"
+},
+{
+"id": "piso",
+"title": "شقتي",
+"intro": "نص عن سكن. ركّز على الأرقام والغرف.",
+"lv": "A1",
+"text": "Vivo en un piso pequeño en el centro. Tiene dos dormitorios, una cocina y un salón. El baño está al lado del dormitorio grande. No hay jardín, pero hay un balcón con muchas plantas. Pago cuatrocientos euros al mes. Mi piso está en el tercer piso y no hay ascensor.",
+"gloss": [
+[
+"piso",
+"شقة / دور"
+],
+[
+"al lado de",
+"جنب"
+],
+[
+"balcón",
+"بلكونة"
+],
+[
+"ascensor",
+"أسانسير"
+]
+],
+"qs": [
+{
+"q": "الشقة فيها كام أوضة نوم؟",
+"opts": [
+"اتنين",
+"واحدة",
+"تلاتة"
+],
+"a": 0,
+"why": "«Tiene dos dormitorios» يعني فيها أوضتين نوم."
+},
+{
+"q": "فيه جنينة؟",
+"opts": [
+"لأ، بس فيه بلكونة",
+"أيوه، جنينة صغيرة",
+"لأ، ومفيش بلكونة"
+],
+"a": 0,
+"why": "«No hay jardín, pero hay un balcón» يعني مفيش جنينة بس فيه بلكونة."
+},
+{
+"q": "الشقة في الدور الكام؟",
+"opts": [
+"التالت",
+"الأول",
+"الخامس"
+],
+"a": 0,
+"why": "«en el tercer piso» يعني في الدور التالت، ومفيش أسانسير."
+}
+],
+"a": "rt-piso",
+"s": "rt-piso-slow"
+},
+{
+"id": "viaje-texto",
+"title": "رحلة لإسبانيا",
+"intro": "نص عن رحلة. لاحظ أفعال المضارع والوقت.",
+"lv": "A1",
+"text": "El mes que viene viajo a España con dos amigos. Vamos en avión a Madrid y después en tren a Sevilla. En Madrid visitamos el museo y comemos tapas por la noche. En Sevilla dormimos en un hotel pequeño. El viaje es de cinco días y volvemos el domingo.",
+"gloss": [
+[
+"el mes que viene",
+"الشهر الجاي"
+],
+[
+"visitamos",
+"بنزور"
+],
+[
+"tapas",
+"أكلات صغيرة"
+],
+[
+"volvemos",
+"بنرجع"
+]
+],
+"qs": [
+{
+"q": "بيسافروا بأي وسيلة لمدريد؟",
+"opts": [
+"بالطيارة",
+"بالقطر",
+"بالعربية"
+],
+"a": 0,
+"why": "«Vamos en avión a Madrid» يعني بيروحوا مدريد بالطيارة، وبعدها بالقطر لإشبيلية."
+},
+{
+"q": "الرحلة كام يوم؟",
+"opts": [
+"خمسة",
+"تلاتة",
+"عشرة"
+],
+"a": 0,
+"why": "«El viaje es de cinco días» يعني الرحلة خمسة أيام."
+},
+{
+"q": "بيرجعوا يوم إيه؟",
+"opts": [
+"الحد",
+"الجمعة",
+"السبت"
+],
+"a": 0,
+"why": "«volvemos el domingo» يعني بيرجعوا يوم الحد."
+}
+],
+"a": "rt-viaje-texto",
+"s": "rt-viaje-texto-slow"
+},
+{
+"id": "trabajo-texto",
+"title": "شغل جديد",
+"intro": "نص عن شغل ومواعيد. خد بالك من الساعة.",
+"lv": "A1",
+"text": "Ahmed trabaja en un restaurante. Empieza a las once de la mañana y termina a las once de la noche. Los martes no trabaja porque el restaurante está cerrado. Le gusta su trabajo porque habla con mucha gente. Quiere aprender español para trabajar en otro país.",
+"gloss": [
+[
+"empieza",
+"بيبدأ"
+],
+[
+"termina",
+"بيخلص"
+],
+[
+"cerrado",
+"مقفول"
+],
+[
+"quiere aprender",
+"عايز يتعلم"
+]
+],
+"qs": [
+{
+"q": "أحمد بيبدأ شغله الساعة كام؟",
+"opts": [
+"حداشر الصبح",
+"حداشر بالليل",
+"سبعة الصبح"
+],
+"a": 0,
+"why": "«Empieza a las once de la mañana» يعني بيبدأ حداشر الصبح. وحداشر بالليل وقت ما بيخلص."
+},
+{
+"q": "بيفضل شغله ليه؟",
+"opts": [
+"لأنه بيتكلم مع ناس كتير",
+"لأنه قريب من البيت",
+"لأنه بياخد فلوس كتير"
+],
+"a": 0,
+"why": "النص بيقول «Le gusta su trabajo porque habla con mucha gente»."
+},
+{
+"q": "عايز يتعلم إسباني ليه؟",
+"opts": [
+"عشان يشتغل في بلد تاني",
+"عشان يسافر في إجازة",
+"عشان يقرا كتب"
+],
+"a": 0,
+"why": "«Quiere aprender español para trabajar en otro país»."
+}
+],
+"a": "rt-trabajo-texto",
+"s": "rt-trabajo-texto-slow"
+},
+{
+"id": "restaurante-texto",
+"title": "مطعم العيلة",
+"intro": "نص قصير فيه تفاصيل عن عيلة وأكل.",
+"lv": "A1",
+"text": "Los domingos mi familia come en casa de mi abuela. Mi madre cocina arroz con pollo y mi tía trae un pastel. Somos nueve personas: mis abuelos, mis padres, mis dos hermanos y tres primos. Después de comer, bebemos té y hablamos hasta las seis. A mi abuela no le gusta el café, solo el té.",
+"gloss": [
+[
+"trae",
+"بيجيب"
+],
+[
+"pastel",
+"تورتة"
+],
+[
+"primos",
+"ولاد العم/الخال"
+],
+[
+"hasta",
+"لحد"
+]
+],
+"qs": [
+{
+"q": "العيلة بتتجمع فين يوم الحد؟",
+"opts": [
+"عند الجدة",
+"في مطعم",
+"عند الخالة"
+],
+"a": 0,
+"why": "«mi familia come en casa de mi abuela» يعني بيتجمعوا عند الجدة."
+},
+{
+"q": "كام واحد في العيلة؟",
+"opts": [
+"تسعة",
+"سبعة",
+"خمسة"
+],
+"a": 0,
+"why": "«Somos nueve personas» يعني تسعة أشخاص، والنص بيعددهم."
+},
+{
+"q": "الجدة بتحب تشرب إيه؟",
+"opts": [
+"شاي",
+"قهوة",
+"عصير"
+],
+"a": 0,
+"why": "«A mi abuela no le gusta el café, solo el té» يعني مابتحبش القهوة، شاي بس."
+}
+],
+"a": "rt-restaurante-texto",
+"s": "rt-restaurante-texto-slow"
+}
+]

@@ -1,0 +1,446 @@
+[
+{
+"lv": "A1",
+"t": "g",
+"q": "«___ libros son nuevos» — «الكتب جديدة»",
+"opts": [
+"Los",
+"Las",
+"El"
+],
+"a": 0,
+"why": "«libros» مذكر جمع فبياخد los."
+},
+{
+"lv": "A1",
+"t": "v",
+"q": "«la ventana» إيه؟",
+"opts": [
+"الشباك",
+"الباب",
+"السرير"
+],
+"a": 0,
+"why": "«ventana» شباك، و«puerta» باب، و«cama» سرير."
+},
+{
+"lv": "A1",
+"t": "g",
+"q": "«Yo ___ estudiante» — «أنا طالب»",
+"opts": [
+"soy",
+"estoy",
+"tengo"
+],
+"a": 0,
+"why": "الهوية بـ ser: soy."
+},
+{
+"lv": "A1",
+"t": "l",
+"q": "السؤال عن إيه؟",
+"opts": [
+"السعر",
+"المكان",
+"الوقت"
+],
+"a": 0,
+"why": "«cuánto cuesta» سؤال عن السعر.",
+"audio": "q-cuanto-cuesta-el-cafe",
+"txt": "¿Cuánto cuesta el café?"
+},
+{
+"lv": "A1",
+"t": "r",
+"q": "«Tengo dos hermanas y un hermano.» — كام ولد في العيلة؟",
+"opts": [
+"واحد",
+"اتنين",
+"تلاتة"
+],
+"a": 0,
+"why": "«un hermano» = ولد واحد، و«dos hermanas» بنتين."
+},
+{
+"lv": "A1",
+"t": "v",
+"q": "«cansado» معناها إيه؟",
+"opts": [
+"تعبان",
+"جعان",
+"عطشان"
+],
+"a": 0,
+"why": "«cansado» تعبان. و«hambriento» جعان، و«sediento» عطشان."
+},
+{
+"lv": "A2",
+"t": "g",
+"q": "«Ayer ___ al cine con mis amigos» — «امبارح روحت السينما»",
+"opts": [
+"fui",
+"voy",
+"iré"
+],
+"a": 0,
+"why": "الماضي البسيط لـ ir هو fui. و«voy» للحاضر و«iré» للمستقبل."
+},
+{
+"lv": "A2",
+"t": "g",
+"q": "«Este libro es ___ interesante que el otro» — «الكتاب ده أهم من التاني»",
+"opts": [
+"más",
+"mucho",
+"muy"
+],
+"a": 0,
+"why": "المقارنة بـ «más + صفة + que»."
+},
+{
+"lv": "A2",
+"t": "v",
+"q": "«el billete de ida y vuelta» يعني إيه؟",
+"opts": [
+"تذكرة رايح جاي",
+"تذكرة رايح بس",
+"تذكرة مرتجعة"
+],
+"a": 0,
+"why": "«ida y vuelta» = رايح جاي."
+},
+{
+"lv": "A2",
+"t": "g",
+"q": "«Cuando era niño, ___ mucho al fútbol» — «لما كنت صغير كنت بلعب كتير»",
+"opts": [
+"jugaba",
+"jugué",
+"juego"
+],
+"a": 0,
+"why": "العادة في الماضي بـ imperfecto: jugaba."
+},
+{
+"lv": "A2",
+"t": "l",
+"q": "الأوضة فيها إيه؟",
+"opts": [
+"سريرين وحمام",
+"سرير وحمام",
+"تلات سراير"
+],
+"a": 0,
+"why": "«dos camas» = سريرين.",
+"audio": "q-la-habitacion-tiene-dos-camas-y-un-bano",
+"txt": "La habitación tiene dos camas y un baño."
+},
+{
+"lv": "A2",
+"t": "r",
+"q": "«Ayer llovió todo el día, así que no salimos de casa.» — ليه مخرجوش؟",
+"opts": [
+"لأن الدنيا كانت بتمطر",
+"لأنهم كانوا تعبانين",
+"لأنهم كانوا مشغولين"
+],
+"a": 0,
+"why": "«llovió todo el día» يعني الدنيا مطرت اليوم كله، و«así que» = عشان كده."
+},
+{
+"lv": "B1",
+"t": "g",
+"q": "«Espero que ___ bien el examen» — «أتمنى تنجح في الامتحان»",
+"opts": [
+"salgas",
+"sales",
+"saldrás"
+],
+"a": 0,
+"why": "بعد «espero que» بنستخدم الصيغة الاحتمالية (subjunctive): salgas."
+},
+{
+"lv": "B1",
+"t": "g",
+"q": "«Si ___ tiempo, te llamo» — «لو لقيت وقت، هكلمك»",
+"opts": [
+"tengo",
+"tenga",
+"tendré"
+],
+"a": 0,
+"why": "الشرط الأول بـ si + المضارع: si tengo."
+},
+{
+"lv": "B1",
+"t": "v",
+"q": "«dejar de fumar» معناها إيه؟",
+"opts": [
+"يبطّل سجاير",
+"يبدأ يسجاير",
+"يقلل السجاير"
+],
+"a": 0,
+"why": "«dejar de + مصدر» = يبطّل حاجة خالص."
+},
+{
+"lv": "B1",
+"t": "g",
+"q": "«El informe ___ por el director ayer» — «التقرير اتكتب من المدير امبارح»",
+"opts": [
+"fue escrito",
+"escribió",
+"es escrito"
+],
+"a": 0,
+"why": "المبني للمجهول في الماضي: fue + اسم المفعول."
+},
+{
+"lv": "B1",
+"t": "l",
+"q": "هو لازم يعمل إيه؟",
+"opts": [
+"يسلّم المشروع قبل خمسة",
+"يبدأ المشروع",
+"يأجل المشروع"
+],
+"a": 0,
+"why": "«tengo que entregar» = لازم أسلّم، و«antes de las cinco» = قبل خمسة.",
+"audio": "q-manana-tengo-que-entregar-el-proyecto-antes-de-las-cinco",
+"txt": "Mañana tengo que entregar el proyecto antes de las cinco."
+},
+{
+"lv": "B1",
+"t": "r",
+"q": "«Aunque estudió mucho, no aprobó el examen.» — إيه اللي حصل؟",
+"opts": [
+"درس كتير بس ماعداش",
+"مادرسش خالص",
+"عدّى بسهولة"
+],
+"a": 0,
+"why": "«aunque» = رغم إن، فدرس بس ماعداش."
+},
+{
+"lv": "B2",
+"t": "g",
+"q": "«Si ___ sabido, no habría venido» — «لو كنت عرفت، مكنتش جيت»",
+"opts": [
+"hubiera",
+"había",
+"tengo"
+],
+"a": 0,
+"why": "الشرط المستحيل في الماضي: si + hubiera + اسم المفعول."
+},
+{
+"lv": "B2",
+"t": "g",
+"q": "«Cuando llegues, ___ me llamas» — «لما توصل، كلمني»",
+"opts": [
+"avísame",
+"me avisas",
+"me avisarás"
+],
+"a": 0,
+"why": "بعد «cuando» للمستقبل بنستخدم subjunctive: llegues، والأمر في الجواب: avísame."
+},
+{
+"lv": "B2",
+"t": "v",
+"q": "«estar hecho polvo» معناها إيه؟",
+"opts": [
+"تعبان خالص",
+"غضبان",
+"مشغول"
+],
+"a": 0,
+"why": "تعبير معناه مرهق تمامًا، مش حرفي."
+},
+{
+"lv": "B2",
+"t": "g",
+"q": "«No creo que ___ verdad» — «مش فاكر إن ده صح»",
+"opts": [
+"sea",
+"es",
+"será"
+],
+"a": 0,
+"why": "النفي مع «creo que» بياخد subjunctive: no creo que sea."
+},
+{
+"lv": "B2",
+"t": "l",
+"q": "إيه اللي حصل للطيارة؟",
+"opts": [
+"اتأخرت ساعتين",
+"اتلغت",
+"وصلت بدري"
+],
+"a": 0,
+"why": "«se ha retrasado dos horas» = اتأخرت ساعتين.",
+"audio": "q-el-vuelo-se-ha-retrasado-dos-horas-por-el-mal-tiempo",
+"txt": "El vuelo se ha retrasado dos horas por el mal tiempo."
+},
+{
+"lv": "B2",
+"t": "r",
+"q": "«El autor sostiene que la tecnología, lejos de acercarnos, nos aísla más.» — رأي الكاتب إيه؟",
+"opts": [
+"التكنولوجيا بتعزلنا أكتر",
+"التكنولوجيا بتقربنا",
+"الكاتب محايد"
+],
+"a": 0,
+"why": "«lejos de acercarnos, nos aísla más» يعني بدل ما تقربنا، بتعزلنا أكتر."
+},
+{
+"lv": "C1",
+"t": "g",
+"q": "«De haberlo sabido, ___ otra decisión» — «لو كنت عرفت، كنت خدت قرار تاني»",
+"opts": [
+"habría tomado",
+"había tomado",
+"tomaría"
+],
+"a": 0,
+"why": "صيغة الشرط المستحيل المختصرة: de + مصدر مركب، والجواب بـ habría."
+},
+{
+"lv": "C1",
+"t": "g",
+"q": "«Por mucho que ___, no lo convencerás» — «مهما عملت، مش هتقنعه»",
+"opts": [
+"insistas",
+"insistes",
+"insistirás"
+],
+"a": 0,
+"why": "«por mucho que» بتاخد subjunctive دايمًا: insistas."
+},
+{
+"lv": "C1",
+"t": "v",
+"q": "«dar gato por liebre» معناها إيه؟",
+"opts": [
+"يغشك ويبيعك حاجة رخيصة على إنها غالية",
+"يديك هدية",
+"يخبي الحقيقة"
+],
+"a": 0,
+"why": "تعبير اصطلاحي معناه الغش في البيع."
+},
+{
+"lv": "C1",
+"t": "g",
+"q": "«Se trata de un problema ___ solución» — «دي مشكلة من غير حل»",
+"opts": [
+"sin",
+"de",
+"con"
+],
+"a": 0,
+"why": "«sin» = من غير. و«problema sin solución» تعبير ثابت."
+},
+{
+"lv": "C1",
+"t": "l",
+"q": "موقف المتحدث من الإجراء إيه؟",
+"opts": [
+"ضروري رغم إنه مش محبوب",
+"مش ضروري",
+"مش قانوني"
+],
+"a": 0,
+"why": "«aunque impopular, era necesaria» = رغم إنه مش محبوب، هو ضروري.",
+"audio": "q-el-ponente-insistio-en-que-la-medida-aunque-impopular-era-",
+"txt": "El ponente insistió en que la medida, aunque impopular, era necesaria."
+},
+{
+"lv": "C1",
+"t": "r",
+"q": "«Lejos de amilanarse ante las críticas, redobló sus esfuerzos.» — عمل إيه مع الانتقادات؟",
+"opts": [
+"زود مجهوده",
+"اتخنق وسكت",
+"اعتذر"
+],
+"a": 0,
+"why": "«lejos de amilanarse» = بدل ما يتراجع، و«redobló sus esfuerzos» = ضاعف مجهوده."
+},
+{
+"lv": "C2",
+"t": "g",
+"q": "«No es que no me interese; es que no ___ tiempo» — «مش إنه مش مهتم، بس معنديش وقت»",
+"opts": [
+"tengo",
+"tenga",
+"tendré"
+],
+"a": 0,
+"why": "بعد «es que» اللي بيفسر، الفعل بيرجع للمؤشر: tengo."
+},
+{
+"lv": "C2",
+"t": "g",
+"q": "«Apenas ___ llegado cuando empezó a llover» — «كان لسه وصل لما الدنيا بدأت تمطر»",
+"opts": [
+"había",
+"hubo",
+"ha"
+],
+"a": 0,
+"why": "«apenas» مع الماضي المركب بتاخد había: apenas había llegado."
+},
+{
+"lv": "C2",
+"t": "v",
+"q": "«quedarse de piedra» معناها إيه؟",
+"opts": [
+"يتصدم ويقف مكانه",
+"يفرح جدًا",
+"يزعل شوية"
+],
+"a": 0,
+"why": "تعبير اصطلاحي معناه الصدمة الشديدة."
+},
+{
+"lv": "C2",
+"t": "g",
+"q": "«Como si ___ diez años» — «كأنه عنده عشر سنين»",
+"opts": [
+"tuviera",
+"tenía",
+"tendrá"
+],
+"a": 0,
+"why": "بعد «como si» بنستخدم imperfecto de subjuntivo: tuviera."
+},
+{
+"lv": "C2",
+"t": "l",
+"q": "الدراسة بتقول إيه؟",
+"opts": [
+"فيه تقدم بس مش كفاية",
+"مفيش تقدم خالص",
+"التقدم كفاية"
+],
+"a": 0,
+"why": "«reconoce avances... distan mucho de ser suficientes» = بيعترف بتقدم، بس التقدم ده بعيد عن إنه يكون كافي.",
+"audio": "q-el-estudio-si-bien-reconoce-avances-advierte-de-que-estos-",
+"txt": "El estudio, si bien reconoce avances, advierte de que estos distan mucho de ser suficientes."
+},
+{
+"lv": "C2",
+"t": "r",
+"q": "«Su discurso, plagado de circunloquios, apenas aportó una idea concreta.» — نقد الخطاب إيه؟",
+"opts": [
+"لف ودوران من غير أفكار ملموسة",
+"كان قصير ومباشر",
+"كان فيه أفكار كتير"
+],
+"a": 0,
+"why": "«plagado de circunloquios» = مليان لف ودوران، و«apenas aportó una idea concreta» = ماقدمش أفكار ملموسة."
+}
+]

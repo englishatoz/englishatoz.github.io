@@ -1,0 +1,491 @@
+[
+{
+"id": "presentarse",
+"title": "تعرّف بنفسك",
+"intro": "أول موقف في أي لغة. اتكلم عن اسمك، بلدك، وشغلك في تلات جمل بس.",
+"lv": "A1",
+"phrases": [
+{
+"es": "Me llamo Karim.",
+"ar": "اسمي كريم.",
+"tip": "«ll» في الإسباني بتنطق «ي» مش «ل». فـ «me llamo» = «مي يامو».",
+"a": "p-me-llamo-karim",
+"s": "p-me-llamo-karim-slow"
+},
+{
+"es": "Soy de Egipto.",
+"ar": "أنا من مصر.",
+"tip": "«soy» من فعل ser، ودي الصيغة الثابتة للأصل والجنسية.",
+"a": "p-soy-de-egipto",
+"s": "p-soy-de-egipto-slow"
+},
+{
+"es": "Soy profesor.",
+"ar": "أنا مدرّس.",
+"tip": "المهنة من غير أداة: «soy profesor» مش «soy un profesor».",
+"a": "p-soy-profesor",
+"s": "p-soy-profesor-slow"
+},
+{
+"es": "Vivo en El Cairo.",
+"ar": "ساكن في القاهرة.",
+"tip": "«vivo» من vivir. لاحظ إن V بتنطق زي B.",
+"a": "p-vivo-en-el-cairo",
+"s": "p-vivo-en-el-cairo-slow"
+}
+],
+"tips": [
+"درّب نفسك: اسمع الجملة، كررها بعدها بصوت عالي، وبعدين قولها لوحدك من غير ما تسمع.",
+"أصعب صوت هنا هو «ll» في llamo: حاول تقولها «ي» خفيفة من غير ما تلزق اللسان في سقف الحلق."
+],
+"qs": [
+{
+"q": "«اسمي كريم» بالإسباني؟",
+"opts": [
+"Me llamo Karim.",
+"Me llamo soy Karim.",
+"Mi nombre Karim."
+],
+"a": 0,
+"why": "الصيغة الشائعة «Me llamo + الاسم». و«Me llamo soy» فيها تكرار للفعل."
+},
+{
+"q": "«أنا من مصر» بالإسباني؟",
+"opts": [
+"Soy de Egipto.",
+"Estoy de Egipto.",
+"Soy Egipto."
+],
+"a": 0,
+"why": "الأصل بـ ser + de: «Soy de Egipto». و«Estoy» للمكان الحالي مش للأصل."
+}
+]
+},
+{
+"id": "direcciones",
+"title": "تسأل عن الطريق",
+"intro": "أهم موقف في السفر. اسأل بأدب، افهم الرد، واشكر.",
+"lv": "A1",
+"phrases": [
+{
+"es": "Perdón, ¿dónde está la estación?",
+"ar": "عذرًا، فين المحطة؟",
+"tip": "ابدأ بـ «perdón» عشان تلفت النظر بأدب.",
+"a": "p-perdon-donde-esta-la-estacion",
+"s": "p-perdon-donde-esta-la-estacion-slow"
+},
+{
+"es": "¿Está lejos?",
+"ar": "هي بعيدة؟",
+"tip": "«lejos» = بعيد، و«cerca» = قريب.",
+"a": "p-esta-lejos",
+"s": "p-esta-lejos-slow"
+},
+{
+"es": "¿Puede repetir, por favor?",
+"ar": "ممكن تعيد، لو سمحت؟",
+"tip": "جملة إنقاذ لما متلحقش تفهم.",
+"a": "p-puede-repetir-por-favor",
+"s": "p-puede-repetir-por-favor-slow"
+},
+{
+"es": "Muchas gracias.",
+"ar": "شكرًا جزيلًا.",
+"tip": "الرد المتوقع «de nada».",
+"a": "p-muchas-gracias",
+"s": "p-muchas-gracias-slow"
+}
+],
+"tips": [
+"لما تسأل، خلي نغمة صوتك تطلع في الآخر — ده اللي بيخلي الجملة سؤال في الإسباني."
+],
+"qs": [
+{
+"q": "«فين المحطة؟» بالإسباني؟",
+"opts": [
+"¿Dónde está la estación?",
+"¿Dónde es la estación?",
+"¿Dónde hay la estación?"
+],
+"a": 0,
+"why": "المكان بـ estar مع الحاجة المعروفة: ¿Dónde está...? و«hay» مش بتستخدم مع «la»."
+},
+{
+"q": "«ممكن تعيد؟» بالإسباني؟",
+"opts": [
+"¿Puede repetir?",
+"¿Puede repetir? no",
+"¿Repetir puede?"
+],
+"a": 0,
+"why": "الفعل في أول السؤال وبعده الفاعل المستتر: ¿Puede repetir? ودي الصيغة المهذبة مع حضرتك."
+}
+]
+},
+{
+"id": "restaurante",
+"title": "في المطعم",
+"intro": "تطلب أكل، تسأل عن الحساب، وتطلب حاجة زيادة. كل الجمل قصيرة ومباشرة.",
+"lv": "A1",
+"phrases": [
+{
+"es": "Una mesa para dos, por favor.",
+"ar": "ترابيزة لاتنين، لو سمحت.",
+"tip": "«para dos» = لاتنين. نفس الشكل ينفع لأي رقم.",
+"a": "p-una-mesa-para-dos-por-favor",
+"s": "p-una-mesa-para-dos-por-favor-slow"
+},
+{
+"es": "Quiero el pollo con arroz.",
+"ar": "عايز الفراخ بالرز.",
+"tip": "«quiero» من querer، ودي أسهل طريقة للطلب.",
+"a": "p-quiero-el-pollo-con-arroz",
+"s": "p-quiero-el-pollo-con-arroz-slow"
+},
+{
+"es": "La cuenta, por favor.",
+"ar": "الحساب، لو سمحت.",
+"tip": "«la cuenta» = الحساب. من غير فعل خالص، ومفهومة دايمًا.",
+"a": "p-la-cuenta-por-favor",
+"s": "p-la-cuenta-por-favor-slow"
+},
+{
+"es": "Está muy rico.",
+"ar": "طعمه حلو أوي.",
+"tip": "«rico» للأكل معناها «لذيذ»، مش «غني».",
+"a": "p-esta-muy-rico",
+"s": "p-esta-muy-rico-slow"
+}
+],
+"tips": [
+"كلمة «cuenta» فيها صوت «cu» = «كو». لو قلتها «كوانتا» بالواو الواضحة هتفهم برضه، بس الأصح «كْوِينتا» بواو خفيفة."
+],
+"qs": [
+{
+"q": "«الحساب، لو سمحت» بالإسباني؟",
+"opts": [
+"La cuenta, por favor.",
+"El dinero, por favor.",
+"La mesa, por favor."
+],
+"a": 0,
+"why": "«la cuenta» هي فاتورة المطعم. و«el dinero» فلوس، و«la mesa» ترابيزة."
+},
+{
+"q": "«عايز الفراخ» بالإسباني؟",
+"opts": [
+"Quiero el pollo.",
+"Quiero la pollo.",
+"Quiero los pollo."
+],
+"a": 0,
+"why": "«pollo» مذكر فبياخد el. و«quiero» صح مع «أنا»."
+}
+]
+},
+{
+"id": "compras",
+"title": "في المحل",
+"intro": "تسأل عن السعر، المقاس، وتقول عايز إيه. أرقامك هتتستخدم هنا.",
+"lv": "A1",
+"phrases": [
+{
+"es": "¿Cuánto cuesta esto?",
+"ar": "ده بكام؟",
+"tip": "«esto» = ده. للسؤال عن أي حاجة قدامك.",
+"a": "p-cuanto-cuesta-esto",
+"s": "p-cuanto-cuesta-esto-slow"
+},
+{
+"es": "¿Tiene una talla más grande?",
+"ar": "عندك مقاس أكبر؟",
+"tip": "«talla» = مقاس الهدوم. و«más grande» = أكبر.",
+"a": "p-tiene-una-talla-mas-grande",
+"s": "p-tiene-una-talla-mas-grande-slow"
+},
+{
+"es": "Solo estoy mirando, gracias.",
+"ar": "أنا بتفرج بس، شكرًا.",
+"tip": "جملة مفيدة لما حد يسألك محتاج مساعدة.",
+"a": "p-solo-estoy-mirando-gracias",
+"s": "p-solo-estoy-mirando-gracias-slow"
+},
+{
+"es": "Me lo llevo.",
+"ar": "هاخده.",
+"tip": "«me lo llevo» = هاخده معايا، ودي اللي بتقولها عند الكاشير.",
+"a": "p-me-lo-llevo",
+"s": "p-me-lo-llevo-slow"
+}
+],
+"tips": [
+"«cuánto» فيها «cu» = «كو»، والأكسنت على الـ a عشان السؤال."
+],
+"qs": [
+{
+"q": "«ده بكام؟» بالإسباني؟",
+"opts": [
+"¿Cuánto cuesta esto?",
+"¿Cuánto cuestan esto?",
+"¿Cuánto es esto cuesta?"
+],
+"a": 0,
+"why": "«esto» مفرد فالفعل «cuesta». والسؤال بـ «cuánto» في الأول."
+},
+{
+"q": "«مقاس أكبر» بالإسباني؟",
+"opts": [
+"una talla más grande",
+"una talla más alto",
+"una grande talla"
+],
+"a": 0,
+"why": "المقاس = «talla»، وأكبر = «más grande». و«alto» للطول مش للمقاس."
+}
+]
+},
+{
+"id": "doctor",
+"title": "عند الدكتور",
+"intro": "تقول إيه اللي بيوجعك، وتسأل عن الدوا. جمل قصيرة وواضحة.",
+"lv": "A1",
+"phrases": [
+{
+"es": "Me duele la cabeza.",
+"ar": "راسي بتوجعني.",
+"tip": "«me duele» + العضو. مع الجمع: «me duelen los pies».",
+"a": "p-me-duele-la-cabeza",
+"s": "p-me-duele-la-cabeza-slow"
+},
+{
+"es": "Tengo fiebre desde ayer.",
+"ar": "عندي سخونية من امبارح.",
+"tip": "«fiebre» = سخونية، و«desde ayer» = من امبارح.",
+"a": "p-tengo-fiebre-desde-ayer",
+"s": "p-tengo-fiebre-desde-ayer-slow"
+},
+{
+"es": "¿Necesito una receta?",
+"ar": "محتاج روشتة؟",
+"tip": "«receta» = روشتة. كلمة مهمة في الصيدلية.",
+"a": "p-necesito-una-receta",
+"s": "p-necesito-una-receta-slow"
+},
+{
+"es": "¿Cada cuántas horas tomo la pastilla?",
+"ar": "آخد الحباية كل كام ساعة؟",
+"tip": "«cada cuántas horas» = كل كام ساعة.",
+"a": "p-cada-cuantas-horas-tomo-la-pastilla",
+"s": "p-cada-cuantas-horas-tomo-la-pastilla-slow"
+}
+],
+"tips": [
+"«duele» فيها «ue» بتنطق «وي» في صوت واحد: «دويلي»."
+],
+"qs": [
+{
+"q": "«راسي بتوجعني» بالإسباني؟",
+"opts": [
+"Me duele la cabeza.",
+"Me duele el cabeza.",
+"Tengo dolor cabeza."
+],
+"a": 0,
+"why": "الصيغة الثابتة «me duele» + أداة + العضو: me duele la cabeza."
+},
+{
+"q": "«عندي سخونية» بالإسباني؟",
+"opts": [
+"Tengo fiebre.",
+"Estoy fiebre.",
+"Soy fiebre."
+],
+"a": 0,
+"why": "«tener» للاحتياج والحالة: tengo fiebre. زي «tengo hambre»."
+}
+]
+},
+{
+"id": "telefono",
+"title": "في التليفون",
+"intro": "بتتصل تحجز أو تسأل. أهم جملة: «ممكن أكلم...؟».",
+"lv": "A1",
+"phrases": [
+{
+"es": "¿Diga?",
+"ar": "ألو؟",
+"tip": "دي اللي الإسباني بيرد بيها على التليفون، مش «hola».",
+"a": "p-diga",
+"s": "p-diga-slow"
+},
+{
+"es": "¿Puedo hablar con Ana, por favor?",
+"ar": "ممكن أكلم آنا، لو سمحت؟",
+"tip": "«hablar con» = يتكلم مع.",
+"a": "p-puedo-hablar-con-ana-por-favor",
+"s": "p-puedo-hablar-con-ana-por-favor-slow"
+},
+{
+"es": "Un momento, por favor.",
+"ar": "لحظة، لو سمحت.",
+"tip": "بتتقال لما حد يروح يدور على اللي عايزه.",
+"a": "p-un-momento-por-favor",
+"s": "p-un-momento-por-favor-slow"
+},
+{
+"es": "¿Me puede llamar más tarde?",
+"ar": "ممكن تكلمني بعدين؟",
+"tip": "«llamar» = يتصل. و«más tarde» = بعدين.",
+"a": "p-me-puede-llamar-mas-tarde",
+"s": "p-me-puede-llamar-mas-tarde-slow"
+}
+],
+"tips": [
+"«llamar» بتنطق «يامار». الـ «ll» = «ي» في أغلب إسبانيا وأمريكا اللاتينية."
+],
+"qs": [
+{
+"q": "بيردوا على التليفون بإيه؟",
+"opts": [
+"¿Diga?",
+"¿Hola?",
+"¿Qué?"
+],
+"a": 0,
+"why": "«¿Diga?» هي الرد المعتاد على التليفون. «¿Hola?» مفهومة بس مش هي الأصل."
+},
+{
+"q": "«ممكن أكلم آنا؟» بالإسباني؟",
+"opts": [
+"¿Puedo hablar con Ana?",
+"¿Puedo hablar a Ana?",
+"¿Hablo con puedo Ana?"
+],
+"a": 0,
+"why": "«hablar con» + الاسم. و«puedo» = أقدر."
+}
+]
+},
+{
+"id": "hotel-speak",
+"title": "في الفندق",
+"intro": "حجز وتسجيل وصول وطلب حاجة. جمل بتخلص الشغل بسرعة.",
+"lv": "A1",
+"phrases": [
+{
+"es": "Tengo una reserva a nombre de Karim.",
+"ar": "عندي حجز باسم كريم.",
+"tip": "«a nombre de» = باسم.",
+"a": "p-tengo-una-reserva-a-nombre-de-karim",
+"s": "p-tengo-una-reserva-a-nombre-de-karim-slow"
+},
+{
+"es": "¿A qué hora es el desayuno?",
+"ar": "الفطار الساعة كام؟",
+"tip": "«a qué hora» = الساعة كام (للموعد).",
+"a": "p-a-que-hora-es-el-desayuno",
+"s": "p-a-que-hora-es-el-desayuno-slow"
+},
+{
+"es": "La habitación no tiene toallas.",
+"ar": "الأوضة مفيهاش فوط.",
+"tip": "«toallas» = فوط. و«no tiene» = مفيهوش.",
+"a": "p-la-habitacion-no-tiene-toallas",
+"s": "p-la-habitacion-no-tiene-toallas-slow"
+},
+{
+"es": "¿Puedo dejar la maleta aquí?",
+"ar": "ممكن أسيب الشنطة هنا؟",
+"tip": "«dejar» = يسيب.",
+"a": "p-puedo-dejar-la-maleta-aqui",
+"s": "p-puedo-dejar-la-maleta-aqui-slow"
+}
+],
+"tips": [
+"«habitación» فيها أكسنت على الـ o: habita-CIÓN. النطق الغلط بيغير الإيقاع بس، مش المعنى."
+],
+"qs": [
+{
+"q": "«الفطار الساعة كام؟» بالإسباني؟",
+"opts": [
+"¿A qué hora es el desayuno?",
+"¿Qué hora el desayuno?",
+"¿Cuándo hora desayuno?"
+],
+"a": 0,
+"why": "الموعد بـ «a qué hora» + ser: ¿A qué hora es...?"
+},
+{
+"q": "«ممكن أسيب الشنطة؟» بالإسباني؟",
+"opts": [
+"¿Puedo dejar la maleta?",
+"¿Puedo dejo la maleta?",
+"¿Dejo puedo la maleta?"
+],
+"a": 0,
+"why": "بعد «puedo» بييجي مصدر: puedo dejar."
+}
+]
+},
+{
+"id": "charla",
+"title": "حديث قصير مع حد جديد",
+"intro": "أسئلة صغيرة بتفتح كلام: منين، بتشتغل إيه، بتحب إيه. ردود قصيرة وسريعة.",
+"lv": "A1",
+"phrases": [
+{
+"es": "¿De dónde eres?",
+"ar": "أنت منين؟",
+"tip": "«de dónde» = منين، و«eres» من ser.",
+"a": "p-de-donde-eres",
+"s": "p-de-donde-eres-slow"
+},
+{
+"es": "¿A qué te dedicas?",
+"ar": "بتشتغل إيه؟",
+"tip": "صيغة مهذبة للسؤال عن الشغل.",
+"a": "p-a-que-te-dedicas",
+"s": "p-a-que-te-dedicas-slow"
+},
+{
+"es": "Me gusta mucho la música.",
+"ar": "بحب الموسيقى جدًا.",
+"tip": "«me gusta» + الحاجة اللي بتعجبك.",
+"a": "p-me-gusta-mucho-la-musica",
+"s": "p-me-gusta-mucho-la-musica-slow"
+},
+{
+"es": "¿Y tú?",
+"ar": "وأنت؟",
+"tip": "أقصر طريقة لترد السؤال على الطرف التاني.",
+"a": "p-y-tu",
+"s": "p-y-tu-slow"
+}
+],
+"tips": [
+"«dedicas» فيها «de-di-cas» — كل مقطع واضح. الإسباني بيتكلم مقطع مقطع، مش بيبلع الحروف زي الإنجليزي."
+],
+"qs": [
+{
+"q": "«أنت منين؟» بالإسباني؟",
+"opts": [
+"¿De dónde eres?",
+"¿De dónde es?",
+"¿Dónde eres de?"
+],
+"a": 0,
+"why": "«eres» لـ«أنت»، و«de» بتيجي في الأول: ¿De dónde eres?"
+},
+{
+"q": "«بحب الموسيقى» بالإسباني؟",
+"opts": [
+"Me gusta la música.",
+"Me gusto la música.",
+"Yo gusto la música."
+],
+"a": 0,
+"why": "«me gusta» مش «me gusto». و«gusto» معناها «أنا بعجب»."
+}
+]
+}
+]
