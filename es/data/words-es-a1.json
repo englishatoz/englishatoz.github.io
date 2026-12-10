@@ -15,7 +15,8 @@
 "batch 3: 10 topics, 99 words. total 319",
 "batch 4: 10 topics, 100 words. total 419",
 "batch 5: 10 topics, 100 words. total 519",
-"batch 6: 10 topics, 99 words. total 618"
+"batch 6: 10 topics, 99 words. total 618",
+"batch 7 (official PCIC A1 items still missing): 9 topics, 100 words. total 718"
 ],
 "topics": [
 {
@@ -2660,6 +2661,113 @@
 ]
 },
 {
+"id": "casa-4",
+"title": "أوض وحاجات في البيت",
+"intro": "أسماء الأوض والأثاث اللي بتشوفها في أي شقة معروضة للإيجار.",
+"words": [
+{
+"es": "la habitación",
+"pron": "لا أوبيتاثيون",
+"pos": "اسم",
+"ar": "الأوضة",
+"ex": "La habitación tiene balcón.",
+"exar": "الأوضة فيها بلكونة.",
+"a": "w-la-habitacion",
+"s": "s-la-habitacion-tiene-balcon"
+},
+{
+"es": "el lavabo",
+"pron": "إل لابابو",
+"pos": "اسم",
+"ar": "الحوض/الحمام",
+"ex": "El lavabo está al fondo.",
+"exar": "الحمام في الآخر.",
+"a": "w-el-lavabo",
+"s": "s-el-lavabo-esta-al-fondo"
+},
+{
+"es": "el sillón",
+"pron": "إل سييون",
+"pos": "اسم",
+"ar": "الكرسي الكبير",
+"ex": "El sillón es muy cómodo.",
+"exar": "الكرسي مريح أوي.",
+"a": "w-el-sillon",
+"s": "s-el-sillon-es-muy-comodo"
+},
+{
+"es": "la estantería",
+"pron": "لا إستانتيريا",
+"pos": "اسم",
+"ar": "الرفوف",
+"ex": "Los libros están en la estantería.",
+"exar": "الكتب على الرفوف.",
+"a": "w-la-estanteria",
+"s": "s-los-libros-estan-en-la-estanteria"
+},
+{
+"es": "la sala de estar",
+"pron": "لا سالا دي إستار",
+"pos": "تعبير",
+"ar": "الصالة",
+"ex": "Vemos la tele en la sala de estar.",
+"exar": "بنتفرج على التليفزيون في الصالة.",
+"a": "w-la-sala-de-estar",
+"s": "s-vemos-la-tele-en-la-sala-de-estar"
+},
+{
+"es": "el jabón",
+"pron": "إل خابون",
+"pos": "اسم",
+"ar": "الصابون",
+"ex": "No hay jabón en el baño.",
+"exar": "مفيش صابون في الحمام.",
+"a": "w-el-jabon",
+"s": "s-no-hay-jabon-en-el-bano"
+},
+{
+"es": "las llaves",
+"pron": "لاس يابيس",
+"pos": "اسم",
+"ar": "المفاتيح",
+"ex": "¿Dónde están las llaves?",
+"exar": "فين المفاتيح؟",
+"a": "w-las-llaves",
+"s": "s-donde-estan-las-llaves"
+},
+{
+"es": "la planta",
+"pron": "لا بلانتا",
+"pos": "اسم",
+"ar": "الطابق/النبتة",
+"ex": "Vivo en la planta baja.",
+"exar": "ساكن في الدور الأرضي.",
+"a": "w-la-planta",
+"s": "s-vivo-en-la-planta-baja"
+},
+{
+"es": "el apartamento",
+"pron": "إل أبارتامينتو",
+"pos": "اسم",
+"ar": "الشقة (المفروشة)",
+"ex": "Alquilamos un apartamento en la playa.",
+"exar": "أجرنا شقة على الشاطئ.",
+"a": "w-el-apartamento",
+"s": "s-alquilamos-un-apartamento-en-la-playa"
+},
+{
+"es": "el camping",
+"pron": "إل كامبينغ",
+"pos": "اسم",
+"ar": "الكامبينج",
+"ex": "Dormimos en un camping.",
+"exar": "نمنا في كامبينج.",
+"a": "w-el-camping",
+"s": "s-dormimos-en-un-camping"
+}
+]
+},
+{
 "id": "tareas-casa",
 "title": "شغل البيت",
 "intro": "أفعال وحاجات البيت: تنظيف، طبخ، غسيل، وإيجار. كلمات بتتكرر مع أي سكن.",
@@ -3512,6 +3620,133 @@
 "exar": "أنا مشغول دلوقتي.",
 "a": "w-ocupado",
 "s": "s-estoy-ocupado-ahora"
+}
+]
+},
+{
+"id": "descripcion",
+"title": "وصف الشكل والشخصية",
+"intro": "صفات بتوصف بيها حد: طويل، قصير، تخين، رفيع، وطبيعة شخصيته. بتستخدمها في التعارف.",
+"words": [
+{
+"es": "guapo",
+"pron": "غوابو",
+"pos": "صفة",
+"ar": "وسيم",
+"ex": "Es un chico guapo.",
+"exar": "ده ولد وسيم.",
+"a": "w-guapo",
+"s": "s-es-un-chico-guapo"
+},
+{
+"es": "feo",
+"pron": "فيو",
+"pos": "صفة",
+"ar": "وحش الشكل",
+"ex": "El edificio es feo.",
+"exar": "المبنى شكله وحش.",
+"a": "w-feo",
+"s": "s-el-edificio-es-feo"
+},
+{
+"es": "gordo",
+"pron": "غوردو",
+"pos": "صفة",
+"ar": "تخين",
+"ex": "El gato está un poco gordo.",
+"exar": "القطة تخينة شوية.",
+"a": "w-gordo",
+"s": "s-el-gato-esta-un-poco-gordo"
+},
+{
+"es": "delgado",
+"pron": "ديلغادو",
+"pos": "صفة",
+"ar": "رفيع",
+"ex": "Mi hermano es delgado.",
+"exar": "أخويا رفيع.",
+"a": "w-delgado",
+"s": "s-mi-hermano-es-delgado"
+},
+{
+"es": "largo",
+"pron": "لارغو",
+"pos": "صفة",
+"ar": "طويل",
+"ex": "Tiene el pelo largo.",
+"exar": "شعره طويل.",
+"a": "w-largo",
+"s": "s-tiene-el-pelo-largo"
+},
+{
+"es": "corto",
+"pron": "كورتو",
+"pos": "صفة",
+"ar": "قصير",
+"ex": "Es un viaje corto.",
+"exar": "دي رحلة قصيرة.",
+"a": "w-corto",
+"s": "s-es-un-viaje-corto"
+},
+{
+"es": "serio",
+"pron": "سيريو",
+"pos": "صفة",
+"ar": "جدي",
+"ex": "El profesor es serio.",
+"exar": "المدرس جدي.",
+"a": "w-serio",
+"s": "s-el-profesor-es-serio"
+},
+{
+"es": "simpático",
+"pron": "سيمباتيكو",
+"pos": "صفة",
+"ar": "لطيف",
+"ex": "Tu amigo es muy simpático.",
+"exar": "صاحبك لطيف أوي.",
+"a": "w-simpatico",
+"s": "s-tu-amigo-es-muy-simpatico"
+},
+{
+"es": "antipático",
+"pron": "أنتيباتيكو",
+"pos": "صفة",
+"ar": "مش لطيف",
+"ex": "El camarero fue antipático.",
+"exar": "الويتر كان مش لطيف.",
+"a": "w-antipatico",
+"s": "s-el-camarero-fue-antipatico"
+},
+{
+"es": "tímido",
+"pron": "تيميدو",
+"pos": "صفة",
+"ar": "خجول",
+"ex": "Soy un poco tímido.",
+"exar": "أنا خجول شوية.",
+"a": "w-timido",
+"s": "s-soy-un-poco-timido"
+},
+{
+"es": "alegre",
+"pron": "أليغري",
+"pos": "صفة",
+"ar": "مرح",
+"ex": "Es una persona alegre.",
+"exar": "ده شخص مرح.",
+"a": "w-alegre",
+"s": "s-es-una-persona-alegre"
+},
+{
+"es": "sociable",
+"pron": "سوثيابلي",
+"pos": "صفة",
+"ar": "اجتماعي",
+"ex": "Mi hermana es muy sociable.",
+"exar": "أختي اجتماعية أوي.",
+"a": "w-sociable",
+"s": "s-mi-hermana-es-muy-sociable"
 }
 ]
 },
@@ -4479,6 +4714,133 @@
 ]
 },
 {
+"id": "ciudad-3",
+"title": "المدينة والبلد",
+"intro": "كلمات بتوصف المدينة والبلد: البلدة، المينا، الكاتدرائية، والمركز التجاري.",
+"words": [
+{
+"es": "la ciudad",
+"pron": "لا ثيوداد",
+"pos": "اسم",
+"ar": "المدينة",
+"ex": "La ciudad es muy grande.",
+"exar": "المدينة كبيرة أوي.",
+"a": "w-la-ciudad",
+"s": "s-la-ciudad-es-muy-grande"
+},
+{
+"es": "el pueblo",
+"pron": "إل بويبلو",
+"pos": "اسم",
+"ar": "البلدة/القرية",
+"ex": "Mi pueblo es pequeño.",
+"exar": "بلدتي صغيرة.",
+"a": "w-el-pueblo",
+"s": "s-mi-pueblo-es-pequeno"
+},
+{
+"es": "el puerto",
+"pron": "إل بويرتو",
+"pos": "اسم",
+"ar": "المينا",
+"ex": "El puerto está lleno de barcos.",
+"exar": "المينا مليان مراكب.",
+"a": "w-el-puerto",
+"s": "s-el-puerto-esta-lleno-de-barcos"
+},
+{
+"es": "la catedral",
+"pron": "لا كاتيدرال",
+"pos": "اسم",
+"ar": "الكاتدرائية",
+"ex": "La catedral es del siglo quince.",
+"exar": "الكاتدرائية من القرن الخمستاشر.",
+"a": "w-la-catedral",
+"s": "s-la-catedral-es-del-siglo-quince"
+},
+{
+"es": "el centro comercial",
+"pron": "إل ثينترو كوميرثيال",
+"pos": "تعبير",
+"ar": "المول",
+"ex": "Voy al centro comercial.",
+"exar": "بروح المول.",
+"a": "w-el-centro-comercial",
+"s": "s-voy-al-centro-comercial"
+},
+{
+"es": "el aparcamiento",
+"pron": "إل أباركاميينتو",
+"pos": "اسم",
+"ar": "الموقف",
+"ex": "No hay aparcamiento libre.",
+"exar": "مفيش موقف فاضي.",
+"a": "w-el-aparcamiento",
+"s": "s-no-hay-aparcamiento-libre"
+},
+{
+"es": "el quiosco",
+"pron": "إل كيوسكو",
+"pos": "اسم",
+"ar": "الكشك",
+"ex": "Compro el periódico en el quiosco.",
+"exar": "بشتري الجرنال من الكشك.",
+"a": "w-el-quiosco",
+"s": "s-compro-el-periodico-en-el-quiosco"
+},
+{
+"es": "el monumento",
+"pron": "إل مونومينتو",
+"pos": "اسم",
+"ar": "الأثر/النصب",
+"ex": "Es un monumento famoso.",
+"exar": "ده أثر مشهور.",
+"a": "w-el-monumento",
+"s": "s-es-un-monumento-famoso"
+},
+{
+"es": "la exposición",
+"pron": "لا إكسبوسيثيون",
+"pos": "اسم",
+"ar": "المعرض",
+"ex": "Hay una exposición de fotos.",
+"exar": "فيه معرض صور.",
+"a": "w-la-exposicion",
+"s": "s-hay-una-exposicion-de-fotos"
+},
+{
+"es": "el edificio",
+"pron": "إل إديفيثيو",
+"pos": "اسم",
+"ar": "المبنى",
+"ex": "El edificio es nuevo.",
+"exar": "المبنى جديد.",
+"a": "w-el-edificio",
+"s": "s-el-edificio-es-nuevo"
+},
+{
+"es": "la terraza",
+"pron": "لا تيراثا",
+"pos": "اسم",
+"ar": "التراس",
+"ex": "Nos sentamos en la terraza.",
+"exar": "قعدنا في التراس.",
+"a": "w-la-terraza",
+"s": "s-nos-sentamos-en-la-terraza"
+},
+{
+"es": "el paseo",
+"pron": "إل باسيو",
+"pos": "اسم",
+"ar": "الممشى",
+"ex": "Damos un paseo por el río.",
+"exar": "بنتمشى على النهر.",
+"a": "w-el-paseo",
+"s": "s-damos-un-paseo-por-el-rio"
+}
+]
+},
+{
 "id": "naturaleza",
 "title": "الطبيعة",
 "intro": "كلام الطبيعة والجو والحيوانات. مفيد في الرحلات وفي وصف المكان.",
@@ -4917,6 +5279,240 @@
 ]
 },
 {
+"id": "transporte-2",
+"title": "إزاي بتسافر",
+"intro": "«en coche»، «en tren»، «en avión»: وسيلة السفر بتاخد en. ومعاها المدخل والمخرج والكيلومتر.",
+"words": [
+{
+"es": "en coche",
+"pron": "إن كوتشي",
+"pos": "تعبير",
+"ar": "بالعربية",
+"ex": "Vamos en coche.",
+"exar": "بنروح بالعربية.",
+"a": "w-en-coche",
+"s": "s-vamos-en-coche"
+},
+{
+"es": "en autobús",
+"pron": "إن أوتوبوس",
+"pos": "تعبير",
+"ar": "بالأتوبيس",
+"ex": "Viajo en autobús.",
+"exar": "بسافر بالأتوبيس.",
+"a": "w-en-autobus",
+"s": "s-viajo-en-autobus"
+},
+{
+"es": "en tren",
+"pron": "إن ترين",
+"pos": "تعبير",
+"ar": "بالقطر",
+"ex": "Voy en tren a Madrid.",
+"exar": "بروح مدريد بالقطر.",
+"a": "w-en-tren",
+"s": "s-voy-en-tren-a-madrid"
+},
+{
+"es": "en avión",
+"pron": "إن أبيون",
+"pos": "تعبير",
+"ar": "بالطيارة",
+"ex": "Prefiero ir en avión.",
+"exar": "بفضّل أروح بالطيارة.",
+"a": "w-en-avion",
+"s": "s-prefiero-ir-en-avion"
+},
+{
+"es": "en barco",
+"pron": "إن باركو",
+"pos": "تعبير",
+"ar": "بالمركب",
+"ex": "Cruzamos en barco.",
+"exar": "عدّينا بالمركب.",
+"a": "w-en-barco",
+"s": "s-cruzamos-en-barco"
+},
+{
+"es": "en metro",
+"pron": "إن ميترو",
+"pos": "تعبير",
+"ar": "بالمترو",
+"ex": "Llego en metro.",
+"exar": "بوصل بالمترو.",
+"a": "w-en-metro",
+"s": "s-llego-en-metro"
+},
+{
+"es": "el kilómetro",
+"pron": "إل كيلوميترو",
+"pos": "اسم",
+"ar": "الكيلومتر",
+"ex": "Está a dos kilómetros.",
+"exar": "ده على بعد كيلومترين.",
+"a": "w-el-kilometro",
+"s": "s-esta-a-dos-kilometros"
+},
+{
+"es": "la entrada",
+"pron": "لا إنترادا",
+"pos": "اسم",
+"ar": "المدخل/التذكرة",
+"ex": "La entrada cuesta diez euros.",
+"exar": "التذكرة بعشرة يورو.",
+"a": "w-la-entrada",
+"s": "s-la-entrada-cuesta-diez-euros"
+},
+{
+"es": "la salida",
+"pron": "لا ساليدا",
+"pos": "اسم",
+"ar": "المخرج",
+"ex": "La salida está a la derecha.",
+"exar": "المخرج على اليمين.",
+"a": "w-la-salida",
+"s": "s-la-salida-esta-a-la-derecha"
+},
+{
+"es": "comprar un billete",
+"pron": "كومبرار أون بيييتي",
+"pos": "تعبير",
+"ar": "يشتري تذكرة",
+"ex": "Quiero comprar un billete.",
+"exar": "عايز أشتري تذكرة.",
+"a": "w-comprar-un-billete",
+"s": "s-quiero-comprar-un-billete"
+}
+]
+},
+{
+"id": "direcciones",
+"title": "إزاي تسأل عن الطريق",
+"intro": "جمل الاتجاهات اللي بتسمعها لما حد يدلك: على اليمين، على الشمال، على طول. مهمة جداً في أي مدينة.",
+"words": [
+{
+"es": "a la derecha",
+"pron": "آ لا ديريتشا",
+"pos": "تعبير",
+"ar": "على اليمين",
+"ex": "Gira a la derecha.",
+"exar": "خد يمين.",
+"a": "w-a-la-derecha",
+"s": "s-gira-a-la-derecha"
+},
+{
+"es": "a la izquierda",
+"pron": "آ لا إسكييردا",
+"pos": "تعبير",
+"ar": "على الشمال",
+"ex": "El banco está a la izquierda.",
+"exar": "البنك على الشمال.",
+"a": "w-a-la-izquierda",
+"s": "s-el-banco-esta-a-la-izquierda"
+},
+{
+"es": "todo recto",
+"pron": "تودو ريكتو",
+"pos": "تعبير",
+"ar": "على طول",
+"ex": "Sigue todo recto.",
+"exar": "كمّل على طول.",
+"a": "w-todo-recto",
+"s": "s-sigue-todo-recto"
+},
+{
+"es": "al final",
+"pron": "آل فينال",
+"pos": "تعبير",
+"ar": "في الآخر",
+"ex": "Al final de la calle.",
+"exar": "في آخر الشارع.",
+"a": "w-al-final",
+"s": "s-al-final-de-la-calle"
+},
+{
+"es": "al lado",
+"pron": "آل لادو",
+"pos": "تعبير",
+"ar": "جنب",
+"ex": "Está al lado del hotel.",
+"exar": "ده جنب الفندق.",
+"a": "w-al-lado",
+"s": "s-esta-al-lado-del-hotel"
+},
+{
+"es": "a pie",
+"pron": "آ بيي",
+"pos": "تعبير",
+"ar": "على رجليك",
+"ex": "Voy a pie.",
+"exar": "بروح مشي.",
+"a": "w-a-pie",
+"s": "s-voy-a-pie"
+},
+{
+"es": "a mediodía",
+"pron": "آ ميديوديا",
+"pos": "تعبير",
+"ar": "وقت الضهر",
+"ex": "Comemos a mediodía.",
+"exar": "بناكل وقت الضهر.",
+"a": "w-a-mediodia",
+"s": "s-comemos-a-mediodia"
+},
+{
+"es": "la avenida",
+"pron": "لا أبينيدا",
+"pos": "اسم",
+"ar": "الشارع الكبير",
+"ex": "Vivo en la avenida principal.",
+"exar": "ساكن في الشارع الكبير.",
+"a": "w-la-avenida",
+"s": "s-vivo-en-la-avenida-principal"
+},
+{
+"es": "la carretera",
+"pron": "لا كاريتيرا",
+"pos": "اسم",
+"ar": "الطريق السريع",
+"ex": "La carretera está cortada.",
+"exar": "الطريق مقفول.",
+"a": "w-la-carretera",
+"s": "s-la-carretera-esta-cortada"
+},
+{
+"es": "la dirección",
+"pron": "لا ديريكثيون",
+"pos": "اسم",
+"ar": "العنوان/الاتجاه",
+"ex": "¿Me das tu dirección?",
+"exar": "تديني عنوانك؟",
+"a": "w-la-direccion",
+"s": "s-me-das-tu-direccion"
+},
+{
+"es": "el plano",
+"pron": "إل بلانو",
+"pos": "اسم",
+"ar": "الخريطة",
+"ex": "¿Tienes un plano de la ciudad?",
+"exar": "عندك خريطة للمدينة؟",
+"a": "w-el-plano",
+"s": "s-tienes-un-plano-de-la-ciudad"
+},
+{
+"es": "el lugar",
+"pron": "إل لوغار",
+"pos": "اسم",
+"ar": "المكان",
+"ex": "Es un lugar tranquilo.",
+"exar": "ده مكان هادي.",
+"a": "w-el-lugar",
+"s": "s-es-un-lugar-tranquilo"
+}
+]
+},
+{
 "id": "clima",
 "title": "الجو والفصول",
 "intro": "كلام الجو. الفعل هنا بييجي بـ «hace»: hace calor، hace frío، hace sol.",
@@ -5234,6 +5830,474 @@
 "exar": "وقعت العقد.",
 "a": "w-el-contrato",
 "s": "s-firme-el-contrato"
+}
+]
+},
+{
+"id": "trabajo-3",
+"title": "شغل ومهن تانية",
+"intro": "كلمات الشغل اللي مش وظايف بس: المهنة، المكتب، الجامعة، والمعهد.",
+"words": [
+{
+"es": "el vendedor",
+"pron": "إل بينديدور",
+"pos": "اسم",
+"ar": "البايع",
+"ex": "El vendedor es muy simpático.",
+"exar": "البايع لطيف أوي.",
+"a": "w-el-vendedor",
+"s": "s-el-vendedor-es-muy-simpatico"
+},
+{
+"es": "el comprador",
+"pron": "إل كومبرادور",
+"pos": "اسم",
+"ar": "المشتري",
+"ex": "El comprador pagó en efectivo.",
+"exar": "المشتري دفع كاش.",
+"a": "w-el-comprador",
+"s": "s-el-comprador-pago-en-efectivo"
+},
+{
+"es": "el director",
+"pron": "إل ديريكتور",
+"pos": "اسم",
+"ar": "المدير",
+"ex": "El director está en una reunión.",
+"exar": "المدير في اجتماع.",
+"a": "w-el-director",
+"s": "s-el-director-esta-en-una-reunion"
+},
+{
+"es": "el turista",
+"pron": "إل توريستا",
+"pos": "اسم",
+"ar": "السايح",
+"ex": "Muchos turistas visitan la ciudad.",
+"exar": "سياح كتير بيزوروا المدينة.",
+"a": "w-el-turista",
+"s": "s-muchos-turistas-visitan-la-ciudad"
+},
+{
+"es": "el trabajador",
+"pron": "إل تراباخادور",
+"pos": "اسم",
+"ar": "الموظف/العامل",
+"ex": "Es un trabajador muy serio.",
+"exar": "ده موظف جدي أوي.",
+"a": "w-el-trabajador",
+"s": "s-es-un-trabajador-muy-serio"
+},
+{
+"es": "la ama de casa",
+"pron": "لا أما دي كاسا",
+"pos": "تعبير",
+"ar": "ربة البيت",
+"ex": "Mi madre es ama de casa.",
+"exar": "أمي ربة بيت.",
+"a": "w-la-ama-de-casa",
+"s": "s-mi-madre-es-ama-de-casa"
+},
+{
+"es": "la profesión",
+"pron": "لا بروفيسيون",
+"pos": "اسم",
+"ar": "المهنة",
+"ex": "¿Cuál es tu profesión?",
+"exar": "مهنتك إيه؟",
+"a": "w-la-profesion",
+"s": "s-cual-es-tu-profesion"
+},
+{
+"es": "la oficina de información",
+"pron": "لا أوفيثينا دي إنفورماثيون",
+"pos": "تعبير",
+"ar": "مكتب المعلومات",
+"ex": "Pregunta en la oficina de información.",
+"exar": "اسأل في مكتب المعلومات.",
+"a": "w-la-oficina-de-informacion",
+"s": "s-pregunta-en-la-oficina-de-informacion"
+},
+{
+"es": "el instituto",
+"pron": "إل إنستيتوتو",
+"pos": "اسم",
+"ar": "المدرسة الثانوية",
+"ex": "Estudia en el instituto.",
+"exar": "بيدرس في الثانوية.",
+"a": "w-el-instituto",
+"s": "s-estudia-en-el-instituto"
+},
+{
+"es": "la universidad",
+"pron": "لا أونيبيـرسيداد",
+"pos": "اسم",
+"ar": "الجامعة",
+"ex": "La universidad está lejos.",
+"exar": "الجامعة بعيدة.",
+"a": "w-la-universidad",
+"s": "s-la-universidad-esta-lejos"
+}
+]
+},
+{
+"id": "profesiones",
+"title": "المهن",
+"intro": "أسماء المهن اللي هتسمعها في التعارف. خد بالك من الفرق بين المذكر والمؤنث: actor / actriz.",
+"words": [
+{
+"es": "el abogado",
+"pron": "إل أبوكادو",
+"pos": "اسم",
+"ar": "المحامي",
+"ex": "Mi abogado es muy bueno.",
+"exar": "محاميي شاطر أوي.",
+"a": "w-el-abogado",
+"s": "s-mi-abogado-es-muy-bueno"
+},
+{
+"es": "el actor",
+"pron": "إل أكتور",
+"pos": "اسم",
+"ar": "الممثل",
+"ex": "Es un actor conocido.",
+"exar": "ده ممثل معروف.",
+"a": "w-el-actor",
+"s": "s-es-un-actor-conocido"
+},
+{
+"es": "la actriz",
+"pron": "لا أكتريث",
+"pos": "اسم",
+"ar": "الممثلة",
+"ex": "La actriz ganó un premio.",
+"exar": "الممثلة خدت جايزة.",
+"a": "w-la-actriz",
+"s": "s-la-actriz-gano-un-premio"
+},
+{
+"es": "el bombero",
+"pron": "إل بومبيرو",
+"pos": "اسم",
+"ar": "رجل الإطفاء",
+"ex": "Los bomberos llegaron rápido.",
+"exar": "المطافي وصلوا بسرعة.",
+"a": "w-el-bombero",
+"s": "s-los-bomberos-llegaron-rapido"
+},
+{
+"es": "el cantante",
+"pron": "إل كانتانتي",
+"pos": "اسم",
+"ar": "المغني",
+"ex": "El cantante es español.",
+"exar": "المغني إسباني.",
+"a": "w-el-cantante",
+"s": "s-el-cantante-es-espanol"
+},
+{
+"es": "el enfermero",
+"pron": "إل إنفيرميرو",
+"pos": "اسم",
+"ar": "الممرض",
+"ex": "El enfermero es muy amable.",
+"exar": "الممرض لطيف أوي.",
+"a": "w-el-enfermero",
+"s": "s-el-enfermero-es-muy-amable"
+},
+{
+"es": "la enfermera",
+"pron": "لا إنفيرميرا",
+"pos": "اسم",
+"ar": "الممرضة",
+"ex": "La enfermera me puso una inyección.",
+"exar": "الممرضة إدتني حقنة.",
+"a": "w-la-enfermera",
+"s": "s-la-enfermera-me-puso-una-inyeccion"
+},
+{
+"es": "el policía",
+"pron": "إل بوليثيا",
+"pos": "اسم",
+"ar": "الشرطي",
+"ex": "Pregunta al policía.",
+"exar": "اسأل الشرطي.",
+"a": "w-el-policia",
+"s": "s-pregunta-al-policia"
+},
+{
+"es": "el presidente",
+"pron": "إل بريسيدينتي",
+"pos": "اسم",
+"ar": "الرئيس",
+"ex": "El presidente habló ayer.",
+"exar": "الرئيس اتكلم امبارح.",
+"a": "w-el-presidente",
+"s": "s-el-presidente-hablo-ayer"
+},
+{
+"es": "el rey",
+"pron": "إل ريي",
+"pos": "اسم",
+"ar": "الملك",
+"ex": "El rey vive en el palacio.",
+"exar": "الملك عايش في القصر.",
+"a": "w-el-rey",
+"s": "s-el-rey-vive-en-el-palacio"
+},
+{
+"es": "la reina",
+"pron": "لا رينا",
+"pos": "اسم",
+"ar": "الملكة",
+"ex": "La reina visitó la ciudad.",
+"exar": "الملكة زارت المدينة.",
+"a": "w-la-reina",
+"s": "s-la-reina-visito-la-ciudad"
+},
+{
+"es": "el taxista",
+"pron": "إل تاكسستا",
+"pos": "اسم",
+"ar": "سواق التاكسي",
+"ex": "El taxista conoce la ciudad.",
+"exar": "سواق التاكسي يعرف المدينة.",
+"a": "w-el-taxista",
+"s": "s-el-taxista-conoce-la-ciudad"
+}
+]
+},
+{
+"id": "documentos",
+"title": "أوراق ومستندات",
+"intro": "أوراق رسمية بتطلبها في أي إجراء: البطاقة، الرخصة، الكود البريدي. أسماؤها مهمة في المعاملات.",
+"words": [
+{
+"es": "el carné de conducir",
+"pron": "إل كارني دي كوندوسير",
+"pos": "تعبير",
+"ar": "رخصة السواقة",
+"ex": "Necesito el carné de conducir.",
+"exar": "محتاج رخصة السواقة.",
+"a": "w-el-carne-de-conducir",
+"s": "s-necesito-el-carne-de-conducir"
+},
+{
+"es": "el carné de identidad",
+"pron": "إل كارني دي إيدينتيداد",
+"pos": "تعبير",
+"ar": "بطاقة الهوية",
+"ex": "Lleva el carné de identidad.",
+"exar": "خد بطاقة الهوية.",
+"a": "w-el-carne-de-identidad",
+"s": "s-lleva-el-carne-de-identidad"
+},
+{
+"es": "el código postal",
+"pron": "إل كوديغو بوستال",
+"pos": "تعبير",
+"ar": "الكود البريدي",
+"ex": "¿Cuál es el código postal?",
+"exar": "الكود البريدي إيه؟",
+"a": "w-el-codigo-postal",
+"s": "s-cual-es-el-codigo-postal"
+},
+{
+"es": "la fecha de nacimiento",
+"pron": "لا فيتشا دي ناثيميينتو",
+"pos": "تعبير",
+"ar": "تاريخ الميلاد",
+"ex": "Escribe tu fecha de nacimiento.",
+"exar": "اكتب تاريخ ميلادك.",
+"a": "w-la-fecha-de-nacimiento",
+"s": "s-escribe-tu-fecha-de-nacimiento"
+},
+{
+"es": "el lugar de nacimiento",
+"pron": "إل لوغار دي ناثيميينتو",
+"pos": "تعبير",
+"ar": "مكان الميلاد",
+"ex": "Mi lugar de nacimiento es Ibshway.",
+"exar": "مكان ميلادي إبشواي.",
+"a": "w-el-lugar-de-nacimiento",
+"s": "s-mi-lugar-de-nacimiento-es-ibshway"
+},
+{
+"es": "la nacionalidad",
+"pron": "لا ناثيوناليداد",
+"pos": "اسم",
+"ar": "الجنسية",
+"ex": "¿Cuál es tu nacionalidad?",
+"exar": "جنسيتك إيه؟",
+"a": "w-la-nacionalidad",
+"s": "s-cual-es-tu-nacionalidad"
+},
+{
+"es": "el estado civil",
+"pron": "إل إستادو ثيفيل",
+"pos": "تعبير",
+"ar": "الحالة الاجتماعية",
+"ex": "¿Cuál es su estado civil?",
+"exar": "حالتك الاجتماعية إيه؟",
+"a": "w-el-estado-civil",
+"s": "s-cual-es-su-estado-civil"
+},
+{
+"es": "el sello",
+"pron": "إل سييو",
+"pos": "اسم",
+"ar": "الطابع/الختم",
+"ex": "Necesito un sello para la carta.",
+"exar": "محتاج طابع للجواب.",
+"a": "w-el-sello",
+"s": "s-necesito-un-sello-para-la-carta"
+},
+{
+"es": "la fotocopia",
+"pron": "لا فوتوكوبيا",
+"pos": "اسم",
+"ar": "صورة ضوئية",
+"ex": "Hazme una fotocopia, por favor.",
+"exar": "اعملي صورة لو سمحت.",
+"a": "w-la-fotocopia",
+"s": "s-hazme-una-fotocopia-por-favor"
+},
+{
+"es": "el diccionario",
+"pron": "إل ديكثيوناريو",
+"pos": "اسم",
+"ar": "القاموس",
+"ex": "Busco la palabra en el diccionario.",
+"exar": "بدور على الكلمة في القاموس.",
+"a": "w-el-diccionario",
+"s": "s-busco-la-palabra-en-el-diccionario"
+},
+{
+"es": "la página web",
+"pron": "لا باخينا ويب",
+"pos": "تعبير",
+"ar": "الموقع الإلكتروني",
+"ex": "Mira la página web del hotel.",
+"exar": "بص على موقع الفندق.",
+"a": "w-la-pagina-web",
+"s": "s-mira-la-pagina-web-del-hotel"
+},
+{
+"es": "el correo electrónico",
+"pron": "إل كوريو إلكترونيكو",
+"pos": "تعبير",
+"ar": "البريد الإلكتروني",
+"ex": "Mándame un correo electrónico.",
+"exar": "ابعتلي إيميل.",
+"a": "w-el-correo-electronico",
+"s": "s-mandame-un-correo-electronico"
+}
+]
+},
+{
+"id": "estado-civil",
+"title": "الحالة والوصف الشخصي",
+"intro": "كلام الحالة الاجتماعية والسن: أعزب، متجوز، منفصل. و«el extranjero» معناها الأجنبي أو برّه البلد.",
+"words": [
+{
+"es": "soltero",
+"pron": "سولتيرو",
+"pos": "صفة",
+"ar": "أعزب",
+"ex": "Mi hermano está soltero.",
+"exar": "أخويا أعزب.",
+"a": "w-soltero",
+"s": "s-mi-hermano-esta-soltero"
+},
+{
+"es": "separado",
+"pron": "سيبارادو",
+"pos": "صفة",
+"ar": "منفصل",
+"ex": "Está separado desde el año pasado.",
+"exar": "هو منفصل من السنة اللي فاتت.",
+"a": "w-separado",
+"s": "s-esta-separado-desde-el-ano-pasado"
+},
+{
+"es": "divorciado",
+"pron": "ديبورثيادو",
+"pos": "صفة",
+"ar": "مطلّق",
+"ex": "Mi vecina está divorciada.",
+"exar": "جارتي مطلّقة.",
+"a": "w-divorciado",
+"s": "s-mi-vecina-esta-divorciada"
+},
+{
+"es": "viudo",
+"pron": "بيودو",
+"pos": "صفة",
+"ar": "أرمل",
+"ex": "Su padre está viudo.",
+"exar": "أبوه أرمل.",
+"a": "w-viudo",
+"s": "s-su-padre-esta-viudo"
+},
+{
+"es": "joven",
+"pron": "خوبين",
+"pos": "صفة",
+"ar": "شاب",
+"ex": "Es muy joven todavía.",
+"exar": "لسه صغير أوي.",
+"a": "w-joven",
+"s": "s-es-muy-joven-todavia"
+},
+{
+"es": "viejo",
+"pron": "بييخو",
+"pos": "صفة",
+"ar": "عجوز/قديم",
+"ex": "Ese edificio es viejo.",
+"exar": "المبنى ده قديم.",
+"a": "w-viejo",
+"s": "s-ese-edificio-es-viejo"
+},
+{
+"es": "el hombre",
+"pron": "إل أومبري",
+"pos": "اسم",
+"ar": "الراجل",
+"ex": "Ese hombre es mi vecino.",
+"exar": "الراجل ده جاري.",
+"a": "w-el-hombre",
+"s": "s-ese-hombre-es-mi-vecino"
+},
+{
+"es": "la chica",
+"pron": "لا تشيكا",
+"pos": "اسم",
+"ar": "البنت",
+"ex": "La chica trabaja aquí.",
+"exar": "البنت بتشتغل هنا.",
+"a": "w-la-chica",
+"s": "s-la-chica-trabaja-aqui"
+},
+{
+"es": "el chico",
+"pron": "إل تشيكو",
+"pos": "اسم",
+"ar": "الولد",
+"ex": "El chico estudia conmigo.",
+"exar": "الولد بيدرس معايا.",
+"a": "w-el-chico",
+"s": "s-el-chico-estudia-conmigo"
+},
+{
+"es": "el extranjero",
+"pron": "إل إكسترانخيرو",
+"pos": "اسم",
+"ar": "الأجنبي/برّه البلد",
+"ex": "Vive en el extranjero.",
+"exar": "عايش برّه البلد.",
+"a": "w-el-extranjero",
+"s": "s-vive-en-el-extranjero"
 }
 ]
 },
