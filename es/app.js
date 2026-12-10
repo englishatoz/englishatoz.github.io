@@ -123,6 +123,11 @@ pages.level=function(code){
   if(DB.wordCount&&DB.wordCount[code]){
     h+='<div class="card"><b>كلمات المستوى: '+DB.wordCount[code]+' كلمة</b> <span class="note">(الرقم بيتحسب من ملف الكلمات نفسه، مش مكتوب بإيد)</span>';
     if(wm&&wm.source)h+='<p class="note">المصدر: '+esc(wm.source.name)+(wm.source.officialItems?' · القائمة الرسمية فيها '+wm.source.officialItems+' مدخل':'')+' — <a href="'+esc(wm.source.url)+'" target="_blank" rel="noopener">الرابط الرسمي</a></p>';
+    var sp=DB.wordsSplit&&DB.wordsSplit[code];
+    if(sp&&sp.freq){
+      h+='<p class="note">منهم <b>'+sp.pcic+'</b> كلمة مطابقة لمخزون PCIC الرسمي، و<b>'+sp.freq+'</b> كلمة إضافية من برّه القائمة الرسمية، مرتبة بالأكثر استخداماً. العددين بيتحسبوا من الملف نفسه.</p>';
+      if(wm&&wm.source&&wm.source.freqName)h+='<p class="note">قائمة التكرار: '+esc(wm.source.freqName)+(wm.source.freqUrl?' — <a href="'+esc(wm.source.freqUrl)+'" target="_blank" rel="noopener">الرابط</a>':'')+'</p>';
+    }
     if(wm&&wm.source&&wm.source.note)h+='<p class="note">'+esc(wm.source.note)+'</p>';
     h+='</div>';
   }
@@ -548,6 +553,8 @@ function boot(){
             j.topics.forEach(function(t){t.lv=l;DB.vocab.push(t)});
             DB.wordsMeta[l]=j;
             DB.wordCount[l]=j.topics.reduce(function(a,t){return a+t.words.length},0);
+            DB.wordsSplit=DB.wordsSplit||{};
+            DB.wordsSplit[l]=j.topics.reduce(function(a,t){t.words.forEach(function(w){if(w.src==='pcic')a.pcic++;else a.freq++});return a},{pcic:0,freq:0});
           }else{DB.wordCount[l]=0}
         });
       }else{

@@ -6,7 +6,9 @@
 "name": "Instituto Cervantes — Plan Curricular del Instituto Cervantes (PCIC), inventarios de nociones específicas y generales",
 "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/",
 "officialItems": 669,
-"note": "الترتيب من الأكثر استخداماً للأقل. عدد العناصر الرسمي هو عدد العناصر القابلة للاستخدام في مخزون PCIC للمستوى بعد استبعاد المكرر والعناصر الناقصة في القائمة نفسها. ولو القائمة الرسمية ما غطّتش كلام شائع، بنكمّل من قائمة تكرار (frequency list) وبنقول ده في الصفحة."
+"note": "الترتيب من الأكثر استخداماً للأقل. عدد العناصر الرسمي هو عدد العناصر القابلة للاستخدام في مخزون PCIC للمستوى بعد استبعاد المكرر والعناصر الناقصة في القائمة نفسها. ولو القائمة الرسمية ما غطّتش كلام شائع، بنكمّل من قائمة تكرار (frequency list) وبنقول ده في الصفحة.",
+"freqName": "Spanish frequency list from the OpenSubtitles corpus (hermitdave/FrequencyWords, es_50k)",
+"freqUrl": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt"
 },
 "log": [
 "batch 1: 10 topics, 120 words (first A2 build). total 120",
@@ -30,7 +32,8 @@
 "ex": "Vivo en un piso pequeño en el centro.",
 "exar": "ساكن في شقة صغيرة في وسط البلد.",
 "a": "w-el-piso",
-"s": "s-vivo-en-un-piso-pequeno-en-el-centro"
+"s": "s-vivo-en-un-piso-pequeno-en-el-centro",
+"src": "pcic"
 },
 {
 "es": "el alquiler",
@@ -40,7 +43,8 @@
 "ex": "Pagamos el alquiler el primero de cada mes.",
 "exar": "بندفع الإيجار أول كل شهر.",
 "a": "w-el-alquiler",
-"s": "s-pagamos-el-alquiler-el-primero-de-cada-mes"
+"s": "s-pagamos-el-alquiler-el-primero-de-cada-mes",
+"src": "pcic"
 },
 {
 "es": "el mueble",
@@ -50,7 +54,8 @@
 "ex": "Los muebles del salón son nuevos.",
 "exar": "أثاث الصالة جديد.",
 "a": "w-el-mueble",
-"s": "s-los-muebles-del-salon-son-nuevos"
+"s": "s-los-muebles-del-salon-son-nuevos",
+"src": "freq"
 },
 {
 "es": "la nevera",
@@ -60,7 +65,8 @@
 "ex": "Hay leche y huevos en la nevera.",
 "exar": "فيه لبن وبيض في التلاجة.",
 "a": "w-la-nevera",
-"s": "s-hay-leche-y-huevos-en-la-nevera"
+"s": "s-hay-leche-y-huevos-en-la-nevera",
+"src": "pcic"
 },
 {
 "es": "el armario",
@@ -70,7 +76,8 @@
 "ex": "La ropa está en el armario.",
 "exar": "الهدوم في الدولاب.",
 "a": "w-el-armario",
-"s": "s-la-ropa-esta-en-el-armario"
+"s": "s-la-ropa-esta-en-el-armario",
+"src": "pcic"
 },
 {
 "es": "la lavadora",
@@ -80,7 +87,8 @@
 "ex": "Pongo la ropa en la lavadora los domingos.",
 "exar": "بحط الهدوم في الغسالة يوم الحد.",
 "a": "w-la-lavadora",
-"s": "s-pongo-la-ropa-en-la-lavadora-los-domingos"
+"s": "s-pongo-la-ropa-en-la-lavadora-los-domingos",
+"src": "pcic"
 },
 {
 "es": "la almohada",
@@ -90,7 +98,8 @@
 "ex": "Esta almohada es muy blanda.",
 "exar": "المخدة دي طرية أوي.",
 "a": "w-la-almohada",
-"s": "s-esta-almohada-es-muy-blanda"
+"s": "s-esta-almohada-es-muy-blanda",
+"src": "freq"
 },
 {
 "es": "la manta",
@@ -100,7 +109,8 @@
 "ex": "En invierno necesito otra manta.",
 "exar": "في الشتا محتاج بطانية تانية.",
 "a": "w-la-manta",
-"s": "s-en-invierno-necesito-otra-manta"
+"s": "s-en-invierno-necesito-otra-manta",
+"src": "pcic"
 },
 {
 "es": "el vecino",
@@ -110,7 +120,8 @@
 "ex": "Mi vecino del tercero es muy amable.",
 "exar": "جاري اللي في التالتة لطيف أوي.",
 "a": "w-el-vecino",
-"s": "s-mi-vecino-del-tercero-es-muy-amable"
+"s": "s-mi-vecino-del-tercero-es-muy-amable",
+"src": "pcic"
 },
 {
 "es": "la escalera",
@@ -120,7 +131,8 @@
 "ex": "El ascensor no funciona, sube por la escalera.",
 "exar": "الأسانسير بايظ، اطلب بالسلم.",
 "a": "w-la-escalera",
-"s": "s-el-ascensor-no-funciona-sube-por-la-escalera"
+"s": "s-el-ascensor-no-funciona-sube-por-la-escalera",
+"src": "pcic"
 },
 {
 "es": "el barrio",
@@ -130,7 +142,8 @@
 "ex": "Mi barrio es tranquilo por la noche.",
 "exar": "حيّي هادي بالليل.",
 "a": "w-el-barrio",
-"s": "s-mi-barrio-es-tranquilo-por-la-noche"
+"s": "s-mi-barrio-es-tranquilo-por-la-noche",
+"src": "pcic"
 },
 {
 "es": "mudarse",
@@ -140,7 +153,8 @@
 "ex": "Nos mudamos a otra casa en junio.",
 "exar": "هننقل لبيت تاني في يونيو.",
 "a": "w-mudarse",
-"s": "s-nos-mudamos-a-otra-casa-en-junio"
+"s": "s-nos-mudamos-a-otra-casa-en-junio",
+"src": "pcic"
 }
 ]
 },
@@ -157,7 +171,8 @@
 "ex": "El probador está al fondo, a la derecha.",
 "exar": "غرفة القياس في الآخر على اليمين.",
 "a": "w-el-probador",
-"s": "s-el-probador-esta-al-fondo-a-la-derecha"
+"s": "s-el-probador-esta-al-fondo-a-la-derecha",
+"src": "pcic"
 },
 {
 "es": "el descuento",
@@ -167,7 +182,8 @@
 "ex": "Este jersey tiene un descuento del veinte por ciento.",
 "exar": "الجيرسي ده عليه خصم عشرين في المية.",
 "a": "w-el-descuento",
-"s": "s-este-jersey-tiene-un-descuento-del-veinte-por-ciento"
+"s": "s-este-jersey-tiene-un-descuento-del-veinte-por-ciento",
+"src": "pcic"
 },
 {
 "es": "la talla",
@@ -177,7 +193,8 @@
 "ex": "¿Tiene esta camisa en talla mediana?",
 "exar": "عندك القميص ده مقاس وسط؟",
 "a": "w-la-talla",
-"s": "s-tiene-esta-camisa-en-talla-mediana"
+"s": "s-tiene-esta-camisa-en-talla-mediana",
+"src": "pcic"
 },
 {
 "es": "las rebajas",
@@ -187,7 +204,8 @@
 "ex": "Compré los zapatos en las rebajas de enero.",
 "exar": "اشتريت الجزمة في تخفيضات يناير.",
 "a": "w-las-rebajas",
-"s": "s-compre-los-zapatos-en-las-rebajas-de-enero"
+"s": "s-compre-los-zapatos-en-las-rebajas-de-enero",
+"src": "pcic"
 },
 {
 "es": "la caja",
@@ -197,7 +215,8 @@
 "ex": "Puede pagar en la caja del fondo.",
 "exar": "تقدر تدفع في الكاشير اللي في الآخر.",
 "a": "w-la-caja",
-"s": "s-puede-pagar-en-la-caja-del-fondo"
+"s": "s-puede-pagar-en-la-caja-del-fondo",
+"src": "freq"
 },
 {
 "es": "el recibo",
@@ -207,7 +226,8 @@
 "ex": "Guarda el recibo por si quieres cambiarlo.",
 "exar": "احفظ الإيصال لو حبيت تغيّره.",
 "a": "w-el-recibo",
-"s": "s-guarda-el-recibo-por-si-quieres-cambiarlo"
+"s": "s-guarda-el-recibo-por-si-quieres-cambiarlo",
+"src": "pcic"
 },
 {
 "es": "el vendedor",
@@ -217,7 +237,8 @@
 "ex": "El vendedor me ayudó a elegir la talla.",
 "exar": "البيّاع ساعدني أختار المقاس.",
 "a": "w-el-vendedor",
-"s": "s-el-vendedor-me-ayudo-a-elegir-la-talla"
+"s": "s-el-vendedor-me-ayudo-a-elegir-la-talla",
+"src": "pcic"
 },
 {
 "es": "probarse",
@@ -227,7 +248,8 @@
 "ex": "¿Puedo probarme estos pantalones?",
 "exar": "أقدر أقيس البنطلون ده؟",
 "a": "w-probarse",
-"s": "s-puedo-probarme-estos-pantalones"
+"s": "s-puedo-probarme-estos-pantalones",
+"src": "pcic"
 },
 {
 "es": "devolver",
@@ -237,7 +259,8 @@
 "ex": "Quiero devolver este bolso, no me sirve.",
 "exar": "عايز أرجّع الشنطة دي، مش نافعة ليّا.",
 "a": "w-devolver",
-"s": "s-quiero-devolver-este-bolso-no-me-sirve"
+"s": "s-quiero-devolver-este-bolso-no-me-sirve",
+"src": "pcic"
 },
 {
 "es": "la garantía",
@@ -247,7 +270,8 @@
 "ex": "Estos auriculares tienen dos años de garantía.",
 "exar": "السماعات دي ضمانها سنتين.",
 "a": "w-la-garantia",
-"s": "s-estos-auriculares-tienen-dos-anos-de-garantia"
+"s": "s-estos-auriculares-tienen-dos-anos-de-garantia",
+"src": "pcic"
 },
 {
 "es": "caro",
@@ -257,7 +281,8 @@
 "ex": "Esa chaqueta es demasiado cara para mí.",
 "exar": "الجاكيت ده غالي أوي عليّا.",
 "a": "w-caro",
-"s": "s-esa-chaqueta-es-demasiado-cara-para-mi"
+"s": "s-esa-chaqueta-es-demasiado-cara-para-mi",
+"src": "pcic"
 },
 {
 "es": "la bolsa",
@@ -267,7 +292,8 @@
 "ex": "¿Quiere una bolsa para llevarlo?",
 "exar": "عايز كيس تشيل بيه؟",
 "a": "w-la-bolsa",
-"s": "s-quiere-una-bolsa-para-llevarlo"
+"s": "s-quiere-una-bolsa-para-llevarlo",
+"src": "pcic"
 }
 ]
 },
@@ -284,7 +310,8 @@
 "ex": "¿Me trae la carta, por favor?",
 "exar": "تجيبلي المنيو لو سمحت؟",
 "a": "w-la-carta",
-"s": "s-me-trae-la-carta-por-favor"
+"s": "s-me-trae-la-carta-por-favor",
+"src": "pcic"
 },
 {
 "es": "el primer plato",
@@ -294,7 +321,8 @@
 "ex": "De primero, quiero una sopa.",
 "exar": "كأول طبق، عايز شوربة.",
 "a": "w-el-primer-plato",
-"s": "s-de-primero-quiero-una-sopa"
+"s": "s-de-primero-quiero-una-sopa",
+"src": "freq"
 },
 {
 "es": "el postre",
@@ -304,7 +332,8 @@
 "ex": "De postre, flan con nata.",
 "exar": "كحلو، كريم كراميل بالكريمة.",
 "a": "w-el-postre",
-"s": "s-de-postre-flan-con-nata"
+"s": "s-de-postre-flan-con-nata",
+"src": "pcic"
 },
 {
 "es": "la cuenta",
@@ -314,7 +343,8 @@
 "ex": "La cuenta, por favor, cuando pueda.",
 "exar": "الحساب لو سمحت لما تفضى.",
 "a": "w-la-cuenta",
-"s": "s-la-cuenta-por-favor-cuando-pueda"
+"s": "s-la-cuenta-por-favor-cuando-pueda",
+"src": "pcic"
 },
 {
 "es": "la propina",
@@ -324,7 +354,8 @@
 "ex": "Dejamos una propina de dos euros.",
 "exar": "سيبنا بقشيش اتنين يورو.",
 "a": "w-la-propina",
-"s": "s-dejamos-una-propina-de-dos-euros"
+"s": "s-dejamos-una-propina-de-dos-euros",
+"src": "freq"
 },
 {
 "es": "pedir",
@@ -334,7 +365,8 @@
 "ex": "Voy a pedir pollo con arroz.",
 "exar": "هطلب فراخ بالرز.",
 "a": "w-pedir",
-"s": "s-voy-a-pedir-pollo-con-arroz"
+"s": "s-voy-a-pedir-pollo-con-arroz",
+"src": "pcic"
 },
 {
 "es": "la bebida",
@@ -344,7 +376,8 @@
 "ex": "¿Qué bebida quiere tomar?",
 "exar": "عايز تشرب إيه؟",
 "a": "w-la-bebida",
-"s": "s-que-bebida-quiere-tomar"
+"s": "s-que-bebida-quiere-tomar",
+"src": "pcic"
 },
 {
 "es": "el camarero",
@@ -354,7 +387,8 @@
 "ex": "El camarero nos trajo el pan y la sal.",
 "exar": "الجرسون جاب لنا العيش والملح.",
 "a": "w-el-camarero",
-"s": "s-el-camarero-nos-trajo-el-pan-y-la-sal"
+"s": "s-el-camarero-nos-trajo-el-pan-y-la-sal",
+"src": "pcic"
 },
 {
 "es": "rico",
@@ -364,7 +398,8 @@
 "ex": "La comida de este sitio está muy rica.",
 "exar": "أكل المكان ده لذيذ أوي.",
 "a": "w-rico",
-"s": "s-la-comida-de-este-sitio-esta-muy-rica"
+"s": "s-la-comida-de-este-sitio-esta-muy-rica",
+"src": "pcic"
 },
 {
 "es": "el menú del día",
@@ -374,7 +409,8 @@
 "ex": "El menú del día incluye pan y bebida.",
 "exar": "منيو اليوم شامل العيش والمشروب.",
 "a": "w-el-menu-del-dia",
-"s": "s-el-menu-del-dia-incluye-pan-y-bebida"
+"s": "s-el-menu-del-dia-incluye-pan-y-bebida",
+"src": "freq"
 },
 {
 "es": "sin",
@@ -384,7 +420,8 @@
 "ex": "Quiero una ensalada sin cebolla.",
 "exar": "عايز سلطة من غير بصل.",
 "a": "w-sin",
-"s": "s-quiero-una-ensalada-sin-cebolla"
+"s": "s-quiero-una-ensalada-sin-cebolla",
+"src": "pcic"
 },
 {
 "es": "la ración",
@@ -394,7 +431,8 @@
 "ex": "Esta ración es grande para una persona.",
 "exar": "الحصة دي كبيرة على شخص واحد.",
 "a": "w-la-racion",
-"s": "s-esta-racion-es-grande-para-una-persona"
+"s": "s-esta-racion-es-grande-para-una-persona",
+"src": "pcic"
 }
 ]
 },
@@ -411,7 +449,8 @@
 "ex": "Mis compañeros de trabajo son muy amables.",
 "exar": "زمايلي في الشغل لطفاء أوي.",
 "a": "w-el-companero",
-"s": "s-mis-companeros-de-trabajo-son-muy-amables"
+"s": "s-mis-companeros-de-trabajo-son-muy-amables",
+"src": "pcic"
 },
 {
 "es": "el sueldo",
@@ -421,7 +460,8 @@
 "ex": "El sueldo no es alto, pero me gusta el ambiente.",
 "exar": "المرتب مش عالي، بس الجو حلو.",
 "a": "w-el-sueldo",
-"s": "s-el-sueldo-no-es-alto-pero-me-gusta-el-ambiente"
+"s": "s-el-sueldo-no-es-alto-pero-me-gusta-el-ambiente",
+"src": "pcic"
 },
 {
 "es": "la reunión",
@@ -431,7 +471,8 @@
 "ex": "Tenemos una reunión a las diez.",
 "exar": "عندنا اجتماع الساعة عشرة.",
 "a": "w-la-reunion",
-"s": "s-tenemos-una-reunion-a-las-diez"
+"s": "s-tenemos-una-reunion-a-las-diez",
+"src": "pcic"
 },
 {
 "es": "el horario",
@@ -441,7 +482,8 @@
 "ex": "Mi horario cambia cada semana.",
 "exar": "مواعيدي بتتغير كل أسبوع.",
 "a": "w-el-horario",
-"s": "s-mi-horario-cambia-cada-semana"
+"s": "s-mi-horario-cambia-cada-semana",
+"src": "pcic"
 },
 {
 "es": "el jefe",
@@ -451,7 +493,8 @@
 "ex": "Mi jefe es exigente pero justo.",
 "exar": "مديري صعب بس عادل.",
 "a": "w-el-jefe",
-"s": "s-mi-jefe-es-exigente-pero-justo"
+"s": "s-mi-jefe-es-exigente-pero-justo",
+"src": "pcic"
 },
 {
 "es": "la empresa",
@@ -461,7 +504,8 @@
 "ex": "Trabajo en una empresa pequeña de transporte.",
 "exar": "بشتغل في شركة نقل صغيرة.",
 "a": "w-la-empresa",
-"s": "s-trabajo-en-una-empresa-pequena-de-transporte"
+"s": "s-trabajo-en-una-empresa-pequena-de-transporte",
+"src": "pcic"
 },
 {
 "es": "contratar",
@@ -471,7 +515,8 @@
 "ex": "La empresa quiere contratar a dos personas más.",
 "exar": "الشركة عايزة توظّف اتنين كمان.",
 "a": "w-contratar",
-"s": "s-la-empresa-quiere-contratar-a-dos-personas-mas"
+"s": "s-la-empresa-quiere-contratar-a-dos-personas-mas",
+"src": "pcic"
 },
 {
 "es": "el currículum",
@@ -481,7 +526,8 @@
 "ex": "Mandé mi currículum por correo el lunes.",
 "exar": "بعتّ السي في بالإيميل يوم الاثنين.",
 "a": "w-el-curriculum",
-"s": "s-mande-mi-curriculum-por-correo-el-lunes"
+"s": "s-mande-mi-curriculum-por-correo-el-lunes",
+"src": "pcic"
 },
 {
 "es": "la entrevista",
@@ -491,7 +537,8 @@
 "ex": "La entrevista es el lunes por la mañana.",
 "exar": "المقابلة يوم الاثنين الصبح.",
 "a": "w-la-entrevista",
-"s": "s-la-entrevista-es-el-lunes-por-la-manana"
+"s": "s-la-entrevista-es-el-lunes-por-la-manana",
+"src": "pcic"
 },
 {
 "es": "ganar",
@@ -501,7 +548,8 @@
 "ex": "Gano lo suficiente para vivir solo.",
 "exar": "بكسب اللي يكفيني أعيش لوحدي.",
 "a": "w-ganar",
-"s": "s-gano-lo-suficiente-para-vivir-solo"
+"s": "s-gano-lo-suficiente-para-vivir-solo",
+"src": "pcic"
 },
 {
 "es": "el turno",
@@ -511,7 +559,8 @@
 "ex": "Esta semana trabajo en el turno de noche.",
 "exar": "الأسبوع ده شغال في الوردية الليلية.",
 "a": "w-el-turno",
-"s": "s-esta-semana-trabajo-en-el-turno-de-noche"
+"s": "s-esta-semana-trabajo-en-el-turno-de-noche",
+"src": "pcic"
 },
 {
 "es": "descansar",
@@ -521,7 +570,8 @@
 "ex": "Descanso media hora después de comer.",
 "exar": "برتاح نص ساعة بعد الغدا.",
 "a": "w-descansar",
-"s": "s-descanso-media-hora-despues-de-comer"
+"s": "s-descanso-media-hora-despues-de-comer",
+"src": "freq"
 }
 ]
 },
@@ -538,7 +588,8 @@
 "ex": "Tengo tos desde el lunes y no me quita el sueño.",
 "exar": "عندي كحة من الاثنين ومش مخلياني أنام.",
 "a": "w-la-tos",
-"s": "s-tengo-tos-desde-el-lunes-y-no-me-quita-el-sueno"
+"s": "s-tengo-tos-desde-el-lunes-y-no-me-quita-el-sueno",
+"src": "pcic"
 },
 {
 "es": "el dolor",
@@ -548,7 +599,8 @@
 "ex": "Tengo dolor de cabeza desde ayer.",
 "exar": "عندي صداع من امبارح.",
 "a": "w-el-dolor",
-"s": "s-tengo-dolor-de-cabeza-desde-ayer"
+"s": "s-tengo-dolor-de-cabeza-desde-ayer",
+"src": "pcic"
 },
 {
 "es": "la fiebre",
@@ -558,7 +610,8 @@
 "ex": "El niño tiene fiebre y no quiere comer.",
 "exar": "الولد سخن ومش عايز ياكل.",
 "a": "w-la-fiebre",
-"s": "s-el-nino-tiene-fiebre-y-no-quiere-comer"
+"s": "s-el-nino-tiene-fiebre-y-no-quiere-comer",
+"src": "pcic"
 },
 {
 "es": "la farmacia",
@@ -568,7 +621,8 @@
 "ex": "Hay una farmacia abierta en la esquina.",
 "exar": "فيه صيدلية فاتحة في الناصية.",
 "a": "w-la-farmacia",
-"s": "s-hay-una-farmacia-abierta-en-la-esquina"
+"s": "s-hay-una-farmacia-abierta-en-la-esquina",
+"src": "pcic"
 },
 {
 "es": "la receta",
@@ -578,7 +632,8 @@
 "ex": "El médico me dio una receta para la tos.",
 "exar": "الدكتور كتبلي روشتة للكحة.",
 "a": "w-la-receta",
-"s": "s-el-medico-me-dio-una-receta-para-la-tos"
+"s": "s-el-medico-me-dio-una-receta-para-la-tos",
+"src": "pcic"
 },
 {
 "es": "la cita",
@@ -588,7 +643,8 @@
 "ex": "Tengo cita con el dentista a las cinco.",
 "exar": "عندي ميعاد عند دكتور الأسنان الساعة خمسة.",
 "a": "w-la-cita",
-"s": "s-tengo-cita-con-el-dentista-a-las-cinco"
+"s": "s-tengo-cita-con-el-dentista-a-las-cinco",
+"src": "pcic"
 },
 {
 "es": "doler",
@@ -598,7 +654,8 @@
 "ex": "Me duelen los pies de tanto caminar.",
 "exar": "رجليّ وجعاني من كتر المشي.",
 "a": "w-doler",
-"s": "s-me-duelen-los-pies-de-tanto-caminar"
+"s": "s-me-duelen-los-pies-de-tanto-caminar",
+"src": "pcic"
 },
 {
 "es": "la pastilla",
@@ -608,7 +665,8 @@
 "ex": "Toma una pastilla cada ocho horas.",
 "exar": "خد قرص كل تمن ساعات.",
 "a": "w-la-pastilla",
-"s": "s-toma-una-pastilla-cada-ocho-horas"
+"s": "s-toma-una-pastilla-cada-ocho-horas",
+"src": "pcic"
 },
 {
 "es": "mareado",
@@ -618,7 +676,8 @@
 "ex": "Me siento mareado, necesito sentarme un momento.",
 "exar": "حاسس إني دايّخ، محتاج أقعد لحظة.",
 "a": "w-mareado",
-"s": "s-me-siento-mareado-necesito-sentarme-un-momento"
+"s": "s-me-siento-mareado-necesito-sentarme-un-momento",
+"src": "freq"
 },
 {
 "es": "la garganta",
@@ -628,7 +687,8 @@
 "ex": "Me duele la garganta al hablar.",
 "exar": "زوري بيوجعني وأنا بتكلم.",
 "a": "w-la-garganta",
-"s": "s-me-duele-la-garganta-al-hablar"
+"s": "s-me-duele-la-garganta-al-hablar",
+"src": "pcic"
 },
 {
 "es": "la herida",
@@ -638,7 +698,8 @@
 "ex": "Lávate la herida con agua y jabón.",
 "exar": "اغسل الجرح بماية وصابون.",
 "a": "w-la-herida",
-"s": "s-lavate-la-herida-con-agua-y-jabon"
+"s": "s-lavate-la-herida-con-agua-y-jabon",
+"src": "pcic"
 },
 {
 "es": "curarse",
@@ -648,7 +709,8 @@
 "ex": "Con descanso y agua, te curas rápido.",
 "exar": "بالراحة والمية تخف بسرعة.",
 "a": "w-curarse",
-"s": "s-con-descanso-y-agua-te-curas-rapido"
+"s": "s-con-descanso-y-agua-te-curas-rapido",
+"src": "freq"
 }
 ]
 },
@@ -665,7 +727,8 @@
 "ex": "Prefiero un asiento junto a la ventana.",
 "exar": "أفضّل كرسي جنب الشباك.",
 "a": "w-el-asiento",
-"s": "s-prefiero-un-asiento-junto-a-la-ventana"
+"s": "s-prefiero-un-asiento-junto-a-la-ventana",
+"src": "pcic"
 },
 {
 "es": "el retraso",
@@ -675,7 +738,8 @@
 "ex": "El retraso del tren fue de media hora.",
 "exar": "تأخير القطر كان نص ساعة.",
 "a": "w-el-retraso",
-"s": "s-el-retraso-del-tren-fue-de-media-hora"
+"s": "s-el-retraso-del-tren-fue-de-media-hora",
+"src": "pcic"
 },
 {
 "es": "el andén",
@@ -685,7 +749,8 @@
 "ex": "El tren llega al andén tres.",
 "exar": "القطر بيوصل رصيف تلاتة.",
 "a": "w-el-anden",
-"s": "s-el-tren-llega-al-anden-tres"
+"s": "s-el-tren-llega-al-anden-tres",
+"src": "pcic"
 },
 {
 "es": "el mostrador",
@@ -695,7 +760,8 @@
 "ex": "Factura el equipaje en el mostrador doce.",
 "exar": "سلّم العفش في الكاونتر اتناشر.",
 "a": "w-el-mostrador",
-"s": "s-factura-el-equipaje-en-el-mostrador-doce"
+"s": "s-factura-el-equipaje-en-el-mostrador-doce",
+"src": "pcic"
 },
 {
 "es": "el equipaje",
@@ -705,7 +771,8 @@
 "ex": "Perdieron mi equipaje en el aeropuerto.",
 "exar": "ضيّعوا عفشي في المطار.",
 "a": "w-el-equipaje",
-"s": "s-perdieron-mi-equipaje-en-el-aeropuerto"
+"s": "s-perdieron-mi-equipaje-en-el-aeropuerto",
+"src": "pcic"
 },
 {
 "es": "la aduana",
@@ -715,7 +782,8 @@
 "ex": "Pasamos por la aduana sin problemas.",
 "exar": "عدّينا الجمارك من غير مشاكل.",
 "a": "w-la-aduana",
-"s": "s-pasamos-por-la-aduana-sin-problemas"
+"s": "s-pasamos-por-la-aduana-sin-problemas",
+"src": "freq"
 },
 {
 "es": "el vuelo",
@@ -725,7 +793,8 @@
 "ex": "El vuelo se retrasó dos horas.",
 "exar": "الرحلة اتأخرت ساعتين.",
 "a": "w-el-vuelo",
-"s": "s-el-vuelo-se-retraso-dos-horas"
+"s": "s-el-vuelo-se-retraso-dos-horas",
+"src": "pcic"
 },
 {
 "es": "reservar",
@@ -735,7 +804,8 @@
 "ex": "Quiero reservar una habitación doble.",
 "exar": "عايز أحجز أوضة دوبل.",
 "a": "w-reservar",
-"s": "s-quiero-reservar-una-habitacion-doble"
+"s": "s-quiero-reservar-una-habitacion-doble",
+"src": "pcic"
 },
 {
 "es": "la llave",
@@ -745,7 +815,8 @@
 "ex": "Dejé la llave en la recepción.",
 "exar": "سيبت المفتاح في الريسبشن.",
 "a": "w-la-llave",
-"s": "s-deje-la-llave-en-la-recepcion"
+"s": "s-deje-la-llave-en-la-recepcion",
+"src": "freq"
 },
 {
 "es": "el seguro de viaje",
@@ -755,7 +826,8 @@
 "ex": "Contraté un seguro de viaje por una semana.",
 "exar": "عملت تأمين سفر لمدة أسبوع.",
 "a": "w-el-seguro-de-viaje",
-"s": "s-contrate-un-seguro-de-viaje-por-una-semana"
+"s": "s-contrate-un-seguro-de-viaje-por-una-semana",
+"src": "freq"
 },
 {
 "es": "la llegada",
@@ -765,7 +837,8 @@
 "ex": "La llegada está prevista a las once.",
 "exar": "الوصول متوقع الساعة حداشر.",
 "a": "w-la-llegada",
-"s": "s-la-llegada-esta-prevista-a-las-once"
+"s": "s-la-llegada-esta-prevista-a-las-once",
+"src": "pcic"
 },
 {
 "es": "perderse",
@@ -775,7 +848,8 @@
 "ex": "Me perdí en el centro y pregunté a un policía.",
 "exar": "توهت في وسط البلد وسألت شرطي.",
 "a": "w-perderse",
-"s": "s-me-perdi-en-el-centro-y-pregunte-a-un-policia"
+"s": "s-me-perdi-en-el-centro-y-pregunte-a-un-policia",
+"src": "pcic"
 }
 ]
 },
@@ -792,7 +866,8 @@
 "ex": "Estoy haciendo un curso de español por la tarde.",
 "exar": "بعمل كورس إسباني بعد الضهر.",
 "a": "w-el-curso",
-"s": "s-estoy-haciendo-un-curso-de-espanol-por-la-tarde"
+"s": "s-estoy-haciendo-un-curso-de-espanol-por-la-tarde",
+"src": "pcic"
 },
 {
 "es": "la asignatura",
@@ -802,7 +877,8 @@
 "ex": "Mi asignatura favorita es historia.",
 "exar": "مادتي المفضلة هي التاريخ.",
 "a": "w-la-asignatura",
-"s": "s-mi-asignatura-favorita-es-historia"
+"s": "s-mi-asignatura-favorita-es-historia",
+"src": "pcic"
 },
 {
 "es": "el examen",
@@ -812,7 +888,8 @@
 "ex": "El examen es el jueves a las nueve.",
 "exar": "الامتحان يوم الخميس الساعة تسعة.",
 "a": "w-el-examen",
-"s": "s-el-examen-es-el-jueves-a-las-nueve"
+"s": "s-el-examen-es-el-jueves-a-las-nueve",
+"src": "pcic"
 },
 {
 "es": "aprobar",
@@ -822,7 +899,8 @@
 "ex": "Aprobé el examen con buena nota.",
 "exar": "نجحت في الامتحان بدرجة حلوة.",
 "a": "w-aprobar",
-"s": "s-aprobe-el-examen-con-buena-nota"
+"s": "s-aprobe-el-examen-con-buena-nota",
+"src": "pcic"
 },
 {
 "es": "suspender",
@@ -832,7 +910,8 @@
 "ex": "Si no estudias, vas a suspender.",
 "exar": "لو ما ذاكرتش هتسقط.",
 "a": "w-suspender",
-"s": "s-si-no-estudias-vas-a-suspender"
+"s": "s-si-no-estudias-vas-a-suspender",
+"src": "pcic"
 },
 {
 "es": "la nota",
@@ -842,7 +921,8 @@
 "ex": "Necesito un ocho para entrar en la carrera.",
 "exar": "محتاج تمنية عشان أدخل الكلية.",
 "a": "w-la-nota",
-"s": "s-necesito-un-ocho-para-entrar-en-la-carrera"
+"s": "s-necesito-un-ocho-para-entrar-en-la-carrera",
+"src": "pcic"
 },
 {
 "es": "el apunte",
@@ -852,7 +932,8 @@
 "ex": "Presté mis apuntes a un compañero.",
 "exar": "سلّفت نوتاتي لزميل.",
 "a": "w-el-apunte",
-"s": "s-preste-mis-apuntes-a-un-companero"
+"s": "s-preste-mis-apuntes-a-un-companero",
+"src": "freq"
 },
 {
 "es": "la biblioteca",
@@ -862,7 +943,8 @@
 "ex": "Estudio en la biblioteca porque en casa hay ruido.",
 "exar": "بذاكر في المكتبة لأن البيت فيه دوشة.",
 "a": "w-la-biblioteca",
-"s": "s-estudio-en-la-biblioteca-porque-en-casa-hay-ruido"
+"s": "s-estudio-en-la-biblioteca-porque-en-casa-hay-ruido",
+"src": "pcic"
 },
 {
 "es": "aprender",
@@ -872,7 +954,8 @@
 "ex": "Aprendo diez palabras nuevas cada día.",
 "exar": "بتعلم عشر كلمات جديدة كل يوم.",
 "a": "w-aprender",
-"s": "s-aprendo-diez-palabras-nuevas-cada-dia"
+"s": "s-aprendo-diez-palabras-nuevas-cada-dia",
+"src": "pcic"
 },
 {
 "es": "el idioma",
@@ -882,7 +965,8 @@
 "ex": "Hablo dos idiomas y estudio un tercero.",
 "exar": "بتكلم لغتين وبدرس تالتة.",
 "a": "w-el-idioma",
-"s": "s-hablo-dos-idiomas-y-estudio-un-tercero"
+"s": "s-hablo-dos-idiomas-y-estudio-un-tercero",
+"src": "freq"
 },
 {
 "es": "la pregunta",
@@ -892,7 +976,8 @@
 "ex": "Tengo una pregunta sobre el ejercicio cinco.",
 "exar": "عندي سؤال عن التمرين خمسة.",
 "a": "w-la-pregunta",
-"s": "s-tengo-una-pregunta-sobre-el-ejercicio-cinco"
+"s": "s-tengo-una-pregunta-sobre-el-ejercicio-cinco",
+"src": "pcic"
 },
 {
 "es": "explicar",
@@ -902,7 +987,8 @@
 "ex": "El profesor explica muy bien la gramática.",
 "exar": "المدرس بيشرح القواعد كويس أوي.",
 "a": "w-explicar",
-"s": "s-el-profesor-explica-muy-bien-la-gramatica"
+"s": "s-el-profesor-explica-muy-bien-la-gramatica",
+"src": "pcic"
 }
 ]
 },
@@ -919,7 +1005,8 @@
 "ex": "¿Quedamos a las seis en el café?",
 "exar": "نتقابل ستة في القهوة؟",
 "a": "w-quedar",
-"s": "s-quedamos-a-las-seis-en-el-cafe"
+"s": "s-quedamos-a-las-seis-en-el-cafe",
+"src": "pcic"
 },
 {
 "es": "tardar",
@@ -929,7 +1016,8 @@
 "ex": "El autobús tarda veinte minutos en llegar.",
 "exar": "الأتوبيس بياخد عشرين دقيقة عشان يوصل.",
 "a": "w-tardar",
-"s": "s-el-autobus-tarda-veinte-minutos-en-llegar"
+"s": "s-el-autobus-tarda-veinte-minutos-en-llegar",
+"src": "pcic"
 },
 {
 "es": "llegar tarde",
@@ -939,7 +1027,8 @@
 "ex": "Llegué tarde porque había mucho tráfico.",
 "exar": "وصلت متأخر لأن كان فيه زحمة.",
 "a": "w-llegar-tarde",
-"s": "s-llegue-tarde-porque-habia-mucho-trafico"
+"s": "s-llegue-tarde-porque-habia-mucho-trafico",
+"src": "freq"
 },
 {
 "es": "temprano",
@@ -949,7 +1038,8 @@
 "ex": "Mañana me levanto temprano para correr.",
 "exar": "بكرة هصحى بدري أجري.",
 "a": "w-temprano",
-"s": "s-manana-me-levanto-temprano-para-correr"
+"s": "s-manana-me-levanto-temprano-para-correr",
+"src": "pcic"
 },
 {
 "es": "el rato",
@@ -959,7 +1049,8 @@
 "ex": "Espera un rato, ahora vuelvo.",
 "exar": "استنى شوية، راجع حالاً.",
 "a": "w-el-rato",
-"s": "s-espera-un-rato-ahora-vuelvo"
+"s": "s-espera-un-rato-ahora-vuelvo",
+"src": "freq"
 },
 {
 "es": "a menudo",
@@ -969,7 +1060,8 @@
 "ex": "Voy a menudo al gimnasio después del trabajo.",
 "exar": "بروح الجيم كتير بعد الشغل.",
 "a": "w-a-menudo",
-"s": "s-voy-a-menudo-al-gimnasio-despues-del-trabajo"
+"s": "s-voy-a-menudo-al-gimnasio-despues-del-trabajo",
+"src": "freq"
 },
 {
 "es": "siempre",
@@ -979,7 +1071,8 @@
 "ex": "Siempre desayuno antes de salir.",
 "exar": "دايماً بفطر قبل ما أخرج.",
 "a": "w-siempre",
-"s": "s-siempre-desayuno-antes-de-salir"
+"s": "s-siempre-desayuno-antes-de-salir",
+"src": "pcic"
 },
 {
 "es": "nunca",
@@ -989,7 +1082,8 @@
 "ex": "Nunca llego tarde al trabajo.",
 "exar": "عمري ما بتأخر على الشغل.",
 "a": "w-nunca",
-"s": "s-nunca-llego-tarde-al-trabajo"
+"s": "s-nunca-llego-tarde-al-trabajo",
+"src": "pcic"
 },
 {
 "es": "el fin de semana",
@@ -999,7 +1093,8 @@
 "ex": "El fin de semana descanso y veo a mi familia.",
 "exar": "الويك إند برتاح وبشوف عيلتي.",
 "a": "w-el-fin-de-semana",
-"s": "s-el-fin-de-semana-descanso-y-veo-a-mi-familia"
+"s": "s-el-fin-de-semana-descanso-y-veo-a-mi-familia",
+"src": "pcic"
 },
 {
 "es": "libre",
@@ -1009,7 +1104,8 @@
 "ex": "¿Estás libre el viernes por la noche?",
 "exar": "فاضي جمعة بالليل؟",
 "a": "w-libre",
-"s": "s-estas-libre-el-viernes-por-la-noche"
+"s": "s-estas-libre-el-viernes-por-la-noche",
+"src": "pcic"
 },
 {
 "es": "ocupado",
@@ -1019,7 +1115,8 @@
 "ex": "Estoy ocupado hasta las tres de la tarde.",
 "exar": "مشغول لحد تلاتة بعد الضهر.",
 "a": "w-ocupado",
-"s": "s-estoy-ocupado-hasta-las-tres-de-la-tarde"
+"s": "s-estoy-ocupado-hasta-las-tres-de-la-tarde",
+"src": "pcic"
 },
 {
 "es": "la prisa",
@@ -1029,7 +1126,8 @@
 "ex": "Perdona, tengo prisa, luego hablamos.",
 "exar": "معلش، أنا مستعجل، نتكلم بعدين.",
 "a": "w-la-prisa",
-"s": "s-perdona-tengo-prisa-luego-hablamos"
+"s": "s-perdona-tengo-prisa-luego-hablamos",
+"src": "freq"
 }
 ]
 },
@@ -1046,7 +1144,8 @@
 "ex": "Estoy contento con mi nuevo trabajo.",
 "exar": "أنا مبسوط بشغلي الجديد.",
 "a": "w-contento",
-"s": "s-estoy-contento-con-mi-nuevo-trabajo"
+"s": "s-estoy-contento-con-mi-nuevo-trabajo",
+"src": "pcic"
 },
 {
 "es": "triste",
@@ -1056,7 +1155,8 @@
 "ex": "Parece triste desde que se mudó.",
 "exar": "شكله زعلان من ساعة ما نقل.",
 "a": "w-triste",
-"s": "s-parece-triste-desde-que-se-mudo"
+"s": "s-parece-triste-desde-que-se-mudo",
+"src": "freq"
 },
 {
 "es": "enfadado",
@@ -1066,7 +1166,8 @@
 "ex": "Mi padre se puso enfadado conmigo.",
 "exar": "أبويا اتضايق مني.",
 "a": "w-enfadado",
-"s": "s-mi-padre-se-puso-enfadado-conmigo"
+"s": "s-mi-padre-se-puso-enfadado-conmigo",
+"src": "freq"
 },
 {
 "es": "tranquilo",
@@ -1076,7 +1177,8 @@
 "ex": "Mi vecina es muy tranquila, nunca hace ruido.",
 "exar": "جارتي هادية أوي، عمرها ما تعمل دوشة.",
 "a": "w-tranquilo",
-"s": "s-mi-vecina-es-muy-tranquila-nunca-hace-ruido"
+"s": "s-mi-vecina-es-muy-tranquila-nunca-hace-ruido",
+"src": "pcic"
 },
 {
 "es": "simpático",
@@ -1086,7 +1188,8 @@
 "ex": "El nuevo compañero es muy simpático.",
 "exar": "الزميل الجديد لطيف أوي.",
 "a": "w-simpatico",
-"s": "s-el-nuevo-companero-es-muy-simpatico"
+"s": "s-el-nuevo-companero-es-muy-simpatico",
+"src": "pcic"
 },
 {
 "es": "nervioso",
@@ -1096,7 +1199,8 @@
 "ex": "Estoy nervioso antes de los exámenes.",
 "exar": "بتوتر قبل الامتحانات.",
 "a": "w-nervioso",
-"s": "s-estoy-nervioso-antes-de-los-examenes"
+"s": "s-estoy-nervioso-antes-de-los-examenes",
+"src": "pcic"
 },
 {
 "es": "orgulloso",
@@ -1106,7 +1210,8 @@
 "ex": "Estoy orgulloso de mi hermana pequeña.",
 "exar": "أنا فخور بأختي الصغيرة.",
 "a": "w-orgulloso",
-"s": "s-estoy-orgulloso-de-mi-hermana-pequena"
+"s": "s-estoy-orgulloso-de-mi-hermana-pequena",
+"src": "freq"
 },
 {
 "es": "aburrido",
@@ -1116,7 +1221,8 @@
 "ex": "La película era tan aburrida que me dormí.",
 "exar": "الفيلم كان ممل لدرجة إني نمت.",
 "a": "w-aburrido",
-"s": "s-la-pelicula-era-tan-aburrida-que-me-dormi"
+"s": "s-la-pelicula-era-tan-aburrida-que-me-dormi",
+"src": "pcic"
 },
 {
 "es": "tener ganas de",
@@ -1126,7 +1232,8 @@
 "ex": "Tengo ganas de ver a mis amigos este fin de semana.",
 "exar": "نفسي أشوف أصحابي الويك إند ده.",
 "a": "w-tener-ganas-de",
-"s": "s-tengo-ganas-de-ver-a-mis-amigos-este-fin-de-semana"
+"s": "s-tengo-ganas-de-ver-a-mis-amigos-este-fin-de-semana",
+"src": "freq"
 },
 {
 "es": "preocupado",
@@ -1136,7 +1243,8 @@
 "ex": "Estoy preocupado por mi madre, está enferma.",
 "exar": "قلقان على أمي، هي عيانة.",
 "a": "w-preocupado",
-"s": "s-estoy-preocupado-por-mi-madre-esta-enferma"
+"s": "s-estoy-preocupado-por-mi-madre-esta-enferma",
+"src": "pcic"
 },
 {
 "es": "alegrarse",
@@ -1146,7 +1254,8 @@
 "ex": "Me alegro mucho de verte otra vez.",
 "exar": "أنا مبسوط أوي إني شايفك تاني.",
 "a": "w-alegrarse",
-"s": "s-me-alegro-mucho-de-verte-otra-vez"
+"s": "s-me-alegro-mucho-de-verte-otra-vez",
+"src": "pcic"
 },
 {
 "es": "la sonrisa",
@@ -1156,7 +1265,8 @@
 "ex": "Siempre tiene una sonrisa para todos.",
 "exar": "دايماً عندها ابتسامة للكل.",
 "a": "w-la-sonrisa",
-"s": "s-siempre-tiene-una-sonrisa-para-todos"
+"s": "s-siempre-tiene-una-sonrisa-para-todos",
+"src": "freq"
 }
 ]
 },
@@ -1173,7 +1283,8 @@
 "ex": "Vivo en una calle muy tranquila.",
 "exar": "ساكن في شارع هادي أوي.",
 "a": "w-la-calle",
-"s": "s-vivo-en-una-calle-muy-tranquila"
+"s": "s-vivo-en-una-calle-muy-tranquila",
+"src": "pcic"
 },
 {
 "es": "la plaza",
@@ -1183,7 +1294,8 @@
 "ex": "Nos vemos en la plaza del pueblo a las ocho.",
 "exar": "نتقابل في ميدان البلد الساعة تمانية.",
 "a": "w-la-plaza",
-"s": "s-nos-vemos-en-la-plaza-del-pueblo-a-las-ocho"
+"s": "s-nos-vemos-en-la-plaza-del-pueblo-a-las-ocho",
+"src": "pcic"
 },
 {
 "es": "el ayuntamiento",
@@ -1193,7 +1305,8 @@
 "ex": "El ayuntamiento está en el centro, al lado de la iglesia.",
 "exar": "البلدية في السنتر، جنب الكنيسة.",
 "a": "w-el-ayuntamiento",
-"s": "s-el-ayuntamiento-esta-en-el-centro-al-lado-de-la-iglesia"
+"s": "s-el-ayuntamiento-esta-en-el-centro-al-lado-de-la-iglesia",
+"src": "pcic"
 },
 {
 "es": "la estación",
@@ -1203,7 +1316,8 @@
 "ex": "La estación de tren está lejos de aquí.",
 "exar": "محطة القطر بعيدة من هنا.",
 "a": "w-la-estacion",
-"s": "s-la-estacion-de-tren-esta-lejos-de-aqui"
+"s": "s-la-estacion-de-tren-esta-lejos-de-aqui",
+"src": "pcic"
 },
 {
 "es": "el banco",
@@ -1213,7 +1327,8 @@
 "ex": "El banco abre a las ocho y media.",
 "exar": "البنك بيفتح تمانية ونص.",
 "a": "w-el-banco",
-"s": "s-el-banco-abre-a-las-ocho-y-media"
+"s": "s-el-banco-abre-a-las-ocho-y-media",
+"src": "pcic"
 },
 {
 "es": "la esquina",
@@ -1223,7 +1338,8 @@
 "ex": "Hay un supermercado en la esquina.",
 "exar": "فيه سوبر ماركت في الناصية.",
 "a": "w-la-esquina",
-"s": "s-hay-un-supermercado-en-la-esquina"
+"s": "s-hay-un-supermercado-en-la-esquina",
+"src": "pcic"
 },
 {
 "es": "cruzar",
@@ -1233,7 +1349,8 @@
 "ex": "Cruza la calle por el paso de peatones.",
 "exar": "عدّي الشارع من الممر.",
 "a": "w-cruzar",
-"s": "s-cruza-la-calle-por-el-paso-de-peatones"
+"s": "s-cruza-la-calle-por-el-paso-de-peatones",
+"src": "pcic"
 },
 {
 "es": "la parada",
@@ -1243,7 +1360,8 @@
 "ex": "La parada del autobús está detrás del banco.",
 "exar": "موقف الأتوبيس ورا البنك.",
 "a": "w-la-parada",
-"s": "s-la-parada-del-autobus-esta-detras-del-banco"
+"s": "s-la-parada-del-autobus-esta-detras-del-banco",
+"src": "pcic"
 },
 {
 "es": "el semáforo",
@@ -1253,7 +1371,8 @@
 "ex": "Espera en el semáforo cuando está en rojo.",
 "exar": "استنى عند الإشارة وهي حمرا.",
 "a": "w-el-semaforo",
-"s": "s-espera-en-el-semaforo-cuando-esta-en-rojo"
+"s": "s-espera-en-el-semaforo-cuando-esta-en-rojo",
+"src": "pcic"
 },
 {
 "es": "la acera",
@@ -1263,7 +1382,8 @@
 "ex": "Camina por la acera, es más seguro.",
 "exar": "امشي على الرصيف، أأمن.",
 "a": "w-la-acera",
-"s": "s-camina-por-la-acera-es-mas-seguro"
+"s": "s-camina-por-la-acera-es-mas-seguro",
+"src": "pcic"
 },
 {
 "es": "cercano",
@@ -1273,7 +1393,8 @@
 "ex": "Hay un mercado cercano a mi casa.",
 "exar": "فيه سوق قريب من بيتي.",
 "a": "w-cercano",
-"s": "s-hay-un-mercado-cercano-a-mi-casa"
+"s": "s-hay-un-mercado-cercano-a-mi-casa",
+"src": "pcic"
 },
 {
 "es": "el ruido",
@@ -1283,7 +1404,8 @@
 "ex": "No puedo dormir por el ruido de la calle.",
 "exar": "مش قادر أنام من دوشة الشارع.",
 "a": "w-el-ruido",
-"s": "s-no-puedo-dormir-por-el-ruido-de-la-calle"
+"s": "s-no-puedo-dormir-por-el-ruido-de-la-calle",
+"src": "pcic"
 }
 ]
 },
@@ -1300,7 +1422,8 @@
 "ex": "Reservé el hotel en una agencia de viajes.",
 "exar": "حجزت الفندق من وكالة سفر.",
 "a": "w-la-agencia-de-viajes",
-"s": "s-reserve-el-hotel-en-una-agencia-de-viajes"
+"s": "s-reserve-el-hotel-en-una-agencia-de-viajes",
+"src": "pcic"
 },
 {
 "es": "el alojamiento y desayuno",
@@ -1310,7 +1433,8 @@
 "ex": "Pedimos alojamiento y desayuno.",
 "exar": "طلبنا إقامة وفطار.",
 "a": "w-el-alojamiento-y-desayuno",
-"s": "s-pedimos-alojamiento-y-desayuno"
+"s": "s-pedimos-alojamiento-y-desayuno",
+"src": "pcic"
 },
 {
 "es": "la media pensión",
@@ -1320,7 +1444,8 @@
 "ex": "El hotel ofrece media pensión.",
 "exar": "الفندق بيقدم نص إقامة.",
 "a": "w-la-media-pension",
-"s": "s-el-hotel-ofrece-media-pension"
+"s": "s-el-hotel-ofrece-media-pension",
+"src": "pcic"
 },
 {
 "es": "la pensión completa",
@@ -1330,7 +1455,8 @@
 "ex": "La pensión completa cuesta más.",
 "exar": "الإقامة الكاملة بتكلف أكتر.",
 "a": "w-la-pension-completa",
-"s": "s-la-pension-completa-cuesta-mas"
+"s": "s-la-pension-completa-cuesta-mas",
+"src": "pcic"
 },
 {
 "es": "reservar un billete",
@@ -1340,7 +1466,8 @@
 "ex": "Quiero reservar un billete de tren.",
 "exar": "عايز أحجز تذكرة قطر.",
 "a": "w-reservar-un-billete",
-"s": "s-quiero-reservar-un-billete-de-tren"
+"s": "s-quiero-reservar-un-billete-de-tren",
+"src": "pcic"
 },
 {
 "es": "reservar una mesa",
@@ -1350,7 +1477,8 @@
 "ex": "Quiero reservar una mesa para dos.",
 "exar": "عايز أحجز ترابيزة لاتنين.",
 "a": "w-reservar-una-mesa",
-"s": "s-quiero-reservar-una-mesa-para-dos"
+"s": "s-quiero-reservar-una-mesa-para-dos",
+"src": "pcic"
 },
 {
 "es": "de ida y vuelta",
@@ -1360,7 +1488,8 @@
 "ex": "Un billete de ida y vuelta.",
 "exar": "تذكرة ذهاب وعودة.",
 "a": "w-de-ida-y-vuelta",
-"s": "s-un-billete-de-ida-y-vuelta"
+"s": "s-un-billete-de-ida-y-vuelta",
+"src": "pcic"
 },
 {
 "es": "hacer las maletas",
@@ -1370,7 +1499,8 @@
 "ex": "Tengo que hacer las maletas.",
 "exar": "لازم أحضّر الشنط.",
 "a": "w-hacer-las-maletas",
-"s": "s-tengo-que-hacer-las-maletas"
+"s": "s-tengo-que-hacer-las-maletas",
+"src": "pcic"
 },
 {
 "es": "la excursión",
@@ -1380,7 +1510,8 @@
 "ex": "Hicimos una excursión a la montaña.",
 "exar": "عملنا رحلة للجبل.",
 "a": "w-la-excursion",
-"s": "s-hicimos-una-excursion-a-la-montana"
+"s": "s-hicimos-una-excursion-a-la-montana",
+"src": "pcic"
 },
 {
 "es": "el guía turístico",
@@ -1390,7 +1521,8 @@
 "ex": "El guía turístico habla tres idiomas.",
 "exar": "المرشد السياحي بيتكلم تلات لغات.",
 "a": "w-el-guia-turistico",
-"s": "s-el-guia-turistico-habla-tres-idiomas"
+"s": "s-el-guia-turistico-habla-tres-idiomas",
+"src": "pcic"
 },
 {
 "es": "el castillo",
@@ -1400,7 +1532,8 @@
 "ex": "El castillo está en lo alto.",
 "exar": "القلعة على القمة.",
 "a": "w-el-castillo",
-"s": "s-el-castillo-esta-en-lo-alto"
+"s": "s-el-castillo-esta-en-lo-alto",
+"src": "pcic"
 },
 {
 "es": "la isla",
@@ -1410,7 +1543,8 @@
 "ex": "Es una isla pequeña.",
 "exar": "دي جزيرة صغيرة.",
 "a": "w-la-isla",
-"s": "s-es-una-isla-pequena"
+"s": "s-es-una-isla-pequena",
+"src": "pcic"
 }
 ]
 },
@@ -1427,7 +1561,8 @@
 "ex": "Compro carne en la carnicería.",
 "exar": "بشتري لحمة من محل اللحمة.",
 "a": "w-la-carniceria",
-"s": "s-compro-carne-en-la-carniceria"
+"s": "s-compro-carne-en-la-carniceria",
+"src": "pcic"
 },
 {
 "es": "el carnicero",
@@ -1437,7 +1572,8 @@
 "ex": "El carnicero es muy amable.",
 "exar": "الجزار لطيف أوي.",
 "a": "w-el-carnicero",
-"s": "s-el-carnicero-es-muy-amable"
+"s": "s-el-carnicero-es-muy-amable",
+"src": "pcic"
 },
 {
 "es": "la frutería",
@@ -1447,7 +1583,8 @@
 "ex": "La frutería abre temprano.",
 "exar": "محل الفاكهة بيفتح بدري.",
 "a": "w-la-fruteria",
-"s": "s-la-fruteria-abre-temprano"
+"s": "s-la-fruteria-abre-temprano",
+"src": "pcic"
 },
 {
 "es": "el frutero",
@@ -1457,7 +1594,8 @@
 "ex": "El frutero me dio una bolsa.",
 "exar": "بياع الفاكهة إداني كيس.",
 "a": "w-el-frutero",
-"s": "s-el-frutero-me-dio-una-bolsa"
+"s": "s-el-frutero-me-dio-una-bolsa",
+"src": "pcic"
 },
 {
 "es": "la panadería",
@@ -1467,7 +1605,8 @@
 "ex": "El pan de la panadería es fresco.",
 "exar": "عيش الفرن طازة.",
 "a": "w-la-panaderia",
-"s": "s-el-pan-de-la-panaderia-es-fresco"
+"s": "s-el-pan-de-la-panaderia-es-fresco",
+"src": "pcic"
 },
 {
 "es": "el panadero",
@@ -1477,7 +1616,8 @@
 "ex": "El panadero empieza a las cinco.",
 "exar": "الخباز بيبدأ الساعة خمسة.",
 "a": "w-el-panadero",
-"s": "s-el-panadero-empieza-a-las-cinco"
+"s": "s-el-panadero-empieza-a-las-cinco",
+"src": "pcic"
 },
 {
 "es": "la papelería",
@@ -1487,7 +1627,8 @@
 "ex": "Compro cuadernos en la papelería.",
 "exar": "بشتري كشاكيل من مكتبة الأدوات.",
 "a": "w-la-papeleria",
-"s": "s-compro-cuadernos-en-la-papeleria"
+"s": "s-compro-cuadernos-en-la-papeleria",
+"src": "pcic"
 },
 {
 "es": "la librería",
@@ -1497,7 +1638,8 @@
 "ex": "Compré el libro en la librería.",
 "exar": "اشتريت الكتاب من مكتبة الكتب.",
 "a": "w-la-libreria",
-"s": "s-compre-el-libro-en-la-libreria"
+"s": "s-compre-el-libro-en-la-libreria",
+"src": "pcic"
 },
 {
 "es": "la peluquería",
@@ -1507,7 +1649,8 @@
 "ex": "Voy a la peluquería el sábado.",
 "exar": "بروح الكوافير السبت.",
 "a": "w-la-peluqueria",
-"s": "s-voy-a-la-peluqueria-el-sabado"
+"s": "s-voy-a-la-peluqueria-el-sabado",
+"src": "pcic"
 },
 {
 "es": "el estanco",
@@ -1517,7 +1660,8 @@
 "ex": "Compro sellos en el estanco.",
 "exar": "بشتري طوابع من الإستانكو.",
 "a": "w-el-estanco",
-"s": "s-compro-sellos-en-el-estanco"
+"s": "s-compro-sellos-en-el-estanco",
+"src": "pcic"
 },
 {
 "es": "la moneda",
@@ -1527,7 +1671,8 @@
 "ex": "No tengo monedas.",
 "exar": "معنديش فكة.",
 "a": "w-la-moneda",
-"s": "s-no-tengo-monedas"
+"s": "s-no-tengo-monedas",
+"src": "pcic"
 },
 {
 "es": "el cheque",
@@ -1537,7 +1682,8 @@
 "ex": "Pagué con un cheque.",
 "exar": "دفعت بشيك.",
 "a": "w-el-cheque",
-"s": "s-pague-con-un-cheque"
+"s": "s-pague-con-un-cheque",
+"src": "pcic"
 }
 ]
 },
@@ -1554,7 +1700,8 @@
 "ex": "El lavaplatos no funciona.",
 "exar": "غسالة الأطباق مش شغالة.",
 "a": "w-el-lavaplatos",
-"s": "s-el-lavaplatos-no-funciona"
+"s": "s-el-lavaplatos-no-funciona",
+"src": "pcic"
 },
 {
 "es": "el microondas",
@@ -1564,7 +1711,8 @@
 "ex": "Caliento la comida en el microondas.",
 "exar": "بسخّن الأكل في الميكروويف.",
 "a": "w-el-microondas",
-"s": "s-caliento-la-comida-en-el-microondas"
+"s": "s-caliento-la-comida-en-el-microondas",
+"src": "pcic"
 },
 {
 "es": "la impresora",
@@ -1574,7 +1722,8 @@
 "ex": "La impresora no tiene papel.",
 "exar": "الطابعة مفهاش ورق.",
 "a": "w-la-impresora",
-"s": "s-la-impresora-no-tiene-papel"
+"s": "s-la-impresora-no-tiene-papel",
+"src": "pcic"
 },
 {
 "es": "el portátil",
@@ -1584,7 +1733,8 @@
 "ex": "Trabajo con el portátil.",
 "exar": "بشتغل باللابتوب.",
 "a": "w-el-portatil",
-"s": "s-trabajo-con-el-portatil"
+"s": "s-trabajo-con-el-portatil",
+"src": "pcic"
 },
 {
 "es": "el despacho",
@@ -1594,7 +1744,8 @@
 "ex": "Mi despacho es pequeño.",
 "exar": "مكتبي صغير.",
 "a": "w-el-despacho",
-"s": "s-mi-despacho-es-pequeno"
+"s": "s-mi-despacho-es-pequeno",
+"src": "pcic"
 },
 {
 "es": "el pasillo",
@@ -1604,7 +1755,8 @@
 "ex": "El baño está al final del pasillo.",
 "exar": "الحمام في آخر الكوريدور.",
 "a": "w-el-pasillo",
-"s": "s-el-bano-esta-al-final-del-pasillo"
+"s": "s-el-bano-esta-al-final-del-pasillo",
+"src": "pcic"
 },
 {
 "es": "el techo",
@@ -1614,7 +1766,8 @@
 "ex": "El techo es muy alto.",
 "exar": "السقف عالي أوي.",
 "a": "w-el-techo",
-"s": "s-el-techo-es-muy-alto"
+"s": "s-el-techo-es-muy-alto",
+"src": "pcic"
 },
 {
 "es": "el cristal",
@@ -1624,7 +1777,8 @@
 "ex": "La mesa es de cristal.",
 "exar": "الترابيزة زجاج.",
 "a": "w-el-cristal",
-"s": "s-la-mesa-es-de-cristal"
+"s": "s-la-mesa-es-de-cristal",
+"src": "pcic"
 },
 {
 "es": "la madera",
@@ -1634,7 +1788,8 @@
 "ex": "La silla es de madera.",
 "exar": "الكرسي خشب.",
 "a": "w-la-madera",
-"s": "s-la-silla-es-de-madera"
+"s": "s-la-silla-es-de-madera",
+"src": "pcic"
 },
 {
 "es": "el metal",
@@ -1644,7 +1799,8 @@
 "ex": "La puerta es de metal.",
 "exar": "الباب معدن.",
 "a": "w-el-metal",
-"s": "s-la-puerta-es-de-metal"
+"s": "s-la-puerta-es-de-metal",
+"src": "pcic"
 },
 {
 "es": "el plástico",
@@ -1654,7 +1810,8 @@
 "ex": "No uses tanto plástico.",
 "exar": "ما تستخدمش بلاستيك كتير.",
 "a": "w-el-plastico",
-"s": "s-no-uses-tanto-plastico"
+"s": "s-no-uses-tanto-plastico",
+"src": "pcic"
 },
 {
 "es": "la tela",
@@ -1664,7 +1821,8 @@
 "ex": "La cortina es de tela.",
 "exar": "الستارة قماش.",
 "a": "w-la-tela",
-"s": "s-la-cortina-es-de-tela"
+"s": "s-la-cortina-es-de-tela",
+"src": "pcic"
 }
 ]
 },
@@ -1681,7 +1839,8 @@
 "ex": "La blusa es de seda.",
 "exar": "البلوزة حرير.",
 "a": "w-la-blusa",
-"s": "s-la-blusa-es-de-seda"
+"s": "s-la-blusa-es-de-seda",
+"src": "pcic"
 },
 {
 "es": "la cazadora",
@@ -1691,7 +1850,8 @@
 "ex": "Llevo una cazadora negra.",
 "exar": "لابس جاكيت أسود.",
 "a": "w-la-cazadora",
-"s": "s-llevo-una-cazadora-negra"
+"s": "s-llevo-una-cazadora-negra",
+"src": "pcic"
 },
 {
 "es": "la corbata",
@@ -1701,7 +1861,8 @@
 "ex": "Se puso una corbata azul.",
 "exar": "لبس كرفتة زرقا.",
 "a": "w-la-corbata",
-"s": "s-se-puso-una-corbata-azul"
+"s": "s-se-puso-una-corbata-azul",
+"src": "pcic"
 },
 {
 "es": "la bufanda",
@@ -1711,7 +1872,8 @@
 "ex": "Necesito una bufanda en invierno.",
 "exar": "محتاج كوفية في الشتا.",
 "a": "w-la-bufanda",
-"s": "s-necesito-una-bufanda-en-invierno"
+"s": "s-necesito-una-bufanda-en-invierno",
+"src": "pcic"
 },
 {
 "es": "las botas",
@@ -1721,7 +1883,8 @@
 "ex": "Las botas son de cuero.",
 "exar": "الجزم جلد.",
 "a": "w-las-botas",
-"s": "s-las-botas-son-de-cuero"
+"s": "s-las-botas-son-de-cuero",
+"src": "pcic"
 },
 {
 "es": "los guantes",
@@ -1731,7 +1894,8 @@
 "ex": "Perdí los guantes.",
 "exar": "ضيّعت الجوانتي.",
 "a": "w-los-guantes",
-"s": "s-perdi-los-guantes"
+"s": "s-perdi-los-guantes",
+"src": "pcic"
 },
 {
 "es": "el gorro",
@@ -1741,7 +1905,8 @@
 "ex": "Ponte el gorro, hace frío.",
 "exar": "لبس الطاقية، الجو ساقع.",
 "a": "w-el-gorro",
-"s": "s-ponte-el-gorro-hace-frio"
+"s": "s-ponte-el-gorro-hace-frio",
+"src": "pcic"
 },
 {
 "es": "la gorra",
@@ -1751,7 +1916,8 @@
 "ex": "Lleva una gorra de béisbol.",
 "exar": "لابس كاب بيسبول.",
 "a": "w-la-gorra",
-"s": "s-lleva-una-gorra-de-beisbol"
+"s": "s-lleva-una-gorra-de-beisbol",
+"src": "pcic"
 },
 {
 "es": "el traje",
@@ -1761,7 +1927,8 @@
 "ex": "El traje es para la boda.",
 "exar": "البدلة للفرح.",
 "a": "w-el-traje",
-"s": "s-el-traje-es-para-la-boda"
+"s": "s-el-traje-es-para-la-boda",
+"src": "pcic"
 },
 {
 "es": "el pijama",
@@ -1771,7 +1938,8 @@
 "ex": "Duermo con pijama.",
 "exar": "بنام بالبيجامة.",
 "a": "w-el-pijama",
-"s": "s-duermo-con-pijama"
+"s": "s-duermo-con-pijama",
+"src": "pcic"
 },
 {
 "es": "el bañador",
@@ -1781,7 +1949,8 @@
 "ex": "Olvidé el bañador en casa.",
 "exar": "نسيت المايوه في البيت.",
 "a": "w-el-banador",
-"s": "s-olvide-el-banador-en-casa"
+"s": "s-olvide-el-banador-en-casa",
+"src": "pcic"
 },
 {
 "es": "las medias",
@@ -1791,7 +1960,8 @@
 "ex": "Las medias son finas.",
 "exar": "الجوارب رقيقة.",
 "a": "w-las-medias",
-"s": "s-las-medias-son-finas"
+"s": "s-las-medias-son-finas",
+"src": "pcic"
 }
 ]
 },
@@ -1808,7 +1978,8 @@
 "ex": "Me acuesto a las once.",
 "exar": "بنام الساعة حداشر.",
 "a": "w-acostarse",
-"s": "s-me-acuesto-a-las-once"
+"s": "s-me-acuesto-a-las-once",
+"src": "pcic"
 },
 {
 "es": "afeitarse",
@@ -1818,7 +1989,8 @@
 "ex": "Se afeita todos los días.",
 "exar": "بيحلق كل يوم.",
 "a": "w-afeitarse",
-"s": "s-se-afeita-todos-los-dias"
+"s": "s-se-afeita-todos-los-dias",
+"src": "pcic"
 },
 {
 "es": "cepillarse los dientes",
@@ -1828,7 +2000,8 @@
 "ex": "Me cepillo los dientes después de comer.",
 "exar": "بنضف سناني بعد الأكل.",
 "a": "w-cepillarse-los-dientes",
-"s": "s-me-cepillo-los-dientes-despues-de-comer"
+"s": "s-me-cepillo-los-dientes-despues-de-comer",
+"src": "pcic"
 },
 {
 "es": "peinarse",
@@ -1838,7 +2011,8 @@
 "ex": "Se peina antes de salir.",
 "exar": "بيمشط شعره قبل ما يخرج.",
 "a": "w-peinarse",
-"s": "s-se-peina-antes-de-salir"
+"s": "s-se-peina-antes-de-salir",
+"src": "pcic"
 },
 {
 "es": "quitarse",
@@ -1848,7 +2022,8 @@
 "ex": "Quítate los zapatos.",
 "exar": "اقلع الجزم.",
 "a": "w-quitarse",
-"s": "s-quitate-los-zapatos"
+"s": "s-quitate-los-zapatos",
+"src": "pcic"
 },
 {
 "es": "ponerse",
@@ -1858,7 +2033,8 @@
 "ex": "Me pongo la chaqueta.",
 "exar": "بلبس الجاكيت.",
 "a": "w-ponerse",
-"s": "s-me-pongo-la-chaqueta"
+"s": "s-me-pongo-la-chaqueta",
+"src": "pcic"
 },
 {
 "es": "sentarse",
@@ -1868,7 +2044,8 @@
 "ex": "Siéntate aquí, por favor.",
 "exar": "اقعد هنا لو سمحت.",
 "a": "w-sentarse",
-"s": "s-sientate-aqui-por-favor"
+"s": "s-sientate-aqui-por-favor",
+"src": "pcic"
 },
 {
 "es": "quedarse",
@@ -1878,7 +2055,8 @@
 "ex": "Me quedo en casa hoy.",
 "exar": "هفضل في البيت النهارده.",
 "a": "w-quedarse",
-"s": "s-me-quedo-en-casa-hoy"
+"s": "s-me-quedo-en-casa-hoy",
+"src": "pcic"
 },
 {
 "es": "apellidarse",
@@ -1888,7 +2066,8 @@
 "ex": "Se apellida Mostafa.",
 "exar": "اسم عيلته مصطفى.",
 "a": "w-apellidarse",
-"s": "s-se-apellida-mostafa"
+"s": "s-se-apellida-mostafa",
+"src": "pcic"
 },
 {
 "es": "casarse",
@@ -1898,7 +2077,8 @@
 "ex": "Se casaron en junio.",
 "exar": "اتجوزوا في يونيو.",
 "a": "w-casarse",
-"s": "s-se-casaron-en-junio"
+"s": "s-se-casaron-en-junio",
+"src": "pcic"
 },
 {
 "es": "divorciarse",
@@ -1908,7 +2088,8 @@
 "ex": "Se divorciaron hace dos años.",
 "exar": "اتطلقوا من سنتين.",
 "a": "w-divorciarse",
-"s": "s-se-divorciaron-hace-dos-anos"
+"s": "s-se-divorciaron-hace-dos-anos",
+"src": "pcic"
 },
 {
 "es": "separarse",
@@ -1918,7 +2099,8 @@
 "ex": "Se separaron el año pasado.",
 "exar": "انفصلوا السنة اللي فاتت.",
 "a": "w-separarse",
-"s": "s-se-separaron-el-ano-pasado"
+"s": "s-se-separaron-el-ano-pasado",
+"src": "pcic"
 }
 ]
 },
@@ -1935,7 +2117,8 @@
 "ex": "Pon un poco de ajo.",
 "exar": "حط شوية توم.",
 "a": "w-el-ajo",
-"s": "s-pon-un-poco-de-ajo"
+"s": "s-pon-un-poco-de-ajo",
+"src": "pcic"
 },
 {
 "es": "la cebolla",
@@ -1945,7 +2128,8 @@
 "ex": "La cebolla me hace llorar.",
 "exar": "البصل بيخليني أعيط.",
 "a": "w-la-cebolla",
-"s": "s-la-cebolla-me-hace-llorar"
+"s": "s-la-cebolla-me-hace-llorar",
+"src": "pcic"
 },
 {
 "es": "la lechuga",
@@ -1955,7 +2139,8 @@
 "ex": "Lava la lechuga, por favor.",
 "exar": "اغسل الخس لو سمحت.",
 "a": "w-la-lechuga",
-"s": "s-lava-la-lechuga-por-favor"
+"s": "s-lava-la-lechuga-por-favor",
+"src": "pcic"
 },
 {
 "es": "el tomate",
@@ -1965,7 +2150,8 @@
 "ex": "El tomate está maduro.",
 "exar": "الطماطم مستوية.",
 "a": "w-el-tomate",
-"s": "s-el-tomate-esta-maduro"
+"s": "s-el-tomate-esta-maduro",
+"src": "pcic"
 },
 {
 "es": "la patata",
@@ -1975,7 +2161,8 @@
 "ex": "Las patatas son baratas.",
 "exar": "البطاطس رخيصة.",
 "a": "w-la-patata",
-"s": "s-las-patatas-son-baratas"
+"s": "s-las-patatas-son-baratas",
+"src": "pcic"
 },
 {
 "es": "la zanahoria",
@@ -1985,7 +2172,8 @@
 "ex": "Como zanahoria en la ensalada.",
 "exar": "باكل جزر في السلطة.",
 "a": "w-la-zanahoria",
-"s": "s-como-zanahoria-en-la-ensalada"
+"s": "s-como-zanahoria-en-la-ensalada",
+"src": "pcic"
 },
 {
 "es": "el perejil",
@@ -1995,7 +2183,8 @@
 "ex": "Falta perejil en la sopa.",
 "exar": "ناقص بقدونس في الشوربة.",
 "a": "w-el-perejil",
-"s": "s-falta-perejil-en-la-sopa"
+"s": "s-falta-perejil-en-la-sopa",
+"src": "pcic"
 },
 {
 "es": "la pimienta",
@@ -2005,7 +2194,8 @@
 "ex": "Un poco de pimienta, por favor.",
 "exar": "شوية فلفل لو سمحت.",
 "a": "w-la-pimienta",
-"s": "s-un-poco-de-pimienta-por-favor"
+"s": "s-un-poco-de-pimienta-por-favor",
+"src": "pcic"
 },
 {
 "es": "la mayonesa",
@@ -2015,7 +2205,8 @@
 "ex": "Quiero patatas con mayonesa.",
 "exar": "عايز بطاطس بالمايونيز.",
 "a": "w-la-mayonesa",
-"s": "s-quiero-patatas-con-mayonesa"
+"s": "s-quiero-patatas-con-mayonesa",
+"src": "pcic"
 },
 {
 "es": "la mantequilla",
@@ -2025,7 +2216,8 @@
 "ex": "Pan con mantequilla.",
 "exar": "عيش بالزبدة.",
 "a": "w-la-mantequilla",
-"s": "s-pan-con-mantequilla"
+"s": "s-pan-con-mantequilla",
+"src": "pcic"
 },
 {
 "es": "el yogur",
@@ -2035,7 +2227,8 @@
 "ex": "Como un yogur por la mañana.",
 "exar": "باكل زبادي الصبح.",
 "a": "w-el-yogur",
-"s": "s-como-un-yogur-por-la-manana"
+"s": "s-como-un-yogur-por-la-manana",
+"src": "pcic"
 },
 {
 "es": "los cereales",
@@ -2045,7 +2238,8 @@
 "ex": "Desayuno cereales con leche.",
 "exar": "بفطر كورن فليكس بلبن.",
 "a": "w-los-cereales",
-"s": "s-desayuno-cereales-con-leche"
+"s": "s-desayuno-cereales-con-leche",
+"src": "pcic"
 }
 ]
 },
@@ -2062,7 +2256,8 @@
 "ex": "Quiero el filete poco hecho.",
 "exar": "عايز الستيك نص سوا.",
 "a": "w-el-filete",
-"s": "s-quiero-el-filete-poco-hecho"
+"s": "s-quiero-el-filete-poco-hecho",
+"src": "pcic"
 },
 {
 "es": "el cordero",
@@ -2072,7 +2267,8 @@
 "ex": "El cordero está muy tierno.",
 "exar": "الضاني طري أوي.",
 "a": "w-el-cordero",
-"s": "s-el-cordero-esta-muy-tierno"
+"s": "s-el-cordero-esta-muy-tierno",
+"src": "pcic"
 },
 {
 "es": "el cerdo",
@@ -2082,7 +2278,8 @@
 "ex": "No como cerdo.",
 "exar": "مش باكل خنزير.",
 "a": "w-el-cerdo",
-"s": "s-no-como-cerdo"
+"s": "s-no-como-cerdo",
+"src": "pcic"
 },
 {
 "es": "la vaca",
@@ -2092,7 +2289,8 @@
 "ex": "La carne de vaca es cara.",
 "exar": "لحمة البقر غالية.",
 "a": "w-la-vaca",
-"s": "s-la-carne-de-vaca-es-cara"
+"s": "s-la-carne-de-vaca-es-cara",
+"src": "pcic"
 },
 {
 "es": "el jamón",
@@ -2102,7 +2300,8 @@
 "ex": "El jamón serrano es típico.",
 "exar": "الجامبون من نوع سيرانو مشهور.",
 "a": "w-el-jamon",
-"s": "s-el-jamon-serrano-es-tipico"
+"s": "s-el-jamon-serrano-es-tipico",
+"src": "pcic"
 },
 {
 "es": "el atún",
@@ -2112,7 +2311,8 @@
 "ex": "Una lata de atún, por favor.",
 "exar": "علبة تونة لو سمحت.",
 "a": "w-el-atun",
-"s": "s-una-lata-de-atun-por-favor"
+"s": "s-una-lata-de-atun-por-favor",
+"src": "pcic"
 },
 {
 "es": "la merluza",
@@ -2122,7 +2322,8 @@
 "ex": "La merluza está fresca.",
 "exar": "السمك طازة.",
 "a": "w-la-merluza",
-"s": "s-la-merluza-esta-fresca"
+"s": "s-la-merluza-esta-fresca",
+"src": "pcic"
 },
 {
 "es": "el salmón",
@@ -2132,7 +2333,8 @@
 "ex": "El salmón es caro aquí.",
 "exar": "السالمون غالي هنا.",
 "a": "w-el-salmon",
-"s": "s-el-salmon-es-caro-aqui"
+"s": "s-el-salmon-es-caro-aqui",
+"src": "pcic"
 },
 {
 "es": "la sardina",
@@ -2142,7 +2344,8 @@
 "ex": "Las sardinas son pequeñas.",
 "exar": "السردين صغير.",
 "a": "w-la-sardina",
-"s": "s-las-sardinas-son-pequenas"
+"s": "s-las-sardinas-son-pequenas",
+"src": "pcic"
 },
 {
 "es": "las gambas",
@@ -2152,7 +2355,8 @@
 "ex": "Quiero gambas a la plancha.",
 "exar": "عايز جمبري على الجريل.",
 "a": "w-las-gambas",
-"s": "s-quiero-gambas-a-la-plancha"
+"s": "s-quiero-gambas-a-la-plancha",
+"src": "pcic"
 },
 {
 "es": "la tapa",
@@ -2162,7 +2366,8 @@
 "ex": "Pedimos tres tapas.",
 "exar": "طلبنا تلات تاباس.",
 "a": "w-la-tapa",
-"s": "s-pedimos-tres-tapas"
+"s": "s-pedimos-tres-tapas",
+"src": "pcic"
 },
 {
 "es": "el aperitivo",
@@ -2172,7 +2377,8 @@
 "ex": "Tomamos un aperitivo antes de comer.",
 "exar": "بناخد مقبلات قبل الأكل.",
 "a": "w-el-aperitivo",
-"s": "s-tomamos-un-aperitivo-antes-de-comer"
+"s": "s-tomamos-un-aperitivo-antes-de-comer",
+"src": "pcic"
 }
 ]
 },
@@ -2189,7 +2395,8 @@
 "ex": "Una taza de café, por favor.",
 "exar": "فنجان قهوة لو سمحت.",
 "a": "w-la-taza",
-"s": "s-una-taza-de-cafe-por-favor"
+"s": "s-una-taza-de-cafe-por-favor",
+"src": "pcic"
 },
 {
 "es": "la servilleta",
@@ -2199,7 +2406,8 @@
 "ex": "¿Me trae una servilleta?",
 "exar": "تجيبلي منديل؟",
 "a": "w-la-servilleta",
-"s": "s-me-trae-una-servilleta"
+"s": "s-me-trae-una-servilleta",
+"src": "pcic"
 },
 {
 "es": "el plato combinado",
@@ -2209,7 +2417,8 @@
 "ex": "Pido un plato combinado.",
 "exar": "هطلب طبق مشكل.",
 "a": "w-el-plato-combinado",
-"s": "s-pido-un-plato-combinado"
+"s": "s-pido-un-plato-combinado",
+"src": "pcic"
 },
 {
 "es": "la salsa",
@@ -2219,7 +2428,8 @@
 "ex": "La salsa está muy buena.",
 "exar": "الصوص حلو أوي.",
 "a": "w-la-salsa",
-"s": "s-la-salsa-esta-muy-buena"
+"s": "s-la-salsa-esta-muy-buena",
+"src": "pcic"
 },
 {
 "es": "la pasta",
@@ -2229,7 +2439,8 @@
 "ex": "Me gusta la pasta con tomate.",
 "exar": "بيعجبني المكرونة بالطماطم.",
 "a": "w-la-pasta",
-"s": "s-me-gusta-la-pasta-con-tomate"
+"s": "s-me-gusta-la-pasta-con-tomate",
+"src": "pcic"
 },
 {
 "es": "el helado de",
@@ -2239,7 +2450,8 @@
 "ex": "Quiero helado de vainilla.",
 "exar": "عايز آيس كريم فانيليا.",
 "a": "w-el-helado-de",
-"s": "s-quiero-helado-de-vainilla"
+"s": "s-quiero-helado-de-vainilla",
+"src": "pcic"
 },
 {
 "es": "la tarta de",
@@ -2249,7 +2461,8 @@
 "ex": "Hay tarta de queso.",
 "exar": "فيه تورتة جبنة.",
 "a": "w-la-tarta-de",
-"s": "s-hay-tarta-de-queso"
+"s": "s-hay-tarta-de-queso",
+"src": "pcic"
 },
 {
 "es": "el champán",
@@ -2259,7 +2472,8 @@
 "ex": "Brindamos con champán.",
 "exar": "شربنا شامبانيا للاحتفال.",
 "a": "w-el-champan",
-"s": "s-brindamos-con-champan"
+"s": "s-brindamos-con-champan",
+"src": "pcic"
 },
 {
 "es": "la ginebra",
@@ -2269,7 +2483,8 @@
 "ex": "Pide una ginebra con limón.",
 "exar": "اطلب جن بليمون.",
 "a": "w-la-ginebra",
-"s": "s-pide-una-ginebra-con-limon"
+"s": "s-pide-una-ginebra-con-limon",
+"src": "pcic"
 },
 {
 "es": "el ron",
@@ -2279,7 +2494,8 @@
 "ex": "Un ron con cola, por favor.",
 "exar": "روم بكولا لو سمحت.",
 "a": "w-el-ron",
-"s": "s-un-ron-con-cola-por-favor"
+"s": "s-un-ron-con-cola-por-favor",
+"src": "pcic"
 }
 ]
 },
@@ -2296,7 +2512,8 @@
 "ex": "El juez escuchó a los testigos.",
 "exar": "القاضي سمع الشهود.",
 "a": "w-el-juez",
-"s": "s-el-juez-escucho-a-los-testigos"
+"s": "s-el-juez-escucho-a-los-testigos",
+"src": "pcic"
 },
 {
 "es": "el arquitecto",
@@ -2306,7 +2523,8 @@
 "ex": "El arquitecto diseñó el edificio.",
 "exar": "المهندس صمم المبنى.",
 "a": "w-el-arquitecto",
-"s": "s-el-arquitecto-diseno-el-edificio"
+"s": "s-el-arquitecto-diseno-el-edificio",
+"src": "pcic"
 },
 {
 "es": "el mecánico",
@@ -2316,7 +2534,8 @@
 "ex": "El mecánico arregló el coche.",
 "exar": "الميكانيكي صلّح العربية.",
 "a": "w-el-mecanico",
-"s": "s-el-mecanico-arreglo-el-coche"
+"s": "s-el-mecanico-arreglo-el-coche",
+"src": "pcic"
 },
 {
 "es": "el piloto",
@@ -2326,7 +2545,8 @@
 "ex": "El piloto habló por megafonía.",
 "exar": "الطيار اتكلم في الميكروفون.",
 "a": "w-el-piloto",
-"s": "s-el-piloto-hablo-por-megafonia"
+"s": "s-el-piloto-hablo-por-megafonia",
+"src": "pcic"
 },
 {
 "es": "el periodista",
@@ -2336,7 +2556,8 @@
 "ex": "El periodista hizo una pregunta.",
 "exar": "الصحفي سأل سؤال.",
 "a": "w-el-periodista",
-"s": "s-el-periodista-hizo-una-pregunta"
+"s": "s-el-periodista-hizo-una-pregunta",
+"src": "pcic"
 },
 {
 "es": "el escritor",
@@ -2346,7 +2567,8 @@
 "ex": "El escritor vive en Madrid.",
 "exar": "الكاتب عايش في مدريد.",
 "a": "w-el-escritor",
-"s": "s-el-escritor-vive-en-madrid"
+"s": "s-el-escritor-vive-en-madrid",
+"src": "pcic"
 },
 {
 "es": "el pintor",
@@ -2356,7 +2578,8 @@
 "ex": "El pintor usa mucho azul.",
 "exar": "الرسام بيستخدم أزرق كتير.",
 "a": "w-el-pintor",
-"s": "s-el-pintor-usa-mucho-azul"
+"s": "s-el-pintor-usa-mucho-azul",
+"src": "pcic"
 },
 {
 "es": "el músico",
@@ -2366,7 +2589,8 @@
 "ex": "El músico toca en un bar.",
 "exar": "الموسيقي بيعزف في بار.",
 "a": "w-el-musico",
-"s": "s-el-musico-toca-en-un-bar"
+"s": "s-el-musico-toca-en-un-bar",
+"src": "pcic"
 },
 {
 "es": "el cocinero",
@@ -2376,7 +2600,8 @@
 "ex": "El cocinero prepara la cena.",
 "exar": "الطباخ بيجهّز العشا.",
 "a": "w-el-cocinero",
-"s": "s-el-cocinero-prepara-la-cena"
+"s": "s-el-cocinero-prepara-la-cena",
+"src": "pcic"
 },
 {
 "es": "el funcionario",
@@ -2386,7 +2611,8 @@
 "ex": "Es funcionario del ayuntamiento.",
 "exar": "هو موظف في البلدية.",
 "a": "w-el-funcionario",
-"s": "s-es-funcionario-del-ayuntamiento"
+"s": "s-es-funcionario-del-ayuntamiento",
+"src": "pcic"
 },
 {
 "es": "el empresario",
@@ -2396,7 +2622,8 @@
 "ex": "El empresario tiene dos empresas.",
 "exar": "رجل الأعمال عنده شركتين.",
 "a": "w-el-empresario",
-"s": "s-el-empresario-tiene-dos-empresas"
+"s": "s-el-empresario-tiene-dos-empresas",
+"src": "pcic"
 },
 {
 "es": "el dependiente",
@@ -2406,7 +2633,8 @@
 "ex": "El dependiente me ayudó.",
 "exar": "البايع في المحل ساعدني.",
 "a": "w-el-dependiente",
-"s": "s-el-dependiente-me-ayudo"
+"s": "s-el-dependiente-me-ayudo",
+"src": "pcic"
 }
 ]
 },
@@ -2423,7 +2651,8 @@
 "ex": "El alumno pregunta mucho.",
 "exar": "الطالب بيسأل كتير.",
 "a": "w-el-alumno",
-"s": "s-el-alumno-pregunta-mucho"
+"s": "s-el-alumno-pregunta-mucho",
+"src": "pcic"
 },
 {
 "es": "el aula",
@@ -2433,7 +2662,8 @@
 "ex": "El aula tiene treinta sillas.",
 "exar": "الفصل فيه تلاتين كرسي.",
 "a": "w-el-aula",
-"s": "s-el-aula-tiene-treinta-sillas"
+"s": "s-el-aula-tiene-treinta-sillas",
+"src": "pcic"
 },
 {
 "es": "las matemáticas",
@@ -2443,7 +2673,8 @@
 "ex": "Las matemáticas son difíciles.",
 "exar": "الرياضيات صعبة.",
 "a": "w-las-matematicas",
-"s": "s-las-matematicas-son-dificiles"
+"s": "s-las-matematicas-son-dificiles",
+"src": "pcic"
 },
 {
 "es": "la literatura",
@@ -2453,7 +2684,8 @@
 "ex": "Estudio literatura española.",
 "exar": "بدرس الأدب الإسباني.",
 "a": "w-la-literatura",
-"s": "s-estudio-literatura-espanola"
+"s": "s-estudio-literatura-espanola",
+"src": "pcic"
 },
 {
 "es": "la historia",
@@ -2463,7 +2695,8 @@
 "ex": "Me gusta la historia.",
 "exar": "بيعجبني التاريخ.",
 "a": "w-la-historia",
-"s": "s-me-gusta-la-historia"
+"s": "s-me-gusta-la-historia",
+"src": "pcic"
 },
 {
 "es": "la ciencia",
@@ -2473,7 +2706,8 @@
 "ex": "La ciencia avanza rápido.",
 "exar": "العلم بيتقدم بسرعة.",
 "a": "w-la-ciencia",
-"s": "s-la-ciencia-avanza-rapido"
+"s": "s-la-ciencia-avanza-rapido",
+"src": "pcic"
 },
 {
 "es": "la poesía",
@@ -2483,7 +2717,8 @@
 "ex": "Lee poesía por la noche.",
 "exar": "بيقرا شعر بالليل.",
 "a": "w-la-poesia",
-"s": "s-lee-poesia-por-la-noche"
+"s": "s-lee-poesia-por-la-noche",
+"src": "pcic"
 },
 {
 "es": "el diploma",
@@ -2493,7 +2728,8 @@
 "ex": "Recibí el diploma ayer.",
 "exar": "استلمت الدبلومة امبارح.",
 "a": "w-el-diploma",
-"s": "s-recibi-el-diploma-ayer"
+"s": "s-recibi-el-diploma-ayer",
+"src": "pcic"
 },
 {
 "es": "el certificado",
@@ -2503,7 +2739,8 @@
 "ex": "Necesito un certificado de estudios.",
 "exar": "محتاج شهادة دراسية.",
 "a": "w-el-certificado",
-"s": "s-necesito-un-certificado-de-estudios"
+"s": "s-necesito-un-certificado-de-estudios",
+"src": "pcic"
 },
 {
 "es": "la educación",
@@ -2513,7 +2750,8 @@
 "ex": "La educación es gratuita.",
 "exar": "التعليم مجاني.",
 "a": "w-la-educacion",
-"s": "s-la-educacion-es-gratuita"
+"s": "s-la-educacion-es-gratuita",
+"src": "pcic"
 }
 ]
 },
@@ -2530,7 +2768,8 @@
 "ex": "El flamenco es de Andalucía.",
 "exar": "الفلامنكو من الأندلس.",
 "a": "w-el-flamenco",
-"s": "s-el-flamenco-es-de-andalucia"
+"s": "s-el-flamenco-es-de-andalucia",
+"src": "pcic"
 },
 {
 "es": "el tango",
@@ -2540,7 +2779,8 @@
 "ex": "Bailan tango muy bien.",
 "exar": "بيرقصوا تانجو حلو أوي.",
 "a": "w-el-tango",
-"s": "s-bailan-tango-muy-bien"
+"s": "s-bailan-tango-muy-bien",
+"src": "pcic"
 },
 {
 "es": "el rock",
@@ -2550,7 +2790,8 @@
 "ex": "Escucho rock antiguo.",
 "exar": "بسمع روك قديم.",
 "a": "w-el-rock",
-"s": "s-escucho-rock-antiguo"
+"s": "s-escucho-rock-antiguo",
+"src": "pcic"
 },
 {
 "es": "el jazz",
@@ -2560,7 +2801,8 @@
 "ex": "Hay un club de jazz cerca.",
 "exar": "فيه كلوب جاز قريب.",
 "a": "w-el-jazz",
-"s": "s-hay-un-club-de-jazz-cerca"
+"s": "s-hay-un-club-de-jazz-cerca",
+"src": "pcic"
 },
 {
 "es": "la ópera",
@@ -2570,7 +2812,8 @@
 "ex": "La ópera dura tres horas.",
 "exar": "الأوبرا تلات ساعات.",
 "a": "w-la-opera",
-"s": "s-la-opera-dura-tres-horas"
+"s": "s-la-opera-dura-tres-horas",
+"src": "pcic"
 },
 {
 "es": "el musical",
@@ -2580,7 +2823,8 @@
 "ex": "Vimos un musical en Madrid.",
 "exar": "شوفنا مسرح غنائي في مدريد.",
 "a": "w-el-musical",
-"s": "s-vimos-un-musical-en-madrid"
+"s": "s-vimos-un-musical-en-madrid",
+"src": "pcic"
 },
 {
 "es": "la guitarra",
@@ -2590,7 +2834,8 @@
 "ex": "Toco la guitarra un poco.",
 "exar": "بعزف جيتار شوية.",
 "a": "w-la-guitarra",
-"s": "s-toco-la-guitarra-un-poco"
+"s": "s-toco-la-guitarra-un-poco",
+"src": "pcic"
 },
 {
 "es": "el piano",
@@ -2600,7 +2845,8 @@
 "ex": "El piano está desafinado.",
 "exar": "البيانو مش مضبوط.",
 "a": "w-el-piano",
-"s": "s-el-piano-esta-desafinado"
+"s": "s-el-piano-esta-desafinado",
+"src": "pcic"
 },
 {
 "es": "el violín",
@@ -2610,7 +2856,8 @@
 "ex": "El violín es de su abuelo.",
 "exar": "الكمان بتاع جده.",
 "a": "w-el-violin",
-"s": "s-el-violin-es-de-su-abuelo"
+"s": "s-el-violin-es-de-su-abuelo",
+"src": "pcic"
 },
 {
 "es": "la obra de teatro",
@@ -2620,7 +2867,8 @@
 "ex": "La obra de teatro fue divertida.",
 "exar": "المسرحية كانت ممتعة.",
 "a": "w-la-obra-de-teatro",
-"s": "s-la-obra-de-teatro-fue-divertida"
+"s": "s-la-obra-de-teatro-fue-divertida",
+"src": "pcic"
 }
 ]
 },
@@ -2637,7 +2885,8 @@
 "ex": "Recibí una invitación a la boda.",
 "exar": "وصلتني دعوة للفرح.",
 "a": "w-la-invitacion",
-"s": "s-recibi-una-invitacion-a-la-boda"
+"s": "s-recibi-una-invitacion-a-la-boda",
+"src": "pcic"
 },
 {
 "es": "el socio",
@@ -2647,7 +2896,8 @@
 "ex": "Mi socio vive en Dubái.",
 "exar": "شريكي عايش في دبي.",
 "a": "w-el-socio",
-"s": "s-mi-socio-vive-en-dubai"
+"s": "s-mi-socio-vive-en-dubai",
+"src": "pcic"
 },
 {
 "es": "el propietario",
@@ -2657,7 +2907,8 @@
 "ex": "El propietario subió el alquiler.",
 "exar": "المالك زوّد الإيجار.",
 "a": "w-el-propietario",
-"s": "s-el-propietario-subio-el-alquiler"
+"s": "s-el-propietario-subio-el-alquiler",
+"src": "pcic"
 },
 {
 "es": "el habitante",
@@ -2667,7 +2918,8 @@
 "ex": "La ciudad tiene dos millones de habitantes.",
 "exar": "المدينة فيها مليونين ساكن.",
 "a": "w-el-habitante",
-"s": "s-la-ciudad-tiene-dos-millones-de-habitantes"
+"s": "s-la-ciudad-tiene-dos-millones-de-habitantes",
+"src": "pcic"
 },
 {
 "es": "el mundo",
@@ -2677,7 +2929,8 @@
 "ex": "Quiero viajar por el mundo.",
 "exar": "عايز أسافر حول العالم.",
 "a": "w-el-mundo",
-"s": "s-quiero-viajar-por-el-mundo"
+"s": "s-quiero-viajar-por-el-mundo",
+"src": "pcic"
 },
 {
 "es": "el gobierno",
@@ -2687,7 +2940,8 @@
 "ex": "El gobierno anunció medidas nuevas.",
 "exar": "الحكومة أعلنت إجراءات جديدة.",
 "a": "w-el-gobierno",
-"s": "s-el-gobierno-anuncio-medidas-nuevas"
+"s": "s-el-gobierno-anuncio-medidas-nuevas",
+"src": "pcic"
 },
 {
 "es": "el ejército",
@@ -2697,7 +2951,8 @@
 "ex": "El ejército está en la frontera.",
 "exar": "الجيش على الحدود.",
 "a": "w-el-ejercito",
-"s": "s-el-ejercito-esta-en-la-frontera"
+"s": "s-el-ejercito-esta-en-la-frontera",
+"src": "pcic"
 },
 {
 "es": "la guerra",
@@ -2707,7 +2962,8 @@
 "ex": "La guerra duró diez años.",
 "exar": "الحرب استمرت عشر سنين.",
 "a": "w-la-guerra",
-"s": "s-la-guerra-duro-diez-anos"
+"s": "s-la-guerra-duro-diez-anos",
+"src": "pcic"
 },
 {
 "es": "la paz",
@@ -2717,7 +2973,8 @@
 "ex": "Todos queremos la paz.",
 "exar": "كلنا عايزين السلام.",
 "a": "w-la-paz",
-"s": "s-todos-queremos-la-paz"
+"s": "s-todos-queremos-la-paz",
+"src": "pcic"
 },
 {
 "es": "el partido político",
@@ -2727,7 +2984,8 @@
 "ex": "Es un partido político nuevo.",
 "exar": "ده حزب سياسي جديد.",
 "a": "w-el-partido-politico",
-"s": "s-es-un-partido-politico-nuevo"
+"s": "s-es-un-partido-politico-nuevo",
+"src": "pcic"
 }
 ]
 },
@@ -2744,7 +3002,8 @@
 "ex": "La tienda está abierta.",
 "exar": "المحل مفتوح.",
 "a": "w-abierto",
-"s": "s-la-tienda-esta-abierta"
+"s": "s-la-tienda-esta-abierta",
+"src": "pcic"
 },
 {
 "es": "ancho",
@@ -2754,7 +3013,8 @@
 "ex": "La calle es muy ancha.",
 "exar": "الشارع عريض أوي.",
 "a": "w-ancho",
-"s": "s-la-calle-es-muy-ancha"
+"s": "s-la-calle-es-muy-ancha",
+"src": "pcic"
 },
 {
 "es": "estrecho",
@@ -2764,7 +3024,8 @@
 "ex": "El pasillo es estrecho.",
 "exar": "الكوريدور ضيق.",
 "a": "w-estrecho",
-"s": "s-el-pasillo-es-estrecho"
+"s": "s-el-pasillo-es-estrecho",
+"src": "pcic"
 },
 {
 "es": "antiguo",
@@ -2774,7 +3035,8 @@
 "ex": "Es un edificio antiguo.",
 "exar": "ده مبنى قديم.",
 "a": "w-antiguo",
-"s": "s-es-un-edificio-antiguo"
+"s": "s-es-un-edificio-antiguo",
+"src": "pcic"
 },
 {
 "es": "moderno",
@@ -2784,7 +3046,8 @@
 "ex": "El museo es moderno.",
 "exar": "المتحف حديث.",
 "a": "w-moderno",
-"s": "s-el-museo-es-moderno"
+"s": "s-el-museo-es-moderno",
+"src": "pcic"
 },
 {
 "es": "parecido",
@@ -2794,7 +3057,8 @@
 "ex": "Es parecido a su padre.",
 "exar": "هو شبيه أبوه.",
 "a": "w-parecido",
-"s": "s-es-parecido-a-su-padre"
+"s": "s-es-parecido-a-su-padre",
+"src": "pcic"
 },
 {
 "es": "redondo",
@@ -2804,7 +3068,8 @@
 "ex": "La mesa es redonda.",
 "exar": "الترابيزة مدورة.",
 "a": "w-redondo",
-"s": "s-la-mesa-es-redonda"
+"s": "s-la-mesa-es-redonda",
+"src": "pcic"
 },
 {
 "es": "seco",
@@ -2814,7 +3079,8 @@
 "ex": "El pan está seco.",
 "exar": "العيش ناشف.",
 "a": "w-seco",
-"s": "s-el-pan-esta-seco"
+"s": "s-el-pan-esta-seco",
+"src": "pcic"
 },
 {
 "es": "fuerte",
@@ -2824,7 +3090,8 @@
 "ex": "El café está muy fuerte.",
 "exar": "القهوة قوية أوي.",
 "a": "w-fuerte",
-"s": "s-el-cafe-esta-muy-fuerte"
+"s": "s-el-cafe-esta-muy-fuerte",
+"src": "pcic"
 },
 {
 "es": "generoso",
@@ -2834,7 +3101,8 @@
 "ex": "Es muy generoso con sus amigos.",
 "exar": "هو كريم أوي مع صحابه.",
 "a": "w-generoso",
-"s": "s-es-muy-generoso-con-sus-amigos"
+"s": "s-es-muy-generoso-con-sus-amigos",
+"src": "pcic"
 },
 {
 "es": "egoísta",
@@ -2844,7 +3112,8 @@
 "ex": "No seas egoísta.",
 "exar": "ماتكونش أناني.",
 "a": "w-egoista",
-"s": "s-no-seas-egoista"
+"s": "s-no-seas-egoista",
+"src": "pcic"
 },
 {
 "es": "tolerante",
@@ -2854,7 +3123,8 @@
 "ex": "Es una persona tolerante.",
 "exar": "ده شخص متسامح.",
 "a": "w-tolerante",
-"s": "s-es-una-persona-tolerante"
+"s": "s-es-una-persona-tolerante",
+"src": "pcic"
 }
 ]
 },
@@ -2871,7 +3141,8 @@
 "ex": "El coche está delante.",
 "exar": "العربية قدام.",
 "a": "w-delante",
-"s": "s-el-coche-esta-delante"
+"s": "s-el-coche-esta-delante",
+"src": "pcic"
 },
 {
 "es": "encima",
@@ -2881,7 +3152,8 @@
 "ex": "El libro está encima de la mesa.",
 "exar": "الكتاب فوق الترابيزة.",
 "a": "w-encima",
-"s": "s-el-libro-esta-encima-de-la-mesa"
+"s": "s-el-libro-esta-encima-de-la-mesa",
+"src": "pcic"
 },
 {
 "es": "enfrente",
@@ -2891,7 +3163,8 @@
 "ex": "El banco está enfrente.",
 "exar": "البنك في المقابل.",
 "a": "w-enfrente",
-"s": "s-el-banco-esta-enfrente"
+"s": "s-el-banco-esta-enfrente",
+"src": "pcic"
 },
 {
 "es": "dentro",
@@ -2901,7 +3174,8 @@
 "ex": "Las llaves están dentro.",
 "exar": "المفاتيح جوه.",
 "a": "w-dentro",
-"s": "s-las-llaves-estan-dentro"
+"s": "s-las-llaves-estan-dentro",
+"src": "pcic"
 },
 {
 "es": "fuera",
@@ -2911,7 +3185,8 @@
 "ex": "Espera fuera, por favor.",
 "exar": "استنى برّه لو سمحت.",
 "a": "w-fuera",
-"s": "s-espera-fuera-por-favor"
+"s": "s-espera-fuera-por-favor",
+"src": "pcic"
 },
 {
 "es": "demasiado",
@@ -2921,7 +3196,8 @@
 "ex": "Es demasiado tarde.",
 "exar": "بقى متأخر أوي.",
 "a": "w-demasiado",
-"s": "s-es-demasiado-tarde"
+"s": "s-es-demasiado-tarde",
+"src": "pcic"
 },
 {
 "es": "alrededor",
@@ -2931,7 +3207,8 @@
 "ex": "Hay árboles alrededor.",
 "exar": "فيه شجر حوالين.",
 "a": "w-alrededor",
-"s": "s-hay-arboles-alrededor"
+"s": "s-hay-arboles-alrededor",
+"src": "pcic"
 },
 {
 "es": "igual",
@@ -2941,7 +3218,8 @@
 "ex": "Es igual de grande.",
 "exar": "هو زي ما هو كبير.",
 "a": "w-igual",
-"s": "s-es-igual-de-grande"
+"s": "s-es-igual-de-grande",
+"src": "pcic"
 },
 {
 "es": "otra vez",
@@ -2951,7 +3229,8 @@
 "ex": "Repite otra vez, por favor.",
 "exar": "كرر تاني لو سمحت.",
 "a": "w-otra-vez",
-"s": "s-repite-otra-vez-por-favor"
+"s": "s-repite-otra-vez-por-favor",
+"src": "pcic"
 },
 {
 "es": "todavía no",
@@ -2961,7 +3240,8 @@
 "ex": "Todavía no he comido.",
 "exar": "لسه ما أكلتش.",
 "a": "w-todavia-no",
-"s": "s-todavia-no-he-comido"
+"s": "s-todavia-no-he-comido",
+"src": "pcic"
 },
 {
 "es": "vale",
@@ -2971,7 +3251,8 @@
 "ex": "Vale, nos vemos a las ocho.",
 "exar": "تمام، نتقابل الساعة تمانية.",
 "a": "w-vale",
-"s": "s-vale-nos-vemos-a-las-ocho"
+"s": "s-vale-nos-vemos-a-las-ocho",
+"src": "pcic"
 },
 {
 "es": "nada",
@@ -2981,7 +3262,8 @@
 "ex": "No quiero nada más.",
 "exar": "مش عايز حاجة تانية.",
 "a": "w-nada",
-"s": "s-no-quiero-nada-mas"
+"s": "s-no-quiero-nada-mas",
+"src": "pcic"
 }
 ]
 },
@@ -2998,7 +3280,8 @@
 "ex": "Hago la compra los sábados.",
 "exar": "بعمل تسوق يوم السبت.",
 "a": "w-hacer-la-compra",
-"s": "s-hago-la-compra-los-sabados"
+"s": "s-hago-la-compra-los-sabados",
+"src": "pcic"
 },
 {
 "es": "hacer la lista de la compra",
@@ -3008,7 +3291,8 @@
 "ex": "Haz la lista de la compra.",
 "exar": "اكتب لستة المشتريات.",
 "a": "w-hacer-la-lista-de-la-compra",
-"s": "s-haz-la-lista-de-la-compra"
+"s": "s-haz-la-lista-de-la-compra",
+"src": "pcic"
 },
 {
 "es": "hacer deporte",
@@ -3018,7 +3302,8 @@
 "ex": "Hago deporte tres veces por semana.",
 "exar": "بعمل رياضة تلات مرات في الأسبوع.",
 "a": "w-hacer-deporte",
-"s": "s-hago-deporte-tres-veces-por-semana"
+"s": "s-hago-deporte-tres-veces-por-semana",
+"src": "pcic"
 },
 {
 "es": "hacer senderismo",
@@ -3028,7 +3313,8 @@
 "ex": "Nos gusta hacer senderismo.",
 "exar": "بيعجبنا نمشي في الجبال.",
 "a": "w-hacer-senderismo",
-"s": "s-nos-gusta-hacer-senderismo"
+"s": "s-nos-gusta-hacer-senderismo",
+"src": "pcic"
 },
 {
 "es": "hacer un curso",
@@ -3038,7 +3324,8 @@
 "ex": "Voy a hacer un curso de español.",
 "exar": "هعمل كورس إسباني.",
 "a": "w-hacer-un-curso",
-"s": "s-voy-a-hacer-un-curso-de-espanol"
+"s": "s-voy-a-hacer-un-curso-de-espanol",
+"src": "pcic"
 },
 {
 "es": "hacer una fiesta",
@@ -3048,7 +3335,8 @@
 "ex": "Hicimos una fiesta en casa.",
 "exar": "عملنا حفلة في البيت.",
 "a": "w-hacer-una-fiesta",
-"s": "s-hicimos-una-fiesta-en-casa"
+"s": "s-hicimos-una-fiesta-en-casa",
+"src": "pcic"
 },
 {
 "es": "hacer una pregunta",
@@ -3058,7 +3346,8 @@
 "ex": "¿Puedo hacer una pregunta?",
 "exar": "ممكن أسأل سؤال؟",
 "a": "w-hacer-una-pregunta",
-"s": "s-puedo-hacer-una-pregunta"
+"s": "s-puedo-hacer-una-pregunta",
+"src": "pcic"
 },
 {
 "es": "hacer una reserva",
@@ -3068,7 +3357,8 @@
 "ex": "Quiero hacer una reserva.",
 "exar": "عايز أعمل حجز.",
 "a": "w-hacer-una-reserva",
-"s": "s-quiero-hacer-una-reserva"
+"s": "s-quiero-hacer-una-reserva",
+"src": "pcic"
 },
 {
 "es": "hacer fotocopias",
@@ -3078,7 +3368,8 @@
 "ex": "Necesito hacer fotocopias.",
 "exar": "محتاج أعمل صور.",
 "a": "w-hacer-fotocopias",
-"s": "s-necesito-hacer-fotocopias"
+"s": "s-necesito-hacer-fotocopias",
+"src": "pcic"
 },
 {
 "es": "cometer un error",
@@ -3088,7 +3379,8 @@
 "ex": "Cometí un error en el examen.",
 "exar": "عملت غلطة في الامتحان.",
 "a": "w-cometer-un-error",
-"s": "s-cometi-un-error-en-el-examen"
+"s": "s-cometi-un-error-en-el-examen",
+"src": "pcic"
 },
 {
 "es": "dar clases",
@@ -3098,7 +3390,8 @@
 "ex": "Da clases de inglés.",
 "exar": "بيدّي دروس إنجليزي.",
 "a": "w-dar-clases",
-"s": "s-da-clases-de-ingles"
+"s": "s-da-clases-de-ingles",
+"src": "pcic"
 },
 {
 "es": "ganar dinero",
@@ -3108,7 +3401,8 @@
 "ex": "Quiere ganar más dinero.",
 "exar": "عايز يكسب فلوس أكتر.",
 "a": "w-ganar-dinero",
-"s": "s-quiere-ganar-mas-dinero"
+"s": "s-quiere-ganar-mas-dinero",
+"src": "pcic"
 }
 ]
 },
@@ -3125,7 +3419,8 @@
 "ex": "Comparto piso con dos amigos.",
 "exar": "بشارك الشقة مع صاحبين.",
 "a": "w-compartir-piso",
-"s": "s-comparto-piso-con-dos-amigos"
+"s": "s-comparto-piso-con-dos-amigos",
+"src": "pcic"
 },
 {
 "es": "el piso de estudiantes",
@@ -3135,7 +3430,8 @@
 "ex": "Es un piso de estudiantes.",
 "exar": "دي شقة طلبة.",
 "a": "w-el-piso-de-estudiantes",
-"s": "s-es-un-piso-de-estudiantes"
+"s": "s-es-un-piso-de-estudiantes",
+"src": "pcic"
 },
 {
 "es": "amueblado",
@@ -3145,7 +3441,8 @@
 "ex": "El piso está amueblado.",
 "exar": "الشقة مفروشة.",
 "a": "w-amueblado",
-"s": "s-el-piso-esta-amueblado"
+"s": "s-el-piso-esta-amueblado",
+"src": "pcic"
 },
 {
 "es": "sin amueblar",
@@ -3155,7 +3452,8 @@
 "ex": "Prefiero un piso sin amueblar.",
 "exar": "بفضّل شقة من غير فرش.",
 "a": "w-sin-amueblar",
-"s": "s-prefiero-un-piso-sin-amueblar"
+"s": "s-prefiero-un-piso-sin-amueblar",
+"src": "pcic"
 },
 {
 "es": "el dormitorio de invitados",
@@ -3165,7 +3463,8 @@
 "ex": "La casa tiene un dormitorio de invitados.",
 "exar": "البيت فيه أوضة ضيوف.",
 "a": "w-el-dormitorio-de-invitados",
-"s": "s-la-casa-tiene-un-dormitorio-de-invitados"
+"s": "s-la-casa-tiene-un-dormitorio-de-invitados",
+"src": "pcic"
 },
 {
 "es": "la mesa de despacho",
@@ -3175,7 +3474,8 @@
 "ex": "Necesito una mesa de despacho.",
 "exar": "محتاج مكتب شغل.",
 "a": "w-la-mesa-de-despacho",
-"s": "s-necesito-una-mesa-de-despacho"
+"s": "s-necesito-una-mesa-de-despacho",
+"src": "pcic"
 },
 {
 "es": "el metro cuadrado",
@@ -3185,7 +3485,8 @@
 "ex": "Cuesta mil euros el metro cuadrado.",
 "exar": "المتر المربع بألف يورو.",
 "a": "w-el-metro-cuadrado",
-"s": "s-cuesta-mil-euros-el-metro-cuadrado"
+"s": "s-cuesta-mil-euros-el-metro-cuadrado",
+"src": "pcic"
 }
 ]
 },
@@ -3202,7 +3503,8 @@
 "ex": "Esta mañana no he desayunado.",
 "exar": "النهارده الصبح مفطرتش.",
 "a": "w-esta-manana",
-"s": "s-esta-manana-no-he-desayunado"
+"s": "s-esta-manana-no-he-desayunado",
+"src": "pcic"
 },
 {
 "es": "esta tarde",
@@ -3212,7 +3514,8 @@
 "ex": "Esta tarde tengo clase.",
 "exar": "النهارده بعد الضهر عندي حصة.",
 "a": "w-esta-tarde",
-"s": "s-esta-tarde-tengo-clase"
+"s": "s-esta-tarde-tengo-clase",
+"src": "pcic"
 },
 {
 "es": "esta noche",
@@ -3222,7 +3525,8 @@
 "ex": "Esta noche salimos.",
 "exar": "الليلة بنخرج.",
 "a": "w-esta-noche",
-"s": "s-esta-noche-salimos"
+"s": "s-esta-noche-salimos",
+"src": "pcic"
 },
 {
 "es": "esta semana",
@@ -3232,7 +3536,8 @@
 "ex": "Esta semana trabajo mucho.",
 "exar": "الأسبوع ده بشتغل كتير.",
 "a": "w-esta-semana",
-"s": "s-esta-semana-trabajo-mucho"
+"s": "s-esta-semana-trabajo-mucho",
+"src": "pcic"
 },
 {
 "es": "este mes",
@@ -3242,7 +3547,8 @@
 "ex": "Este mes pago el alquiler.",
 "exar": "الشهر ده بدفع الإيجار.",
 "a": "w-este-mes",
-"s": "s-este-mes-pago-el-alquiler"
+"s": "s-este-mes-pago-el-alquiler",
+"src": "pcic"
 },
 {
 "es": "este año",
@@ -3252,7 +3558,8 @@
 "ex": "Este año empiezo a estudiar.",
 "exar": "السنة دي هبدأ أدرس.",
 "a": "w-este-ano",
-"s": "s-este-ano-empiezo-a-estudiar"
+"s": "s-este-ano-empiezo-a-estudiar",
+"src": "pcic"
 },
 {
 "es": "el mes pasado",
@@ -3262,7 +3569,8 @@
 "ex": "El mes pasado viajé a Turquía.",
 "exar": "الشهر اللي فات سافرت تركيا.",
 "a": "w-el-mes-pasado",
-"s": "s-el-mes-pasado-viaje-a-turquia"
+"s": "s-el-mes-pasado-viaje-a-turquia",
+"src": "pcic"
 },
 {
 "es": "en vacaciones",
@@ -3272,7 +3580,8 @@
 "ex": "En vacaciones duermo más.",
 "exar": "في الأجازة بنام أكتر.",
 "a": "w-en-vacaciones",
-"s": "s-en-vacaciones-duermo-mas"
+"s": "s-en-vacaciones-duermo-mas",
+"src": "pcic"
 },
 {
 "es": "en Navidad",
@@ -3282,7 +3591,8 @@
 "ex": "En Navidad visito a mi familia.",
 "exar": "في الكريسماس بزور عيلتي.",
 "a": "w-en-navidad",
-"s": "s-en-navidad-visito-a-mi-familia"
+"s": "s-en-navidad-visito-a-mi-familia",
+"src": "pcic"
 },
 {
 "es": "durante",
@@ -3292,7 +3602,8 @@
 "ex": "Durante el viaje no llovió.",
 "exar": "خلال الرحلة ماشتتش.",
 "a": "w-durante",
-"s": "s-durante-el-viaje-no-llovio"
+"s": "s-durante-el-viaje-no-llovio",
+"src": "pcic"
 }
 ]
 },
@@ -3309,7 +3620,8 @@
 "ex": "El arroz es el ingrediente principal.",
 "exar": "الرز هو المكوّن الأساسي.",
 "a": "w-el-ingrediente",
-"s": "s-el-arroz-es-el-ingrediente-principal"
+"s": "s-el-arroz-es-el-ingrediente-principal",
+"src": "pcic"
 },
 {
 "es": "la infusión",
@@ -3319,7 +3631,8 @@
 "ex": "Tomo una infusión antes de dormir.",
 "exar": "بشرب أعشاب قبل النوم.",
 "a": "w-la-infusion",
-"s": "s-tomo-una-infusion-antes-de-dormir"
+"s": "s-tomo-una-infusion-antes-de-dormir",
+"src": "pcic"
 },
 {
 "es": "la galleta",
@@ -3329,7 +3642,8 @@
 "ex": "Una galleta con el café.",
 "exar": "بسكوتة مع القهوة.",
 "a": "w-la-galleta",
-"s": "s-una-galleta-con-el-cafe"
+"s": "s-una-galleta-con-el-cafe",
+"src": "freq"
 },
 {
 "es": "la caja de galletas",
@@ -3339,7 +3653,8 @@
 "ex": "Compré una caja de galletas.",
 "exar": "اشتريت علبة بسكوت.",
 "a": "w-la-caja-de-galletas",
-"s": "s-compre-una-caja-de-galletas"
+"s": "s-compre-una-caja-de-galletas",
+"src": "pcic"
 },
 {
 "es": "la docena de huevos",
@@ -3349,7 +3664,8 @@
 "ex": "Quiero una docena de huevos.",
 "exar": "عايز دستة بيض.",
 "a": "w-la-docena-de-huevos",
-"s": "s-quiero-una-docena-de-huevos"
+"s": "s-quiero-una-docena-de-huevos",
+"src": "pcic"
 },
 {
 "es": "la lata de",
@@ -3359,7 +3675,8 @@
 "ex": "Una lata de atún.",
 "exar": "علبة تونة.",
 "a": "w-la-lata-de",
-"s": "s-una-lata-de-atun"
+"s": "s-una-lata-de-atun",
+"src": "pcic"
 },
 {
 "es": "el paquete de",
@@ -3369,7 +3686,8 @@
 "ex": "Un paquete de arroz.",
 "exar": "پاكيت رز.",
 "a": "w-el-paquete-de",
-"s": "s-un-paquete-de-arroz"
+"s": "s-un-paquete-de-arroz",
+"src": "pcic"
 },
 {
 "es": "la barra de",
@@ -3379,7 +3697,8 @@
 "ex": "Una barra de pan.",
 "exar": "رغيف عيش.",
 "a": "w-la-barra-de",
-"s": "s-una-barra-de-pan"
+"s": "s-una-barra-de-pan",
+"src": "pcic"
 }
 ]
 },
@@ -3396,7 +3715,8 @@
 "ex": "El caballo corre por el campo.",
 "exar": "الحصان بيجري في الأرض.",
 "a": "w-el-caballo",
-"s": "s-el-caballo-corre-por-el-campo"
+"s": "s-el-caballo-corre-por-el-campo",
+"src": "pcic"
 },
 {
 "es": "el gato",
@@ -3406,7 +3726,8 @@
 "ex": "Mi gato duerme todo el día.",
 "exar": "قطي بينام طول اليوم.",
 "a": "w-el-gato",
-"s": "s-mi-gato-duerme-todo-el-dia"
+"s": "s-mi-gato-duerme-todo-el-dia",
+"src": "pcic"
 },
 {
 "es": "el pájaro",
@@ -3416,7 +3737,8 @@
 "ex": "Un pájaro canta en el árbol.",
 "exar": "عصفور بيغني على الشجرة.",
 "a": "w-el-pajaro",
-"s": "s-un-pajaro-canta-en-el-arbol"
+"s": "s-un-pajaro-canta-en-el-arbol",
+"src": "pcic"
 },
 {
 "es": "el pez",
@@ -3426,7 +3748,8 @@
 "ex": "El pez nada muy rápido.",
 "exar": "السمكة بتعوم بسرعة.",
 "a": "w-el-pez",
-"s": "s-el-pez-nada-muy-rapido"
+"s": "s-el-pez-nada-muy-rapido",
+"src": "pcic"
 },
 {
 "es": "el mosquito",
@@ -3436,7 +3759,8 @@
 "ex": "Hay muchos mosquitos aquí.",
 "exar": "فيه بعوض كتير هنا.",
 "a": "w-el-mosquito",
-"s": "s-hay-muchos-mosquitos-aqui"
+"s": "s-hay-muchos-mosquitos-aqui",
+"src": "pcic"
 },
 {
 "es": "la mosca",
@@ -3446,7 +3770,8 @@
 "ex": "Una mosca está en la sopa.",
 "exar": "فيه ذبابة في الشوربة.",
 "a": "w-la-mosca",
-"s": "s-una-mosca-esta-en-la-sopa"
+"s": "s-una-mosca-esta-en-la-sopa",
+"src": "pcic"
 },
 {
 "es": "el olivo",
@@ -3456,7 +3781,8 @@
 "ex": "En Jaén hay muchos olivos.",
 "exar": "في خاين فيه زيتون كتير.",
 "a": "w-el-olivo",
-"s": "s-en-jaen-hay-muchos-olivos"
+"s": "s-en-jaen-hay-muchos-olivos",
+"src": "pcic"
 },
 {
 "es": "el pino",
@@ -3466,7 +3792,8 @@
 "ex": "El pino es muy alto.",
 "exar": "شجرة الصنوبر طويلة أوي.",
 "a": "w-el-pino",
-"s": "s-el-pino-es-muy-alto"
+"s": "s-el-pino-es-muy-alto",
+"src": "pcic"
 },
 {
 "es": "el bosque",
@@ -3476,7 +3803,8 @@
 "ex": "Paseamos por el bosque.",
 "exar": "اتمشينا في الغابة.",
 "a": "w-el-bosque",
-"s": "s-paseamos-por-el-bosque"
+"s": "s-paseamos-por-el-bosque",
+"src": "pcic"
 },
 {
 "es": "la naturaleza",
@@ -3486,7 +3814,8 @@
 "ex": "Me gusta estar en la naturaleza.",
 "exar": "بيعجبني أكون في الطبيعة.",
 "a": "w-la-naturaleza",
-"s": "s-me-gusta-estar-en-la-naturaleza"
+"s": "s-me-gusta-estar-en-la-naturaleza",
+"src": "pcic"
 }
 ]
 },
@@ -3503,7 +3832,8 @@
 "ex": "Hay mucha niebla esta mañana.",
 "exar": "فيه شبورة كتير الصبح.",
 "a": "w-la-niebla",
-"s": "s-hay-mucha-niebla-esta-manana"
+"s": "s-hay-mucha-niebla-esta-manana",
+"src": "pcic"
 },
 {
 "es": "la tormenta",
@@ -3513,7 +3843,8 @@
 "ex": "La tormenta llegó por la noche.",
 "exar": "العاصفة وصلت بالليل.",
 "a": "w-la-tormenta",
-"s": "s-la-tormenta-llego-por-la-noche"
+"s": "s-la-tormenta-llego-por-la-noche",
+"src": "pcic"
 },
 {
 "es": "la nube",
@@ -3523,7 +3854,8 @@
 "ex": "No hay ni una nube.",
 "exar": "مفيش ولا سحابة.",
 "a": "w-la-nube",
-"s": "s-no-hay-ni-una-nube"
+"s": "s-no-hay-ni-una-nube",
+"src": "pcic"
 },
 {
 "es": "el desierto",
@@ -3533,7 +3865,8 @@
 "ex": "El desierto es muy grande.",
 "exar": "الصحراء كبيرة أوي.",
 "a": "w-el-desierto",
-"s": "s-el-desierto-es-muy-grande"
+"s": "s-el-desierto-es-muy-grande",
+"src": "pcic"
 },
 {
 "es": "la costa",
@@ -3543,7 +3876,8 @@
 "ex": "Vivimos en la costa.",
 "exar": "إحنا عايشين على الساحل.",
 "a": "w-la-costa",
-"s": "s-vivimos-en-la-costa"
+"s": "s-vivimos-en-la-costa",
+"src": "pcic"
 },
 {
 "es": "la región",
@@ -3553,7 +3887,8 @@
 "ex": "Es una región muy seca.",
 "exar": "دي منطقة ناشفة أوي.",
 "a": "w-la-region",
-"s": "s-es-una-region-muy-seca"
+"s": "s-es-una-region-muy-seca",
+"src": "pcic"
 },
 {
 "es": "el planeta",
@@ -3563,7 +3898,8 @@
 "ex": "Cuidamos el planeta.",
 "exar": "إحنا بنحافظ على الكوكب.",
 "a": "w-el-planeta",
-"s": "s-cuidamos-el-planeta"
+"s": "s-cuidamos-el-planeta",
+"src": "pcic"
 },
 {
 "es": "el aire",
@@ -3573,7 +3909,8 @@
 "ex": "El aire está limpio aquí.",
 "exar": "الهوا نضيف هنا.",
 "a": "w-el-aire",
-"s": "s-el-aire-esta-limpio-aqui"
+"s": "s-el-aire-esta-limpio-aqui",
+"src": "pcic"
 }
 ]
 },
@@ -3590,7 +3927,8 @@
 "ex": "Uso crema para las manos.",
 "exar": "بستخدم كريم للإيدين.",
 "a": "w-la-crema",
-"s": "s-uso-crema-para-las-manos"
+"s": "s-uso-crema-para-las-manos",
+"src": "pcic"
 },
 {
 "es": "el desodorante",
@@ -3600,7 +3938,8 @@
 "ex": "El desodorante está en el baño.",
 "exar": "الديودورانت في الحمام.",
 "a": "w-el-desodorante",
-"s": "s-el-desodorante-esta-en-el-bano"
+"s": "s-el-desodorante-esta-en-el-bano",
+"src": "pcic"
 },
 {
 "es": "el gel",
@@ -3610,7 +3949,8 @@
 "ex": "Compro gel de ducha.",
 "exar": "بشتري جل استحمام.",
 "a": "w-el-gel",
-"s": "s-compro-gel-de-ducha"
+"s": "s-compro-gel-de-ducha",
+"src": "pcic"
 },
 {
 "es": "el champú",
@@ -3620,7 +3960,8 @@
 "ex": "Se acabó el champú.",
 "exar": "الشامبو خلص.",
 "a": "w-el-champu",
-"s": "s-se-acabo-el-champu"
+"s": "s-se-acabo-el-champu",
+"src": "pcic"
 },
 {
 "es": "el cepillo de dientes",
@@ -3630,7 +3971,8 @@
 "ex": "Necesito un cepillo de dientes nuevo.",
 "exar": "محتاج فرشاة أسنان جديدة.",
 "a": "w-el-cepillo-de-dientes",
-"s": "s-necesito-un-cepillo-de-dientes-nuevo"
+"s": "s-necesito-un-cepillo-de-dientes-nuevo",
+"src": "freq"
 },
 {
 "es": "la pasta de dientes",
@@ -3640,7 +3982,8 @@
 "ex": "Compra pasta de dientes.",
 "exar": "اشتري معجون أسنان.",
 "a": "w-la-pasta-de-dientes",
-"s": "s-compra-pasta-de-dientes"
+"s": "s-compra-pasta-de-dientes",
+"src": "freq"
 },
 {
 "es": "la colonia",
@@ -3650,7 +3993,8 @@
 "ex": "Le regalé una colonia.",
 "exar": "أهديته برفان.",
 "a": "w-la-colonia",
-"s": "s-le-regale-una-colonia"
+"s": "s-le-regale-una-colonia",
+"src": "pcic"
 },
 {
 "es": "la piel",
@@ -3660,7 +4004,8 @@
 "ex": "Tengo la piel seca.",
 "exar": "جلدي ناشف.",
 "a": "w-la-piel",
-"s": "s-tengo-la-piel-seca"
+"s": "s-tengo-la-piel-seca",
+"src": "pcic"
 },
 {
 "es": "la muela",
@@ -3670,7 +4015,8 @@
 "ex": "Me duele una muela.",
 "exar": "ضرسي بيوجعني.",
 "a": "w-la-muela",
-"s": "s-me-duele-una-muela"
+"s": "s-me-duele-una-muela",
+"src": "pcic"
 }
 ]
 },
@@ -3687,7 +4033,8 @@
 "ex": "Compró un biquini azul.",
 "exar": "اشترت بيكيني أزرق.",
 "a": "w-el-biquini",
-"s": "s-compro-un-biquini-azul"
+"s": "s-compro-un-biquini-azul",
+"src": "pcic"
 },
 {
 "es": "el sujetador",
@@ -3697,7 +4044,8 @@
 "ex": "Este sujetador es cómodo.",
 "exar": "حمالة الصدر دي مريحة.",
 "a": "w-el-sujetador",
-"s": "s-este-sujetador-es-comodo"
+"s": "s-este-sujetador-es-comodo",
+"src": "pcic"
 },
 {
 "es": "la braga",
@@ -3707,7 +4055,8 @@
 "ex": "Las bragas están en el cajón.",
 "exar": "الكلوت في الدرج.",
 "a": "w-la-braga",
-"s": "s-las-bragas-estan-en-el-cajon"
+"s": "s-las-bragas-estan-en-el-cajon",
+"src": "pcic"
 },
 {
 "es": "el calzoncillo",
@@ -3717,7 +4066,8 @@
 "ex": "Necesito calzoncillos nuevos.",
 "exar": "محتاج كلوتات جديدة.",
 "a": "w-el-calzoncillo",
-"s": "s-necesito-calzoncillos-nuevos"
+"s": "s-necesito-calzoncillos-nuevos",
+"src": "pcic"
 },
 {
 "es": "el chaleco",
@@ -3727,7 +4077,8 @@
 "ex": "Lleva un chaleco gris.",
 "exar": "لابس فست رمادي.",
 "a": "w-el-chaleco",
-"s": "s-lleva-un-chaleco-gris"
+"s": "s-lleva-un-chaleco-gris",
+"src": "pcic"
 },
 {
 "es": "los gemelos",
@@ -3737,7 +4088,8 @@
 "ex": "Perdí los gemelos de la camisa.",
 "exar": "ضيّعت أزرار القميص.",
 "a": "w-los-gemelos",
-"s": "s-perdi-los-gemelos-de-la-camisa"
+"s": "s-perdi-los-gemelos-de-la-camisa",
+"src": "pcic"
 },
 {
 "es": "el uniforme",
@@ -3747,7 +4099,8 @@
 "ex": "El uniforme del colegio es azul.",
 "exar": "زي المدرسة أزرق.",
 "a": "w-el-uniforme",
-"s": "s-el-uniforme-del-colegio-es-azul"
+"s": "s-el-uniforme-del-colegio-es-azul",
+"src": "pcic"
 }
 ]
 },
@@ -3764,7 +4117,8 @@
 "ex": "Nos vemos en la boca de metro.",
 "exar": "نتقابل عند مدخل المترو.",
 "a": "w-la-boca-de-metro",
-"s": "s-nos-vemos-en-la-boca-de-metro"
+"s": "s-nos-vemos-en-la-boca-de-metro",
+"src": "pcic"
 },
 {
 "es": "la plaza mayor",
@@ -3774,7 +4128,8 @@
 "ex": "La plaza mayor está llena.",
 "exar": "الميدان الكبير مليان.",
 "a": "w-la-plaza-mayor",
-"s": "s-la-plaza-mayor-esta-llena"
+"s": "s-la-plaza-mayor-esta-llena",
+"src": "pcic"
 },
 {
 "es": "el palacio",
@@ -3784,7 +4139,8 @@
 "ex": "El palacio abre a las diez.",
 "exar": "القصر بيفتح الساعة عشرة.",
 "a": "w-el-palacio",
-"s": "s-el-palacio-abre-a-las-diez"
+"s": "s-el-palacio-abre-a-las-diez",
+"src": "pcic"
 },
 {
 "es": "la estatua",
@@ -3794,7 +4150,8 @@
 "ex": "Hay una estatua en el parque.",
 "exar": "فيه تمثال في الجنينة.",
 "a": "w-la-estatua",
-"s": "s-hay-una-estatua-en-el-parque"
+"s": "s-hay-una-estatua-en-el-parque",
+"src": "pcic"
 },
 {
 "es": "el zoo",
@@ -3804,7 +4161,8 @@
 "ex": "Los niños quieren ir al zoo.",
 "exar": "العيال عايزين يروحوا حديقة الحيوان.",
 "a": "w-el-zoo",
-"s": "s-los-ninos-quieren-ir-al-zoo"
+"s": "s-los-ninos-quieren-ir-al-zoo",
+"src": "pcic"
 },
 {
 "es": "la piscina",
@@ -3814,7 +4172,8 @@
 "ex": "La piscina está cerrada hoy.",
 "exar": "المسبح مقفول النهارده.",
 "a": "w-la-piscina",
-"s": "s-la-piscina-esta-cerrada-hoy"
+"s": "s-la-piscina-esta-cerrada-hoy",
+"src": "pcic"
 },
 {
 "es": "el gimnasio",
@@ -3824,7 +4183,8 @@
 "ex": "Voy al gimnasio por la tarde.",
 "exar": "بروح الجيم بعد الضهر.",
 "a": "w-el-gimnasio",
-"s": "s-voy-al-gimnasio-por-la-tarde"
+"s": "s-voy-al-gimnasio-por-la-tarde",
+"src": "pcic"
 },
 {
 "es": "la pizzería",
@@ -3834,7 +4194,8 @@
 "ex": "Hay una pizzería nueva.",
 "exar": "فيه محل بيتزا جديد.",
 "a": "w-la-pizzeria",
-"s": "s-hay-una-pizzeria-nueva"
+"s": "s-hay-una-pizzeria-nueva",
+"src": "pcic"
 },
 {
 "es": "la cafetería",
@@ -3844,7 +4205,8 @@
 "ex": "Desayuno en la cafetería.",
 "exar": "بفطر في الكافيتريا.",
 "a": "w-la-cafeteria",
-"s": "s-desayuno-en-la-cafeteria"
+"s": "s-desayuno-en-la-cafeteria",
+"src": "pcic"
 },
 {
 "es": "la fábrica",
@@ -3854,7 +4216,8 @@
 "ex": "Mi tío trabaja en una fábrica.",
 "exar": "عمي بيشتغل في مصنع.",
 "a": "w-la-fabrica",
-"s": "s-mi-tio-trabaja-en-una-fabrica"
+"s": "s-mi-tio-trabaja-en-una-fabrica",
+"src": "pcic"
 }
 ]
 },
@@ -3871,7 +4234,8 @@
 "ex": "Prefiero pagar en efectivo.",
 "exar": "بفضّل أدفع كاش.",
 "a": "w-pagar-en-efectivo",
-"s": "s-prefiero-pagar-en-efectivo"
+"s": "s-prefiero-pagar-en-efectivo",
+"src": "pcic"
 },
 {
 "es": "el cajero automático",
@@ -3881,7 +4245,8 @@
 "ex": "El cajero automático no funciona.",
 "exar": "الماكينة مش شغالة.",
 "a": "w-el-cajero-automatico",
-"s": "s-el-cajero-automatico-no-funciona"
+"s": "s-el-cajero-automatico-no-funciona",
+"src": "pcic"
 },
 {
 "es": "la tarjeta de visita",
@@ -3891,7 +4256,8 @@
 "ex": "Dame tu tarjeta de visita.",
 "exar": "اديني كارتك.",
 "a": "w-la-tarjeta-de-visita",
-"s": "s-dame-tu-tarjeta-de-visita"
+"s": "s-dame-tu-tarjeta-de-visita",
+"src": "pcic"
 },
 {
 "es": "la tarjeta telefónica",
@@ -3901,7 +4267,8 @@
 "ex": "Compré una tarjeta telefónica.",
 "exar": "اشتريت كارت موبايل.",
 "a": "w-la-tarjeta-telefonica",
-"s": "s-compre-una-tarjeta-telefonica"
+"s": "s-compre-una-tarjeta-telefonica",
+"src": "pcic"
 },
 {
 "es": "la matrícula",
@@ -3911,7 +4278,8 @@
 "ex": "Pagué la matrícula del curso.",
 "exar": "دفعت رسوم الكورس.",
 "a": "w-la-matricula",
-"s": "s-pague-la-matricula-del-curso"
+"s": "s-pague-la-matricula-del-curso",
+"src": "pcic"
 },
 {
 "es": "el negocio",
@@ -3921,7 +4289,8 @@
 "ex": "Es un negocio familiar.",
 "exar": "ده مشروع عائلي.",
 "a": "w-el-negocio",
-"s": "s-es-un-negocio-familiar"
+"s": "s-es-un-negocio-familiar",
+"src": "pcic"
 },
 {
 "es": "la multinacional",
@@ -3931,7 +4300,8 @@
 "ex": "Trabaja en una multinacional.",
 "exar": "بيشتغل في شركة كبيرة.",
 "a": "w-la-multinacional",
-"s": "s-trabaja-en-una-multinacional"
+"s": "s-trabaja-en-una-multinacional",
+"src": "pcic"
 },
 {
 "es": "valer",
@@ -3941,7 +4311,8 @@
 "ex": "¿Cuánto vale esto?",
 "exar": "ده بيكام؟",
 "a": "w-valer",
-"s": "s-cuanto-vale-esto"
+"s": "s-cuanto-vale-esto",
+"src": "pcic"
 },
 {
 "es": "reservado",
@@ -3951,7 +4322,8 @@
 "ex": "Ese sitio está reservado.",
 "exar": "المكان ده محجوز.",
 "a": "w-reservado",
-"s": "s-ese-sitio-esta-reservado"
+"s": "s-ese-sitio-esta-reservado",
+"src": "pcic"
 }
 ]
 },
@@ -3968,7 +4340,8 @@
 "ex": "Adivina quién viene.",
 "exar": "خمّن مين جاي.",
 "a": "w-adivinar",
-"s": "s-adivina-quien-viene"
+"s": "s-adivina-quien-viene",
+"src": "pcic"
 },
 {
 "es": "crecer",
@@ -3978,7 +4351,8 @@
 "ex": "Los niños crecen rápido.",
 "exar": "العيال بيكبروا بسرعة.",
 "a": "w-crecer",
-"s": "s-los-ninos-crecen-rapido"
+"s": "s-los-ninos-crecen-rapido",
+"src": "pcic"
 },
 {
 "es": "durar",
@@ -3988,7 +4362,8 @@
 "ex": "El viaje dura dos horas.",
 "exar": "الرحلة تاخد ساعتين.",
 "a": "w-durar",
-"s": "s-el-viaje-dura-dos-horas"
+"s": "s-el-viaje-dura-dos-horas",
+"src": "pcic"
 },
 {
 "es": "girar",
@@ -3998,7 +4373,8 @@
 "ex": "Gira a la derecha.",
 "exar": "لف يمين.",
 "a": "w-girar",
-"s": "s-gira-a-la-derecha"
+"s": "s-gira-a-la-derecha",
+"src": "pcic"
 },
 {
 "es": "mandar",
@@ -4008,7 +4384,8 @@
 "ex": "Te mando un mensaje.",
 "exar": "هبعتلك رسالة.",
 "a": "w-mandar",
-"s": "s-te-mando-un-mensaje"
+"s": "s-te-mando-un-mensaje",
+"src": "pcic"
 },
 {
 "es": "montar",
@@ -4018,7 +4395,8 @@
 "ex": "Monta en bicicleta cada día.",
 "exar": "بيركب عجلة كل يوم.",
 "a": "w-montar",
-"s": "s-monta-en-bicicleta-cada-dia"
+"s": "s-monta-en-bicicleta-cada-dia",
+"src": "pcic"
 },
 {
 "es": "morir",
@@ -4028,7 +4406,8 @@
 "ex": "La planta murió en verano.",
 "exar": "الزرعة ماتت في الصيف.",
 "a": "w-morir",
-"s": "s-la-planta-murio-en-verano"
+"s": "s-la-planta-murio-en-verano",
+"src": "pcic"
 },
 {
 "es": "nacer",
@@ -4038,7 +4417,8 @@
 "ex": "Nací en El Cairo.",
 "exar": "اتولدت في القاهرة.",
 "a": "w-nacer",
-"s": "s-naci-en-el-cairo"
+"s": "s-naci-en-el-cairo",
+"src": "pcic"
 },
 {
 "es": "navegar",
@@ -4048,7 +4428,8 @@
 "ex": "Navego por internet por la noche.",
 "exar": "بتصفح النت بالليل.",
 "a": "w-navegar",
-"s": "s-navego-por-internet-por-la-noche"
+"s": "s-navego-por-internet-por-la-noche",
+"src": "pcic"
 },
 {
 "es": "odiar",
@@ -4058,7 +4439,8 @@
 "ex": "Odio levantarme temprano.",
 "exar": "بكره أصحى بدري.",
 "a": "w-odiar",
-"s": "s-odio-levantarme-temprano"
+"s": "s-odio-levantarme-temprano",
+"src": "pcic"
 },
 {
 "es": "oír",
@@ -4068,7 +4450,8 @@
 "ex": "No te oigo bien.",
 "exar": "مش سامعك كويس.",
 "a": "w-oir",
-"s": "s-no-te-oigo-bien"
+"s": "s-no-te-oigo-bien",
+"src": "pcic"
 },
 {
 "es": "pasear",
@@ -4078,7 +4461,8 @@
 "ex": "Paseamos por la playa.",
 "exar": "اتمشينا على الشط.",
 "a": "w-pasear",
-"s": "s-paseamos-por-la-playa"
+"s": "s-paseamos-por-la-playa",
+"src": "pcic"
 }
 ]
 },
@@ -4095,7 +4479,8 @@
 "ex": "Pinto la pared de blanco.",
 "exar": "بدهن الحيطة أبيض.",
 "a": "w-pintar",
-"s": "s-pinto-la-pared-de-blanco"
+"s": "s-pinto-la-pared-de-blanco",
+"src": "pcic"
 },
 {
 "es": "presentar",
@@ -4105,7 +4490,8 @@
 "ex": "Te presento a mi hermano.",
 "exar": "أقدملك أخويا.",
 "a": "w-presentar",
-"s": "s-te-presento-a-mi-hermano"
+"s": "s-te-presento-a-mi-hermano",
+"src": "pcic"
 },
 {
 "es": "regalar",
@@ -4115,7 +4501,8 @@
 "ex": "Me regalaron un libro.",
 "exar": "أهدوني كتاب.",
 "a": "w-regalar",
-"s": "s-me-regalaron-un-libro"
+"s": "s-me-regalaron-un-libro",
+"src": "pcic"
 },
 {
 "es": "repasar",
@@ -4125,7 +4512,8 @@
 "ex": "Repaso la lección antes de dormir.",
 "exar": "براجع الدرس قبل النوم.",
 "a": "w-repasar",
-"s": "s-repaso-la-leccion-antes-de-dormir"
+"s": "s-repaso-la-leccion-antes-de-dormir",
+"src": "pcic"
 },
 {
 "es": "tocar",
@@ -4135,7 +4523,8 @@
 "ex": "No toques el cuadro.",
 "exar": "ماتلمسش اللوحة.",
 "a": "w-tocar",
-"s": "s-no-toques-el-cuadro"
+"s": "s-no-toques-el-cuadro",
+"src": "pcic"
 },
 {
 "es": "tomar",
@@ -4145,7 +4534,8 @@
 "ex": "Tomo un café por la mañana.",
 "exar": "بشرب قهوة الصبح.",
 "a": "w-tomar",
-"s": "s-tomo-un-cafe-por-la-manana"
+"s": "s-tomo-un-cafe-por-la-manana",
+"src": "pcic"
 },
 {
 "es": "traer",
@@ -4155,7 +4545,8 @@
 "ex": "Trae el pan, por favor.",
 "exar": "هات العيش لو سمحت.",
 "a": "w-traer",
-"s": "s-trae-el-pan-por-favor"
+"s": "s-trae-el-pan-por-favor",
+"src": "pcic"
 },
 {
 "es": "encantar",
@@ -4165,7 +4556,8 @@
 "ex": "Me encanta esta ciudad.",
 "exar": "بعشق المدينة دي.",
 "a": "w-encantar",
-"s": "s-me-encanta-esta-ciudad"
+"s": "s-me-encanta-esta-ciudad",
+"src": "pcic"
 },
 {
 "es": "interesar",
@@ -4175,7 +4567,8 @@
 "ex": "Me interesa la historia.",
 "exar": "التاريخ بيهمني.",
 "a": "w-interesar",
-"s": "s-me-interesa-la-historia"
+"s": "s-me-interesa-la-historia",
+"src": "pcic"
 },
 {
 "es": "coger",
@@ -4185,7 +4578,8 @@
 "ex": "Cojo el metro a las ocho.",
 "exar": "باخد المترو الساعة تمانية.",
 "a": "w-coger",
-"s": "s-cojo-el-metro-a-las-ocho"
+"s": "s-cojo-el-metro-a-las-ocho",
+"src": "pcic"
 },
 {
 "es": "completar",
@@ -4195,7 +4589,8 @@
 "ex": "Completa el formulario.",
 "exar": "كمّل الاستمارة.",
 "a": "w-completar",
-"s": "s-completa-el-formulario"
+"s": "s-completa-el-formulario",
+"src": "pcic"
 },
 {
 "es": "dibujar",
@@ -4205,7 +4600,8 @@
 "ex": "Dibuja un gato.",
 "exar": "ارسم قطة.",
 "a": "w-dibujar",
-"s": "s-dibuja-un-gato"
+"s": "s-dibuja-un-gato",
+"src": "pcic"
 }
 ]
 },
@@ -4222,7 +4618,8 @@
 "ex": "Estoy cansado del viaje.",
 "exar": "أنا تعبان من السفر.",
 "a": "w-estar-cansado",
-"s": "s-estoy-cansado-del-viaje"
+"s": "s-estoy-cansado-del-viaje",
+"src": "pcic"
 },
 {
 "es": "estar jubilado",
@@ -4232,7 +4629,8 @@
 "ex": "Mi padre está jubilado.",
 "exar": "أبويا متقاعد.",
 "a": "w-estar-jubilado",
-"s": "s-mi-padre-esta-jubilado"
+"s": "s-mi-padre-esta-jubilado",
+"src": "pcic"
 },
 {
 "es": "estar seguro",
@@ -4242,7 +4640,8 @@
 "ex": "No estoy seguro de la hora.",
 "exar": "مش متأكد من الساعة.",
 "a": "w-estar-seguro",
-"s": "s-no-estoy-seguro-de-la-hora"
+"s": "s-no-estoy-seguro-de-la-hora",
+"src": "pcic"
 },
 {
 "es": "estar sentado",
@@ -4252,7 +4651,8 @@
 "ex": "Está sentado en el sofá.",
 "exar": "هو قاعد على الكنبة.",
 "a": "w-estar-sentado",
-"s": "s-esta-sentado-en-el-sofa"
+"s": "s-esta-sentado-en-el-sofa",
+"src": "pcic"
 },
 {
 "es": "tener hambre",
@@ -4262,7 +4662,8 @@
 "ex": "Los niños tienen hambre.",
 "exar": "العيال جعانين.",
 "a": "w-tener-hambre",
-"s": "s-los-ninos-tienen-hambre"
+"s": "s-los-ninos-tienen-hambre",
+"src": "pcic"
 },
 {
 "es": "tener sed",
@@ -4272,7 +4673,8 @@
 "ex": "Tengo mucha sed.",
 "exar": "أنا عطشان أوي.",
 "a": "w-tener-sed",
-"s": "s-tengo-mucha-sed"
+"s": "s-tengo-mucha-sed",
+"src": "pcic"
 },
 {
 "es": "tener miedo",
@@ -4282,7 +4684,8 @@
 "ex": "Tiene miedo a los perros.",
 "exar": "بيخاف من الكلاب.",
 "a": "w-tener-miedo",
-"s": "s-tiene-miedo-a-los-perros"
+"s": "s-tiene-miedo-a-los-perros",
+"src": "pcic"
 },
 {
 "es": "tener suerte",
@@ -4292,7 +4695,8 @@
 "ex": "Tuviste suerte en el examen.",
 "exar": "كنت محظوظ في الامتحان.",
 "a": "w-tener-suerte",
-"s": "s-tuviste-suerte-en-el-examen"
+"s": "s-tuviste-suerte-en-el-examen",
+"src": "pcic"
 },
 {
 "es": "tener tiempo",
@@ -4302,7 +4706,8 @@
 "ex": "No tengo tiempo hoy.",
 "exar": "معنديش وقت النهارده.",
 "a": "w-tener-tiempo",
-"s": "s-no-tengo-tiempo-hoy"
+"s": "s-no-tengo-tiempo-hoy",
+"src": "pcic"
 },
 {
 "es": "tener dolor",
@@ -4312,7 +4717,8 @@
 "ex": "Tengo dolor de cabeza.",
 "exar": "دماغي بتوجعني.",
 "a": "w-tener-dolor",
-"s": "s-tengo-dolor-de-cabeza"
+"s": "s-tengo-dolor-de-cabeza",
+"src": "pcic"
 },
 {
 "es": "tener una reunión",
@@ -4322,7 +4728,8 @@
 "ex": "Tengo una reunión a las diez.",
 "exar": "عندي اجتماع الساعة عشرة.",
 "a": "w-tener-una-reunion",
-"s": "s-tengo-una-reunion-a-las-diez"
+"s": "s-tengo-una-reunion-a-las-diez",
+"src": "pcic"
 },
 {
 "es": "tener una entrevista",
@@ -4332,7 +4739,8 @@
 "ex": "Mañana tengo una entrevista.",
 "exar": "بكرة عندي مقابلة.",
 "a": "w-tener-una-entrevista",
-"s": "s-manana-tengo-una-entrevista"
+"s": "s-manana-tengo-una-entrevista",
+"src": "pcic"
 }
 ]
 },
@@ -4349,7 +4757,8 @@
 "ex": "Antes de comer, lávate las manos.",
 "exar": "قبل الأكل اغسل إيديك.",
 "a": "w-antes-de",
-"s": "s-antes-de-comer-lavate-las-manos"
+"s": "s-antes-de-comer-lavate-las-manos",
+"src": "pcic"
 },
 {
 "es": "después de",
@@ -4359,7 +4768,8 @@
 "ex": "Después de clase voy al gimnasio.",
 "exar": "بعد الحصة بروح الجيم.",
 "a": "w-despues-de",
-"s": "s-despues-de-clase-voy-al-gimnasio"
+"s": "s-despues-de-clase-voy-al-gimnasio",
+"src": "pcic"
 },
 {
 "es": "desde hace",
@@ -4369,7 +4779,8 @@
 "ex": "Estudio español desde hace dos años.",
 "exar": "بدرس إسباني من سنتين.",
 "a": "w-desde-hace",
-"s": "s-estudio-espanol-desde-hace-dos-anos"
+"s": "s-estudio-espanol-desde-hace-dos-anos",
+"src": "pcic"
 },
 {
 "es": "en este momento",
@@ -4379,7 +4790,8 @@
 "ex": "En este momento estoy ocupado.",
 "exar": "في اللحظة دي أنا مشغول.",
 "a": "w-en-este-momento",
-"s": "s-en-este-momento-estoy-ocupado"
+"s": "s-en-este-momento-estoy-ocupado",
+"src": "pcic"
 },
 {
 "es": "algunas veces",
@@ -4389,7 +4801,8 @@
 "ex": "Algunas veces trabajo los sábados.",
 "exar": "بعض المرات بشتغل السبت.",
 "a": "w-algunas-veces",
-"s": "s-algunas-veces-trabajo-los-sabados"
+"s": "s-algunas-veces-trabajo-los-sabados",
+"src": "pcic"
 },
 {
 "es": "muchas veces",
@@ -4399,7 +4812,8 @@
 "ex": "Muchas veces como fuera.",
 "exar": "مرات كتير بأكل برّه.",
 "a": "w-muchas-veces",
-"s": "s-muchas-veces-como-fuera"
+"s": "s-muchas-veces-como-fuera",
+"src": "pcic"
 },
 {
 "es": "todo el mundo",
@@ -4409,7 +4823,8 @@
 "ex": "Todo el mundo lo sabe.",
 "exar": "كل الناس عارفين.",
 "a": "w-todo-el-mundo",
-"s": "s-todo-el-mundo-lo-sabe"
+"s": "s-todo-el-mundo-lo-sabe",
+"src": "pcic"
 },
 {
 "es": "todo el tiempo",
@@ -4419,7 +4834,8 @@
 "ex": "Habla todo el tiempo.",
 "exar": "بيتكلم طول الوقت.",
 "a": "w-todo-el-tiempo",
-"s": "s-habla-todo-el-tiempo"
+"s": "s-habla-todo-el-tiempo",
+"src": "pcic"
 },
 {
 "es": "el tiempo libre",
@@ -4429,7 +4845,8 @@
 "ex": "¿Qué haces en tu tiempo libre?",
 "exar": "بتعمل إيه في وقت فراغك؟",
 "a": "w-el-tiempo-libre",
-"s": "s-que-haces-en-tu-tiempo-libre"
+"s": "s-que-haces-en-tu-tiempo-libre",
+"src": "pcic"
 },
 {
 "es": "media hora",
@@ -4439,7 +4856,8 @@
 "ex": "Esperé media hora.",
 "exar": "استنيت نص ساعة.",
 "a": "w-media-hora",
-"s": "s-espere-media-hora"
+"s": "s-espere-media-hora",
+"src": "pcic"
 },
 {
 "es": "el cuarto de hora",
@@ -4449,7 +4867,8 @@
 "ex": "Vuelvo en un cuarto de hora.",
 "exar": "ه رجع بعد ربع ساعة.",
 "a": "w-el-cuarto-de-hora",
-"s": "s-vuelvo-en-un-cuarto-de-hora"
+"s": "s-vuelvo-en-un-cuarto-de-hora",
+"src": "pcic"
 },
 {
 "es": "kilómetros por hora",
@@ -4459,7 +4878,8 @@
 "ex": "Va a cien kilómetros por hora.",
 "exar": "ماشي على مية كم في الساعة.",
 "a": "w-kilometros-por-hora",
-"s": "s-va-a-cien-kilometros-por-hora"
+"s": "s-va-a-cien-kilometros-por-hora",
+"src": "pcic"
 }
 ]
 },
@@ -4476,7 +4896,8 @@
 "ex": "El empleado atiende a los clientes.",
 "exar": "الموظف بيخدم العملاء.",
 "a": "w-el-empleado",
-"s": "s-el-empleado-atiende-a-los-clientes"
+"s": "s-el-empleado-atiende-a-los-clientes",
+"src": "pcic"
 },
 {
 "es": "el presentador",
@@ -4486,7 +4907,8 @@
 "ex": "El presentador habla muy claro.",
 "exar": "المذيع بيتكلم واضح أوي.",
 "a": "w-el-presentador",
-"s": "s-el-presentador-habla-muy-claro"
+"s": "s-el-presentador-habla-muy-claro",
+"src": "pcic"
 },
 {
 "es": "el agricultor",
@@ -4496,7 +4918,8 @@
 "ex": "El agricultor vende tomates.",
 "exar": "المزارع بيبيع طماطم.",
 "a": "w-el-agricultor",
-"s": "s-el-agricultor-vende-tomates"
+"s": "s-el-agricultor-vende-tomates",
+"src": "pcic"
 },
 {
 "es": "el científico",
@@ -4506,7 +4929,8 @@
 "ex": "El científico investiga el virus.",
 "exar": "العالم بيدرس الفيروس.",
 "a": "w-el-cientifico",
-"s": "s-el-cientifico-investiga-el-virus"
+"s": "s-el-cientifico-investiga-el-virus",
+"src": "pcic"
 },
 {
 "es": "el informático",
@@ -4516,7 +4940,8 @@
 "ex": "Mi hermano es informático.",
 "exar": "أخويا مهندس كمبيوتر.",
 "a": "w-el-informatico",
-"s": "s-mi-hermano-es-informatico"
+"s": "s-mi-hermano-es-informatico",
+"src": "pcic"
 },
 {
 "es": "el ministro",
@@ -4526,7 +4951,8 @@
 "ex": "El ministro habló con la prensa.",
 "exar": "الوزير اتكلم مع الصحافة.",
 "a": "w-el-ministro",
-"s": "s-el-ministro-hablo-con-la-prensa"
+"s": "s-el-ministro-hablo-con-la-prensa",
+"src": "pcic"
 },
 {
 "es": "el chef",
@@ -4536,7 +4962,8 @@
 "ex": "El chef prepara el menú.",
 "exar": "الشيف بيجهّز المنيو.",
 "a": "w-el-chef",
-"s": "s-el-chef-prepara-el-menu"
+"s": "s-el-chef-prepara-el-menu",
+"src": "pcic"
 },
 {
 "es": "la azafata",
@@ -4546,7 +4973,8 @@
 "ex": "La azafata nos dio agua.",
 "exar": "المضيفة أدتنا مية.",
 "a": "w-la-azafata",
-"s": "s-la-azafata-nos-dio-agua"
+"s": "s-la-azafata-nos-dio-agua",
+"src": "pcic"
 }
 ]
 },
@@ -4563,7 +4991,8 @@
 "ex": "Es un adolescente de quince años.",
 "exar": "هو مراهق عنده خمسة عشر سنة.",
 "a": "w-el-adolescente",
-"s": "s-es-un-adolescente-de-quince-anos"
+"s": "s-es-un-adolescente-de-quince-anos",
+"src": "pcic"
 },
 {
 "es": "el adulto",
@@ -4573,7 +5002,8 @@
 "ex": "Los adultos pagan entrada.",
 "exar": "الكبار بيدفعوا تذكرة.",
 "a": "w-el-adulto",
-"s": "s-los-adultos-pagan-entrada"
+"s": "s-los-adultos-pagan-entrada",
+"src": "pcic"
 },
 {
 "es": "mayor",
@@ -4583,7 +5013,8 @@
 "ex": "Mi abuela es mayor.",
 "exar": "ستي كبيرة في السن.",
 "a": "w-mayor",
-"s": "s-mi-abuela-es-mayor"
+"s": "s-mi-abuela-es-mayor",
+"src": "pcic"
 },
 {
 "es": "la persona mayor",
@@ -4593,7 +5024,8 @@
 "ex": "Ayuda a las personas mayores.",
 "exar": "ساعد الكبار.",
 "a": "w-la-persona-mayor",
-"s": "s-ayuda-a-las-personas-mayores"
+"s": "s-ayuda-a-las-personas-mayores",
+"src": "pcic"
 },
 {
 "es": "el hijo único",
@@ -4603,7 +5035,8 @@
 "ex": "Es hijo único.",
 "exar": "هو ابن وحيد.",
 "a": "w-el-hijo-unico",
-"s": "s-es-hijo-unico"
+"s": "s-es-hijo-unico",
+"src": "pcic"
 },
 {
 "es": "el ex marido",
@@ -4613,7 +5046,8 @@
 "ex": "Su ex marido vive en Roma.",
 "exar": "طليقها عايش في روما.",
 "a": "w-el-ex-marido",
-"s": "s-su-ex-marido-vive-en-roma"
+"s": "s-su-ex-marido-vive-en-roma",
+"src": "pcic"
 },
 {
 "es": "la ex mujer",
@@ -4623,7 +5057,8 @@
 "ex": "Su ex mujer es médica.",
 "exar": "طليقته دكتورة.",
 "a": "w-la-ex-mujer",
-"s": "s-su-ex-mujer-es-medica"
+"s": "s-su-ex-mujer-es-medica",
+"src": "pcic"
 },
 {
 "es": "el príncipe",
@@ -4633,7 +5068,8 @@
 "ex": "El príncipe visitó la ciudad.",
 "exar": "الأمير زار المدينة.",
 "a": "w-el-principe",
-"s": "s-el-principe-visito-la-ciudad"
+"s": "s-el-principe-visito-la-ciudad",
+"src": "pcic"
 },
 {
 "es": "la princesa",
@@ -4643,7 +5079,8 @@
 "ex": "La princesa estudia en Londres.",
 "exar": "الأميرة بتدرس في لندن.",
 "a": "w-la-princesa",
-"s": "s-la-princesa-estudia-en-londres"
+"s": "s-la-princesa-estudia-en-londres",
+"src": "pcic"
 }
 ]
 },
@@ -4660,7 +5097,8 @@
 "ex": "Estoy leyendo una novela negra.",
 "exar": "بقرا رواية بوليسية.",
 "a": "w-la-novela",
-"s": "s-estoy-leyendo-una-novela-negra"
+"s": "s-estoy-leyendo-una-novela-negra",
+"src": "pcic"
 },
 {
 "es": "el cuento",
@@ -4670,7 +5108,8 @@
 "ex": "Le leo un cuento a mi hijo.",
 "exar": "بقرا قصة لابني.",
 "a": "w-el-cuento",
-"s": "s-le-leo-un-cuento-a-mi-hijo"
+"s": "s-le-leo-un-cuento-a-mi-hijo",
+"src": "pcic"
 },
 {
 "es": "el dibujo",
@@ -4680,7 +5119,8 @@
 "ex": "El dibujo es de mi hija.",
 "exar": "الرسمة دي بنتي.",
 "a": "w-el-dibujo",
-"s": "s-el-dibujo-es-de-mi-hija"
+"s": "s-el-dibujo-es-de-mi-hija",
+"src": "pcic"
 },
 {
 "es": "la fotografía",
@@ -4690,7 +5130,8 @@
 "ex": "Estudia fotografía en Madrid.",
 "exar": "بيدرس تصوير في مدريد.",
 "a": "w-la-fotografia",
-"s": "s-estudia-fotografia-en-madrid"
+"s": "s-estudia-fotografia-en-madrid",
+"src": "pcic"
 },
 {
 "es": "el arte",
@@ -4700,7 +5141,8 @@
 "ex": "Me interesa el arte moderno.",
 "exar": "الفن الحديث بيهمني.",
 "a": "w-el-arte",
-"s": "s-me-interesa-el-arte-moderno"
+"s": "s-me-interesa-el-arte-moderno",
+"src": "pcic"
 },
 {
 "es": "el artista",
@@ -4710,7 +5152,8 @@
 "ex": "El artista vive aquí.",
 "exar": "الفنان عايش هنا.",
 "a": "w-el-artista",
-"s": "s-el-artista-vive-aqui"
+"s": "s-el-artista-vive-aqui",
+"src": "pcic"
 },
 {
 "es": "el hobby",
@@ -4720,7 +5163,8 @@
 "ex": "Mi hobby es cocinar.",
 "exar": "هوبيي هو الطبخ.",
 "a": "w-el-hobby",
-"s": "s-mi-hobby-es-cocinar"
+"s": "s-mi-hobby-es-cocinar",
+"src": "pcic"
 },
 {
 "es": "la canción",
@@ -4730,7 +5174,8 @@
 "ex": "Esta canción es muy bonita.",
 "exar": "الأغنية دي حلوة أوي.",
 "a": "w-la-cancion",
-"s": "s-esta-cancion-es-muy-bonita"
+"s": "s-esta-cancion-es-muy-bonita",
+"src": "pcic"
 },
 {
 "es": "el programa",
@@ -4740,7 +5185,8 @@
 "ex": "Veo un programa de cocina.",
 "exar": "بتفرج على برنامج طبخ.",
 "a": "w-el-programa",
-"s": "s-veo-un-programa-de-cocina"
+"s": "s-veo-un-programa-de-cocina",
+"src": "pcic"
 },
 {
 "es": "el foro",
@@ -4750,7 +5196,8 @@
 "ex": "Lo leí en un foro.",
 "exar": "قريت ده في منتدى.",
 "a": "w-el-foro",
-"s": "s-lo-lei-en-un-foro"
+"s": "s-lo-lei-en-un-foro",
+"src": "pcic"
 },
 {
 "es": "la afición",
@@ -4760,7 +5207,8 @@
 "ex": "Tiene una gran afición por la fotografía.",
 "exar": "عنده ولع كبير بالتصوير.",
 "a": "w-la-aficion",
-"s": "s-tiene-una-gran-aficion-por-la-fotografia"
+"s": "s-tiene-una-gran-aficion-por-la-fotografia",
+"src": "pcic"
 }
 ]
 },
@@ -4777,7 +5225,8 @@
 "ex": "Es una persona agradable.",
 "exar": "ده شخص لطيف.",
 "a": "w-agradable",
-"s": "s-es-una-persona-agradable"
+"s": "s-es-una-persona-agradable",
+"src": "pcic"
 },
 {
 "es": "amable",
@@ -4787,7 +5236,8 @@
 "ex": "El camarero fue muy amable.",
 "exar": "الويتر كان مهذب أوي.",
 "a": "w-amable",
-"s": "s-el-camarero-fue-muy-amable"
+"s": "s-el-camarero-fue-muy-amable",
+"src": "pcic"
 },
 {
 "es": "diferente",
@@ -4797,7 +5247,8 @@
 "ex": "Cada día es diferente.",
 "exar": "كل يوم مختلف.",
 "a": "w-diferente",
-"s": "s-cada-dia-es-diferente"
+"s": "s-cada-dia-es-diferente",
+"src": "pcic"
 },
 {
 "es": "impresionante",
@@ -4807,7 +5258,8 @@
 "ex": "La vista es impresionante.",
 "exar": "المنظر مذهل.",
 "a": "w-impresionante",
-"s": "s-la-vista-es-impresionante"
+"s": "s-la-vista-es-impresionante",
+"src": "pcic"
 },
 {
 "es": "increíble",
@@ -4817,7 +5269,8 @@
 "ex": "El concierto fue increíble.",
 "exar": "الحفلة كانت رهيبة.",
 "a": "w-increible",
-"s": "s-el-concierto-fue-increible"
+"s": "s-el-concierto-fue-increible",
+"src": "pcic"
 },
 {
 "es": "necesario",
@@ -4827,7 +5280,8 @@
 "ex": "No es necesario venir.",
 "exar": "مش ضروري تيجي.",
 "a": "w-necesario",
-"s": "s-no-es-necesario-venir"
+"s": "s-no-es-necesario-venir",
+"src": "pcic"
 },
 {
 "es": "normal",
@@ -4837,7 +5291,8 @@
 "ex": "Es normal estar nervioso.",
 "exar": "عادي إنك تكون متوتر.",
 "a": "w-normal",
-"s": "s-es-normal-estar-nervioso"
+"s": "s-es-normal-estar-nervioso",
+"src": "pcic"
 },
 {
 "es": "optimista",
@@ -4847,7 +5302,8 @@
 "ex": "Soy optimista por naturaleza.",
 "exar": "أنا متفائل بطبعي.",
 "a": "w-optimista",
-"s": "s-soy-optimista-por-naturaleza"
+"s": "s-soy-optimista-por-naturaleza",
+"src": "pcic"
 },
 {
 "es": "pobre",
@@ -4857,7 +5313,8 @@
 "ex": "El barrio es pobre.",
 "exar": "الحي فقير.",
 "a": "w-pobre",
-"s": "s-el-barrio-es-pobre"
+"s": "s-el-barrio-es-pobre",
+"src": "pcic"
 },
 {
 "es": "típico",
@@ -4867,7 +5324,8 @@
 "ex": "Es un plato típico andaluz.",
 "exar": "ده أكل أندلسي تقليدي.",
 "a": "w-tipico",
-"s": "s-es-un-plato-tipico-andaluz"
+"s": "s-es-un-plato-tipico-andaluz",
+"src": "pcic"
 },
 {
 "es": "útil",
@@ -4877,7 +5335,8 @@
 "ex": "Esta app es muy útil.",
 "exar": "الأپ دي مفيدة أوي.",
 "a": "w-util",
-"s": "s-esta-app-es-muy-util"
+"s": "s-esta-app-es-muy-util",
+"src": "pcic"
 },
 {
 "es": "mediano",
@@ -4887,7 +5346,8 @@
 "ex": "Quiero una talla mediana.",
 "exar": "عايز مقاس متوسط.",
 "a": "w-mediano",
-"s": "s-quiero-una-talla-mediana"
+"s": "s-quiero-una-talla-mediana",
+"src": "pcic"
 }
 ]
 },
@@ -4904,7 +5364,8 @@
 "ex": "Estudio inglés en una academia.",
 "exar": "بدرس إنجليزي في أكاديمية.",
 "a": "w-la-academia",
-"s": "s-estudio-ingles-en-una-academia"
+"s": "s-estudio-ingles-en-una-academia",
+"src": "pcic"
 },
 {
 "es": "la agenda",
@@ -4914,7 +5375,8 @@
 "ex": "Apunta la cita en la agenda.",
 "exar": "اكتب الميعاد في الأجندة.",
 "a": "w-la-agenda",
-"s": "s-apunta-la-cita-en-la-agenda"
+"s": "s-apunta-la-cita-en-la-agenda",
+"src": "pcic"
 },
 {
 "es": "el anuncio",
@@ -4924,7 +5386,8 @@
 "ex": "Vi un anuncio del piso.",
 "exar": "شفت إعلان الشقة.",
 "a": "w-el-anuncio",
-"s": "s-vi-un-anuncio-del-piso"
+"s": "s-vi-un-anuncio-del-piso",
+"src": "pcic"
 },
 {
 "es": "la comisaría",
@@ -4934,7 +5397,8 @@
 "ex": "La comisaría está cerca.",
 "exar": "قسم الشرطة قريب.",
 "a": "w-la-comisaria",
-"s": "s-la-comisaria-esta-cerca"
+"s": "s-la-comisaria-esta-cerca",
+"src": "pcic"
 },
 {
 "es": "Correos",
@@ -4944,7 +5408,8 @@
 "ex": "Voy a Correos a mandar el paquete.",
 "exar": "بروح مكتب البريد أبعت الپاكيت.",
 "a": "w-correos",
-"s": "s-voy-a-correos-a-mandar-el-paquete"
+"s": "s-voy-a-correos-a-mandar-el-paquete",
+"src": "pcic"
 },
 {
 "es": "la Cruz Roja",
@@ -4954,7 +5419,8 @@
 "ex": "La Cruz Roja ayuda a los heridos.",
 "exar": "الهلال الأحمر بيساعد المصابين.",
 "a": "w-la-cruz-roja",
-"s": "s-la-cruz-roja-ayuda-a-los-heridos"
+"s": "s-la-cruz-roja-ayuda-a-los-heridos",
+"src": "pcic"
 },
 {
 "es": "la Seguridad Social",
@@ -4964,7 +5430,8 @@
 "ex": "Tengo la tarjeta de la Seguridad Social.",
 "exar": "معايا كارت الضمان الاجتماعي.",
 "a": "w-la-seguridad-social",
-"s": "s-tengo-la-tarjeta-de-la-seguridad-social"
+"s": "s-tengo-la-tarjeta-de-la-seguridad-social",
+"src": "pcic"
 },
 {
 "es": "urgencias",
@@ -4974,7 +5441,8 @@
 "ex": "Lo llevaron a urgencias.",
 "exar": "ودّوه الطوارئ.",
 "a": "w-urgencias",
-"s": "s-lo-llevaron-a-urgencias"
+"s": "s-lo-llevaron-a-urgencias",
+"src": "pcic"
 },
 {
 "es": "el teléfono de emergencia",
@@ -4984,7 +5452,8 @@
 "ex": "Llama al teléfono de emergencia.",
 "exar": "اتصل برقم الطوارئ.",
 "a": "w-el-telefono-de-emergencia",
-"s": "s-llama-al-telefono-de-emergencia"
+"s": "s-llama-al-telefono-de-emergencia",
+"src": "pcic"
 },
 {
 "es": "la ambulancia",
@@ -4994,7 +5463,8 @@
 "ex": "La ambulancia llegó en cinco minutos.",
 "exar": "الإسعاف وصل في خمس دقايق.",
 "a": "w-la-ambulancia",
-"s": "s-la-ambulancia-llego-en-cinco-minutos"
+"s": "s-la-ambulancia-llego-en-cinco-minutos",
+"src": "pcic"
 }
 ]
 },
@@ -5011,7 +5481,8 @@
 "ex": "Un bote de tomate frito.",
 "exar": "بوتة صلصة طماطم.",
 "a": "w-el-bote",
-"s": "s-un-bote-de-tomate-frito"
+"s": "s-un-bote-de-tomate-frito",
+"src": "pcic"
 },
 {
 "es": "la botella de",
@@ -5021,7 +5492,8 @@
 "ex": "Una botella de agua, por favor.",
 "exar": "إزازة مية لو سمحت.",
 "a": "w-la-botella-de",
-"s": "s-una-botella-de-agua-por-favor"
+"s": "s-una-botella-de-agua-por-favor",
+"src": "pcic"
 },
 {
 "es": "la caja de",
@@ -5031,7 +5503,8 @@
 "ex": "Una caja de leche.",
 "exar": "علبة لبن.",
 "a": "w-la-caja-de",
-"s": "s-una-caja-de-leche"
+"s": "s-una-caja-de-leche",
+"src": "pcic"
 },
 {
 "es": "el vaso de",
@@ -5041,7 +5514,8 @@
 "ex": "Un vaso de zumo.",
 "exar": "كوباية عصير.",
 "a": "w-el-vaso-de",
-"s": "s-un-vaso-de-zumo"
+"s": "s-un-vaso-de-zumo",
+"src": "pcic"
 },
 {
 "es": "la tienda de",
@@ -5051,7 +5525,8 @@
 "ex": "Compro el pan en la tienda de la esquina.",
 "exar": "بشتري العيش من محل الناصية.",
 "a": "w-la-tienda-de",
-"s": "s-compro-el-pan-en-la-tienda-de-la-esquina"
+"s": "s-compro-el-pan-en-la-tienda-de-la-esquina",
+"src": "pcic"
 },
 {
 "es": "el ramo de flores",
@@ -5061,7 +5536,8 @@
 "ex": "Le llevé un ramo de flores.",
 "exar": "ودّيتلها بوكيه ورد.",
 "a": "w-el-ramo-de-flores",
-"s": "s-le-lleve-un-ramo-de-flores"
+"s": "s-le-lleve-un-ramo-de-flores",
+"src": "pcic"
 },
 {
 "es": "el chocolate",
@@ -5071,7 +5547,8 @@
 "ex": "Me gusta el chocolate negro.",
 "exar": "بيعجبني الشوكولاتة الغامقة.",
 "a": "w-el-chocolate",
-"s": "s-me-gusta-el-chocolate-negro"
+"s": "s-me-gusta-el-chocolate-negro",
+"src": "pcic"
 },
 {
 "es": "la margarita",
@@ -5081,7 +5558,8 @@
 "ex": "Compró margaritas para casa.",
 "exar": "اشترى أقحوان للبيت.",
 "a": "w-la-margarita",
-"s": "s-compro-margaritas-para-casa"
+"s": "s-compro-margaritas-para-casa",
+"src": "pcic"
 },
 {
 "es": "el cava",
@@ -5091,7 +5569,8 @@
 "ex": "Brindamos con cava.",
 "exar": "شربنا شامبانيا إسباني.",
 "a": "w-el-cava",
-"s": "s-brindamos-con-cava"
+"s": "s-brindamos-con-cava",
+"src": "pcic"
 },
 {
 "es": "la rueda",
@@ -5101,7 +5580,8 @@
 "ex": "Se pinchó una rueda.",
 "exar": "عجلة العربية خرمت.",
 "a": "w-la-rueda",
-"s": "s-se-pincho-una-rueda"
+"s": "s-se-pincho-una-rueda",
+"src": "pcic"
 }
 ]
 },
@@ -5118,7 +5598,8 @@
 "ex": "Hablamos por el chat.",
 "exar": "بنتكلم على الشات.",
 "a": "w-el-chat",
-"s": "s-hablamos-por-el-chat"
+"s": "s-hablamos-por-el-chat",
+"src": "pcic"
 },
 {
 "es": "chatear",
@@ -5128,7 +5609,8 @@
 "ex": "Chateo con mi prima cada noche.",
 "exar": "بدردش مع بنت خالتي كل ليلة.",
 "a": "w-chatear",
-"s": "s-chateo-con-mi-prima-cada-noche"
+"s": "s-chateo-con-mi-prima-cada-noche",
+"src": "pcic"
 },
 {
 "es": "el PC",
@@ -5138,7 +5620,8 @@
 "ex": "El PC es viejo pero funciona.",
 "exar": "الكمبيوتر قديم بس شغال.",
 "a": "w-el-pc",
-"s": "s-el-pc-es-viejo-pero-funciona"
+"s": "s-el-pc-es-viejo-pero-funciona",
+"src": "pcic"
 },
 {
 "es": "la cámara",
@@ -5148,7 +5631,8 @@
 "ex": "La cámara del móvil es buena.",
 "exar": "كاميرا الموبايل حلوة.",
 "a": "w-la-camara",
-"s": "s-la-camara-del-movil-es-buena"
+"s": "s-la-camara-del-movil-es-buena",
+"src": "pcic"
 },
 {
 "es": "la fotocopiadora",
@@ -5158,7 +5642,8 @@
 "ex": "La fotocopiadora está rota.",
 "exar": "ماكينة التصوير بايظة.",
 "a": "w-la-fotocopiadora",
-"s": "s-la-fotocopiadora-esta-rota"
+"s": "s-la-fotocopiadora-esta-rota",
+"src": "pcic"
 },
 {
 "es": "la informática",
@@ -5168,7 +5653,8 @@
 "ex": "Estudia informática.",
 "exar": "بيدرس علوم كمبيوتر.",
 "a": "w-la-informatica",
-"s": "s-estudia-informatica"
+"s": "s-estudia-informatica",
+"src": "pcic"
 },
 {
 "es": "la tecnología",
@@ -5178,7 +5664,8 @@
 "ex": "La tecnología cambia muy rápido.",
 "exar": "التكنولوجيا بتتغير بسرعة.",
 "a": "w-la-tecnologia",
-"s": "s-la-tecnologia-cambia-muy-rapido"
+"s": "s-la-tecnologia-cambia-muy-rapido",
+"src": "pcic"
 },
 {
 "es": "la dirección de internet",
@@ -5188,7 +5675,8 @@
 "ex": "Dame la dirección de internet.",
 "exar": "اديني عنوان الموقع.",
 "a": "w-la-direccion-de-internet",
-"s": "s-dame-la-direccion-de-internet"
+"s": "s-dame-la-direccion-de-internet",
+"src": "pcic"
 },
 {
 "es": "la dirección electrónica",
@@ -5198,7 +5686,8 @@
 "ex": "Escribe tu dirección electrónica.",
 "exar": "اكتب إيميلك.",
 "a": "w-la-direccion-electronica",
-"s": "s-escribe-tu-direccion-electronica"
+"s": "s-escribe-tu-direccion-electronica",
+"src": "pcic"
 },
 {
 "es": "el prefijo",
@@ -5208,7 +5697,8 @@
 "ex": "El prefijo de Egipto es 20.",
 "exar": "كود مصر ٢٠.",
 "a": "w-el-prefijo",
-"s": "s-el-prefijo-de-egipto-es-20"
+"s": "s-el-prefijo-de-egipto-es-20",
+"src": "pcic"
 },
 {
 "es": "la extensión",
@@ -5218,7 +5708,8 @@
 "ex": "Guarda el archivo con la extensión pdf.",
 "exar": "احفظ الملف بامتداد pdf.",
 "a": "w-la-extension",
-"s": "s-guarda-el-archivo-con-la-extension-pdf"
+"s": "s-guarda-el-archivo-con-la-extension-pdf",
+"src": "pcic"
 }
 ]
 },
@@ -5235,7 +5726,8 @@
 "ex": "Quiero cambiar de trabajo.",
 "exar": "عايز أغيّر شغلي.",
 "a": "w-cambiar-de",
-"s": "s-quiero-cambiar-de-trabajo"
+"s": "s-quiero-cambiar-de-trabajo",
+"src": "pcic"
 },
 {
 "es": "cambiar por",
@@ -5245,7 +5737,8 @@
 "ex": "Cambié el libro por otro.",
 "exar": "بدّلت الكتاب بواحد تاني.",
 "a": "w-cambiar-por",
-"s": "s-cambie-el-libro-por-otro"
+"s": "s-cambie-el-libro-por-otro",
+"src": "pcic"
 },
 {
 "es": "contestar al teléfono",
@@ -5255,7 +5748,8 @@
 "ex": "Nadie contesta al teléfono.",
 "exar": "محدش بيرد على التليفون.",
 "a": "w-contestar-al-telefono",
-"s": "s-nadie-contesta-al-telefono"
+"s": "s-nadie-contesta-al-telefono",
+"src": "pcic"
 },
 {
 "es": "dejar un mensaje",
@@ -5265,7 +5759,8 @@
 "ex": "¿Quieres dejar un mensaje?",
 "exar": "عايز تسيب رسالة؟",
 "a": "w-dejar-un-mensaje",
-"s": "s-quieres-dejar-un-mensaje"
+"s": "s-quieres-dejar-un-mensaje",
+"src": "pcic"
 },
 {
 "es": "escuchar un programa de radio",
@@ -5275,7 +5770,8 @@
 "ex": "Escucho un programa de radio en el coche.",
 "exar": "بسمع برنامج راديو في العربية.",
 "a": "w-escuchar-un-programa-de-radio",
-"s": "s-escucho-un-programa-de-radio-en-el-coche"
+"s": "s-escucho-un-programa-de-radio-en-el-coche",
+"src": "pcic"
 },
 {
 "es": "llevar",
@@ -5285,7 +5781,8 @@
 "ex": "Llevo el paraguas por si llueve.",
 "exar": "باخد الشمسية لو مطرت.",
 "a": "w-llevar",
-"s": "s-llevo-el-paraguas-por-si-llueve"
+"s": "s-llevo-el-paraguas-por-si-llueve",
+"src": "pcic"
 },
 {
 "es": "mirar",
@@ -5295,7 +5792,8 @@
 "ex": "Mira este mapa.",
 "exar": "بص على الخريطة دي.",
 "a": "w-mirar",
-"s": "s-mira-este-mapa"
+"s": "s-mira-este-mapa",
+"src": "pcic"
 },
 {
 "es": "pasar",
@@ -5305,7 +5803,8 @@
 "ex": "Pasa por mi casa a las seis.",
 "exar": "عدّي على بيتي الساعة ستة.",
 "a": "w-pasar",
-"s": "s-pasa-por-mi-casa-a-las-seis"
+"s": "s-pasa-por-mi-casa-a-las-seis",
+"src": "pcic"
 },
 {
 "es": "pesar",
@@ -5315,7 +5814,8 @@
 "ex": "¿Cuánto pesa la maleta?",
 "exar": "الشنطة وزنها كام؟",
 "a": "w-pesar",
-"s": "s-cuanto-pesa-la-maleta"
+"s": "s-cuanto-pesa-la-maleta",
+"src": "pcic"
 },
 {
 "es": "recibir",
@@ -5325,7 +5825,8 @@
 "ex": "Recibí tu correo.",
 "exar": "استلمت إيميلك.",
 "a": "w-recibir",
-"s": "s-recibi-tu-correo"
+"s": "s-recibi-tu-correo",
+"src": "pcic"
 },
 {
 "es": "memorizar",
@@ -5335,7 +5836,8 @@
 "ex": "Memorizo diez palabras al día.",
 "exar": "بحفظ عشر كلمات في اليوم.",
 "a": "w-memorizar",
-"s": "s-memorizo-diez-palabras-al-dia"
+"s": "s-memorizo-diez-palabras-al-dia",
+"src": "pcic"
 },
 {
 "es": "venir de",
@@ -5345,7 +5847,8 @@
 "ex": "Vengo del trabajo ahora.",
 "exar": "أنا جاي من الشغل دلوقتي.",
 "a": "w-venir-de",
-"s": "s-vengo-del-trabajo-ahora"
+"s": "s-vengo-del-trabajo-ahora",
+"src": "pcic"
 }
 ]
 },
@@ -5362,7 +5865,8 @@
 "ex": "Tengo que ir a Correos.",
 "exar": "لازم أروح مكتب البريد.",
 "a": "w-ir-a-correos",
-"s": "s-tengo-que-ir-a-correos"
+"s": "s-tengo-que-ir-a-correos",
+"src": "pcic"
 },
 {
 "es": "lavar el coche",
@@ -5372,7 +5876,8 @@
 "ex": "Lavo el coche los domingos.",
 "exar": "بغسل العربية يوم الحد.",
 "a": "w-lavar-el-coche",
-"s": "s-lavo-el-coche-los-domingos"
+"s": "s-lavo-el-coche-los-domingos",
+"src": "pcic"
 },
 {
 "es": "montar en bicicleta",
@@ -5382,7 +5887,8 @@
 "ex": "Monta en bicicleta al trabajo.",
 "exar": "بيركب عجلة للشغل.",
 "a": "w-montar-en-bicicleta",
-"s": "s-monta-en-bicicleta-al-trabajo"
+"s": "s-monta-en-bicicleta-al-trabajo",
+"src": "pcic"
 },
 {
 "es": "navegar por internet",
@@ -5392,7 +5898,8 @@
 "ex": "Navego por internet una hora.",
 "exar": "بتصفح النت ساعة.",
 "a": "w-navegar-por-internet",
-"s": "s-navego-por-internet-una-hora"
+"s": "s-navego-por-internet-una-hora",
+"src": "pcic"
 },
 {
 "es": "pagar la matrícula",
@@ -5402,7 +5909,8 @@
 "ex": "Hay que pagar la matrícula en septiembre.",
 "exar": "لازم تدفع الرسوم في سبتمبر.",
 "a": "w-pagar-la-matricula",
-"s": "s-hay-que-pagar-la-matricula-en-septiembre"
+"s": "s-hay-que-pagar-la-matricula-en-septiembre",
+"src": "pcic"
 },
 {
 "es": "practicar un deporte",
@@ -5412,7 +5920,8 @@
 "ex": "Practico un deporte de equipo.",
 "exar": "بمارس رياضة جماعية.",
 "a": "w-practicar-un-deporte",
-"s": "s-practico-un-deporte-de-equipo"
+"s": "s-practico-un-deporte-de-equipo",
+"src": "pcic"
 },
 {
 "es": "preparar una factura",
@@ -5422,7 +5931,8 @@
 "ex": "Preparo una factura para el cliente.",
 "exar": "بجهّز فاتورة للعميل.",
 "a": "w-preparar-una-factura",
-"s": "s-preparo-una-factura-para-el-cliente"
+"s": "s-preparo-una-factura-para-el-cliente",
+"src": "pcic"
 },
 {
 "es": "salir con amigos",
@@ -5432,7 +5942,8 @@
 "ex": "Salgo con amigos los viernes.",
 "exar": "بخرج مع صحابي يوم الجمعة.",
 "a": "w-salir-con-amigos",
-"s": "s-salgo-con-amigos-los-viernes"
+"s": "s-salgo-con-amigos-los-viernes",
+"src": "pcic"
 },
 {
 "es": "ver una exposición",
@@ -5442,7 +5953,8 @@
 "ex": "Fuimos a ver una exposición.",
 "exar": "رُحنا نشوف معرض.",
 "a": "w-ver-una-exposicion",
-"s": "s-fuimos-a-ver-una-exposicion"
+"s": "s-fuimos-a-ver-una-exposicion",
+"src": "pcic"
 },
 {
 "es": "viajar en avión",
@@ -5452,7 +5964,8 @@
 "ex": "Prefiero viajar en avión.",
 "exar": "بفضّل أسافر بالطيارة.",
 "a": "w-viajar-en-avion",
-"s": "s-prefiero-viajar-en-avion"
+"s": "s-prefiero-viajar-en-avion",
+"src": "pcic"
 }
 ]
 },
@@ -5469,7 +5982,8 @@
 "ex": "Mi mamá vive en El Cairo.",
 "exar": "ماما عايشة في القاهرة.",
 "a": "w-la-mama",
-"s": "s-mi-mama-vive-en-el-cairo"
+"s": "s-mi-mama-vive-en-el-cairo",
+"src": "pcic"
 },
 {
 "es": "el papá",
@@ -5479,7 +5993,8 @@
 "ex": "Su papá es profesor.",
 "exar": "باباه مدرس.",
 "a": "w-el-papa",
-"s": "s-su-papa-es-profesor"
+"s": "s-su-papa-es-profesor",
+"src": "pcic"
 },
 {
 "es": "el fotógrafo",
@@ -5489,7 +6004,8 @@
 "ex": "El fotógrafo trabaja en la boda.",
 "exar": "المصور بيشتغل في الفرح.",
 "a": "w-el-fotografo",
-"s": "s-el-fotografo-trabaja-en-la-boda"
+"s": "s-el-fotografo-trabaja-en-la-boda",
+"src": "pcic"
 },
 {
 "es": "el ciclista",
@@ -5499,7 +6015,8 @@
 "ex": "Un ciclista cruzó la calle.",
 "exar": "واحد بياخد عجلة عدّى الشارع.",
 "a": "w-el-ciclista",
-"s": "s-un-ciclista-cruzo-la-calle"
+"s": "s-un-ciclista-cruzo-la-calle",
+"src": "pcic"
 },
 {
 "es": "el carácter",
@@ -5509,7 +6026,8 @@
 "ex": "Tiene buen carácter.",
 "exar": "طبعه حلو.",
 "a": "w-el-caracter",
-"s": "s-tiene-buen-caracter"
+"s": "s-tiene-buen-caracter",
+"src": "pcic"
 },
 {
 "es": "el sexo",
@@ -5519,7 +6037,8 @@
 "ex": "Escribe tu nombre y sexo.",
 "exar": "اكتب اسمك وجنسك.",
 "a": "w-el-sexo",
-"s": "s-escribe-tu-nombre-y-sexo"
+"s": "s-escribe-tu-nombre-y-sexo",
+"src": "pcic"
 },
 {
 "es": "la política",
@@ -5529,7 +6048,8 @@
 "ex": "No hablamos de política.",
 "exar": "إحنا مش بنتكلم في السياسة.",
 "a": "w-la-politica",
-"s": "s-no-hablamos-de-politica"
+"s": "s-no-hablamos-de-politica",
+"src": "pcic"
 },
 {
 "es": "el derecho",
@@ -5539,7 +6059,8 @@
 "ex": "Estudia derecho en la universidad.",
 "exar": "بيدرس حقوق في الجامعة.",
 "a": "w-el-derecho",
-"s": "s-estudia-derecho-en-la-universidad"
+"s": "s-estudia-derecho-en-la-universidad",
+"src": "pcic"
 }
 ]
 },
@@ -5556,7 +6077,8 @@
 "ex": "La bañera es muy grande.",
 "exar": "البانيو كبير أوي.",
 "a": "w-la-banera",
-"s": "s-la-banera-es-muy-grande"
+"s": "s-la-banera-es-muy-grande",
+"src": "pcic"
 },
 {
 "es": "la cabina",
@@ -5566,7 +6088,8 @@
 "ex": "La cabina del ascensor es pequeña.",
 "exar": "كابينة الأسانسير صغيرة.",
 "a": "w-la-cabina",
-"s": "s-la-cabina-del-ascensor-es-pequena"
+"s": "s-la-cabina-del-ascensor-es-pequena",
+"src": "pcic"
 },
 {
 "es": "la hoja",
@@ -5576,7 +6099,8 @@
 "ex": "Firma en esta hoja.",
 "exar": "امضي على الورقة دي.",
 "a": "w-la-hoja",
-"s": "s-firma-en-esta-hoja"
+"s": "s-firma-en-esta-hoja",
+"src": "pcic"
 },
 {
 "es": "el interior",
@@ -5586,7 +6110,8 @@
 "ex": "El interior de la casa es fresco.",
 "exar": "جوه البيت ساقع.",
 "a": "w-el-interior",
-"s": "s-el-interior-de-la-casa-es-fresco"
+"s": "s-el-interior-de-la-casa-es-fresco",
+"src": "pcic"
 },
 {
 "es": "el maletín",
@@ -5596,7 +6121,8 @@
 "ex": "El maletín está en la oficina.",
 "exar": "الشنطة الصغيرة في المكتب.",
 "a": "w-el-maletin",
-"s": "s-el-maletin-esta-en-la-oficina"
+"s": "s-el-maletin-esta-en-la-oficina",
+"src": "pcic"
 },
 {
 "es": "la araña",
@@ -5606,7 +6132,8 @@
 "ex": "Hay una araña en la pared.",
 "exar": "فيه عنكبوت على الحيطة.",
 "a": "w-la-arana",
-"s": "s-hay-una-arana-en-la-pared"
+"s": "s-hay-una-arana-en-la-pared",
+"src": "pcic"
 },
 {
 "es": "la regla",
@@ -5616,7 +6143,8 @@
 "ex": "Necesito una regla para dibujar.",
 "exar": "محتاج مسطرة أرسم بيها.",
 "a": "w-la-regla",
-"s": "s-necesito-una-regla-para-dibujar"
+"s": "s-necesito-una-regla-para-dibujar",
+"src": "pcic"
 },
 {
 "es": "las vistas",
@@ -5626,7 +6154,8 @@
 "ex": "El piso tiene vistas al mar.",
 "exar": "الشقة منظرها على البحر.",
 "a": "w-las-vistas",
-"s": "s-el-piso-tiene-vistas-al-mar"
+"s": "s-el-piso-tiene-vistas-al-mar",
+"src": "pcic"
 }
 ]
 },
@@ -5643,7 +6172,8 @@
 "ex": "Cogimos un barco a Tánger.",
 "exar": "خدنا مركب لطنجة.",
 "a": "w-coger-un-barco",
-"s": "s-cogimos-un-barco-a-tanger"
+"s": "s-cogimos-un-barco-a-tanger",
+"src": "pcic"
 },
 {
 "es": "el transporte",
@@ -5653,7 +6183,8 @@
 "ex": "El transporte público es barato.",
 "exar": "المواصلات العامة رخيصة.",
 "a": "w-el-transporte",
-"s": "s-el-transporte-publico-es-barato"
+"s": "s-el-transporte-publico-es-barato",
+"src": "pcic"
 },
 {
 "es": "el nordeste",
@@ -5663,7 +6194,8 @@
 "ex": "Sopla viento del nordeste.",
 "exar": "بتهب ريح من الشمال الشرقي.",
 "a": "w-el-nordeste",
-"s": "s-sopla-viento-del-nordeste"
+"s": "s-sopla-viento-del-nordeste",
+"src": "pcic"
 },
 {
 "es": "el noroeste",
@@ -5673,7 +6205,8 @@
 "ex": "La lluvia viene del noroeste.",
 "exar": "المطر جاي من الشمال الغربي.",
 "a": "w-el-noroeste",
-"s": "s-la-lluvia-viene-del-noroeste"
+"s": "s-la-lluvia-viene-del-noroeste",
+"src": "pcic"
 },
 {
 "es": "el sudeste",
@@ -5683,7 +6216,8 @@
 "ex": "Vivimos en el sudeste del país.",
 "exar": "إحنا عايشين في جنوب شرق البلد.",
 "a": "w-el-sudeste",
-"s": "s-vivimos-en-el-sudeste-del-pais"
+"s": "s-vivimos-en-el-sudeste-del-pais",
+"src": "pcic"
 },
 {
 "es": "el suroeste",
@@ -5693,7 +6227,8 @@
 "ex": "El sol se pone en el suroeste.",
 "exar": "الشمس بتغيب في الجنوب الغربي.",
 "a": "w-el-suroeste",
-"s": "s-el-sol-se-pone-en-el-suroeste"
+"s": "s-el-sol-se-pone-en-el-suroeste",
+"src": "pcic"
 },
 {
 "es": "el virus",
@@ -5703,7 +6238,8 @@
 "ex": "El virus se contagia rápido.",
 "exar": "الفيروس بينتشر بسرعة.",
 "a": "w-el-virus",
-"s": "s-el-virus-se-contagia-rapido"
+"s": "s-el-virus-se-contagia-rapido",
+"src": "pcic"
 },
 {
 "es": "el socorro",
@@ -5713,7 +6249,8 @@
 "ex": "Gritó «¡socorro!» desde el agua.",
 "exar": "صرخ «النجدة!» من الماية.",
 "a": "w-el-socorro",
-"s": "s-grito-socorro-desde-el-agua"
+"s": "s-grito-socorro-desde-el-agua",
+"src": "pcic"
 },
 {
 "es": "el Ramadán",
@@ -5723,7 +6260,8 @@
 "ex": "Durante el Ramadán ayunamos.",
 "exar": "في رمضان بنصوم.",
 "a": "w-el-ramadan",
-"s": "s-durante-el-ramadan-ayunamos"
+"s": "s-durante-el-ramadan-ayunamos",
+"src": "pcic"
 }
 ]
 },
@@ -5740,7 +6278,8 @@
 "ex": "Acabo de llegar a casa.",
 "exar": "لسه وصلت البيت.",
 "a": "w-acabar-de-infinitivo",
-"s": "s-acabo-de-llegar-a-casa"
+"s": "s-acabo-de-llegar-a-casa",
+"src": "pcic"
 },
 {
 "es": "empezar a + infinitivo",
@@ -5750,7 +6289,8 @@
 "ex": "Empiezo a estudiar en octubre.",
 "exar": "هبدأ أدرس في أكتوبر.",
 "a": "w-empezar-a-infinitivo",
-"s": "s-empiezo-a-estudiar-en-octubre"
+"s": "s-empiezo-a-estudiar-en-octubre",
+"src": "pcic"
 },
 {
 "es": "ir a + infinitivo",
@@ -5760,7 +6300,8 @@
 "ex": "Voy a llamarte luego.",
 "exar": "هكلمك بعدين.",
 "a": "w-ir-a-infinitivo",
-"s": "s-voy-a-llamarte-luego"
+"s": "s-voy-a-llamarte-luego",
+"src": "pcic"
 },
 {
 "es": "estar + gerundio",
@@ -5770,7 +6311,8 @@
 "ex": "Estoy estudiando español.",
 "exar": "بدرس إسباني دلوقتي.",
 "a": "w-estar-gerundio",
-"s": "s-estoy-estudiando-espanol"
+"s": "s-estoy-estudiando-espanol",
+"src": "pcic"
 },
 {
 "es": "más ... que",
@@ -5780,7 +6322,8 @@
 "ex": "Este piso es más caro que el otro.",
 "exar": "الشقة دي أغلى من التانية.",
 "a": "w-mas-que",
-"s": "s-este-piso-es-mas-caro-que-el-otro"
+"s": "s-este-piso-es-mas-caro-que-el-otro",
+"src": "freq"
 },
 {
 "es": "menos ... que",
@@ -5790,7 +6333,8 @@
 "ex": "Hoy trabajo menos que ayer.",
 "exar": "النهارده بشتغل أقل من امبارح.",
 "a": "w-menos-que",
-"s": "s-hoy-trabajo-menos-que-ayer"
+"s": "s-hoy-trabajo-menos-que-ayer",
+"src": "freq"
 },
 {
 "es": "tan ... como",
@@ -5800,7 +6344,8 @@
 "ex": "Es tan alto como su hermano.",
 "exar": "هو زي أخوه في الطول.",
 "a": "w-tan-como",
-"s": "s-es-tan-alto-como-su-hermano"
+"s": "s-es-tan-alto-como-su-hermano",
+"src": "freq"
 },
 {
 "es": "está bien",
@@ -5810,7 +6355,8 @@
 "ex": "Está bien, nos vemos mañana.",
 "exar": "تمام، نتقابل بكرة.",
 "a": "w-esta-bien",
-"s": "s-esta-bien-nos-vemos-manana"
+"s": "s-esta-bien-nos-vemos-manana",
+"src": "pcic"
 },
 {
 "es": "en Semana Santa",
@@ -5820,7 +6366,8 @@
 "ex": "En Semana Santa no hay clase.",
 "exar": "في أسبوع الآلام مفيش دراسة.",
 "a": "w-en-semana-santa",
-"s": "s-en-semana-santa-no-hay-clase"
+"s": "s-en-semana-santa-no-hay-clase",
+"src": "pcic"
 },
 {
 "es": "el sabbat",
@@ -5830,7 +6377,8 @@
 "ex": "El sabbat empieza el viernes.",
 "exar": "السبت بيبدأ يوم الجمعة.",
 "a": "w-el-sabbat",
-"s": "s-el-sabbat-empieza-el-viernes"
+"s": "s-el-sabbat-empieza-el-viernes",
+"src": "pcic"
 },
 {
 "es": "tomar algo",
@@ -5840,7 +6388,8 @@
 "ex": "¿Tomamos algo en el bar?",
 "exar": "نشرب حاجة في البار؟",
 "a": "w-tomar-algo",
-"s": "s-tomamos-algo-en-el-bar"
+"s": "s-tomamos-algo-en-el-bar",
+"src": "pcic"
 },
 {
 "es": "tener un hijo",
@@ -5850,7 +6399,8 @@
 "ex": "Tienen un hijo de dos años.",
 "exar": "عندهم طفل عنده سنتين.",
 "a": "w-tener-un-hijo",
-"s": "s-tienen-un-hijo-de-dos-anos"
+"s": "s-tienen-un-hijo-de-dos-anos",
+"src": "pcic"
 },
 {
 "es": "todo el / toda la",
@@ -5860,7 +6410,8 @@
 "ex": "Todo el día estuve en casa.",
 "exar": "طول اليوم كنت في البيت.",
 "a": "w-todo-el-toda-la",
-"s": "s-todo-el-dia-estuve-en-casa"
+"s": "s-todo-el-dia-estuve-en-casa",
+"src": "pcic"
 }
 ]
 },
@@ -5877,7 +6428,8 @@
 "ex": "Soy vegetariano desde hace un año.",
 "exar": "أنا نباتي من سنة.",
 "a": "w-ser-vegetariano",
-"s": "s-soy-vegetariano-desde-hace-un-ano"
+"s": "s-soy-vegetariano-desde-hace-un-ano",
+"src": "pcic"
 },
 {
 "es": "llevar una vida sana",
@@ -5887,7 +6439,8 @@
 "ex": "Intento llevar una vida sana.",
 "exar": "بحاول أعيش حياة صحية.",
 "a": "w-llevar-una-vida-sana",
-"s": "s-intento-llevar-una-vida-sana"
+"s": "s-intento-llevar-una-vida-sana",
+"src": "pcic"
 },
 {
 "es": "tener una enfermedad",
@@ -5897,7 +6450,8 @@
 "ex": "Tiene una enfermedad crónica.",
 "exar": "عنده مرض مزمن.",
 "a": "w-tener-una-enfermedad",
-"s": "s-tiene-una-enfermedad-cronica"
+"s": "s-tiene-una-enfermedad-cronica",
+"src": "pcic"
 },
 {
 "es": "tener un trabajo en un banco",
@@ -5907,7 +6461,8 @@
 "ex": "Quiere tener un trabajo en un banco.",
 "exar": "عايز يشتغل في بنك.",
 "a": "w-tener-un-trabajo-en-un-banco",
-"s": "s-quiere-tener-un-trabajo-en-un-banco"
+"s": "s-quiere-tener-un-trabajo-en-un-banco",
+"src": "pcic"
 },
 {
 "es": "cambiarse de casa",
@@ -5917,7 +6472,8 @@
 "ex": "Nos cambiamos de casa en junio.",
 "exar": "هننقل بيت في يونيو.",
 "a": "w-cambiarse-de-casa",
-"s": "s-nos-cambiamos-de-casa-en-junio"
+"s": "s-nos-cambiamos-de-casa-en-junio",
+"src": "pcic"
 },
 {
 "es": "comprar un producto",
@@ -5927,7 +6483,8 @@
 "ex": "Puedes comprar un producto online.",
 "exar": "تقدر تشتري منتج أونلاين.",
 "a": "w-comprar-un-producto",
-"s": "s-puedes-comprar-un-producto-online"
+"s": "s-puedes-comprar-un-producto-online",
+"src": "pcic"
 },
 {
 "es": "te presento a mi hermano",
@@ -5937,7 +6494,8 @@
 "ex": "Te presento a mi hermano Karim.",
 "exar": "أقدملك أخويا كريم.",
 "a": "w-te-presento-a-mi-hermano",
-"s": "s-te-presento-a-mi-hermano-karim"
+"s": "s-te-presento-a-mi-hermano-karim",
+"src": "pcic"
 },
 {
 "es": "el chalé",
@@ -5947,7 +6505,8 @@
 "ex": "Viven en un chalé con jardín.",
 "exar": "عايشين في فيلا بجنينة.",
 "a": "w-el-chale",
-"s": "s-viven-en-un-chale-con-jardin"
+"s": "s-viven-en-un-chale-con-jardin",
+"src": "pcic"
 },
 {
 "es": "el centímetro",
@@ -5957,7 +6516,8 @@
 "ex": "Mide ochenta centímetros.",
 "exar": "طوله تمانين سنتي.",
 "a": "w-el-centimetro",
-"s": "s-mide-ochenta-centimetros"
+"s": "s-mide-ochenta-centimetros",
+"src": "pcic"
 },
 {
 "es": "el pop",
@@ -5967,7 +6527,8 @@
 "ex": "Escucho música pop.",
 "exar": "بسمع موسيقى بوب.",
 "a": "w-el-pop",
-"s": "s-escucho-musica-pop"
+"s": "s-escucho-musica-pop",
+"src": "pcic"
 }
 ]
 }
