@@ -5,9 +5,8 @@
 "source": {
 "name": "Instituto Cervantes — Plan Curricular del Instituto Cervantes (PCIC), inventarios de nociones específicas y generales",
 "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/",
-"officialItems": 589,
-"target": 700,
-"note": "الترتيب من الأكثر استخداماً للأقل. لما القائمة الرسمية تخلص، بنكمّل من قائمة تكرار (frequency list) لحد الهدف."
+"officialItems": 480,
+"note": "الترتيب من الأكثر استخداماً للأقل. عدد العناصر الرسمي هو عدد العناصر القابلة للاستخدام في مخزون PCIC للمستوى بعد استبعاد المكرر والعناصر الناقصة في القائمة نفسها. ولو القائمة الرسمية ما غطّتش كلام شائع، بنكمّل من قائمة تكرار (frequency list) وبنقول ده في الصفحة."
 },
 "log": [
 "batch 1: 10 topics, 120 words (migrated from the first A1 build). total 120/700",
@@ -27,7 +26,7 @@
 "words": [
 {
 "es": "hola",
-"pron": "أولا (الـ h صامتة)",
+"pron": "أولا (ال h صامتة)",
 "pos": "تعبير",
 "ar": "أهلاً",
 "ex": "¡Hola! ¿Qué tal?",
@@ -684,7 +683,7 @@
 "es": "dedicarse a",
 "pron": "ديديكارسي آ",
 "pos": "تعبير",
-"ar": "يشتغل في/يتفرغ لـ",
+"ar": "يشتغل في/يتفرغ ل",
 "ex": "Se dedica a la enseñanza.",
 "exar": "هو بيشتغل في التعليم.",
 "a": "w-dedicarse-a",
@@ -2648,7 +2647,7 @@
 "words": [
 {
 "es": "la nevera",
-"pron": "لا نيبيـرا",
+"pron": "لا نيبيرا",
 "pos": "اسم",
 "ar": "التلاجة",
 "ex": "La leche está en la nevera.",
@@ -2728,7 +2727,7 @@
 },
 {
 "es": "el suelo",
-"pron": "إل سويـلو",
+"pron": "إل سويلو",
 "pos": "اسم",
 "ar": "الأرضية",
 "ex": "El suelo está mojado.",
@@ -3283,7 +3282,7 @@
 },
 {
 "es": "el ruido",
-"pron": "إل رويـدو",
+"pron": "إل رويدو",
 "pos": "اسم",
 "ar": "الدوشة",
 "ex": "Hay mucho ruido aquí.",
@@ -6680,7 +6679,7 @@
 },
 {
 "es": "la universidad",
-"pron": "لا أونيبيـرسيداد",
+"pron": "لا أونيبيرسيداد",
 "pos": "اسم",
 "ar": "الجامعة",
 "ex": "La universidad está lejos.",
@@ -7352,7 +7351,7 @@
 },
 {
 "es": "el idioma",
-"pron": "إل إيديـوما",
+"pron": "إل إيديوما",
 "pos": "اسم",
 "ar": "اللغة",
 "ex": "Hablo tres idiomas.",
@@ -7449,7 +7448,7 @@
 },
 {
 "es": "comprender",
-"pron": "كومبـريندير",
+"pron": "كومبريندير",
 "pos": "فعل",
 "ar": "يفهم/يستوعب",
 "ex": "Comprendo la idea.",
@@ -8872,7 +8871,7 @@
 "es": "para",
 "pron": "بارا",
 "pos": "حرف جر",
-"ar": "عشان/لـ",
+"ar": "عشان/ل",
 "ex": "Este regalo es para ti.",
 "exar": "الهدية دي ليك.",
 "a": "w-para",
@@ -8940,7 +8939,7 @@
 },
 {
 "es": "detrás",
-"pron": "ديتـراس",
+"pron": "ديتراس",
 "pos": "ظرف",
 "ar": "ورا",
 "ex": "El coche está detrás.",
