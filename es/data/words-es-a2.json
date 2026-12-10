@@ -13,7 +13,8 @@
 "batch 1 (official PCIC A2 items): 8 topics, 94 words. total 214",
 "batch 2 (official PCIC A2 items): 10 topics, 103 words. total 317",
 "batch 3 (official PCIC A2 items): 14 topics, 140 words. total 457",
-"batch 4 (official PCIC A2 items): 10 topics, 98 words. total 555"
+"batch 4 (official PCIC A2 items): 10 topics, 98 words. total 555",
+"batch 5 (A2 inventory closure: remaining real PCIC items appended to existing topics): 4 words. total 559"
 ],
 "topics": [
 {
@@ -4750,6 +4751,16 @@
 "exar": "قريت ده في منتدى.",
 "a": "w-el-foro",
 "s": "s-lo-lei-en-un-foro"
+},
+{
+"es": "la afición",
+"pron": "لا أفيثيون",
+"pos": "اسم",
+"ar": "الولع/الهواية",
+"ex": "Tiene una gran afición por la fotografía.",
+"exar": "عنده ولع كبير بالتصوير.",
+"a": "w-la-aficion",
+"s": "s-tiene-una-gran-aficion-por-la-fotografia"
 }
 ]
 },
@@ -5198,6 +5209,16 @@
 "exar": "كود مصر ٢٠.",
 "a": "w-el-prefijo",
 "s": "s-el-prefijo-de-egipto-es-20"
+},
+{
+"es": "la extensión",
+"pron": "لا إكستينسيون",
+"pos": "اسم",
+"ar": "الامتداد/التحويلة",
+"ex": "Guarda el archivo con la extensión pdf.",
+"exar": "احفظ الملف بامتداد pdf.",
+"a": "w-la-extension",
+"s": "s-guarda-el-archivo-con-la-extension-pdf"
 }
 ]
 },
@@ -5315,6 +5336,16 @@
 "exar": "بحفظ عشر كلمات في اليوم.",
 "a": "w-memorizar",
 "s": "s-memorizo-diez-palabras-al-dia"
+},
+{
+"es": "venir de",
+"pron": "بينير دي",
+"pos": "تعبير",
+"ar": "يجي من",
+"ex": "Vengo del trabajo ahora.",
+"exar": "أنا جاي من الشغل دلوقتي.",
+"a": "w-venir-de",
+"s": "s-vengo-del-trabajo-ahora"
 }
 ]
 },
@@ -5820,6 +5851,16 @@
 "exar": "عندهم طفل عنده سنتين.",
 "a": "w-tener-un-hijo",
 "s": "s-tienen-un-hijo-de-dos-anos"
+},
+{
+"es": "todo el / toda la",
+"pron": "تودو إل / تودا لا",
+"pos": "تعبير",
+"ar": "كل الـ",
+"ex": "Todo el día estuve en casa.",
+"exar": "طول اليوم كنت في البيت.",
+"a": "w-todo-el-toda-la",
+"s": "s-todo-el-dia-estuve-en-casa"
 }
 ]
 },
