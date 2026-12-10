@@ -14,7 +14,8 @@
 "batch 2 (official PCIC B1 items): 10 topics, 60 words. total 280",
 "batch 3 (official PCIC B1 items): 13 topics, 129 words. total 409",
 "batch 4 (official PCIC B1 items): 15 topics, 153 words. total 562",
-"batch 5 (official PCIC B1 items): 12 topics, 69 words. total 631"
+"batch 5 (official PCIC B1 items): 12 topics, 69 words. total 631",
+"batch 6 (official PCIC B1 items): 10 topics, 86 words. total 717"
 ],
 "topics": [
 {
@@ -6835,6 +6836,936 @@
 "exar": "فجأة النور قطع.",
 "a": "w-de-repente",
 "s": "s-de-repente-se-apago-la-luz"
+}
+]
+},
+{
+"id": "b1-verbos-10",
+"title": "أفعال وتراكيب",
+"intro": "أفعال وتراكيب شائعة: يفك، يدق، يفترض، يرمي، ويجرّب. مع تعبيرات ب tomar.",
+"words": [
+{
+"es": "soltar",
+"pron": "سولتار",
+"pos": "فعل",
+"ar": "يفك/يسيب",
+"ex": "Suelta la cuerda despacio.",
+"exar": "فك الحبل بهدوء.",
+"a": "w-soltar",
+"s": "s-suelta-la-cuerda-despacio"
+},
+{
+"es": "sonar",
+"pron": "سونار",
+"pos": "فعل",
+"ar": "يدق/يطن",
+"ex": "Suena el teléfono.",
+"exar": "التليفون بيدق.",
+"a": "w-sonar",
+"s": "s-suena-el-telefono"
+},
+{
+"es": "suponer",
+"pron": "سوبونير",
+"pos": "فعل",
+"ar": "يفترض",
+"ex": "Supongo que llegará tarde.",
+"exar": "بفترض إنه هيوصل متأخر.",
+"a": "w-suponer",
+"s": "s-supongo-que-llegara-tarde"
+},
+{
+"es": "tirar",
+"pron": "تيرار",
+"pos": "فعل",
+"ar": "يرمي",
+"ex": "Tira la basura, por favor.",
+"exar": "ارمي الزبالة لو سمحت.",
+"a": "w-tirar",
+"s": "s-tira-la-basura-por-favor"
+},
+{
+"es": "tratar",
+"pron": "تراتار",
+"pos": "فعل",
+"ar": "يعامل/يتعامل",
+"ex": "Trata bien a sus empleados.",
+"exar": "بيعامل موظفينه كويس.",
+"a": "w-tratar",
+"s": "s-trata-bien-a-sus-empleados"
+},
+{
+"es": "tratar de",
+"pron": "تراتار دي",
+"pos": "تعبير",
+"ar": "يحاول",
+"ex": "Trata de llegar antes de las ocho.",
+"exar": "حاول توصل قبل التمانية.",
+"a": "w-tratar-de",
+"s": "s-trata-de-llegar-antes-de-las-ocho"
+},
+{
+"es": "usar",
+"pron": "أوسار",
+"pos": "فعل",
+"ar": "يستخدم",
+"ex": "Uso el móvil para estudiar.",
+"exar": "بستخدم الموبايل أدرس.",
+"a": "w-usar",
+"s": "s-uso-el-movil-para-estudiar"
+},
+{
+"es": "vaciar",
+"pron": "باثيار",
+"pos": "فعل",
+"ar": "يفضي",
+"ex": "Vacía la nevera antes de irte.",
+"exar": "فضّي التلاجة قبل ما تمشي.",
+"a": "w-vaciar",
+"s": "s-vacia-la-nevera-antes-de-irte"
+},
+{
+"es": "subrayar un libro",
+"pron": "سوبرايار أون ليبرو",
+"pos": "تعبير",
+"ar": "يخطّط تحت الكلام",
+"ex": "Subraya las palabras nuevas.",
+"exar": "خطّط تحت الكلمات الجديدة.",
+"a": "w-subrayar-un-libro",
+"s": "s-subraya-las-palabras-nuevas"
+},
+{
+"es": "tomar nota",
+"pron": "تومار نوتا",
+"pos": "تعبير",
+"ar": "يسجّل/ياخد نوت",
+"ex": "Tomo nota de todo.",
+"exar": "بسجّل كل حاجة.",
+"a": "w-tomar-nota",
+"s": "s-tomo-nota-de-todo"
+},
+{
+"es": "tomar el sol",
+"pron": "تومار إل سول",
+"pos": "تعبير",
+"ar": "يتشمس",
+"ex": "Tomamos el sol en la playa.",
+"exar": "اتشمسنا على الشط.",
+"a": "w-tomar-el-sol",
+"s": "s-tomamos-el-sol-en-la-playa"
+},
+{
+"es": "tomar una copa",
+"pron": "تومار أونا كوبا",
+"pos": "تعبير",
+"ar": "يشرب حاجة",
+"ex": "¿Tomamos una copa esta noche?",
+"exar": "نشرب حاجة الليلة؟",
+"a": "w-tomar-una-copa",
+"s": "s-tomamos-una-copa-esta-noche"
+}
+]
+},
+{
+"id": "b1-adjetivos-5",
+"title": "صفات للحكم",
+"intro": "صفات بتحكم بيها: ناعم، بايخ، صلب، دافي، وعاجل.",
+"words": [
+{
+"es": "suave",
+"pron": "سوابي",
+"pos": "صفة",
+"ar": "ناعم/طري",
+"ex": "Este jersey es muy suave.",
+"exar": "البلوفر ده ناعم أوي.",
+"a": "w-suave",
+"s": "s-este-jersey-es-muy-suave"
+},
+{
+"es": "soso",
+"pron": "سوسو",
+"pos": "صفة",
+"ar": "بايخ/مالوش طعم",
+"ex": "La sopa está sosa.",
+"exar": "الشوربة مالها طعم.",
+"a": "w-soso",
+"s": "s-la-sopa-esta-sosa"
+},
+{
+"es": "sólido",
+"pron": "سوليدو",
+"pos": "صفة",
+"ar": "صلب/متين",
+"ex": "Es un mueble sólido.",
+"exar": "ده أثاث متين.",
+"a": "w-solido",
+"s": "s-es-un-mueble-solido"
+},
+{
+"es": "templado",
+"pron": "تيمبلادو",
+"pos": "صفة",
+"ar": "دافي",
+"ex": "El agua está templada.",
+"exar": "الماية دافية.",
+"a": "w-templado",
+"s": "s-el-agua-esta-templada"
+},
+{
+"es": "urgente",
+"pron": "أورخينتي",
+"pos": "صفة",
+"ar": "عاجل",
+"ex": "Es un mensaje urgente.",
+"exar": "دي رسالة عاجلة.",
+"a": "w-urgente",
+"s": "s-es-un-mensaje-urgente"
+},
+{
+"es": "visible",
+"pron": "بيبسيبيلي",
+"pos": "صفة",
+"ar": "واضح/باين",
+"ex": "El número es visible desde lejos.",
+"exar": "الرقم باين من بعيد.",
+"a": "w-visible",
+"s": "s-el-numero-es-visible-desde-lejos"
+},
+{
+"es": "universal",
+"pron": "أونيبيرسال",
+"pos": "صفة",
+"ar": "عالمي",
+"ex": "Es una película universal.",
+"exar": "ده فيلم عالمي.",
+"a": "w-universal",
+"s": "s-es-una-pelicula-universal"
+},
+{
+"es": "vertical",
+"pron": "بيرتيكال",
+"pos": "صفة",
+"ar": "رأسي",
+"ex": "La línea es vertical.",
+"exar": "الخط رأسي.",
+"a": "w-vertical",
+"s": "s-la-linea-es-vertical"
+},
+{
+"es": "travieso",
+"pron": "ترابييسو",
+"pos": "صفة",
+"ar": "شقي",
+"ex": "El niño es muy travieso.",
+"exar": "الطفل شقي أوي.",
+"a": "w-travieso",
+"s": "s-el-nino-es-muy-travieso"
+},
+{
+"es": "triangular",
+"pron": "تريانغولار",
+"pos": "صفة",
+"ar": "مثلث",
+"ex": "Tiene la cara triangular.",
+"exar": "وشه مثلث.",
+"a": "w-triangular",
+"s": "s-tiene-la-cara-triangular"
+}
+]
+},
+{
+"id": "b1-casa-6",
+"title": "حاجات وأدوات",
+"intro": "حاجات صغيرة بتستخدمها: الشمسية، لوحة المفاتيح، الترمومتر، والخيمة.",
+"words": [
+{
+"es": "la sombrilla",
+"pron": "لا سومبرييا",
+"pos": "اسم",
+"ar": "الشمسية",
+"ex": "Pusimos la sombrilla en la arena.",
+"exar": "فتحنا الشمسية على الرمل.",
+"a": "w-la-sombrilla",
+"s": "s-pusimos-la-sombrilla-en-la-arena"
+},
+{
+"es": "el tablero",
+"pron": "إل تابليرو",
+"pos": "اسم",
+"ar": "اللوح/لوحة",
+"ex": "El tablero tiene dos botones.",
+"exar": "اللوح فيه زرارين.",
+"a": "w-el-tablero",
+"s": "s-el-tablero-tiene-dos-botones"
+},
+{
+"es": "la tecla",
+"pron": "لا تيكلا",
+"pos": "اسم",
+"ar": "الزرار في الكيبورد",
+"ex": "Se rompió una tecla.",
+"exar": "زرار في الكيبورد اتكسر.",
+"a": "w-la-tecla",
+"s": "s-se-rompio-una-tecla"
+},
+{
+"es": "el termómetro",
+"pron": "إل تيرموميترو",
+"pos": "اسم",
+"ar": "الترمومتر",
+"ex": "El termómetro marca treinta grados.",
+"exar": "الترمومتر بيقول تلاتين درجة.",
+"a": "w-el-termometro",
+"s": "s-el-termometro-marca-treinta-grados"
+},
+{
+"es": "la tienda de campaña",
+"pron": "لا تييندا دي كامبانيا",
+"pos": "تعبير",
+"ar": "الخيمة",
+"ex": "Montamos la tienda de campaña al lado del río.",
+"exar": "نصبنا الخيمة جنب النهر.",
+"a": "w-la-tienda-de-campana",
+"s": "s-montamos-la-tienda-de-campana-al-lado-del-rio"
+},
+{
+"es": "la tirita",
+"pron": "لا تيريتا",
+"pos": "اسم",
+"ar": "اللزقة",
+"ex": "Ponte una tirita en el dedo.",
+"exar": "حط لزقة على صباعك.",
+"a": "w-la-tirita",
+"s": "s-ponte-una-tirita-en-el-dedo"
+},
+{
+"es": "el túnel",
+"pron": "إل تونيل",
+"pos": "اسم",
+"ar": "النفق",
+"ex": "El túnel es muy largo.",
+"exar": "النفق طويل أوي.",
+"a": "w-el-tunel",
+"s": "s-el-tunel-es-muy-largo"
+},
+{
+"es": "la ventanilla",
+"pron": "لا بينتانييا",
+"pos": "اسم",
+"ar": "الشباك",
+"ex": "Pide un asiento de ventanilla.",
+"exar": "اطلب كرسي جنب الشباك.",
+"a": "w-la-ventanilla",
+"s": "s-pide-un-asiento-de-ventanilla"
+},
+{
+"es": "la tinta",
+"pron": "لا تينتا",
+"pos": "اسم",
+"ar": "الحبر",
+"ex": "Se acabó la tinta de la impresora.",
+"exar": "حبر الطابعة خلص.",
+"a": "w-la-tinta",
+"s": "s-se-acabo-la-tinta-de-la-impresora"
+}
+]
+},
+{
+"id": "b1-salud-4",
+"title": "صحة وتعبيرات",
+"intro": "كلام الصحة والتعبيرات المرتبطة بيها: التطعيم، الحرارة، والفيتامينات.",
+"words": [
+{
+"es": "la vacuna",
+"pron": "لا باكونا",
+"pos": "اسم",
+"ar": "التطعيم",
+"ex": "Ya tengo la vacuna de la gripe.",
+"exar": "أخدت تطعيم الإنفلونزا خلاص.",
+"a": "w-la-vacuna",
+"s": "s-ya-tengo-la-vacuna-de-la-gripe"
+},
+{
+"es": "la temperatura",
+"pron": "لا تيمبيراتورا",
+"pos": "اسم",
+"ar": "درجة الحرارة",
+"ex": "Tiene treinta y ocho de temperatura.",
+"exar": "حرارته تمانية وتلاتين.",
+"a": "w-la-temperatura",
+"s": "s-tiene-treinta-y-ocho-de-temperatura"
+},
+{
+"es": "las vitaminas",
+"pron": "لاس بي تاميناس",
+"pos": "اسم",
+"ar": "الفيتامينات",
+"ex": "Toma vitaminas en invierno.",
+"exar": "بياخد فيتامينات في الشتا.",
+"a": "w-las-vitaminas",
+"s": "s-toma-vitaminas-en-invierno"
+},
+{
+"es": "tener resaca",
+"pron": "تينير ريساكا",
+"pos": "تعبير",
+"ar": "يكون مخمور من امبارح",
+"ex": "Tiene resaca de la fiesta.",
+"exar": "هو تعبان من حفلة امبارح.",
+"a": "w-tener-resaca",
+"s": "s-tiene-resaca-de-la-fiesta"
+},
+{
+"es": "tener sabor a",
+"pron": "تينير سابور آ",
+"pos": "تعبير",
+"ar": "طعمه زي",
+"ex": "Esta agua tiene sabor a cloro.",
+"exar": "الماية دي طعمها كلور.",
+"a": "w-tener-sabor-a",
+"s": "s-esta-agua-tiene-sabor-a-cloro"
+},
+{
+"es": "tener sentido del humor",
+"pron": "تينير سينتيدو ديل أومور",
+"pos": "تعبير",
+"ar": "عنده حس دعابة",
+"ex": "Es serio pero tiene sentido del humor.",
+"exar": "هو جدي بس عنده حس دعابة.",
+"a": "w-tener-sentido-del-humor",
+"s": "s-es-serio-pero-tiene-sentido-del-humor"
+},
+{
+"es": "tener un compromiso",
+"pron": "تينير أون كومبروميسو",
+"pos": "تعبير",
+"ar": "عنده ارتباط/ميعاد",
+"ex": "No puedo, tengo un compromiso.",
+"exar": "مش هقدر، عندي ارتباط.",
+"a": "w-tener-un-compromiso",
+"s": "s-no-puedo-tengo-un-compromiso"
+},
+{
+"es": "tener lugar",
+"pron": "تينير لوغار",
+"pos": "تعبير",
+"ar": "يحصل/يقام",
+"ex": "La boda tiene lugar en junio.",
+"exar": "الفرح بيقام في يونيو.",
+"a": "w-tener-lugar",
+"s": "s-la-boda-tiene-lugar-en-junio"
+},
+{
+"es": "tener forma",
+"pron": "تينير فورما",
+"pos": "تعبير",
+"ar": "عنده لياقة",
+"ex": "Hace deporte para tener forma.",
+"exar": "بيعمل رياضة عشان يبقى في لياقة.",
+"a": "w-tener-forma",
+"s": "s-hace-deporte-para-tener-forma"
+},
+{
+"es": "tener estudios",
+"pron": "تينير إستوديوس",
+"pos": "تعبير",
+"ar": "عنده تعليم",
+"ex": "Tiene estudios universitarios.",
+"exar": "عنده تعليم جامعي.",
+"a": "w-tener-estudios",
+"s": "s-tiene-estudios-universitarios"
+}
+]
+},
+{
+"id": "b1-comida-4",
+"title": "أكل ومشروبات",
+"intro": "كلام الأكل والشرب: لحم العجل، الخل، النبيت الوردي، والعصير.",
+"words": [
+{
+"es": "el solomillo de ternera",
+"pron": "إل سولومييو دي تيرنيرا",
+"pos": "تعبير",
+"ar": "فيليه العجل",
+"ex": "El solomillo de ternera está tierno.",
+"exar": "فيليه العجل طري.",
+"a": "w-el-solomillo-de-ternera",
+"s": "s-el-solomillo-de-ternera-esta-tierno"
+},
+{
+"es": "el vinagre",
+"pron": "إل بيناغري",
+"pos": "اسم",
+"ar": "الخل",
+"ex": "Pon vinagre en la ensalada.",
+"exar": "حط خل في السلطة.",
+"a": "w-el-vinagre",
+"s": "s-pon-vinagre-en-la-ensalada"
+},
+{
+"es": "el vino rosado",
+"pron": "إل بينو روسادو",
+"pos": "تعبير",
+"ar": "النبيت الوردي",
+"ex": "Pedimos una botella de vino rosado.",
+"exar": "طلبنا إزازة نبيت وردي.",
+"a": "w-el-vino-rosado",
+"s": "s-pedimos-una-botella-de-vino-rosado"
+},
+{
+"es": "el suplemento",
+"pron": "إل سوبليمينتو",
+"pos": "اسم",
+"ar": "المكمّل",
+"ex": "Toma un suplemento de hierro.",
+"exar": "بياخد مكمّل حديد.",
+"a": "w-el-suplemento",
+"s": "s-toma-un-suplemento-de-hierro"
+},
+{
+"es": "la píldora",
+"pron": "لا بيلدورا",
+"pos": "اسم",
+"ar": "الحباية/حبوب منع الحمل",
+"ex": "Toma la píldora cada día.",
+"exar": "بتاخد الحباية كل يوم.",
+"a": "w-la-pildora",
+"s": "s-toma-la-pildora-cada-dia"
+}
+]
+},
+{
+"id": "b1-sociedad-5",
+"title": "مجتمع وأخبار",
+"intro": "كلام المجتمع والأخبار: الجندي، الإرهاب، الاتحاد الأوروبي، والزحمة.",
+"words": [
+{
+"es": "el soldado",
+"pron": "إل سولدادو",
+"pos": "اسم",
+"ar": "الجندي",
+"ex": "El soldado volvió a casa.",
+"exar": "الجندي رجع بيته.",
+"a": "w-el-soldado",
+"s": "s-el-soldado-volvio-a-casa"
+},
+{
+"es": "el terrorismo",
+"pron": "إل تيروريسمو",
+"pos": "اسم",
+"ar": "الإرهاب",
+"ex": "El terrorismo es un problema global.",
+"exar": "الإرهاب مشكلة عالمية.",
+"a": "w-el-terrorismo",
+"s": "s-el-terrorismo-es-un-problema-global"
+},
+{
+"es": "el tercer mundo",
+"pron": "إل ثيرثير موندو",
+"pos": "تعبير",
+"ar": "العالم التالت",
+"ex": "Trabaja en países del tercer mundo.",
+"exar": "بيشتغل في بلاد العالم التالت.",
+"a": "w-el-tercer-mundo",
+"s": "s-trabaja-en-paises-del-tercer-mundo"
+},
+{
+"es": "la Unión Europea",
+"pron": "لا أونيون أوروبيا",
+"pos": "تعبير",
+"ar": "الاتحاد الأوروبي",
+"ex": "La Unión Europea tiene veintisiete países.",
+"exar": "الاتحاد الأوروبي فيه سبعة وعشرين بلد.",
+"a": "w-la-union-europea",
+"s": "s-la-union-europea-tiene-veintisiete-paises"
+},
+{
+"es": "el vicepresidente",
+"pron": "إل بيثيبريزيدينتي",
+"pos": "اسم",
+"ar": "نائب الرئيس",
+"ex": "El vicepresidente habló ayer.",
+"exar": "نائب الرئيس اتكلم امبارح.",
+"a": "w-el-vicepresidente",
+"s": "s-el-vicepresidente-hablo-ayer"
+},
+{
+"es": "la victoria",
+"pron": "لا بيكتوريا",
+"pos": "اسم",
+"ar": "الفوز",
+"ex": "Fue una victoria clara.",
+"exar": "كان فوز واضح.",
+"a": "w-la-victoria",
+"s": "s-fue-una-victoria-clara"
+},
+{
+"es": "el voluntario",
+"pron": "إل بولونتاريو",
+"pos": "اسم",
+"ar": "المتطوع",
+"ex": "Es voluntario en una ONG.",
+"exar": "هو متطوع في منظمة.",
+"a": "w-el-voluntario",
+"s": "s-es-voluntario-en-una-ong"
+},
+{
+"es": "el vigilante",
+"pron": "إل بيخيلانتي",
+"pos": "اسم",
+"ar": "الحارس",
+"ex": "El vigilante cierra a las diez.",
+"exar": "الحارس بيقفل الساعة عشرة.",
+"a": "w-el-vigilante",
+"s": "s-el-vigilante-cierra-a-las-diez"
+},
+{
+"es": "la tranquilidad",
+"pron": "لا ترانكيليداد",
+"pos": "اسم",
+"ar": "الهدوء",
+"ex": "Busco tranquilidad en el campo.",
+"exar": "بدور على هدوء في الريف.",
+"a": "w-la-tranquilidad",
+"s": "s-busco-tranquilidad-en-el-campo"
+},
+{
+"es": "el tráfico",
+"pron": "إل ترافيكو",
+"pos": "اسم",
+"ar": "المرور/الزحمة",
+"ex": "El tráfico está imposible hoy.",
+"exar": "المرور مستحيل النهارده.",
+"a": "w-el-trafico",
+"s": "s-el-trafico-esta-imposible-hoy"
+}
+]
+},
+{
+"id": "b1-media-2",
+"title": "إعلام وتقاليد",
+"intro": "كلام الإعلام والتقاليد: التليفزيون الواقعي، المسلسل، والترجمة.",
+"words": [
+{
+"es": "la telebasura",
+"pron": "لا تيليباسورا",
+"pos": "اسم",
+"ar": "برامج التليفزيون الرخيصة",
+"ex": "No veo telebasura.",
+"exar": "مش بتفرج على البرامج الرخيصة.",
+"a": "w-la-telebasura",
+"s": "s-no-veo-telebasura"
+},
+{
+"es": "la telenovela",
+"pron": "لا تيلي نوبيلا",
+"pos": "اسم",
+"ar": "المسلسل",
+"ex": "Mi madre ve una telenovela turca.",
+"exar": "ماما بتتفرج على مسلسل تركي.",
+"a": "w-la-telenovela",
+"s": "s-mi-madre-ve-una-telenovela-turca"
+},
+{
+"es": "el texto",
+"pron": "إل تيكستو",
+"pos": "اسم",
+"ar": "النص",
+"ex": "Lee el texto en voz alta.",
+"exar": "اقرا النص بصوت عالي.",
+"a": "w-el-texto",
+"s": "s-lee-el-texto-en-voz-alta"
+},
+{
+"es": "el videojuego",
+"pron": "إل بيديوخويغو",
+"pos": "اسم",
+"ar": "لعبة الفيديو",
+"ex": "Juega a un videojuego de coches.",
+"exar": "بيلعب لعبة عربيات.",
+"a": "w-el-videojuego",
+"s": "s-juega-a-un-videojuego-de-coches"
+},
+{
+"es": "el sonido",
+"pron": "إل سونيدو",
+"pos": "اسم",
+"ar": "الصوت",
+"ex": "El sonido no funciona.",
+"exar": "الصوت مش شغال.",
+"a": "w-el-sonido",
+"s": "s-el-sonido-no-funciona"
+},
+{
+"es": "el traductor",
+"pron": "إل ترادوكتور",
+"pos": "اسم",
+"ar": "المترجم",
+"ex": "Trabaja como traductor.",
+"exar": "بيشتغل مترجم.",
+"a": "w-el-traductor",
+"s": "s-trabaja-como-traductor"
+},
+{
+"es": "el terminal",
+"pron": "إل تيرمينال",
+"pos": "اسم",
+"ar": "الصالة/الطرفية",
+"ex": "El autobús sale del terminal.",
+"exar": "الأتوبيس بيطلع من الصالة.",
+"a": "w-el-terminal",
+"s": "s-el-autobus-sale-del-terminal"
+},
+{
+"es": "la tradición",
+"pron": "لا تراديثيون",
+"pos": "اسم",
+"ar": "التقليد",
+"ex": "Es una tradición andaluza.",
+"exar": "ده تقليد أندلسي.",
+"a": "w-la-tradicion",
+"s": "s-es-una-tradicion-andaluza"
+}
+]
+},
+{
+"id": "b1-animales-4",
+"title": "حيوانات وطب بيطري",
+"intro": "كلام الحيوانات والطب البيطري: النمر، الطبيب البيطري، والذكر.",
+"words": [
+{
+"es": "el tigre",
+"pron": "إل تيغري",
+"pos": "اسم",
+"ar": "النمر",
+"ex": "El tigre vive en Asia.",
+"exar": "النمر عايش في آسيا.",
+"a": "w-el-tigre",
+"s": "s-el-tigre-vive-en-asia"
+},
+{
+"es": "el veterinario",
+"pron": "إل بيتيريناريو",
+"pos": "اسم",
+"ar": "الطبيب البيطري",
+"ex": "Llevé al perro al veterinario.",
+"exar": "ودّيت الكلب للبيطري.",
+"a": "w-el-veterinario",
+"s": "s-lleve-al-perro-al-veterinario"
+},
+{
+"es": "la veterinaria",
+"pron": "لا بيتيريناريا",
+"pos": "اسم",
+"ar": "الطبيبة البيطرية",
+"ex": "La veterinaria abrió una clínica.",
+"exar": "البيطرية فتحت عيادة.",
+"a": "w-la-veterinaria",
+"s": "s-la-veterinaria-abrio-una-clinica"
+},
+{
+"es": "el varón",
+"pron": "إل بارون",
+"pos": "اسم",
+"ar": "الذكر (من البشر)",
+"ex": "El formulario pide varón o mujer.",
+"exar": "الاستمارة بتطلب ذكر أو أنثى.",
+"a": "w-el-varon",
+"s": "s-el-formulario-pide-varon-o-mujer"
+},
+{
+"es": "el tronco",
+"pron": "إل ترونكو",
+"pos": "اسم",
+"ar": "جذع الشجرة",
+"ex": "Se sentó en un tronco.",
+"exar": "قعد على جذع شجرة.",
+"a": "w-el-tronco",
+"s": "s-se-sento-en-un-tronco"
+}
+]
+},
+{
+"id": "b1-viaje-6",
+"title": "سفر وعالم",
+"intro": "كلام السفر والفضاء: التأشيرة، الترام، السرعة، والكون.",
+"words": [
+{
+"es": "el viaje espacial",
+"pron": "إل بياكي إسباثيال",
+"pos": "تعبير",
+"ar": "رحلة الفضاء",
+"ex": "Es un viaje espacial de diez días.",
+"exar": "دي رحلة فضاء عشر أيام.",
+"a": "w-el-viaje-espacial",
+"s": "s-es-un-viaje-espacial-de-diez-dias"
+},
+{
+"es": "el viajero",
+"pron": "إل بياكيرو",
+"pos": "اسم",
+"ar": "المسافر",
+"ex": "El viajero lleva una mochila.",
+"exar": "المسافر شايل شنطة ضهر.",
+"a": "w-el-viajero",
+"s": "s-el-viajero-lleva-una-mochila"
+},
+{
+"es": "el visado",
+"pron": "إل بيسادو",
+"pos": "اسم",
+"ar": "التأشيرة",
+"ex": "Necesito el visado para entrar.",
+"exar": "محتاج التأشيرة عشان أدخل.",
+"a": "w-el-visado",
+"s": "s-necesito-el-visado-para-entrar"
+},
+{
+"es": "la vista",
+"pron": "لا بيستا",
+"pos": "اسم",
+"ar": "المنظر/النظر",
+"ex": "La vista desde aquí es bonita.",
+"exar": "المنظر من هنا حلو.",
+"a": "w-la-vista",
+"s": "s-la-vista-desde-aqui-es-bonita"
+},
+{
+"es": "el tranvía",
+"pron": "إل ترانبيا",
+"pos": "اسم",
+"ar": "الترام",
+"ex": "El tranvía pasa cada diez minutos.",
+"exar": "الترام بيعدي كل عشر دقايق.",
+"a": "w-el-tranvia",
+"s": "s-el-tranvia-pasa-cada-diez-minutos"
+},
+{
+"es": "la velocidad",
+"pron": "لا بيلوثيداد",
+"pos": "اسم",
+"ar": "السرعة",
+"ex": "La velocidad máxima es ciento veinte.",
+"exar": "أقصى سرعة مية وعشرين.",
+"a": "w-la-velocidad",
+"s": "s-la-velocidad-maxima-es-ciento-veinte"
+},
+{
+"es": "la venta",
+"pron": "لا بينتا",
+"pos": "اسم",
+"ar": "البيع",
+"ex": "El piso está en venta.",
+"exar": "الشقة للبيع.",
+"a": "w-la-venta",
+"s": "s-el-piso-esta-en-venta"
+},
+{
+"es": "el universo",
+"pron": "إل أونيبيرسو",
+"pos": "اسم",
+"ar": "الكون",
+"ex": "El universo es enorme.",
+"exar": "الكون ضخم.",
+"a": "w-el-universo",
+"s": "s-el-universo-es-enorme"
+},
+{
+"es": "la zona",
+"pron": "لا ثونا",
+"pos": "اسم",
+"ar": "المنطقة",
+"ex": "Es una zona peatonal.",
+"exar": "دي منطقة للمشاة.",
+"a": "w-la-zona",
+"s": "s-es-una-zona-peatonal"
+},
+{
+"es": "la vía",
+"pron": "لا بيا",
+"pos": "اسم",
+"ar": "المسار/السكة",
+"ex": "El tren cambió de vía.",
+"exar": "القطر غير السكة.",
+"a": "w-la-via",
+"s": "s-el-tren-cambio-de-via"
+}
+]
+},
+{
+"id": "b1-palabras-sueltas",
+"title": "كلمات وأدوات",
+"intro": "كلمات صغيرة بتظهر كتير: البديل، المثلث، الصعود، وأدوات مثل lately و only.",
+"words": [
+{
+"es": "el sustituto",
+"pron": "إل سوبستيتوتو",
+"pos": "اسم",
+"ar": "البديل",
+"ex": "Busco un sustituto para mañana.",
+"exar": "بدور على بديل لبكرة.",
+"a": "w-el-sustituto",
+"s": "s-busco-un-sustituto-para-manana"
+},
+{
+"es": "el tercio",
+"pron": "إل تيرثيو",
+"pos": "اسم",
+"ar": "التلت",
+"ex": "Un tercio de la clase faltó.",
+"exar": "تلت الفصل غاب.",
+"a": "w-el-tercio",
+"s": "s-un-tercio-de-la-clase-falto"
+},
+{
+"es": "el triángulo",
+"pron": "إل تريانغولو",
+"pos": "اسم",
+"ar": "المثلث",
+"ex": "Dibuja un triángulo rectángulo.",
+"exar": "ارسم مثلث قايم.",
+"a": "w-el-triangulo",
+"s": "s-dibuja-un-triangulo-rectangulo"
+},
+{
+"es": "la subida",
+"pron": "لا سوبيدا",
+"pos": "اسم",
+"ar": "الصعود/الزيادة",
+"ex": "La subida del precio sorprendió a todos.",
+"exar": "زيادة السعر فاجأت الكل.",
+"a": "w-la-subida",
+"s": "s-la-subida-del-precio-sorprendio-a-todos"
+},
+{
+"es": "últimamente",
+"pron": "أولتيمامينتي",
+"pos": "ظرف",
+"ar": "مؤخراً",
+"ex": "Últimamente duermo poco.",
+"exar": "مؤخراً بنام قليل.",
+"a": "w-ultimamente",
+"s": "s-ultimamente-duermo-poco"
+},
+{
+"es": "solamente",
+"pron": "سولامينتي",
+"pos": "ظرف",
+"ar": "فقط",
+"ex": "Solamente quiero agua.",
+"exar": "عايز مية بس.",
+"a": "w-solamente",
+"s": "s-solamente-quiero-agua"
+},
+{
+"es": "¡vamos!",
+"pron": "باموس",
+"pos": "تعبير",
+"ar": "يلا!",
+"ex": "¡Vamos, que llegamos tarde!",
+"exar": "يلا، هنوصل متأخر!",
+"a": "w-vamos",
+"s": "s-vamos-que-llegamos-tarde"
 }
 ]
 }
