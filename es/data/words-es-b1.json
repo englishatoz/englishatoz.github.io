@@ -16,7 +16,8 @@
 "batch 4 (official PCIC B1 items): 15 topics, 153 words. total 562",
 "batch 5 (official PCIC B1 items): 12 topics, 69 words. total 631",
 "batch 6 (official PCIC B1 items): 10 topics, 86 words. total 717",
-"batch 7 (official PCIC B1 items): 11 topics, 116 words. total 833"
+"batch 7 (official PCIC B1 items): 11 topics, 116 words. total 833",
+"batch 8 (official PCIC B1 items): 12 topics, 117 words. total 950"
 ],
 "topics": [
 {
@@ -9004,6 +9005,1260 @@
 "exar": "أخوه مثلي.",
 "a": "w-gay",
 "s": "s-su-hermano-es-gay"
+}
+]
+},
+{
+"id": "b1-verbos-14",
+"title": "أفعال البيت والشغل",
+"intro": "أفعال عملية: يكنس بالمكنسة، يجرب، ينتج، يحمي، ويضغط زرار.",
+"words": [
+{
+"es": "obedecer",
+"pron": "أوبيديثير",
+"pos": "فعل",
+"ar": "يطيع",
+"ex": "El perro obedece muy bien.",
+"exar": "الكلب بيطيع أوي.",
+"a": "w-obedecer",
+"s": "s-el-perro-obedece-muy-bien"
+},
+{
+"es": "pasar el aspirador",
+"pron": "باسار إل أسبيرادور",
+"pos": "تعبير",
+"ar": "يكنس بالمكنسة الكهربائية",
+"ex": "Paso el aspirador los sábados.",
+"exar": "بكنس بالمكنسة يوم السبت.",
+"a": "w-pasar-el-aspirador",
+"s": "s-paso-el-aspirador-los-sabados"
+},
+{
+"es": "pensar + infinitivo",
+"pron": "بينسار",
+"pos": "تعبير",
+"ar": "ناوي يعمل حاجة",
+"ex": "Pienso estudiar medicina.",
+"exar": "ناوي أدرس طب.",
+"a": "w-pensar-infinitivo",
+"s": "s-pienso-estudiar-medicina"
+},
+{
+"es": "portarse",
+"pron": "بورتارسي",
+"pos": "فعل",
+"ar": "يتصرف",
+"ex": "Los niños se portaron bien.",
+"exar": "العيال اتصرفوا كويس.",
+"a": "w-portarse",
+"s": "s-los-ninos-se-portaron-bien"
+},
+{
+"es": "probar",
+"pron": "بروبار",
+"pos": "فعل",
+"ar": "يجرّب/يدوق",
+"ex": "Prueba esta tarta.",
+"exar": "دوق التورتة دي.",
+"a": "w-probar",
+"s": "s-prueba-esta-tarta"
+},
+{
+"es": "producir",
+"pron": "برودوثير",
+"pos": "فعل",
+"ar": "ينتج",
+"ex": "La empresa produce aceite.",
+"exar": "الشركة بتنتج زيت.",
+"a": "w-producir",
+"s": "s-la-empresa-produce-aceite"
+},
+{
+"es": "proteger",
+"pron": "بروتيخير",
+"pos": "فعل",
+"ar": "يحمي",
+"ex": "Hay que proteger el medio ambiente.",
+"exar": "لازم نحمي البيئة.",
+"a": "w-proteger",
+"s": "s-hay-que-proteger-el-medio-ambiente"
+},
+{
+"es": "publicar",
+"pron": "بوبليكار",
+"pos": "فعل",
+"ar": "ينشر",
+"ex": "Publicó un libro nuevo.",
+"exar": "نشر كتاب جديد.",
+"a": "w-publicar",
+"s": "s-publico-un-libro-nuevo"
+},
+{
+"es": "pulsar",
+"pron": "بولسار",
+"pos": "فعل",
+"ar": "يضغط زرار",
+"ex": "Pulsa el botón verde.",
+"exar": "اضغط الزرار الأخضر.",
+"a": "w-pulsar",
+"s": "s-pulsa-el-boton-verde"
+},
+{
+"es": "quemarse la comida",
+"pron": "كيمارسي لا كوميدا",
+"pos": "تعبير",
+"ar": "الأكل يحترق",
+"ex": "Se me quemó la comida.",
+"exar": "الأكل اتحرق مني.",
+"a": "w-quemarse-la-comida",
+"s": "s-se-me-quemo-la-comida"
+},
+{
+"es": "recoger",
+"pron": "ريكوخير",
+"pos": "فعل",
+"ar": "يلمّ/يستلم",
+"ex": "Recoge los juguetes, por favor.",
+"exar": "لمّ اللعب لو سمحت.",
+"a": "w-recoger",
+"s": "s-recoge-los-juguetes-por-favor"
+},
+{
+"es": "regar",
+"pron": "ريغار",
+"pos": "فعل",
+"ar": "يسقي",
+"ex": "Riego las plantas cada dos días.",
+"exar": "بسقي الزرع كل يومين.",
+"a": "w-regar",
+"s": "s-riego-las-plantas-cada-dos-dias"
+}
+]
+},
+{
+"id": "b1-verbos-15",
+"title": "أفعال متنوعة",
+"intro": "أفعال كمان: يرتبط ب، يحترم، يتنفس، يسحب فلوس، ويكسر.",
+"words": [
+{
+"es": "relacionar",
+"pron": "ريلاثيونار",
+"pos": "فعل",
+"ar": "يربط بين",
+"ex": "Relaciona cada palabra con su imagen.",
+"exar": "اربط كل كلمة بصورتها.",
+"a": "w-relacionar",
+"s": "s-relaciona-cada-palabra-con-su-imagen"
+},
+{
+"es": "respetar",
+"pron": "ريسبيتار",
+"pos": "فعل",
+"ar": "يحترم",
+"ex": "Respeto tu opinión.",
+"exar": "بحترم رأيك.",
+"a": "w-respetar",
+"s": "s-respeto-tu-opinion"
+},
+{
+"es": "respirar",
+"pron": "ريسبيرار",
+"pos": "فعل",
+"ar": "يتنفس",
+"ex": "Cuesta respirar con este calor.",
+"exar": "صعب تتنفس في الحر ده.",
+"a": "w-respirar",
+"s": "s-cuesta-respirar-con-este-calor"
+},
+{
+"es": "restar",
+"pron": "ريستار",
+"pos": "فعل",
+"ar": "يطرح",
+"ex": "Resta cinco de diez.",
+"exar": "اطرح خمسة من عشرة.",
+"a": "w-restar",
+"s": "s-resta-cinco-de-diez"
+},
+{
+"es": "rezar",
+"pron": "ريثار",
+"pos": "فعل",
+"ar": "يصلي",
+"ex": "Reza todas las mañanas.",
+"exar": "بيصلي كل صباح.",
+"a": "w-rezar",
+"s": "s-reza-todas-las-mananas"
+},
+{
+"es": "robar",
+"pron": "روبار",
+"pos": "فعل",
+"ar": "يسرق",
+"ex": "Le robaron la cartera.",
+"exar": "سرقوا محفظته.",
+"a": "w-robar",
+"s": "s-le-robaron-la-cartera"
+},
+{
+"es": "romper",
+"pron": "رومبير",
+"pos": "فعل",
+"ar": "يكسر",
+"ex": "El niño rompió el vaso.",
+"exar": "الطفل كسر الكوباية.",
+"a": "w-romper",
+"s": "s-el-nino-rompio-el-vaso"
+},
+{
+"es": "sacar dinero de la cuenta",
+"pron": "ساكار دينيرو دي لا كوينتا",
+"pos": "تعبير",
+"ar": "يسحب فلوس من الحساب",
+"ex": "Saqué dinero de la cuenta.",
+"exar": "سحبت فلوس من الحساب.",
+"a": "w-sacar-dinero-de-la-cuenta",
+"s": "s-saque-dinero-de-la-cuenta"
+},
+{
+"es": "sacar la basura",
+"pron": "ساكار لا باسورا",
+"pos": "تعبير",
+"ar": "يطلع الزبالة",
+"ex": "Saca la basura antes de dormir.",
+"exar": "طلّع الزبالة قبل النوم.",
+"a": "w-sacar-la-basura",
+"s": "s-saca-la-basura-antes-de-dormir"
+},
+{
+"es": "saltar",
+"pron": "سالتار",
+"pos": "فعل",
+"ar": "ينط",
+"ex": "El niño salta en el sofá.",
+"exar": "الطفل بينط على الكنبة.",
+"a": "w-saltar",
+"s": "s-el-nino-salta-en-el-sofa"
+},
+{
+"es": "secar",
+"pron": "سيكار",
+"pos": "فعل",
+"ar": "ينشف",
+"ex": "Seca los platos con un trapo.",
+"exar": "نشّف الأطباق بفوطة.",
+"a": "w-secar",
+"s": "s-seca-los-platos-con-un-trapo"
+},
+{
+"es": "seguir + gerundio",
+"pron": "سيغير",
+"pos": "تعبير",
+"ar": "يفضل يعمل حاجة",
+"ex": "Sigo estudiando español.",
+"exar": "لسه بدرس إسباني.",
+"a": "w-seguir-gerundio",
+"s": "s-sigo-estudiando-espanol"
+}
+]
+},
+{
+"id": "b1-verbos-16",
+"title": "أفعال وتراكيب",
+"intro": "أفعال وتعبيرات: يقعد حد، يفصل، يخدم، يجمع، ويتمشى على الشط.",
+"words": [
+{
+"es": "sentar",
+"pron": "سينتار",
+"pos": "فعل",
+"ar": "يقعد/يناسب",
+"ex": "Siéntate aquí, por favor.",
+"exar": "اقعد هنا لو سمحت.",
+"a": "w-sentar",
+"s": "s-sientate-aqui-por-favor"
+},
+{
+"es": "separar",
+"pron": "سيبارار",
+"pos": "فعل",
+"ar": "يفصل",
+"ex": "Separa la ropa blanca.",
+"exar": "افصل الهدوم البيضا.",
+"a": "w-separar",
+"s": "s-separa-la-ropa-blanca"
+},
+{
+"es": "ser aficionado a",
+"pron": "سير أفيثيونادو آ",
+"pos": "تعبير",
+"ar": "يكون من محبي",
+"ex": "Soy aficionado a la fotografía.",
+"exar": "أنا من محبي التصوير.",
+"a": "w-ser-aficionado-a",
+"s": "s-soy-aficionado-a-la-fotografia"
+},
+{
+"es": "servir",
+"pron": "سيربير",
+"pos": "فعل",
+"ar": "يخدم/يقدم",
+"ex": "Esto sirve para cortar pan.",
+"exar": "ده بيستخدم لتقطيع العيش.",
+"a": "w-servir",
+"s": "s-esto-sirve-para-cortar-pan"
+},
+{
+"es": "sumar",
+"pron": "سومار",
+"pos": "فعل",
+"ar": "يجمع",
+"ex": "Suma estos números.",
+"exar": "اجمع الأرقام دي.",
+"a": "w-sumar",
+"s": "s-suma-estos-numeros"
+},
+{
+"es": "tender la ropa",
+"pron": "تيندير لا روبا",
+"pos": "تعبير",
+"ar": "ينشر الغسيل",
+"ex": "Tiendo la ropa en la terraza.",
+"exar": "بنشر الغسيل على السطوح.",
+"a": "w-tender-la-ropa",
+"s": "s-tiendo-la-ropa-en-la-terraza"
+},
+{
+"es": "pasarlo bien",
+"pron": "باسارلو بيين",
+"pos": "تعبير",
+"ar": "ينبسط",
+"ex": "Lo pasamos muy bien en la playa.",
+"exar": "انبسطنا أوي على الشط.",
+"a": "w-pasarlo-bien",
+"s": "s-lo-pasamos-muy-bien-en-la-playa"
+},
+{
+"es": "pasear por la orilla",
+"pron": "باسييار بور لا أورييا",
+"pos": "تعبير",
+"ar": "يتمشى على الشط",
+"ex": "Paseamos por la orilla del mar.",
+"exar": "اتمشينا على شط البحر.",
+"a": "w-pasear-por-la-orilla",
+"s": "s-paseamos-por-la-orilla-del-mar"
+}
+]
+},
+{
+"id": "b1-trabajo-8",
+"title": "شغل ومهن",
+"intro": "كلام الشغل والمهن: الوظيفة، الترقية، المحاسب، والسكرتيرة.",
+"words": [
+{
+"es": "el puesto de trabajo",
+"pron": "إل بوستو دي تراباخو",
+"pos": "تعبير",
+"ar": "الوظيفة",
+"ex": "Es un puesto de trabajo fijo.",
+"exar": "دي وظيفة ثابتة.",
+"a": "w-el-puesto-de-trabajo",
+"s": "s-es-un-puesto-de-trabajo-fijo"
+},
+{
+"es": "la posibilidad de promoción",
+"pron": "لا بوسيبيليداد دي بروموثيون",
+"pos": "تعبير",
+"ar": "فرصة الترقية",
+"ex": "La empresa ofrece posibilidad de promoción.",
+"exar": "الشركة بتوفر فرصة ترقية.",
+"a": "w-la-posibilidad-de-promocion",
+"s": "s-la-empresa-ofrece-posibilidad-de-promocion"
+},
+{
+"es": "el responsable de ventas",
+"pron": "إل ريسبونسابلي دي بينتاس",
+"pos": "تعبير",
+"ar": "مسؤول المبيعات",
+"ex": "El responsable de ventas está de viaje.",
+"exar": "مسؤول المبيعات في سفر.",
+"a": "w-el-responsable-de-ventas",
+"s": "s-el-responsable-de-ventas-esta-de-viaje"
+},
+{
+"es": "la secretaria",
+"pron": "لا سيكريتاريا",
+"pos": "اسم",
+"ar": "السكرتيرة",
+"ex": "La secretaria organiza las citas.",
+"exar": "السكرتيرة بتنظم المواعيد.",
+"a": "w-la-secretaria",
+"s": "s-la-secretaria-organiza-las-citas"
+},
+{
+"es": "la recepcionista",
+"pron": "لا ريثيبثيونيستا",
+"pos": "اسم",
+"ar": "موظف الاستقبال",
+"ex": "La recepcionista me dio la llave.",
+"exar": "موظفة الاستقبال أدتني المفتاح.",
+"a": "w-la-recepcionista",
+"s": "s-la-recepcionista-me-dio-la-llave"
+},
+{
+"es": "el portero",
+"pron": "إل بورتيرو",
+"pos": "اسم",
+"ar": "البواب/حارس المرمى",
+"ex": "El portero del edificio es amable.",
+"exar": "بواب العمارة لطيف.",
+"a": "w-el-portero",
+"s": "s-el-portero-del-edificio-es-amable"
+},
+{
+"es": "el psicólogo",
+"pron": "إل بسيكولوغو",
+"pos": "اسم",
+"ar": "الأخصائي النفسي",
+"ex": "Va al psicólogo una vez al mes.",
+"exar": "بيروح للأخصائي النفسي مرة في الشهر.",
+"a": "w-el-psicologo",
+"s": "s-va-al-psicologo-una-vez-al-mes"
+},
+{
+"es": "el químico",
+"pron": "إل كيميكو",
+"pos": "اسم",
+"ar": "الكيميائي",
+"ex": "El químico trabaja en un laboratorio.",
+"exar": "الكيميائي بيشتغل في معمل.",
+"a": "w-el-quimico",
+"s": "s-el-quimico-trabaja-en-un-laboratorio"
+},
+{
+"es": "el sociólogo",
+"pron": "إل سوثيولوغو",
+"pos": "اسم",
+"ar": "عالم الاجتماع",
+"ex": "El sociólogo estudia la familia.",
+"exar": "عالم الاجتماع بيدرس العيلة.",
+"a": "w-el-sociologo",
+"s": "s-el-sociologo-estudia-la-familia"
+},
+{
+"es": "el sacerdote",
+"pron": "إل ساثيردوتي",
+"pos": "اسم",
+"ar": "الكاهن",
+"ex": "El sacerdote habló con los vecinos.",
+"exar": "الكاهن اتكلم مع الجيران.",
+"a": "w-el-sacerdote",
+"s": "s-el-sacerdote-hablo-con-los-vecinos"
+}
+]
+},
+{
+"id": "b1-casa-8",
+"title": "حاجات وأدوات",
+"intro": "حاجات بتستخدمها في البيت: كيس النوم، السيشوار، الطاسة، والماوس.",
+"words": [
+{
+"es": "el saco de dormir",
+"pron": "إل ساكو دي دورمير",
+"pos": "تعبير",
+"ar": "كيس النوم",
+"ex": "Lleva un saco de dormir al camping.",
+"exar": "خد كيس نوم للكامبينج.",
+"a": "w-el-saco-de-dormir",
+"s": "s-lleva-un-saco-de-dormir-al-camping"
+},
+{
+"es": "el secador de pelo",
+"pron": "إل سيكادور دي بيلو",
+"pos": "تعبير",
+"ar": "السيشوار",
+"ex": "El secador de pelo no funciona.",
+"exar": "السيشوار مش شغال.",
+"a": "w-el-secador-de-pelo",
+"s": "s-el-secador-de-pelo-no-funciona"
+},
+{
+"es": "la sartén",
+"pron": "لا سارتين",
+"pos": "اسم",
+"ar": "الطاسة",
+"ex": "Fríe el huevo en la sartén.",
+"exar": "اقلي البيضة في الطاسة.",
+"a": "w-la-sarten",
+"s": "s-frie-el-huevo-en-la-sarten"
+},
+{
+"es": "el ratón",
+"pron": "إل راتون",
+"pos": "اسم",
+"ar": "الماوس/الفأر",
+"ex": "El ratón no tiene pilas.",
+"exar": "الماوس بطاريته خلصت.",
+"a": "w-el-raton",
+"s": "s-el-raton-no-tiene-pilas"
+},
+{
+"es": "el rollo",
+"pron": "إل رويو",
+"pos": "اسم",
+"ar": "الرول",
+"ex": "Necesito un rollo de papel.",
+"exar": "محتاج رول ورق.",
+"a": "w-el-rollo",
+"s": "s-necesito-un-rollo-de-papel"
+},
+{
+"es": "la seda",
+"pron": "لا سيدا",
+"pos": "اسم",
+"ar": "الحرير",
+"ex": "La blusa es de seda.",
+"exar": "البلوزة حرير.",
+"a": "w-la-seda",
+"s": "s-la-blusa-es-de-seda"
+},
+{
+"es": "la plata",
+"pron": "لا بلاتا",
+"pos": "اسم",
+"ar": "الفضة",
+"ex": "El anillo es de plata.",
+"exar": "الخاتم فضة.",
+"a": "w-la-plata",
+"s": "s-el-anillo-es-de-plata"
+},
+{
+"es": "el oro",
+"pron": "إل أورو",
+"pos": "اسم",
+"ar": "الدهب",
+"ex": "El oro está caro ahora.",
+"exar": "الدهب غالي دلوقتي.",
+"a": "w-el-oro",
+"s": "s-el-oro-esta-caro-ahora"
+},
+{
+"es": "la piedra",
+"pron": "لا بييدرا",
+"pos": "اسم",
+"ar": "الحجر",
+"ex": "Tiró una piedra al agua.",
+"exar": "رمى حجر في الماية.",
+"a": "w-la-piedra",
+"s": "s-tiro-una-piedra-al-agua"
+},
+{
+"es": "la pintura",
+"pron": "لا بينتورا",
+"pos": "اسم",
+"ar": "الدهان/اللوحة",
+"ex": "La pintura de la pared está vieja.",
+"exar": "دهان الحيطة قديم.",
+"a": "w-la-pintura",
+"s": "s-la-pintura-de-la-pared-esta-vieja"
+}
+]
+},
+{
+"id": "b1-comida-5",
+"title": "طعم وأكل",
+"intro": "كلام الطعم والأكل: مالح، حار، والسجق الإسباني.",
+"words": [
+{
+"es": "el salchichón",
+"pron": "إل سالتشيتشون",
+"pos": "اسم",
+"ar": "السجق الإسباني",
+"ex": "El salchichón se corta fino.",
+"exar": "السجق بيتقطع رفيع.",
+"a": "w-el-salchichon",
+"s": "s-el-salchichon-se-corta-fino"
+},
+{
+"es": "la piña",
+"pron": "لا بينيا",
+"pos": "اسم",
+"ar": "الأناناس",
+"ex": "La piña está dulce.",
+"exar": "الأناناس حلو.",
+"a": "w-la-pina",
+"s": "s-la-pina-esta-dulce"
+},
+{
+"es": "salado",
+"pron": "سالادو",
+"pos": "صفة",
+"ar": "مالح",
+"ex": "La sopa está muy salada.",
+"exar": "الشوربة مالحنة أوي.",
+"a": "w-salado",
+"s": "s-la-sopa-esta-muy-salada"
+},
+{
+"es": "picante",
+"pron": "بيكانتي",
+"pos": "صفة",
+"ar": "حار",
+"ex": "No me gusta la comida picante.",
+"exar": "مش بحب الأكل الحار.",
+"a": "w-picante",
+"s": "s-no-me-gusta-la-comida-picante"
+},
+{
+"es": "la proteína",
+"pron": "لا بروتيينا",
+"pos": "اسم",
+"ar": "البروتين",
+"ex": "El pollo tiene mucha proteína.",
+"exar": "الفراخ فيها بروتين كتير.",
+"a": "w-la-proteina",
+"s": "s-el-pollo-tiene-mucha-proteina"
+}
+]
+},
+{
+"id": "b1-viaje-8",
+"title": "رحلات وطبيعة",
+"intro": "كلام الرحلات: الكانوي، الباراشوت، محمية الغابة، والزحلف.",
+"words": [
+{
+"es": "la nevera portátil",
+"pron": "لا نيبيرا بورتاتيل",
+"pos": "تعبير",
+"ar": "التلاجة الصغيرة",
+"ex": "Llevamos una nevera portátil a la playa.",
+"exar": "خدنا تلاجة صغيرة على الشط.",
+"a": "w-la-nevera-portatil",
+"s": "s-llevamos-una-nevera-portatil-a-la-playa"
+},
+{
+"es": "la piragua",
+"pron": "لا بيراغوا",
+"pos": "اسم",
+"ar": "الكانوي",
+"ex": "Alquilamos una piragua en el río.",
+"exar": "استأجرنا كانوي في النهر.",
+"a": "w-la-piragua",
+"s": "s-alquilamos-una-piragua-en-el-rio"
+},
+{
+"es": "el parapente",
+"pron": "إل بارابينتي",
+"pos": "اسم",
+"ar": "الباراشوت الشراعي",
+"ex": "Hizo parapente en los Alpes.",
+"exar": "عمل باراشوت في جبال الألب.",
+"a": "w-el-parapente",
+"s": "s-hizo-parapente-en-los-alpes"
+},
+{
+"es": "la plaza de toros",
+"pron": "لا بلاثا دي توروس",
+"pos": "تعبير",
+"ar": "حلبة الثيران",
+"ex": "La plaza de toros es un monumento.",
+"exar": "حلبة الثيران أثر.",
+"a": "w-la-plaza-de-toros",
+"s": "s-la-plaza-de-toros-es-un-monumento"
+},
+{
+"es": "el plano turístico",
+"pron": "إل بلانو توريستيكو",
+"pos": "تعبير",
+"ar": "خريطة سياحية",
+"ex": "Pide un plano turístico en la oficina.",
+"exar": "اطلب خريطة سياحية من المكتب.",
+"a": "w-el-plano-turistico",
+"s": "s-pide-un-plano-turistico-en-la-oficina"
+},
+{
+"es": "la salida de emergencia",
+"pron": "لا ساليدا دي إيميرخينثيا",
+"pos": "تعبير",
+"ar": "مخرج الطوارئ",
+"ex": "La salida de emergencia está al fondo.",
+"exar": "مخرج الطوارئ في الآخر.",
+"a": "w-la-salida-de-emergencia",
+"s": "s-la-salida-de-emergencia-esta-al-fondo"
+},
+{
+"es": "el seguro médico",
+"pron": "إل سيغورو ميديكو",
+"pos": "تعبير",
+"ar": "التأمين الطبي",
+"ex": "Tengo un seguro médico privado.",
+"exar": "معايا تأمين طبي خاص.",
+"a": "w-el-seguro-medico",
+"s": "s-tengo-un-seguro-medico-privado"
+},
+{
+"es": "la selva",
+"pron": "لا سيلبا",
+"pos": "اسم",
+"ar": "الغابة الاستوائية",
+"ex": "La selva tiene mucha humedad.",
+"exar": "الغابة رطوبتها عالية.",
+"a": "w-la-selva",
+"s": "s-la-selva-tiene-mucha-humedad"
+},
+{
+"es": "el reptil",
+"pron": "إل ريبتيل",
+"pos": "اسم",
+"ar": "الزواحف",
+"ex": "El lagarto es un reptil.",
+"exar": "البرص من الزواحف.",
+"a": "w-el-reptil",
+"s": "s-el-lagarto-es-un-reptil"
+},
+{
+"es": "la serpiente",
+"pron": "لا سيربيينتي",
+"pos": "اسم",
+"ar": "الثعبان",
+"ex": "Hay serpientes en el campo.",
+"exar": "فيه تعابين في الريف.",
+"a": "w-la-serpiente",
+"s": "s-hay-serpientes-en-el-campo"
+}
+]
+},
+{
+"id": "b1-sociedad-7",
+"title": "دولة ومجتمع",
+"intro": "كلام الدولة والمجتمع: المنظمة، الأمم المتحدة، المقاطعة، ومجلس الشيوخ.",
+"words": [
+{
+"es": "la organización",
+"pron": "لا أورغانيثاثيون",
+"pos": "اسم",
+"ar": "المنظمة",
+"ex": "Trabaja en una organización cultural.",
+"exar": "بيشتغل في منظمة ثقافية.",
+"a": "w-la-organizacion",
+"s": "s-trabaja-en-una-organizacion-cultural"
+},
+{
+"es": "la ONU",
+"pron": "لا أونو",
+"pos": "اسم",
+"ar": "الأمم المتحدة",
+"ex": "La ONU publicó un informe.",
+"exar": "الأمم المتحدة نشرت تقرير.",
+"a": "w-la-onu",
+"s": "s-la-onu-publico-un-informe"
+},
+{
+"es": "la población",
+"pron": "لا بوبلاثيون",
+"pos": "اسم",
+"ar": "السكان",
+"ex": "La población crece cada año.",
+"exar": "السكان بيزيدوا كل سنة.",
+"a": "w-la-poblacion",
+"s": "s-la-poblacion-crece-cada-ano"
+},
+{
+"es": "la prensa",
+"pron": "لا برينسا",
+"pos": "اسم",
+"ar": "الصحافة",
+"ex": "La prensa habló del caso.",
+"exar": "الصحافة اتكلمت عن القضية.",
+"a": "w-la-prensa",
+"s": "s-la-prensa-hablo-del-caso"
+},
+{
+"es": "el premio",
+"pron": "إل بريميو",
+"pos": "اسم",
+"ar": "الجائزة",
+"ex": "Ganó el premio de literatura.",
+"exar": "كسب جايزة الأدب.",
+"a": "w-el-premio",
+"s": "s-gano-el-premio-de-literatura"
+},
+{
+"es": "el protagonista",
+"pron": "إل بروتاغونيستا",
+"pos": "اسم",
+"ar": "البطل/الشخصية الرئيسية",
+"ex": "El protagonista es un niño.",
+"exar": "البطل طفل.",
+"a": "w-el-protagonista",
+"s": "s-el-protagonista-es-un-nino"
+},
+{
+"es": "la provincia",
+"pron": "لا بروبينثيا",
+"pos": "اسم",
+"ar": "المقاطعة",
+"ex": "Vive en una provincia del sur.",
+"exar": "عايش في مقاطعة في الجنوب.",
+"a": "w-la-provincia",
+"s": "s-vive-en-una-provincia-del-sur"
+},
+{
+"es": "la república",
+"pron": "لا ريبوبليكا",
+"pos": "اسم",
+"ar": "الجمهورية",
+"ex": "Francia es una república.",
+"exar": "فرنسا جمهورية.",
+"a": "w-la-republica",
+"s": "s-francia-es-una-republica"
+},
+{
+"es": "el senado",
+"pron": "إل سينادو",
+"pos": "اسم",
+"ar": "مجلس الشيوخ",
+"ex": "El senado votó en contra.",
+"exar": "مجلس الشيوخ صوّت ضد.",
+"a": "w-el-senado",
+"s": "s-el-senado-voto-en-contra"
+},
+{
+"es": "la riqueza",
+"pron": "لا ريكيثا",
+"pos": "اسم",
+"ar": "الثروة",
+"ex": "La riqueza está mal repartida.",
+"exar": "الثروة موزعة غلط.",
+"a": "w-la-riqueza",
+"s": "s-la-riqueza-esta-mal-repartida"
+}
+]
+},
+{
+"id": "b1-cultura-4",
+"title": "ثقافة وإعلام",
+"intro": "كلام الثقافة: القصيدة، الشاعر، المسلسل، والإعلان.",
+"words": [
+{
+"es": "el poema",
+"pron": "إل بويما",
+"pos": "اسم",
+"ar": "القصيدة",
+"ex": "Recita un poema de Lorca.",
+"exar": "بيلقي قصيدة للوركا.",
+"a": "w-el-poema",
+"s": "s-recita-un-poema-de-lorca"
+},
+{
+"es": "el poeta",
+"pron": "إل بويتا",
+"pos": "اسم",
+"ar": "الشاعر",
+"ex": "El poeta vive en Granada.",
+"exar": "الشاعر عايش في غرناطة.",
+"a": "w-el-poeta",
+"s": "s-el-poeta-vive-en-granada"
+},
+{
+"es": "la serie",
+"pron": "لا سيري",
+"pos": "اسم",
+"ar": "المسلسل",
+"ex": "Estamos viendo una serie nueva.",
+"exar": "بنشوف مسلسل جديد.",
+"a": "w-la-serie",
+"s": "s-estamos-viendo-una-serie-nueva"
+},
+{
+"es": "el póster",
+"pron": "إل بوستر",
+"pos": "اسم",
+"ar": "البوستر",
+"ex": "Puso un póster en la pared.",
+"exar": "حط بوستر على الحيطة.",
+"a": "w-el-poster",
+"s": "s-puso-un-poster-en-la-pared"
+},
+{
+"es": "la química",
+"pron": "لا كيميكا",
+"pos": "اسم",
+"ar": "الكيمياء",
+"ex": "La química es difícil pero útil.",
+"exar": "الكيمياء صعبة بس مفيدة.",
+"a": "w-la-quimica",
+"s": "s-la-quimica-es-dificil-pero-util"
+},
+{
+"es": "el símbolo",
+"pron": "إل سيمبولو",
+"pos": "اسم",
+"ar": "الرمز",
+"ex": "La paloma es un símbolo de paz.",
+"exar": "الحمامة رمز سلام.",
+"a": "w-el-simbolo",
+"s": "s-la-paloma-es-un-simbolo-de-paz"
+},
+{
+"es": "la sociología",
+"pron": "لا سوثيولوخيا",
+"pos": "اسم",
+"ar": "علم الاجتماع",
+"ex": "Estudia sociología en Madrid.",
+"exar": "بيدرس علم اجتماع في مدريد.",
+"a": "w-la-sociologia",
+"s": "s-estudia-sociologia-en-madrid"
+},
+{
+"es": "el periodismo",
+"pron": "إل بيريوديسمو",
+"pos": "اسم",
+"ar": "الصحافة (المهنة)",
+"ex": "Estudia periodismo.",
+"exar": "بيدرس صحافة.",
+"a": "w-el-periodismo",
+"s": "s-estudia-periodismo"
+}
+]
+},
+{
+"id": "b1-adjetivos-7",
+"title": "صفات وأصول",
+"intro": "صفات بتحكم بيها: غربي، شرقي، منظّم، وأصلي.",
+"words": [
+{
+"es": "occidental",
+"pron": "أوكثيدينتال",
+"pos": "صفة",
+"ar": "غربي",
+"ex": "Es cultura occidental.",
+"exar": "دي ثقافة غربية.",
+"a": "w-occidental",
+"s": "s-es-cultura-occidental"
+},
+{
+"es": "oriental",
+"pron": "أورينتال",
+"pos": "صفة",
+"ar": "شرقي",
+"ex": "Me gusta la comida oriental.",
+"exar": "بيعجبني الأكل الشرقي.",
+"a": "w-oriental",
+"s": "s-me-gusta-la-comida-oriental"
+},
+{
+"es": "ordenado",
+"pron": "أوردينادو",
+"pos": "صفة",
+"ar": "منظّم",
+"ex": "Su cuarto está ordenado.",
+"exar": "أوضته منظّمة.",
+"a": "w-ordenado",
+"s": "s-su-cuarto-esta-ordenado"
+},
+{
+"es": "organizado",
+"pron": "أورغانيثادو",
+"pos": "صفة",
+"ar": "منظّم/مرتّب",
+"ex": "Es una persona organizada.",
+"exar": "ده شخص منظّم.",
+"a": "w-organizado",
+"s": "s-es-una-persona-organizada"
+},
+{
+"es": "original",
+"pron": "أوريخينال",
+"pos": "صفة",
+"ar": "أصلي/مبتكر",
+"ex": "Es una idea original.",
+"exar": "دي فكرة مبتكرة.",
+"a": "w-original",
+"s": "s-es-una-idea-original"
+},
+{
+"es": "ortodoxo",
+"pron": "أورتودوكسو",
+"pos": "صفة",
+"ar": "أرثوذكسي/تقليدي",
+"ex": "Es un método ortodoxo.",
+"exar": "دي طريقة تقليدية.",
+"a": "w-ortodoxo",
+"s": "s-es-un-metodo-ortodoxo"
+},
+{
+"es": "práctico",
+"pron": "براكتيكو",
+"pos": "صفة",
+"ar": "عملي",
+"ex": "Es un curso práctico.",
+"exar": "ده كورس عملي.",
+"a": "w-practico",
+"s": "s-es-un-curso-practico"
+},
+{
+"es": "precioso",
+"pron": "بريثيوسو",
+"pos": "صفة",
+"ar": "جميل أوي",
+"ex": "El pueblo es precioso.",
+"exar": "البلد جميل أوي.",
+"a": "w-precioso",
+"s": "s-el-pueblo-es-precioso"
+},
+{
+"es": "preparado",
+"pron": "بريبارادو",
+"pos": "صفة",
+"ar": "مستعد/مجهّز",
+"ex": "Estoy preparado para el examen.",
+"exar": "أنا مستعد للامتحان.",
+"a": "w-preparado",
+"s": "s-estoy-preparado-para-el-examen"
+},
+{
+"es": "privado",
+"pron": "بريبادو",
+"pos": "صفة",
+"ar": "خاص",
+"ex": "Es una fiesta privada.",
+"exar": "دي حفلة خاصة.",
+"a": "w-privado",
+"s": "s-es-una-fiesta-privada"
+},
+{
+"es": "profundo",
+"pron": "بروفوندو",
+"pos": "صفة",
+"ar": "عميق",
+"ex": "El río es muy profundo.",
+"exar": "النهر عميق أوي.",
+"a": "w-profundo",
+"s": "s-el-rio-es-muy-profundo"
+},
+{
+"es": "publicitario",
+"pron": "بوبليثيتاريو",
+"pos": "صفة",
+"ar": "إعلاني",
+"ex": "Es un cartel publicitario.",
+"exar": "ده ملصق إعلاني.",
+"a": "w-publicitario",
+"s": "s-es-un-cartel-publicitario"
+}
+]
+},
+{
+"id": "b1-adjetivos-8",
+"title": "صفات للوصف",
+"intro": "صفات كمان: دقيق في المواعيد، نادر، بسيط، وهادي.",
+"words": [
+{
+"es": "puntual",
+"pron": "بونتوال",
+"pos": "صفة",
+"ar": "دقيق في المواعيد",
+"ex": "El tren es puntual.",
+"exar": "القطر دقيق.",
+"a": "w-puntual",
+"s": "s-el-tren-es-puntual"
+},
+{
+"es": "raro",
+"pron": "رارو",
+"pos": "صفة",
+"ar": "غريب/نادر",
+"ex": "Es raro que no llame.",
+"exar": "غريب إنه مابيتصلش.",
+"a": "w-raro",
+"s": "s-es-raro-que-no-llame"
+},
+{
+"es": "real",
+"pron": "ريال",
+"pos": "صفة",
+"ar": "حقيقي",
+"ex": "Es una historia real.",
+"exar": "دي قصة حقيقية.",
+"a": "w-real",
+"s": "s-es-una-historia-real"
+},
+{
+"es": "realista",
+"pron": "رياليستا",
+"pos": "صفة",
+"ar": "واقعي",
+"ex": "Sé realista, no es posible.",
+"exar": "خليك واقعي، ده مش ممكن.",
+"a": "w-realista",
+"s": "s-se-realista-no-es-posible"
+},
+{
+"es": "rectangular",
+"pron": "ريكدانغولار",
+"pos": "صفة",
+"ar": "مستطيل",
+"ex": "La mesa es rectangular.",
+"exar": "الترابيزة مستطيلة.",
+"a": "w-rectangular",
+"s": "s-la-mesa-es-rectangular"
+},
+{
+"es": "regional",
+"pron": "ريخيونال",
+"pos": "صفة",
+"ar": "إقليمي",
+"ex": "Es un plato regional.",
+"exar": "ده أكل إقليمي.",
+"a": "w-regional",
+"s": "s-es-un-plato-regional"
+},
+{
+"es": "rizado",
+"pron": "ريثادو",
+"pos": "صفة",
+"ar": "مموّج",
+"ex": "Tiene el pelo rizado.",
+"exar": "شعره مموّج.",
+"a": "w-rizado",
+"s": "s-tiene-el-pelo-rizado"
+},
+{
+"es": "ruidoso",
+"pron": "رويدوسو",
+"pos": "صفة",
+"ar": "دوشة",
+"ex": "El barrio es ruidoso.",
+"exar": "الحي فيه دوشة.",
+"a": "w-ruidoso",
+"s": "s-el-barrio-es-ruidoso"
+},
+{
+"es": "sencillo",
+"pron": "سينثييو",
+"pos": "صفة",
+"ar": "بسيط",
+"ex": "El examen fue sencillo.",
+"exar": "الامتحان كان بسيط.",
+"a": "w-sencillo",
+"s": "s-el-examen-fue-sencillo"
+},
+{
+"es": "silencioso",
+"pron": "سيلينثيوسو",
+"pos": "صفة",
+"ar": "هادي",
+"ex": "El barrio es silencioso.",
+"exar": "الحي هادي.",
+"a": "w-silencioso",
+"s": "s-el-barrio-es-silencioso"
+}
+]
+},
+{
+"id": "b1-expresiones-3",
+"title": "تعبيرات وحالات",
+"intro": "تعبيرات كاملة: شوية شوية، في الوقت الحالي، ووجهة نظر.",
+"words": [
+{
+"es": "poco a poco",
+"pron": "بوكو آ بوكو",
+"pos": "تعبير",
+"ar": "شوية شوية",
+"ex": "Poco a poco aprendo más.",
+"exar": "شوية شوية بتعلم أكتر.",
+"a": "w-poco-a-poco",
+"s": "s-poco-a-poco-aprendo-mas"
+},
+{
+"es": "por el momento",
+"pron": "بور إل مومينتو",
+"pos": "تعبير",
+"ar": "في الوقت الحالي",
+"ex": "Por el momento no hay plazas.",
+"exar": "في الوقت الحالي مفيش أماكن.",
+"a": "w-por-el-momento",
+"s": "s-por-el-momento-no-hay-plazas"
+},
+{
+"es": "por suerte",
+"pron": "بور سويرتي",
+"pos": "تعبير",
+"ar": "لحسن الحظ",
+"ex": "Por suerte llegamos a tiempo.",
+"exar": "لحسن الحظ وصلنا في الوقت.",
+"a": "w-por-suerte",
+"s": "s-por-suerte-llegamos-a-tiempo"
+},
+{
+"es": "por último",
+"pron": "بور أولتيمو",
+"pos": "تعبير",
+"ar": "وأخيراً",
+"ex": "Por último, gracias a todos.",
+"exar": "وأخيراً، شكراً للكل.",
+"a": "w-por-ultimo",
+"s": "s-por-ultimo-gracias-a-todos"
+},
+{
+"es": "sin parar",
+"pron": "سين بارار",
+"pos": "تعبير",
+"ar": "من غير ما يوقف",
+"ex": "Llovió sin parar todo el día.",
+"exar": "شتت طول اليوم من غير ما تقف.",
+"a": "w-sin-parar",
+"s": "s-llovio-sin-parar-todo-el-dia"
+},
+{
+"es": "nada de",
+"pron": "نادا دي",
+"pos": "تعبير",
+"ar": "مفيش خالص",
+"ex": "Nada de fumar aquí.",
+"exar": "مفيش تدخين هنا خالص.",
+"a": "w-nada-de",
+"s": "s-nada-de-fumar-aqui"
+},
+{
+"es": "el punto de vista",
+"pron": "إل بونتو دي بيستا",
+"pos": "تعبير",
+"ar": "وجهة النظر",
+"ex": "Desde mi punto de vista, es mejor esperar.",
+"exar": "من وجهة نظري، الأحسن نستنى.",
+"a": "w-el-punto-de-vista",
+"s": "s-desde-mi-punto-de-vista-es-mejor-esperar"
+},
+{
+"es": "el sentimiento",
+"pron": "إل سينتيميينتو",
+"pos": "اسم",
+"ar": "الإحساس",
+"ex": "Es un sentimiento difícil de explicar.",
+"exar": "ده إحساس صعب يتشرح.",
+"a": "w-el-sentimiento",
+"s": "s-es-un-sentimiento-dificil-de-explicar"
+},
+{
+"es": "el silencio",
+"pron": "إل سيلينثيو",
+"pos": "اسم",
+"ar": "السكوت",
+"ex": "El silencio en la sala era total.",
+"exar": "السكوت في القاعة كان كامل.",
+"a": "w-el-silencio",
+"s": "s-el-silencio-en-la-sala-era-total"
+},
+{
+"es": "la realidad",
+"pron": "لا ريالidad",
+"pos": "اسم",
+"ar": "الواقع",
+"ex": "La realidad es más complicada.",
+"exar": "الواقع أعقد.",
+"a": "w-la-realidad",
+"s": "s-la-realidad-es-mas-complicada"
 }
 ]
 }
