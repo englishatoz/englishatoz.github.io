@@ -1,0 +1,277 @@
+[
+{
+"id": "mercado-semana",
+"title": "سوق السبت",
+"intro": "نص قصير عن سوق أسبوعي. اقرأه مرة بسرعة ومرة تانية وإنت بتدور على التفاصيل.",
+"lv": "A2",
+"text": "Todos los sábados voy al mercado de mi barrio. Abre a las ocho y cierra a las dos. Compro fruta, verdura y queso. El pescado es más fresco que en el supermercado, pero un poco más caro. La semana pasada compré un kilo de naranjas por dos euros. Siempre llevo mi propia bolsa porque allí no dan bolsas de plástico.",
+"gloss": [
+[
+"verdura",
+"خضار"
+],
+[
+"queso",
+"جبنة"
+],
+[
+"propia bolsa",
+"كيس بتاعي"
+]
+],
+"qs": [
+{
+"q": "السوق بيفتح الساعة كام؟",
+"opts": [
+"تمانبة",
+"تسعة",
+"سبعة"
+],
+"a": 0,
+"why": "النص بيقول «Abre a las ocho» يعني بيفتح تمانية."
+},
+{
+"q": "السمك في السوق شكله إيه؟",
+"opts": [
+"أطزج بس أغلى شوية",
+"أرخص بس أقل جودة",
+"زي السوبر ماركت بالظبط"
+],
+"a": 0,
+"why": "النص بيقول «más fresco que en el supermercado, pero un poco más caro» يعني أطزج بس أغلى شوية."
+},
+{
+"q": "ليه بياخد كيس معاه؟",
+"opts": [
+"لأن السوق مش بيدي أكياس بلاستيك",
+"لأن الأكياس غالية",
+"لأنه بينسى الفلوس"
+],
+"a": 0,
+"why": "النص بيقول «no dan bolsas de plástico» يعني مش بيدوا أكياس بلاستيك."
+}
+],
+"a": "rt-mercado-semana",
+"s": "rt-mercado-semana-slow"
+},
+{
+"id": "correo-amiga",
+"title": "إيميل من صاحبة",
+"intro": "إيميل قصير من صاحبة بتدعوك لزيارتها. ركّز على الميعاد والتفاصيل العملية.",
+"lv": "A2",
+"text": "Hola Karim: ¿Cómo estás? Te escribo porque en mayo me mudo a una casa nueva, cerca del río. Tiene tres habitaciones y un jardín pequeño. La fiesta de inauguración es el sábado 12, a partir de las siete. Ven si puedes, y trae a tu hermano también. No hace falta traer nada, yo preparo la comida. Solo dime antes del jueves si vienes, para comprar lo necesario. Un abrazo, Lucía.",
+"gloss": [
+[
+"me mudo",
+"بنقل سكني"
+],
+[
+"jardín",
+"جنينة"
+],
+[
+"no hace falta",
+"مش لازم"
+]
+],
+"qs": [
+{
+"q": "لوسيا بتنقل إمتى؟",
+"opts": [
+"في مايو",
+"في مارس",
+"السبت الجاي"
+],
+"a": 0,
+"why": "كتبت «en mayo me mudo» يعني في مايو هتنقل."
+},
+{
+"q": "الحفلة يوم إيه؟",
+"opts": [
+"السبت ١٢",
+"الخميس ١٢",
+"السبت ٧"
+],
+"a": 0,
+"why": "كتبت «el sábado 12» والسبعة دي ساعة البداية مش التاريخ."
+},
+{
+"q": "لوسيا طلبت منه يعمل إيه؟",
+"opts": [
+"يقولها قبل الخميس إذا كان جاي",
+"يجيب الأكل معاه",
+"يجيب هدية"
+],
+"a": 0,
+"why": "كتبت «dime antes del jueves si vienes» يعني قولّي قبل الخميس لو جاي."
+}
+],
+"a": "rt-correo-amiga",
+"s": "rt-correo-amiga-slow"
+},
+{
+"id": "blog-ciudad",
+"title": "مدونة: أول شهر في مدينة جديدة",
+"intro": "نص عن الانتقال لمدينة جديدة. مفردات مفيدة لو انت مسافر أو بتنقل.",
+"lv": "A2",
+"text": "Cuando llegué a Granada, no conocía a nadie. Los primeros días fueron difíciles: no encontraba trabajo y el piso era muy pequeño. Pero poco a poco las cosas mejoraron. Ahora tengo dos amigos del curso de español y trabajo en una tienda del centro. Lo mejor de la ciudad es que todo está cerca: puedo ir andando a casi todos los sitios. Lo peor es el ruido por la noche, sobre todo los fines de semana.",
+"gloss": [
+[
+"conocía",
+"كنت أعرف"
+],
+[
+"poco a poco",
+"شوية شوية"
+],
+[
+"andando",
+"ماشي على رجليا"
+]
+],
+"qs": [
+{
+"q": "أول أيام في غرناطة كانت إزاي؟",
+"opts": [
+"صعبة",
+"سهلة",
+"مملة"
+],
+"a": 0,
+"why": "النص بيقول «Los primeros días fueron difíciles» يعني كانت صعبة."
+},
+{
+"q": "هو بيشتغل فين دلوقتي؟",
+"opts": [
+"في محل في السنتر",
+"في مكتب",
+"في مطعم"
+],
+"a": 0,
+"why": "النص بيقول «trabajo en una tienda del centro» يعني في محل في السنتر."
+},
+{
+"q": "أسوأ حاجة في المدينة إيه؟",
+"opts": [
+"الدوشة بالليل",
+"الزحمة في الصبح",
+"بعد المسافات"
+],
+"a": 0,
+"why": "النص بيقول «Lo peor es el ruido por la noche» يعني أسوأ حاجة الدوشة بالليل."
+}
+],
+"a": "rt-blog-ciudad",
+"s": "rt-blog-ciudad-slow"
+},
+{
+"id": "aviso-edificio",
+"title": "إعلان في العمارة",
+"intro": "إعلان مكتوب في مدخل عمارة. نصوص زي دي بتلاقيها في الشارع والمصاعد.",
+"lv": "A2",
+"text": "AVISO A LOS VECINOS: El próximo martes, de nueve a doce de la mañana, se cortará el agua en todo el edificio por obras en la tubería. Por favor, guarden agua la noche anterior. El ascensor funcionará normalmente. Si tiene alguna duda, llame al administrador, en el primer piso, o escriba al correo que aparece abajo. Gracias por su colaboración.",
+"gloss": [
+[
+"se cortará el agua",
+"المية هتتقفل"
+],
+[
+"obras",
+"أعمال"
+],
+[
+"tubería",
+"مواسير"
+]
+],
+"qs": [
+{
+"q": "المية هتتقفل إمتى؟",
+"opts": [
+"التلات من تسعة لاتناشر",
+"التلات من تسعة لتسعة",
+"الاتنين من تسعة لاتناشر"
+],
+"a": 0,
+"why": "الإعلان بيقول «El próximo martes, de nueve a doce» يعني التلات الجاي من تسعة لاتناشر."
+},
+{
+"q": "السكان المفروض يعملوا إيه؟",
+"opts": [
+"يخزنوا ماية الليلة اللي قبلها",
+"يطلعوا السلم",
+"ما يستخدموش الأسانسير"
+],
+"a": 0,
+"why": "مكتوب «guarden agua la noche anterior» يعني يخزنوا ماية الليلة اللي قبلها."
+},
+{
+"q": "الأسانسير هيشتغل؟",
+"opts": [
+"أيوه عادي",
+"لأ هيقف",
+"بس الصبح"
+],
+"a": 0,
+"why": "مكتوب «El ascensor funcionará normalmente» يعني هيشتغل عادي."
+}
+],
+"a": "rt-aviso-edificio",
+"s": "rt-aviso-edificio-slow"
+},
+{
+"id": "receta",
+"title": "طريقة عمل حاجة سهلة",
+"intro": "وصفة قصيرة. النصوص دي بتعلمك صيغة الأمر والخطوات بالترتيب.",
+"lv": "A2",
+"text": "Tortilla de patatas: Primero pela cuatro patatas y córtalas en trozos pequeños. Después fríelas en aceite con un poco de sal, a fuego lento, durante veinte minutos. Mientras tanto, bate cinco huevos en un bol. Cuando las patatas estén blandas, mézclalas con los huevos y ponlo todo en la sartén otra vez. Cocina dos minutos por cada lado y ya está. Se puede comer caliente o fría.",
+"gloss": [
+[
+"pela",
+"قشّر"
+],
+[
+"fríelas",
+"اقليها"
+],
+[
+"sartén",
+"طاسة"
+]
+],
+"qs": [
+{
+"q": "الوصفة بتطلب كام بيضة؟",
+"opts": [
+"خمسة",
+"أربعة",
+"عشرة"
+],
+"a": 0,
+"why": "مكتوب «bate cinco huevos» يعني اخفق خمس بيضات."
+},
+{
+"q": "البطاطس بتتقلي قد إيه؟",
+"opts": [
+"عشرين دقيقة",
+"دقيقتين",
+"خمس دقايق"
+],
+"a": 0,
+"why": "مكتوب «durante veinte minutos» يعني عشرين دقيقة."
+},
+{
+"q": "الأكلة بتتاكل سخنة بس؟",
+"opts": [
+"لأ، سخنة أو باردة",
+"أيوه سخنة بس",
+"باردة بس"
+],
+"a": 0,
+"why": "مكتوب «Se puede comer caliente o fría» يعني تتاكل سخنة أو باردة."
+}
+],
+"a": "rt-receta",
+"s": "rt-receta-slow"
+}
+]

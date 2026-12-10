@@ -1,0 +1,491 @@
+[
+{
+"id": "farmacia",
+"title": "في الصيدلية",
+"intro": "مستوى A2: تشتري دوا وتفهم الجرعة، وتسأل عن حاجة للبرد أو الوجع.",
+"lv": "A2",
+"phrases": [
+{
+"es": "¿Tiene algo para el dolor de cabeza?",
+"ar": "عندك حاجة للصداع؟",
+"tip": "سؤال بسيط بيفتح أي صيدلية: ¿Tiene algo para...? + اسم الوجع.",
+"a": "p-tiene-algo-para-el-dolor-de-cabeza",
+"s": "p-tiene-algo-para-el-dolor-de-cabeza-slow"
+},
+{
+"es": "Quiero algo sin receta, por favor.",
+"ar": "عايز حاجة من غير روشتة لو سمحت.",
+"tip": "«sin receta» يعني من غير روشتة، ودي كلمة لازم تعرفها في الصيدلية.",
+"a": "p-quiero-algo-sin-receta-por-favor",
+"s": "p-quiero-algo-sin-receta-por-favor-slow"
+},
+{
+"es": "¿Cada cuántas horas tengo que tomarlo?",
+"ar": "آخده كل كام ساعة؟",
+"tip": "«cada cuántas horas» = كل كام ساعة. سؤال مهم عشان ما تاخدش جرعة غلط.",
+"a": "p-cada-cuantas-horas-tengo-que-tomarlo",
+"s": "p-cada-cuantas-horas-tengo-que-tomarlo-slow"
+},
+{
+"es": "¿Es mejor tomar esto después de comer?",
+"ar": "الأحسن آخد ده بعد الأكل؟",
+"tip": "«es mejor» = الأحسن. بتستخدمها كتير للسؤال عن النصيحة.",
+"a": "p-es-mejor-tomar-esto-despues-de-comer",
+"s": "p-es-mejor-tomar-esto-despues-de-comer-slow"
+}
+],
+"tips": [
+"نطق «farmacia»: فارماسيا، والأكسنت على المقطع الأخير خفيف.",
+"لو ما فهمتش الجرعة، قول: ¿Me lo puede escribir, por favor? (ممكن تكتبهالي لو سمحت؟)"
+],
+"qs": [
+{
+"q": "عايز تشتري دوا للصداع من غير روشتة، تقول إيه؟",
+"opts": [
+"¿Tiene algo para el dolor de cabeza sin receta?",
+"¿Dónde está el dolor de cabeza?",
+"Quiero un dolor de cabeza."
+],
+"a": 0,
+"why": "«¿Tiene algo para...?» هي الصيغة الصح للسؤال عن دوا، و«sin receta» معناها من غير روشتة."
+},
+{
+"q": "إزاي تسأل عن الجرعة؟",
+"opts": [
+"¿Cada cuántas horas tengo que tomarlo?",
+"¿Cuánto cuesta la hora?",
+"¿Qué hora es?"
+],
+"a": 0,
+"why": "«¿Cada cuántas horas...?» يعني كل كام ساعة، ودي الصيغة اللي بتتقال للجرعة."
+}
+]
+},
+{
+"id": "direcciones",
+"title": "تسأل عن طريق",
+"intro": "مستوى A2: تتوه وتسأل عن مكان وتفهم الرد: يمين، شمال، على طول، جنب كذا.",
+"lv": "A2",
+"phrases": [
+{
+"es": "Perdone, ¿cómo puedo llegar a la estación?",
+"ar": "لو سمحت، أوصل للمحطة إزاي؟",
+"tip": "«¿Cómo puedo llegar a...?» أسهل وأدب طريقة للسؤال عن الطريق.",
+"a": "p-perdone-como-puedo-llegar-a-la-estacion",
+"s": "p-perdone-como-puedo-llegar-a-la-estacion-slow"
+},
+{
+"es": "¿Está muy lejos de aquí?",
+"ar": "بعيدة أوي من هنا؟",
+"tip": "«lejos de aquí» = بعيدة من هنا، و«cerca» = قريبة.",
+"a": "p-esta-muy-lejos-de-aqui",
+"s": "p-esta-muy-lejos-de-aqui-slow"
+},
+{
+"es": "¿Puede repetirlo más despacio, por favor?",
+"ar": "ممكن تعيدها أهدى لو سمحت؟",
+"tip": "جملة إنقاذ لو ما فهمتش. استخدمها من غير كسوف.",
+"a": "p-puede-repetirlo-mas-despacio-por-favor",
+"s": "p-puede-repetirlo-mas-despacio-por-favor-slow"
+},
+{
+"es": "Muchas gracias, muy amable.",
+"ar": "شكراً جزيلاً، إنت لطيف جداً.",
+"tip": "«muy amable» رد مؤدب بعد ما حد يساعدك.",
+"a": "p-muchas-gracias-muy-amable",
+"s": "p-muchas-gracias-muy-amable-slow"
+}
+],
+"tips": [
+"«Perdone» (لو سمحت) هي الطريقة المؤدبة تبدأ بيها كلامك مع غريب، مش «oye»."
+],
+"qs": [
+{
+"q": "إزاي تسأل عن المحطة بأدب؟",
+"opts": [
+"Perdone, ¿cómo puedo llegar a la estación?",
+"¡Estación! ¿Dónde?",
+"Dame la estación."
+],
+"a": 0,
+"why": "«Perdone, ¿cómo puedo llegar a...?» هي الصيغة المؤدبة، والباقي أوامر مش أسلوب سؤال."
+},
+{
+"q": "لو حد رد بسرعة وما فهمتش، تقول إيه؟",
+"opts": [
+"¿Puede repetirlo más despacio, por favor?",
+"¿Qué es esto?",
+"Adiós."
+],
+"a": 0,
+"why": "«¿Puede repetirlo más despacio?» بتطلب منه يعيدها أهدى."
+}
+]
+},
+{
+"id": "hotel",
+"title": "في ريسبشن الفندق",
+"intro": "مستوى A2: تشيك إن وتطلب حاجات من الريسبشن وتفهم مواعيد الفطار والخروج.",
+"lv": "A2",
+"phrases": [
+{
+"es": "Tengo una reserva a nombre de Mostafa.",
+"ar": "عندي حجز باسم مصطفى.",
+"tip": "«a nombre de» = باسم. كلمة أساسية في أي ريسبشن.",
+"a": "p-tengo-una-reserva-a-nombre-de-mostafa",
+"s": "p-tengo-una-reserva-a-nombre-de-mostafa-slow"
+},
+{
+"es": "¿A qué hora es el desayuno?",
+"ar": "الفطار الساعة كام؟",
+"tip": "«¿A qué hora es...?» للسؤال عن مواعيد أي حاجة.",
+"a": "p-a-que-hora-es-el-desayuno",
+"s": "p-a-que-hora-es-el-desayuno-slow"
+},
+{
+"es": "¿Puedo dejar la maleta aquí hasta la tarde?",
+"ar": "أقدر أسيب الشنطة هنا لحد بعد الضهر؟",
+"tip": "«¿Puedo dejar...?» = أقدر أسيب... طلب مؤدب ومفيد بعد التشيك أوت.",
+"a": "p-puedo-dejar-la-maleta-aqui-hasta-la-tarde",
+"s": "p-puedo-dejar-la-maleta-aqui-hasta-la-tarde-slow"
+},
+{
+"es": "La habitación no tiene agua caliente.",
+"ar": "الأوضة مفيهاش ماية سخنة.",
+"tip": "«no tiene» = مفيهوش. أسرع طريقة للشكوى من مشكلة في الأوضة.",
+"a": "p-la-habitacion-no-tiene-agua-caliente",
+"s": "p-la-habitacion-no-tiene-agua-caliente-slow"
+}
+],
+"tips": [
+"«habitación» بتتنطق أوبيتاسيون، والأكسنت على «ción»."
+],
+"qs": [
+{
+"q": "إزاي تقول عندك حجز باسمك؟",
+"opts": [
+"Tengo una reserva a nombre de...",
+"Tengo un nombre en reserva.",
+"Reservo mi nombre."
+],
+"a": 0,
+"why": "«a nombre de» = باسم، ودي الصيغة الصح في الفنادق."
+},
+{
+"q": "إزاي تسأل عن ميعاد الفطار؟",
+"opts": [
+"¿A qué hora es el desayuno?",
+"¿Cuánto es el desayuno?",
+"¿Dónde el desayuno hora?"
+],
+"a": 0,
+"why": "«¿A qué hora es...?» للسؤال عن الميعاد، و«cuánto» للسعر مش للوقت."
+}
+]
+},
+{
+"id": "telefono",
+"title": "مكالمة مع صاحبك",
+"intro": "مستوى A2: تتفق مع صاحبك على الخروج، وتعتذر أو تأجّل. جمل بتتقال كل يوم.",
+"lv": "A2",
+"phrases": [
+{
+"es": "¿Hola, qué tal? ¿Tienes planes para el sábado?",
+"ar": "أهلاً، إيه الأخبار؟ عندك خطط السبت؟",
+"tip": "«planes» = خطط. سؤال طبيعي جداً لبداية اتفاق.",
+"a": "p-hola-que-tal-tienes-planes-para-el-sabado",
+"s": "p-hola-que-tal-tienes-planes-para-el-sabado-slow"
+},
+{
+"es": "¿Te apetece cenar en el centro?",
+"ar": "نفسك نتعشى في السنتر؟",
+"tip": "«¿Te apetece...?» = نفسك في...؟ أسهل طريقة تعزم حد.",
+"a": "p-te-apetece-cenar-en-el-centro",
+"s": "p-te-apetece-cenar-en-el-centro-slow"
+},
+{
+"es": "Me viene muy bien a las ocho.",
+"ar": "تمانبة مناسب ليّا جداً.",
+"tip": "«me viene bien» = مناسب ليّا. جملة مفتاحية في التنسيق.",
+"a": "p-me-viene-muy-bien-a-las-ocho",
+"s": "p-me-viene-muy-bien-a-las-ocho-slow"
+},
+{
+"es": "Lo siento, no puedo ese día. ¿Lo dejamos para el domingo?",
+"ar": "معلش، مش هقدر اليوم ده. نخليها الحد؟",
+"tip": "«lo dejamos para...» = نخليها لـ... طريقة مؤدبة للتأجيل.",
+"a": "p-lo-siento-no-puedo-ese-dia-lo-dejamos-para-el-domingo",
+"s": "p-lo-siento-no-puedo-ese-dia-lo-dejamos-para-el-domingo-slow"
+}
+],
+"tips": [
+"«¿Te apetece?» بتاخد اسم أو مصدر: ¿Te apetece un café? / ¿Te apetece salir?"
+],
+"qs": [
+{
+"q": "إزاي تعزم صاحبك على العشا؟",
+"opts": [
+"¿Te apetece cenar en el centro?",
+"¿Tú cenas?",
+"Cena conmigo ahora."
+],
+"a": 0,
+"why": "«¿Te apetece...?» هي الصيغة الطبيعية للعزومة، والباقي أمر مباشر."
+},
+{
+"q": "إزاي تأجّل الميعاد بأدب؟",
+"opts": [
+"Lo siento, no puedo ese día. ¿Lo dejamos para el domingo?",
+"No. Adiós.",
+"No puedo. Nada."
+],
+"a": 0,
+"why": "الاعتذار + اقتراح يوم تاني هو الأسلوب المؤدب للتأجيل."
+}
+]
+},
+{
+"id": "mercado",
+"title": "في السوق",
+"intro": "مستوى A2: تشتري خضار وفاكهة بالكيلو وتتفاهم على الكمية والسعر.",
+"lv": "A2",
+"phrases": [
+{
+"es": "¿Cuánto cuesta el kilo de tomates?",
+"ar": "الكيلو طماطم بكام؟",
+"tip": "«¿Cuánto cuesta el kilo de...?» أهم سؤال في السوق.",
+"a": "p-cuanto-cuesta-el-kilo-de-tomates",
+"s": "p-cuanto-cuesta-el-kilo-de-tomates-slow"
+},
+{
+"es": "Póngame medio kilo de naranjas, por favor.",
+"ar": "إديني نص كيلو برتقان لو سمحت.",
+"tip": "«póngame» = إديني/حطلي، ودي الصيغة اللي بيستخدموها في السوق.",
+"a": "p-pongame-medio-kilo-de-naranjas-por-favor",
+"s": "p-pongame-medio-kilo-de-naranjas-por-favor-slow"
+},
+{
+"es": "¿Tiene algo más fresco?",
+"ar": "عندك حاجة أطزج؟",
+"tip": "«más fresco» = أطزج. بتستخدمها مع السمك والخضار.",
+"a": "p-tiene-algo-mas-fresco",
+"s": "p-tiene-algo-mas-fresco-slow"
+},
+{
+"es": "No, gracias, eso es todo.",
+"ar": "لأ شكراً، كده كفاية.",
+"tip": "«eso es todo» = كده كفاية، بتقفل بيها الشراء.",
+"a": "p-no-gracias-eso-es-todo",
+"s": "p-no-gracias-eso-es-todo-slow"
+}
+],
+"tips": [
+"في السوق الإسباني بيقولوا «¿algo más?» بعد كل طلب، وردك «nada más, gracias» أو «eso es todo»."
+],
+"qs": [
+{
+"q": "إزاي تسأل عن سعر الكيلو؟",
+"opts": [
+"¿Cuánto cuesta el kilo de tomates?",
+"¿Cuántos tomates hay?",
+"¿Qué es un kilo?"
+],
+"a": 0,
+"why": "«¿Cuánto cuesta el kilo de...?» للسؤال عن سعر الكيلو."
+},
+{
+"q": "إزاي تطلب نص كيلو برتقان؟",
+"opts": [
+"Póngame medio kilo de naranjas, por favor.",
+"Dame naranjas medio.",
+"Quiero un naranja kilo."
+],
+"a": 0,
+"why": "«Póngame medio kilo de...» هي الصيغة الصحيحة للطلب في السوق."
+}
+]
+},
+{
+"id": "queja",
+"title": "شكوى في محل",
+"intro": "مستوى A2: ترجّع حاجة أو تشتكي من خدمة، وتطلب حل بأدب.",
+"lv": "A2",
+"phrases": [
+{
+"es": "Compré esto ayer y no funciona.",
+"ar": "اشتريت ده امبارح ومش شغال.",
+"tip": "«no funciona» = مش شغال. أول جملة في أي شكوى.",
+"a": "p-compre-esto-ayer-y-no-funciona",
+"s": "p-compre-esto-ayer-y-no-funciona-slow"
+},
+{
+"es": "¿Puedo cambiarlo por otro?",
+"ar": "أقدر أبدله بواحد تاني؟",
+"tip": "«cambiarlo por otro» = أبدله بواحد تاني.",
+"a": "p-puedo-cambiarlo-por-otro",
+"s": "p-puedo-cambiarlo-por-otro-slow"
+},
+{
+"es": "Tengo el recibo aquí.",
+"ar": "الإيصال معايا هنا.",
+"tip": "«el recibo» = الإيصال، وده اللي بيسهّل الإرجاع.",
+"a": "p-tengo-el-recibo-aqui",
+"s": "p-tengo-el-recibo-aqui-slow"
+},
+{
+"es": "Me gustaría hablar con el encargado.",
+"ar": "كنت عايز أتكلم مع المسؤول.",
+"tip": "«el encargado» = المسؤول عن المحل، وطلب مؤدب للتصعيد.",
+"a": "p-me-gustaria-hablar-con-el-encargado",
+"s": "p-me-gustaria-hablar-con-el-encargado-slow"
+}
+],
+"tips": [
+"ابدأ دايمًا بـ «perdone» أو «disculpe» قبل الشكوى، النبرة الهادية بتوصلك لحقك أسرع."
+],
+"qs": [
+{
+"q": "إزاي تقول إن الحاجة مش شغالة؟",
+"opts": [
+"Compré esto ayer y no funciona.",
+"Compré esto ayer y no es.",
+"Esto no quiere."
+],
+"a": 0,
+"why": "«no funciona» هي التعبير الصح للأجهزة اللي مش شغالة."
+},
+{
+"q": "إزاي تطلب تبديل الحاجة؟",
+"opts": [
+"¿Puedo cambiarlo por otro?",
+"¿Puedo tirarlo?",
+"¿Dónde está otro?"
+],
+"a": 0,
+"why": "«cambiarlo por otro» = أبدله بواحد تاني."
+}
+]
+},
+{
+"id": "planes",
+"title": "خطة الويك إند",
+"intro": "مستوى A2: تتكلم عن خططك الجاية باستخدام voy a، وتسأل صاحبك عن خططه.",
+"lv": "A2",
+"phrases": [
+{
+"es": "Este fin de semana voy a visitar a mi familia.",
+"ar": "الويك إند ده هزور عيلتي.",
+"tip": "«voy a + مصدر» أسهل طريقة للكلام عن الخطط.",
+"a": "p-este-fin-de-semana-voy-a-visitar-a-mi-familia",
+"s": "p-este-fin-de-semana-voy-a-visitar-a-mi-familia-slow"
+},
+{
+"es": "¿Qué vas a hacer tú?",
+"ar": "وإنت هتعمل إيه؟",
+"tip": "«¿Qué vas a hacer?» = هتعمل إيه. سؤال بيكمّل أي كلام عن الخطط.",
+"a": "p-que-vas-a-hacer-tu",
+"s": "p-que-vas-a-hacer-tu-slow"
+},
+{
+"es": "Si hace buen tiempo, vamos a la playa.",
+"ar": "لو الجو حلو، هنروح البحر.",
+"tip": "«si hace buen tiempo» = لو الجو حلو. شرط بسيط ومفيد.",
+"a": "p-si-hace-buen-tiempo-vamos-a-la-playa",
+"s": "p-si-hace-buen-tiempo-vamos-a-la-playa-slow"
+},
+{
+"es": "Quedamos el domingo por la tarde, ¿te parece?",
+"ar": "نتقابل الحد بعد الضهر، إيه رأيك؟",
+"tip": "«¿te parece?» = إيه رأيك؟ بتقفل بيها الاتفاق.",
+"a": "p-quedamos-el-domingo-por-la-tarde-te-parece",
+"s": "p-quedamos-el-domingo-por-la-tarde-te-parece-slow"
+}
+],
+"tips": [
+"«hace buen tiempo» = الجو حلو، «hace mal tiempo» = الجو وحش، «hace frío/calor» = برد/حر."
+],
+"qs": [
+{
+"q": "إزاي تقول هتعمل إيه الويك إند؟",
+"opts": [
+"Este fin de semana voy a visitar a mi familia.",
+"Este fin de semana visito mi familia ayer.",
+"Este fin de semana he visitado a mi familia."
+],
+"a": 0,
+"why": "الخطط المستقبلية بـ «voy a + مصدر»."
+},
+{
+"q": "إزاي تسأل صاحبك عن خططه؟",
+"opts": [
+"¿Qué vas a hacer tú?",
+"¿Qué haces ayer?",
+"¿Qué es tú?"
+],
+"a": 0,
+"why": "«¿Qué vas a hacer?» للسؤال عن الخطط الجاية."
+}
+]
+},
+{
+"id": "presentar-trabajo",
+"title": "تعريف بنفسك في شغل جديد",
+"intro": "مستوى A2: تعرّف بنفسك في مكان شغل جديد: خبرتك، شغلك القديم، وإيه اللي بتحبه.",
+"lv": "A2",
+"phrases": [
+{
+"es": "Me llamo Karim y soy de Egipto.",
+"ar": "اسمي كريم وأنا من مصر.",
+"tip": "«soy de» = أنا من. أساس أي تعريف بنفسك.",
+"a": "p-me-llamo-karim-y-soy-de-egipto",
+"s": "p-me-llamo-karim-y-soy-de-egipto-slow"
+},
+{
+"es": "Trabajé cinco años en atención al cliente.",
+"ar": "اشتغلت خمس سنين في خدمة العملاء.",
+"tip": "الماضي البسيط: trabajo ← trabajé. و«atención al cliente» = خدمة العملاء.",
+"a": "p-trabaje-cinco-anos-en-atencion-al-cliente",
+"s": "p-trabaje-cinco-anos-en-atencion-al-cliente-slow"
+},
+{
+"es": "Me gusta trabajar en equipo.",
+"ar": "بحب الشغل في فريق.",
+"tip": "«trabajar en equipo» = الشغل الجماعي، ودي جملة بتحبها الشركات.",
+"a": "p-me-gusta-trabajar-en-equipo",
+"s": "p-me-gusta-trabajar-en-equipo-slow"
+},
+{
+"es": "Estoy muy contento de estar aquí.",
+"ar": "أنا مبسوط أوي إني هنا.",
+"tip": "جملة ختامية مؤدبة في أي تعريف بنفسك.",
+"a": "p-estoy-muy-contento-de-estar-aqui",
+"s": "p-estoy-muy-contento-de-estar-aqui-slow"
+}
+],
+"tips": [
+"لما تحكي عن خبرتك، استخدم الماضي البسيط: trabajé, estudié, viví. وماتنساش تذكر المدة."
+],
+"qs": [
+{
+"q": "إزاي تقول اشتغلت خمس سنين في خدمة العملاء؟",
+"opts": [
+"Trabajé cinco años en atención al cliente.",
+"Trabajo cinco años en atención al cliente.",
+"He trabajar cinco años en atención al cliente."
+],
+"a": 0,
+"why": "خبرة منتهية بوقت معروف = ماضي بسيط trabajé."
+},
+{
+"q": "إزاي تقول إنك بتحب الشغل الجماعي؟",
+"opts": [
+"Me gusta trabajar en equipo.",
+"Me gusta el equipo trabajar.",
+"Yo gusto trabajar equipo."
+],
+"a": 0,
+"why": "«me gusta + مصدر» هي الصيغة الصح للتعبير عن حاجة بتحبها."
+}
+]
+}
+]

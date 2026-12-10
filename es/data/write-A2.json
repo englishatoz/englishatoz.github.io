@@ -1,0 +1,74 @@
+[
+{
+"id": "correo-problema",
+"title": "اكتب إيميل عن مشكلة في الشقة",
+"intro": "اكتب إيميل قصير لصاحب الشقة عن مشكلة (سخان بايظ، تسريب، دوشة). استخدم الماضي القريب للشكوى، واطلب حل واضح بميعاد.",
+"lv": "A2",
+"model": [
+[
+"Hola, buenos días:\nLe escribo porque el calentador no funciona desde el martes. No tenemos agua caliente y hace frío en casa.\nAyer llamé a un técnico, pero me dijo que necesita su permiso para entrar.\n¿Puede llamarme esta semana para organizarlo? Mi número es el que aparece abajo.\nGracias y un saludo,\nKarim",
+"أهلاً، صباح الخير:\nبكتبلك لأن السخان مش شغال من التلات. معندناش ماية سخنة والجو برد في البيت.\nامبارح كلمت فني، بس قالي إنه محتاج إذنك عشان يدخل.\nممكن تكلمني الأسبوع ده عشان نرتب الموضوع؟ رقمي هو اللي تحت.\nشكراً، سلام."
+]
+],
+"checks": [
+"بدأت بتحية وسبب الرسالة في أول جملتين.",
+"استخدمت الماضي القريب أو البسيط للشكوى (no funciona desde... / llamé ayer...).",
+"طلبت حل بميعاد محدد وسيبت وسيلة تواصل.",
+"قفلت بتحية مؤدبة (gracias, un saludo)."
+]
+},
+{
+"id": "fin-de-semana",
+"title": "احكِ عن الويك إند اللي فات",
+"intro": "اكتب ٥-٦ جمل عن الويك إند اللي فات: رحت فين، عملت إيه، وإيه اللي عجبك. استخدم الماضي البسيط.",
+"lv": "A2",
+"model": [
+[
+"El sábado por la mañana fui al mercado con mi hermano. Compramos fruta y pescado. Después comimos en un restaurante pequeño del centro: la comida estaba buenísima y no era cara. Por la tarde vi una película en casa porque hacía mucho calor. El domingo no hice mucho: leí un poco y descansé. Fue un fin de semana tranquilo.",
+"يوم السبت الصبح رحت السوق مع أخويا. اشترينا فاكهة وسمك. بعدها أكلنا في مطعم صغير في السنتر: الأكل كان حلو أوي ومكانش غالي. بعد الضهر شوفت فيلم في البيت لأن الجو كان حر أوي. يوم الحد ما عملتش كتير: قريت شوية وارتاحت. كان ويك إند هادي."
+]
+],
+"checks": [
+"كل فعل رئيسي في الماضي البسيط (fui, compramos, comimos, vi, leí).",
+"ذكرت مكان وزمن واضحين.",
+"استخدمت «porque» أو «pero» لربط جملتين على الأقل.",
+"وصفت حاجة بصفة (buenísima, tranquilo) مع مطابقة الجنس."
+]
+},
+{
+"id": "resena",
+"title": "اكتب تقييم لمطعم",
+"intro": "اكتب تقييم قصير لمطعم: الأكل، الخدمة، السعر، وهل ترجع تاني. استخدم المقارنات (más... que) و«me gustó».",
+"lv": "A2",
+"model": [
+[
+"Fui a este restaurante el viernes por la noche con dos amigos. El servicio fue rápido y el camarero muy simpático. Pedí pollo con arroz: estaba más rico que en otros sitios del barrio, pero la ración era pequeña. El precio es un poco alto, unos veinte euros por persona. El ambiente es tranquilo, aunque la música estaba demasiado alta. En general, me gustó y creo que volveré.",
+"رحت المطعم ده جمعة بالليل مع صاحبين. الخدمة كانت سريعة والجرسون لطيف أوي. طلبت فراخ بالرز: كانت ألذ من أماكن تانية في الحي، بس الحصة كانت صغيرة. السعر عالي شوية، حوالي عشرين يورو للفرد. الجو هادي، بس الموسيقى كانت عالية أوي. عموماً عجبني وأظن إني هرجع."
+]
+],
+"checks": [
+"ذكرت الميعاد ومع مين رحت.",
+"وصفت الأكل والخدمة والسعر كلهم.",
+"استخدمت مقارنة واحدة على الأقل (más rico que...).",
+"قلت رأيك النهائي بجملة واضحة (me gustó / volveré)."
+]
+},
+{
+"id": "planes-mensaje",
+"title": "اكتب رسالة تتفق فيها مع صاحبك",
+"intro": "اكتب رسالة قصيرة لصاحبك تقترح فيها خروج الويك إند: المكان، الميعاد، وإيه اللي هتعملوه. استخدم «voy a» و«¿te apetece?».",
+"lv": "A2",
+"model": [
+[
+"Hola Sara: ¿Qué tal? El sábado por la tarde voy a ir al centro a ver una exposición de fotografía. ¿Te apetece venir conmigo? Abre hasta las nueve, así que podemos quedar a las seis en la puerta. Después podemos cenar en el sitio de siempre. Si no puedes el sábado, el domingo por la mañana también me viene bien. Dime algo, ¿vale? Un abrazo.",
+"أهلاً سارة: إيه الأخبار؟ السبت بعد الضهر هروح السنتر أشوف معرض تصوير. نفسك تيجي معايا؟ بيفتح لحد تسعة، فنتقابل ستة عند الباب. بعدها نقدر نتعشى في المكان المعتاد. لو مش هتقدري السبت، الحد الصبح كمان مناسب ليّا. قولّي رأيك، ماشي؟ سلام."
+]
+],
+"checks": [
+"اقترحت مكان وميعاد محددين.",
+"استخدمت «voy a + مصدر» للخطة.",
+"سألت صاحبك عن رأيه بسؤال مؤدب.",
+"وفّرت بديل في حالة إنه مش فاضي."
+]
+}
+]

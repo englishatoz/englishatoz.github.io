@@ -1,0 +1,500 @@
+[
+{
+"id": "billete",
+"title": "في محطة القطر",
+"intro": "مستوى A2: تشتري تذكرة وتسأل عن الرصيف والميعاد. الحوار ده بيتكرر في كل محطة في إسبانيا.",
+"lv": "A2",
+"lines": [
+{
+"es": "Buenos días, ¿qué desea?",
+"ar": "صباح الخير، تحب إيه؟",
+"a": "t-buenos-dias-que-desea",
+"s": "t-buenos-dias-que-desea-slow"
+},
+{
+"es": "Quiero un billete de ida y vuelta para Valencia, por favor.",
+"ar": "عايز تذكرة رايح جاي لبلنسية لو سمحت.",
+"a": "t-quiero-un-billete-de-ida-y-vuelta-para-valencia-por-favor",
+"s": "t-quiero-un-billete-de-ida-y-vuelta-para-valencia-por-favor-slow"
+},
+{
+"es": "Son veintiocho euros. ¿A qué hora quiere salir?",
+"ar": "بتمن وعشرين يورو. عايز تقوم الساعة كام؟",
+"a": "t-son-veintiocho-euros-a-que-hora-quiere-salir",
+"s": "t-son-veintiocho-euros-a-que-hora-quiere-salir-slow"
+},
+{
+"es": "Prefiero el tren de las diez, si es posible.",
+"ar": "أفضّل قطر العشرة لو ممكن.",
+"a": "t-prefiero-el-tren-de-las-diez-si-es-posible",
+"s": "t-prefiero-el-tren-de-las-diez-si-es-posible-slow"
+},
+{
+"es": "Sale del andén cuatro a las diez y cinco. Llega a las doce.",
+"ar": "بيقوم من رصيف أربعة عشرة وخمسة دقايق. بيوصل الساعة اتناشر.",
+"a": "t-sale-del-anden-cuatro-a-las-diez-y-cinco-llega-a-las-doce",
+"s": "t-sale-del-anden-cuatro-a-las-diez-y-cinco-llega-a-las-doce-slow"
+},
+{
+"es": "Perfecto, muchas gracias. ¿Hay cafetería en el tren?",
+"ar": "تمام، شكراً جزيلاً. فيه كافيتريا في القطر؟",
+"a": "t-perfecto-muchas-gracias-hay-cafeteria-en-el-tren",
+"s": "t-perfecto-muchas-gracias-hay-cafeteria-en-el-tren-slow"
+}
+],
+"qs": [
+{
+"q": "الراجل اشترى تذكرة إيه؟",
+"opts": [
+"رايح جاي لبلنسية",
+"رايح بس لإشبيلية",
+"رايح جاي لمدريد"
+],
+"a": 0,
+"why": "قال «un billete de ida y vuelta para Valencia» يعني رايح جاي لبلنسية."
+},
+{
+"q": "القطر بيقوم من رصيف كام؟",
+"opts": [
+"رصيف أربعة",
+"رصيف عشرة",
+"رصيف اتناشر"
+],
+"a": 0,
+"why": "الموظف قال «Sale del andén cuatro» يعني رصيف أربعة. عشرة دي الساعة مش الرصيف."
+},
+{
+"q": "التذكرة بكام؟",
+"opts": [
+"تمن وعشرين يورو",
+"تمانتعشر يورو",
+"تمانين يورو"
+],
+"a": 0,
+"why": "الموظف قال «Son veintiocho euros» يعني تمن وعشرين يورو."
+}
+],
+"full": {
+"a": "f-buenos-dias-que-desea-quiero-un-bille",
+"s": "f-buenos-dias-que-desea-quiero-un-bille-slow"
+}
+},
+{
+"id": "medico",
+"title": "عند الدكتور",
+"intro": "مستوى A2: توصف وجعك للدكتور وتفهم التعليمات. الحوار ده مهم لو اتزنقت وانت مسافر.",
+"lv": "A2",
+"lines": [
+{
+"es": "Buenos días, siéntese. ¿Qué le pasa?",
+"ar": "صباح الخير، اتفضل اقعد. فيه إيه؟",
+"a": "t-buenos-dias-sientese-que-le-pasa",
+"s": "t-buenos-dias-sientese-que-le-pasa-slow"
+},
+{
+"es": "Me duele la garganta y tengo tos desde el lunes.",
+"ar": "زوري بيوجعني وعندي كحة من الاثنين.",
+"a": "t-me-duele-la-garganta-y-tengo-tos-desde-el-lunes",
+"s": "t-me-duele-la-garganta-y-tengo-tos-desde-el-lunes-slow"
+},
+{
+"es": "¿Tiene fiebre?",
+"ar": "عندك سخونية؟",
+"a": "t-tiene-fiebre",
+"s": "t-tiene-fiebre-slow"
+},
+{
+"es": "Anoche tuve treinta y ocho, pero hoy estoy mejor.",
+"ar": "امبارح بالليل كان عندي تمانية وتلاتين، بس النهاردة أحسن.",
+"a": "t-anoche-tuve-treinta-y-ocho-pero-hoy-estoy-mejor",
+"s": "t-anoche-tuve-treinta-y-ocho-pero-hoy-estoy-mejor-slow"
+},
+{
+"es": "Es un catarro. Tome estas pastillas cada ocho horas y descanse.",
+"ar": "ده نزلة برد. خد الحبايات دي كل تمن ساعات واستريح.",
+"a": "t-es-un-catarro-tome-estas-pastillas-cada-ocho-horas-y-desca",
+"s": "t-es-un-catarro-tome-estas-pastillas-cada-ocho-horas-y-desca-slow"
+},
+{
+"es": "Gracias, doctor. ¿Puedo ir a trabajar mañana?",
+"ar": "شكراً يا دكتور. أقدر أروح الشغل بكرة؟",
+"a": "t-gracias-doctor-puedo-ir-a-trabajar-manana",
+"s": "t-gracias-doctor-puedo-ir-a-trabajar-manana-slow"
+}
+],
+"qs": [
+{
+"q": "المريض بيشتكي من إيه؟",
+"opts": [
+"زور بيوجعه وكحة",
+"صداع ومغص",
+"كسر في رجله"
+],
+"a": 0,
+"why": "قال «Me duele la garganta y tengo tos» يعني زوره بيوجعه وعنده كحة."
+},
+{
+"q": "الدكتور شخّص إيه؟",
+"opts": [
+"نزلة برد",
+"التهاب رئة",
+"حساسية"
+],
+"a": 0,
+"why": "الدكتور قال «Es un catarro» يعني نزلة برد."
+},
+{
+"q": "الدكتور طلب منه يعمل إيه؟",
+"opts": [
+"ياخد حبايات كل تمن ساعات ويستريح",
+"يروح المستشفى فوراً",
+"ما ياكلش لمدة يوم"
+],
+"a": 0,
+"why": "قال «Tome estas pastillas cada ocho horas y descanse» يعني حبايات كل تمن ساعات وراحة."
+}
+],
+"full": {
+"a": "f-buenos-dias-sientese-que-le-pasa-me",
+"s": "f-buenos-dias-sientese-que-le-pasa-me-slow"
+}
+},
+{
+"id": "piso",
+"title": "تليفون عن شقة للإيجار",
+"intro": "مستوى A2: مكالمة مع صاحب شقة. أسئلة عن الإيجار والغرف والفرش.",
+"lv": "A2",
+"lines": [
+{
+"es": "¿Diga?",
+"ar": "ألو؟",
+"a": "t-diga",
+"s": "t-diga-slow"
+},
+{
+"es": "Hola, llamo por el anuncio del piso en el centro.",
+"ar": "أهلاً، بتصل بخصوص إعلان الشقة اللي في السنتر.",
+"a": "t-hola-llamo-por-el-anuncio-del-piso-en-el-centro",
+"s": "t-hola-llamo-por-el-anuncio-del-piso-en-el-centro-slow"
+},
+{
+"es": "Sí, todavía está libre. Son dos habitaciones y un baño.",
+"ar": "أيوه، لسه فاضية. أوضتين وحمام.",
+"a": "t-si-todavia-esta-libre-son-dos-habitaciones-y-un-bano",
+"s": "t-si-todavia-esta-libre-son-dos-habitaciones-y-un-bano-slow"
+},
+{
+"es": "¿Cuánto es el alquiler al mes?",
+"ar": "الإيجار كام في الشهر؟",
+"a": "t-cuanto-es-el-alquiler-al-mes",
+"s": "t-cuanto-es-el-alquiler-al-mes-slow"
+},
+{
+"es": "Seiscientos cincuenta euros, gastos incluidos.",
+"ar": "ستمية وخمسين يورو، شامل المصاريف.",
+"a": "t-seiscientos-cincuenta-euros-gastos-incluidos",
+"s": "t-seiscientos-cincuenta-euros-gastos-incluidos-slow"
+},
+{
+"es": "Está bien. ¿Puedo verla mañana por la tarde?",
+"ar": "كويس. أقدر أشوفها بكرة بعد الضهر؟",
+"a": "t-esta-bien-puedo-verla-manana-por-la-tarde",
+"s": "t-esta-bien-puedo-verla-manana-por-la-tarde-slow"
+},
+{
+"es": "Claro, a las seis. Traiga su documentación, por favor.",
+"ar": "أكيد، الساعة ستة. هات أوراقك لو سمحت.",
+"a": "t-claro-a-las-seis-traiga-su-documentacion-por-favor",
+"s": "t-claro-a-las-seis-traiga-su-documentacion-por-favor-slow"
+}
+],
+"qs": [
+{
+"q": "الشقة فيها كام أوضة؟",
+"opts": [
+"أوضتين",
+"أوضة واحدة",
+"تلات أوض"
+],
+"a": 0,
+"why": "صاحب الشقة قال «Son dos habitaciones» يعني أوضتين."
+},
+{
+"q": "الإيجار بكام؟",
+"opts": [
+"ستمية وخمسين يورو شامل المصاريف",
+"ستمية يورو من غير مصاريف",
+"خمسمية وخمسين يورو"
+],
+"a": 0,
+"why": "قال «Seiscientos cincuenta euros, gastos incluidos» يعني ستمية وخمسين شامل المصاريف."
+},
+{
+"q": "صاحب الشقة طلب منه يجيب إيه؟",
+"opts": [
+"أوراقه",
+"العربون كاش",
+"شنطة هدوم"
+],
+"a": 0,
+"why": "قال «Traiga su documentación» يعني هات أوراقك."
+}
+],
+"full": {
+"a": "f-diga-hola-llamo-por-el-anuncio-del-pi",
+"s": "f-diga-hola-llamo-por-el-anuncio-del-pi-slow"
+}
+},
+{
+"id": "reserva",
+"title": "حجز ترابيزة في مطعم",
+"intro": "مستوى A2: تحجز ترابيزة وتتفق على الميعاد وعدد الأفراد.",
+"lv": "A2",
+"lines": [
+{
+"es": "Restaurante La Plaza, buenas tardes.",
+"ar": "مطعم لا بلازا، مساء الخير.",
+"a": "t-restaurante-la-plaza-buenas-tardes",
+"s": "t-restaurante-la-plaza-buenas-tardes-slow"
+},
+{
+"es": "Buenas tardes, quería reservar una mesa para cuatro personas.",
+"ar": "مساء الخير، كنت عايز أحجز ترابيزة لأربع أفراد.",
+"a": "t-buenas-tardes-queria-reservar-una-mesa-para-cuatro-persona",
+"s": "t-buenas-tardes-queria-reservar-una-mesa-para-cuatro-persona-slow"
+},
+{
+"es": "¿Para qué día?",
+"ar": "لأنهي يوم؟",
+"a": "t-para-que-dia",
+"s": "t-para-que-dia-slow"
+},
+{
+"es": "Para el sábado a las nueve de la noche.",
+"ar": "السبت الساعة تسعة بالليل.",
+"a": "t-para-el-sabado-a-las-nueve-de-la-noche",
+"s": "t-para-el-sabado-a-las-nueve-de-la-noche-slow"
+},
+{
+"es": "Lo siento, a las nueve está completo. ¿A las nueve y media?",
+"ar": "معلش، تسعة كامل. تحب تسعة ونص؟",
+"a": "t-lo-siento-a-las-nueve-esta-completo-a-las-nueve-y-media",
+"s": "t-lo-siento-a-las-nueve-esta-completo-a-las-nueve-y-media-slow"
+},
+{
+"es": "De acuerdo, a las nueve y media. A nombre de Karim.",
+"ar": "تمام، تسعة ونص. باسم كريم.",
+"a": "t-de-acuerdo-a-las-nueve-y-media-a-nombre-de-karim",
+"s": "t-de-acuerdo-a-las-nueve-y-media-a-nombre-de-karim-slow"
+},
+{
+"es": "Perfecto, hasta el sábado.",
+"ar": "تمام، نشوفك السبت.",
+"a": "t-perfecto-hasta-el-sabado",
+"s": "t-perfecto-hasta-el-sabado-slow"
+}
+],
+"qs": [
+{
+"q": "الحجز لكام فرد؟",
+"opts": [
+"أربعة",
+"اتنين",
+"ستة"
+],
+"a": 0,
+"why": "قال «una mesa para cuatro personas» يعني ترابيزة لأربعة."
+},
+{
+"q": "ليه الميعاد اتغير؟",
+"opts": [
+"لأن تسعة كان كامل",
+"لأن المطعم بيقفل بدري",
+"لأنه غيّر رأيه"
+],
+"a": 0,
+"why": "الموظف قال «a las nueve está completo» يعني تسعة كامل، فاتفقوا على تسعة ونص."
+},
+{
+"q": "الحجز باسم مين؟",
+"opts": [
+"كريم",
+"لا بلازا",
+"الموظف"
+],
+"a": 0,
+"why": "قال «A nombre de Karim» يعني باسم كريم."
+}
+],
+"full": {
+"a": "f-restaurante-la-plaza-buenas-tardes-bue",
+"s": "f-restaurante-la-plaza-buenas-tardes-bue-slow"
+}
+},
+{
+"id": "reunion",
+"title": "في اجتماع الشغل",
+"intro": "مستوى A2: اجتماع قصير في الشغل: مين بيعمل إيه وإمتى. جمل مفيدة في أي شغل.",
+"lv": "A2",
+"lines": [
+{
+"es": "Buenos días a todos. Empezamos la reunión.",
+"ar": "صباح الخير للكل. نبدأ الاجتماع.",
+"a": "t-buenos-dias-a-todos-empezamos-la-reunion",
+"s": "t-buenos-dias-a-todos-empezamos-la-reunion-slow"
+},
+{
+"es": "¿Quién prepara el informe de ventas?",
+"ar": "مين اللي بيجهّز تقرير المبيعات؟",
+"a": "t-quien-prepara-el-informe-de-ventas",
+"s": "t-quien-prepara-el-informe-de-ventas-slow"
+},
+{
+"es": "Yo lo preparo, pero necesito los datos de marzo.",
+"ar": "أنا بجهزه، بس محتاج بيانات مارس.",
+"a": "t-yo-lo-preparo-pero-necesito-los-datos-de-marzo",
+"s": "t-yo-lo-preparo-pero-necesito-los-datos-de-marzo-slow"
+},
+{
+"es": "Te los mando esta tarde por correo.",
+"ar": "هبعتهملك النهاردة بعد الضهر بالإيميل.",
+"a": "t-te-los-mando-esta-tarde-por-correo",
+"s": "t-te-los-mando-esta-tarde-por-correo-slow"
+},
+{
+"es": "Gracias. ¿Cuándo es la próxima reunión?",
+"ar": "شكراً. الاجتماع الجاي إمتى؟",
+"a": "t-gracias-cuando-es-la-proxima-reunion",
+"s": "t-gracias-cuando-es-la-proxima-reunion-slow"
+},
+{
+"es": "El martes que viene, a la misma hora.",
+"ar": "التلات اللي جاي، نفس الميعاد.",
+"a": "t-el-martes-que-viene-a-la-misma-hora",
+"s": "t-el-martes-que-viene-a-la-misma-hora-slow"
+}
+],
+"qs": [
+{
+"q": "مين بيجهّز تقرير المبيعات؟",
+"opts": [
+"اللي بيتكلم",
+"المدير",
+"محدش"
+],
+"a": 0,
+"why": "قال «Yo lo preparo» يعني أنا اللي بجهزه."
+},
+{
+"q": "إيه اللي محتاجه عشان يخلص التقرير؟",
+"opts": [
+"بيانات مارس",
+"أرقام سنة كاملة",
+"موافقة المدير"
+],
+"a": 0,
+"why": "قال «necesito los datos de marzo» يعني محتاج بيانات مارس."
+},
+{
+"q": "الاجتماع الجاي إمتى؟",
+"opts": [
+"التلات اللي جاي",
+"بكرة الصبح",
+"الشهر الجاي"
+],
+"a": 0,
+"why": "قال «El martes que viene» يعني التلات اللي جاي."
+}
+],
+"full": {
+"a": "f-buenos-dias-a-todos-empezamos-la-reunio",
+"s": "f-buenos-dias-a-todos-empezamos-la-reunio-slow"
+}
+},
+{
+"id": "ropa",
+"title": "في محل هدوم",
+"intro": "مستوى A2: تقيس هدوم وتسأل عن المقاس واللون والسعر، وتقرر تشتري ولا لأ.",
+"lv": "A2",
+"lines": [
+{
+"es": "Buenas, ¿puedo ayudarle?",
+"ar": "أهلاً، أقدر أساعدك؟",
+"a": "t-buenas-puedo-ayudarle",
+"s": "t-buenas-puedo-ayudarle-slow"
+},
+{
+"es": "Sí, busco una camisa azul para una boda.",
+"ar": "أيوه، بدور على قميص أزرق لفرح.",
+"a": "t-si-busco-una-camisa-azul-para-una-boda",
+"s": "t-si-busco-una-camisa-azul-para-una-boda-slow"
+},
+{
+"es": "¿Qué talla usa?",
+"ar": "بتلبس مقاس كام؟",
+"a": "t-que-talla-usa",
+"s": "t-que-talla-usa-slow"
+},
+{
+"es": "Normalmente la mediana, pero me gusta más suelta.",
+"ar": "عادةً وسط، بس بحبها واسعة.",
+"a": "t-normalmente-la-mediana-pero-me-gusta-mas-suelta",
+"s": "t-normalmente-la-mediana-pero-me-gusta-mas-suelta-slow"
+},
+{
+"es": "Pruébese esta, es la grande. El probador está al fondo.",
+"ar": "قيس دي، دي مقاس لارج. غرفة القياس في الآخر.",
+"a": "t-pruebese-esta-es-la-grande-el-probador-esta-al-fondo",
+"s": "t-pruebese-esta-es-la-grande-el-probador-esta-al-fondo-slow"
+},
+{
+"es": "Me queda bien, pero es un poco cara. ¿Tiene algo más barato?",
+"ar": "مقاسها حلو، بس غالية شوية. عندك حاجة أرخص؟",
+"a": "t-me-queda-bien-pero-es-un-poco-cara-tiene-algo-mas-barato",
+"s": "t-me-queda-bien-pero-es-un-poco-cara-tiene-algo-mas-barato-slow"
+},
+{
+"es": "Sí, esta está de rebajas: veinte euros.",
+"ar": "أيوه، دي عليها تخفيض: عشرين يورو.",
+"a": "t-si-esta-esta-de-rebajas-veinte-euros",
+"s": "t-si-esta-esta-de-rebajas-veinte-euros-slow"
+}
+],
+"qs": [
+{
+"q": "الراجل بيدور على إيه؟",
+"opts": [
+"قميص أزرق لفرح",
+"بنطلون أسود للشغل",
+"جاكيت شتا"
+],
+"a": 0,
+"why": "قال «busco una camisa azul para una boda» يعني قميص أزرق لفرح."
+},
+{
+"q": "بيقيس مقاس إيه؟",
+"opts": [
+"لارج",
+"وسط",
+"سمول"
+],
+"a": 0,
+"why": "البياع قال «Pruébese esta, es la grande» يعني قيس دي، مقاس لارج."
+},
+{
+"q": "البديل أرخص بكام؟",
+"opts": [
+"عشرين يورو",
+"تلاتين يورو",
+"خمسة وعشرين يورو"
+],
+"a": 0,
+"why": "قال «esta está de rebajas: veinte euros» يعني عشرين يورو بتخفيض."
+}
+],
+"full": {
+"a": "f-buenas-puedo-ayudarle-si-busco-una-c",
+"s": "f-buenas-puedo-ayudarle-si-busco-una-c-slow"
+}
+}
+]

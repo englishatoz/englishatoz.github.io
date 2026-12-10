@@ -1,0 +1,354 @@
+{
+"lv": "A2",
+"qs": [
+{
+"t": "g",
+"q": "«Ayer ___ al cine con Marta.» — «امبارح رحت السينما مع مارتا»",
+"opts": [
+"fui",
+"voy",
+"iba"
+],
+"a": 0,
+"why": "واقعة منتهية في الماضي: fui. «voy» مضارع، و«iba» ماضي ناقص للوصف."
+},
+{
+"t": "g",
+"q": "«Esta mañana ___ dos cafés.» — «النهاردة الصبح شربت قهوتين»",
+"opts": [
+"he tomado",
+"tomé ayer",
+"tomaba"
+],
+"a": 0,
+"why": "«esta mañana» وقت لسه جزء من النهاردة، فالماضي القريب he tomado."
+},
+{
+"t": "g",
+"q": "«Cuando era niño, ___ mucho al fútbol.»",
+"opts": [
+"jugaba",
+"jugué",
+"juego"
+],
+"a": 0,
+"why": "العادة في الماضي = imperfecto: jugaba."
+},
+{
+"t": "g",
+"q": "«Mañana ___ a llamarte por la noche.»",
+"opts": [
+"voy",
+"fui",
+"he ido"
+],
+"a": 0,
+"why": "الخطة المستقبلية = voy a + مصدر."
+},
+{
+"t": "g",
+"q": "«¿___ ayudarme con esta caja?» — بأسلوب مؤدب",
+"opts": [
+"Podrías",
+"Puedes ahora",
+"Podrás"
+],
+"a": 0,
+"why": "الطلب المؤدب = podrías (شرطية)."
+},
+{
+"t": "g",
+"q": "«El libro ___ compré ayer era caro.»",
+"opts": [
+"que",
+"quien",
+"cual"
+],
+"a": 0,
+"why": "بعد الاسم بنستخدم que: el libro que compré."
+},
+{
+"t": "g",
+"q": "«___ la mesa, por favor.» — أمر مع إنت من poner",
+"opts": [
+"Pon",
+"Pone",
+"Pones"
+],
+"a": 0,
+"why": "أمر poner مع tú = pon (شاذ)."
+},
+{
+"t": "g",
+"q": "«Vivo aquí ___ 2020.»",
+"opts": [
+"desde",
+"desde hace",
+"hace"
+],
+"a": 0,
+"why": "سنة محددة في التقويم = desde. «desde hace» للمدة، و«hace» مع الماضي."
+},
+{
+"t": "g",
+"q": "«Este piso es ___ caro que el otro.»",
+"opts": [
+"menos",
+"tan",
+"tanto"
+],
+"a": 0,
+"why": "مع الصفة بنستخدم menos + صفة + que."
+},
+{
+"t": "g",
+"q": "«___ gustan las películas de acción.» — «إحنا بنحب أفلام الأكشن»",
+"opts": [
+"Nos",
+"Nosotros",
+"Nuestro"
+],
+"a": 0,
+"why": "مع gustar بنستخدم الضمير nos للشخص، والفاعل هو las películas فـ gustan."
+},
+{
+"t": "g",
+"q": "«Todos los días ___ a las siete.» — «بصحى الساعة سبعة»",
+"opts": [
+"me levanto",
+"levanto",
+"se levanto"
+],
+"a": 0,
+"why": "الفعل انعكاسي مع «أنا» = me levanto."
+},
+{
+"t": "g",
+"q": "«Gracias ___ tu ayuda.»",
+"opts": [
+"por",
+"para",
+"de"
+],
+"a": 0,
+"why": "الشكر على السبب = gracias por."
+},
+{
+"t": "g",
+"q": "«¿___ has visto mi llave?» — «شوفت مفتاحي؟»",
+"opts": [
+"Has",
+"He",
+"Habías"
+],
+"a": 0,
+"why": "الفاعل «إنت» فالفعل المساعد has."
+},
+{
+"t": "g",
+"q": "«La semana pasada ___ un curso de español.»",
+"opts": [
+"empecé",
+"empiezo",
+"he empezado"
+],
+"a": 0,
+"why": "وقت منتهي = ماضي بسيط empecé."
+},
+{
+"t": "g",
+"q": "«Es la ___ película que he visto.» — «أحسن فيلم شوفته»",
+"opts": [
+"mejor",
+"más buena",
+"más mejor"
+],
+"a": 0,
+"why": "التفضيل الشاذ = el/la mejor، مش «más buena» ولا «más mejor»."
+},
+{
+"t": "v",
+"q": "«el alquiler» معناها إيه؟",
+"opts": [
+"الإيجار",
+"الشقة",
+"الجار"
+],
+"a": 0,
+"why": "«alquiler» = الإيجار. و«piso» شقة، و«vecino» جار."
+},
+{
+"t": "v",
+"q": "«la nevera» معناها إيه؟",
+"opts": [
+"التلاجة",
+"الغسالة",
+"الدولاب"
+],
+"a": 0,
+"why": "«nevera» = التلاجة. و«lavadora» غسالة، و«armario» دولاب."
+},
+{
+"t": "v",
+"q": "«devolver» معناها إيه؟",
+"opts": [
+"يرجّع حاجة",
+"يشتري",
+"يبيع"
+],
+"a": 0,
+"why": "«devolver» = يرجّع. و«comprar» يشتري، و«vender» يبيع."
+},
+{
+"t": "v",
+"q": "«el sueldo» معناها إيه؟",
+"opts": [
+"المرتب",
+"الاجتماع",
+"المدير"
+],
+"a": 0,
+"why": "«sueldo» = المرتب. و«reunión» اجتماع، و«jefe» مدير."
+},
+{
+"t": "v",
+"q": "«la receta» في الصيدلية معناها إيه؟",
+"opts": [
+"الروشتة",
+"الحساب",
+"التذكرة"
+],
+"a": 0,
+"why": "«receta» = الروشتة. و«cuenta» الحساب، و«billete» التذكرة."
+},
+{
+"t": "v",
+"q": "«el retraso» معناها إيه؟",
+"opts": [
+"التأخير",
+"الوصول",
+"المفتاح"
+],
+"a": 0,
+"why": "«retraso» = التأخير. و«llegada» الوصول، و«llave» مفتاح."
+},
+{
+"t": "v",
+"q": "«preocupado» معناها إيه؟",
+"opts": [
+"قلقان",
+"مبسوط",
+"فخور"
+],
+"a": 0,
+"why": "«preocupado» = قلقان. و«contento» مبسوط، و«orgulloso» فخور."
+},
+{
+"t": "v",
+"q": "«la esquina» معناها إيه؟",
+"opts": [
+"الناصية",
+"الشارع",
+"الرصيف"
+],
+"a": 0,
+"why": "«esquina» = الناصية. و«calle» شارع، و«acera» رصيف."
+},
+{
+"t": "r",
+"q": "«Ayer fui al mercado y compré un kilo de naranjas por dos euros.» — اشترى إيه؟",
+"opts": [
+"كيلو برتقان",
+"كيلو طماطم",
+"كيلو تفاح"
+],
+"a": 0,
+"why": "«un kilo de naranjas» يعني كيلو برتقان."
+},
+{
+"t": "r",
+"q": "«El piso tiene dos habitaciones y un baño, y el alquiler es de 650 euros.» — الإيجار بكام؟",
+"opts": [
+"٦٥٠ يورو",
+"٦٠٠ يورو",
+"٩٦٥ يورو"
+],
+"a": 0,
+"why": "النص بيقول «650 euros» يعني ستمية وخمسين."
+},
+{
+"t": "r",
+"q": "«Me duele la garganta desde el lunes y tengo tos.» — بيشتكي من إيه؟",
+"opts": [
+"زور وكحة",
+"صداع ومغص",
+"كسر في الإيد"
+],
+"a": 0,
+"why": "«la garganta» الزور و«tos» الكحة."
+},
+{
+"t": "r",
+"q": "«El sábado 12 hay una fiesta en mi casa nueva. Dime antes del jueves si vienes.» — المفروض يرد إمتى؟",
+"opts": [
+"قبل الخميس",
+"يوم السبت",
+"بعد الحفلة"
+],
+"a": 0,
+"why": "مكتوب «antes del jueves» يعني قبل الخميس."
+},
+{
+"t": "l",
+"q": "إيه اللي الموظف بيسأل عنه؟",
+"opts": [
+"الميعاد اللي عايز يقوم فيه",
+"اسم الراجل",
+"سعر التذكرة بس"
+],
+"a": 0,
+"why": "الموظف قال «¿A qué hora quiere salir?» يعني بيسأل عن ميعاد القيام.",
+"audio": "t-prefiero-el-tren-de-las-diez-si-es-posible",
+"txt": "Prefiero el tren de las diez, si es posible."
+},
+{
+"t": "l",
+"q": "الدكتور طلب منه يعمل إيه؟",
+"opts": [
+"ياخد الحبايات كل تمن ساعات ويستريح",
+"ما ياكلش خالص",
+"يروح المستشفى"
+],
+"a": 0,
+"why": "الدكتور قال «Tome estas pastillas cada ocho horas y descanse» يعني حبايات كل تمن ساعات وراحة.",
+"audio": "t-es-un-catarro-tome-estas-pastillas-cada-ocho-horas-y-desca",
+"txt": "Es un catarro. Tome estas pastillas cada ocho horas y descanse."
+},
+{
+"t": "l",
+"q": "صاحب الشقة طلب إيه؟",
+"opts": [
+"أوراق المستأجر",
+"العربون كاش",
+"صورة شخصية"
+],
+"a": 0,
+"why": "قال «Traiga su documentación» يعني هات أوراقك.",
+"audio": "t-claro-a-las-seis-traiga-su-documentacion-por-favor",
+"txt": "Claro, a las seis. Traiga su documentación, por favor."
+},
+{
+"t": "l",
+"q": "إيه اللي اتغير في الحجز؟",
+"opts": [
+"الميعاد بقى تسعة ونص",
+"اليوم بقى الحد",
+"عدد الأفراد قل"
+],
+"a": 0,
+"why": "الموظف قال «a las nueve está completo. ¿A las nueve y media?» يعني الميعاد اتأجل لنص ساعة.",
+"audio": "t-lo-siento-a-las-nueve-esta-completo-a-las-nueve-y-media",
+"txt": "Lo siento, a las nueve está completo. ¿A las nueve y media?"
+}
+]
+}
