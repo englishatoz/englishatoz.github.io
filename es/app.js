@@ -8,6 +8,7 @@ function lvParts(code){var o={};KINDS.forEach(function(k){if(k==='test'){o.test=
 function refreshReady(){LV.forEach(function(c){var p=lvParts(c);READY[c]=!!(p.vocab||p.grammar||p.listen||p.speak||p.read||p.write||p.test)})}
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
 function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
+function ar(n){return (window.EAZ&&EAZ.ar)?EAZ.ar(n):String(n)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function rnd(a){var r=a.slice();for(var i=r.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=r[i];r[i]=r[j];r[j]=t}return r}
 var hasLatin=/[A-Za-zÁÉÍÓÚÜÑáéíóúüñ¿¡]/;
@@ -69,8 +70,12 @@ function quiz(box,qs,key,done){
 }
 /* ---------- chrome ---------- */
 function top(){
-  return '<div class="top"><a class="brand" href="#home">Español <span>desde cero</span></a>'+
-   '<nav class="nav"><a href="#test">اختبار المستوى</a><a href="#progress">تقدمي</a><a href="../index.html">English</a></nav></div>';
+  var nm=(window.EAZ&&EAZ.name)||'من الألف للياء';
+  return '<div class="top"><a class="brand" href="/">'+esc(nm)+'</a>'+
+   '<nav class="nav"><a href="#test">اختبار المستوى</a><a href="#progress">تقدمي</a><a href="/en/">English</a></nav>'+
+   '<button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الداكن">'+
+   '<svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'+
+   '<svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>';
 }
 function crumb(t){return '<p class="note"><a href="#home">الرئيسية</a> · '+t+'</p>'}
 function lvBadge(l){return '<span class="lv">'+l+'</span>'}
@@ -91,26 +96,44 @@ function levelProgress(code){
   return [dn,tot];
 }
 pages.home=function(){
-  var s=st(),lp=levelProgress('A1'),h='';
-  h+='<h1>تعلّم الإسباني بالعربي</h1><p class="lead">كل حاجة مفتوحة من أول زيارة: الحروف والنطق، والكلمات بالموضوع، والقواعد من الصفر، والاستماع والمحادثة والقراءة، واختبار بعد كل درس. الشرح كله بالمصري.</p>';
-  h+='<div class="hero"><b style="font-size:20px">مش عارف تبدأ منين؟</b><p>اعمل اختبار تحديد المستوى (حوالي ٧ دقايق). بيبدأ من A1 ويصعب أو يسهّل حسب إجاباتك، وفي الآخر بيقولك مستواك ونقاط قوتك وضعفك ويوديك على الدرس المناسب. الاختبار اقتراح، والباقي كله مفتوح.</p><a class="btn" href="#test">ابدأ اختبار المستوى</a>';
-  if(s.level)h+='<p class="note">آخر نتيجة: <b class="en">'+esc(s.level)+'</b>'+(s.testScore!=null?' · '+s.testScore+' نقطة':'')+' · <a href="#lv/'+esc(s.level)+'">دروس مستواك</a></p>';
+  var s=st(),h='',tot=0,dn=0;
+  LV.forEach(function(c){if(READY[c]){var p=levelProgress(c);dn+=p[0];tot+=p[1]}});
+  var pct=tot?Math.round(100*dn/tot):0;
+  var lvHave=LV.filter(function(c){return READY[c]});
+  var words=(DB.vocab||[]).reduce(function(a,t){return a+t.words.length},0);
+  var topics=(DB.vocab||[]).length;
+  var last=(window.EazProgress?EazProgress.last():null);
+  var canCont=!!(last&&last.lang==='es'&&last.href&&last.section&&last.section!=='home');
+  h+='<div class="langhead"><div class="row1"><span class="glyph">ES</span><div><h1>إسباني</h1><div class="latin">Español desde cero</div></div></div>'+
+     '<p class="lead">من الصفر للإتقان، بالعربي. كل الأقسام مفتوحة من أول زيارة، والشرح كله بالمصري.</p>'+
+     '<div class="bar"><i style="width:'+pct+'%"></i></div>'+
+     '<p class="note" style="margin:0 0 10px">'+(tot?('خلصت '+ar(dn)+' من '+ar(tot)+' وحدة ('+ar(pct)+'٪)'):'لسه مبدأناش')+'</p>'+
+     (canCont?'<a class="go" href="'+esc(last.href)+'">كمّل من حيث وقفت</a>':'<a class="go" href="#test">ابدأ من اختبار المستوى</a>')+
+     '</div>';
+  if(lvHave.length){
+    h+='<div class="chips" role="tablist" aria-label="المستويات">';
+    lvHave.forEach(function(c){
+      var wc=(DB.wordCount&&DB.wordCount[c])||0;
+      h+='<a class="chip" role="tab" href="#lv/'+c+'">'+c+'<small>'+(wc?ar(wc)+' كلمة':'')+'</small></a>';
+    });
+    h+='</div>';
+  }
+  h+='<h2 class="sec">الأقسام</h2><div class="cards">';
+  h+='<a class="scard wide" href="#test"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 13l2 2 4-4"/></svg></span>'+
+     '<span class="body"><span class="t">اختبار تحديد المستوى</span><span class="m">'+(s.level?('آخر نتيجة: '+esc(s.level)):'٧ دقايق · بيقولك مستواك وتبدأ منين')+'</span></span></a>';
+  h+='<a class="scard" href="#abc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg></span><span class="t">الحروف والنطق</span><span class="m">'+(DB.letters||[]).length+' حرف، كل حرف بصوته وأمثلة وكويز</span></a>';
+  h+='<div class="scard"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="t">الكلمات</span><span class="m">'+ar(words)+' كلمة في '+ar(topics)+' موضوع، بنطق وجملة مثال</span><span class="mini"><a href="#vocab">المواضيع</a> · <a href="#cards">فلاش كاردز</a></span></div>';
+  h+='<a class="scard" href="#gram"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="t">القواعد</span><span class="m">'+(DB.grammar||[]).length+' درس، شرح وأمثلة وتمارين</span></a>';
+  h+='<a class="scard" href="#listen"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></span><span class="t">الاستماع</span><span class="m">'+(DB.listen||[]).length+' حوار، عادي وبطيء بأسئلة</span></a>';
+  h+='<a class="scard" href="#speak"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v4"/><path d="M8 23h8"/></svg></span><span class="t">المحادثة</span><span class="m">'+(DB.speak||[]).length+' موقف، تدريب نطق بالتكرار</span></a>';
+  h+='<div class="scard"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span><span class="t">القراءة والكتابة</span><span class="m">'+(DB.read||[]).length+' نص بأسئلة، و'+(DB.write||[]).length+' تمرين كتابة بنموذج إجابة</span><span class="mini"><a href="#read">القراءة</a> · <a href="#write">الكتابة</a></span></div>';
+  h+='<a class="scard" href="#quiz"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><span class="t">الاختبارات</span><span class="m">'+(DB.test?Object.keys(DB.test).length:0)+' اختبار مستوى، بتصحيح وشرح</span></a>';
+  h+='<a class="scard" href="#progress"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4v6h6"/><path d="M3.5 15a9 9 0 1 0 2.1-9.4L1 10"/></svg></span><span class="t">المراجعة</span><span class="m">تقدمك والأخطاء اللي اتسجلت عليك</span></a>';
   h+='</div>';
-  h+='<h2>السبع أقسام</h2><div class="list">';
-  h+=secCard('#abc','الحروف والنطق','٢٧ حرف، كل حرف بصوته وأمثلة وكويز',(DB.letters||[]).length+' حرف');
-  h+=secCard('#vocab','الكلمات','مقسّمة بالمستوى والموضوع، بنطق وجملة مثال وفلاش كاردز',(DB.vocab||[]).reduce(function(a,t){return a+t.words.length},0)+' كلمة');
-  h+=secCard('#gram','القواعد','من الصفر للمتقدم، شرح بسيط وأمثلة وتمارين',(DB.grammar||[]).length+' درس');
-  h+=secCard('#listen','الاستماع','جمل وحوارات وقصص، عادي وبطيء، وأسئلة بعدها',(DB.listen||[]).length+' حوار');
-  h+=secCard('#speak','المحادثة','مواقف يومية وتدريب نطق بالتكرار',(DB.speak||[]).length+' موقف');
-  h+=secCard('#read','القراءة والكتابة','نصوص بأسئلة، وتمارين كتابة بنموذج إجابة',(DB.read||[]).length+' نص');
-  h+=secCard('#quiz','الاختبارات','اختبار بعد كل درس وبعد كل مستوى، بتصحيح وشرح كل غلطة',(DB.test?Object.keys(DB.test).length:0)+' اختبار مستوى');
-  h+='</div>';
-  h+='<h2>المستويات</h2><p class="note">المستويات على مقياس CEFR الأوروبي. المستوى المبني دلوقتي فيه محتواه كامل، والباقي بيتبني مستوى مستوى.</p><div class="grid">';
-  LV.forEach(function(c){var pr=levelProgress(c);h+=tile('#lv/'+c,c,READY[c]?(pr[0]+' من '+pr[1]+' خلص'):'مش مبني بعد')});
-  h+='</div>';
-  h+='<h2>إزاي تذاكر</h2><ol class="steps"><li>اسمع الكلمة أو الجملة بضغطة ▶ وكررها بصوت عالي.</li><li>اقرا المعنى والمثال، وبعدها اعمل الفلاش كاردز.</li><li>اعمل كويز الدرس، وشوف شرح كل غلطة في صفحة التقدم.</li><li>٢٠ دقيقة كل يوم أحسن من ٣ ساعات مرة في الأسبوع.</li></ol>';
+  h+='<h2 class="sec">إزاي تذاكر</h2><ol class="steps"><li>اسمع الكلمة أو الجملة بضغطة ▶ وكررها بصوت عالي.</li><li>اقرا المعنى والمثال، وبعدها اعمل الفلاش كاردز.</li><li>اعمل كويز الدرس، وشوف شرح كل غلطة في صفحة التقدم.</li><li>٢٠ دقيقة كل يوم أحسن من ٣ ساعات مرة في الأسبوع.</li></ol>';
   return h;
 };
+
 pages.level=function(code){
   if(LV.indexOf(code)<0)return notFound();
   var s=st(),pr=levelProgress(code),h=crumb('مستوى '+code)+'<h1>مستوى <span class="en">'+code+'</span> · '+LVNAME[code]+'</h1>';
@@ -511,6 +534,7 @@ pages.progress=function(){
   }};
 };
 /* ---------- router ---------- */
+var SECNAME={home:'الرئيسية',abc:'الحروف والنطق',vocab:'الكلمات',cards:'فلاش كاردز',gram:'القواعد',listen:'الاستماع',speak:'المحادثة',read:'القراءة',write:'الكتابة',quiz:'الاختبارات',test:'اختبار المستوى',progress:'التقدم والمراجعة',lv:'مستوى'};
 function notFound(){return '<h1>الصفحة دي مش موجودة</h1><p class="lead"><a href="#home">ارجع للرئيسية</a></p>'}
 function route(){
   var h=(location.hash||'#home').slice(1),parts=h.split('/'),a=parts[0],b=parts[1],r;
@@ -530,6 +554,7 @@ function route(){
   else r=notFound();
   var html=typeof r==='string'?r:r.html;
   app.innerHTML=top()+html;
+  try{if(window.EazProgress)EazProgress.visit('es',a||'home',SECNAME[a]?(SECNAME[a]+(a==='lv'&&b?' '+b:'')):'قسم')}catch(e){}
   window.scrollTo(0,0);
   if(r&&r.after)r.after();
 }
