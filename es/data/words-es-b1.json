@@ -1,0 +1,1286 @@
+{
+"lang": "es",
+"langName": "الإسباني",
+"lv": "B1",
+"source": {
+"name": "Instituto Cervantes — Plan Curricular del Instituto Cervantes (PCIC), inventarios de nociones específicas y generales",
+"url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/",
+"officialItems": 1653,
+"note": "الترتيب من الأكثر استخداماً للأقل. لما القائمة الرسمية تخلص، بنكمّل من قائمة تكرار (frequency list) لحد الهدف."
+},
+"log": [
+"batch 1: 10 topics, 120 words (first B1 build). total 120"
+],
+"topics": [
+{
+"id": "trabajo-b1",
+"title": "الشغل والخبرة",
+"intro": "مستوى B1: تتكلم عن خبرتك ومهاراتك ومشاكل الشغل بجمل أطول. الكلام هنا هو اللي بيتقال في المقابلات.",
+"words": [
+{
+"es": "la experiencia",
+"pron": "لا إكسبيريينسيا",
+"pos": "اسم",
+"ar": "الخبرة",
+"ex": "Tengo cinco años de experiencia en ventas.",
+"exar": "عندي خمس سنين خبرة في المبيعات.",
+"a": "w-la-experiencia",
+"s": "s-tengo-cinco-anos-de-experiencia-en-ventas"
+},
+{
+"es": "el puesto",
+"pron": "إل بوستو",
+"pos": "اسم",
+"ar": "الوظيفة/المنصب",
+"ex": "Solicité un puesto de administrativo.",
+"exar": "قدّمت على وظيفة إداري.",
+"a": "w-el-puesto",
+"s": "s-solicite-un-puesto-de-administrativo"
+},
+{
+"es": "la formación",
+"pron": "لا فورماسيون",
+"pos": "اسم",
+"ar": "التدريب/التأهيل",
+"ex": "La empresa ofrece formación gratuita.",
+"exar": "الشركة بتوفر تدريب مجاني.",
+"a": "w-la-formacion",
+"s": "s-la-empresa-ofrece-formacion-gratuita"
+},
+{
+"es": "el contrato",
+"pron": "إل كونتراتو",
+"pos": "اسم",
+"ar": "العقد",
+"ex": "Firmé un contrato de seis meses.",
+"exar": "وقّعت عقد ست شهور.",
+"a": "w-el-contrato",
+"s": "s-firme-un-contrato-de-seis-meses"
+},
+{
+"es": "el plazo",
+"pron": "إل بلازو",
+"pos": "اسم",
+"ar": "المدة النهائية",
+"ex": "Tenemos que entregar el informe en un plazo de dos días.",
+"exar": "لازم نسلّم التقرير في مدة يومين.",
+"a": "w-el-plazo",
+"s": "s-tenemos-que-entregar-el-informe-en-un-plazo-de-dos-dias"
+},
+{
+"es": "el objetivo",
+"pron": "إل أوبخيتيبو",
+"pos": "اسم",
+"ar": "الهدف",
+"ex": "Nuestro objetivo es aumentar las ventas un diez por ciento.",
+"exar": "هدفنا نزوّد المبيعات عشر في المية.",
+"a": "w-el-objetivo",
+"s": "s-nuestro-objetivo-es-aumentar-las-ventas-un-diez-por-ciento"
+},
+{
+"es": "encargarse de",
+"pron": "إنكارغارسي دي",
+"pos": "فعل",
+"ar": "يتولى مسؤولية",
+"ex": "Yo me encargo de los clientes nuevos.",
+"exar": "أنا بتولى مسؤولية العملاء الجدد.",
+"a": "w-encargarse-de",
+"s": "s-yo-me-encargo-de-los-clientes-nuevos"
+},
+{
+"es": "el ascenso",
+"pron": "إل أسينسو",
+"pos": "اسم",
+"ar": "الترقية",
+"ex": "Después de dos años, conseguí un ascenso.",
+"exar": "بعد سنتين أخدت ترقية.",
+"a": "w-el-ascenso",
+"s": "s-despues-de-dos-anos-consegui-un-ascenso"
+},
+{
+"es": "el sueldo base",
+"pron": "إل سويلدو باسي",
+"pos": "تعبير",
+"ar": "المرتب الأساسي",
+"ex": "El sueldo base es bajo, pero hay comisiones.",
+"exar": "المرتب الأساسي قليل، بس فيه عمولات.",
+"a": "w-el-sueldo-base",
+"s": "s-el-sueldo-base-es-bajo-pero-hay-comisiones"
+},
+{
+"es": "la jornada",
+"pron": "لا خورنادا",
+"pos": "اسم",
+"ar": "يوم العمل/ساعاته",
+"ex": "Trabajo en jornada completa de lunes a viernes.",
+"exar": "بشتغل دوام كامل من الاثنين للجمعة.",
+"a": "w-la-jornada",
+"s": "s-trabajo-en-jornada-completa-de-lunes-a-viernes"
+},
+{
+"es": "el compañero de trabajo",
+"pron": "إل كومبانييرو دي تراباخو",
+"pos": "تعبير",
+"ar": "زميل الشغل",
+"ex": "Mi compañero de trabajo me ayudó con el proyecto.",
+"exar": "زميلي في الشغل ساعدني في المشروع.",
+"a": "w-el-companero-de-trabajo",
+"s": "s-mi-companero-de-trabajo-me-ayudo-con-el-proyecto"
+},
+{
+"es": "renunciar",
+"pron": "رينونسيار",
+"pos": "فعل",
+"ar": "يستقيل",
+"ex": "Renunció porque encontró un trabajo mejor.",
+"exar": "استقال لأنه لقى شغل أحسن.",
+"a": "w-renunciar",
+"s": "s-renuncio-porque-encontro-un-trabajo-mejor"
+}
+]
+},
+{
+"id": "estudios-b1",
+"title": "التعليم والجامعة",
+"intro": "مستوى B1: تتكلم عن دراستك وخططك الأكاديمية وتشرح رأيك في نظام التعليم.",
+"words": [
+{
+"es": "la carrera",
+"pron": "لا كارييرا",
+"pos": "اسم",
+"ar": "الكلية/التخصص",
+"ex": "Estudio la carrera de Ingeniería.",
+"exar": "بدرس كلية هندسة.",
+"a": "w-la-carrera",
+"s": "s-estudio-la-carrera-de-ingenieria"
+},
+{
+"es": "la beca",
+"pron": "لا بيكا",
+"pos": "اسم",
+"ar": "المنحة",
+"ex": "Conseguí una beca para estudiar en España.",
+"exar": "أخدت منحة أدرس في إسبانيا.",
+"a": "w-la-beca",
+"s": "s-consegui-una-beca-para-estudiar-en-espana"
+},
+{
+"es": "el semestre",
+"pron": "إل سيميستري",
+"pos": "اسم",
+"ar": "الترم الدراسي",
+"ex": "Este semestre tengo cinco asignaturas.",
+"exar": "الترم ده عندي خمس مواد.",
+"a": "w-el-semestre",
+"s": "s-este-semestre-tengo-cinco-asignaturas"
+},
+{
+"es": "matricularse",
+"pron": "ماتريكولارسي",
+"pos": "فعل",
+"ar": "يسجل في الكلية",
+"ex": "Me matriculé en la universidad en septiembre.",
+"exar": "سجّلت في الجامعة في سبتمبر.",
+"a": "w-matricularse",
+"s": "s-me-matricule-en-la-universidad-en-septiembre"
+},
+{
+"es": "el título",
+"pron": "إل تيتولو",
+"pos": "اسم",
+"ar": "الشهادة",
+"ex": "Necesito el título para trabajar aquí.",
+"exar": "محتاج الشهادة عشان أشتغل هنا.",
+"a": "w-el-titulo",
+"s": "s-necesito-el-titulo-para-trabajar-aqui"
+},
+{
+"es": "la investigación",
+"pron": "لا إنفستيغاسيون",
+"pos": "اسم",
+"ar": "البحث العلمي",
+"ex": "Trabaja en investigación en la universidad.",
+"exar": "بيشتغل في البحث العلمي في الجامعة.",
+"a": "w-la-investigacion",
+"s": "s-trabaja-en-investigacion-en-la-universidad"
+},
+{
+"es": "el máster",
+"pron": "إل ماستر",
+"pos": "اسم",
+"ar": "الماجستير",
+"ex": "Quiero hacer un máster el año que viene.",
+"exar": "عايز أعمل ماجستير السنة الجاية.",
+"a": "w-el-master",
+"s": "s-quiero-hacer-un-master-el-ano-que-viene"
+},
+{
+"es": "el seminario",
+"pron": "إل سيميناريو",
+"pos": "اسم",
+"ar": "الندوة/السيمينار",
+"ex": "El seminario es los miércoles por la tarde.",
+"exar": "السيمينار يوم الأربع بعد الضهر.",
+"a": "w-el-seminario",
+"s": "s-el-seminario-es-los-miercoles-por-la-tarde"
+},
+{
+"es": "la matrícula",
+"pron": "لا ماتريكولا",
+"pos": "اسم",
+"ar": "رسوم التسجيل",
+"ex": "La matrícula cuesta mil euros al año.",
+"exar": "رسوم التسجيل ألف يورو في السنة.",
+"a": "w-la-matricula",
+"s": "s-la-matricula-cuesta-mil-euros-al-ano"
+},
+{
+"es": "el profesorado",
+"pron": "إل بروفيسورادو",
+"pos": "اسم",
+"ar": "هيئة التدريس",
+"ex": "El profesorado de esta facultad es muy exigente.",
+"exar": "هيئة التدريس في الكلية دي صعبة أوي.",
+"a": "w-el-profesorado",
+"s": "s-el-profesorado-de-esta-facultad-es-muy-exigente"
+},
+{
+"es": "el horario de clases",
+"pron": "إل أوراريو دي كلاسيس",
+"pos": "تعبير",
+"ar": "جدول المحاضرات",
+"ex": "Mi horario de clases cambia cada semestre.",
+"exar": "جدول محاضراتي بيتغير كل ترم.",
+"a": "w-el-horario-de-clases",
+"s": "s-mi-horario-de-clases-cambia-cada-semestre"
+},
+{
+"es": "la nota media",
+"pron": "لا نوتا ميديا",
+"pos": "تعبير",
+"ar": "المعدل",
+"ex": "Mi nota media es siete.",
+"exar": "معدلي سبعة.",
+"a": "w-la-nota-media",
+"s": "s-mi-nota-media-es-siete"
+}
+]
+},
+{
+"id": "medio-ambiente",
+"title": "البيئة",
+"intro": "مستوى B1: تتكلم عن البيئة والتغير المناخي والحلول. كلام مهم في أي نقاش أو امتحان.",
+"words": [
+{
+"es": "el medio ambiente",
+"pron": "إل ميديو أمبيينتي",
+"pos": "اسم",
+"ar": "البيئة",
+"ex": "Hay que proteger el medio ambiente.",
+"exar": "لازم نحمي البيئة.",
+"a": "w-el-medio-ambiente",
+"s": "s-hay-que-proteger-el-medio-ambiente"
+},
+{
+"es": "el cambio climático",
+"pron": "إل كامبيو كليماتيكو",
+"pos": "تعبير",
+"ar": "التغير المناخي",
+"ex": "El cambio climático afecta a todo el planeta.",
+"exar": "التغير المناخي بيأثر على الكوكب كله.",
+"a": "w-el-cambio-climatico",
+"s": "s-el-cambio-climatico-afecta-a-todo-el-planeta"
+},
+{
+"es": "la contaminación",
+"pron": "لا كونتميناسيون",
+"pos": "اسم",
+"ar": "التلوث",
+"ex": "La contaminación del aire es un problema grave.",
+"exar": "تلوث الهوا مشكلة خطيرة.",
+"a": "w-la-contaminacion",
+"s": "s-la-contaminacion-del-aire-es-un-problema-grave"
+},
+{
+"es": "reciclar",
+"pron": "ريسيكلار",
+"pos": "فعل",
+"ar": "يعيد التدوير",
+"ex": "En casa reciclamos el plástico y el papel.",
+"exar": "في البيت بنعيد تدوير البلاستيك والورق.",
+"a": "w-reciclar",
+"s": "s-en-casa-reciclamos-el-plastico-y-el-papel"
+},
+{
+"es": "el residuo",
+"pron": "إل ريسيدو",
+"pos": "اسم",
+"ar": "المخلفات",
+"ex": "Los residuos industriales llegan al río.",
+"exar": "المخلفات الصناعية بتوصل للنهر.",
+"a": "w-el-residuo",
+"s": "s-los-residuos-industriales-llegan-al-rio"
+},
+{
+"es": "la energía renovable",
+"pron": "لا إينيرخيا رينوبابلي",
+"pos": "تعبير",
+"ar": "الطاقة المتجددة",
+"ex": "España produce mucha energía renovable.",
+"exar": "إسبانيا بتنتج طاقة متجددة كتير.",
+"a": "w-la-energia-renovable",
+"s": "s-espana-produce-mucha-energia-renovable"
+},
+{
+"es": "ahorrar agua",
+"pron": "أورار أغوا",
+"pos": "تعبير",
+"ar": "يوفر ماية",
+"ex": "Si ahorramos agua, ayudamos al planeta.",
+"exar": "لو وفرنا الماية، بنساعد الكوكب.",
+"a": "w-ahorrar-agua",
+"s": "s-si-ahorramos-agua-ayudamos-al-planeta"
+},
+{
+"es": "el calentamiento global",
+"pron": "إل كالينتاميينتو غلوبال",
+"pos": "تعبير",
+"ar": "الاحتباس الحراري",
+"ex": "El calentamiento global sube las temperaturas.",
+"exar": "الاحتباس الحراري بيرفع درجات الحرارة.",
+"a": "w-el-calentamiento-global",
+"s": "s-el-calentamiento-global-sube-las-temperaturas"
+},
+{
+"es": "la sequía",
+"pron": "لا سيكيا",
+"pos": "اسم",
+"ar": "الجفاف",
+"ex": "La sequía dura ya dos años.",
+"exar": "الجفاف مستمر من سنتين.",
+"a": "w-la-sequia",
+"s": "s-la-sequia-dura-ya-dos-anos"
+},
+{
+"es": "la especie",
+"pron": "لا إسبيسي",
+"pos": "اسم",
+"ar": "النوع/الفصيلة",
+"ex": "Muchas especies están en peligro.",
+"exar": "أنواع كتير في خطر.",
+"a": "w-la-especie",
+"s": "s-muchas-especies-estan-en-peligro"
+},
+{
+"es": "el consumo",
+"pron": "إل كونسومو",
+"pos": "اسم",
+"ar": "الاستهلاك",
+"ex": "Reducir el consumo es la solución más directa.",
+"exar": "تقليل الاستهلاك هو الحل الأسرع.",
+"a": "w-el-consumo",
+"s": "s-reducir-el-consumo-es-la-solucion-mas-directa"
+},
+{
+"es": "la basura",
+"pron": "لا باسورا",
+"pos": "اسم",
+"ar": "الزبالة",
+"ex": "No tires la basura en la calle.",
+"exar": "ماترميش الزبالة في الشارع.",
+"a": "w-la-basura",
+"s": "s-no-tires-la-basura-en-la-calle"
+}
+]
+},
+{
+"id": "tecnologia",
+"title": "التكنولوجيا والإنترنت",
+"intro": "مستوى B1: تتكلم عن التطبيقات والأجهزة والمشاكل التقنية. مفردات يومية بقيت جزء من أي حوار.",
+"words": [
+{
+"es": "la aplicación",
+"pron": "لا أبليكاسيون",
+"pos": "اسم",
+"ar": "التطبيق",
+"ex": "Descargué una aplicación para aprender idiomas.",
+"exar": "نزّلت تطبيق لتعلّم اللغات.",
+"a": "w-la-aplicacion",
+"s": "s-descargue-una-aplicacion-para-aprender-idiomas"
+},
+{
+"es": "el archivo",
+"pron": "إل أركيفو",
+"pos": "اسم",
+"ar": "الملف",
+"ex": "Envié el archivo por correo anoche.",
+"exar": "بعتّ الملف بالإيميل امبارح بالليل.",
+"a": "w-el-archivo",
+"s": "s-envie-el-archivo-por-correo-anoche"
+},
+{
+"es": "la contraseña",
+"pron": "لا كونتراسينيا",
+"pos": "اسم",
+"ar": "كلمة السر",
+"ex": "Olvidé mi contraseña otra vez.",
+"exar": "نسيت كلمة السر تاني.",
+"a": "w-la-contrasena",
+"s": "s-olvide-mi-contrasena-otra-vez"
+},
+{
+"es": "descargar",
+"pron": "ديسكارغار",
+"pos": "فعل",
+"ar": "ينزّل",
+"ex": "Voy a descargar el programa.",
+"exar": "هنزّل البرنامج.",
+"a": "w-descargar",
+"s": "s-voy-a-descargar-el-programa"
+},
+{
+"es": "actualizar",
+"pron": "أكتواليسار",
+"pos": "فعل",
+"ar": "يحدّث",
+"ex": "Hay que actualizar el móvil.",
+"exar": "لازم نحدّث الموبايل.",
+"a": "w-actualizar",
+"s": "s-hay-que-actualizar-el-movil"
+},
+{
+"es": "la red social",
+"pron": "لا ريد سوسيال",
+"pos": "تعبير",
+"ar": "السوشيال ميديا",
+"ex": "Paso poco tiempo en las redes sociales.",
+"exar": "بقعد وقت قليل على السوشيال ميديا.",
+"a": "w-la-red-social",
+"s": "s-paso-poco-tiempo-en-las-redes-sociales"
+},
+{
+"es": "el dispositivo",
+"pron": "إل ديس بوسيتيبو",
+"pos": "اسم",
+"ar": "الجهاز",
+"ex": "Este dispositivo es muy rápido.",
+"exar": "الجهاز ده سريع أوي.",
+"a": "w-el-dispositivo",
+"s": "s-este-dispositivo-es-muy-rapido"
+},
+{
+"es": "guardar",
+"pron": "غواردار",
+"pos": "فعل",
+"ar": "يحفظ",
+"ex": "Guarda el documento antes de cerrar.",
+"exar": "احفظ الملف قبل ما تقفل.",
+"a": "w-guardar",
+"s": "s-guarda-el-documento-antes-de-cerrar"
+},
+{
+"es": "conectarse",
+"pron": "كونكتارسي",
+"pos": "فعل",
+"ar": "يتصل بالنت",
+"ex": "No puedo conectarme a la wifi del hotel.",
+"exar": "مش قادر أتصل بواي فاي الفندق.",
+"a": "w-conectarse",
+"s": "s-no-puedo-conectarme-a-la-wifi-del-hotel"
+},
+{
+"es": "la pantalla",
+"pron": "لا بانتايا",
+"pos": "اسم",
+"ar": "الشاشة",
+"ex": "La pantalla del portátil está rota.",
+"exar": "شاشة اللابتوب مكسورة.",
+"a": "w-la-pantalla",
+"s": "s-la-pantalla-del-portatil-esta-rota"
+},
+{
+"es": "el cargador",
+"pron": "إل كارغادور",
+"pos": "اسم",
+"ar": "الشاحن",
+"ex": "¿Tienes un cargador de móvil?",
+"exar": "عندك شاحن موبايل؟",
+"a": "w-el-cargador",
+"s": "s-tienes-un-cargador-de-movil"
+},
+{
+"es": "la nube",
+"pron": "لا نوبي",
+"pos": "اسم",
+"ar": "السحابة/التخزين السحابي",
+"ex": "Tengo todas las fotos en la nube.",
+"exar": "كل صوري على السحابة.",
+"a": "w-la-nube",
+"s": "s-tengo-todas-las-fotos-en-la-nube"
+}
+]
+},
+{
+"id": "estilo-vida",
+"title": "الصحة ونمط الحياة",
+"intro": "مستوى B1: تتكلم عن عاداتك وتنصح غيرك وتشرح إيه اللي عايز تغيّره في حياتك.",
+"words": [
+{
+"es": "la costumbre",
+"pron": "لا كوستومبري",
+"pos": "اسم",
+"ar": "العادة",
+"ex": "Es una costumbre que tengo desde niño.",
+"exar": "دي عادة عندي من وأنا صغير.",
+"a": "w-la-costumbre",
+"s": "s-es-una-costumbre-que-tengo-desde-nino"
+},
+{
+"es": "el hábito",
+"pron": "إل أبيتو",
+"pos": "اسم",
+"ar": "السلوك المعتاد",
+"ex": "Dormir bien es un hábito saludable.",
+"exar": "النوم الكويس عادة صحية.",
+"a": "w-el-habito",
+"s": "s-dormir-bien-es-un-habito-saludable"
+},
+{
+"es": "la rutina",
+"pron": "لا روتينا",
+"pos": "اسم",
+"ar": "الروتين",
+"ex": "Mi rutina empieza a las seis de la mañana.",
+"exar": "روتيني بيبدأ ستة الصبح.",
+"a": "w-la-rutina",
+"s": "s-mi-rutina-empieza-a-las-seis-de-la-manana"
+},
+{
+"es": "mantenerse en forma",
+"pron": "مانتينيرسي إن فورما",
+"pos": "تعبير",
+"ar": "يفضل متناسق",
+"ex": "Intento mantenerme en forma caminando una hora al día.",
+"exar": "بحاول أفضّل متناسق بالمشي ساعة كل يوم.",
+"a": "w-mantenerse-en-forma",
+"s": "s-intento-mantenerme-en-forma-caminando-una-hora-al-dia"
+},
+{
+"es": "el estrés",
+"pron": "إل إستريس",
+"pos": "اسم",
+"ar": "التوتر",
+"ex": "El trabajo me produce mucho estrés.",
+"exar": "الشغل بيسببلي توتر كتير.",
+"a": "w-el-estres",
+"s": "s-el-trabajo-me-produce-mucho-estres"
+},
+{
+"es": "descansar lo suficiente",
+"pron": "ديسكانسار لو سوفيسيينتي",
+"pos": "تعبير",
+"ar": "يرتاح كفاية",
+"ex": "No descanso lo suficiente entre semana.",
+"exar": "مش برتاح كفاية في أيام الشغل.",
+"a": "w-descansar-lo-suficiente",
+"s": "s-no-descanso-lo-suficiente-entre-semana"
+},
+{
+"es": "dejar de fumar",
+"pron": "ديخار دي فومار",
+"pos": "تعبير",
+"ar": "يبطّل سجاير",
+"ex": "Dejé de fumar hace dos años.",
+"exar": "بطّلت سجاير من سنتين.",
+"a": "w-dejar-de-fumar",
+"s": "s-deje-de-fumar-hace-dos-anos"
+},
+{
+"es": "la alimentación",
+"pron": "لا أليمينتاسيون",
+"pos": "اسم",
+"ar": "التغذية",
+"ex": "La alimentación influye en la salud.",
+"exar": "التغذية بتأثر على الصحة.",
+"a": "w-la-alimentacion",
+"s": "s-la-alimentacion-influye-en-la-salud"
+},
+{
+"es": "equilibrado",
+"pron": "إكيلبرادو",
+"pos": "صفة",
+"ar": "متوازن",
+"ex": "Intento llevar una dieta equilibrada.",
+"exar": "بحاول آكل أكل متوازن.",
+"a": "w-equilibrado",
+"s": "s-intento-llevar-una-dieta-equilibrada"
+},
+{
+"es": "el bienestar",
+"pron": "إل بيينيستار",
+"pos": "اسم",
+"ar": "الرفاهية/الراحة",
+"ex": "El deporte me da bienestar.",
+"exar": "الرياضة بتديني راحة نفسية.",
+"a": "w-el-bienestar",
+"s": "s-el-deporte-me-da-bienestar"
+},
+{
+"es": "acostarse temprano",
+"pron": "أكوستارسي تيمبرانو",
+"pos": "تعبير",
+"ar": "ينام بدري",
+"ex": "Si me acuesto temprano, me levanto mejor.",
+"exar": "لو نمت بدري، بصحى أحسن.",
+"a": "w-acostarse-temprano",
+"s": "s-si-me-acuesto-temprano-me-levanto-mejor"
+},
+{
+"es": "el consejo",
+"pron": "إل كونسيخو",
+"pos": "اسم",
+"ar": "النصيحة",
+"ex": "Mi consejo es empezar poco a poco.",
+"exar": "نصيحتي إنك تبدأ شوية شوية.",
+"a": "w-el-consejo",
+"s": "s-mi-consejo-es-empezar-poco-a-poco"
+}
+]
+},
+{
+"id": "sociedad",
+"title": "المجتمع والأخبار",
+"intro": "مستوى B1: تتكلم عن أخبار ومشاكل اجتماعية وتقول رأيك فيها بأدب.",
+"words": [
+{
+"es": "la noticia",
+"pron": "لا نوتيسيا",
+"pos": "اسم",
+"ar": "الخبر",
+"ex": "Leí la noticia en el periódico.",
+"exar": "قريت الخبر في الجورنال.",
+"a": "w-la-noticia",
+"s": "s-lei-la-noticia-en-el-periodico"
+},
+{
+"es": "la sociedad",
+"pron": "لا سوسييداد",
+"pos": "اسم",
+"ar": "المجتمع",
+"ex": "La sociedad cambia muy rápido.",
+"exar": "المجتمع بيتغير بسرعة أوي.",
+"a": "w-la-sociedad",
+"s": "s-la-sociedad-cambia-muy-rapido"
+},
+{
+"es": "la desigualdad",
+"pron": "لا ديسيغوالداد",
+"pos": "اسم",
+"ar": "عدم المساواة",
+"ex": "La desigualdad entre barrios es grande.",
+"exar": "عدم المساواة بين الأحياء كبير.",
+"a": "w-la-desigualdad",
+"s": "s-la-desigualdad-entre-barrios-es-grande"
+},
+{
+"es": "la pobreza",
+"pron": "لا بوبريسا",
+"pos": "اسم",
+"ar": "الفقر",
+"ex": "Hay que luchar contra la pobreza.",
+"exar": "لازم نحارب الفقر.",
+"a": "w-la-pobreza",
+"s": "s-hay-que-luchar-contra-la-pobreza"
+},
+{
+"es": "el desempleo",
+"pron": "إل ديس إمبليو",
+"pos": "اسم",
+"ar": "البطالة",
+"ex": "El desempleo afecta más a los jóvenes.",
+"exar": "البطالة بتأثر أكتر على الشباب.",
+"a": "w-el-desempleo",
+"s": "s-el-desempleo-afecta-mas-a-los-jovenes"
+},
+{
+"es": "la huelga",
+"pron": "لا ويلغا",
+"pos": "اسم",
+"ar": "الإضراب",
+"ex": "Los profesores están en huelga esta semana.",
+"exar": "المدرسين مضربين الأسبوع ده.",
+"a": "w-la-huelga",
+"s": "s-los-profesores-estan-en-huelga-esta-semana"
+},
+{
+"es": "la ley",
+"pron": "لا ليي",
+"pos": "اسم",
+"ar": "القانون",
+"ex": "La ley cambió el año pasado.",
+"exar": "القانون اتغير السنة اللي فاتت.",
+"a": "w-la-ley",
+"s": "s-la-ley-cambio-el-ano-pasado"
+},
+{
+"es": "el derecho",
+"pron": "إل ديريتشو",
+"pos": "اسم",
+"ar": "الحق",
+"ex": "Estudiar es un derecho de todos los niños.",
+"exar": "التعليم حق لكل الأطفال.",
+"a": "w-el-derecho",
+"s": "s-estudiar-es-un-derecho-de-todos-los-ninos"
+},
+{
+"es": "participar",
+"pron": "بارتيسيبار",
+"pos": "فعل",
+"ar": "يشارك",
+"ex": "Quiero participar en la reunión del barrio.",
+"exar": "عايز أشارك في اجتماع الحي.",
+"a": "w-participar",
+"s": "s-quiero-participar-en-la-reunion-del-barrio"
+},
+{
+"es": "la encuesta",
+"pron": "لا إنكوستا",
+"pos": "اسم",
+"ar": "الاستطلاع",
+"ex": "Según la encuesta, la mayoría está de acuerdo.",
+"exar": "حسب الاستطلاع، الأغلبية موافقة.",
+"a": "w-la-encuesta",
+"s": "s-segun-la-encuesta-la-mayoria-esta-de-acuerdo"
+},
+{
+"es": "opinar",
+"pron": "أوبينار",
+"pos": "فعل",
+"ar": "يبدي رأيه",
+"ex": "En mi opinión, el gobierno debe actuar.",
+"exar": "في رأيي، الحكومة لازم تتحرك.",
+"a": "w-opinar",
+"s": "s-en-mi-opinion-el-gobierno-debe-actuar"
+},
+{
+"es": "la manifestación",
+"pron": "لا مانيستاسيون",
+"pos": "اسم",
+"ar": "المظاهرة",
+"ex": "Hubo una manifestación en el centro.",
+"exar": "كان فيه مظاهرة في السنتر.",
+"a": "w-la-manifestacion",
+"s": "s-hubo-una-manifestacion-en-el-centro"
+}
+]
+},
+{
+"id": "viajes-b1",
+"title": "السفر والمغامرة",
+"intro": "مستوى B1: تحكي عن رحلة وتقارن أماكن وتشرح تجربة سفر كاملة.",
+"words": [
+{
+"es": "el paisaje",
+"pron": "إل بايساخي",
+"pos": "اسم",
+"ar": "المنظر الطبيعي",
+"ex": "El paisaje de la costa es impresionante.",
+"exar": "منظر الساحل مبهر.",
+"a": "w-el-paisaje",
+"s": "s-el-paisaje-de-la-costa-es-impresionante"
+},
+{
+"es": "la ruta",
+"pron": "لا روتا",
+"pos": "اسم",
+"ar": "المسار/الخط",
+"ex": "Seguimos una ruta de tres días por la montaña.",
+"exar": "مشينا مسار تلات أيام في الجبل.",
+"a": "w-la-ruta",
+"s": "s-seguimos-una-ruta-de-tres-dias-por-la-montana"
+},
+{
+"es": "el alojamiento",
+"pron": "إل ألوخاميينتو",
+"pos": "اسم",
+"ar": "مكان الإقامة",
+"ex": "El alojamiento era barato y limpio.",
+"exar": "مكان الإقامة كان رخيص ونضيف.",
+"a": "w-el-alojamiento",
+"s": "s-el-alojamiento-era-barato-y-limpio"
+},
+{
+"es": "la excursión",
+"pron": "لا إكسكورسيون",
+"pos": "اسم",
+"ar": "الرحلة القصيرة",
+"ex": "Hicimos una excursión al pueblo vecino.",
+"exar": "عملنا رحلة للقرية اللي جنبنا.",
+"a": "w-la-excursion",
+"s": "s-hicimos-una-excursion-al-pueblo-vecino"
+},
+{
+"es": "el paisaje costero",
+"pron": "إل بايساخي كوستيرو",
+"pos": "تعبير",
+"ar": "منظر الساحل",
+"ex": "El paisaje costero cambió mucho en verano.",
+"exar": "منظر الساحل بيتغير كتير في الصيف.",
+"a": "w-el-paisaje-costero",
+"s": "s-el-paisaje-costero-cambio-mucho-en-verano"
+},
+{
+"es": "la temporada",
+"pron": "لا تيمبورادا",
+"pos": "اسم",
+"ar": "الموسم",
+"ex": "En temporada alta los hoteles son más caros.",
+"exar": "في الموسم العالي الفنادق أغلى.",
+"a": "w-la-temporada",
+"s": "s-en-temporada-alta-los-hoteles-son-mas-caros"
+},
+{
+"es": "el equipaje de mano",
+"pron": "إل إكيباخي دي مانو",
+"pos": "تعبير",
+"ar": "عفش اليد",
+"ex": "Solo viajo con equipaje de mano.",
+"exar": "بسافر بعفش اليد بس.",
+"a": "w-el-equipaje-de-mano",
+"s": "s-solo-viajo-con-equipaje-de-mano"
+},
+{
+"es": "la frontera",
+"pron": "لا فرونتيرا",
+"pos": "اسم",
+"ar": "الحدود",
+"ex": "Cruzamos la frontera por la noche.",
+"exar": "عدّينا الحدود بالليل.",
+"a": "w-la-frontera",
+"s": "s-cruzamos-la-frontera-por-la-noche"
+},
+{
+"es": "alquilar un coche",
+"pron": "ألكيلار أون كوتشي",
+"pos": "تعبير",
+"ar": "يأجر عربية",
+"ex": "Alquilamos un coche para dos días.",
+"exar": "أجرنا عربية ليومين.",
+"a": "w-alquilar-un-coche",
+"s": "s-alquilamos-un-coche-para-dos-dias"
+},
+{
+"es": "el billete de vuelta",
+"pron": "إل بييتي دي بويلتا",
+"pos": "تعبير",
+"ar": "تذكرة الرجوع",
+"ex": "Todavía no he comprado el billete de vuelta.",
+"exar": "لسه ما اشتريتش تذكرة الرجوع.",
+"a": "w-el-billete-de-vuelta",
+"s": "s-todavia-no-he-comprado-el-billete-de-vuelta"
+},
+{
+"es": "la queja",
+"pron": "لا كيخا",
+"pos": "اسم",
+"ar": "الشكوى",
+"ex": "Puse una queja en el hotel.",
+"exar": "عملت شكوى في الفندق.",
+"a": "w-la-queja",
+"s": "s-puse-una-queja-en-el-hotel"
+},
+{
+"es": "el recuerdo",
+"pron": "إل ريكويردو",
+"pos": "اسم",
+"ar": "الذكرى/التذكار",
+"ex": "Me llevé un recuerdo de cada ciudad.",
+"exar": "جبت تذكار من كل مدينة.",
+"a": "w-el-recuerdo",
+"s": "s-me-lleve-un-recuerdo-de-cada-ciudad"
+}
+]
+},
+{
+"id": "relaciones",
+"title": "العلاقات والعيلة",
+"intro": "مستوى B1: تتكلم عن العلاقات وتوصف شخصيات وتشرح مواقف اجتماعية.",
+"words": [
+{
+"es": "la pareja",
+"pron": "لا باريخا",
+"pos": "اسم",
+"ar": "الشريك/الزوجين",
+"ex": "Viven juntos desde hace tres años.",
+"exar": "عايشين مع بعض من تلات سنين.",
+"a": "w-la-pareja",
+"s": "s-viven-juntos-desde-hace-tres-anos"
+},
+{
+"es": "el apoyo",
+"pron": "إل أبويو",
+"pos": "اسم",
+"ar": "الدعم",
+"ex": "Mi familia es mi mayor apoyo.",
+"exar": "عيلتي هي أكبر دعم ليّا.",
+"a": "w-el-apoyo",
+"s": "s-mi-familia-es-mi-mayor-apoyo"
+},
+{
+"es": "la confianza",
+"pron": "لا كونفيانسا",
+"pos": "اسم",
+"ar": "الثقة",
+"ex": "En una amistad hace falta confianza.",
+"exar": "في الصداقة لازم ثقة.",
+"a": "w-la-confianza",
+"s": "s-en-una-amistad-hace-falta-confianza"
+},
+{
+"es": "discutir",
+"pron": "ديسكوتير",
+"pos": "فعل",
+"ar": "يتخانق/يناقش",
+"ex": "Discutimos por una tontería.",
+"exar": "اتخانقنا على حاجة تافهة.",
+"a": "w-discutir",
+"s": "s-discutimos-por-una-tonteria"
+},
+{
+"es": "llevarse bien",
+"pron": "ييبارسي بيين",
+"pos": "تعبير",
+"ar": "يتفاهم مع حد",
+"ex": "Me llevo muy bien con mi hermana.",
+"exar": "بتفاهم أوي مع أختي.",
+"a": "w-llevarse-bien",
+"s": "s-me-llevo-muy-bien-con-mi-hermana"
+},
+{
+"es": "el suegro",
+"pron": "إل سويغرو",
+"pos": "اسم",
+"ar": "الحمو (أبو الزوجة)",
+"ex": "Mi suegro vive en Alejandría.",
+"exar": "حمويا ساكن في إسكندرية.",
+"a": "w-el-suegro",
+"s": "s-mi-suegro-vive-en-alejandria"
+},
+{
+"es": "la vecindad",
+"pron": "لا بيسينداد",
+"pos": "اسم",
+"ar": "الجيرة/الحي",
+"ex": "La vecindad organiza una fiesta cada año.",
+"exar": "الحي بينظّم حفلة كل سنة.",
+"a": "w-la-vecindad",
+"s": "s-la-vecindad-organiza-una-fiesta-cada-ano"
+},
+{
+"es": "comprometerse",
+"pron": "كومبروميتيرسي",
+"pos": "فعل",
+"ar": "يلتزم/يخطب",
+"ex": "Se comprometieron en diciembre.",
+"exar": "اتخطبوا في ديسمبر.",
+"a": "w-comprometerse",
+"s": "s-se-comprometieron-en-diciembre"
+},
+{
+"es": "la convivencia",
+"pron": "لا كونفيفينسيا",
+"pos": "اسم",
+"ar": "العيش المشترك",
+"ex": "La convivencia en el edificio es tranquila.",
+"exar": "العيش المشترك في العمارة هادي.",
+"a": "w-la-convivencia",
+"s": "s-la-convivencia-en-el-edificio-es-tranquila"
+},
+{
+"es": "el carácter",
+"pron": "إل كاراكتر",
+"pos": "اسم",
+"ar": "الطبع",
+"ex": "Tiene un carácter fuerte pero es buena persona.",
+"exar": "طبعه قوي بس هو شخص طيب.",
+"a": "w-el-caracter",
+"s": "s-tiene-un-caracter-fuerte-pero-es-buena-persona"
+},
+{
+"es": "la sinceridad",
+"pron": "لا سينسيريداد",
+"pos": "اسم",
+"ar": "الصراحة",
+"ex": "Valoro mucho la sinceridad.",
+"exar": "بقدر الصراحة جداً.",
+"a": "w-la-sinceridad",
+"s": "s-valoro-mucho-la-sinceridad"
+},
+{
+"es": "echar de menos",
+"pron": "إيتشار دي مينوس",
+"pos": "تعبير",
+"ar": "يشتاق",
+"ex": "Echo de menos a mis amigos de Egipto.",
+"exar": "بشتاق لأصحابي في مصر.",
+"a": "w-echar-de-menos",
+"s": "s-echo-de-menos-a-mis-amigos-de-egipto"
+}
+]
+},
+{
+"id": "dinero",
+"title": "الفلوس والبنك",
+"intro": "مستوى B1: تتعامل مع البنك وتتكلم عن المصاريف والادخار. مفردات عملية جداً.",
+"words": [
+{
+"es": "el ahorro",
+"pron": "إل أورو",
+"pos": "اسم",
+"ar": "المدخرات",
+"ex": "Todo mi ahorro está en el banco.",
+"exar": "كل مدخراتي في البنك.",
+"a": "w-el-ahorro",
+"s": "s-todo-mi-ahorro-esta-en-el-banco"
+},
+{
+"es": "el préstamo",
+"pron": "إل بريستامو",
+"pos": "اسم",
+"ar": "القرض",
+"ex": "Pedimos un préstamo para comprar el coche.",
+"exar": "طلبنا قرض عشان نشتري عربية.",
+"a": "w-el-prestamo",
+"s": "s-pedimos-un-prestamo-para-comprar-el-coche"
+},
+{
+"es": "ahorrar",
+"pron": "أورار",
+"pos": "فعل",
+"ar": "يوفر/يدّخر",
+"ex": "Intento ahorrar cien euros al mes.",
+"exar": "بحاول أوفر مية يورو في الشهر.",
+"a": "w-ahorrar",
+"s": "s-intento-ahorrar-cien-euros-al-mes"
+},
+{
+"es": "el gasto",
+"pron": "إل غاستو",
+"pos": "اسم",
+"ar": "المصروف",
+"ex": "Los gastos de la casa han subido mucho.",
+"exar": "مصاريف البيت زادت كتير.",
+"a": "w-el-gasto",
+"s": "s-los-gastos-de-la-casa-han-subido-mucho"
+},
+{
+"es": "el ingreso",
+"pron": "إل إنغريسو",
+"pos": "اسم",
+"ar": "الإيراد/الدخل",
+"ex": "Mis ingresos no son fijos.",
+"exar": "دخلي مش ثابت.",
+"a": "w-el-ingreso",
+"s": "s-mis-ingresos-no-son-fijos"
+},
+{
+"es": "la deuda",
+"pron": "لا ديودا",
+"pos": "اسم",
+"ar": "الدين",
+"ex": "Tengo una deuda pequeña con mi hermano.",
+"exar": "عندي دين صغير لأخويا.",
+"a": "w-la-deuda",
+"s": "s-tengo-una-deuda-pequena-con-mi-hermano"
+},
+{
+"es": "la factura",
+"pron": "لا فاكتورا",
+"pos": "اسم",
+"ar": "الفاتورة",
+"ex": "La factura de la luz llega cada dos meses.",
+"exar": "فاتورة الكهربا بتيجي كل شهرين.",
+"a": "w-la-factura",
+"s": "s-la-factura-de-la-luz-llega-cada-dos-meses"
+},
+{
+"es": "el cajero automático",
+"pron": "إل كاخيرو أوتوماتيكو",
+"pos": "تعبير",
+"ar": "ماكينة الفلوس",
+"ex": "No funciona el cajero automático de la esquina.",
+"exar": "ماكينة الفلوس اللي في الناصية مش شغالة.",
+"a": "w-el-cajero-automatico",
+"s": "s-no-funciona-el-cajero-automatico-de-la-esquina"
+},
+{
+"es": "transferir",
+"pron": "ترانسفيرير",
+"pos": "فعل",
+"ar": "يحوّل فلوس",
+"ex": "Te transfiero el dinero mañana.",
+"exar": "هحوّلك الفلوس بكرة.",
+"a": "w-transferir",
+"s": "s-te-transfiero-el-dinero-manana"
+},
+{
+"es": "el tipo de interés",
+"pron": "إل تيبو دي إن تيريس",
+"pos": "تعبير",
+"ar": "سعر الفايدة",
+"ex": "El tipo de interés está alto este año.",
+"exar": "سعر الفايدة عالي السنة دي.",
+"a": "w-el-tipo-de-interes",
+"s": "s-el-tipo-de-interes-esta-alto-este-ano"
+},
+{
+"es": "gratis",
+"pron": "غراتيس",
+"pos": "صفة",
+"ar": "مجاني",
+"ex": "La entrada al museo es gratis los domingos.",
+"exar": "دخول المتحف مجاني يوم الحد.",
+"a": "w-gratis",
+"s": "s-la-entrada-al-museo-es-gratis-los-domingos"
+},
+{
+"es": "merecer la pena",
+"pron": "ميريسير لا بينا",
+"pos": "تعبير",
+"ar": "يستاهل",
+"ex": "Ese curso merece la pena.",
+"exar": "الكورس ده يستاهل.",
+"a": "w-merecer-la-pena",
+"s": "s-ese-curso-merece-la-pena"
+}
+]
+},
+{
+"id": "cultura",
+"title": "الثقافة والفنون",
+"intro": "مستوى B1: تتكلم عن فيلم أو كتاب أو حفلة وتشرح رأيك وتوصي بحاجة.",
+"words": [
+{
+"es": "la obra de teatro",
+"pron": "لا أوبرا دي تياترو",
+"pos": "تعبير",
+"ar": "المسرحية",
+"ex": "Vimos una obra de teatro muy buena.",
+"exar": "شوفنا مسرحية حلوة أوي.",
+"a": "w-la-obra-de-teatro",
+"s": "s-vimos-una-obra-de-teatro-muy-buena"
+},
+{
+"es": "la exposición",
+"pron": "لا إكسبوسيسيون",
+"pos": "اسم",
+"ar": "المعرض",
+"ex": "La exposición de fotografía cierra el domingo.",
+"exar": "معرض التصوير بيقفل الحد.",
+"a": "w-la-exposicion",
+"s": "s-la-exposicion-de-fotografia-cierra-el-domingo"
+},
+{
+"es": "el argumento",
+"pron": "إل أرغومينتو",
+"pos": "اسم",
+"ar": "الحبكة/القصة",
+"ex": "El argumento de la película es sencillo.",
+"exar": "قصة الفيلم بسيطة.",
+"a": "w-el-argumento",
+"s": "s-el-argumento-de-la-pelicula-es-sencillo"
+},
+{
+"es": "el personaje",
+"pron": "إل بيرسوناخي",
+"pos": "اسم",
+"ar": "الشخصية",
+"ex": "Mi personaje favorito es el hermano mayor.",
+"exar": "شخصيتي المفضلة هي الأخ الكبير.",
+"a": "w-el-personaje",
+"s": "s-mi-personaje-favorito-es-el-hermano-mayor"
+},
+{
+"es": "destacar",
+"pron": "ديستاكار",
+"pos": "فعل",
+"ar": "يبرز",
+"ex": "Lo que más destaca es la música.",
+"exar": "أكتر حاجة بتبرز هي الموسيقى.",
+"a": "w-destacar",
+"s": "s-lo-que-mas-destaca-es-la-musica"
+},
+{
+"es": "la novela",
+"pron": "لا نوفيلا",
+"pos": "اسم",
+"ar": "الرواية",
+"ex": "Estoy leyendo una novela de misterio.",
+"exar": "بقرأ رواية بوليسية.",
+"a": "w-la-novela",
+"s": "s-estoy-leyendo-una-novela-de-misterio"
+},
+{
+"es": "la entrada",
+"pron": "لا إنترادا",
+"pos": "اسم",
+"ar": "التذكرة (دخول)",
+"ex": "Compré dos entradas para el concierto.",
+"exar": "اشتريت تذكرتين للحفلة.",
+"a": "w-la-entrada",
+"s": "s-compre-dos-entradas-para-el-concierto"
+},
+{
+"es": "el estreno",
+"pron": "إل إسترينو",
+"pos": "اسم",
+"ar": "العرض الأول",
+"ex": "El estreno es el viernes.",
+"exar": "العرض الأول يوم الجمعة.",
+"a": "w-el-estreno",
+"s": "s-el-estreno-es-el-viernes"
+},
+{
+"es": "interpretar",
+"pron": "إنتربريتار",
+"pos": "فعل",
+"ar": "يمثّل/يؤدي",
+"ex": "La actriz interpreta muy bien su papel.",
+"exar": "الممثلة بتأدي دورها كويس أوي.",
+"a": "w-interpretar",
+"s": "s-la-actriz-interpreta-muy-bien-su-papel"
+},
+{
+"es": "recomendar",
+"pron": "ريكوميندار",
+"pos": "فعل",
+"ar": "ينصح/يرشح",
+"ex": "Te recomiendo este libro.",
+"exar": "برشحلك الكتاب ده.",
+"a": "w-recomendar",
+"s": "s-te-recomiendo-este-libro"
+},
+{
+"es": "emocionante",
+"pron": "إموسيونانتي",
+"pos": "صفة",
+"ar": "مشوّق",
+"ex": "El final es muy emocionante.",
+"exar": "النهاية مشوّقة أوي.",
+"a": "w-emocionante",
+"s": "s-el-final-es-muy-emocionante"
+},
+{
+"es": "el público",
+"pron": "إل بوبليكو",
+"pos": "اسم",
+"ar": "الجمهور",
+"ex": "El público aplaudió mucho al final.",
+"exar": "الجمهور سقّف كتير في الآخر.",
+"a": "w-el-publico",
+"s": "s-el-publico-aplaudio-mucho-al-final"
+}
+]
+}
+]
+}

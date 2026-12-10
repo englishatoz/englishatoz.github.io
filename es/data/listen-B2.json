@@ -1,0 +1,554 @@
+[
+{
+"id": "teletrabajo",
+"title": "بودكاست: الشغل من البيت",
+"intro": "مستوى B2: حوار في بودكاست عن الشغل عن بعد: الفوايد والعيوب وتوازن الحياة.",
+"lv": "B2",
+"lines": [
+{
+"es": "Hoy hablamos del teletrabajo con una experta en recursos humanos.",
+"ar": "النهارده بنتكلم عن الشغل عن بعد مع خبيرة في الموارد البشرية.",
+"a": "t-hoy-hablamos-del-teletrabajo-con-una-experta-en-recursos-h",
+"s": "t-hoy-hablamos-del-teletrabajo-con-una-experta-en-recursos-h-slow"
+},
+{
+"es": "Muchas empresas han mantenido el modelo híbrido después de la pandemia.",
+"ar": "شركات كتير حافظت على النموذج الهجين بعد الوباء.",
+"a": "t-muchas-empresas-han-mantenido-el-modelo-hibrido-despues-de",
+"s": "t-muchas-empresas-han-mantenido-el-modelo-hibrido-despues-de-slow"
+},
+{
+"es": "¿Cuál es la principal ventaja para el empleado?",
+"ar": "إيه أهم ميزة للموظف؟",
+"a": "t-cual-es-la-principal-ventaja-para-el-empleado",
+"s": "t-cual-es-la-principal-ventaja-para-el-empleado-slow"
+},
+{
+"es": "El ahorro de tiempo en desplazamientos, sin duda.",
+"ar": "توفير وقت المواصلات، من غير شك.",
+"a": "t-el-ahorro-de-tiempo-en-desplazamientos-sin-duda",
+"s": "t-el-ahorro-de-tiempo-en-desplazamientos-sin-duda-slow"
+},
+{
+"es": "¿Y el mayor riesgo?",
+"ar": "وأكبر خطر؟",
+"a": "t-y-el-mayor-riesgo",
+"s": "t-y-el-mayor-riesgo-slow"
+},
+{
+"es": "La dificultad para desconectar y separar el trabajo de la vida personal.",
+"ar": "صعوبة فصل الشغل عن الحياة الشخصية.",
+"a": "t-la-dificultad-para-desconectar-y-separar-el-trabajo-de-la-",
+"s": "t-la-dificultad-para-desconectar-y-separar-el-trabajo-de-la--slow"
+},
+{
+"es": "Entonces, ¿qué recomienda a las empresas?",
+"ar": "يبقى تنصحي الشركات بإيه؟",
+"a": "t-entonces-que-recomienda-a-las-empresas",
+"s": "t-entonces-que-recomienda-a-las-empresas-slow"
+},
+{
+"es": "Horarios claros y objetivos medibles, no control del tiempo.",
+"ar": "مواعيد واضحة وأهداف قابلة للقياس، مش مراقبة الوقت.",
+"a": "t-horarios-claros-y-objetivos-medibles-no-control-del-tiempo",
+"s": "t-horarios-claros-y-objetivos-medibles-no-control-del-tiempo-slow"
+}
+],
+"qs": [
+{
+"q": "إيه النموذج اللي الشركات حافظت عليه؟",
+"opts": [
+"النموذج الهجين",
+"الشغل من المكتب بس",
+"الشغل من البيت بس"
+],
+"a": 0,
+"why": "قالت «han mantenido el modelo híbrido» يعني النموذج الهجين."
+},
+{
+"q": "أهم ميزة للموظف؟",
+"opts": [
+"توفير وقت المواصلات",
+"زيادة المرتب",
+"مرونة السفر"
+],
+"a": 0,
+"why": "قالت «el ahorro de tiempo en desplazamientos» يعني توفير وقت التنقل."
+},
+{
+"q": "أكبر خطر؟",
+"opts": [
+"صعوبة الفصل بين الشغل والحياة",
+"قلة الإنتاجية",
+"مشاكل الإنترنت"
+],
+"a": 0,
+"why": "قالت «la dificultad para desconectar» يعني صعوبة الفصل."
+},
+{
+"q": "نصيحتها للشركات؟",
+"opts": [
+"مواعيد واضحة وأهداف قابلة للقياس",
+"مراقبة الوقت بدقة",
+"تقليل الاجتماعات"
+],
+"a": 0,
+"why": "قالت «horarios claros y objetivos medibles, no control del tiempo»."
+}
+],
+"full": {
+"a": "f-hoy-hablamos-del-teletrabajo-con-una-exp",
+"s": "f-hoy-hablamos-del-teletrabajo-con-una-exp-slow"
+}
+},
+{
+"id": "comunidad",
+"title": "اجتماع سكان العمارة",
+"intro": "مستوى B2: اجتماع سكان: مشكلة تسريب ومصروفات مشتركة، وكل واحد بيدّي رأيه.",
+"lv": "B2",
+"lines": [
+{
+"es": "Buenas noches a todos, empezamos la reunión de vecinos.",
+"ar": "مساء الخير للكل، بنبدأ اجتماع السكان.",
+"a": "t-buenas-noches-a-todos-empezamos-la-reunion-de-vecinos",
+"s": "t-buenas-noches-a-todos-empezamos-la-reunion-de-vecinos-slow"
+},
+{
+"es": "Hay una fuga de agua en el garaje desde hace dos semanas.",
+"ar": "فيه تسريب ماية في الجراج من أسبوعين.",
+"a": "t-hay-una-fuga-de-agua-en-el-garaje-desde-hace-dos-semanas",
+"s": "t-hay-una-fuga-de-agua-en-el-garaje-desde-hace-dos-semanas-slow"
+},
+{
+"es": "El fontanero dice que la reparación cuesta unos mil euros.",
+"ar": "السباك بيقول إن التصليح هيكلّف حوالي ألف يورو.",
+"a": "t-el-fontanero-dice-que-la-reparacion-cuesta-unos-mil-euros",
+"s": "t-el-fontanero-dice-que-la-reparacion-cuesta-unos-mil-euros-slow"
+},
+{
+"es": "Propongo usar el fondo común y no subir la cuota mensual.",
+"ar": "أقترح نستخدم الصندوق المشترك وما نزوّدش القسط الشهري.",
+"a": "t-propongo-usar-el-fondo-comun-y-no-subir-la-cuota-mensual",
+"s": "t-propongo-usar-el-fondo-comun-y-no-subir-la-cuota-mensual-slow"
+},
+{
+"es": "Estoy de acuerdo, siempre que el presupuesto esté detallado.",
+"ar": "أنا موافق، بشرط إن الميزانية تكون مفصّلة.",
+"a": "t-estoy-de-acuerdo-siempre-que-el-presupuesto-este-detallado",
+"s": "t-estoy-de-acuerdo-siempre-que-el-presupuesto-este-detallado-slow"
+},
+{
+"es": "De acuerdo. Votamos la propuesta y pedimos tres presupuestos.",
+"ar": "تمام. نصوّت على الاقتراح ونطلب تلات عروض أسعار.",
+"a": "t-de-acuerdo-votamos-la-propuesta-y-pedimos-tres-presupuesto",
+"s": "t-de-acuerdo-votamos-la-propuesta-y-pedimos-tres-presupuesto-slow"
+}
+],
+"qs": [
+{
+"q": "المشكلة إيه؟",
+"opts": [
+"تسريب ماية في الجراج",
+"عطل الأسانسير",
+"دوشة بالليل"
+],
+"a": 0,
+"why": "قال «una fuga de agua en el garaje» يعني تسريب في الجراج."
+},
+{
+"q": "التكليف حوالي كام؟",
+"opts": [
+"ألف يورو",
+"مية يورو",
+"خمسة آلاف يورو"
+],
+"a": 0,
+"why": "قال «unos mil euros» يعني حوالي ألف يورو."
+},
+{
+"q": "الاقتراح إيه؟",
+"opts": [
+"نستخدم الصندوق المشترك",
+"نزوّد القسط",
+"نأجل التصليح"
+],
+"a": 0,
+"why": "قال «usar el fondo común» يعني الصندوق المشترك."
+},
+{
+"q": "شرط الموافقة إيه؟",
+"opts": [
+"الميزانية تكون مفصّلة",
+"السباك يتغير",
+"التصليح يبقى بكرة"
+],
+"a": 0,
+"why": "قال «siempre que el presupuesto esté detallado» يعني بشرط تفصيل الميزانية."
+}
+],
+"full": {
+"a": "f-buenas-noches-a-todos-empezamos-la-reun",
+"s": "f-buenas-noches-a-todos-empezamos-la-reun-slow"
+}
+},
+{
+"id": "alquiler",
+"title": "تأجير شقة: شروط العقد",
+"intro": "مستوى B2: كلام مع صاحب الشقة عن العقد والضمان والمصاريف، بمفردات قانونية بسيطة.",
+"lv": "B2",
+"lines": [
+{
+"es": "La fianza es de dos meses y se devuelve al finalizar el contrato.",
+"ar": "الضمان شهرين وبيرجع في آخر العقد.",
+"a": "t-la-fianza-es-de-dos-meses-y-se-devuelve-al-finalizar-el-co",
+"s": "t-la-fianza-es-de-dos-meses-y-se-devuelve-al-finalizar-el-co-slow"
+},
+{
+"es": "¿Está incluido el mantenimiento del edificio en el alquiler?",
+"ar": "مصاريف صيانة العمارة داخلة في الإيجار؟",
+"a": "t-esta-incluido-el-mantenimiento-del-edificio-en-el-alquiler",
+"s": "t-esta-incluido-el-mantenimiento-del-edificio-en-el-alquiler-slow"
+},
+{
+"es": "No, los gastos de comunidad van aparte, unos sesenta euros.",
+"ar": "لأ، مصاريف العمارة لوحدها، حوالي ستين يورو.",
+"a": "t-no-los-gastos-de-comunidad-van-aparte-unos-sesenta-euros",
+"s": "t-no-los-gastos-de-comunidad-van-aparte-unos-sesenta-euros-slow"
+},
+{
+"es": "Entiendo. ¿Y qué pasa si quiero irme antes de terminar el año?",
+"ar": "فاهم. ولو عايز أمشي قبل نهاية السنة؟",
+"a": "t-entiendo-y-que-pasa-si-quiero-irme-antes-de-terminar-el-an",
+"s": "t-entiendo-y-que-pasa-si-quiero-irme-antes-de-terminar-el-an-slow"
+},
+{
+"es": "Tendría que avisar con un mes de antelación.",
+"ar": "لازم تبلّغ قبلها بشهر.",
+"a": "t-tendria-que-avisar-con-un-mes-de-antelacion",
+"s": "t-tendria-que-avisar-con-un-mes-de-antelacion-slow"
+},
+{
+"es": "Perfecto, entonces firmamos el contrato el viernes.",
+"ar": "تمام، يبقى نوقّع العقد الجمعة.",
+"a": "t-perfecto-entonces-firmamos-el-contrato-el-viernes",
+"s": "t-perfecto-entonces-firmamos-el-contrato-el-viernes-slow"
+}
+],
+"qs": [
+{
+"q": "الضمان كام شهر؟",
+"opts": [
+"شهرين",
+"شهر",
+"تلات شهور"
+],
+"a": 0,
+"why": "قال «La fianza es de dos meses» يعني شهرين."
+},
+{
+"q": "مصاريف العمارة داخلة؟",
+"opts": [
+"لأ، لوحدها حوالي ستين يورو",
+"أيوه داخلة",
+"لأ، حوالي مية يورو"
+],
+"a": 0,
+"why": "قال «van aparte, unos sesenta euros» يعني لوحدها بحوالي ستين."
+},
+{
+"q": "لو عايز يمشي بدري لازم يبلّغ قد إيه؟",
+"opts": [
+"قبلها بشهر",
+"قبلها بيومين",
+"قبلها بتلات شهور"
+],
+"a": 0,
+"why": "قال «avisar con un mes de antelación» يعني قبلها بشهر."
+},
+{
+"q": "هيوقّعوا العقد إمتى؟",
+"opts": [
+"الجمعة",
+"السبت",
+"آخر الشهر"
+],
+"a": 0,
+"why": "قال «firmamos el contrato el viernes» يعني الجمعة."
+}
+],
+"full": {
+"a": "f-la-fianza-es-de-dos-meses-y-se-devuelve",
+"s": "f-la-fianza-es-de-dos-meses-y-se-devuelve-slow"
+}
+},
+{
+"id": "debate",
+"title": "مناظرة عن الشبكات الاجتماعية",
+"intro": "مستوى B2: مناظرة قصيرة: واحد بيشوف إن السوشيال ميديا بتضر، والتاني بيشوف إنها أداة.",
+"lv": "B2",
+"lines": [
+{
+"es": "Yo sostengo que las redes sociales están dañando la atención de los jóvenes.",
+"ar": "أنا شايف إن السوشيال ميديا بتضر تركيز الشباب.",
+"a": "t-yo-sostengo-que-las-redes-sociales-estan-danando-la-atenci",
+"s": "t-yo-sostengo-que-las-redes-sociales-estan-danando-la-atenci-slow"
+},
+{
+"es": "No estoy del todo de acuerdo: depende del uso que se haga.",
+"ar": "مش موافق تماماً: الموضوع بيعتمد على طريقة الاستخدام.",
+"a": "t-no-estoy-del-todo-de-acuerdo-depende-del-uso-que-se-haga",
+"s": "t-no-estoy-del-todo-de-acuerdo-depende-del-uso-que-se-haga-slow"
+},
+{
+"es": "Los datos muestran un aumento de la ansiedad en adolescentes.",
+"ar": "الأرقام بتوضح زيادة القلق عند المراهقين.",
+"a": "t-los-datos-muestran-un-aumento-de-la-ansiedad-en-adolescent",
+"s": "t-los-datos-muestran-un-aumento-de-la-ansiedad-en-adolescent-slow"
+},
+{
+"es": "Es cierto, pero también han facilitado el acceso a la información.",
+"ar": "ده صح، بس هي كمان سهّلت الوصول للمعلومات.",
+"a": "t-es-cierto-pero-tambien-han-facilitado-el-acceso-a-la-infor",
+"s": "t-es-cierto-pero-tambien-han-facilitado-el-acceso-a-la-infor-slow"
+},
+{
+"es": "Entonces coincidimos en que hace falta educación digital.",
+"ar": "يبقى إحنا متفقين إن محتاجين تعليم رقمي.",
+"a": "t-entonces-coincidimos-en-que-hace-falta-educacion-digital",
+"s": "t-entonces-coincidimos-en-que-hace-falta-educacion-digital-slow"
+},
+{
+"es": "Exacto, el problema no es la herramienta, sino el uso.",
+"ar": "بالظبط، المشكلة مش في الأداة، بل في الاستخدام.",
+"a": "t-exacto-el-problema-no-es-la-herramienta-sino-el-uso",
+"s": "t-exacto-el-problema-no-es-la-herramienta-sino-el-uso-slow"
+}
+],
+"qs": [
+{
+"q": "الرأي الأول بيقول إيه؟",
+"opts": [
+"السوشيال ميديا بتضر تركيز الشباب",
+"السوشيال ميديا مفيدة بس",
+"السوشيال ميديا مش موجودة"
+],
+"a": 0,
+"why": "قال «están dañando la atención de los jóvenes» يعني بتضر تركيز الشباب."
+},
+{
+"q": "الرأي التاني بيعتمد على إيه؟",
+"opts": [
+"طريقة الاستخدام",
+"عمر المستخدم",
+"نوع الموبايل"
+],
+"a": 0,
+"why": "قال «depende del uso que se haga» يعني بيعتمد على الاستخدام."
+},
+{
+"q": "فين اتفقوا؟",
+"opts": [
+"محتاجين تعليم رقمي",
+"السوشيال ميديا وحشة",
+"السوشيال ميديا حلوة"
+],
+"a": 0,
+"why": "قال «hace falta educación digital» يعني محتاجين تعليم رقمي."
+},
+{
+"q": "الخلاصة عندهم؟",
+"opts": [
+"المشكلة في الاستخدام مش الأداة",
+"المشكلة في الأداة نفسها",
+"مفيش مشكلة خالص"
+],
+"a": 0,
+"why": "قال «el problema no es la herramienta, sino el uso»."
+}
+],
+"full": {
+"a": "f-yo-sostengo-que-las-redes-sociales-estan",
+"s": "f-yo-sostengo-que-las-redes-sociales-estan-slow"
+}
+},
+{
+"id": "tramite",
+"title": "في البلدية: ورقة رسمية",
+"intro": "مستوى B2: إجراء إداري: تسجيل العنوان والحصول على شهادة، بلغة رسمية.",
+"lv": "B2",
+"lines": [
+{
+"es": "Buenos días, quería solicitar el certificado de empadronamiento.",
+"ar": "صباح الخير، كنت عايز أطلب شهادة تسجيل العنوان.",
+"a": "t-buenos-dias-queria-solicitar-el-certificado-de-empadronami",
+"s": "t-buenos-dias-queria-solicitar-el-certificado-de-empadronami-slow"
+},
+{
+"es": "¿Tiene cita previa o viene por primera vez?",
+"ar": "عندك ميعاد مسبق ولا جاي أول مرة؟",
+"a": "t-tiene-cita-previa-o-viene-por-primera-vez",
+"s": "t-tiene-cita-previa-o-viene-por-primera-vez-slow"
+},
+{
+"es": "Tengo cita a las diez. Aquí está el resguardo.",
+"ar": "عندي ميعاد الساعة عشرة. وده إيصال الحجز.",
+"a": "t-tengo-cita-a-las-diez-aqui-esta-el-resguardo",
+"s": "t-tengo-cita-a-las-diez-aqui-esta-el-resguardo-slow"
+},
+{
+"es": "Necesito su pasaporte y un contrato de alquiler.",
+"ar": "محتاج جواز سفرك وعقد إيجار.",
+"a": "t-necesito-su-pasaporte-y-un-contrato-de-alquiler",
+"s": "t-necesito-su-pasaporte-y-un-contrato-de-alquiler-slow"
+},
+{
+"es": "Solo tengo el contrato en el móvil, ¿sirve así?",
+"ar": "معايا العقد على الموبايل بس، ينفع كده؟",
+"a": "t-solo-tengo-el-contrato-en-el-movil-sirve-asi",
+"s": "t-solo-tengo-el-contrato-en-el-movil-sirve-asi-slow"
+},
+{
+"es": "Sí, pero tendrá que enseñar el original cuando vuelva.",
+"ar": "أيوه، بس لازم توريني الأصل لما ترجع.",
+"a": "t-si-pero-tendra-que-ensenar-el-original-cuando-vuelva",
+"s": "t-si-pero-tendra-que-ensenar-el-original-cuando-vuelva-slow"
+}
+],
+"qs": [
+{
+"q": "عايز يطلع إيه؟",
+"opts": [
+"شهادة تسجيل العنوان",
+"جواز سفر",
+"رخصة سواقة"
+],
+"a": 0,
+"why": "قال «el certificado de empadronamiento» يعني شهادة تسجيل العنوان."
+},
+{
+"q": "ميعاده إمتى؟",
+"opts": [
+"الساعة عشرة",
+"الساعة تسعة",
+"مفيش ميعاد"
+],
+"a": 0,
+"why": "قال «Tengo cita a las diez» يعني ميعاده عشرة."
+},
+{
+"q": "محتاج يقدم إيه؟",
+"opts": [
+"جواز سفر وعقد إيجار",
+"صورة شخصية بس",
+"بطاقة سكن"
+],
+"a": 0,
+"why": "قال «su pasaporte y un contrato de alquiler»."
+},
+{
+"q": "العقد على الموبايل ينفع؟",
+"opts": [
+"أيوه، بس هيحتاج الأصل بعدين",
+"لأ خالص",
+"أيوه ومن غير أصل"
+],
+"a": 0,
+"why": "قال «tendrá que enseñar el original cuando vuelva» يعني الأصل مطلوب بعدين."
+}
+],
+"full": {
+"a": "f-buenos-dias-queria-solicitar-el-certifi",
+"s": "f-buenos-dias-queria-solicitar-el-certifi-slow"
+}
+},
+{
+"id": "entrevista-experto",
+"title": "مقابلة مع خبير اقتصاد",
+"intro": "مستوى B2: مقابلة عن التضخم والمدخرات، بأرقام ومقارنات.",
+"lv": "B2",
+"lines": [
+{
+"es": "Profesor, ¿cómo está afectando la inflación a las familias?",
+"ar": "أستاذ، التضخم بيأثر على العيل إزاي؟",
+"a": "t-profesor-como-esta-afectando-la-inflacion-a-las-familias",
+"s": "t-profesor-como-esta-afectando-la-inflacion-a-las-familias-slow"
+},
+{
+"es": "Sobre todo en la cesta de la compra y en la vivienda.",
+"ar": "أكتر حاجة في سلة المشتريات والسكن.",
+"a": "t-sobre-todo-en-la-cesta-de-la-compra-y-en-la-vivienda",
+"s": "t-sobre-todo-en-la-cesta-de-la-compra-y-en-la-vivienda-slow"
+},
+{
+"es": "¿Qué aconseja a quien quiere empezar a ahorrar?",
+"ar": "تنصح إيه للي عايز يبدأ يوفّر؟",
+"a": "t-que-aconseja-a-quien-quiere-empezar-a-ahorrar",
+"s": "t-que-aconseja-a-quien-quiere-empezar-a-ahorrar-slow"
+},
+{
+"es": "Empezar con una cantidad pequeña y automática cada mes.",
+"ar": "يبدأ بمبلغ صغير وتلقائي كل شهر.",
+"a": "t-empezar-con-una-cantidad-pequena-y-automatica-cada-mes",
+"s": "t-empezar-con-una-cantidad-pequena-y-automatica-cada-mes-slow"
+},
+{
+"es": "¿Y es buen momento para pedir una hipoteca?",
+"ar": "والوقت مناسب لأخذ قرض عقاري؟",
+"a": "t-y-es-buen-momento-para-pedir-una-hipoteca",
+"s": "t-y-es-buen-momento-para-pedir-una-hipoteca-slow"
+},
+{
+"es": "Depende del tipo de interés: conviene comparar varias ofertas.",
+"ar": "بيعتمد على سعر الفايدة: الأفضل تقارن عروض كتير.",
+"a": "t-depende-del-tipo-de-interes-conviene-comparar-varias-ofert",
+"s": "t-depende-del-tipo-de-interes-conviene-comparar-varias-ofert-slow"
+}
+],
+"qs": [
+{
+"q": "التضخم بيأثر أكتر على إيه؟",
+"opts": [
+"سلة المشتريات والسكن",
+"المواصلات بس",
+"السفر"
+],
+"a": 0,
+"why": "قال «la cesta de la compra y la vivienda»."
+},
+{
+"q": "نصيحته للتوفير؟",
+"opts": [
+"مبلغ صغير وتلقائي كل شهر",
+"مبلغ كبير مرة واحدة",
+"الاستثمار في الأسهم"
+],
+"a": 0,
+"why": "قال «una cantidad pequeña y automática cada mes»."
+},
+{
+"q": "القرض العقاري بيعتمد على إيه؟",
+"opts": [
+"سعر الفايدة",
+"عمر الشخص بس",
+"نوع البيت"
+],
+"a": 0,
+"why": "قال «Depende del tipo de interés»."
+},
+{
+"q": "بينصح بإيه قبل القرض؟",
+"opts": [
+"مقارنة عروض كتير",
+"الاستعجال",
+"أخذ أول عرض"
+],
+"a": 0,
+"why": "قال «conviene comparar varias ofertas»."
+}
+],
+"full": {
+"a": "f-profesor-como-esta-afectando-la-inflac",
+"s": "f-profesor-como-esta-afectando-la-inflac-slow"
+}
+}
+]

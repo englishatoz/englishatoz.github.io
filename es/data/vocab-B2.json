@@ -1,0 +1,1282 @@
+[
+{
+"id": "trabajo-b2",
+"title": "الشغل والمسؤولية",
+"lv": "B2",
+"intro": "مستوى B2: كلام الشغل المتقدم: تفاوض، مسؤوليات، بيئة عمل، وقرارات.",
+"words": [
+{
+"es": "la negociación",
+"pron": "لا نيغوسياسيون",
+"pos": "اسم",
+"ar": "التفاوض",
+"ex": "La negociación con el cliente duró tres horas.",
+"exar": "التفاوض مع العميل خد تلات ساعات.",
+"a": "w-la-negociacion",
+"s": "s-la-negociacion-con-el-cliente-duro-tres-horas"
+},
+{
+"es": "la plantilla",
+"pron": "لا بلانتييا",
+"pos": "اسم",
+"ar": "طاقم العاملين",
+"ex": "La empresa aumentó la plantilla este año.",
+"exar": "الشركة زوّدت عدد العاملين السنة دي.",
+"a": "w-la-plantilla",
+"s": "s-la-empresa-aumento-la-plantilla-este-ano"
+},
+{
+"es": "el desempeño",
+"pron": "إل ديسيمبينيو",
+"pos": "اسم",
+"ar": "الأداء",
+"ex": "Su desempeño ha mejorado mucho.",
+"exar": "أدائه اتحسن كتير.",
+"a": "w-el-desempeno",
+"s": "s-su-desempeno-ha-mejorado-mucho"
+},
+{
+"es": "asumir",
+"pron": "أسومير",
+"pos": "فعل",
+"ar": "يتحمّل/يتولى",
+"ex": "Asumí la responsabilidad del proyecto.",
+"exar": "تحمّلت مسؤولية المشروع.",
+"a": "w-asumir",
+"s": "s-asumi-la-responsabilidad-del-proyecto"
+},
+{
+"es": "delegar",
+"pron": "ديليغار",
+"pos": "فعل",
+"ar": "يفوّض",
+"ex": "Un buen jefe sabe delegar.",
+"exar": "المدير الشاطر يعرف يفوّض.",
+"a": "w-delegar",
+"s": "s-un-buen-jefe-sabe-delegar"
+},
+{
+"es": "la competencia",
+"pron": "لا كومبيتينسيا",
+"pos": "اسم",
+"ar": "المنافسة/الكفاءة",
+"ex": "Hay mucha competencia en este sector.",
+"exar": "فيه منافسة كبيرة في المجال ده.",
+"a": "w-la-competencia",
+"s": "s-hay-mucha-competencia-en-este-sector"
+},
+{
+"es": "el plazo de entrega",
+"pron": "إل بلازو دي إنترغا",
+"pos": "تعبير",
+"ar": "مدة التسليم",
+"ex": "El plazo de entrega es demasiado corto.",
+"exar": "مدة التسليم قصيرة أوي.",
+"a": "w-el-plazo-de-entrega",
+"s": "s-el-plazo-de-entrega-es-demasiado-corto"
+},
+{
+"es": "la evaluación",
+"pron": "لا إيبالواسيون",
+"pos": "اسم",
+"ar": "التقييم",
+"ex": "La evaluación anual será en diciembre.",
+"exar": "التقييم السنوي في ديسمبر.",
+"a": "w-la-evaluacion",
+"s": "s-la-evaluacion-anual-sera-en-diciembre"
+},
+{
+"es": "el convenio",
+"pron": "إل كونبينيو",
+"pos": "اسم",
+"ar": "الاتفاقية",
+"ex": "Firmaron un convenio con otra empresa.",
+"exar": "وقّعوا اتفاقية مع شركة تانية.",
+"a": "w-el-convenio",
+"s": "s-firmaron-un-convenio-con-otra-empresa"
+},
+{
+"es": "la carga de trabajo",
+"pron": "لا كارغا دي تراباخو",
+"pos": "تعبير",
+"ar": "حجم الشغل",
+"ex": "La carga de trabajo es alta en verano.",
+"exar": "حجم الشغل عالي في الصيف.",
+"a": "w-la-carga-de-trabajo",
+"s": "s-la-carga-de-trabajo-es-alta-en-verano"
+},
+{
+"es": "rentable",
+"pron": "رينتابلي",
+"pos": "صفة",
+"ar": "مربح",
+"ex": "El proyecto no es rentable a corto plazo.",
+"exar": "المشروع مش مربح على المدى القصير.",
+"a": "w-rentable",
+"s": "s-el-proyecto-no-es-rentable-a-corto-plazo"
+},
+{
+"es": "la renuncia",
+"pron": "لا رينونسيا",
+"pos": "اسم",
+"ar": "الاستقالة",
+"ex": "Presentó su renuncia sin explicaciones.",
+"exar": "قدّم استقالته من غير توضيح.",
+"a": "w-la-renuncia",
+"s": "s-presento-su-renuncia-sin-explicaciones"
+}
+]
+},
+{
+"id": "economia",
+"title": "الاقتصاد والأعمال",
+"lv": "B2",
+"intro": "مستوى B2: أخبار اقتصادية وكلام عن السوق والأسعار والاستثمار.",
+"words": [
+{
+"es": "la inflación",
+"pron": "لا إنفلاسيون",
+"pos": "اسم",
+"ar": "التضخم",
+"ex": "La inflación ha subido en toda Europa.",
+"exar": "التضخم زاد في أوروبا كلها.",
+"a": "w-la-inflacion",
+"s": "s-la-inflacion-ha-subido-en-toda-europa"
+},
+{
+"es": "el mercado laboral",
+"pron": "إل ميركادو لابورال",
+"pos": "تعبير",
+"ar": "سوق العمل",
+"ex": "El mercado laboral es difícil para los jóvenes.",
+"exar": "سوق العمل صعب على الشباب.",
+"a": "w-el-mercado-laboral",
+"s": "s-el-mercado-laboral-es-dificil-para-los-jovenes"
+},
+{
+"es": "la oferta y la demanda",
+"pron": "لا أوفيرتا إي لا ديماندا",
+"pos": "تعبير",
+"ar": "العرض والطلب",
+"ex": "El precio depende de la oferta y la demanda.",
+"exar": "السعر بيعتمد على العرض والطلب.",
+"a": "w-la-oferta-y-la-demanda",
+"s": "s-el-precio-depende-de-la-oferta-y-la-demanda"
+},
+{
+"es": "invertir",
+"pron": "إنفرتير",
+"pos": "فعل",
+"ar": "يستثمر",
+"ex": "Prefiero invertir en formación que en coches.",
+"exar": "بفضّل أستثمر في التدريب مش في العربيات.",
+"a": "w-invertir",
+"s": "s-prefiero-invertir-en-formacion-que-en-coches"
+},
+{
+"es": "la crisis",
+"pron": "لا كريسيس",
+"pos": "اسم",
+"ar": "الأزمة",
+"ex": "La crisis afectó a muchas familias.",
+"exar": "الأزمة أثّرت على عيل كتير.",
+"a": "w-la-crisis",
+"s": "s-la-crisis-afecto-a-muchas-familias"
+},
+{
+"es": "el crecimiento",
+"pron": "إل كريسيميينتو",
+"pos": "اسم",
+"ar": "النمو",
+"ex": "El crecimiento del país fue del tres por ciento.",
+"exar": "نمو البلد كان تلات في المية.",
+"a": "w-el-crecimiento",
+"s": "s-el-crecimiento-del-pais-fue-del-tres-por-ciento"
+},
+{
+"es": "los impuestos",
+"pron": "لوس إمبوستوس",
+"pos": "اسم",
+"ar": "الضرايب",
+"ex": "Subieron los impuestos a las rentas altas.",
+"exar": "زوّدوا الضرايب على الدخول العالية.",
+"a": "w-los-impuestos",
+"s": "s-subieron-los-impuestos-a-las-rentas-altas"
+},
+{
+"es": "la deuda pública",
+"pron": "لا ديودا بوبليكا",
+"pos": "تعبير",
+"ar": "الدين العام",
+"ex": "La deuda pública preocupa al gobierno.",
+"exar": "الدين العام بيقلق الحكومة.",
+"a": "w-la-deuda-publica",
+"s": "s-la-deuda-publica-preocupa-al-gobierno"
+},
+{
+"es": "el presupuesto",
+"pron": "إل بريسوبويستو",
+"pos": "اسم",
+"ar": "الميزانية",
+"ex": "El presupuesto anual se aprobó ayer.",
+"exar": "الميزانية السنوية اتوافقت امبارح.",
+"a": "w-el-presupuesto",
+"s": "s-el-presupuesto-anual-se-aprobo-ayer"
+},
+{
+"es": "la subvención",
+"pron": "لا سوبفينسيون",
+"pos": "اسم",
+"ar": "الدعم المالي",
+"ex": "Recibieron una subvención para el proyecto.",
+"exar": "أخدوا دعم مالي للمشروع.",
+"a": "w-la-subvencion",
+"s": "s-recibieron-una-subvencion-para-el-proyecto"
+},
+{
+"es": "el desempleo juvenil",
+"pron": "إل ديس إمبليو خوفينيل",
+"pos": "تعبير",
+"ar": "بطالة الشباب",
+"ex": "El desempleo juvenil es el doble de la media.",
+"exar": "بطالة الشباب ضعف المتوسط.",
+"a": "w-el-desempleo-juvenil",
+"s": "s-el-desempleo-juvenil-es-el-doble-de-la-media"
+},
+{
+"es": "sostenible",
+"pron": "سوستينيبي",
+"pos": "صفة",
+"ar": "مستدام",
+"ex": "Necesitamos un crecimiento sostenible.",
+"exar": "محتاجين نمو مستدام.",
+"a": "w-sostenible",
+"s": "s-necesitamos-un-crecimiento-sostenible"
+}
+]
+},
+{
+"id": "politica",
+"title": "السياسة والمجتمع",
+"lv": "B2",
+"intro": "مستوى B2: كلام عن السياسة والقرارات العامة والحقوق، بنبرة محايدة.",
+"words": [
+{
+"es": "el gobierno",
+"pron": "إل غوبيرنو",
+"pos": "اسم",
+"ar": "الحكومة",
+"ex": "El gobierno anunció nuevas medidas.",
+"exar": "الحكومة أعلنت إجراءات جديدة.",
+"a": "w-el-gobierno",
+"s": "s-el-gobierno-anuncio-nuevas-medidas"
+},
+{
+"es": "la medida",
+"pron": "لا ميديدا",
+"pos": "اسم",
+"ar": "الإجراء",
+"ex": "Esta medida afecta a los estudiantes.",
+"exar": "الإجراء ده بيأثر على الطلبة.",
+"a": "w-la-medida",
+"s": "s-esta-medida-afecta-a-los-estudiantes"
+},
+{
+"es": "el debate",
+"pron": "إل ديباطي",
+"pos": "اسم",
+"ar": "المناظرة/النقاش",
+"ex": "El debate fue muy intenso.",
+"exar": "النقاش كان حاد أوي.",
+"a": "w-el-debate",
+"s": "s-el-debate-fue-muy-intenso"
+},
+{
+"es": "el voto",
+"pron": "إل بوتو",
+"pos": "اسم",
+"ar": "الصوت الانتخابي",
+"ex": "Cada voto cuenta en estas elecciones.",
+"exar": "كل صوت بيفرق في الانتخابات دي.",
+"a": "w-el-voto",
+"s": "s-cada-voto-cuenta-en-estas-elecciones"
+},
+{
+"es": "la corrupción",
+"pron": "لا كوروبسيون",
+"pos": "اسم",
+"ar": "الفساد",
+"ex": "La corrupción es un problema estructural.",
+"exar": "الفساد مشكلة هيكلية.",
+"a": "w-la-corrupcion",
+"s": "s-la-corrupcion-es-un-problema-estructural"
+},
+{
+"es": "los derechos humanos",
+"pron": "لوس ديريتشوس أومانوس",
+"pos": "تعبير",
+"ar": "حقوق الإنسان",
+"ex": "Las ONG defienden los derechos humanos.",
+"exar": "المنظمات بيدافعوا عن حقوق الإنسان.",
+"a": "w-los-derechos-humanos",
+"s": "s-las-ong-defienden-los-derechos-humanos"
+},
+{
+"es": "la reforma",
+"pron": "لا ريفورما",
+"pos": "اسم",
+"ar": "الإصلاح",
+"ex": "La reforma educativa se debate ahora.",
+"exar": "الإصلاح التعليمي بيتناقش دلوقتي.",
+"a": "w-la-reforma",
+"s": "s-la-reforma-educativa-se-debate-ahora"
+},
+{
+"es": "exigir",
+"pron": "إكسيفير",
+"pos": "فعل",
+"ar": "يطالب",
+"ex": "Los ciudadanos exigen más transparencia.",
+"exar": "المواطنين بيطالبوا بشفافية أكتر.",
+"a": "w-exigir",
+"s": "s-los-ciudadanos-exigen-mas-transparencia"
+},
+{
+"es": "el acuerdo",
+"pron": "إل أكويردو",
+"pos": "اسم",
+"ar": "الاتفاق",
+"ex": "Los partidos llegaron a un acuerdo.",
+"exar": "الأحزاب وصلوا لاتفاق.",
+"a": "w-el-acuerdo",
+"s": "s-los-partidos-llegaron-a-un-acuerdo"
+},
+{
+"es": "la igualdad",
+"pron": "لا إيغوالداد",
+"pos": "اسم",
+"ar": "المساواة",
+"ex": "Todavía falta igualdad salarial.",
+"exar": "لسه ناقص مساواة في المرتبات.",
+"a": "w-la-igualdad",
+"s": "s-todavia-falta-igualdad-salarial"
+},
+{
+"es": "la participación",
+"pron": "لا بارتيسيباسيون",
+"pos": "اسم",
+"ar": "المشاركة",
+"ex": "La participación en las elecciones fue alta.",
+"exar": "المشاركة في الانتخابات كانت عالية.",
+"a": "w-la-participacion",
+"s": "s-la-participacion-en-las-elecciones-fue-alta"
+},
+{
+"es": "el ciudadano",
+"pron": "إل سيودادانو",
+"pos": "اسم",
+"ar": "المواطن",
+"ex": "El ciudadano tiene derecho a la información.",
+"exar": "المواطن عنده حق في المعلومة.",
+"a": "w-el-ciudadano",
+"s": "s-el-ciudadano-tiene-derecho-a-la-informacion"
+}
+]
+},
+{
+"id": "ciencia",
+"title": "العلم والصحة",
+"lv": "B2",
+"intro": "مستوى B2: كلام علمي مبسط: بحث، تجارب، ونتائج. مفيد في الأخبار والمقالات.",
+"words": [
+{
+"es": "la investigación científica",
+"pron": "لا إنفستيغاسيون سيينتيفيكا",
+"pos": "تعبير",
+"ar": "البحث العلمي",
+"ex": "La investigación científica necesita financiación.",
+"exar": "البحث العلمي محتاج تمويل.",
+"a": "w-la-investigacion-cientifica",
+"s": "s-la-investigacion-cientifica-necesita-financiacion"
+},
+{
+"es": "el estudio",
+"pron": "إل إستوديو",
+"pos": "اسم",
+"ar": "الدراسة",
+"ex": "Un estudio reciente confirma la relación.",
+"exar": "دراسة حديثة تأكد العلاقة.",
+"a": "w-el-estudio",
+"s": "s-un-estudio-reciente-confirma-la-relacion"
+},
+{
+"es": "la prueba",
+"pron": "لا برويبا",
+"pos": "اسم",
+"ar": "الاختبار/الدليل",
+"ex": "Los resultados de la prueba fueron positivos.",
+"exar": "نتايج الاختبار كانت إيجابية.",
+"a": "w-la-prueba",
+"s": "s-los-resultados-de-la-prueba-fueron-positivos"
+},
+{
+"es": "el hallazgo",
+"pron": "إل أياغو",
+"pos": "اسم",
+"ar": "الاكتشاف",
+"ex": "El hallazgo cambió las teorías anteriores.",
+"exar": "الاكتشاف غيّر النظريات القديمة.",
+"a": "w-el-hallazgo",
+"s": "s-el-hallazgo-cambio-las-teorias-anteriores"
+},
+{
+"es": "la muestra",
+"pron": "لا مويسترا",
+"pos": "اسم",
+"ar": "العينة",
+"ex": "La muestra era de dos mil personas.",
+"exar": "العينة كانت ألفين شخص.",
+"a": "w-la-muestra",
+"s": "s-la-muestra-era-de-dos-mil-personas"
+},
+{
+"es": "comprobar",
+"pron": "كومبروبار",
+"pos": "فعل",
+"ar": "يتحقق",
+"ex": "Hay que comprobar los datos.",
+"exar": "لازم نتحقق من البيانات.",
+"a": "w-comprobar",
+"s": "s-hay-que-comprobar-los-datos"
+},
+{
+"es": "la enfermedad",
+"pron": "لا إنفيرميداد",
+"pos": "اسم",
+"ar": "المرض",
+"ex": "La enfermedad se detecta a tiempo.",
+"exar": "المرض بيتكشف بدري.",
+"a": "w-la-enfermedad",
+"s": "s-la-enfermedad-se-detecta-a-tiempo"
+},
+{
+"es": "el tratamiento",
+"pron": "إل تراتاميينتو",
+"pos": "اسم",
+"ar": "العلاج",
+"ex": "El tratamiento dura seis meses.",
+"exar": "العلاج مدته ست شهور.",
+"a": "w-el-tratamiento",
+"s": "s-el-tratamiento-dura-seis-meses"
+},
+{
+"es": "la prevención",
+"pron": "لا بريفينسيون",
+"pos": "اسم",
+"ar": "الوقاية",
+"ex": "La prevención es más barata que el tratamiento.",
+"exar": "الوقاية أرخص من العلاج.",
+"a": "w-la-prevencion",
+"s": "s-la-prevencion-es-mas-barata-que-el-tratamiento"
+},
+{
+"es": "el avance",
+"pron": "إل أبانسي",
+"pos": "اسم",
+"ar": "التقدم",
+"ex": "Los avances en medicina han sido enormes.",
+"exar": "التقدم في الطب كان ضخم.",
+"a": "w-el-avance",
+"s": "s-los-avances-en-medicina-han-sido-enormes"
+},
+{
+"es": "riesgoso",
+"pron": "رييسغوسو",
+"pos": "صفة",
+"ar": "محفوف بالمخاطر",
+"ex": "Es un método riesgoso pero eficaz.",
+"exar": "طريقة محفوفة بالمخاطر بس فعالة.",
+"a": "w-riesgoso",
+"s": "s-es-un-metodo-riesgoso-pero-eficaz"
+},
+{
+"es": "la vacuna",
+"pron": "لا باكونا",
+"pos": "اسم",
+"ar": "التطعيم",
+"ex": "La vacuna redujo los contagios.",
+"exar": "التطعيم قلّل العدوى.",
+"a": "w-la-vacuna",
+"s": "s-la-vacuna-redujo-los-contagios"
+}
+]
+},
+{
+"id": "medio-ambiente-b2",
+"title": "البيئة والاستدامة",
+"lv": "B2",
+"intro": "مستوى B2: نقاش بيئي بمفردات أدق: مصادر الطاقة، السياسات، والأثر.",
+"words": [
+{
+"es": "las emisiones",
+"pron": "لاس إميسيونيس",
+"pos": "اسم",
+"ar": "الانبعاثات",
+"ex": "Las emisiones de CO2 deben bajar.",
+"exar": "انبعاثات ثاني أكسيد الكربون لازم تقل.",
+"a": "w-las-emisiones",
+"s": "s-las-emisiones-de-co2-deben-bajar"
+},
+{
+"es": "el recurso natural",
+"pron": "إل ريكورسو ناتورال",
+"pos": "تعبير",
+"ar": "المورد الطبيعي",
+"ex": "El agua es un recurso natural limitado.",
+"exar": "الماية مورد طبيعي محدود.",
+"a": "w-el-recurso-natural",
+"s": "s-el-agua-es-un-recurso-natural-limitado"
+},
+{
+"es": "la huella de carbono",
+"pron": "لا وييا دي كاربونو",
+"pos": "تعبير",
+"ar": "البصمة الكربونية",
+"ex": "Reducir la huella de carbono es urgente.",
+"exar": "تقليل البصمة الكربونية أمر عاجل.",
+"a": "w-la-huella-de-carbono",
+"s": "s-reducir-la-huella-de-carbono-es-urgente"
+},
+{
+"es": "la deforestación",
+"pron": "لا ديفوريستاسيون",
+"pos": "اسم",
+"ar": "إزالة الغابات",
+"ex": "La deforestación afecta a la biodiversidad.",
+"exar": "إزالة الغابات بتأثر على التنوع الحيوي.",
+"a": "w-la-deforestacion",
+"s": "s-la-deforestacion-afecta-a-la-biodiversidad"
+},
+{
+"es": "la biodiversidad",
+"pron": "لا بيوديبيرسيداد",
+"pos": "اسم",
+"ar": "التنوع الحيوي",
+"ex": "Proteger la biodiversidad es proteger el futuro.",
+"exar": "حماية التنوع الحيوي حماية للمستقبل.",
+"a": "w-la-biodiversidad",
+"s": "s-proteger-la-biodiversidad-es-proteger-el-futuro"
+},
+{
+"es": "el consumo responsable",
+"pron": "إل كونسومو ريسبونسابلي",
+"pos": "تعبير",
+"ar": "الاستهلاك المسؤول",
+"ex": "El consumo responsable empieza en casa.",
+"exar": "الاستهلاك المسؤول بيبدأ من البيت.",
+"a": "w-el-consumo-responsable",
+"s": "s-el-consumo-responsable-empieza-en-casa"
+},
+{
+"es": "la política ambiental",
+"pron": "لا بوليتيكا أمبيينتال",
+"pos": "تعبير",
+"ar": "السياسة البيئية",
+"ex": "La política ambiental del país es reciente.",
+"exar": "السياسة البيئية للبلد حديثة.",
+"a": "w-la-politica-ambiental",
+"s": "s-la-politica-ambiental-del-pais-es-reciente"
+},
+{
+"es": "el impacto",
+"pron": "إل إمباكتو",
+"pos": "اسم",
+"ar": "الأثر",
+"ex": "El impacto del turismo en la costa es enorme.",
+"exar": "أثر السياحة على الساحل ضخم.",
+"a": "w-el-impacto",
+"s": "s-el-impacto-del-turismo-en-la-costa-es-enorme"
+},
+{
+"es": "la energía solar",
+"pron": "لا إينيرخيا سولار",
+"pos": "تعبير",
+"ar": "الطاقة الشمسية",
+"ex": "La energía solar crece cada año.",
+"exar": "الطاقة الشمسية بتزيد كل سنة.",
+"a": "w-la-energia-solar",
+"s": "s-la-energia-solar-crece-cada-ano"
+},
+{
+"es": "agotar",
+"pron": "أغوتار",
+"pos": "فعل",
+"ar": "يستنزف",
+"ex": "No debemos agotar los recursos del planeta.",
+"exar": "ماينفعش نستنزف موارد الكوكب.",
+"a": "w-agotar",
+"s": "s-no-debemos-agotar-los-recursos-del-planeta"
+},
+{
+"es": "la sobreexplotación",
+"pron": "لا سوبريإكسبلوتاسيون",
+"pos": "اسم",
+"ar": "الاستغلال الجائر",
+"ex": "La sobreexplotación de acuíferos es grave.",
+"exar": "الاستغلال الجائر للمياه الجوفية خطير.",
+"a": "w-la-sobreexplotacion",
+"s": "s-la-sobreexplotacion-de-acuiferos-es-grave"
+},
+{
+"es": "el vertido tóxico",
+"pron": "إل بيرتيدو توكسيكو",
+"pos": "تعبير",
+"ar": "التسرب السام",
+"ex": "El vertido tóxico dañó el río.",
+"exar": "التسرب السام بوّظ النهر.",
+"a": "w-el-vertido-toxico",
+"s": "s-el-vertido-toxico-dano-el-rio"
+}
+]
+},
+{
+"id": "tecnologia-b2",
+"title": "التكنولوجيا والمستقبل",
+"lv": "B2",
+"intro": "مستوى B2: كلام عن الذكاء الاصطناعي والخصوصية وأثر التقنية.",
+"words": [
+{
+"es": "la inteligencia artificial",
+"pron": "لا إنتيليخينسيا أرتيفيسيال",
+"pos": "تعبير",
+"ar": "الذكاء الاصطناعي",
+"ex": "La inteligencia artificial cambia el trabajo.",
+"exar": "الذكاء الاصطناعي بيغيّر الشغل.",
+"a": "w-la-inteligencia-artificial",
+"s": "s-la-inteligencia-artificial-cambia-el-trabajo"
+},
+{
+"es": "los datos personales",
+"pron": "لوس داتوس بيرسوناليس",
+"pos": "تعبير",
+"ar": "البيانات الشخصية",
+"ex": "Las empresas guardan nuestros datos personales.",
+"exar": "الشركات بتحفظ بياناتنا الشخصية.",
+"a": "w-los-datos-personales",
+"s": "s-las-empresas-guardan-nuestros-datos-personales"
+},
+{
+"es": "la privacidad",
+"pron": "لا بريباسيداد",
+"pos": "اسم",
+"ar": "الخصوصية",
+"ex": "La privacidad en internet preocupa a muchos.",
+"exar": "الخصوصية على النت بتقلق كتير من الناس.",
+"a": "w-la-privacidad",
+"s": "s-la-privacidad-en-internet-preocupa-a-muchos"
+},
+{
+"es": "la brecha digital",
+"pron": "لا بريتشا ديبخيتال",
+"pos": "تعبير",
+"ar": "الفجوة الرقمية",
+"ex": "La brecha digital afecta a las zonas rurales.",
+"exar": "الفجوة الرقمية بتأثر على الريف.",
+"a": "w-la-brecha-digital",
+"s": "s-la-brecha-digital-afecta-a-las-zonas-rurales"
+},
+{
+"es": "automatizar",
+"pron": "أوتوماتيسار",
+"pos": "فعل",
+"ar": "يؤتمت",
+"ex": "Van a automatizar parte del proceso.",
+"exar": "هيؤتمتوا جزء من العملية.",
+"a": "w-automatizar",
+"s": "s-van-a-automatizar-parte-del-proceso"
+},
+{
+"es": "la herramienta",
+"pron": "لا إيراميينتا",
+"pos": "اسم",
+"ar": "الأداة",
+"ex": "Esta herramienta ahorra mucho tiempo.",
+"exar": "الأداة دي بتوفر وقت كتير.",
+"a": "w-la-herramienta",
+"s": "s-esta-herramienta-ahorra-mucho-tiempo"
+},
+{
+"es": "el avance tecnológico",
+"pron": "إل أبانسي تكنولوتشيكو",
+"pos": "تعبير",
+"ar": "التقدم التقني",
+"ex": "El avance tecnológico es muy rápido.",
+"exar": "التقدم التقني سريع أوي.",
+"a": "w-el-avance-tecnologico",
+"s": "s-el-avance-tecnologico-es-muy-rapido"
+},
+{
+"es": "la dependencia",
+"pron": "لا ديبيندينسيا",
+"pos": "اسم",
+"ar": "الاعتماد",
+"ex": "Existe una dependencia total del móvil.",
+"exar": "فيه اعتماد كامل على الموبايل.",
+"a": "w-la-dependencia",
+"s": "s-existe-una-dependencia-total-del-movil"
+},
+{
+"es": "el algoritmo",
+"pron": "إل ألغوريتمو",
+"pos": "اسم",
+"ar": "الخوارزمية",
+"ex": "El algoritmo decide qué vídeos ves.",
+"exar": "الخوارزمية بتقرر تشوف أنهي فيديوهات.",
+"a": "w-el-algoritmo",
+"s": "s-el-algoritmo-decide-que-videos-ves"
+},
+{
+"es": "actualizarse",
+"pron": "أكتواليسارسي",
+"pos": "فعل",
+"ar": "يتحدّث/يواكب",
+"ex": "Hay que actualizarse profesionalmente.",
+"exar": "لازم الواحد يواكب شغله.",
+"a": "w-actualizarse",
+"s": "s-hay-que-actualizarse-profesionalmente"
+},
+{
+"es": "la innovación",
+"pron": "لا إنوباسيون",
+"pos": "اسم",
+"ar": "الابتكار",
+"ex": "La innovación requiere inversión.",
+"exar": "الابتكار محتاج استثمار.",
+"a": "w-la-innovacion",
+"s": "s-la-innovacion-requiere-inversion"
+},
+{
+"es": "la huella digital",
+"pron": "لا أوييا ديبخيتال",
+"pos": "تعبير",
+"ar": "البصمة الرقمية",
+"ex": "Tu huella digital dura para siempre.",
+"exar": "بصمتك الرقمية بتفضل للأبد.",
+"a": "w-la-huella-digital",
+"s": "s-tu-huella-digital-dura-para-siempre"
+}
+]
+},
+{
+"id": "cultura-b2",
+"title": "الثقافة والإعلام",
+"lv": "B2",
+"intro": "مستوى B2: تتكلم عن فن وإعلام وتنقد عمل فني بأسباب واضحة.",
+"words": [
+{
+"es": "la obra",
+"pron": "لا أوبرا",
+"pos": "اسم",
+"ar": "العمل الفني",
+"ex": "La obra mezcla humor y crítica social.",
+"exar": "العمل بيمزج بين الكوميديا والنقد الاجتماعي.",
+"a": "w-la-obra",
+"s": "s-la-obra-mezcla-humor-y-critica-social"
+},
+{
+"es": "el guion",
+"pron": "إل غيون",
+"pos": "اسم",
+"ar": "السيناريو",
+"ex": "El guion es lo más fuerte de la película.",
+"exar": "السيناريو هو أقوى حاجة في الفيلم.",
+"a": "w-el-guion",
+"s": "s-el-guion-es-lo-mas-fuerte-de-la-pelicula"
+},
+{
+"es": "la crítica",
+"pron": "لا كريتيكا",
+"pos": "اسم",
+"ar": "النقد/المراجعة",
+"ex": "La crítica habló muy bien del libro.",
+"exar": "النقد قال كلام حلو أوي عن الكتاب.",
+"a": "w-la-critica",
+"s": "s-la-critica-hablo-muy-bien-del-libro"
+},
+{
+"es": "el medio de comunicación",
+"pron": "إل ميديو دي كومونيكاسيون",
+"pos": "تعبير",
+"ar": "وسيلة الإعلام",
+"ex": "Los medios de comunicación influyen mucho.",
+"exar": "وسايل الإعلام بتأثر كتير.",
+"a": "w-el-medio-de-comunicacion",
+"s": "s-los-medios-de-comunicacion-influyen-mucho"
+},
+{
+"es": "la audiencia",
+"pron": "لا أوديينسيا",
+"pos": "اسم",
+"ar": "الجمهور",
+"ex": "La audiencia prefiere contenidos cortos.",
+"exar": "الجمهور بيفضّل محتوى قصير.",
+"a": "w-la-audiencia",
+"s": "s-la-audiencia-prefiere-contenidos-cortos"
+},
+{
+"es": "transmitir",
+"pron": "ترانسميتير",
+"pos": "فعل",
+"ar": "ينقل/يبثّ",
+"ex": "La serie transmite un mensaje claro.",
+"exar": "المسلسل بينقل رسالة واضحة.",
+"a": "w-transmitir",
+"s": "s-la-serie-transmite-un-mensaje-claro"
+},
+{
+"es": "el género",
+"pron": "إل خينيرو",
+"pos": "اسم",
+"ar": "النوع الفني",
+"ex": "Es un género que mezcla realidad y ficción.",
+"exar": "ده نوع بيمزج الواقع بالخيال.",
+"a": "w-el-genero",
+"s": "s-es-un-genero-que-mezcla-realidad-y-ficcion"
+},
+{
+"es": "la trama",
+"pron": "لا تراما",
+"pos": "اسم",
+"ar": "الحبكة",
+"ex": "La trama es predecible pero entretenida.",
+"exar": "الحبكة متوقعة بس ممتعة.",
+"a": "w-la-trama",
+"s": "s-la-trama-es-predecible-pero-entretenida"
+},
+{
+"es": "destacar por",
+"pron": "ديستاكار بور",
+"pos": "تعبير",
+"ar": "يتميز بـ",
+"ex": "La película destaca por su fotografía.",
+"exar": "الفيلم بيتميز بتصويره.",
+"a": "w-destacar-por",
+"s": "s-la-pelicula-destaca-por-su-fotografia"
+},
+{
+"es": "la obra maestra",
+"pron": "لا أوبرا مايسترا",
+"pos": "تعبير",
+"ar": "التحفة الفنية",
+"ex": "Muchos la consideran una obra maestra.",
+"exar": "كتير بيعتبروها تحفة فنية.",
+"a": "w-la-obra-maestra",
+"s": "s-muchos-la-consideran-una-obra-maestra"
+},
+{
+"es": "el prejuicio",
+"pron": "إل بريخويـسيو",
+"pos": "اسم",
+"ar": "التحيّز",
+"ex": "La serie rompe varios prejuicios.",
+"exar": "المسلسل بيكسر تحيّزات كتير.",
+"a": "w-el-prejuicio",
+"s": "s-la-serie-rompe-varios-prejuicios"
+},
+{
+"es": "influyente",
+"pron": "إنفلوينتي",
+"pos": "صفة",
+"ar": "مؤثّر",
+"ex": "Es una figura muy influyente en la cultura.",
+"exar": "شخصية مؤثرة جداً في الثقافة.",
+"a": "w-influyente",
+"s": "s-es-una-figura-muy-influyente-en-la-cultura"
+}
+]
+},
+{
+"id": "sociedad-b2",
+"title": "قضايا اجتماعية",
+"lv": "B2",
+"intro": "مستوى B2: كلام عن الهجرة والشيخوخة والتعليم والصحة كقضايا مجتمعية.",
+"words": [
+{
+"es": "la migración",
+"pron": "لا ميغراسيون",
+"pos": "اسم",
+"ar": "الهجرة",
+"ex": "La migración tiene causas económicas y políticas.",
+"exar": "الهجرة ليها أسباب اقتصادية وسياسية.",
+"a": "w-la-migracion",
+"s": "s-la-migracion-tiene-causas-economicas-y-politicas"
+},
+{
+"es": "la integración",
+"pron": "لا إنتيغراسيون",
+"pos": "اسم",
+"ar": "الاندماج",
+"ex": "La integración requiere tiempo y apoyo.",
+"exar": "الاندماج محتاج وقت ودعم.",
+"a": "w-la-integracion",
+"s": "s-la-integracion-requiere-tiempo-y-apoyo"
+},
+{
+"es": "el envejecimiento",
+"pron": "إل إنفيخيسيميينتو",
+"pos": "اسم",
+"ar": "الشيخوخة",
+"ex": "El envejecimiento de la población es un reto.",
+"exar": "شيخوخة السكان تحدي.",
+"a": "w-el-envejecimiento",
+"s": "s-el-envejecimiento-de-la-poblacion-es-un-reto"
+},
+{
+"es": "la desigualdad social",
+"pron": "لا ديسيغوالداد سوسيال",
+"pos": "تعبير",
+"ar": "عدم المساواة الاجتماعية",
+"ex": "La desigualdad social ha aumentado.",
+"exar": "عدم المساواة الاجتماعية زاد.",
+"a": "w-la-desigualdad-social",
+"s": "s-la-desigualdad-social-ha-aumentado"
+},
+{
+"es": "la vivienda",
+"pron": "لا بيبييندا",
+"pos": "اسم",
+"ar": "السكن",
+"ex": "El precio de la vivienda es un problema grave.",
+"exar": "سعر السكن مشكلة خطيرة.",
+"a": "w-la-vivienda",
+"s": "s-el-precio-de-la-vivienda-es-un-problema-grave"
+},
+{
+"es": "la conciliación",
+"pron": "لا كونسيلياسيون",
+"pos": "اسم",
+"ar": "التوفيق بين الشغل والحياة",
+"ex": "La conciliación familiar sigue siendo difícil.",
+"exar": "التوفيق بين العيلة والشغل لسه صعب.",
+"a": "w-la-conciliacion",
+"s": "s-la-conciliacion-familiar-sigue-siendo-dificil"
+},
+{
+"es": "el estereotipo",
+"pron": "إل إستيريوتيبو",
+"pos": "اسم",
+"ar": "الصورة النمطية",
+"ex": "Los medios repiten ciertos estereotipos.",
+"exar": "الإعلام بيكرر صور نمطية معينة.",
+"a": "w-el-estereotipo",
+"s": "s-los-medios-repiten-ciertos-estereotipos"
+},
+{
+"es": "la discriminación",
+"pron": "لا ديسكريميناسيون",
+"pos": "اسم",
+"ar": "التمييز",
+"ex": "La discriminación por edad existe en el trabajo.",
+"exar": "التمييز بالسن موجود في الشغل.",
+"a": "w-la-discriminacion",
+"s": "s-la-discriminacion-por-edad-existe-en-el-trabajo"
+},
+{
+"es": "la solidaridad",
+"pron": "لا سوليداريداد",
+"pos": "اسم",
+"ar": "التضامن",
+"ex": "La solidaridad entre vecinos fue enorme.",
+"exar": "التضامن بين الجيران كان ضخم.",
+"a": "w-la-solidaridad",
+"s": "s-la-solidaridad-entre-vecinos-fue-enorme"
+},
+{
+"es": "la tasa de natalidad",
+"pron": "لا تاسا دي ناتاليداد",
+"pos": "تعبير",
+"ar": "معدل المواليد",
+"ex": "La tasa de natalidad ha bajado.",
+"exar": "معدل المواليد قل.",
+"a": "w-la-tasa-de-natalidad",
+"s": "s-la-tasa-de-natalidad-ha-bajado"
+},
+{
+"es": "el conflicto",
+"pron": "إل كونفليكتو",
+"pos": "اسم",
+"ar": "الصراع",
+"ex": "El conflicto generacional es menos grave de lo que parece.",
+"exar": "الصراع بين الأجيال أقل خطورة مما يبدو.",
+"a": "w-el-conflicto",
+"s": "s-el-conflicto-generacional-es-menos-grave-de-lo-que-parece"
+},
+{
+"es": "la brecha salarial",
+"pron": "لا بريتشا سالاريال",
+"pos": "تعبير",
+"ar": "فجوة الأجور",
+"ex": "La brecha salarial sigue siendo enorme.",
+"exar": "فجوة الأجور لسه ضخمة.",
+"a": "w-la-brecha-salarial",
+"s": "s-la-brecha-salarial-sigue-siendo-enorme"
+}
+]
+},
+{
+"id": "expresiones",
+"title": "تعبيرات اصطلاحية شائعة",
+"lv": "B2",
+"intro": "مستوى B2: تعبيرات بتتقال كل يوم ومعناها مش من كلماتها. حفظها بيرفع مستواك فوراً.",
+"words": [
+{
+"es": "estar en las nubes",
+"pron": "إستار إن لاس نوبيس",
+"pos": "تعبير",
+"ar": "سرحان/مش مع اللي بيحصل",
+"ex": "Perdona, estaba en las nubes.",
+"exar": "معلش، كنت سرحان.",
+"a": "w-estar-en-las-nubes",
+"s": "s-perdona-estaba-en-las-nubes"
+},
+{
+"es": "meter la pata",
+"pron": "ميتير لا باتا",
+"pos": "تعبير",
+"ar": "يغلط غلطة محرجة",
+"ex": "Metí la pata en la reunión.",
+"exar": "عملت غلطة محرجة في الاجتماع.",
+"a": "w-meter-la-pata",
+"s": "s-meti-la-pata-en-la-reunion"
+},
+{
+"es": "costar un ojo de la cara",
+"pron": "كوستار أون أوخو دي لا كارا",
+"pos": "تعبير",
+"ar": "غالي جداً",
+"ex": "Ese piso cuesta un ojo de la cara.",
+"exar": "الشقة دي غالية جداً.",
+"a": "w-costar-un-ojo-de-la-cara",
+"s": "s-ese-piso-cuesta-un-ojo-de-la-cara"
+},
+{
+"es": "dar en el clavo",
+"pron": "دار إن إل كلافو",
+"pos": "تعبير",
+"ar": "يجيبها صح",
+"ex": "Diste en el clavo con esa pregunta.",
+"exar": "إنت جبتها صح بالسؤال ده.",
+"a": "w-dar-en-el-clavo",
+"s": "s-diste-en-el-clavo-con-esa-pregunta"
+},
+{
+"es": "ponerse las botas",
+"pron": "بونيرسي لاس بوتاس",
+"pos": "تعبير",
+"ar": "ياكل كتير/يستمتع",
+"ex": "Nos pusimos las botas en la boda.",
+"exar": "أكلنا كتير أوي في الفرح.",
+"a": "w-ponerse-las-botas",
+"s": "s-nos-pusimos-las-botas-en-la-boda"
+},
+{
+"es": "tomar el pelo",
+"pron": "تومار إل بيلو",
+"pos": "تعبير",
+"ar": "بيستهبل/بيضحك عليك",
+"ex": "¿Me estás tomando el pelo?",
+"exar": "إنت بتهزر معايا؟",
+"a": "w-tomar-el-pelo",
+"s": "s-me-estas-tomando-el-pelo"
+},
+{
+"es": "irse de las manos",
+"pron": "إيرسي دي لاس مانوس",
+"pos": "تعبير",
+"ar": "يخرج عن السيطرة",
+"ex": "La situación se fue de las manos.",
+"exar": "الموقف خرج عن السيطرة.",
+"a": "w-irse-de-las-manos",
+"s": "s-la-situacion-se-fue-de-las-manos"
+},
+{
+"es": "echar una mano",
+"pron": "إيتشار أونا مانو",
+"pos": "تعبير",
+"ar": "يساعد",
+"ex": "¿Me echas una mano con esto?",
+"exar": "تساعدني في ده؟",
+"a": "w-echar-una-mano",
+"s": "s-me-echas-una-mano-con-esto"
+},
+{
+"es": "no tener pelos en la lengua",
+"pron": "نو تينير بيلوس إن لا لينغوا",
+"pos": "تعبير",
+"ar": "بيقول اللي في دماغه",
+"ex": "Mi tía no tiene pelos en la lengua.",
+"exar": "خالتي بتقول اللي في دماغها.",
+"a": "w-no-tener-pelos-en-la-lengua",
+"s": "s-mi-tia-no-tiene-pelos-en-la-lengua"
+},
+{
+"es": "quedarse en blanco",
+"pron": "كيدارسي إن بلانكو",
+"pos": "تعبير",
+"ar": "يتلخم/ينسى كل حاجة",
+"ex": "En el examen me quedé en blanco.",
+"exar": "في الامتحان تلخمت ونسيت كل حاجة.",
+"a": "w-quedarse-en-blanco",
+"s": "s-en-el-examen-me-quede-en-blanco"
+},
+{
+"es": "ir al grano",
+"pron": "إير آل غرانو",
+"pos": "تعبير",
+"ar": "يدخل في الموضوع",
+"ex": "Vamos al grano, no tenemos tiempo.",
+"exar": "ندخل في الموضوع، معانا وقتش.",
+"a": "w-ir-al-grano",
+"s": "s-vamos-al-grano-no-tenemos-tiempo"
+},
+{
+"es": "estar hecho polvo",
+"pron": "إستار إيتشو بولبو",
+"pos": "تعبير",
+"ar": "تعبان خالص",
+"ex": "Después del viaje estoy hecho polvo.",
+"exar": "بعد السفر أنا تعبان خالص.",
+"a": "w-estar-hecho-polvo",
+"s": "s-despues-del-viaje-estoy-hecho-polvo"
+}
+]
+},
+{
+"id": "educacion-b2",
+"title": "التعليم العالي والبحث",
+"lv": "B2",
+"intro": "مستوى B2: كلام عن الجامعة والبحث والتدريب المهني بجمل أطول.",
+"words": [
+{
+"es": "la enseñanza",
+"pron": "لا إنسينيانسا",
+"pos": "اسم",
+"ar": "التعليم",
+"ex": "La enseñanza pública necesita más recursos.",
+"exar": "التعليم الحكومي محتاج موارد أكتر.",
+"a": "w-la-ensenanza",
+"s": "s-la-ensenanza-publica-necesita-mas-recursos"
+},
+{
+"es": "el alumnado",
+"pron": "إل ألومنادو",
+"pos": "اسم",
+"ar": "الطلبة",
+"ex": "El alumnado pidió cambios en el horario.",
+"exar": "الطلبة طلبوا تغييرات في الجدول.",
+"a": "w-el-alumnado",
+"s": "s-el-alumnado-pidio-cambios-en-el-horario"
+},
+{
+"es": "la nota de corte",
+"pron": "لا نوتا دي كورتيه",
+"pos": "تعبير",
+"ar": "الحد الأدنى للقبول",
+"ex": "La nota de corte subió este año.",
+"exar": "الحد الأدنى للقبول زاد السنة دي.",
+"a": "w-la-nota-de-corte",
+"s": "s-la-nota-de-corte-subio-este-ano"
+},
+{
+"es": "el posgrado",
+"pron": "إل بوسغرادو",
+"pos": "اسم",
+"ar": "الدراسات العليا",
+"ex": "Hizo un posgrado en el extranjero.",
+"exar": "عمل دراسات عليا برّه.",
+"a": "w-el-posgrado",
+"s": "s-hizo-un-posgrado-en-el-extranjero"
+},
+{
+"es": "la tesis",
+"pron": "لا تيسيس",
+"pos": "اسم",
+"ar": "الرسالة العلمية",
+"ex": "Está escribiendo la tesis doctoral.",
+"exar": "بيكتب رسالة الدكتوراه.",
+"a": "w-la-tesis",
+"s": "s-esta-escribiendo-la-tesis-doctoral"
+},
+{
+"es": "el enfoque",
+"pron": "إل إنفوكي",
+"pos": "اسم",
+"ar": "المنهج/المقاربة",
+"ex": "El enfoque del curso es práctico.",
+"exar": "منهج الكورس عملي.",
+"a": "w-el-enfoque",
+"s": "s-el-enfoque-del-curso-es-practico"
+},
+{
+"es": "la metodología",
+"pron": "لا ميتودولوخيا",
+"pos": "اسم",
+"ar": "المنهجية",
+"ex": "La metodología ha cambiado mucho.",
+"exar": "المنهجية اتغيرت كتير.",
+"a": "w-la-metodologia",
+"s": "s-la-metodologia-ha-cambiado-mucho"
+},
+{
+"es": "el rendimiento",
+"pron": "إل رينديميينتو",
+"pos": "اسم",
+"ar": "الأداء/التحصيل",
+"ex": "El rendimiento académico mejoró.",
+"exar": "التحصيل الدراسي اتحسن.",
+"a": "w-el-rendimiento",
+"s": "s-el-rendimiento-academico-mejoro"
+},
+{
+"es": "la formación profesional",
+"pron": "لا فورماسيون بروفيسيونال",
+"pos": "تعبير",
+"ar": "التعليم المهني",
+"ex": "La formación profesional tiene buena salida laboral.",
+"exar": "التعليم المهني فرصه كويسة في الشغل.",
+"a": "w-la-formacion-profesional",
+"s": "s-la-formacion-profesional-tiene-buena-salida-laboral"
+},
+{
+"es": "la carga lectiva",
+"pron": "لا كارغا ليكتيفا",
+"pos": "تعبير",
+"ar": "العبء الدراسي",
+"ex": "La carga lectiva es muy alta este curso.",
+"exar": "العبء الدراسي عالي أوي السنة دي.",
+"a": "w-la-carga-lectiva",
+"s": "s-la-carga-lectiva-es-muy-alta-este-curso"
+},
+{
+"es": "exigente",
+"pron": "إخيخينتي",
+"pos": "صفة",
+"ar": "صعب/متطلب",
+"ex": "Es un profesor muy exigente.",
+"exar": "ده مدرس متطلب جداً.",
+"a": "w-exigente",
+"s": "s-es-un-profesor-muy-exigente"
+},
+{
+"es": "la investigación aplicada",
+"pron": "لا إنفستيغاسيون أبليكادا",
+"pos": "تعبير",
+"ar": "البحث التطبيقي",
+"ex": "La investigación aplicada resuelve problemas reales.",
+"exar": "البحث التطبيقي بيحل مشاكل حقيقية.",
+"a": "w-la-investigacion-aplicada",
+"s": "s-la-investigacion-aplicada-resuelve-problemas-reales"
+}
+]
+}
+]

@@ -1,0 +1,74 @@
+[
+{
+"id": "solicitud-beca",
+"title": "اكتب طلب منحة أو كورس",
+"intro": "اكتب طلب رسمي لمنحة دراسية أو كورس: مين إنت، ليه إنت مناسب، وإيه اللي هتعمله بعد الكورس.",
+"lv": "B2",
+"model": [
+[
+"Estimados señores:\nMe dirijo a ustedes para solicitar una plaza en el curso de especialización en logística que ofrecen este año.\nSoy licenciado en Administración de Empresas y llevo cuatro años trabajando en el departamento de compras de una empresa mediana. Mi objetivo es mejorar la gestión de inventarios, un área en la que detectamos pérdidas importantes el año pasado.\nAdjunto mi currículum y una carta de recomendación de mi supervisor. Quedo a su disposición para cualquier aclaración.\nAtentamente, Karim Mostafa",
+"السادة المحترمين:\nأنا بكتبلكم عشان أطلب مكان في كورس التخصص في اللوجستيات اللي بتقدموه السنة دي.\nأنا خريج إدارة أعمال وبقالي أربع سنين بشتغل في قسم المشتريات في شركة متوسطة. هدفي أطوّر إدارة المخزون، وده مجال لاحظنا فيه خساير كبيرة السنة اللي فاتت.\nمرفق السي في وخطاب توصية من مديري. وتحت أمركم لأي توضيح.\nمع تحياتي، كريم مصطفى"
+]
+],
+"checks": [
+"بدأت بغرض واضح في أول جملة.",
+"شرحت الخبرة والهدف بربط بينهم.",
+"ذكرت المرفقات.",
+"قفلت بصيغة رسمية (quedo a su disposición + atentamente)."
+]
+},
+{
+"id": "texto-argumentativo",
+"title": "اكتب نص جدلي",
+"intro": "اكتب نص تدافع فيه عن رأي، وتحط الرأي المضاد وترد عليه. ده أهم شكل كتابة في B2.",
+"lv": "B2",
+"model": [
+[
+"Muchas personas creen que trabajar desde casa reduce la productividad. Sin embargo, los datos de varias empresas muestran lo contrario: cuando hay objetivos claros, el rendimiento se mantiene o incluso mejora.\nEs cierto que el teletrabajo tiene riesgos, como el aislamiento o la dificultad para desconectar. No obstante, estos problemas se pueden resolver con horarios definidos y reuniones periódicas.\nEn conclusión, el problema no es el lugar donde se trabaja, sino la forma de organizar el trabajo. Por eso, defiendo un modelo híbrido y flexible, adaptado a cada equipo.",
+"ناس كتير فاكرة إن الشغل من البيت بيقلل الإنتاجية. مع ذلك، أرقام شركات كتير بتوضح العكس: لما تكون فيه أهداف واضحة، الأداء بيفضل زي ما هو أو بيتحسن.\nصح إن الشغل من البيت فيه مخاطر، زي العزلة أو صعوبة الفصل عن الشغل. بس المشاكل دي بتتحل بمواعيد محددة واجتماعات منتظمة.\nفي الخلاصة، المشكلة مش في مكان الشغل، بل في طريقة تنظيمه. وعشان كده بدافع عن نموذج هجين ومرن، مناسب لكل فريق."
+]
+],
+"checks": [
+"عرضت الرأي المخالف في الأول (muchas personas creen que...).",
+"رديت عليه بدليل أو منطق.",
+"استخدمت روابط متقدمة (sin embargo، no obstante، en conclusión).",
+"قفلت بموقف واضح."
+]
+},
+{
+"id": "informe",
+"title": "اكتب تقرير قصير",
+"intro": "اكتب تقرير عن نتايج استبيان أو موقف في الشغل: المقدمة، النتايج، والتوصية.",
+"lv": "B2",
+"model": [
+[
+"Informe sobre el uso de la sala de reuniones\n\nIntroducción: durante el mes de abril se registró el uso de la sala principal para saber si era necesario ampliarla.\n\nResultados: la sala estuvo ocupada el 78% del horario laboral. El 60% de las reservas duraron menos de treinta minutos, y el 25% se cancelaron sin avisar.\n\nConclusiones y recomendaciones: la sala se usa mucho, pero de forma poco eficiente. Se recomienda limitar las reservas a treinta minutos y establecer un sistema de cancelación con aviso previo.",
+"تقرير عن استخدام قاعة الاجتماعات\n\nمقدمة: خلال شهر أبريل اتسجل استخدام القاعة الرئيسية عشان نعرف إذا كان محتاجين نوسّعها.\n\nالنتايج: القاعة كانت مشغولة 78% من وقت الشغل. 60% من الحجوزات كانت أقل من تلاتين دقيقة، و25% اتلغت من غير إبلاغ.\n\nالخلاصة والتوصيات: القاعة بتتستخدم كتير، بس بطريقة مش فعالة. بنوصي بتحديد الحجز بتلاتين دقيقة وبعمل نظام إلغاء بإبلاغ مسبق."
+]
+],
+"checks": [
+"حطيت عنوان ومقدمة توضح الهدف.",
+"عرضت النتايج بأرقام.",
+"فصلت الخلاصة عن التوصيات.",
+"استخدمت لغة محايدة (se registró، se recomienda)."
+]
+},
+{
+"id": "resena-critica",
+"title": "اكتب مراجعة نقدية",
+"intro": "اكتب مراجعة لفيلم أو كتاب أو مطعم: وصف قصير، رأي بأسباب، وتوصية لمن يناسبه.",
+"lv": "B2",
+"model": [
+[
+"Vi «Ocho apellidos vascos» por segunda vez y me ha gustado más que la primera. La historia es sencilla, pero los diálogos son rápidos y los malentendidos funcionan muy bien. Lo mejor, sin duda, es la química entre los dos protagonistas; lo más flojo, el final, que resulta demasiado previsible.\nLa recomendaría a quien quiera pasar un buen rato sin pensar demasiado, y también a quienes estén aprendiendo español: el acento andaluz y el vasco son un reto interesante. No es una obra maestra, pero cumple lo que promete.",
+"اتفرجت على «تمانية ألقاب باسكية» تاني، وعجبني أكتر من المرة الأولى. الحكاية بسيطة، بس الحوار سريع وسوء الفهم شغال كويس أوي. أحسن حاجة من غير شك هي الكيميا بين البطلين؛ وأضعف حاجة النهاية، لأنها متوقعة أوي.\nكنصح بيها للي عايز يقضي وقت حلو من غير تفكير كتير، وكمان للي بيتعلموا إسباني: اللهجة الأندلسية والباسكية تحدي ممتع. مش تحفة فنية، بس بتوفي بوعدها."
+]
+],
+"checks": [
+"وصفت العمل باختصار من غير حرق الأحداث.",
+"اديت رأي فيه إيجابيات وسلبيات.",
+"حددت لمين تناسب المراجعة.",
+"ختمت بحكم متوازن."
+]
+}
+]

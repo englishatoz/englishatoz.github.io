@@ -1,0 +1,287 @@
+[
+{
+"id": "vivienda-precios",
+"title": "أزمة السكن: مقال رأي",
+"intro": "مقال فيه أرقام ورأي. لاحظ إزاي الكاتب بيدّي حجة وحجة مضادة قبل ما يستنتج.",
+"lv": "B2",
+"text": "El precio de la vivienda se ha convertido en el principal problema económico para muchas familias. En los últimos diez años, el alquiler ha subido más del cuarenta por ciento en las grandes ciudades, mientras que los salarios apenas han crecido. Algunos expertos sostienen que la solución es construir más vivienda pública; otros creen que el problema no es la cantidad, sino la especulación. Lo cierto es que los jóvenes son los más afectados: cada vez más personas de menos de treinta y cinco años siguen viviendo con sus padres. Si no se toman medidas pronto, el acceso a la vivienda seguirá siendo un privilegio y no un derecho.",
+"gloss": [
+[
+"la especulación",
+"المضاربة"
+],
+[
+"apenas",
+"بالعافية/قليل جداً"
+],
+[
+"tomar medidas",
+"يتخذ إجراءات"
+]
+],
+"qs": [
+{
+"q": "إيه المشكلة الأساسية في المقال؟",
+"opts": [
+"سعر السكن",
+"المرتبات العالية",
+"قلة المدارس"
+],
+"a": 0,
+"why": "المقال بيقول «El precio de la vivienda se ha convertido en el principal problema económico»."
+},
+{
+"q": "الإيجار زاد قد إيه في عشر سنين؟",
+"opts": [
+"أكتر من 40%",
+"10%",
+"200%"
+],
+"a": 0,
+"why": "مكتوب «ha subido más del cuarenta por ciento» يعني أكتر من 40%."
+},
+{
+"q": "مين أكتر المتأثرين؟",
+"opts": [
+"الشباب تحت 35",
+"كبار السن",
+"الأطفال"
+],
+"a": 0,
+"why": "مكتوب «los jóvenes son los más afectados: personas de menos de treinta y cinco años»."
+},
+{
+"q": "الكاتب بيحذر من إيه؟",
+"opts": [
+"إن السكن يبقى امتياز مش حق",
+"إن الإيجار يقل",
+"إن المدن تتوسع"
+],
+"a": 0,
+"why": "مكتوب «seguirá siendo un privilegio y no un derecho»."
+}
+],
+"a": "rt-vivienda-precios",
+"s": "rt-vivienda-precios-slow"
+},
+{
+"id": "pantallas-adolescentes",
+"title": "الشاشات والمراهقين",
+"intro": "نص علمي مبسط فيه أرقام وخلاف بين الخبراء. ركّز على «según» و«sin embargo».",
+"lv": "B2",
+"text": "Un estudio reciente asegura que los adolescentes pasan una media de cuatro horas diarias frente a una pantalla. Según los autores, existe una relación entre ese tiempo y el aumento de los problemas de sueño. Sin embargo, otros investigadores advierten de que la relación no demuestra causa: un adolescente que duerme mal puede refugiarse en el móvil, y no al contrario. Lo que sí parece claro es que la hora antes de dormir es decisiva. Por eso, muchos pediatras recomiendan dejar el teléfono fuera del dormitorio y sustituirlo por la lectura.",
+"gloss": [
+[
+"advierten",
+"بيحذّروا"
+],
+[
+"refugiarse",
+"يلجأ/يتخبى"
+],
+[
+"decisiva",
+"حاسمة"
+]
+],
+"qs": [
+{
+"q": "المراهقين بيقضوا قد إيه على الشاشة يومياً في المتوسط؟",
+"opts": [
+"أربع ساعات",
+"ساعتين",
+"ست ساعات"
+],
+"a": 0,
+"why": "مكتوب «una media de cuatro horas diarias»."
+},
+{
+"q": "إيه تحفظ الباحثين التانيين؟",
+"opts": [
+"العلاقة مش بتثبت السبب",
+"الدراسة غلط خالص",
+"الشاشات مفيدة"
+],
+"a": 0,
+"why": "مكتوب «la relación no demuestra causa» يعني مش بتثبت السببية."
+},
+{
+"q": "إيه التوصية؟",
+"opts": [
+"نسيب الموبايل برّه الأوضة ونقرا",
+"نمنع الموبايل خالص",
+"ننام أكتر من عشر ساعات"
+],
+"a": 0,
+"why": "مكتوب «dejar el teléfono fuera del dormitorio y sustituirlo por la lectura»."
+}
+],
+"a": "rt-pantallas-adolescentes",
+"s": "rt-pantallas-adolescentes-slow"
+},
+{
+"id": "voluntariado",
+"title": "تجربة تطوع",
+"intro": "نص شخصي فيه حكاية وتأمل. لاحظ الفرق بين وصف المشاعر والحقايق.",
+"lv": "B2",
+"text": "Cuando me jubile, decidí apuntarme como voluntario en un comedor social. Al principio pensé que iba a ayudar a otras personas, pero pronto me di cuenta de que era yo quien recibía más de lo que daba. Allí conocí a gente muy distinta a mí: personas que habían perdido el trabajo, familias que acababan de llegar al país. Lo que más me impresionó fue la dignidad con la que muchos contaban su historia. Ahora voy tres tardes por semana y, sinceramente, son las mejores horas de mi semana.",
+"gloss": [
+[
+"me jubile",
+"اتقاعدت"
+],
+[
+"comedor social",
+"مطبخ خيري"
+],
+[
+"dignidad",
+"كرامة"
+]
+],
+"qs": [
+{
+"q": "امتى بدأ يتطوع؟",
+"opts": [
+"بعد ما اتقاعد",
+"وهو طالب",
+"بعد ما سافر"
+],
+"a": 0,
+"why": "مكتوب «Cuando me jubile, decidí apuntarme» يعني بعد التقاعد."
+},
+{
+"q": "إيه اللي اكتشف؟",
+"opts": [
+"إنه هو اللي بياخد أكتر مما بيدّي",
+"إن الشغل صعب",
+"إن الناس مش محتاجة"
+],
+"a": 0,
+"why": "مكتوب «era yo quien recibía más de lo que daba»."
+},
+{
+"q": "إيه أكتر حاجة أثّرت فيه؟",
+"opts": [
+"كرامة الناس في حكيهم",
+"الأكل",
+"المكان"
+],
+"a": 0,
+"why": "مكتوب «lo que más me impresionó fue la dignidad»."
+}
+],
+"a": "rt-voluntariado",
+"s": "rt-voluntariado-slow"
+},
+{
+"id": "moda-rapida",
+"title": "الموضة السريعة والبيئة",
+"intro": "نص معلوماتي عن الاستهلاك. لاحظ الأرقام والمقارنات.",
+"lv": "B2",
+"text": "La industria de la moda rápida produce más de cien mil millones de prendas al año, y una gran parte termina en vertederos. Fabricar una camiseta de algodón consume unos dos mil setecientos litros de agua. Frente a este modelo, ha crecido el mercado de segunda mano: en algunos países ya supone más del diez por ciento de las ventas de ropa. Los consumidores dicen que comprarían más ropa usada si fuera más fácil encontrarla y si las tallas fueran más variadas. Mientras tanto, algunas marcas han empezado a ofrecer servicios de reparación para alargar la vida de sus productos.",
+"gloss": [
+[
+"prendas",
+"قطع ملابس"
+],
+[
+"vertederos",
+"مدافن/مكبات"
+],
+[
+"segunda mano",
+"مستعمل"
+]
+],
+"qs": [
+{
+"q": "كام قطعة بتنتج صناعة الموضة السريعة سنوياً؟",
+"opts": [
+"أكتر من 100 مليار",
+"مليون",
+"100 ألف"
+],
+"a": 0,
+"why": "مكتوب «más de cien mil millones de prendas al año»."
+},
+{
+"q": "تيشيرت قطن بيستهلك قد إيه ماية؟",
+"opts": [
+"حوالي 2700 لتر",
+"270 لتر",
+"27 لتر"
+],
+"a": 0,
+"why": "مكتوب «unos dos mil setecientos litros de agua»."
+},
+{
+"q": "إيه اللي بيمنع الناس تشتري مستعمل أكتر؟",
+"opts": [
+"الصعوبة في اللقاء وتنوع المقاسات",
+"السعر",
+"الجودة"
+],
+"a": 0,
+"why": "مكتوب «si fuera más fácil encontrarla y si las tallas fueran más variadas»."
+}
+],
+"a": "rt-moda-rapida",
+"s": "rt-moda-rapida-slow"
+},
+{
+"id": "futuro-trabajo",
+"title": "مستقبل الشغل والأتمتة",
+"intro": "مقال رأي عن الأتمتة. لاحظ التوازن بين التفاؤل والتشاؤم.",
+"lv": "B2",
+"text": "Según un informe reciente, casi la mitad de las tareas que se realizan hoy en las oficinas podrían automatizarse en los próximos quince años. La reacción más común es el miedo, aunque los expertos recuerdan que la tecnología también crea empleos que ahora no existen. El problema no es la desaparición del trabajo, sino la velocidad del cambio: las personas necesitan tiempo para aprender nuevas habilidades. Por eso, cada vez más voces piden que la formación continua sea un derecho y no un favor de la empresa. Quien tenga acceso a esa formación tendrá más posibilidades; quien no lo tenga, quedará atrás.",
+"gloss": [
+[
+"tareas",
+"مهام"
+],
+[
+"habilidades",
+"مهارات"
+],
+[
+"quedará atrás",
+"هيفضل ورا"
+]
+],
+"qs": [
+{
+"q": "قد إيه من مهام المكاتب ممكن تتأتمت؟",
+"opts": [
+"تقريباً النص",
+"الربع",
+"كلها"
+],
+"a": 0,
+"why": "مكتوب «casi la mitad de las tareas» يعني تقريباً النص."
+},
+{
+"q": "إيه المشكلة الحقيقية حسب النص؟",
+"opts": [
+"سرعة التغيير",
+"اختفاء الشغل خالص",
+"قلة التكنولوجيا"
+],
+"a": 0,
+"why": "مكتوب «el problema no es la desaparición del trabajo, sino la velocidad del cambio»."
+},
+{
+"q": "إيه اللي بيتطالب بيه؟",
+"opts": [
+"إن التدريب المستمر يبقى حق",
+"إن الشركات تقفل",
+"إن الأتمتة تتوقف"
+],
+"a": 0,
+"why": "مكتوب «la formación continua sea un derecho y no un favor»."
+}
+],
+"a": "rt-futuro-trabajo",
+"s": "rt-futuro-trabajo-slow"
+}
+]

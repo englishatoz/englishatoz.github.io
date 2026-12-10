@@ -1,0 +1,490 @@
+[
+{
+"id": "argumentar",
+"title": "تعرض رأيك وتدافع عنه",
+"intro": "مستوى B2: رأي واضح + سبب + مثال + استنتاج. ده هيكل أي مداخلة قوية.",
+"lv": "B2",
+"lines": [
+{
+"es": "En mi opinión, el transporte público debería ser gratuito en las ciudades.",
+"ar": "في رأيي، المواصلات العامة لازم تبقى مجانية في المدن.",
+"note": "«en mi opinión» بداية محترمة للرأي.",
+"a": "p-en-mi-opinion-el-transporte-publico-deberia-ser-gratuito-e",
+"s": "p-en-mi-opinion-el-transporte-publico-deberia-ser-gratuito-e-slow"
+},
+{
+"es": "El principal motivo es que reduciría el tráfico y la contaminación.",
+"ar": "السبب الأساسي إنها هتقلل الزحمة والتلوث.",
+"note": "«el principal motivo es que» بيدي سبب واضح.",
+"a": "p-el-principal-motivo-es-que-reduciria-el-trafico-y-la-conta",
+"s": "p-el-principal-motivo-es-que-reduciria-el-trafico-y-la-conta-slow"
+},
+{
+"es": "Por ejemplo, en algunas ciudades ha funcionado bastante bien.",
+"ar": "مثلاً، في مدن معينة نجحت بشكل كويس جداً.",
+"note": "مثال ملموس بيقوي الرأي.",
+"a": "p-por-ejemplo-en-algunas-ciudades-ha-funcionado-bastante-bie",
+"s": "p-por-ejemplo-en-algunas-ciudades-ha-funcionado-bastante-bie-slow"
+},
+{
+"es": "Por lo tanto, creo que merece la pena probarlo.",
+"ar": "وعلى كده، شايف إنه يستاهل نجربه.",
+"note": "«por lo tanto» استنتاج بيربط الكلام.",
+"a": "p-por-lo-tanto-creo-que-merece-la-pena-probarlo",
+"s": "p-por-lo-tanto-creo-que-merece-la-pena-probarlo-slow"
+}
+],
+"tips": [
+"هيكل المداخلة: رأي → سبب → مثال → استنتاج. الأربعة مع بعض بيخلوا كلامك مقنع."
+],
+"qs": [
+{
+"q": "إزاي تبدأ رأيك بشكل محترم؟",
+"opts": [
+"En mi opinión, el transporte debería ser gratuito.",
+"Yo digo que es gratis.",
+"Todo el mundo sabe que es gratis."
+],
+"a": 0,
+"why": "«en mi opinión» بداية محترمة، والباقي فرض رأي."
+},
+{
+"q": "إزاي تربط السبب بالاستنتاج؟",
+"opts": [
+"Por lo tanto, merece la pena probarlo.",
+"Porque sí.",
+"Entonces nada."
+],
+"a": 0,
+"why": "«por lo tanto» استنتاج واضح."
+}
+]
+},
+{
+"id": "desacuerdo",
+"title": "تعترض بأدب في اجتماع",
+"intro": "مستوى B2: تعترض من غير ما تخسر حد: تعترف بالنقطة، بعدين تختلف.",
+"lv": "B2",
+"lines": [
+{
+"es": "Entiendo tu punto, pero no lo veo igual.",
+"ar": "فاهم وجهة نظرك، بس مش شايفها كده.",
+"note": "الاعتراف أولا بيقلل الدفاع.",
+"a": "p-entiendo-tu-punto-pero-no-lo-veo-igual",
+"s": "p-entiendo-tu-punto-pero-no-lo-veo-igual-slow"
+},
+{
+"es": "Estoy de acuerdo en parte, aunque hay un detalle importante.",
+"ar": "موافق جزئياً، مع إن فيه نقطة مهمة.",
+"note": "«en parte» موافقة جزئية بتفتح باب الاعتراض.",
+"a": "p-estoy-de-acuerdo-en-parte-aunque-hay-un-detalle-importante",
+"s": "p-estoy-de-acuerdo-en-parte-aunque-hay-un-detalle-importante-slow"
+},
+{
+"es": "Me temo que esa solución no resuelve el problema de fondo.",
+"ar": "أخاف الحل ده مش بيحل المشكلة الأساسية.",
+"note": "«me temo que» بتلطف الاعتراض.",
+"a": "p-me-temo-que-esa-solucion-no-resuelve-el-problema-de-fondo",
+"s": "p-me-temo-que-esa-solucion-no-resuelve-el-problema-de-fondo-slow"
+},
+{
+"es": "¿Te importaría que lo revisáramos juntos?",
+"ar": "هتضايق لو راجعناه مع بعض؟",
+"note": "اقتراح مشترك بيحول الاعتراض لتعاون.",
+"a": "p-te-importaria-que-lo-revisaramos-juntos",
+"s": "p-te-importaria-que-lo-revisaramos-juntos-slow"
+}
+],
+"tips": [
+"ماتقولش «estás equivocado». قول «no lo veo igual» أو «me temo que»."
+],
+"qs": [
+{
+"q": "إزاي تعترض بأدب؟",
+"opts": [
+"Entiendo tu punto, pero no lo veo igual.",
+"Estás equivocado.",
+"Eso es una tontería."
+],
+"a": 0,
+"why": "الاعتراف ثم الاختلاف أسلوب مهني."
+},
+{
+"q": "إزاي تقترح مراجعة مشتركة؟",
+"opts": [
+"¿Te importaría que lo revisáramos juntos?",
+"Lo reviso yo solo.",
+"Hay que revisarlo ya."
+],
+"a": 0,
+"why": "«¿te importaría...?» طلب مؤدب."
+}
+]
+},
+{
+"id": "hipotesis",
+"title": "تتكلم عن احتمالات المستقبل",
+"intro": "مستوى B2: تفترض سيناريوهات وتشرح نتايجها بالشرط.",
+"lv": "B2",
+"lines": [
+{
+"es": "Si consigo el trabajo, me mudaré a otra ciudad.",
+"ar": "لو أخدت الشغل، هنتقل لمدينة تانية.",
+"note": "شرط حقيقي: si + presente + futuro.",
+"a": "p-si-consigo-el-trabajo-me-mudare-a-otra-ciudad",
+"s": "p-si-consigo-el-trabajo-me-mudare-a-otra-ciudad-slow"
+},
+{
+"es": "Si tuviera más tiempo libre, aprendería a tocar el piano.",
+"ar": "لو كان عندي وقت فاضي أكتر، كنت هتعلم بيانو.",
+"note": "شرط خيالي: si + imperfecto de subjuntivo + condicional.",
+"a": "p-si-tuviera-mas-tiempo-libre-aprenderia-a-tocar-el-piano",
+"s": "p-si-tuviera-mas-tiempo-libre-aprenderia-a-tocar-el-piano-slow"
+},
+{
+"es": "Probablemente no sea fácil al principio.",
+"ar": "غالباً مش هيكون سهل في الأول.",
+"note": "«probablemente + subjuntivo» للاحتمال.",
+"a": "p-probablemente-no-sea-facil-al-principio",
+"s": "p-probablemente-no-sea-facil-al-principio-slow"
+},
+{
+"es": "Puede que tengamos que adaptarnos rápido.",
+"ar": "ممكن نضطر نتأقلم بسرعة.",
+"note": "«puede que + subjuntivo» صيغة احتمال شائعة.",
+"a": "p-puede-que-tengamos-que-adaptarnos-rapido",
+"s": "p-puede-que-tengamos-que-adaptarnos-rapido-slow"
+}
+],
+"tips": [
+"الاحتمال في الإسباني غالباً بـ «quizá», «puede que», «probablemente» + subjuntivo."
+],
+"qs": [
+{
+"q": "إزاي تفترض سيناريو خيالي؟",
+"opts": [
+"Si tuviera más tiempo, aprendería piano.",
+"Si tengo más tiempo, aprendería piano.",
+"Si tendría tiempo, aprendo piano."
+],
+"a": 0,
+"why": "الخيالي: si + imperfecto de subjuntivo + condicional."
+},
+{
+"q": "إزاي تقول «ممكن نضطر»؟",
+"opts": [
+"Puede que tengamos que adaptarnos.",
+"Puede que tenemos que adaptarnos.",
+"Podemos que adaptarnos."
+],
+"a": 0,
+"why": "puede que + subjuntivo: tengamos."
+}
+]
+},
+{
+"id": "presentacion",
+"title": "تقدّم عرض قصير",
+"intro": "مستوى B2: تفتح عرض، تشرح نقط، وتقفل بسؤال. ده اللي بيحصل في أي اجتماع.",
+"lv": "B2",
+"lines": [
+{
+"es": "Buenos días, voy a presentar los resultados del trimestre.",
+"ar": "صباح الخير، هعرض نتايج الربع السنوي.",
+"note": "افتتاحية واضحة: مين وبيعرض إيه.",
+"a": "p-buenos-dias-voy-a-presentar-los-resultados-del-trimestre",
+"s": "p-buenos-dias-voy-a-presentar-los-resultados-del-trimestre-slow"
+},
+{
+"es": "En primer lugar, los ingresos han aumentado un ocho por ciento.",
+"ar": "أولاً، الإيرادات زادت تمانية في المية.",
+"note": "«en primer lugar» ترتيب واضح للنقط.",
+"a": "p-en-primer-lugar-los-ingresos-han-aumentado-un-ocho-por-cie",
+"s": "p-en-primer-lugar-los-ingresos-han-aumentado-un-ocho-por-cie-slow"
+},
+{
+"es": "En segundo lugar, los costes se han mantenido estables.",
+"ar": "ثانياً، التكاليف فضلت ثابتة.",
+"note": "«en segundo lugar» بيكمل الترتيب.",
+"a": "p-en-segundo-lugar-los-costes-se-han-mantenido-estables",
+"s": "p-en-segundo-lugar-los-costes-se-han-mantenido-estables-slow"
+},
+{
+"es": "Para terminar, ¿alguna pregunta o comentario?",
+"ar": "وفي الآخر، فيه سؤال أو تعليق؟",
+"note": "خاتمة بتفتح النقاش.",
+"a": "p-para-terminar-alguna-pregunta-o-comentario",
+"s": "p-para-terminar-alguna-pregunta-o-comentario-slow"
+}
+],
+"tips": [
+"استخدم «en primer lugar», «en segundo lugar», «para terminar» عشان المستمع يتابع."
+],
+"qs": [
+{
+"q": "إزاي تفتح عرض؟",
+"opts": [
+"Voy a presentar los resultados del trimestre.",
+"Mira esto.",
+"Yo hablo ahora."
+],
+"a": 0,
+"why": "افتتاحية رسمية وواضحة."
+},
+{
+"q": "إزاي تقفل العرض؟",
+"opts": [
+"Para terminar, ¿alguna pregunta?",
+"Ya está, adiós.",
+"He terminado, nada más que decir."
+],
+"a": 0,
+"why": "«para terminar» + سؤال خاتمة مهنية."
+}
+]
+},
+{
+"id": "prorroga",
+"title": "تطلب تمديد ميعاد",
+"intro": "مستوى B2: تطلب تمديد تسليم أو تأجيل، بشرح وبديل واضح.",
+"lv": "B2",
+"lines": [
+{
+"es": "Le escribo porque necesitaría unos días más para terminar el informe.",
+"ar": "بكتبلك لأني محتاج كام يوم كمان أخلص التقرير.",
+"note": "«le escribo porque» بداية رسمية.",
+"a": "p-le-escribo-porque-necesitaria-unos-dias-mas-para-terminar-",
+"s": "p-le-escribo-porque-necesitaria-unos-dias-mas-para-terminar--slow"
+},
+{
+"es": "He tenido un problema con los datos de la última parte.",
+"ar": "حصلت مشكلة في بيانات الجزء الأخير.",
+"note": "السبب محدد، مش «مشغول».",
+"a": "p-he-tenido-un-problema-con-los-datos-de-la-ultima-parte",
+"s": "p-he-tenido-un-problema-con-los-datos-de-la-ultima-parte-slow"
+},
+{
+"es": "¿Sería posible entregarlo el lunes en lugar del viernes?",
+"ar": "ممكن أسلّمه الاثنين بدل الجمعة؟",
+"note": "«¿sería posible...?» طلب مؤدب.",
+"a": "p-seria-posible-entregarlo-el-lunes-en-lugar-del-viernes",
+"s": "p-seria-posible-entregarlo-el-lunes-en-lugar-del-viernes-slow"
+},
+{
+"es": "Mientras tanto, le envío el borrador para que lo revise.",
+"ar": "وفي الوقت ده، هبعتلك المسودة تراجعها.",
+"note": "تقديم حل وسط بيقوي الطلب.",
+"a": "p-mientras-tanto-le-envio-el-borrador-para-que-lo-revise",
+"s": "p-mientras-tanto-le-envio-el-borrador-para-que-lo-revise-slow"
+}
+],
+"tips": [
+"لو طلبت تمديد، اعرض بديل أو جزء جاهز. الطلب من غير بديل بيرفضه أغلب المديرين."
+],
+"qs": [
+{
+"q": "إزاي تطلب تمديد بأدب؟",
+"opts": [
+"¿Sería posible entregarlo el lunes en lugar del viernes?",
+"Necesito más tiempo, punto.",
+"Dame hasta el lunes."
+],
+"a": 0,
+"why": "«¿sería posible...?» طلب رسمي مؤدب."
+},
+{
+"q": "إزاي تقوي طلب التمديد؟",
+"opts": [
+"Le envío el borrador para que lo revise.",
+"No hice nada todavía.",
+"Es que no me apetece."
+],
+"a": 0,
+"why": "تقديم مسودة كحل وسط."
+}
+]
+},
+{
+"id": "mediar",
+"title": "توسّط بين اتنين متخانقين",
+"intro": "مستوى B2: تهدّي الموقف وتفهم الطرفين وتقترح حل مقبول.",
+"lv": "B2",
+"lines": [
+{
+"es": "A ver, calmémonos un momento y hablemos con calma.",
+"ar": "خلينا نهدى لحظة ونتكلم بهدوء.",
+"note": "أمر للجمع مع بعض = دعوة هادية.",
+"a": "p-a-ver-calmemonos-un-momento-y-hablemos-con-calma",
+"s": "p-a-ver-calmemonos-un-momento-y-hablemos-con-calma-slow"
+},
+{
+"es": "Si no me equivoco, los dos queréis lo mismo.",
+"ar": "لو مش غلطان، الاتنين عايزين نفس الحاجة.",
+"note": "«si no me equivoco» بتلطف التحليل.",
+"a": "p-si-no-me-equivoco-los-dos-quereis-lo-mismo",
+"s": "p-si-no-me-equivoco-los-dos-quereis-lo-mismo-slow"
+},
+{
+"es": "¿Podrías explicarme tu versión otra vez?",
+"ar": "ممكن تشرحلي نسختك تاني؟",
+"note": "إعطاء كل طرف فرصة الكلام.",
+"a": "p-podrias-explicarme-tu-version-otra-vez",
+"s": "p-podrias-explicarme-tu-version-otra-vez-slow"
+},
+{
+"es": "Propongo que lo dejemos por escrito y lo revisemos mañana.",
+"ar": "أقترح نكتبه ونراجعه بكرة.",
+"note": "«propongo que + subjuntivo» اقتراح رسمي.",
+"a": "p-propongo-que-lo-dejemos-por-escrito-y-lo-revisemos-manana",
+"s": "p-propongo-que-lo-dejemos-por-escrito-y-lo-revisemos-manana-slow"
+}
+],
+"tips": [
+"في الوساطة: هدّي، افهم الطرفين، اقترح حل. وماتحكمش مين غلطان."
+],
+"qs": [
+{
+"q": "إزاي تهدّي الموقف؟",
+"opts": [
+"Calmémonos un momento y hablemos con calma.",
+"Calláos ya.",
+"Tú tienes la culpa."
+],
+"a": 0,
+"why": "دعوة هادية للتهدئة."
+},
+{
+"q": "إزاي تقترح حل؟",
+"opts": [
+"Propongo que lo dejemos por escrito.",
+"Hay que hacer lo que yo digo.",
+"Lo dejamos y ya."
+],
+"a": 0,
+"why": "propongo que + subjuntivo اقتراح منظم."
+}
+]
+},
+{
+"id": "queja-servicio",
+"title": "تشتكي من خدمة سيئة",
+"intro": "مستوى B2: شكوى محترمة بس حازمة، بطلب تعويض واضح.",
+"lv": "B2",
+"lines": [
+{
+"es": "Quería presentar una queja por el servicio del fin de semana.",
+"ar": "كنت عايز أقدم شكوى عن خدمة الويك إند.",
+"note": "«presentar una queja» صيغة رسمية.",
+"a": "p-queria-presentar-una-queja-por-el-servicio-del-fin-de-sema",
+"s": "p-queria-presentar-una-queja-por-el-servicio-del-fin-de-sema-slow"
+},
+{
+"es": "Nos cobraron dos veces y nadie nos avisó del cambio.",
+"ar": "حاسبونا مرتين ومحدش بلّغنا بالتغيير.",
+"note": "الوقائع بأرقام بدون انفعال.",
+"a": "p-nos-cobraron-dos-veces-y-nadie-nos-aviso-del-cambio",
+"s": "p-nos-cobraron-dos-veces-y-nadie-nos-aviso-del-cambio-slow"
+},
+{
+"es": "Esperaba un trato acorde con lo que habíamos contratado.",
+"ar": "كنت متوقع معاملة على قد اللي اتفقنا عليه.",
+"note": "«esperaba» بتوصف التوقع من غير اتهام.",
+"a": "p-esperaba-un-trato-acorde-con-lo-que-habiamos-contratado",
+"s": "p-esperaba-un-trato-acorde-con-lo-que-habiamos-contratado-slow"
+},
+{
+"es": "¿Qué compensación pueden ofrecerme?",
+"ar": "إيه التعويض اللي تقدروا تقدمه؟",
+"note": "سؤال مباشر عن التعويض.",
+"a": "p-que-compensacion-pueden-ofrecerme",
+"s": "p-que-compensacion-pueden-ofrecerme-slow"
+}
+],
+"tips": [
+"الشكوى القوية: وقائع + توقع + طلب. من غير كلام عاطفي كتير."
+],
+"qs": [
+{
+"q": "إزاي تقدم شكوى رسمية؟",
+"opts": [
+"Quería presentar una queja por el servicio.",
+"Estoy muy enfadado, esto es una estafa.",
+"Voy a denunciaros."
+],
+"a": 0,
+"why": "«presentar una queja» صيغة رسمية محترمة."
+},
+{
+"q": "إزاي تسأل عن التعويض؟",
+"opts": [
+"¿Qué compensación pueden ofrecerme?",
+"Quiero dinero ahora.",
+"Pagadme ya."
+],
+"a": 0,
+"why": "سؤال مهني عن التعويض."
+}
+]
+},
+{
+"id": "recomendar",
+"title": "تنصح حد باختيار",
+"intro": "مستوى B2: توصية مقنعة: مقارنة، سبب، وتحذير من اختيار.",
+"lv": "B2",
+"lines": [
+{
+"es": "Te recomendaría el segundo, aunque es un poco más caro.",
+"ar": "كنت هرشحلك التاني، مع إنه أغلى شوية.",
+"note": "«te recomendaría» توصية مؤدبة.",
+"a": "p-te-recomendaria-el-segundo-aunque-es-un-poco-mas-caro",
+"s": "p-te-recomendaria-el-segundo-aunque-es-un-poco-mas-caro-slow"
+},
+{
+"es": "La diferencia de precio se justifica por la calidad.",
+"ar": "فرق السعر مبرر بالجودة.",
+"note": "«se justifica por» شرح منطقي.",
+"a": "p-la-diferencia-de-precio-se-justifica-por-la-calidad",
+"s": "p-la-diferencia-de-precio-se-justifica-por-la-calidad-slow"
+},
+{
+"es": "El primero es más barato, pero se estropea antes.",
+"ar": "الأول أرخص، بس بيبوظ أسرع.",
+"note": "مقارنة فيها تحذير.",
+"a": "p-el-primero-es-mas-barato-pero-se-estropea-antes",
+"s": "p-el-primero-es-mas-barato-pero-se-estropea-antes-slow"
+},
+{
+"es": "Al final, depende de cuánto lo vayas a usar.",
+"ar": "في الآخر، بيعتمد على قد إيه هتستخدمه.",
+"note": "خاتمة بترجع القرار للمستمع.",
+"a": "p-al-final-depende-de-cuanto-lo-vayas-a-usar",
+"s": "p-al-final-depende-de-cuanto-lo-vayas-a-usar-slow"
+}
+],
+"tips": [
+"التوصية بتبقى أقوى لو قلت المقارنة والسبب وسيبت القرار للمستمع."
+],
+"qs": [
+{
+"q": "إزاي توصي بحاجة أغلى شوية؟",
+"opts": [
+"Te recomendaría el segundo, aunque es más caro.",
+"Compra el segundo, es más caro.",
+"El segundo es caro, no lo compres."
+],
+"a": 0,
+"why": "«te recomendaría... aunque» توصية مع اعتراف بالفرق."
+},
+{
+"q": "إزاي تسيب القرار للمستمع؟",
+"opts": [
+"Depende de cuánto lo vayas a usar.",
+"Tú no sabes nada.",
+"Compra ese y ya."
+],
+"a": 0,
+"why": "«depende de...» بترجع القرار للمستمع."
+}
+]
+}
+]

@@ -119,6 +119,13 @@ pages.level=function(code){
     return h;
   }
   h+='<div class="card"><b>تقدّمك في '+code+':</b> '+pr[0]+' من '+pr[1]+' وحدة<div class="bar" style="margin-top:8px"><i style="width:'+(pr[1]?Math.round(100*pr[0]/pr[1]):0)+'%"></i></div></div>';
+  var wm=DB.wordsMeta&&DB.wordsMeta[code];
+  if(DB.wordCount&&DB.wordCount[code]){
+    h+='<div class="card"><b>كلمات المستوى: '+DB.wordCount[code]+' كلمة</b> <span class="note">(الرقم بيتحسب من ملف الكلمات نفسه، مش مكتوب بإيد)</span>';
+    if(wm&&wm.source)h+='<p class="note">المصدر: '+esc(wm.source.name)+(wm.source.officialItems?' · القائمة الرسمية فيها '+wm.source.officialItems+' مدخل':'')+' — <a href="'+esc(wm.source.url)+'" target="_blank" rel="noopener">الرابط الرسمي</a></p>';
+    if(wm&&wm.source&&wm.source.note)h+='<p class="note">'+esc(wm.source.note)+'</p>';
+    h+='</div>';
+  }
   if(code==='A1'){
     h+='<h2>ابدأ بالحروف</h2><p class="note">لو دي أول مرة تتعلم إسباني، الحروف والنطق أول خطوة.</p><a class="btn ghost" href="#abc">الحروف والنطق →</a>';
   }
@@ -177,11 +184,14 @@ pages.letter=function(id){
 };
 /* ---------- 2. vocabulary ---------- */
 pages.vocab=function(){
-  var s=st(),h=crumb('الكلمات')+'<h1>الكلمات</h1><p class="lead">كل موضوع فيه ١٢ كلمة: النطق بالحرف العربي، والمعنى بالمصري، وجملة مثال بترجمتها، وفلاش كاردز للمراجعة، وكويز.</p>';
+  var s=st(),h=crumb('الكلمات')+'<h1>الكلمات</h1><p class="lead">كل موضوع فيه كلمات مرتبة من الأكثر استخداماً للأقل: النطق بالحرف العربي، والمعنى بالمصري، ونوع الكلمة، وجملة مثال بترجمتها، وفلاش كاردز للمراجعة، وكويز. العدد اللي جنب كل مستوى بيتحسب من ملفات الكلمات نفسها.</p>';
   LV.forEach(function(c){
     var ts=(DB.vocab||[]).filter(function(t){return t.lv===c});
     if(!ts.length)return;
-    h+='<h2>مستوى <span class="en">'+c+'</span> · '+LVNAME[c]+'</h2><div class="list">';
+    var wm=DB.wordsMeta&&DB.wordsMeta[c];
+    h+='<h2>مستوى <span class="en">'+c+'</span> · '+LVNAME[c]+' <small class="note">· '+((DB.wordCount&&DB.wordCount[c])||0)+' كلمة</small></h2>';
+    if(wm&&wm.source)h+='<p class="note">المصدر: '+esc(wm.source.name)+' — <a href="'+esc(wm.source.url)+'" target="_blank" rel="noopener">القائمة الرسمية</a></p>';
+    h+='<div class="list">';
     ts.forEach(function(t){h+='<a class="li" href="#vocab/'+t.id+'"><span>'+esc(t.title)+'</span><small>'+t.words.length+' كلمة '+(s.done['t:'+t.id]?'✓':'')+'</small></a>'});
     h+='</div>';
   });
@@ -191,7 +201,7 @@ pages.topic=function(id){
   var k=(DB.vocab||[]).map(function(t){return t.id}).indexOf(id);
   if(k<0)return notFound();
   var t=DB.vocab[k],h=crumb('الكلمات')+'<h1>'+esc(t.title)+' '+lvBadge(t.lv)+'</h1><p class="lead">'+esc(t.intro)+'</p>';
-  h+='<p><a class="btn ghost" href="#cards/'+t.id+'">فلاش كاردز الموضوع (١٢ كارت)</a></p><div class="card">';
+  h+='<p><a class="btn ghost" href="#cards/'+t.id+'">فلاش كاردز الموضوع ('+t.words.length+' كارت)</a></p><div class="card">';
   t.words.forEach(function(w){
     h+='<div style="border-bottom:1px dashed var(--line);padding:12px 0">'+
        '<div class="wrow" style="border:0;padding:0">'+P(w.a,w.es)+'<span class="en we">'+esc(w.es)+'</span><span class="wa">'+esc(w.ar)+' <small class="note">'+esc(w.pron)+' · '+esc(w.pos)+'</small></span></div>'+
@@ -521,7 +531,7 @@ function route(){
 /* ---------- boot ---------- */
 var FILES=['letters','placement'];
 var KINDS=['vocab','grammar','listen','speak','read','write','test'];
-KINDS.forEach(function(k){LV.forEach(function(l){FILES.push(k+'-'+l)})});
+KINDS.forEach(function(k){LV.forEach(function(l){FILES.push(k==='vocab'?'words-es-'+l.toLowerCase():k+'-'+l)})});
 function boot(){
   Promise.all(FILES.map(function(f){
     return fetch('data/'+f+'.json').then(function(r){return r.json()}).then(function(j){DB[f]=j}).catch(function(){DB[f]=null});
@@ -530,6 +540,16 @@ function boot(){
       if(k==='test'){
         DB.test={};
         LV.forEach(function(l){if(DB['test-'+l])DB.test[l]=DB['test-'+l]});
+      }else if(k==='vocab'){
+        DB.vocab=[];DB.wordsMeta={};DB.wordCount={};
+        LV.forEach(function(l){
+          var j=DB['words-es-'+l.toLowerCase()];
+          if(j&&j.topics&&j.topics.length){
+            j.topics.forEach(function(t){t.lv=l;DB.vocab.push(t)});
+            DB.wordsMeta[l]=j;
+            DB.wordCount[l]=j.topics.reduce(function(a,t){return a+t.words.length},0);
+          }else{DB.wordCount[l]=0}
+        });
       }else{
         DB[k]=[];
         LV.forEach(function(l){var j=DB[k+'-'+l];if(j&&j.length)DB[k]=DB[k].concat(j)});

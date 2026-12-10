@@ -1,0 +1,354 @@
+{
+"lv": "B2",
+"qs": [
+{
+"t": "g",
+"q": "«Quería que ___ antes.» — «كنت عايزك تكلمني قبل كده»",
+"opts": [
+"me llamaras",
+"me llamas",
+"me llamarás"
+],
+"a": 0,
+"why": "الفعل الرئيسي في الماضي → subjuntivo imperfecto: llamaras."
+},
+{
+"t": "g",
+"q": "«Si ___ tiempo, viajaría.»",
+"opts": [
+"tuviera",
+"tengo",
+"tendría"
+],
+"a": 0,
+"why": "الشرط الخيالي: si + imperfecto de subjuntivo، والنتيجة condicional."
+},
+{
+"t": "g",
+"q": "«Espero que ___ bien el viaje.» — «أتمنى تكون عملت رحلة حلوة»",
+"opts": [
+"hayas tenido",
+"has tenido",
+"tuvieras"
+],
+"a": 0,
+"why": "espero que + subjuntivo تام: hayas tenido."
+},
+{
+"t": "g",
+"q": "«Busco un piso que ___ terraza.»",
+"opts": [
+"tenga",
+"tiene",
+"tendrá"
+],
+"a": 0,
+"why": "حاجة مش موجودة بعد → subjuntivo: tenga."
+},
+{
+"t": "g",
+"q": "«La casa fue ___ en 1990.»",
+"opts": [
+"construida",
+"construido",
+"construir"
+],
+"a": 0,
+"why": "casa مؤنث → construida."
+},
+{
+"t": "g",
+"q": "«Se ___ pisos en el centro.»",
+"opts": [
+"alquilan",
+"alquila",
+"alquilar"
+],
+"a": 0,
+"why": "pasiva refleja: الفعل بيتطابق مع pisos الجمع."
+},
+{
+"t": "g",
+"q": "«Se me ___ las llaves.» — «المفاتيح ضاعت مني»",
+"opts": [
+"perdieron",
+"perdí",
+"perdió"
+],
+"a": 0,
+"why": "se الحادثة: se me perdieron (المفاتيح جمع)."
+},
+{
+"t": "g",
+"q": "«Llevo dos años ___ español.»",
+"opts": [
+"estudiando",
+"estudio",
+"estudiar"
+],
+"a": 0,
+"why": "llevar + مدة + gerundio: estudiando."
+},
+{
+"t": "g",
+"q": "«Ya ___ llegado, seguro.» — «أكيد وصل»",
+"opts": [
+"habrá",
+"habría",
+"había"
+],
+"a": 0,
+"why": "التخمين عن حاجة فاتت = futuro compuesto: habrá llegado."
+},
+{
+"t": "g",
+"q": "«___ estudiado, habría aprobado.»",
+"opts": [
+"Si hubiera",
+"Si habría",
+"Si había"
+],
+"a": 0,
+"why": "الماضي المستحيل: si hubiera + participio."
+},
+{
+"t": "g",
+"q": "«No había plazas; de ahí que ___ otro sitio.»",
+"opts": [
+"buscáramos",
+"buscamos",
+"buscaremos"
+],
+"a": 0,
+"why": "de ahí que + subjuntivo: buscáramos."
+},
+{
+"t": "g",
+"q": "«El chico con ___ hablé era simpático.»",
+"opts": [
+"el que",
+"que",
+"cuyo"
+],
+"a": 0,
+"why": "بعد حرف الجر: con el que."
+},
+{
+"t": "g",
+"q": "«La casa ___ techo es rojo es mía.»",
+"opts": [
+"cuyo",
+"que",
+"cual"
+],
+"a": 0,
+"why": "الملكية = cuyo، وبيتطابق مع اللي بعده (techo مذكر)."
+},
+{
+"t": "g",
+"q": "«Es más difícil ___ parece.»",
+"opts": [
+"de lo que",
+"que",
+"de que"
+],
+"a": 0,
+"why": "قبل جملة فيها فعل: más difícil de lo que parece."
+},
+{
+"t": "v",
+"q": "«la fianza» معناها إيه؟",
+"opts": [
+"التأمين/الضمان",
+"الإيجار",
+"الفاتورة"
+],
+"a": 0,
+"why": "«fianza» = مبلغ الضمان، و«alquiler» إيجار، و«factura» فاتورة."
+},
+{
+"t": "v",
+"q": "«la huella de carbono» معناها إيه؟",
+"opts": [
+"البصمة الكربونية",
+"التلوث السمعي",
+"درجة الحرارة"
+],
+"a": 0,
+"why": "«huella de carbono» = البصمة الكربونية."
+},
+{
+"t": "v",
+"q": "«el rendimiento» معناها إيه؟",
+"opts": [
+"الأداء/المردود",
+"الراتب",
+"الاجتماع"
+],
+"a": 0,
+"why": "«rendimiento» = الأداء، و«sueldo» راتب."
+},
+{
+"t": "v",
+"q": "«la brecha salarial» معناها إيه؟",
+"opts": [
+"فجوة الأجور",
+"سوق العمل",
+"عقد الشغل"
+],
+"a": 0,
+"why": "«brecha salarial» = الفرق في الأجور."
+},
+{
+"t": "v",
+"q": "«no obstante» معناها إيه؟",
+"opts": [
+"مع ذلك",
+"بالتالي",
+"بالإضافة"
+],
+"a": 0,
+"why": "«no obstante» = مع ذلك، و«por consiguiente» بالتالي."
+},
+{
+"t": "v",
+"q": "«el guion» معناها إيه؟",
+"opts": [
+"السيناريو",
+"المخرج",
+"الممثل"
+],
+"a": 0,
+"why": "«guion» = السيناريو، و«director» مخرج، و«actor» ممثل."
+},
+{
+"t": "v",
+"q": "«ahorrar» معناها إيه؟",
+"opts": [
+"يوفّر/يدّخر",
+"يصرف",
+"يستلف"
+],
+"a": 0,
+"why": "«ahorrar» = يوفّر، و«gastar» يصرف."
+},
+{
+"t": "v",
+"q": "«desconectar» في سياق الشغل معناها إيه؟",
+"opts": [
+"يفصل دماغه عن الشغل",
+"يفصل الكهربا",
+"يسيب الشغل نهائي"
+],
+"a": 0,
+"why": "في سياق الشغل «desconectar» = يفصل ويرتاح من الشغل."
+},
+{
+"t": "v",
+"q": "«el plazo de entrega» معناها إيه؟",
+"opts": [
+"مدة التسليم",
+"سعر التسليم",
+"مكان التسليم"
+],
+"a": 0,
+"why": "«plazo» = المدة، و«entrega» التسليم."
+},
+{
+"t": "r",
+"q": "في مقال السكن، إيه اللي زاد أسرع؟",
+"opts": [
+"الإيجار",
+"المرتبات",
+"عدد السكان"
+],
+"a": 0,
+"why": "المقال بيقول الإيجار زاد أكتر من 40% بينما المرتبات بالعافية زادت."
+},
+{
+"t": "r",
+"q": "في نص الشاشات، ليه العلاقة مش سبب؟",
+"opts": [
+"ممكن النوم الوحش هو اللي بيخلي الشاب يلجأ للموبايل",
+"لأن الدراسة ضعيفة",
+"لأن الأرقام غلط"
+],
+"a": 0,
+"why": "مكتوب إن العلاقة مش بتثبت السبب، والاحتمال المعاكس وارد."
+},
+{
+"t": "r",
+"q": "في نص التطوع، إيه اللي اكتشفه الكاتب؟",
+"opts": [
+"إنه هو اللي بياخد أكتر مما بيدّي",
+"إن الشغل متعب",
+"إن الناس مش محتاجة مساعدة"
+],
+"a": 0,
+"why": "مكتوب «era yo quien recibía más de lo que daba»."
+},
+{
+"t": "r",
+"q": "في نص مستقبل الشغل، إيه اللي بيتطالب بيه؟",
+"opts": [
+"التدريب المستمر يبقى حق",
+"إيقاف الأتمتة",
+"تقليل ساعات الشغل"
+],
+"a": 0,
+"why": "مكتوب «la formación continua sea un derecho»."
+},
+{
+"t": "l",
+"q": "في البودكاست، إيه أكبر خطر في الشغل من البيت؟",
+"opts": [
+"صعوبة الفصل بين الشغل والحياة",
+"قلة المرتب",
+"الإنترنت الضعيف"
+],
+"a": 0,
+"why": "قالت «la dificultad para desconectar y separar el trabajo de la vida personal».",
+"audio": "t-la-dificultad-para-desconectar-y-separar-el-trabajo-de-la-vida-personal",
+"txt": "La dificultad para desconectar y separar el trabajo de la vida personal."
+},
+{
+"t": "l",
+"q": "في اجتماع السكان، التصليح هيكلّف حوالي كام؟",
+"opts": [
+"ألف يورو",
+"مية يورو",
+"خمسة آلاف يورو"
+],
+"a": 0,
+"why": "قال «la reparación cuesta unos mil euros».",
+"audio": "t-el-fontanero-dice-que-la-reparacion-cuesta-unos-mil-euros",
+"txt": "El fontanero dice que la reparación cuesta unos mil euros."
+},
+{
+"t": "l",
+"q": "في موضوع الشقة، الضمان بيرجع إمتى؟",
+"opts": [
+"في آخر العقد",
+"بعد شهر",
+"مش بيرجع"
+],
+"a": 0,
+"why": "قال «se devuelve al finalizar el contrato».",
+"audio": "t-la-fianza-es-de-dos-meses-y-se-devuelve-al-finalizar-el-contrato",
+"txt": "La fianza es de dos meses y se devuelve al finalizar el contrato."
+},
+{
+"t": "l",
+"q": "في مقابلة الخبير، القرض العقاري بيعتمد على إيه؟",
+"opts": [
+"سعر الفايدة",
+"نوع البيت",
+"عمر الشخص"
+],
+"a": 0,
+"why": "قال «Depende del tipo de interés».",
+"audio": "t-depende-del-tipo-de-interes-conviene-comparar-varias-ofertas",
+"txt": "Depende del tipo de interés: conviene comparar varias ofertas."
+}
+]
+}
