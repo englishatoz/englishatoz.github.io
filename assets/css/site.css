@@ -94,3 +94,20 @@ footer.site a:hover{color:var(--gold2)}
 .chips{gap:6px}
 .chip{flex:1 1 0;min-width:0;padding:7px 4px;font-size:13px}
 .chip small{font-size:10.5px}
+
+/* Desktop: use the width the approved mockup uses. Phones and tablets stay exactly as they are. */
+.heroL h1{margin:18px 0 6px}
+@media(min-width:900px){
+  .hero2{display:grid;grid-template-columns:1fr minmax(0,440px);gap:22px;align-items:start}
+  .heroL h1{margin:10px 0 8px}
+  #cont{margin:0}
+  #cont .cont{margin:0}
+  .langs{grid-template-columns:repeat(3,1fr)}
+  .chip{flex:0 0 auto;min-width:96px}
+  .cards{gap:12px}
+}
+@media(min-width:1024px){
+  .wrap{max-width:1140px;padding:20px 24px 72px}
+  .stats{gap:12px}
+  footer.site{margin-top:36px}
+}
