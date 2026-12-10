@@ -12,7 +12,8 @@
 "batch 1: 10 topics, 120 words (first A2 build). total 120",
 "batch 1 (official PCIC A2 items): 8 topics, 94 words. total 214",
 "batch 2 (official PCIC A2 items): 10 topics, 103 words. total 317",
-"batch 3 (official PCIC A2 items): 14 topics, 140 words. total 457"
+"batch 3 (official PCIC A2 items): 14 topics, 140 words. total 457",
+"batch 4 (official PCIC A2 items): 10 topics, 98 words. total 555"
 ],
 "topics": [
 {
@@ -4876,6 +4877,1056 @@
 "exar": "عايز مقاس متوسط.",
 "a": "w-mediano",
 "s": "s-quiero-una-talla-mediana"
+}
+]
+},
+{
+"id": "a2-tramites",
+"title": "مصالح وطوارئ",
+"intro": "كلام المصالح في إسبانيا: مكتب البريد، الإسعاف، والضمان الاجتماعي. كلمات بتحتاجها لو حصلت مشكلة.",
+"words": [
+{
+"es": "la academia",
+"pron": "لا أكاديميا",
+"pos": "اسم",
+"ar": "الأكاديمية",
+"ex": "Estudio inglés en una academia.",
+"exar": "بدرس إنجليزي في أكاديمية.",
+"a": "w-la-academia",
+"s": "s-estudio-ingles-en-una-academia"
+},
+{
+"es": "la agenda",
+"pron": "لا أخيندا",
+"pos": "اسم",
+"ar": "الأجندة",
+"ex": "Apunta la cita en la agenda.",
+"exar": "اكتب الميعاد في الأجندة.",
+"a": "w-la-agenda",
+"s": "s-apunta-la-cita-en-la-agenda"
+},
+{
+"es": "el anuncio",
+"pron": "إل أنونثيو",
+"pos": "اسم",
+"ar": "الإعلان",
+"ex": "Vi un anuncio del piso.",
+"exar": "شفت إعلان الشقة.",
+"a": "w-el-anuncio",
+"s": "s-vi-un-anuncio-del-piso"
+},
+{
+"es": "la comisaría",
+"pron": "لا كوميساريا",
+"pos": "اسم",
+"ar": "قسم الشرطة",
+"ex": "La comisaría está cerca.",
+"exar": "قسم الشرطة قريب.",
+"a": "w-la-comisaria",
+"s": "s-la-comisaria-esta-cerca"
+},
+{
+"es": "Correos",
+"pron": "كوريوس",
+"pos": "اسم",
+"ar": "مكتب البريد",
+"ex": "Voy a Correos a mandar el paquete.",
+"exar": "بروح مكتب البريد أبعت الپاكيت.",
+"a": "w-correos",
+"s": "s-voy-a-correos-a-mandar-el-paquete"
+},
+{
+"es": "la Cruz Roja",
+"pron": "لا كروث روخا",
+"pos": "تعبير",
+"ar": "الهلال الأحمر",
+"ex": "La Cruz Roja ayuda a los heridos.",
+"exar": "الهلال الأحمر بيساعد المصابين.",
+"a": "w-la-cruz-roja",
+"s": "s-la-cruz-roja-ayuda-a-los-heridos"
+},
+{
+"es": "la Seguridad Social",
+"pron": "لا سيغوريداد سوثيال",
+"pos": "تعبير",
+"ar": "الضمان الاجتماعي",
+"ex": "Tengo la tarjeta de la Seguridad Social.",
+"exar": "معايا كارت الضمان الاجتماعي.",
+"a": "w-la-seguridad-social",
+"s": "s-tengo-la-tarjeta-de-la-seguridad-social"
+},
+{
+"es": "urgencias",
+"pron": "أورخينثياس",
+"pos": "اسم",
+"ar": "الطوارئ",
+"ex": "Lo llevaron a urgencias.",
+"exar": "ودّوه الطوارئ.",
+"a": "w-urgencias",
+"s": "s-lo-llevaron-a-urgencias"
+},
+{
+"es": "el teléfono de emergencia",
+"pron": "إل تيليفونو دي إميرخينثيا",
+"pos": "تعبير",
+"ar": "رقم الطوارئ",
+"ex": "Llama al teléfono de emergencia.",
+"exar": "اتصل برقم الطوارئ.",
+"a": "w-el-telefono-de-emergencia",
+"s": "s-llama-al-telefono-de-emergencia"
+},
+{
+"es": "la ambulancia",
+"pron": "لا أمبولانثيا",
+"pos": "اسم",
+"ar": "الإسعاف",
+"ex": "La ambulancia llegó en cinco minutos.",
+"exar": "الإسعاف وصل في خمس دقايق.",
+"a": "w-la-ambulancia",
+"s": "s-la-ambulancia-llego-en-cinco-minutos"
+}
+]
+},
+{
+"id": "a2-compras-3",
+"title": "كميات ومشتريات",
+"intro": "إزاي تطلب كمية في المحل: بوتة، إزازة، كوباية، وخد بوكيه ورد.",
+"words": [
+{
+"es": "el bote",
+"pron": "إل بوتي",
+"pos": "اسم",
+"ar": "البوتة/العلبة",
+"ex": "Un bote de tomate frito.",
+"exar": "بوتة صلصة طماطم.",
+"a": "w-el-bote",
+"s": "s-un-bote-de-tomate-frito"
+},
+{
+"es": "la botella de",
+"pron": "لا بوتييا دي",
+"pos": "تعبير",
+"ar": "إزازة من",
+"ex": "Una botella de agua, por favor.",
+"exar": "إزازة مية لو سمحت.",
+"a": "w-la-botella-de",
+"s": "s-una-botella-de-agua-por-favor"
+},
+{
+"es": "la caja de",
+"pron": "لا كاخا دي",
+"pos": "تعبير",
+"ar": "علبة من",
+"ex": "Una caja de leche.",
+"exar": "علبة لبن.",
+"a": "w-la-caja-de",
+"s": "s-una-caja-de-leche"
+},
+{
+"es": "el vaso de",
+"pron": "إل باسو دي",
+"pos": "تعبير",
+"ar": "كوباية من",
+"ex": "Un vaso de zumo.",
+"exar": "كوباية عصير.",
+"a": "w-el-vaso-de",
+"s": "s-un-vaso-de-zumo"
+},
+{
+"es": "la tienda de",
+"pron": "لا تييندا دي",
+"pos": "تعبير",
+"ar": "محل بيع",
+"ex": "Compro el pan en la tienda de la esquina.",
+"exar": "بشتري العيش من محل الناصية.",
+"a": "w-la-tienda-de",
+"s": "s-compro-el-pan-en-la-tienda-de-la-esquina"
+},
+{
+"es": "el ramo de flores",
+"pron": "إل رامو دي فلوريس",
+"pos": "تعبير",
+"ar": "بوكيه ورد",
+"ex": "Le llevé un ramo de flores.",
+"exar": "ودّيتلها بوكيه ورد.",
+"a": "w-el-ramo-de-flores",
+"s": "s-le-lleve-un-ramo-de-flores"
+},
+{
+"es": "el chocolate",
+"pron": "إل تشوكولاتي",
+"pos": "اسم",
+"ar": "الشوكولاتة",
+"ex": "Me gusta el chocolate negro.",
+"exar": "بيعجبني الشوكولاتة الغامقة.",
+"a": "w-el-chocolate",
+"s": "s-me-gusta-el-chocolate-negro"
+},
+{
+"es": "la margarita",
+"pron": "لا مارغاريتا",
+"pos": "اسم",
+"ar": "زهرة الأقحوان",
+"ex": "Compró margaritas para casa.",
+"exar": "اشترى أقحوان للبيت.",
+"a": "w-la-margarita",
+"s": "s-compro-margaritas-para-casa"
+},
+{
+"es": "el cava",
+"pron": "إل كابا",
+"pos": "اسم",
+"ar": "الشامبانيا الإسبانية",
+"ex": "Brindamos con cava.",
+"exar": "شربنا شامبانيا إسباني.",
+"a": "w-el-cava",
+"s": "s-brindamos-con-cava"
+},
+{
+"es": "la rueda",
+"pron": "لا رويدا",
+"pos": "اسم",
+"ar": "العجلة/الطارة",
+"ex": "Se pinchó una rueda.",
+"exar": "عجلة العربية خرمت.",
+"a": "w-la-rueda",
+"s": "s-se-pincho-una-rueda"
+}
+]
+},
+{
+"id": "a2-tecnologia-2",
+"title": "كمبيوتر وإنترنت",
+"intro": "كلام التكنولوجيا: الشات، الكاميرا، الناسوخة، والإيميل. كلمات بتحتاجها في أي شغل.",
+"words": [
+{
+"es": "el chat",
+"pron": "إل تشات",
+"pos": "اسم",
+"ar": "الشات",
+"ex": "Hablamos por el chat.",
+"exar": "بنتكلم على الشات.",
+"a": "w-el-chat",
+"s": "s-hablamos-por-el-chat"
+},
+{
+"es": "chatear",
+"pron": "تشاتيار",
+"pos": "فعل",
+"ar": "يدردش",
+"ex": "Chateo con mi prima cada noche.",
+"exar": "بدردش مع بنت خالتي كل ليلة.",
+"a": "w-chatear",
+"s": "s-chateo-con-mi-prima-cada-noche"
+},
+{
+"es": "el PC",
+"pron": "إل بي ثي",
+"pos": "اسم",
+"ar": "الكمبيوتر الشخصي",
+"ex": "El PC es viejo pero funciona.",
+"exar": "الكمبيوتر قديم بس شغال.",
+"a": "w-el-pc",
+"s": "s-el-pc-es-viejo-pero-funciona"
+},
+{
+"es": "la cámara",
+"pron": "لا كامارا",
+"pos": "اسم",
+"ar": "الكاميرا",
+"ex": "La cámara del móvil es buena.",
+"exar": "كاميرا الموبايل حلوة.",
+"a": "w-la-camara",
+"s": "s-la-camara-del-movil-es-buena"
+},
+{
+"es": "la fotocopiadora",
+"pron": "لا فوتوكوبيادورا",
+"pos": "اسم",
+"ar": "ماكينة التصوير",
+"ex": "La fotocopiadora está rota.",
+"exar": "ماكينة التصوير بايظة.",
+"a": "w-la-fotocopiadora",
+"s": "s-la-fotocopiadora-esta-rota"
+},
+{
+"es": "la informática",
+"pron": "لا إنفورماتيكا",
+"pos": "اسم",
+"ar": "علوم الكمبيوتر",
+"ex": "Estudia informática.",
+"exar": "بيدرس علوم كمبيوتر.",
+"a": "w-la-informatica",
+"s": "s-estudia-informatica"
+},
+{
+"es": "la tecnología",
+"pron": "لا تيكنولوخيا",
+"pos": "اسم",
+"ar": "التكنولوجيا",
+"ex": "La tecnología cambia muy rápido.",
+"exar": "التكنولوجيا بتتغير بسرعة.",
+"a": "w-la-tecnologia",
+"s": "s-la-tecnologia-cambia-muy-rapido"
+},
+{
+"es": "la dirección de internet",
+"pron": "لا ديريكثيون دي إنترنيت",
+"pos": "تعبير",
+"ar": "عنوان النت",
+"ex": "Dame la dirección de internet.",
+"exar": "اديني عنوان الموقع.",
+"a": "w-la-direccion-de-internet",
+"s": "s-dame-la-direccion-de-internet"
+},
+{
+"es": "la dirección electrónica",
+"pron": "لا ديريكثيون إلكترونيكا",
+"pos": "تعبير",
+"ar": "البريد الإلكتروني",
+"ex": "Escribe tu dirección electrónica.",
+"exar": "اكتب إيميلك.",
+"a": "w-la-direccion-electronica",
+"s": "s-escribe-tu-direccion-electronica"
+},
+{
+"es": "el prefijo",
+"pron": "إل بريفيخو",
+"pos": "اسم",
+"ar": "كود الدولة",
+"ex": "El prefijo de Egipto es 20.",
+"exar": "كود مصر ٢٠.",
+"a": "w-el-prefijo",
+"s": "s-el-prefijo-de-egipto-es-20"
+}
+]
+},
+{
+"id": "a2-verbos-6",
+"title": "أفعال الاتصال والتغيير",
+"intro": "أفعال بتحتاجها في المكالمات والشغل: يغيّر، يرد، يسيب رسالة، يوزن، يستلم.",
+"words": [
+{
+"es": "cambiar de",
+"pron": "كامبيار دي",
+"pos": "تعبير",
+"ar": "يغيّر",
+"ex": "Quiero cambiar de trabajo.",
+"exar": "عايز أغيّر شغلي.",
+"a": "w-cambiar-de",
+"s": "s-quiero-cambiar-de-trabajo"
+},
+{
+"es": "cambiar por",
+"pron": "كامبيار بور",
+"pos": "تعبير",
+"ar": "يستبدل ب",
+"ex": "Cambié el libro por otro.",
+"exar": "بدّلت الكتاب بواحد تاني.",
+"a": "w-cambiar-por",
+"s": "s-cambie-el-libro-por-otro"
+},
+{
+"es": "contestar al teléfono",
+"pron": "كونتيستار آل تيليفونو",
+"pos": "تعبير",
+"ar": "يرد على التليفون",
+"ex": "Nadie contesta al teléfono.",
+"exar": "محدش بيرد على التليفون.",
+"a": "w-contestar-al-telefono",
+"s": "s-nadie-contesta-al-telefono"
+},
+{
+"es": "dejar un mensaje",
+"pron": "ديخار أون مينساخي",
+"pos": "تعبير",
+"ar": "يسيب رسالة",
+"ex": "¿Quieres dejar un mensaje?",
+"exar": "عايز تسيب رسالة؟",
+"a": "w-dejar-un-mensaje",
+"s": "s-quieres-dejar-un-mensaje"
+},
+{
+"es": "escuchar un programa de radio",
+"pron": "إسكوتشار أون بروغراما دي راديو",
+"pos": "تعبير",
+"ar": "يسمع برنامج راديو",
+"ex": "Escucho un programa de radio en el coche.",
+"exar": "بسمع برنامج راديو في العربية.",
+"a": "w-escuchar-un-programa-de-radio",
+"s": "s-escucho-un-programa-de-radio-en-el-coche"
+},
+{
+"es": "llevar",
+"pron": "ييبار",
+"pos": "فعل",
+"ar": "يحمل/ياخد معاه",
+"ex": "Llevo el paraguas por si llueve.",
+"exar": "باخد الشمسية لو مطرت.",
+"a": "w-llevar",
+"s": "s-llevo-el-paraguas-por-si-llueve"
+},
+{
+"es": "mirar",
+"pron": "ميرار",
+"pos": "فعل",
+"ar": "يبص",
+"ex": "Mira este mapa.",
+"exar": "بص على الخريطة دي.",
+"a": "w-mirar",
+"s": "s-mira-este-mapa"
+},
+{
+"es": "pasar",
+"pron": "باسار",
+"pos": "فعل",
+"ar": "يعدي/يحصل",
+"ex": "Pasa por mi casa a las seis.",
+"exar": "عدّي على بيتي الساعة ستة.",
+"a": "w-pasar",
+"s": "s-pasa-por-mi-casa-a-las-seis"
+},
+{
+"es": "pesar",
+"pron": "بيسار",
+"pos": "فعل",
+"ar": "يوزن",
+"ex": "¿Cuánto pesa la maleta?",
+"exar": "الشنطة وزنها كام؟",
+"a": "w-pesar",
+"s": "s-cuanto-pesa-la-maleta"
+},
+{
+"es": "recibir",
+"pron": "ريثيبير",
+"pos": "فعل",
+"ar": "يستلم",
+"ex": "Recibí tu correo.",
+"exar": "استلمت إيميلك.",
+"a": "w-recibir",
+"s": "s-recibi-tu-correo"
+},
+{
+"es": "memorizar",
+"pron": "ميموريثار",
+"pos": "فعل",
+"ar": "يحفظ",
+"ex": "Memorizo diez palabras al día.",
+"exar": "بحفظ عشر كلمات في اليوم.",
+"a": "w-memorizar",
+"s": "s-memorizo-diez-palabras-al-dia"
+}
+]
+},
+{
+"id": "a2-verbos-7",
+"title": "أفعال الحياة اليومية",
+"intro": "تراكيب يومية: يروح البوسطة، يغسل العربية، يركب عجلة، يدفع الرسوم، ويخرج مع صحابه.",
+"words": [
+{
+"es": "ir a Correos",
+"pron": "إير آ كوريوس",
+"pos": "تعبير",
+"ar": "يروح مكتب البريد",
+"ex": "Tengo que ir a Correos.",
+"exar": "لازم أروح مكتب البريد.",
+"a": "w-ir-a-correos",
+"s": "s-tengo-que-ir-a-correos"
+},
+{
+"es": "lavar el coche",
+"pron": "لابار إل كوتشي",
+"pos": "تعبير",
+"ar": "يغسل العربية",
+"ex": "Lavo el coche los domingos.",
+"exar": "بغسل العربية يوم الحد.",
+"a": "w-lavar-el-coche",
+"s": "s-lavo-el-coche-los-domingos"
+},
+{
+"es": "montar en bicicleta",
+"pron": "مونطار إن بيثيكليتا",
+"pos": "تعبير",
+"ar": "يركب عجلة",
+"ex": "Monta en bicicleta al trabajo.",
+"exar": "بيركب عجلة للشغل.",
+"a": "w-montar-en-bicicleta",
+"s": "s-monta-en-bicicleta-al-trabajo"
+},
+{
+"es": "navegar por internet",
+"pron": "نابيغار بور إنترنيت",
+"pos": "تعبير",
+"ar": "يتصفح النت",
+"ex": "Navego por internet una hora.",
+"exar": "بتصفح النت ساعة.",
+"a": "w-navegar-por-internet",
+"s": "s-navego-por-internet-una-hora"
+},
+{
+"es": "pagar la matrícula",
+"pron": "باغار لا ماتريكولا",
+"pos": "تعبير",
+"ar": "يدفع رسوم التسجيل",
+"ex": "Hay que pagar la matrícula en septiembre.",
+"exar": "لازم تدفع الرسوم في سبتمبر.",
+"a": "w-pagar-la-matricula",
+"s": "s-hay-que-pagar-la-matricula-en-septiembre"
+},
+{
+"es": "practicar un deporte",
+"pron": "براكتيكار أون ديبورتي",
+"pos": "تعبير",
+"ar": "يمارس رياضة",
+"ex": "Practico un deporte de equipo.",
+"exar": "بمارس رياضة جماعية.",
+"a": "w-practicar-un-deporte",
+"s": "s-practico-un-deporte-de-equipo"
+},
+{
+"es": "preparar una factura",
+"pron": "بريبارار أونا فاكتورا",
+"pos": "تعبير",
+"ar": "يجهّز فاتورة",
+"ex": "Preparo una factura para el cliente.",
+"exar": "بجهّز فاتورة للعميل.",
+"a": "w-preparar-una-factura",
+"s": "s-preparo-una-factura-para-el-cliente"
+},
+{
+"es": "salir con amigos",
+"pron": "سالير كون أميغوس",
+"pos": "تعبير",
+"ar": "يخرج مع صحابه",
+"ex": "Salgo con amigos los viernes.",
+"exar": "بخرج مع صحابي يوم الجمعة.",
+"a": "w-salir-con-amigos",
+"s": "s-salgo-con-amigos-los-viernes"
+},
+{
+"es": "ver una exposición",
+"pron": "بير أونا إكسبوزيثيون",
+"pos": "تعبير",
+"ar": "يشوف معرض",
+"ex": "Fuimos a ver una exposición.",
+"exar": "رُحنا نشوف معرض.",
+"a": "w-ver-una-exposicion",
+"s": "s-fuimos-a-ver-una-exposicion"
+},
+{
+"es": "viajar en avión",
+"pron": "بياكار إن أبيون",
+"pos": "تعبير",
+"ar": "يسافر بالطيارة",
+"ex": "Prefiero viajar en avión.",
+"exar": "بفضّل أسافر بالطيارة.",
+"a": "w-viajar-en-avion",
+"s": "s-prefiero-viajar-en-avion"
+}
+]
+},
+{
+"id": "a2-personas-3",
+"title": "ناس وصفات",
+"intro": "كلام عن الناس: ماما، بابا، المصور، والصفة والجنسية. مفردات بتسمعها في التعارف.",
+"words": [
+{
+"es": "la mamá",
+"pron": "لا ماما",
+"pos": "اسم",
+"ar": "ماما",
+"ex": "Mi mamá vive en El Cairo.",
+"exar": "ماما عايشة في القاهرة.",
+"a": "w-la-mama",
+"s": "s-mi-mama-vive-en-el-cairo"
+},
+{
+"es": "el papá",
+"pron": "إل بابا",
+"pos": "اسم",
+"ar": "بابا",
+"ex": "Su papá es profesor.",
+"exar": "باباه مدرس.",
+"a": "w-el-papa",
+"s": "s-su-papa-es-profesor"
+},
+{
+"es": "el fotógrafo",
+"pron": "إل فوتوغرافو",
+"pos": "اسم",
+"ar": "المصور",
+"ex": "El fotógrafo trabaja en la boda.",
+"exar": "المصور بيشتغل في الفرح.",
+"a": "w-el-fotografo",
+"s": "s-el-fotografo-trabaja-en-la-boda"
+},
+{
+"es": "el ciclista",
+"pron": "إل ثيكليستا",
+"pos": "اسم",
+"ar": "راكب العجلة",
+"ex": "Un ciclista cruzó la calle.",
+"exar": "واحد بياخد عجلة عدّى الشارع.",
+"a": "w-el-ciclista",
+"s": "s-un-ciclista-cruzo-la-calle"
+},
+{
+"es": "el carácter",
+"pron": "إل كاراكتير",
+"pos": "اسم",
+"ar": "الطبع",
+"ex": "Tiene buen carácter.",
+"exar": "طبعه حلو.",
+"a": "w-el-caracter",
+"s": "s-tiene-buen-caracter"
+},
+{
+"es": "el sexo",
+"pron": "إل سيكسو",
+"pos": "اسم",
+"ar": "الجنس",
+"ex": "Escribe tu nombre y sexo.",
+"exar": "اكتب اسمك وجنسك.",
+"a": "w-el-sexo",
+"s": "s-escribe-tu-nombre-y-sexo"
+},
+{
+"es": "la política",
+"pron": "لا بوليتيكا",
+"pos": "اسم",
+"ar": "السياسة",
+"ex": "No hablamos de política.",
+"exar": "إحنا مش بنتكلم في السياسة.",
+"a": "w-la-politica",
+"s": "s-no-hablamos-de-politica"
+},
+{
+"es": "el derecho",
+"pron": "إل ديريتشو",
+"pos": "اسم",
+"ar": "الحق/القانون",
+"ex": "Estudia derecho en la universidad.",
+"exar": "بيدرس حقوق في الجامعة.",
+"a": "w-el-derecho",
+"s": "s-estudia-derecho-en-la-universidad"
+}
+]
+},
+{
+"id": "a2-casa-7",
+"title": "حاجات البيت",
+"intro": "حاجات في البيت: البانيو، الكابينة، الشفرة، الشنطة الصغيرة، والمنظر.",
+"words": [
+{
+"es": "la bañera",
+"pron": "لا بانييرا",
+"pos": "اسم",
+"ar": "البانيو",
+"ex": "La bañera es muy grande.",
+"exar": "البانيو كبير أوي.",
+"a": "w-la-banera",
+"s": "s-la-banera-es-muy-grande"
+},
+{
+"es": "la cabina",
+"pron": "لا كابينا",
+"pos": "اسم",
+"ar": "الكابينة",
+"ex": "La cabina del ascensor es pequeña.",
+"exar": "كابينة الأسانسير صغيرة.",
+"a": "w-la-cabina",
+"s": "s-la-cabina-del-ascensor-es-pequena"
+},
+{
+"es": "la hoja",
+"pron": "لا أوخا",
+"pos": "اسم",
+"ar": "الورقة",
+"ex": "Firma en esta hoja.",
+"exar": "امضي على الورقة دي.",
+"a": "w-la-hoja",
+"s": "s-firma-en-esta-hoja"
+},
+{
+"es": "el interior",
+"pron": "إل إنتيريور",
+"pos": "اسم",
+"ar": "الداخل",
+"ex": "El interior de la casa es fresco.",
+"exar": "جوه البيت ساقع.",
+"a": "w-el-interior",
+"s": "s-el-interior-de-la-casa-es-fresco"
+},
+{
+"es": "el maletín",
+"pron": "إل ماليتين",
+"pos": "اسم",
+"ar": "الشنطة الصغيرة",
+"ex": "El maletín está en la oficina.",
+"exar": "الشنطة الصغيرة في المكتب.",
+"a": "w-el-maletin",
+"s": "s-el-maletin-esta-en-la-oficina"
+},
+{
+"es": "la araña",
+"pron": "لا أرانيا",
+"pos": "اسم",
+"ar": "العنكبوت/النجفة",
+"ex": "Hay una araña en la pared.",
+"exar": "فيه عنكبوت على الحيطة.",
+"a": "w-la-arana",
+"s": "s-hay-una-arana-en-la-pared"
+},
+{
+"es": "la regla",
+"pron": "لا ريغلا",
+"pos": "اسم",
+"ar": "المسطرة/القاعدة",
+"ex": "Necesito una regla para dibujar.",
+"exar": "محتاج مسطرة أرسم بيها.",
+"a": "w-la-regla",
+"s": "s-necesito-una-regla-para-dibujar"
+},
+{
+"es": "las vistas",
+"pron": "لاس بيستاس",
+"pos": "اسم",
+"ar": "المنظر",
+"ex": "El piso tiene vistas al mar.",
+"exar": "الشقة منظرها على البحر.",
+"a": "w-las-vistas",
+"s": "s-el-piso-tiene-vistas-al-mar"
+}
+]
+},
+{
+"id": "a2-viaje-3",
+"title": "سفر وجهات",
+"intro": "كلام السفر: تاخد مركب، تأمين السفر، والاتجاهات: شمال شرق وشمال غرب.",
+"words": [
+{
+"es": "coger un barco",
+"pron": "كوخير أون باركو",
+"pos": "تعبير",
+"ar": "ياخد مركب",
+"ex": "Cogimos un barco a Tánger.",
+"exar": "خدنا مركب لطنجة.",
+"a": "w-coger-un-barco",
+"s": "s-cogimos-un-barco-a-tanger"
+},
+{
+"es": "el transporte",
+"pron": "إل ترانسبورتي",
+"pos": "اسم",
+"ar": "المواصلات",
+"ex": "El transporte público es barato.",
+"exar": "المواصلات العامة رخيصة.",
+"a": "w-el-transporte",
+"s": "s-el-transporte-publico-es-barato"
+},
+{
+"es": "el nordeste",
+"pron": "إل نورديستي",
+"pos": "اسم",
+"ar": "الشمال الشرقي",
+"ex": "Sopla viento del nordeste.",
+"exar": "بتهب ريح من الشمال الشرقي.",
+"a": "w-el-nordeste",
+"s": "s-sopla-viento-del-nordeste"
+},
+{
+"es": "el noroeste",
+"pron": "إل نورويستي",
+"pos": "اسم",
+"ar": "الشمال الغربي",
+"ex": "La lluvia viene del noroeste.",
+"exar": "المطر جاي من الشمال الغربي.",
+"a": "w-el-noroeste",
+"s": "s-la-lluvia-viene-del-noroeste"
+},
+{
+"es": "el sudeste",
+"pron": "إل سوديستي",
+"pos": "اسم",
+"ar": "الجنوب الشرقي",
+"ex": "Vivimos en el sudeste del país.",
+"exar": "إحنا عايشين في جنوب شرق البلد.",
+"a": "w-el-sudeste",
+"s": "s-vivimos-en-el-sudeste-del-pais"
+},
+{
+"es": "el suroeste",
+"pron": "إل سورويستي",
+"pos": "اسم",
+"ar": "الجنوب الغربي",
+"ex": "El sol se pone en el suroeste.",
+"exar": "الشمس بتغيب في الجنوب الغربي.",
+"a": "w-el-suroeste",
+"s": "s-el-sol-se-pone-en-el-suroeste"
+},
+{
+"es": "el virus",
+"pron": "إل بيروس",
+"pos": "اسم",
+"ar": "الفيروس",
+"ex": "El virus se contagia rápido.",
+"exar": "الفيروس بينتشر بسرعة.",
+"a": "w-el-virus",
+"s": "s-el-virus-se-contagia-rapido"
+},
+{
+"es": "el socorro",
+"pron": "إل سوكورو",
+"pos": "اسم",
+"ar": "النجدة",
+"ex": "Gritó «¡socorro!» desde el agua.",
+"exar": "صرخ «النجدة!» من الماية.",
+"a": "w-el-socorro",
+"s": "s-grito-socorro-desde-el-agua"
+},
+{
+"es": "el Ramadán",
+"pron": "إل رامادان",
+"pos": "اسم",
+"ar": "رمضان",
+"ex": "Durante el Ramadán ayunamos.",
+"exar": "في رمضان بنصوم.",
+"a": "w-el-ramadan",
+"s": "s-durante-el-ramadan-ayunamos"
+}
+]
+},
+{
+"id": "a2-frases-2",
+"title": "تراكيب نحوية أساسية",
+"intro": "تراكيب بتظهر كتير في الكلام: just لسه عمل حاجة، بدأ يعمل، والمقارنة ب más و menos.",
+"words": [
+{
+"es": "acabar de + infinitivo",
+"pron": "أكابار دي",
+"pos": "تعبير",
+"ar": "لسه عمل حاجة",
+"ex": "Acabo de llegar a casa.",
+"exar": "لسه وصلت البيت.",
+"a": "w-acabar-de-infinitivo",
+"s": "s-acabo-de-llegar-a-casa"
+},
+{
+"es": "empezar a + infinitivo",
+"pron": "إمبيثار آ",
+"pos": "تعبير",
+"ar": "يبدأ يعمل",
+"ex": "Empiezo a estudiar en octubre.",
+"exar": "هبدأ أدرس في أكتوبر.",
+"a": "w-empezar-a-infinitivo",
+"s": "s-empiezo-a-estudiar-en-octubre"
+},
+{
+"es": "ir a + infinitivo",
+"pron": "إير آ",
+"pos": "تعبير",
+"ar": "هيعمل حاجة",
+"ex": "Voy a llamarte luego.",
+"exar": "هكلمك بعدين.",
+"a": "w-ir-a-infinitivo",
+"s": "s-voy-a-llamarte-luego"
+},
+{
+"es": "estar + gerundio",
+"pron": "إستار خيرونديو",
+"pos": "تعبير",
+"ar": "بيعمل حاجة دلوقتي",
+"ex": "Estoy estudiando español.",
+"exar": "بدرس إسباني دلوقتي.",
+"a": "w-estar-gerundio",
+"s": "s-estoy-estudiando-espanol"
+},
+{
+"es": "más ... que",
+"pron": "ماس كي",
+"pos": "تعبير",
+"ar": "أكتر من",
+"ex": "Este piso es más caro que el otro.",
+"exar": "الشقة دي أغلى من التانية.",
+"a": "w-mas-que",
+"s": "s-este-piso-es-mas-caro-que-el-otro"
+},
+{
+"es": "menos ... que",
+"pron": "مينوس كي",
+"pos": "تعبير",
+"ar": "أقل من",
+"ex": "Hoy trabajo menos que ayer.",
+"exar": "النهارده بشتغل أقل من امبارح.",
+"a": "w-menos-que",
+"s": "s-hoy-trabajo-menos-que-ayer"
+},
+{
+"es": "tan ... como",
+"pron": "تان كومو",
+"pos": "تعبير",
+"ar": "زي ما هو",
+"ex": "Es tan alto como su hermano.",
+"exar": "هو زي أخوه في الطول.",
+"a": "w-tan-como",
+"s": "s-es-tan-alto-como-su-hermano"
+},
+{
+"es": "está bien",
+"pron": "إستا بيين",
+"pos": "تعبير",
+"ar": "تمام/ماشي",
+"ex": "Está bien, nos vemos mañana.",
+"exar": "تمام، نتقابل بكرة.",
+"a": "w-esta-bien",
+"s": "s-esta-bien-nos-vemos-manana"
+},
+{
+"es": "en Semana Santa",
+"pron": "إن سيمانا سانتا",
+"pos": "تعبير",
+"ar": "في أسبوع الآلام",
+"ex": "En Semana Santa no hay clase.",
+"exar": "في أسبوع الآلام مفيش دراسة.",
+"a": "w-en-semana-santa",
+"s": "s-en-semana-santa-no-hay-clase"
+},
+{
+"es": "el sabbat",
+"pron": "إل سابات",
+"pos": "اسم",
+"ar": "السبت اليهودي",
+"ex": "El sabbat empieza el viernes.",
+"exar": "السبت بيبدأ يوم الجمعة.",
+"a": "w-el-sabbat",
+"s": "s-el-sabbat-empieza-el-viernes"
+},
+{
+"es": "tomar algo",
+"pron": "تومار ألغو",
+"pos": "تعبير",
+"ar": "يشرب/ياكل حاجة",
+"ex": "¿Tomamos algo en el bar?",
+"exar": "نشرب حاجة في البار؟",
+"a": "w-tomar-algo",
+"s": "s-tomamos-algo-en-el-bar"
+},
+{
+"es": "tener un hijo",
+"pron": "تينير أون إيخو",
+"pos": "تعبير",
+"ar": "يخلف طفل",
+"ex": "Tienen un hijo de dos años.",
+"exar": "عندهم طفل عنده سنتين.",
+"a": "w-tener-un-hijo",
+"s": "s-tienen-un-hijo-de-dos-anos"
+}
+]
+},
+{
+"id": "a2-estilo",
+"title": "تعبيرات وحياة",
+"intro": "تعبيرات كاملة بتستخدمها في الكلام عن نفسك: نباتي، حياة صحية، وغير شقة.",
+"words": [
+{
+"es": "ser vegetariano",
+"pron": "سير بيخيتاريانو",
+"pos": "تعبير",
+"ar": "يكون نباتي",
+"ex": "Soy vegetariano desde hace un año.",
+"exar": "أنا نباتي من سنة.",
+"a": "w-ser-vegetariano",
+"s": "s-soy-vegetariano-desde-hace-un-ano"
+},
+{
+"es": "llevar una vida sana",
+"pron": "ييبار أونا بيدا سانا",
+"pos": "تعبير",
+"ar": "يعيش حياة صحية",
+"ex": "Intento llevar una vida sana.",
+"exar": "بحاول أعيش حياة صحية.",
+"a": "w-llevar-una-vida-sana",
+"s": "s-intento-llevar-una-vida-sana"
+},
+{
+"es": "tener una enfermedad",
+"pron": "تينير أونا إنفيرميداد",
+"pos": "تعبير",
+"ar": "عنده مرض",
+"ex": "Tiene una enfermedad crónica.",
+"exar": "عنده مرض مزمن.",
+"a": "w-tener-una-enfermedad",
+"s": "s-tiene-una-enfermedad-cronica"
+},
+{
+"es": "tener un trabajo en un banco",
+"pron": "تينير أون تراباخو إن أون بانكو",
+"pos": "تعبير",
+"ar": "يشتغل في بنك",
+"ex": "Quiere tener un trabajo en un banco.",
+"exar": "عايز يشتغل في بنك.",
+"a": "w-tener-un-trabajo-en-un-banco",
+"s": "s-quiere-tener-un-trabajo-en-un-banco"
+},
+{
+"es": "cambiarse de casa",
+"pron": "كامبيارسي دي كاسا",
+"pos": "تعبير",
+"ar": "ينقل بيت",
+"ex": "Nos cambiamos de casa en junio.",
+"exar": "هننقل بيت في يونيو.",
+"a": "w-cambiarse-de-casa",
+"s": "s-nos-cambiamos-de-casa-en-junio"
+},
+{
+"es": "comprar un producto",
+"pron": "كومبرار أون برودوكتو",
+"pos": "تعبير",
+"ar": "يشتري منتج",
+"ex": "Puedes comprar un producto online.",
+"exar": "تقدر تشتري منتج أونلاين.",
+"a": "w-comprar-un-producto",
+"s": "s-puedes-comprar-un-producto-online"
+},
+{
+"es": "te presento a mi hermano",
+"pron": "تي بريسينتو آ مي إيرمانو",
+"pos": "تعبير",
+"ar": "أقدملك أخويا",
+"ex": "Te presento a mi hermano Karim.",
+"exar": "أقدملك أخويا كريم.",
+"a": "w-te-presento-a-mi-hermano",
+"s": "s-te-presento-a-mi-hermano-karim"
+},
+{
+"es": "el chalé",
+"pron": "إل تشالي",
+"pos": "اسم",
+"ar": "الفيلا",
+"ex": "Viven en un chalé con jardín.",
+"exar": "عايشين في فيلا بجنينة.",
+"a": "w-el-chale",
+"s": "s-viven-en-un-chale-con-jardin"
+},
+{
+"es": "el centímetro",
+"pron": "إل ثينتيمترو",
+"pos": "اسم",
+"ar": "السنتيمتر",
+"ex": "Mide ochenta centímetros.",
+"exar": "طوله تمانين سنتي.",
+"a": "w-el-centimetro",
+"s": "s-mide-ochenta-centimetros"
+},
+{
+"es": "el pop",
+"pron": "إل بوب",
+"pos": "اسم",
+"ar": "البوب",
+"ex": "Escucho música pop.",
+"exar": "بسمع موسيقى بوب.",
+"a": "w-el-pop",
+"s": "s-escucho-musica-pop"
 }
 ]
 }
