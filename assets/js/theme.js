@@ -19,6 +19,8 @@
     }
   }
   paint(pick());
+  /* the toggle button may not exist yet when this runs in <head>; paint it once the DOM is ready */
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){paint(root.getAttribute('data-theme')||pick())})}
   document.addEventListener('click',function(e){
     var el=e.target.closest?e.target.closest('[data-theme-toggle]'):null;
     if(!el)return;
