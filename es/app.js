@@ -3,7 +3,9 @@
 var KEY='es-atoz.v1', app=document.getElementById('app'), cur=null, DB={}, curAudio=null;
 var LV=['A1','A2','B1','B2','C1','C2'];
 var LVNAME={A1:'مبتدئ',A2:'ابتدائي',B1:'متوسط',B2:'متوسط عالي',C1:'متقدم',C2:'إتقان'};
-var READY={A1:true};   // which levels actually have content
+var READY={};   // which levels actually have any content, computed from the loaded data
+function lvParts(code){var o={};KINDS.forEach(function(k){if(k==='test'){o.test=!!(DB.test&&DB.test[code])}else{o[k]=(DB[k]||[]).filter(function(x){return x.lv===code}).length}});return o}
+function refreshReady(){LV.forEach(function(c){var p=lvParts(c);READY[c]=!!(p.vocab||p.grammar||p.listen||p.speak||p.read||p.write||p.test)})}
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
 function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -113,7 +115,7 @@ pages.level=function(code){
   if(LV.indexOf(code)<0)return notFound();
   var s=st(),pr=levelProgress(code),h=crumb('مستوى '+code)+'<h1>مستوى <span class="en">'+code+'</span> · '+LVNAME[code]+'</h1>';
   if(!READY[code]){
-    h+='<div class="card"><p><b>المحتوى الكامل للمستوى ده لسه مش مبني.</b> المبني الكامل دلوقتي هو A1: ١٥ درس قواعد، ١٢٠ كلمة في ١٠ مواضيع، ٦ حوارات استماع، ٨ مواقف محادثة، ٥ نصوص قراءة و٤ تمارين كتابة، واختبار مستوى.</p><p class="note">الترتيب اللي ماشي عليه: A1 كامل، وبعده A2 بنفس التفاصيل، ثم B1 ثم B2 ثم C1 ثم C2. مفيش هنا محتوى نصّه ولا وعود بحاجة لسه مش موجودة — اللي مش موجود مكتوب إنه مش موجود.</p><a class="btn" href="#lv/A1">ابدأ من A1</a></div>';
+    h+='<div class="card"><p><b>المحتوى الكامل للمستوى ده لسه مش مبني.</b> اللي مبني كامل دلوقتي: '+LV.filter(function(c){return READY[c]}).join(' و ')+'.</p><p class="note">الترتيب اللي ماشي عليه: A1، وبعده A2 بنفس التفاصيل، ثم B1 ثم B2 ثم C1 ثم C2. مفيش هنا محتوى نصّه ولا وعود بحاجة لسه مش موجودة — اللي مش موجود مكتوب إنه مش موجود.</p><a class="btn" href="#lv/A1">ابدأ من A1</a></div>';
     return h;
   }
   h+='<div class="card"><b>تقدّمك في '+code+':</b> '+pr[0]+' من '+pr[1]+' وحدة<div class="bar" style="margin-top:8px"><i style="width:'+(pr[1]?Math.round(100*pr[0]/pr[1]):0)+'%"></i></div></div>';
@@ -133,6 +135,15 @@ pages.level=function(code){
   var wr=(DB.write||[]).filter(function(x){return x.lv===code});
   if(wr.length){h+='<div class="list" style="margin-top:8px">'+wr.map(function(x){return '<a class="li" href="#write/'+x.id+'"><span>✍ '+esc(x.title)+'</span><small>'+(s.done['w:'+x.id]?'✓':'')+'</small></a>'}).join('')+'</div>'}
   if(DB.test&&DB.test[code])h+='<h2>اختبار المستوى</h2><div class="list"><a class="li" href="#quiz/'+code+'"><span>اختبار '+code+' الكامل</span><small>'+DB.test[code].qs.length+' سؤال</small></a></div>';
+  var parts=lvParts(code),miss=[];
+  if(!parts.grammar)miss.push('القواعد');
+  if(!parts.vocab)miss.push('الكلمات');
+  if(!parts.listen)miss.push('الاستماع');
+  if(!parts.speak)miss.push('المحادثة');
+  if(!parts.read)miss.push('القراءة');
+  if(!parts.write)miss.push('الكتابة');
+  if(!parts.test)miss.push('اختبار المستوى');
+  if(miss.length)h+='<div class="card" style="margin-top:14px"><b>لسه مش مبني في المستوى ده:</b> '+miss.join('، ')+'.<p class="note">اللي فوق شغال كامل بنطقه وتمارينه. الباقي بيتضاف على نفس المستوى، ومش هتلاقي هنا حاجة مكتوب عليها قريباً.</p></div>';
   var i=LV.indexOf(code);
   h+='<div class="pager">'+(i?'<a class="btn ghost" href="#lv/'+LV[i-1]+'">← '+LV[i-1]+'</a>':'<span></span>')+(i<LV.length-1?'<a class="btn" href="#lv/'+LV[i+1]+'">'+LV[i+1]+' →</a>':'<span></span>')+'</div>';
   return h;
@@ -524,6 +535,7 @@ function boot(){
         LV.forEach(function(l){var j=DB[k+'-'+l];if(j&&j.length)DB[k]=DB[k].concat(j)});
       }
     });
+    refreshReady();
     window.addEventListener('hashchange',route);
     route();
   });
