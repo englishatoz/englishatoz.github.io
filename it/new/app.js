@@ -1,4 +1,4 @@
-/* English from zero — Arabic-taught English course. Mirrors the Spanish section shell. */
+/* Italiano da zero — Arabic-taught English course. Mirrors the Spanish section shell. */
 (function(){
 var KEY='it-atoz.v1', app=document.getElementById('app'), cur=null, DB={}, curAudio=null;
 var LV=['A1','A2','B1','B2','C1','C2'];
@@ -193,7 +193,7 @@ pages.home=function(){
   var topics=(DB.vocab||[]).length;
   var last=(window.EazProgress?EazProgress.last():null);
   var canCont=!!(last&&last.lang==='it'&&last.href&&last.section&&last.section!=='home');
-  h+='<div class="langhead"><div class="row1"><span class="glyph">EN</span><div><h1>إيطالي</h1><div class="latin">English from zero</div></div></div>'+
+  h+='<div class="langhead"><div class="row1"><span class="glyph">IT</span><div><h1>إيطالي</h1><div class="latin">Italiano da zero</div></div></div>'+
      '<p class="lead">من الصفر للإتقان، بالعربي. كل الأقسام مفتوحة من أول زيارة، والشرح كله بالمصري.</p>'+
      '<div class="bar"><i style="width:'+pct+'%"></i></div>'+
      '<p class="note" style="margin:0 0 10px">'+(tot?('خلصت '+ar(dn)+' من '+ar(tot)+' وحدة ('+ar(pct)+'٪)'):'لسه مبدأناش')+'</p>'+

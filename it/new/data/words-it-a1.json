@@ -1,0 +1,751 @@
+{
+"lang": "it",
+"langName": "Italiano",
+"lv": "A1",
+"topics": [
+{
+"id": "it-a1-greetings",
+"title": "تحيات A1 · 1",
+"desc": "أول كلمات تحتاجها في أي حوار إيطالي.",
+"words": [
+{
+"es": "ciao",
+"pron": "تشاو",
+"pos": "تعبير",
+"ar": "أهلاً / باي",
+"ex": "Ciao, come stai?",
+"exar": "أهلاً، إزيك؟",
+"a": "ciao",
+"s": "ciao-come-stai"
+},
+{
+"es": "buongiorno",
+"pron": "بونجورنو",
+"pos": "تعبير",
+"ar": "صباح الخير / نهارك سعيد",
+"ex": "Buongiorno, signora!",
+"exar": "صباح الخير يا مدام!",
+"a": "buongiorno",
+"s": "buongiorno-signora"
+},
+{
+"es": "buonasera",
+"pron": "بوناسيرا",
+"pos": "تعبير",
+"ar": "مسا الخير",
+"ex": "Buonasera a tutti.",
+"exar": "مسا الخير للجميع.",
+"a": "buonasera",
+"s": "buonasera-a-tutti"
+},
+{
+"es": "buonanotte",
+"pron": "بونانوتِّه",
+"pos": "تعبير",
+"ar": "تصبح على خير",
+"ex": "Buonanotte, dormi bene.",
+"exar": "تصبح على خير، نم كويس.",
+"a": "buonanotte",
+"s": "buonanotte-dormi-bene"
+},
+{
+"es": "arrivederci",
+"pron": "أرِّيڤيديرتشي",
+"pos": "تعبير",
+"ar": "إلى اللقاء",
+"ex": "Arrivederci, a domani.",
+"exar": "إلى اللقاء، لبكرة.",
+"a": "arrivederci",
+"s": "arrivederci-a-domani"
+},
+{
+"es": "grazie",
+"pron": "جراتسيه",
+"pos": "تعبير",
+"ar": "شكرًا",
+"ex": "Grazie mille!",
+"exar": "ألف شكر!",
+"a": "grazie",
+"s": "grazie-mille"
+},
+{
+"es": "prego",
+"pron": "بريجو",
+"pos": "تعبير",
+"ar": "العفو / اتفضل",
+"ex": "Prego, si accomodi.",
+"exar": "اتفضل، استريح.",
+"a": "prego",
+"s": "prego-si-accomodi"
+},
+{
+"es": "scusa",
+"pron": "سكوزا",
+"pos": "فعل",
+"ar": "آسف / معليش",
+"ex": "Scusa, non ho capito.",
+"exar": "معليش، مافهمتش.",
+"a": "scusa",
+"s": "scusa-non-ho-capito"
+},
+{
+"es": "per favore",
+"pron": "بير فاڤوريه",
+"pos": "تعبير",
+"ar": "لو سمحت",
+"ex": "Un caffè, per favore.",
+"exar": "قهوة، لو سمحت.",
+"a": "per-favore",
+"s": "un-caffe-per-favore"
+},
+{
+"es": "sì",
+"pron": "سي",
+"pos": "أداة",
+"ar": "أيوه",
+"ex": "Sì, sono d'accordo.",
+"exar": "أيوه، أنا موافق.",
+"a": "si",
+"s": "si-sono-d-accordo"
+},
+{
+"es": "no",
+"pron": "نو",
+"pos": "أداة",
+"ar": "لأ",
+"ex": "No, grazie.",
+"exar": "لأ، شكرًا.",
+"a": "no",
+"s": "no-grazie"
+},
+{
+"es": "come stai",
+"pron": "كومِه ستاي",
+"pos": "تعبير",
+"ar": "إزيك",
+"ex": "Ciao, come stai?",
+"exar": "أهلاً، إزيك؟",
+"a": "come-stai",
+"s": "ciao-come-stai-2"
+},
+{
+"es": "bene",
+"pron": "بينِه",
+"pos": "ظرف",
+"ar": "كويس",
+"ex": "Sto bene, grazie.",
+"exar": "أنا كويس، شكرًا.",
+"a": "bene",
+"s": "sto-bene-grazie"
+},
+{
+"es": "male",
+"pron": "مالِه",
+"pos": "ظرف",
+"ar": "وحش",
+"ex": "Oggi sto male.",
+"exar": "النهاردة حاسس إني وحش.",
+"a": "male",
+"s": "oggi-sto-male"
+}
+]
+},
+{
+"id": "it-a1-numbers",
+"title": "أرقام A1 · 1",
+"desc": "من واحد لعشرة، وبعض الأرقام الكبيرة والترتيبية.",
+"words": [
+{
+"es": "uno",
+"pron": "أونو",
+"pos": "عدد",
+"ar": "واحد",
+"ex": "Ho uno zaino nuovo.",
+"exar": "عندي شنطة جديدة.",
+"a": "uno",
+"s": "ho-uno-zaino-nuovo"
+},
+{
+"es": "due",
+"pron": "دوِه",
+"pos": "عدد",
+"ar": "اتنين",
+"ex": "Ho due gatti.",
+"exar": "عندي قطتين.",
+"a": "due",
+"s": "ho-due-gatti"
+},
+{
+"es": "tre",
+"pron": "تريه",
+"pos": "عدد",
+"ar": "تلاتة",
+"ex": "Ci sono tre stanze.",
+"exar": "فيه تلات أوض.",
+"a": "tre",
+"s": "ci-sono-tre-stanze"
+},
+{
+"es": "quattro",
+"pron": "كواتّرو",
+"pos": "عدد",
+"ar": "أربعة",
+"ex": "Ho quattro sorelle.",
+"exar": "عندي أربع أخوات.",
+"a": "quattro",
+"s": "ho-quattro-sorelle"
+},
+{
+"es": "cinque",
+"pron": "تشينكوِه",
+"pos": "عدد",
+"ar": "خمسة",
+"ex": "Costa cinque euro.",
+"exar": "بيكلف خمسة يورو.",
+"a": "cinque",
+"s": "costa-cinque-euro"
+},
+{
+"es": "sei",
+"pron": "سي",
+"pos": "عدد",
+"ar": "ستة",
+"ex": "Ho sei anni di esperienza.",
+"exar": "عندي ست سنين خبرة.",
+"a": "sei",
+"s": "ho-sei-anni-di-esperienza"
+},
+{
+"es": "sette",
+"pron": "سيتِّه",
+"pos": "عدد",
+"ar": "سبعة",
+"ex": "La settimana ha sette giorni.",
+"exar": "الأسبوع فيه سبعة أيام.",
+"a": "sette",
+"s": "la-settimana-ha-sette-giorni"
+},
+{
+"es": "otto",
+"pron": "أوتّو",
+"pos": "عدد",
+"ar": "تمانية",
+"ex": "Sono le otto.",
+"exar": "الساعة تمانية.",
+"a": "otto",
+"s": "sono-le-otto-2"
+},
+{
+"es": "nove",
+"pron": "نوڤِه",
+"pos": "عدد",
+"ar": "تسعة",
+"ex": "Ho nove libri.",
+"exar": "عندي تسع كتب.",
+"a": "nove",
+"s": "ho-nove-libri"
+},
+{
+"es": "dieci",
+"pron": "دييتشي",
+"pos": "عدد",
+"ar": "عشرة",
+"ex": "Dieci minuti e arrivo.",
+"exar": "عشر دقايق وأوصل.",
+"a": "dieci",
+"s": "dieci-minuti-e-arrivo"
+},
+{
+"es": "cento",
+"pron": "تشينتو",
+"pos": "عدد",
+"ar": "مية",
+"ex": "Costa cento euro.",
+"exar": "بيكلف مية يورو.",
+"a": "cento",
+"s": "costa-cento-euro"
+},
+{
+"es": "mille",
+"pron": "ميلِّه",
+"pos": "عدد",
+"ar": "ألف",
+"ex": "Grazie mille.",
+"exar": "ألف شكر.",
+"a": "mille",
+"s": "grazie-mille-2"
+},
+{
+"es": "primo",
+"pron": "بريمو",
+"pos": "صفة",
+"ar": "الأول",
+"ex": "È il primo giorno.",
+"exar": "ده اليوم الأول.",
+"a": "primo",
+"s": "e-il-primo-giorno"
+},
+{
+"es": "ultimo",
+"pron": "أولتيمو",
+"pos": "صفة",
+"ar": "الأخير",
+"ex": "È l'ultimo treno.",
+"exar": "ده آخر قطار.",
+"a": "ultimo",
+"s": "e-l-ultimo-treno"
+}
+]
+},
+{
+"id": "it-a1-family",
+"title": "عيلة A1 · 1",
+"desc": "أفراد العيلة وأقرب الناس.",
+"words": [
+{
+"es": "famiglia",
+"pron": "فاميليا",
+"pos": "اسم",
+"ar": "عيلة",
+"ex": "La mia famiglia è grande.",
+"exar": "عيلتي كبيرة.",
+"a": "famiglia",
+"s": "la-mia-famiglia-e-grande-2"
+},
+{
+"es": "madre",
+"pron": "مادريه",
+"pos": "اسم",
+"ar": "أم",
+"ex": "Mia madre è insegnante.",
+"exar": "أمي مدرّسة.",
+"a": "madre",
+"s": "mia-madre-e-insegnante"
+},
+{
+"es": "padre",
+"pron": "بادريه",
+"pos": "اسم",
+"ar": "أب",
+"ex": "Mio padre lavora qui.",
+"exar": "أبويا بيشتغل هنا.",
+"a": "padre",
+"s": "mio-padre-lavora-qui-2"
+},
+{
+"es": "figlio",
+"pron": "فيليو",
+"pos": "اسم",
+"ar": "ابن",
+"ex": "Ha un figlio piccolo.",
+"exar": "عنده ابن صغير.",
+"a": "figlio",
+"s": "ha-un-figlio-piccolo"
+},
+{
+"es": "figlia",
+"pron": "فيليا",
+"pos": "اسم",
+"ar": "بنت",
+"ex": "Sua figlia ha dieci anni.",
+"exar": "بنته عندها عشر سنين.",
+"a": "figlia",
+"s": "sua-figlia-ha-dieci-anni"
+},
+{
+"es": "fratello",
+"pron": "فراتيلّو",
+"pos": "اسم",
+"ar": "أخ",
+"ex": "Mio fratello vive a Roma.",
+"exar": "أخويا ساكن في روما.",
+"a": "fratello",
+"s": "mio-fratello-vive-a-roma"
+},
+{
+"es": "sorella",
+"pron": "سوريلّا",
+"pos": "اسم",
+"ar": "أخت",
+"ex": "Mia sorella studia medicina.",
+"exar": "أختي بتدرس طب.",
+"a": "sorella",
+"s": "mia-sorella-studia-medicina"
+},
+{
+"es": "nonno",
+"pron": "نونّو",
+"pos": "اسم",
+"ar": "جد",
+"ex": "Mio nonno ha ottant'anni.",
+"exar": "جدي عنده تمانين سنة.",
+"a": "nonno",
+"s": "mio-nonno-ha-ottant-anni"
+},
+{
+"es": "nonna",
+"pron": "نونّا",
+"pos": "اسم",
+"ar": "جدة",
+"ex": "Mia nonna cucina bene.",
+"exar": "جدتي بتطبخ حلو.",
+"a": "nonna",
+"s": "mia-nonna-cucina-bene"
+},
+{
+"es": "marito",
+"pron": "ماريتو",
+"pos": "اسم",
+"ar": "جوز",
+"ex": "Suo marito è medico.",
+"exar": "جوزها دكتور.",
+"a": "marito",
+"s": "suo-marito-e-medico"
+},
+{
+"es": "moglie",
+"pron": "مولّيه",
+"pos": "اسم",
+"ar": "مرات",
+"ex": "Mia moglie lavora qui.",
+"exar": "مراتي بتشتغل هنا.",
+"a": "moglie",
+"s": "mia-moglie-lavora-qui"
+},
+{
+"es": "zio",
+"pron": "دزيو",
+"pos": "اسم",
+"ar": "عم / خال",
+"ex": "Mio zio abita a Milano.",
+"exar": "عمي ساكن في ميلانو.",
+"a": "zio",
+"s": "mio-zio-abita-a-milano-2"
+},
+{
+"es": "zia",
+"pron": "دزيا",
+"pos": "اسم",
+"ar": "عمة / خالة",
+"ex": "Mia zia è simpatica.",
+"exar": "خالتي لطيفة.",
+"a": "zia",
+"s": "mia-zia-e-simpatica"
+},
+{
+"es": "cugino",
+"pron": "كوجينو",
+"pos": "اسم",
+"ar": "ابن العم / الخال",
+"ex": "Mio cugino ha vent'anni.",
+"exar": "ابن عمي عنده عشرين سنة.",
+"a": "cugino",
+"s": "mio-cugino-ha-vent-anni"
+}
+]
+},
+{
+"id": "it-a1-colors",
+"title": "ألوان A1 · 1",
+"desc": "الألوان الأساسية ودرجاتها.",
+"words": [
+{
+"es": "colore",
+"pron": "كولوريه",
+"pos": "اسم",
+"ar": "لون",
+"ex": "Qual è il tuo colore preferito?",
+"exar": "إيه لونك المفضل؟",
+"a": "colore",
+"s": "qual-e-il-tuo-colore-preferito"
+},
+{
+"es": "rosso",
+"pron": "روسّو",
+"pos": "صفة",
+"ar": "أحمر",
+"ex": "Mi piace il colore rosso.",
+"exar": "بحب اللون الأحمر.",
+"a": "rosso",
+"s": "mi-piace-il-colore-rosso-2"
+},
+{
+"es": "blu",
+"pron": "بلو",
+"pos": "صفة",
+"ar": "أزرق",
+"ex": "Il cielo è blu.",
+"exar": "السماء زرقا.",
+"a": "blu",
+"s": "il-cielo-e-blu"
+},
+{
+"es": "verde",
+"pron": "ڤيردِه",
+"pos": "صفة",
+"ar": "أخضر",
+"ex": "La porta è verde.",
+"exar": "الباب أخضر.",
+"a": "verde",
+"s": "la-porta-e-verde-2"
+},
+{
+"es": "giallo",
+"pron": "جالّو",
+"pos": "صفة",
+"ar": "أصفر",
+"ex": "Il limone è giallo.",
+"exar": "الليمون أصفر.",
+"a": "giallo",
+"s": "il-limone-e-giallo"
+},
+{
+"es": "nero",
+"pron": "نيرو",
+"pos": "صفة",
+"ar": "أسود",
+"ex": "Ho un gatto nero.",
+"exar": "عندي قط أسود.",
+"a": "nero",
+"s": "ho-un-gatto-nero-2"
+},
+{
+"es": "bianco",
+"pron": "بيانكو",
+"pos": "صفة",
+"ar": "أبيض",
+"ex": "Mi piace il vino bianco.",
+"exar": "بحب النبيت الأبيض.",
+"a": "bianco",
+"s": "mi-piace-il-vino-bianco-2"
+},
+{
+"es": "grigio",
+"pron": "جريجو",
+"pos": "صفة",
+"ar": "رمادي",
+"ex": "Oggi il cielo è grigio.",
+"exar": "النهاردة السما رمادي.",
+"a": "grigio",
+"s": "oggi-il-cielo-e-grigio"
+},
+{
+"es": "marrone",
+"pron": "مارّونِه",
+"pos": "صفة",
+"ar": "بني",
+"ex": "Ho le scarpe marroni.",
+"exar": "عندي جزمة بني.",
+"a": "marrone",
+"s": "ho-le-scarpe-marroni"
+},
+{
+"es": "rosa",
+"pron": "روزا",
+"pos": "صفة",
+"ar": "وردي",
+"ex": "Le piace il rosa.",
+"exar": "بتحب الوردي.",
+"a": "rosa",
+"s": "le-piace-il-rosa"
+},
+{
+"es": "arancione",
+"pron": "أرانتشونِه",
+"pos": "صفة",
+"ar": "برتقالي",
+"ex": "La mia borsa è arancione.",
+"exar": "شنطتي برتقالي.",
+"a": "arancione",
+"s": "la-mia-borsa-e-arancione"
+},
+{
+"es": "viola",
+"pron": "ڤيولا",
+"pos": "صفة",
+"ar": "بنفسجي",
+"ex": "Il fiore è viola.",
+"exar": "الزهرة بنفسجي.",
+"a": "viola",
+"s": "il-fiore-e-viola"
+},
+{
+"es": "chiaro",
+"pron": "كيارو",
+"pos": "صفة",
+"ar": "فاتح",
+"ex": "Mi piace l'azzurro chiaro.",
+"exar": "بحب الأزرق الفاتح.",
+"a": "chiaro",
+"s": "mi-piace-l-azzurro-chiaro"
+},
+{
+"es": "scuro",
+"pron": "سكورو",
+"pos": "صفة",
+"ar": "غامق",
+"ex": "Il vestito è verde scuro.",
+"exar": "الفستان أخضر غامق.",
+"a": "scuro",
+"s": "il-vestito-e-verde-scuro"
+}
+]
+},
+{
+"id": "it-a1-food",
+"title": "أكل A1 · 1",
+"desc": "كلمات أساسية في الأكل والشرب.",
+"words": [
+{
+"es": "cibo",
+"pron": "تشيبو",
+"pos": "اسم",
+"ar": "أكل",
+"ex": "Il cibo italiano è buono.",
+"exar": "الأكل الإيطالي حلو.",
+"a": "cibo",
+"s": "il-cibo-italiano-e-buono"
+},
+{
+"es": "acqua",
+"pron": "أكّوا",
+"pos": "اسم",
+"ar": "ماء",
+"ex": "Bevo acqua ogni giorno.",
+"exar": "بشرب مية كل يوم.",
+"a": "acqua",
+"s": "bevo-acqua-ogni-giorno-2"
+},
+{
+"es": "pane",
+"pron": "بانِه",
+"pos": "اسم",
+"ar": "عيش",
+"ex": "Compro il pane fresco.",
+"exar": "بشتري عيش طازة.",
+"a": "pane",
+"s": "compro-il-pane-fresco-2"
+},
+{
+"es": "latte",
+"pron": "لاتِّه",
+"pos": "اسم",
+"ar": "لبن",
+"ex": "Bevo latte la mattina.",
+"exar": "بشرب لبن الصبح.",
+"a": "latte",
+"s": "bevo-latte-la-mattina-2"
+},
+{
+"es": "caffè",
+"pron": "كافِّيه",
+"pos": "اسم",
+"ar": "قهوة",
+"ex": "Prendo un caffè.",
+"exar": "هاخد قهوة.",
+"a": "caffe",
+"s": "prendo-un-caffe"
+},
+{
+"es": "tè",
+"pron": "تي",
+"pos": "اسم",
+"ar": "شاي",
+"ex": "Vorrei un tè caldo.",
+"exar": "عايز شاي سخن.",
+"a": "te",
+"s": "vorrei-un-te-caldo"
+},
+{
+"es": "pasta",
+"pron": "باستا",
+"pos": "اسم",
+"ar": "مكرونة",
+"ex": "La pasta è pronta.",
+"exar": "المكرونة جاهزة.",
+"a": "pasta",
+"s": "la-pasta-e-pronta"
+},
+{
+"es": "pizza",
+"pron": "بيتزا",
+"pos": "اسم",
+"ar": "بيتزا",
+"ex": "Mangiamo una pizza stasera.",
+"exar": "هناكل بيتزا النهاردة بالليل.",
+"a": "pizza",
+"s": "mangiamo-una-pizza-stasera"
+},
+{
+"es": "carne",
+"pron": "كارنِه",
+"pos": "اسم",
+"ar": "لحمة",
+"ex": "Non mangio carne.",
+"exar": "مش بأكل لحمة.",
+"a": "carne",
+"s": "non-mangio-carne"
+},
+{
+"es": "pesce",
+"pron": "بيشِّه",
+"pos": "اسم",
+"ar": "سمك",
+"ex": "Il pesce è fresco.",
+"exar": "السمك طازة.",
+"a": "pesce",
+"s": "il-pesce-e-fresco"
+},
+{
+"es": "frutta",
+"pron": "فروتّا",
+"pos": "اسم",
+"ar": "فاكهة",
+"ex": "Mangio frutta ogni giorno.",
+"exar": "بأكل فاكهة كل يوم.",
+"a": "frutta",
+"s": "mangio-frutta-ogni-giorno"
+},
+{
+"es": "verdura",
+"pron": "ڤيردورا",
+"pos": "اسم",
+"ar": "خضار",
+"ex": "La verdura fa bene.",
+"exar": "الخضار مفيد.",
+"a": "verdura",
+"s": "la-verdura-fa-bene"
+},
+{
+"es": "zucchero",
+"pron": "دزوكِّيرو",
+"pos": "اسم",
+"ar": "سكر",
+"ex": "Metto lo zucchero nel caffè.",
+"exar": "بحط سكر في القهوة.",
+"a": "zucchero",
+"s": "metto-lo-zucchero-nel-caffe-2"
+},
+{
+"es": "sale",
+"pron": "سالِه",
+"pos": "اسم",
+"ar": "ملح",
+"ex": "Manca il sale.",
+"exar": "الملح ناقص.",
+"a": "sale",
+"s": "manca-il-sale"
+}
+]
+}
+],
+"source": {
+"name": "بناء يدوي لمفردات A1 الإيطالية",
+"url": "https://englishatoz.github.io/it/new/",
+"officialItems": 70,
+"note": "الكلمات دي مكتوبة بالإيد واحدة واحدة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم للعربي. المستوى A1 لسه مش مكتمل، والمبني منه دلوقتي 70 كلمة في 5 موضوع."
+},
+"log": [
+"A1 batch 1: 5 topics / 70 words"
+]
+}
