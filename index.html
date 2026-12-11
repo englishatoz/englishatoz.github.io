@@ -58,7 +58,7 @@
   document.getElementById('f-year').textContent=new Date().getFullYear();
 
   /* old English deep links (#abc, #t/xxx, #lv/A1 ...) still land on the English section */
-  if(location.hash&&/^#(l|t|g|lv|w|map|test)(\/|$)/.test(location.hash)){location.replace('/en/'+location.hash);return}
+  if(location.hash&&/^#(l|t|g|lv|w|map|test|abc|vocab|gram)(\/|$)/.test(location.hash)){location.replace('/en/'+location.hash);return}
 
   var LANGS=[
     {id:'en',name:'إنجليزي',latin:'English',href:'/en/',prefix:'/data/words-',case:'up',
