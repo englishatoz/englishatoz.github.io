@@ -39,15 +39,16 @@
    "href": "/en/",
    "img": "/assets/img/v3/lang-en.png",
    "on": true,
-   "words": 1635,
+   "words": 5035,
    "topics": 124,
    "grammar": 26,
    "audio": 1635,
-   "range": "A1 → A2",
+   "range": "A1 → C2",
    "sectionIds": [
     "abc",
     "vocab",
-    "gram"
+    "gram",
+    "test"
    ],
    "start": "/en/#lv/A1",
    "sample": {
@@ -55,7 +56,8 @@
     "ar": "يضيف",
     "a": "/audio/add.mp3"
    },
-   "sections": "٣ من ٩"
+   "sections": "٤ من ٩",
+   "sub": "٤٬٩٨٧ في بنك الكلمات، و١٬٦٣٥ بالنطق والصوت"
   },
   {
    "id": "it",
