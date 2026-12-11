@@ -28,7 +28,8 @@
 "batch 17 (C1 PCIC: expresiones y nombres): 8 topics, 108 words. total 1866",
 "batch 18 (C1 PCIC: expresiones y nombres): 9 topics, 121 words. total 1987",
 "batch 19 (C1 PCIC: expresiones y nombres): 8 topics, 112 words. total 2099",
-"batch 20 (C1 PCIC: expresiones y nombres): 8 topics, 111 words. total 2210"
+"batch 20 (C1 PCIC: expresiones y nombres): 8 topics, 111 words. total 2210",
+"batch 21 (C1 PCIC: expresiones y nombres): 5 topics, 68 words. total 2278"
 ],
 "topics": [
 {
@@ -25478,6 +25479,789 @@
 "exar": "دخّل العربية مغسلة السيارات.",
 "a": "w-tunel-de-lavado",
 "s": "s-metio-el-coche-en-el-tunel-de-lavado",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-misc-1",
+"title": "مفردات C1 1",
+"desc": "مفردات متبقية من مخزون C1: أسماء وصفات وأحوال.",
+"words": [
+{
+"es": "aparte",
+"pron": "أبارتي",
+"pos": "ظرف",
+"ar": "جانباً، على حدة",
+"ex": "Eso es aparte.",
+"exar": "ده حاجة على حدة.",
+"a": "w-aparte",
+"s": "s-eso-es-aparte",
+"src": "pcic"
+},
+{
+"es": "la obstrucción",
+"pron": "لا أوبستروكثيون",
+"pos": "اسم مؤنث",
+"ar": "انسداد",
+"ex": "La obstrucción de la tubería causó la fuga.",
+"exar": "انسداد الماسورة سبب التسريب.",
+"a": "w-la-obstruccion",
+"s": "s-la-obstruccion-de-la-tuberia-causo-la-fuga",
+"src": "pcic"
+},
+{
+"es": "provisionalmente",
+"pron": "بروبيسيونالميينتي",
+"pos": "حال",
+"ar": "مؤقتاً",
+"ex": "El puesto se cubre provisionalmente.",
+"exar": "الوظيفة متغطية مؤقتاً.",
+"a": "w-provisionalmente",
+"s": "s-el-puesto-se-cubre-provisionalmente",
+"src": "pcic"
+},
+{
+"es": "la psicosis",
+"pron": "لا بسيكوسيس",
+"pos": "اسم مؤنث",
+"ar": "ذهان، هستيريا جماعية",
+"ex": "Se creó una psicosis colectiva.",
+"exar": "اتعملت هستيريا جماعية.",
+"a": "w-la-psicosis",
+"s": "s-se-creo-una-psicosis-colectiva",
+"src": "pcic"
+},
+{
+"es": "reaparecer",
+"pron": "رياباريثير",
+"pos": "فعل",
+"ar": "يعاود الظهور",
+"ex": "El actor reapareció en televisión.",
+"exar": "الممثل ظهر تاني في التلفزيون.",
+"a": "w-reaparecer",
+"s": "s-el-actor-reaparecio-en-television",
+"src": "pcic"
+},
+{
+"es": "la semifinal",
+"pron": "لا سيميفينال",
+"pos": "اسم مؤنث",
+"ar": "نصف النهائي",
+"ex": "Juegan la semifinal el martes.",
+"exar": "بيلعبوا نصف النهائي التلات.",
+"a": "w-la-semifinal",
+"s": "s-juegan-la-semifinal-el-martes",
+"src": "pcic"
+},
+{
+"es": "transatlántico",
+"pron": "ترانساتلانتيكو",
+"pos": "صفة",
+"ar": "عابر للأطلنطي",
+"ex": "Cruzaron en un vuelo transatlántico.",
+"exar": "عدّوا في رحلة عابرة للأطلنطي.",
+"a": "w-transatlantico",
+"s": "s-cruzaron-en-un-vuelo-transatlantico",
+"src": "pcic"
+},
+{
+"es": "la transmisión",
+"pron": "لا ترانسميسيون",
+"pos": "اسم مؤنث",
+"ar": "بث، نقل",
+"ex": "La transmisión del partido falló.",
+"exar": "بث الماتش قطع.",
+"a": "w-la-transmision",
+"s": "s-la-transmision-del-partido-fallo",
+"src": "pcic"
+},
+{
+"es": "tras",
+"pron": "تراس",
+"pos": "حرف جر",
+"ar": "بعد، خلف",
+"ex": "Tras la reunión, se fueron.",
+"exar": "بعد الاجتماع، مشيوا.",
+"a": "w-tras",
+"s": "s-tras-la-reunion-se-fueron",
+"src": "pcic"
+},
+{
+"es": "el trasbordador",
+"pron": "إل تراسبورداردور",
+"pos": "اسم مذكر",
+"ar": "عبارة نقل",
+"ex": "El trasbordador cruza cada hora.",
+"exar": "العبارة بتعدّي كل ساعة.",
+"a": "w-el-trasbordador",
+"s": "s-el-trasbordador-cruza-cada-hora",
+"src": "pcic"
+},
+{
+"es": "la trascendencia",
+"pron": "لا تراسثيندينثيا",
+"pos": "اسم مؤنث",
+"ar": "أهمية بالغة",
+"ex": "El tema tiene mucha trascendencia.",
+"exar": "الموضوع له أهمية بالغة.",
+"a": "w-la-trascendencia",
+"s": "s-el-tema-tiene-mucha-trascendencia",
+"src": "pcic"
+},
+{
+"es": "trimestral",
+"pron": "تريمسترال",
+"pos": "صفة",
+"ar": "ربع سنوي",
+"ex": "El pago es trimestral.",
+"exar": "الدفع ربع سنوي.",
+"a": "w-trimestral",
+"s": "s-el-pago-es-trimestral",
+"src": "pcic"
+},
+{
+"es": "el vello",
+"pron": "إل بييو",
+"pos": "اسم مذكر",
+"ar": "زغب الجسم",
+"ex": "Tiene mucho vello en los brazos.",
+"exar": "عنده زغب كتير في دراعاته.",
+"a": "w-el-vello",
+"s": "s-tiene-mucho-vello-en-los-brazos",
+"src": "pcic"
+},
+{
+"es": "voluminoso",
+"pron": "بولومينوسو",
+"pos": "صفة",
+"ar": "ضخم الحجم",
+"ex": "Es un paquete voluminoso.",
+"exar": "ده بوكس ضخم.",
+"a": "w-voluminoso",
+"s": "s-es-un-paquete-voluminoso",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-misc-2",
+"title": "مفردات C1 2",
+"desc": "مفردات وتعبيرات عن العمل والملاحة والاستعداد.",
+"words": [
+{
+"es": "verdaderamente",
+"pron": "بيرداديراميينتي",
+"pos": "حال",
+"ar": "حقاً",
+"ex": "Es verdaderamente difícil.",
+"exar": "ده صعب حقاً.",
+"a": "w-verdaderamente",
+"s": "s-es-verdaderamente-dificil",
+"src": "pcic"
+},
+{
+"es": "victoriosamente",
+"pron": "بيستوريوساميينتي",
+"pos": "حال",
+"ar": "بانتصار",
+"ex": "Terminaron victoriosamente la campaña.",
+"exar": "أنهوا الحملة بانتصار.",
+"a": "w-victoriosamente",
+"s": "s-terminaron-victoriosamente-la-campana",
+"src": "pcic"
+},
+{
+"es": "virtual",
+"pron": "بيرتوال",
+"pos": "صفة",
+"ar": "افتراضي",
+"ex": "La visita virtual dura veinte minutos.",
+"exar": "الزيارة الافتراضية عشرين دقيقة.",
+"a": "w-virtual",
+"s": "s-la-visita-virtual-dura-veinte-minutos",
+"src": "pcic"
+},
+{
+"es": "vital",
+"pron": "بيتال",
+"pos": "صفة",
+"ar": "حيوي، بالغ الأهمية",
+"ex": "Es vital descansar bien.",
+"exar": "الراحة الكويسة حاجة حيوية.",
+"a": "w-vital",
+"s": "s-es-vital-descansar-bien",
+"src": "pcic"
+},
+{
+"es": "adquisición de conocimientos",
+"pron": "أدكيسيثيون دي كونوثيميينتوس",
+"pos": "تعبير",
+"ar": "اكتساب المعرفة",
+"ex": "El curso se centra en la adquisición de conocimientos.",
+"exar": "الكورس بيركز على اكتساب المعرفة.",
+"a": "w-adquisicion-de-conocimientos",
+"s": "s-el-curso-se-centra-en-la-adquisicion-de-conocimientos",
+"src": "pcic"
+},
+{
+"es": "agencia de colocación",
+"pron": "أخينثيا دي كولوكاثيون",
+"pos": "تعبير",
+"ar": "مكتب توظيف",
+"ex": "Encontró el trabajo por una agencia de colocación.",
+"exar": "لقى الشغل من مكتب توظيف.",
+"a": "w-agencia-de-colocacion",
+"s": "s-encontro-el-trabajo-por-una-agencia-de-colocacion",
+"src": "pcic"
+},
+{
+"es": "alistarse en el ejército",
+"pron": "أليستارسي إن إل إيخيرثيتو",
+"pos": "تعبير",
+"ar": "يتطوع في الجيش",
+"ex": "Se alistó en el ejército a los veinte.",
+"exar": "تطوّع في الجيش وهو عشرين.",
+"a": "w-alistarse-en-el-ejercito",
+"s": "s-se-alisto-en-el-ejercito-a-los-veinte",
+"src": "pcic"
+},
+{
+"es": "asistir al enfermo",
+"pron": "أسستير أل إنفيرمو",
+"pos": "تعبير",
+"ar": "يعاون المريض",
+"ex": "Una enfermera asiste al enfermo.",
+"exar": "ممرضة بتعاون المريض.",
+"a": "w-asistir-al-enfermo",
+"s": "s-una-enfermera-asiste-al-enfermo",
+"src": "pcic"
+},
+{
+"es": "autopista de peaje",
+"pron": "أوتوبيستا دي بياخي",
+"pos": "تعبير",
+"ar": "طريق سريع مدفوع",
+"ex": "La autopista de peaje es más rápida.",
+"exar": "الطريق السريع المدفوع أسرع.",
+"a": "w-autopista-de-peaje",
+"s": "s-la-autopista-de-peaje-es-mas-rapida",
+"src": "pcic"
+},
+{
+"es": "barco pesquero",
+"pron": "باركو بيسكيرو",
+"pos": "تعبير",
+"ar": "مركب صيد",
+"ex": "El barco pesquero volvió al puerto.",
+"exar": "مركب الصيد رجع المينا.",
+"a": "w-barco-pesquero",
+"s": "s-el-barco-pesquero-volvio-al-puerto",
+"src": "pcic"
+},
+{
+"es": "buena disposición",
+"pron": "بوينا ديسبوسيسيون",
+"pos": "تعبير",
+"ar": "استعداد طيب",
+"ex": "Mostró buena disposición para ayudar.",
+"exar": "بيّن استعداد طيب للمساعدة.",
+"a": "w-buena-disposicion",
+"s": "s-mostro-buena-disposicion-para-ayudar",
+"src": "pcic"
+},
+{
+"es": "carencia de",
+"pron": "كارينثيا دي",
+"pos": "تعبير",
+"ar": "نقص في",
+"ex": "Hay carencia de médicos.",
+"exar": "في نقص في الدكاترة.",
+"a": "w-carencia-de",
+"s": "s-hay-carencia-de-medicos",
+"src": "pcic"
+},
+{
+"es": "cerrársele a uno los ojos",
+"pron": "ثيرارسيلي آ أونو لوس أوخوس",
+"pos": "تعبير",
+"ar": "يغلبه النعاس",
+"ex": "Se le cerraron los ojos en clase.",
+"exar": "غلب عليه النوم في الحصة.",
+"a": "w-cerrarsele-a-uno-los-ojos",
+"s": "s-se-le-cerraron-los-ojos-en-clase",
+"src": "pcic"
+},
+{
+"es": "cuello de la botella",
+"pron": "كوييو دي لا بوتييا",
+"pos": "تعبير",
+"ar": "عنق الزجاجة",
+"ex": "El puerto es el cuello de la botella.",
+"exar": "المينا هو عنق الزجاجة.",
+"a": "w-cuello-de-la-botella",
+"s": "s-el-puerto-es-el-cuello-de-la-botella",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-42",
+"title": "تعبيرات C1 42",
+"desc": "تعبيرات العمل والتعليم والقانون.",
+"words": [
+{
+"es": "dar estudios",
+"pron": "دار إستوديوس",
+"pos": "تعبير",
+"ar": "يعلّم أبناءه",
+"ex": "Quiere dar estudios a sus hijos.",
+"exar": "عايز يعلّم عياله.",
+"a": "w-dar-estudios",
+"s": "s-quiere-dar-estudios-a-sus-hijos",
+"src": "pcic"
+},
+{
+"es": "dar una clase magistral",
+"pron": "دار أونا كلاسي ماخيسترال",
+"pos": "تعبير",
+"ar": "يلقي درساً نموذجياً",
+"ex": "Dio una clase magistral sobre Cervantes.",
+"exar": "ألقى درس نموذجي عن ثيربانتس.",
+"a": "w-dar-una-clase-magistral",
+"s": "s-dio-una-clase-magistral-sobre-cervantes",
+"src": "pcic"
+},
+{
+"es": "deuda pública",
+"pron": "ديودا بوبليكا",
+"pos": "تعبير",
+"ar": "الدين العام",
+"ex": "La deuda pública creció.",
+"exar": "الدين العام زاد.",
+"a": "w-deuda-publica",
+"s": "s-la-deuda-publica-crecio",
+"src": "pcic"
+},
+{
+"es": "dictar sentencia",
+"pron": "ديكتار سينتينثيا",
+"pos": "تعبير",
+"ar": "يصدر حكماً",
+"ex": "El juez dictó sentencia.",
+"exar": "القاضي أصدر الحكم.",
+"a": "w-dictar-sentencia",
+"s": "s-el-juez-dicto-sentencia",
+"src": "pcic"
+},
+{
+"es": "en tiempo de",
+"pron": "إن تيمبو دي",
+"pos": "تعبير",
+"ar": "في زمن",
+"ex": "En tiempo de mis abuelos no había tele.",
+"exar": "في زمن جدودي مكانش في تلفزيون.",
+"a": "w-en-tiempo-de",
+"s": "s-en-tiempo-de-mis-abuelos-no-habia-tele",
+"src": "pcic"
+},
+{
+"es": "en el caso de",
+"pron": "إن إل كاسو دي",
+"pos": "تعبير",
+"ar": "في حالة",
+"ex": "En el caso de Ana, todo salió bien.",
+"exar": "في حالة آنا، كل حاجة طلعت كويسة.",
+"a": "w-en-el-caso-de",
+"s": "s-en-el-caso-de-ana-todo-salio-bien",
+"src": "pcic"
+},
+{
+"es": "escritura creativa",
+"pron": "إسكريتورا كرياتيبا",
+"pos": "تعبير",
+"ar": "الكتابة الإبداعية",
+"ex": "Hace un curso de escritura creativa.",
+"exar": "بيعمل كورس كتابة إبداعية.",
+"a": "w-escritura-creativa",
+"s": "s-hace-un-curso-de-escritura-creativa",
+"src": "pcic"
+},
+{
+"es": "haber resaca",
+"pron": "أبير ريساكا",
+"pos": "تعبير",
+"ar": "يصاب بصداع بعد الشراب",
+"ex": "Al día siguiente había resaca.",
+"exar": "تاني يوم كان مصدّع من الشراب.",
+"a": "w-haber-resaca",
+"s": "s-al-dia-siguiente-habia-resaca",
+"src": "pcic"
+},
+{
+"es": "hacer peatonal el centro urbano",
+"pron": "أثير بيأتونال إل ثينترو أوربانو",
+"pos": "تعبير",
+"ar": "يجعل وسط المدينة للمشاة",
+"ex": "Quieren hacer peatonal el centro urbano.",
+"exar": "عايزين يخلوا وسط المدينة للمشاة.",
+"a": "w-hacer-peatonal-el-centro-urbano",
+"s": "s-quieren-hacer-peatonal-el-centro-urbano",
+"src": "pcic"
+},
+{
+"es": "hay diferentes formatos",
+"pron": "آي ديفيرينتيس فورماتوس",
+"pos": "تعبير",
+"ar": "في صيغ مختلفة",
+"ex": "Hay diferentes formatos de archivo.",
+"exar": "في صيغ ملفات مختلفة.",
+"a": "w-hay-diferentes-formatos",
+"s": "s-hay-diferentes-formatos-de-archivo",
+"src": "pcic"
+},
+{
+"es": "indicado para",
+"pron": "إنديكادو بارا",
+"pos": "تعبير",
+"ar": "مناسب لـ",
+"ex": "Es un jabón indicado para piel seca.",
+"exar": "ده صابون مناسب للبشرة الناشفة.",
+"a": "w-indicado-para",
+"s": "s-es-un-jabon-indicado-para-piel-seca",
+"src": "pcic"
+},
+{
+"es": "ligarse a alguien",
+"pron": "ليغارسي آ ألجوين",
+"pos": "تعبير",
+"ar": "يرتبط بشخص",
+"ex": "Se ligó a una compañera de trabajo.",
+"exar": "ارتبط بزميلته في الشغل.",
+"a": "w-ligarse-a-alguien",
+"s": "s-se-ligo-a-una-companera-de-trabajo",
+"src": "pcic"
+},
+{
+"es": "ocurrirsele una idea",
+"pron": "أوكوريرسيلي أونا إيديا",
+"pos": "تعبير",
+"ar": "تخطر له فكرة",
+"ex": "Se le ocurrió una idea brillante.",
+"exar": "خطرت له فكرة لامعة.",
+"a": "w-ocurrirsele-una-idea",
+"s": "s-se-le-ocurrio-una-idea-brillante",
+"src": "pcic"
+},
+{
+"es": "permanecer en la memoria",
+"pron": "بيرمانيثير إن لا ميموريا",
+"pos": "تعبير",
+"ar": "يبقى في الذاكرة",
+"ex": "Su discurso permaneció en la memoria.",
+"exar": "خطابه فضل في الذاكرة.",
+"a": "w-permanecer-en-la-memoria",
+"s": "s-su-discurso-permanecio-en-la-memoria",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-43",
+"title": "تعبيرات C1 43",
+"desc": "تعبيرات الخدمات والحياة اليومية.",
+"words": [
+{
+"es": "piloto automático",
+"pron": "بيلوتو أوتوماتيكو",
+"pos": "تعبير",
+"ar": "الطيار الآلي",
+"ex": "El avión voló en piloto automático.",
+"exar": "الطيارة طارت بالطيار الآلي.",
+"a": "w-piloto-automatico",
+"s": "s-el-avion-volo-en-piloto-automatico",
+"src": "pcic"
+},
+{
+"es": "realizar una entrega de premios",
+"pron": "رياليثار أونا إنتريغا دي بريميوس",
+"pos": "تعبير",
+"ar": "يقيم حفل توزيع جوائز",
+"ex": "Realizaron una entrega de premios en el teatro.",
+"exar": "عملوا حفل توزيع جوائز في المسرح.",
+"a": "w-realizar-una-entrega-de-premios",
+"s": "s-realizaron-una-entrega-de-premios-en-el-teatro",
+"src": "pcic"
+},
+{
+"es": "reducción del precio del transporte público",
+"pron": "ريدوكثيون ديل بريثيو ديل ترانسبورتي بوبليكو",
+"pos": "تعبير",
+"ar": "تخفيض سعر النقل العام",
+"ex": "Anunciaron una reducción del precio del transporte público.",
+"exar": "أعلنوا تخفيض سعر النقل العام.",
+"a": "w-reduccion-del-precio-del-transporte-publico",
+"s": "s-anunciaron-una-reduccion-del-precio-del-transporte-publico",
+"src": "pcic"
+},
+{
+"es": "reproducción asistida",
+"pron": "ريبودوكثيون أسستيدا",
+"pos": "تعبير",
+"ar": "الإنجاب المساعد",
+"ex": "Recurrieron a la reproducción asistida.",
+"exar": "لجأوا للإنجاب المساعد.",
+"a": "w-reproduccion-asistida",
+"s": "s-recurrieron-a-la-reproduccion-asistida",
+"src": "pcic"
+},
+{
+"es": "residencia para personas mayores",
+"pron": "ريسيدينثيا بارا بيرسوناس مايوريس",
+"pos": "تعبير",
+"ar": "دار للمسنين",
+"ex": "Su madre vive en una residencia para personas mayores.",
+"exar": "أمه عايشة في دار للمسنين.",
+"a": "w-residencia-para-personas-mayores",
+"s": "s-su-madre-vive-en-una-residencia-para-personas-mayores",
+"src": "pcic"
+},
+{
+"es": "salario mínimo interprofesional",
+"pron": "سالاريو مينيمو إنتروبروفيسيونال",
+"pos": "تعبير",
+"ar": "الحد الأدنى للأجور",
+"ex": "El salario mínimo interprofesional subió.",
+"exar": "الحد الأدنى للأجور زاد.",
+"a": "w-salario-minimo-interprofesional",
+"s": "s-el-salario-minimo-interprofesional-subio",
+"src": "pcic"
+},
+{
+"es": "sentido obligatorio",
+"pron": "سينتيدو أوبليغاتوريو",
+"pos": "تعبير",
+"ar": "اتجاه إلزامي",
+"ex": "La calle tiene sentido obligatorio.",
+"exar": "الشارع اتجاهه إلزامي.",
+"a": "w-sentido-obligatorio",
+"s": "s-la-calle-tiene-sentido-obligatorio",
+"src": "pcic"
+},
+{
+"es": "sorbo de",
+"pron": "سوربو دي",
+"pos": "تعبير",
+"ar": "رشفة من",
+"ex": "Bebió un sorbo de agua.",
+"exar": "شرب رشفة مية.",
+"a": "w-sorbo-de",
+"s": "s-bebio-un-sorbo-de-agua",
+"src": "pcic"
+},
+{
+"es": "taller de escritura",
+"pron": "تايير دي إسكريتورا",
+"pos": "تعبير",
+"ar": "ورشة كتابة",
+"ex": "Se apuntó a un taller de escritura.",
+"exar": "سجّل في ورشة كتابة.",
+"a": "w-taller-de-escritura",
+"s": "s-se-apunto-a-un-taller-de-escritura",
+"src": "pcic"
+},
+{
+"es": "tareas domésticas",
+"pron": "تارياس دوميستيكاس",
+"pos": "تعبير",
+"ar": "أعمال المنزل",
+"ex": "Comparten las tareas domésticas.",
+"exar": "بيتقاسموا أعمال المنزل.",
+"a": "w-tareas-domesticas",
+"s": "s-comparten-las-tareas-domesticas",
+"src": "pcic"
+},
+{
+"es": "técnica de estudio",
+"pron": "تيكنيكا دي إستوديو",
+"pos": "تعبير",
+"ar": "طريقة للمذاكرة",
+"ex": "Aprendió una técnica de estudio nueva.",
+"exar": "اتعلم طريقة مذاكرة جديدة.",
+"a": "w-tecnica-de-estudio",
+"s": "s-aprendio-una-tecnica-de-estudio-nueva",
+"src": "pcic"
+},
+{
+"es": "tener alucinaciones",
+"pron": "تينير ألوسيناثيونيس",
+"pos": "تعبير",
+"ar": "يتعرض لهلاوس",
+"ex": "El paciente tenía alucinaciones.",
+"exar": "المريض كان بيشوف هلاوس.",
+"a": "w-tener-alucinaciones",
+"s": "s-el-paciente-tenia-alucinaciones",
+"src": "pcic"
+},
+{
+"es": "tener doble personalidad",
+"pron": "تينير دوبلي بيرسوناليداد",
+"pos": "تعبير",
+"ar": "عنده شخصية مزدوجة",
+"ex": "Dicen que tiene doble personalidad.",
+"exar": "بيقوا إن عنده شخصية مزدوجة.",
+"a": "w-tener-doble-personalidad",
+"s": "s-dicen-que-tiene-doble-personalidad",
+"src": "pcic"
+},
+{
+"es": "tener doble sentido",
+"pron": "تينير دوبلي سينتيدو",
+"pos": "تعبير",
+"ar": "له معنى مزدوج",
+"ex": "Ese chiste tiene doble sentido.",
+"exar": "النكتة دي معناها مزدوج.",
+"a": "w-tener-doble-sentido",
+"s": "s-ese-chiste-tiene-doble-sentido",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-44",
+"title": "تعبيرات C1 44",
+"desc": "آخر تعبيرات مخزون C1: قياس ووصف وحالة.",
+"words": [
+{
+"es": "terminado en",
+"pron": "تيرمينادو إن",
+"pos": "تعبير",
+"ar": "ينتهي بـ",
+"ex": "Es un número terminado en cero.",
+"exar": "ده رقم بينتهي بصفر.",
+"a": "w-terminado-en",
+"s": "s-es-un-numero-terminado-en-cero",
+"src": "pcic"
+},
+{
+"es": "toneladas de",
+"pron": "تونيلاداس دي",
+"pos": "تعبير",
+"ar": "أطنان من",
+"ex": "Se producen toneladas de basura.",
+"exar": "بيتنتج أطنان من الزبالة.",
+"a": "w-toneladas-de",
+"s": "s-se-producen-toneladas-de-basura",
+"src": "pcic"
+},
+{
+"es": "traer recuerdos",
+"pron": "تراير ريكويردوس",
+"pos": "تعبير",
+"ar": "يستدعي ذكريات",
+"ex": "Esta canción me trae recuerdos.",
+"exar": "الأغنية دي بتفكّرني بذكريات.",
+"a": "w-traer-recuerdos",
+"s": "s-esta-cancion-me-trae-recuerdos",
+"src": "pcic"
+},
+{
+"es": "trago de",
+"pron": "تراغو دي",
+"pos": "تعبير",
+"ar": "جرعة من",
+"ex": "Se tomó un trago de vino.",
+"exar": "خد جرعة نبيت.",
+"a": "w-trago-de",
+"s": "s-se-tomo-un-trago-de-vino",
+"src": "pcic"
+},
+{
+"es": "valorado en",
+"pron": "بالورادو إن",
+"pos": "تعبير",
+"ar": "مُقيّم بـ",
+"ex": "El piso está valorado en doscientos mil.",
+"exar": "الشقة متقيّمة بميتين ألف.",
+"a": "w-valorado-en",
+"s": "s-el-piso-esta-valorado-en-doscientos-mil",
+"src": "pcic"
+},
+{
+"es": "velocidad mínima",
+"pron": "بيلوثيداد مينيما",
+"pos": "تعبير",
+"ar": "السرعة الدنيا",
+"ex": "La autopista tiene velocidad mínima.",
+"exar": "الطريق السريع له سرعة دنيا.",
+"a": "w-velocidad-minima",
+"s": "s-la-autopista-tiene-velocidad-minima",
+"src": "pcic"
+},
+{
+"es": "vertedero municipal",
+"pron": "بيرتيديرو مونيثيبال",
+"pos": "تعبير",
+"ar": "مقلب البلدية",
+"ex": "Llevaron los muebles al vertedero municipal.",
+"exar": "ودّوا الأثاث لمقلب البلدية.",
+"a": "w-vertedero-municipal",
+"s": "s-llevaron-los-muebles-al-vertedero-municipal",
+"src": "pcic"
+},
+{
+"es": "vestir de uniforme",
+"pron": "بيستير دي أونيفورمي",
+"pos": "تعبير",
+"ar": "يلبس زياً رسمياً",
+"ex": "Los alumnos visten de uniforme.",
+"exar": "الطلبة بيلبسوا زي رسمي.",
+"a": "w-vestir-de-uniforme",
+"s": "s-los-alumnos-visten-de-uniforme",
+"src": "pcic"
+},
+{
+"es": "viento huracanado",
+"pron": "بيينتو أوراكانادو",
+"pos": "تعبير",
+"ar": "رياح إعصارية",
+"ex": "El viento huracanado tiró árboles.",
+"exar": "الرياح الإعصارية وقعت شجر.",
+"a": "w-viento-huracanado",
+"s": "s-el-viento-huracanado-tiro-arboles",
+"src": "pcic"
+},
+{
+"es": "visión de futuro",
+"pron": "بيسيون دي فوتورو",
+"pos": "تعبير",
+"ar": "رؤية مستقبلية",
+"ex": "Es un político con visión de futuro.",
+"exar": "ده سياسي عنده رؤية مستقبلية.",
+"a": "w-vision-de-futuro",
+"s": "s-es-un-politico-con-vision-de-futuro",
+"src": "pcic"
+},
+{
+"es": "vivienda en construcción",
+"pron": "بيبييندا إن كونستروكثيون",
+"pos": "تعبير",
+"ar": "مسكن تحت الإنشاء",
+"ex": "Compraron una vivienda en construcción.",
+"exar": "اشتروا مسكن تحت الإنشاء.",
+"a": "w-vivienda-en-construccion",
+"s": "s-compraron-una-vivienda-en-construccion",
+"src": "pcic"
+},
+{
+"es": "zambullir en",
+"pron": "ثامبويير إن",
+"pos": "تعبير",
+"ar": "يغمر نفسه في",
+"ex": "Se zambulló en el agua.",
+"exar": "غمر نفسه في المية.",
+"a": "w-zambullir-en",
+"s": "s-se-zambullo-en-el-agua",
 "src": "pcic"
 }
 ]
