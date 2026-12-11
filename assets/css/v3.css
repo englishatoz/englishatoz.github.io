@@ -30,10 +30,11 @@
 .num{font-variant-numeric:tabular-nums}
 
 /* hero art */
-.v3hero{margin:16px 0 0;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#fbf7ee;box-shadow:var(--shadow)}
+.v3hero{margin:14px 0 0;padding:6px 0}
 .v3hero img{display:block;width:100%;height:auto}
 
 /* language card */
+.lc-sub{font-size:12px;color:var(--mute);margin:6px 0 0;line-height:1.5}
 .lcard{position:relative;display:block;background:var(--card);border:1px solid var(--line);border-radius:22px;
   padding:15px 15px 14px;margin:12px 0;box-shadow:var(--shadow)}
 .lcard.wip{background:var(--card);border-style:dashed;box-shadow:none}
