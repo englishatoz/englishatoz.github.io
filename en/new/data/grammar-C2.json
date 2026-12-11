@@ -1,0 +1,89 @@
+[
+{
+"id": "nuance",
+"lv": "C2",
+"title": "دقائق التعبير (Cleft sentences و subjunctive)",
+"summary": "تقنيات تخليك تركز على جزء معين من الجملة أو تعبر عن الرغبة والاقتراح بشكل رسمي.",
+"blocks": [
+[
+"h",
+"Cleft sentences"
+],
+[
+"ex",
+[
+[
+"What I need is a holiday.",
+"اللي أنا محتاجه هو إجازة."
+],
+[
+"It was Ahmed who broke the vase.",
+"أحمد هو اللي كسر الفازة."
+]
+]
+],
+[
+"h",
+"Subjunctive بعد الاقتراح والأمر الرسمي"
+],
+[
+"ex",
+[
+[
+"I suggest that he go to the doctor.",
+"بقترح إنه يروح للدكتور."
+],
+[
+"It is essential that she be there on time.",
+"من الضروري إنها تكون هناك في الميعاد."
+]
+]
+],
+[
+"p",
+"لاحظ إن الفعل بعد that بيفضل مصدر من غير s، حتى مع he / she."
+]
+],
+"ex": [
+{
+"q": "It is essential that he ___ on time.",
+"opts": [
+"be",
+"is",
+"will be",
+"being"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "___ I need is a good rest.",
+"opts": [
+"What",
+"That",
+"It",
+"Which"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "I suggest that she ___ a doctor.",
+"opts": [
+"see",
+"sees",
+"is seeing",
+"saw"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+}
+]

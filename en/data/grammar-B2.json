@@ -1,0 +1,260 @@
+[
+{
+"id": "passive",
+"lv": "B2",
+"title": "المبني للمجهول (Passive Voice)",
+"summary": "لما الفاعل مش مهم أو مجهول: «اتبنى»، «اتعمل»، «بتتباع».",
+"blocks": [
+[
+"p",
+"الصيغة: be + التصريف الثالث. المضارع: is made. الماضي: was made. المستقبل: will be made. التام: has been made."
+],
+[
+"ex",
+[
+[
+"English is spoken all over the world.",
+"الإنجليزي بيتكلم في العالم كله."
+],
+[
+"The pyramids were built a long time ago.",
+"الأهرامات اتبنت من زمن بعيد."
+],
+[
+"The report will be finished tomorrow.",
+"التقرير هيتخلص بكرة."
+]
+]
+],
+[
+"p",
+"لو عايز تذكر الفاعل استخدم by: The book was written by Naguib Mahfouz."
+]
+],
+"ex": [
+{
+"q": "The window ___ by the boy yesterday.",
+"opts": [
+"was broken",
+"broke",
+"is broken",
+"has broke"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "Cars ___ in this factory.",
+"opts": [
+"are made",
+"make",
+"is made",
+"are making"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "The email ___ sent soon.",
+"opts": [
+"will be",
+"will",
+"is",
+"has"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "reported",
+"lv": "B2",
+"title": "الكلام المنقول (Reported Speech)",
+"summary": "لما بتنقل كلام حد بدل ما تقوله بالنص. الأزمنة بترجع خطوة لورا.",
+"blocks": [
+[
+"t",
+[
+[
+"الكلام الأصلي",
+"الكلام المنقول"
+],
+[
+"\"I am tired.\"",
+"He said he was tired."
+],
+[
+"\"I work here.\"",
+"She said she worked there."
+],
+[
+"\"I will call.\"",
+"He said he would call."
+],
+[
+"\"I have finished.\"",
+"She said she had finished."
+]
+]
+],
+[
+"ex",
+[
+[
+"He told me that he was busy.",
+"قالي إنه مشغول."
+],
+[
+"She asked me where I lived.",
+"سألتني أنا ساكن فين."
+]
+]
+],
+[
+"p",
+"مع say ما بنحطش المفعول: He said that... ومع tell لازم المفعول: He told me that..."
+]
+],
+"ex": [
+{
+"q": "\"I am happy,\" she said. → She said she ___ happy.",
+"opts": [
+"was",
+"is",
+"will be",
+"has been"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "He ___ me that he was late.",
+"opts": [
+"told",
+"said",
+"spoke",
+"talked"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "\"I will help,\" he said. → He said he ___ help.",
+"opts": [
+"would",
+"will",
+"can",
+"did"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "relative",
+"lv": "B2",
+"title": "جمل الوصل (who / which / that / whose)",
+"summary": "بتوصف اسم بجملة كاملة: «الراجل اللي سكن جنبنا».",
+"blocks": [
+[
+"t",
+[
+[
+"الكلمة",
+"تستخدم مع",
+"مثال"
+],
+[
+"who",
+"أشخاص",
+"The man who lives next door is a doctor."
+],
+[
+"which",
+"حاجات",
+"The book which I read was great."
+],
+[
+"that",
+"أشخاص أو حاجات",
+"The car that I bought is red."
+],
+[
+"whose",
+"ملكية",
+"The girl whose bag was stolen is here."
+],
+[
+"where",
+"أماكن",
+"This is the city where I was born."
+]
+]
+],
+[
+"ex",
+[
+[
+"The teacher who taught me is retired.",
+"المدرس اللي علّمني اتقاعد."
+]
+]
+]
+],
+"ex": [
+{
+"q": "The woman ___ called me is my aunt.",
+"opts": [
+"who",
+"which",
+"whose",
+"where"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "This is the school ___ I studied.",
+"opts": [
+"where",
+"who",
+"whose",
+"what"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "He is the man ___ car was stolen.",
+"opts": [
+"whose",
+"who",
+"which",
+"that is"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+}
+]

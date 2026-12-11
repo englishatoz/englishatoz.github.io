@@ -1,0 +1,464 @@
+[
+{
+"id": "present-perfect",
+"lv": "B1",
+"title": "المضارع التام (Present Perfect)",
+"summary": "بيربط الماضي بالحاضر: حاجة حصلت ولسه ليها أثر، أو تجربة في حياتك من غير ما تحدد وقتها.",
+"blocks": [
+[
+"p",
+"الصيغة: have / has + التصريف الثالث للفعل (past participle). work → worked، go → gone، see → seen، eat → eaten."
+],
+[
+"ex",
+[
+[
+"I have lost my keys.",
+"ضيّعت مفاتيحي. (ولسه مش لاقيها)"
+],
+[
+"She has visited Paris twice.",
+"زارت باريس مرتين."
+],
+[
+"Have you ever eaten sushi?",
+"جربت سوشي قبل كده؟"
+]
+]
+],
+[
+"h",
+"for و since"
+],
+[
+"p",
+"for مع مدة: for three years. وsince مع نقطة بداية: since 2020."
+],
+[
+"ex",
+[
+[
+"I have lived here for ten years.",
+"ساكن هنا من عشر سنين."
+],
+[
+"He has worked here since 2019.",
+"بيشتغل هنا من ٢٠١٩."
+]
+]
+],
+[
+"p",
+"ما تستخدمهوش مع وقت محدد في الماضي: نقول I saw him yesterday مش I have seen him yesterday."
+]
+],
+"ex": [
+{
+"q": "She ___ never been to London.",
+"opts": [
+"has",
+"have",
+"is",
+"did"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "I have lived here ___ 2018.",
+"opts": [
+"since",
+"for",
+"from",
+"at"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "They ___ finished their work.",
+"opts": [
+"have",
+"has",
+"did have",
+"are"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "past-continuous",
+"lv": "B1",
+"title": "الماضي المستمر (Past Continuous)",
+"summary": "للي كان شغال في وقت معين في الماضي، أو لحدث طويل قطعه حدث قصير.",
+"blocks": [
+[
+"p",
+"الصيغة: was / were + الفعل + ing"
+],
+[
+"ex",
+[
+[
+"I was sleeping at 10 last night.",
+"كنت نايم الساعة ١٠ إمبارح."
+],
+[
+"They were playing when it started to rain.",
+"كانوا بيلعبوا لما بدأت تمطر."
+],
+[
+"What were you doing?",
+"كنت بتعمل إيه؟"
+]
+]
+]
+],
+"ex": [
+{
+"q": "I ___ watching TV when he called.",
+"opts": [
+"was",
+"were",
+"am",
+"did"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "They ___ studying at 8 pm.",
+"opts": [
+"were",
+"was",
+"did",
+"are being"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "Choose the correct one:",
+"opts": [
+"While she was cooking, the phone rang.",
+"While she cooked, the phone was ringing.",
+"While she was cook, the phone rang.",
+"While she is cooking, the phone rang."
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "conditionals",
+"lv": "B1",
+"title": "الجمل الشرطية (if)",
+"summary": "if بتخلي جملتين مرتبطين: الشرط والنتيجة. فيه أنواع حسب إمكانية حصول الشرط.",
+"blocks": [
+[
+"h",
+"النوع الأول: شرط ممكن في المستقبل"
+],
+[
+"p",
+"if + مضارع بسيط، will + مصدر"
+],
+[
+"ex",
+[
+[
+"If it rains, we will stay home.",
+"لو مطرت هنقعد في البيت."
+]
+]
+],
+[
+"h",
+"النوع الثاني: شرط خيالي دلوقتي"
+],
+[
+"p",
+"if + ماضي بسيط، would + مصدر"
+],
+[
+"ex",
+[
+[
+"If I had more time, I would learn French.",
+"لو كان عندي وقت أكتر كنت اتعلمت فرنساوي."
+],
+[
+"If I were you, I would accept the offer.",
+"لو كنت مكانك كنت قبلت العرض."
+]
+]
+],
+[
+"h",
+"النوع الثالث: شرط مستحيل في الماضي"
+],
+[
+"p",
+"if + past perfect (had + التصريف الثالث)، would have + التصريف الثالث"
+],
+[
+"ex",
+[
+[
+"If I had studied, I would have passed.",
+"لو كنت ذاكرت كنت نجحت."
+]
+]
+]
+],
+"ex": [
+{
+"q": "If it ___ tomorrow, we will cancel the trip.",
+"opts": [
+"rains",
+"will rain",
+"rained",
+"would rain"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "If I ___ rich, I would travel the world.",
+"opts": [
+"were",
+"am",
+"will be",
+"would be"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "If she had left earlier, she ___ the train.",
+"opts": [
+"would have caught",
+"would catch",
+"will catch",
+"caught"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "modals",
+"lv": "B1",
+"title": "must / should / have to",
+"summary": "للإلزام والنصيحة: لازم، المفروض، ممنوع.",
+"blocks": [
+[
+"t",
+[
+[
+"الكلمة",
+"المعنى",
+"مثال"
+],
+[
+"must",
+"لازم (إلزام قوي)",
+"You must wear a seat belt."
+],
+[
+"mustn't",
+"ممنوع",
+"You mustn't smoke here."
+],
+[
+"have to",
+"لازم (قاعدة أو ظرف)",
+"I have to work tomorrow."
+],
+[
+"don't have to",
+"مش لازم",
+"You don't have to come."
+],
+[
+"should",
+"المفروض / نصيحة",
+"You should sleep early."
+]
+]
+],
+[
+"p",
+"لاحظ: mustn't يعني ممنوع، لكن don't have to يعني مش لازم بس مسموح."
+]
+],
+"ex": [
+{
+"q": "You ___ drive fast here. (ممنوع)",
+"opts": [
+"mustn't",
+"don't have to",
+"shouldn't to",
+"not must"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "You ___ come early. (مش لازم)",
+"opts": [
+"don't have to",
+"mustn't",
+"can't",
+"must not"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "You look tired. You ___ rest.",
+"opts": [
+"should",
+"have",
+"are",
+"does"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "countable",
+"lv": "B1",
+"title": "much / many / some / any",
+"summary": "الأسماء بتتقسم لمعدودة (apple, book) وغير معدودة (water, rice, money).",
+"blocks": [
+[
+"t",
+[
+[
+"",
+"معدود (جمع)",
+"غير معدود"
+],
+[
+"سؤال أو نفي كمية",
+"many",
+"much"
+],
+[
+"إيجاب كمية كبيرة",
+"a lot of",
+"a lot of"
+],
+[
+"كمية قليلة",
+"a few",
+"a little"
+],
+[
+"إيجاب",
+"some",
+"some"
+],
+[
+"سؤال / نفي",
+"any",
+"any"
+]
+]
+],
+[
+"ex",
+[
+[
+"How many eggs do you need?",
+"محتاج كام بيضة؟"
+],
+[
+"How much water is there?",
+"في مياه قد إيه؟"
+],
+[
+"I don't have any money.",
+"معنديش فلوس."
+],
+[
+"She has a few friends.",
+"عندها كام صاحب (قليل)."
+]
+]
+]
+],
+"ex": [
+{
+"q": "How ___ sugar do you want?",
+"opts": [
+"much",
+"many",
+"few",
+"a few"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "There are ___ books on the shelf.",
+"opts": [
+"some",
+"much",
+"a little",
+"any is"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "I have ___ time. (قليل جدًا)",
+"opts": [
+"little",
+"a few",
+"many",
+"few"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+}
+]

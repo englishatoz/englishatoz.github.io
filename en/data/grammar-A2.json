@@ -1,0 +1,779 @@
+[
+{
+"id": "present-simple",
+"lv": "A2",
+"title": "المضارع البسيط (Present Simple)",
+"summary": "للعادات والحقائق والروتين: بتروح الشغل كل يوم، الشمس بتطلع من الشرق.",
+"blocks": [
+[
+"h",
+"الصيغة"
+],
+[
+"p",
+"نفس المصدر مع I / you / we / they. ومع he / she / it بنزود s (أو es): He works. She goes."
+],
+[
+"ex",
+[
+[
+"I work every day.",
+"بشتغل كل يوم."
+],
+[
+"She drinks tea in the morning.",
+"بتشرب شاي الصبح."
+],
+[
+"The sun rises in the east.",
+"الشمس بتطلع من الشرق."
+]
+]
+],
+[
+"h",
+"النفي والسؤال"
+],
+[
+"p",
+"بنستخدم do / does + المصدر من غير s: He doesn't work. Do you like coffee؟"
+],
+[
+"ex",
+[
+[
+"He doesn't eat meat.",
+"هو مبياكلش لحمة."
+],
+[
+"Do you live in Cairo?",
+"إنت ساكن في القاهرة؟"
+]
+]
+],
+[
+"h",
+"كلمات بتدل عليه"
+],
+[
+"p",
+"always, usually, often, sometimes, never, every day, on Fridays."
+]
+],
+"ex": [
+{
+"q": "He ___ to work by bus.",
+"opts": [
+"goes",
+"go",
+"going",
+"is go"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "She ___ like spicy food.",
+"opts": [
+"doesn't",
+"don't",
+"isn't",
+"not"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "___ you speak English?",
+"opts": [
+"Do",
+"Does",
+"Are",
+"Is"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "present-continuous",
+"lv": "A2",
+"title": "المضارع المستمر (Present Continuous)",
+"summary": "للي بيحصل دلوقتي، أو لخطة قريبة: «بذاكر دلوقتي»، «مسافر بكرة».",
+"blocks": [
+[
+"p",
+"الصيغة: am / is / are + الفعل + ing"
+],
+[
+"ex",
+[
+[
+"I am studying now.",
+"أنا بذاكر دلوقتي."
+],
+[
+"They are playing football.",
+"بيلعبوا كورة."
+],
+[
+"She is not sleeping.",
+"هي مش نايمة."
+],
+[
+"Are you coming tomorrow?",
+"هتيجي بكرة؟"
+]
+]
+],
+[
+"p",
+"في أفعال ما بتتحطش في ing غالبًا لأنها حالة مش حدث: know, like, love, want, need, understand. نقول I know مش I am knowing."
+]
+],
+"ex": [
+{
+"q": "Look! It ___ raining.",
+"opts": [
+"is",
+"are",
+"does",
+"has"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "They ___ watching a movie now.",
+"opts": [
+"are",
+"is",
+"do",
+"have"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "اختار الصح:",
+"opts": [
+"I want a coffee.",
+"I am wanting a coffee.",
+"I wants a coffee.",
+"I do wanting coffee."
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "past-simple",
+"lv": "A2",
+"title": "الماضي البسيط (Past Simple)",
+"summary": "للي حصل وخلص في وقت محدد: إمبارح، السنة اللي فاتت.",
+"blocks": [
+[
+"h",
+"الأفعال المنتظمة"
+],
+[
+"p",
+"زوّد ed: work → worked, play → played, study → studied."
+],
+[
+"h",
+"أفعال شاذة شائعة"
+],
+[
+"t",
+[
+[
+"المصدر",
+"الماضي"
+],
+[
+"go",
+"went"
+],
+[
+"see",
+"saw"
+],
+[
+"eat",
+"ate"
+],
+[
+"have",
+"had"
+],
+[
+"make",
+"made"
+],
+[
+"take",
+"took"
+],
+[
+"buy",
+"bought"
+],
+[
+"come",
+"came"
+],
+[
+"write",
+"wrote"
+],
+[
+"read",
+"read (بتتنطق «ريد» قصيرة)"
+]
+]
+],
+[
+"ex",
+[
+[
+"I visited my uncle yesterday.",
+"زرت عمي إمبارح."
+],
+[
+"She went to Alexandria last week.",
+"راحت إسكندرية الأسبوع اللي فات."
+]
+]
+],
+[
+"h",
+"النفي والسؤال"
+],
+[
+"p",
+"did / didn't + المصدر: I didn't go. Did you see him؟"
+],
+[
+"ex",
+[
+[
+"We didn't eat lunch.",
+"ما اتغدّيناش."
+],
+[
+"Did you call him?",
+"كلمته؟"
+]
+]
+]
+],
+"ex": [
+{
+"q": "Yesterday I ___ to the market.",
+"opts": [
+"went",
+"go",
+"goes",
+"gone"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "She ___ a letter last night.",
+"opts": [
+"wrote",
+"writed",
+"written",
+"write"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "___ you see the match?",
+"opts": [
+"Did",
+"Do",
+"Were",
+"Have"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "can",
+"lv": "A2",
+"title": "can / can't (أقدر)",
+"summary": "للقدرة والإذن والطلب. بعدها الفعل مصدر من غير to ومن غير s.",
+"blocks": [
+[
+"ex",
+[
+[
+"I can swim.",
+"بعرف أعوم."
+],
+[
+"She can't drive.",
+"هي مش بتعرف تسوق."
+],
+[
+"Can I sit here?",
+"أقدر أقعد هنا؟"
+],
+[
+"Can you help me?",
+"تقدر تساعدني؟"
+]
+]
+],
+[
+"p",
+"الماضي: could. I could swim when I was five."
+]
+],
+"ex": [
+{
+"q": "He ___ speak three languages.",
+"opts": [
+"can",
+"cans",
+"is can",
+"can to"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "She ___ play the piano.",
+"opts": [
+"can't",
+"don't can",
+"isn't can",
+"not can"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "اختار الصح:",
+"opts": [
+"Can you open the door?",
+"Can you to open the door?",
+"Do you can open the door?",
+"You can open the door?"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "wh-questions",
+"lv": "A2",
+"title": "أدوات الأسئلة (What / Where / When / Why / Who / How)",
+"summary": "الأسئلة بتبدأ بكلمة سؤال، وبعدها do / does / did أو am / is / are.",
+"blocks": [
+[
+"t",
+[
+[
+"الكلمة",
+"معناها",
+"مثال"
+],
+[
+"What",
+"إيه",
+"What is your name?"
+],
+[
+"Where",
+"فين",
+"Where do you live?"
+],
+[
+"When",
+"إمتى",
+"When is the exam?"
+],
+[
+"Why",
+"ليه",
+"Why are you late?"
+],
+[
+"Who",
+"مين",
+"Who is that man?"
+],
+[
+"How",
+"إزاي",
+"How are you?"
+],
+[
+"How much",
+"بكام",
+"How much is this?"
+],
+[
+"How many",
+"كام (للعدد)",
+"How many brothers do you have?"
+],
+[
+"Which",
+"أنهي",
+"Which one do you want?"
+]
+]
+],
+[
+"ex",
+[
+[
+"What time is it?",
+"الساعة كام؟"
+],
+[
+"Why did you leave early?",
+"مشيت بدري ليه؟"
+]
+]
+]
+],
+"ex": [
+{
+"q": "___ do you live? — In Giza.",
+"opts": [
+"Where",
+"When",
+"Who",
+"Why"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "___ is this phone? — 5000 pounds.",
+"opts": [
+"How much",
+"How many",
+"What",
+"Who"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "___ is your birthday? — In May.",
+"opts": [
+"When",
+"Where",
+"Whose",
+"How many"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "prepositions",
+"lv": "A2",
+"title": "حروف الجر: in / on / at",
+"summary": "أصعب حاجة في الحروف: in / on / at بتتحدد بنوع الوقت أو المكان.",
+"blocks": [
+[
+"t",
+[
+[
+"الحرف",
+"للوقت",
+"للمكان"
+],
+[
+"at",
+"ساعة محددة: at 5 o'clock · at night",
+"نقطة محددة: at the door · at home · at work"
+],
+[
+"on",
+"يوم أو تاريخ: on Monday · on May 5th",
+"على سطح: on the table · on the wall"
+],
+[
+"in",
+"شهر أو سنة أو فترة: in May · in 2026 · in the morning",
+"جوه: in the room · in Cairo · in Egypt"
+]
+]
+],
+[
+"ex",
+[
+[
+"I wake up at 7.",
+"بصحى الساعة ٧."
+],
+[
+"The party is on Friday.",
+"الحفلة يوم الجمعة."
+],
+[
+"She lives in Alexandria.",
+"ساكنة في إسكندرية."
+]
+]
+]
+],
+"ex": [
+{
+"q": "The class starts ___ 9 o'clock.",
+"opts": [
+"at",
+"in",
+"on",
+"by"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "My birthday is ___ June.",
+"opts": [
+"in",
+"on",
+"at",
+"to"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "The keys are ___ the table.",
+"opts": [
+"on",
+"at",
+"in",
+"to"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "comparatives",
+"lv": "A2",
+"title": "المقارنة (bigger / the biggest)",
+"summary": "عشان تقارن بين حاجتين (أكبر من) أو تقول الأكتر (الأكبر).",
+"blocks": [
+[
+"t",
+[
+[
+"القاعدة",
+"مقارنة",
+"تفضيل"
+],
+[
+"كلمة قصيرة",
+"tall → taller than",
+"the tallest"
+],
+[
+"تنتهي بـ y",
+"easy → easier than",
+"the easiest"
+],
+[
+"كلمة طويلة",
+"more beautiful than",
+"the most beautiful"
+],
+[
+"شاذة",
+"good → better than · bad → worse than",
+"the best · the worst"
+]
+]
+],
+[
+"ex",
+[
+[
+"Cairo is bigger than Alexandria.",
+"القاهرة أكبر من إسكندرية."
+],
+[
+"This is the best restaurant in town.",
+"ده أحسن مطعم في البلد."
+],
+[
+"English is easier than I thought.",
+"الإنجليزي أسهل مما كنت فاكر."
+]
+]
+]
+],
+"ex": [
+{
+"q": "My brother is ___ than me.",
+"opts": [
+"taller",
+"more tall",
+"tallest",
+"tall"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "This is ___ film I have ever seen.",
+"opts": [
+"the best",
+"the better",
+"the most good",
+"best of"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "This book is ___ than that one.",
+"opts": [
+"more interesting",
+"interestinger",
+"most interesting",
+"interesting"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "future",
+"lv": "A2",
+"title": "المستقبل (will / going to)",
+"summary": "للتعبير عن المستقبل: will لقرار لحظي أو توقع، وgoing to لخطة اتقررت.",
+"blocks": [
+[
+"ex",
+[
+[
+"I will help you.",
+"هساعدك. (قرار لحظي)"
+],
+[
+"It will rain tomorrow.",
+"هتمطر بكرة. (توقع)"
+],
+[
+"I am going to study medicine.",
+"ناوي أدرس طب. (خطة)"
+],
+[
+"We are going to visit Aswan next month.",
+"هنزور أسوان الشهر الجاي."
+]
+]
+],
+[
+"p",
+"will بعدها مصدر: She will call you. والنفي won't = will not."
+]
+],
+"ex": [
+{
+"q": "Look at those clouds! It ___ rain.",
+"opts": [
+"is going to",
+"will be",
+"does",
+"goes to"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "«هتصل بيك بعدين»:",
+"opts": [
+"I will call you later.",
+"I am call you later.",
+"I will to call you later.",
+"I calling you later."
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "He ___ come to the party. (مش هييجي)",
+"opts": [
+"won't",
+"don't",
+"isn't",
+"doesn't will"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+}
+]

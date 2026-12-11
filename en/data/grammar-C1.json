@@ -1,0 +1,150 @@
+[
+{
+"id": "wish",
+"lv": "C1",
+"title": "wish / if only (تمنيات وندم)",
+"summary": "للتمني على حاجة مش حقيقية دلوقتي، أو الندم على حاجة في الماضي.",
+"blocks": [
+[
+"ex",
+[
+[
+"I wish I had a bigger house.",
+"يا ريت كان عندي بيت أكبر. (دلوقتي)"
+],
+[
+"I wish I were taller.",
+"يا ريت كنت أطول."
+],
+[
+"I wish I had studied harder.",
+"يا ريتني ذاكرت أكتر. (ندم على الماضي)"
+],
+[
+"If only he would listen!",
+"يا ريته يسمع!"
+]
+]
+],
+[
+"p",
+"wish + ماضي بسيط للحاضر، وwish + past perfect للماضي، وwish + would لحاجة بتضايقك من حد."
+]
+],
+"ex": [
+{
+"q": "I wish I ___ more free time now.",
+"opts": [
+"had",
+"have",
+"will have",
+"would have"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "I wish I ___ the exam last year. (ندم)",
+"opts": [
+"had passed",
+"passed",
+"would pass",
+"have passed"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "I wish it ___ raining. (بتضايقني)",
+"opts": [
+"would stop",
+"stops",
+"stopped is",
+"has stopped"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "inversion",
+"lv": "C1",
+"title": "القلب للتأكيد (Inversion)",
+"summary": "في الأسلوب الراقي بنقدّم تعبير نفي أو تقييد ونقلب ترتيب الفعل المساعد والفاعل للتأكيد.",
+"blocks": [
+[
+"ex",
+[
+[
+"Never have I seen such a beautiful place.",
+"عمري ما شفت مكان حلو كده."
+],
+[
+"Rarely does he complain.",
+"نادرًا ما بيشتكي."
+],
+[
+"Not only did she win, but she also broke the record.",
+"مش بس كسبت، كمان كسرت الرقم القياسي."
+],
+[
+"Had I known, I would have helped.",
+"لو كنت عرفت كنت ساعدت."
+]
+]
+],
+[
+"p",
+"التعبيرات الشائعة: never, rarely, seldom, hardly, no sooner, not only, only when. بنحط الفعل المساعد قبل الفاعل."
+]
+],
+"ex": [
+{
+"q": "Never ___ such a beautiful place.",
+"opts": [
+"have I seen",
+"I have seen",
+"I saw have",
+"seen I have"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "Not only ___ she smart, but she is also kind.",
+"opts": [
+"is",
+"she is",
+"does",
+"has"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "___ I known, I would have helped.",
+"opts": [
+"Had",
+"Have",
+"If had",
+"Would"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+}
+]

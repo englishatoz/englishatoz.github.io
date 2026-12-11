@@ -1,0 +1,694 @@
+[
+{
+"id": "be",
+"lv": "A1",
+"title": "الضمائر وفعل to be (am / is / are)",
+"summary": "أهم فعل في الإنجليزي. بيقول «أنا / هو / هي / إحنا» ويوصف الناس والحاجات. في العربي بنقول «أنا مصري» من غير فعل، لكن في الإنجليزي لازم am / is / are.",
+"blocks": [
+[
+"h",
+"الضمائر والفعل"
+],
+[
+"t",
+[
+[
+"الضمير",
+"معناه",
+"يتبعه"
+],
+[
+"I",
+"أنا",
+"am"
+],
+[
+"you",
+"إنت / إنتي / إنتو",
+"are"
+],
+[
+"he",
+"هو",
+"is"
+],
+[
+"she",
+"هي",
+"is"
+],
+[
+"it",
+"هو / هي (لغير العاقل)",
+"is"
+],
+[
+"we",
+"إحنا",
+"are"
+],
+[
+"they",
+"هم",
+"are"
+]
+]
+],
+[
+"ex",
+[
+[
+"I am a student.",
+"أنا طالب."
+],
+[
+"She is my sister.",
+"هي أختي."
+],
+[
+"We are from Egypt.",
+"إحنا من مصر."
+],
+[
+"It is cold today.",
+"الجو بارد النهارده."
+]
+]
+],
+[
+"h",
+"النفي والسؤال"
+],
+[
+"p",
+"للنفي حط not بعد الفعل: He is not (isn't) tired. وللسؤال اقلب الترتيب: Are you ready؟ وكمان Where is the station؟"
+],
+[
+"ex",
+[
+[
+"I am not hungry.",
+"أنا مش جعان."
+],
+[
+"Is she at home?",
+"هي في البيت؟"
+],
+[
+"Where are you from?",
+"إنت منين؟"
+]
+]
+]
+],
+"ex": [
+{
+"q": "She ___ my teacher.",
+"opts": [
+"is",
+"am",
+"are",
+"be"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "We ___ from Egypt.",
+"opts": [
+"are",
+"is",
+"am",
+"be"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "اختار السؤال الصح:",
+"opts": [
+"Are you ready?",
+"You are ready?",
+"Is you ready?",
+"Do you ready?"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "articles",
+"lv": "A1",
+"title": "a / an / the",
+"summary": "الإنجليزي ما فيهوش «ال» التعريف زي العربي، لكن فيه a و an (واحد، أي حاجة) و the (حاجة معروفة).",
+"blocks": [
+[
+"h",
+"a و an"
+],
+[
+"p",
+"استخدم a قبل الصوت الساكن (a book, a car)، واستخدم an قبل الصوت المتحرك (an apple, an egg). المهم الصوت مش الحرف: an hour (الـh مش بتتنطق)، a university (بتبدأ بصوت «يو»)."
+],
+[
+"ex",
+[
+[
+"I have a car.",
+"عندي عربية."
+],
+[
+"She eats an apple.",
+"بتاكل تفاحة."
+],
+[
+"He waits for an hour.",
+"بيستنى ساعة."
+]
+]
+],
+[
+"h",
+"the"
+],
+[
+"p",
+"استخدم the لما المتكلم والسامع عارفين الحاجة: The car is red (العربية اللي عارفينها). ولما في حاجة واحدة بس في الدنيا: the sun, the moon."
+],
+[
+"ex",
+[
+[
+"Close the door, please.",
+"اقفل الباب لو سمحت."
+],
+[
+"The sun is bright.",
+"الشمس منوّرة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "I need ___ umbrella.",
+"opts": [
+"an",
+"a",
+"the a",
+"any"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "___ moon is beautiful tonight.",
+"opts": [
+"The",
+"A",
+"An",
+"Some"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "She is ___ engineer.",
+"opts": [
+"an",
+"a",
+"the a",
+"two"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "plurals",
+"lv": "A1",
+"title": "الجمع (plurals)",
+"summary": "عشان تجمع كلمة في الإنجليزي بتضيف s في الأغلب، وفي كلمات ليها شكل جمع خاص.",
+"blocks": [
+[
+"h",
+"القواعد"
+],
+[
+"t",
+[
+[
+"القاعدة",
+"مثال"
+],
+[
+"الأغلب: زوّد s",
+"book → books"
+],
+[
+"تنتهي بـ s, sh, ch, x: زوّد es",
+"bus → buses · box → boxes"
+],
+[
+"حرف ساكن + y: غيّر y إلى ies",
+"baby → babies"
+],
+[
+"كلمات شاذة",
+"man → men · woman → women · child → children · foot → feet · tooth → teeth · person → people"
+]
+]
+],
+[
+"ex",
+[
+[
+"I have two brothers.",
+"عندي أخوين."
+],
+[
+"The children are playing.",
+"الأطفال بيلعبوا."
+],
+[
+"There are three buses.",
+"في تلات أتوبيسات."
+]
+]
+]
+],
+"ex": [
+{
+"q": "جمع baby هو:",
+"opts": [
+"babies",
+"babys",
+"babyes",
+"babis"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "جمع child هو:",
+"opts": [
+"children",
+"childs",
+"childes",
+"childrens"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "جمع box هو:",
+"opts": [
+"boxes",
+"boxs",
+"boxies",
+"boxen"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "this-that",
+"lv": "A1",
+"title": "this / that / these / those",
+"summary": "كلمات الإشارة. بتحدد الحاجة قريبة ولا بعيدة، واحدة ولا كتير.",
+"blocks": [
+[
+"t",
+[
+[
+"",
+"قريب",
+"بعيد"
+],
+[
+"مفرد",
+"this (ده / دي)",
+"that (ده / دي هناك)"
+],
+[
+"جمع",
+"these (دول)",
+"those (دول هناك)"
+]
+]
+],
+[
+"ex",
+[
+[
+"This is my phone.",
+"ده تليفوني."
+],
+[
+"That is your car over there.",
+"دي عربيتك هناك."
+],
+[
+"These shoes are new.",
+"الجزم دي جديدة."
+],
+[
+"Those people are my friends.",
+"الناس دول أصحابي."
+]
+]
+]
+],
+"ex": [
+{
+"q": "___ books here are mine. (كتب قريبة)",
+"opts": [
+"These",
+"Those",
+"This",
+"That"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "___ is my house over there. (بعيد)",
+"opts": [
+"That",
+"This",
+"These",
+"Those"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "___ is my pen. (قريب، واحد)",
+"opts": [
+"This",
+"These",
+"Those",
+"They"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "have",
+"lv": "A1",
+"title": "have / has وعندي",
+"summary": "للملكية والوصف: عندي، عندك، عنده. have مع I / you / we / they، وhas مع he / she / it.",
+"blocks": [
+[
+"ex",
+[
+[
+"I have a brother.",
+"عندي أخ."
+],
+[
+"She has two sisters.",
+"عندها أختين."
+],
+[
+"They have a big house.",
+"عندهم بيت كبير."
+]
+]
+],
+[
+"h",
+"النفي والسؤال"
+],
+[
+"p",
+"بنستخدم do / does: I don't have time. Does he have a car؟ لاحظ إن has بترجع have بعد does."
+],
+[
+"ex",
+[
+[
+"I don't have a pen.",
+"معنديش قلم."
+],
+[
+"Does she have a phone?",
+"هي عندها تليفون؟"
+]
+]
+]
+],
+"ex": [
+{
+"q": "She ___ a new bag.",
+"opts": [
+"has",
+"have",
+"haves",
+"is have"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "They ___ two cars.",
+"opts": [
+"have",
+"has",
+"having",
+"is"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "اختار الصح:",
+"opts": [
+"Does he have a car?",
+"Does he has a car?",
+"Do he have a car?",
+"Has he a car do?"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "there-is",
+"lv": "A1",
+"title": "there is / there are (في)",
+"summary": "عشان تقول «في حاجة»: there is للمفرد، there are للجمع.",
+"blocks": [
+[
+"ex",
+[
+[
+"There is a book on the table.",
+"في كتاب على الترابيزة."
+],
+[
+"There are two chairs in the room.",
+"في كرسيين في الأوضة."
+],
+[
+"Is there a bank near here?",
+"في بنك قريب من هنا؟"
+],
+[
+"There isn't any milk.",
+"مفيش لبن."
+]
+]
+]
+],
+"ex": [
+{
+"q": "There ___ three apples.",
+"opts": [
+"are",
+"is",
+"am",
+"be"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "There ___ a park near my house.",
+"opts": [
+"is",
+"are",
+"am",
+"have"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "«مفيش مياه»:",
+"opts": [
+"There isn't any water.",
+"There aren't any water.",
+"There no is water.",
+"Don't have water."
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+},
+{
+"id": "possessives",
+"lv": "A1",
+"title": "my / your / his / her (ملكية)",
+"summary": "عشان تقول «بتاعي، بتاعك»: بتحط صفة الملكية قبل الاسم.",
+"blocks": [
+[
+"t",
+[
+[
+"الضمير",
+"صفة الملكية",
+"مثال"
+],
+[
+"I",
+"my",
+"my book"
+],
+[
+"you",
+"your",
+"your name"
+],
+[
+"he",
+"his",
+"his car"
+],
+[
+"she",
+"her",
+"her bag"
+],
+[
+"it",
+"its",
+"its tail"
+],
+[
+"we",
+"our",
+"our house"
+],
+[
+"they",
+"their",
+"their school"
+]
+]
+],
+[
+"p",
+"للأسماء: بنضيف 's: Ahmed's book يعني كتاب أحمد. وماتخلطش بين its (بتاعه) وit's (it is)."
+],
+[
+"ex",
+[
+[
+"This is my sister. Her name is Mona.",
+"دي أختي. اسمها منى."
+],
+[
+"Their house is big.",
+"بيتهم كبير."
+]
+]
+]
+],
+"ex": [
+{
+"q": "She loves ___ job.",
+"opts": [
+"her",
+"his",
+"she",
+"hers is"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "We like ___ teacher.",
+"opts": [
+"our",
+"we",
+"us",
+"ours is"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+},
+{
+"q": "«كتاب أحمد»:",
+"opts": [
+"Ahmed's book",
+"Ahmeds book",
+"book Ahmed",
+"Ahmed book's"
+],
+"a": 0,
+"why": "",
+"audio": null,
+"txt": null
+}
+]
+}
+]
