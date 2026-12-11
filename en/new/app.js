@@ -686,14 +686,17 @@ pages.levelQuiz=function(code,mode){
 /* ---------- router ---------- */
 var SECNAME={home:'الرئيسية',abc:'الحروف والنطق',vocab:'الكلمات',cards:'فلاش كاردز',gram:'القواعد',listen:'الاستماع',speak:'المحادثة',read:'القراءة',write:'الكتابة',quiz:'الاختبارات',test:'اختبار المستوى',progress:'التقدم والمراجعة',lv:'مستوى',saved:'المحفوظات',search:'بحث',lquiz:'كويز مستوى'};
 function notFound(){return '<h1>الصفحة دي مش موجودة</h1><p class="lead"><a href="#home">ارجع للرئيسية</a></p>'}
+function oldLink(kind,listHref,listHtml){
+  return '<div class="card"><p><b>الرابط القديم ده ('+esc(kind)+') مالوش مقابل في النسخة الجديدة.</b></p><p class="note">النسخة الموحّدة رتّبت '+esc(kind)+' بشكل تاني، فبدل صفحة ناقصة، دي القائمة الكاملة اللي تقدر تبدأ منها. <a href="'+listHref+'">افتح القائمة</a></p></div>'+listHtml;
+}
 function route(){
   var h=(location.hash||'#home').slice(1),parts=h.split('/'),a=parts[0],b=parts[1],r;
   if(a==='home'||!a)r=pages.home();
   else if(a==='abc'||a==='map')r=(b&&a==='abc')?pages.letter(b):pages.abc();
-  else if(a==='l')r=pages.letter(b);
-  else if(a==='t')r=pages.topic(b);
-  else if(a==='g')r=b?pages.lesson(b):pages.gram();
-  else if(a==='w')r=b?pages.topic(b):pages.vocab();
+  else if(a==='l')r=(DB.letters||[]).map(function(x){return x.id}).indexOf(b)>=0?pages.letter(b):oldLink('حرف','#abc',pages.abc());
+  else if(a==='t')r=(DB.vocab||[]).map(function(x){return x.id}).indexOf(b)>=0?pages.topic(b):oldLink('موضوع','#vocab',pages.vocab());
+  else if(a==='g')r=(b&&(DB.grammar||[]).map(function(x){return x.id}).indexOf(b)>=0)?pages.lesson(b):oldLink('درس قواعد','#gram',pages.gram());
+  else if(a==='w')r=(DB.vocab||[]).map(function(x){return x.id}).indexOf(b)>=0?pages.topic(b):oldLink('موضوع','#vocab',pages.vocab());
   else if(a==='vocab')r=b?pages.topic(b):pages.vocab();
   else if(a==='cards')r=pages.cards(b);
   else if(a==='gram')r=b?pages.lesson(b):pages.gram();
