@@ -431,7 +431,7 @@ pages.speak=function(){
     var sp=(DB.speak||[]).filter(function(x){return x.lv===c});
     if(!sp.length)return;
     h+='<h2>مستوى <span class="en">'+c+'</span></h2><div class="list">';
-    sp.forEach(function(x){h+='<a class="li" href="#speak/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+x.phrases.length+' جمل '+(s.done['sp:'+x.id]?'✓':'')+'</small></a>'});
+    sp.forEach(function(x){h+='<a class="li" href="#speak/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+(x.phrases||x.lines||[]).length+' جمل '+(s.done['sp:'+x.id]?'✓':'')+'</small></a>'});
     h+='</div>';
   });
   return h;
@@ -441,7 +441,7 @@ pages.speakItem=function(id){
   if(k<0)return notFound();
   var it=DB.speak[k],h=crumb('المحادثة')+'<h1>'+esc(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
   h+='<h2>الجمل</h2>';
-  it.phrases.forEach(function(p){
+  (it.phrases||it.lines||[]).forEach(function(p){
     h+='<div class="card"><p class="q" style="direction:ltr;text-align:left;margin:0 0 6px">'+esc(p.es)+'</p><p class="note" style="font-size:16px">'+esc(p.ar)+'</p>'+
        '<div class="row" style="margin-top:8px"><button type="button" class="btn ghost" data-a="'+p.a+'">▶ عادي</button><button type="button" class="btn ghost" data-a="'+p.s+'">▶ بطيء للتدريب</button></div>'+
        (p.tip?'<p class="note" style="margin-top:8px">'+bi(p.tip)+'</p>':'')+'</div>';
@@ -733,7 +733,7 @@ function route(){
   else if(a==='listen')r=b?pages.listenItem(b):pages.listen();
   else if(a==='speak')r=b?pages.speakItem(b):pages.speak();
   else if(a==='read')r=b?pages.readItem(b):pages.read();
-  else if(a==='write')r=pages.writeItem(b);
+  else if(a==='write')r=b?pages.writeItem(b):pages.write();
   else if(a==='quiz')r=b?pages.levelTest(b):pages.quiz();
   else if(a==='lquiz')r=pages.levelQuiz(b,parts[2]);
   else if(a==='saved')r=pages.saved();
@@ -784,5 +784,50 @@ function boot(){
     route();
   });
 }
+
+/* ---------- v3 home (new design, 2026-12) ---------- */
+(function(){
+  if(!window.V3)return;
+  var _top=top;
+  function isHome(){var h=location.hash;return !h||h==='#home'}
+  top=function(){return isHome()?'':_top()};
+  pages.home=function(){
+    var wc=0,tt=0,lv=[],k,t;
+    for(k in DB.wordCount){wc+=DB.wordCount[k]||0;tt+=((DB.wordsMeta&&DB.wordsMeta[k]&&DB.wordsMeta[k].topics)?DB.wordsMeta[k].topics.length:0)}
+    LV.forEach(function(c){lv.push({code:c,words:DB.wordCount[c]||0,on:!!READY[c]})});
+    var tests=0;for(t in (DB.test||{})){tests+=((DB.test[t]&&DB.test[t].qs)?DB.test[t].qs.length:0)}
+    var sm=[];
+    (DB.vocab||[]).forEach(function(tp){
+      if(sm.length>=3)return;
+      (tp.words||[]).forEach(function(w){
+        if(sm.length<3&&w.a)sm.push({w:w.es,ar:w.ar,pr:w.pron,a:'/audio/'+w.a+'.mp3'});
+      });
+    });
+    return V3.langPage({
+      id:'en',name:'الإنجليزي',latin:'English from zero',img:'/assets/img/v3/lang-en.png',
+      note:'تعلّم الإنجليزي كله بالعربي: حروف، كلمات، قواعد، واختبار مستوى.',
+      words:wc,topics:tt,grammar:(DB.grammar||[]).length,
+      listen:(DB.listen||[]).length,speak:(DB.speak||[]).length,
+      read:(DB.read||[]).length,write:(DB.write||[]).length,
+      tests:tests,placement:(DB.placement||[]).length,letters:(DB.letters||[]).length,
+      levels:lv,samples:sm,start:'#lv/A1'
+    });
+  };
+
+  /* writing index: the live app only has writeItem, so #write on its own showed "not found" */
+  pages.write=function(){
+    var all=DB.write||[];
+    var h=crumb('الكتابة')+'<h1>الكتابة</h1><p class="lead">تمرين كتابة قصير، وبعده تشوف نموذج الإجابة وتقارن.</p>';
+    if(!all.length){h+='<div class="card"><p><b>القسم ده لسه مش مبني للغة دي.</b></p><a class="btn ghost" href="#home">رجوع للرئيسية</a></div>';return h}
+    LV.forEach(function(c){
+      var ws=all.filter(function(x){return x.lv===c});
+      if(!ws.length)return;
+      h+='<h2>مستوى <span class="en">'+c+'</span></h2><div class="list">'+
+        ws.map(function(x){return '<a class="li" href="#write/'+x.id+'"><span>✍ '+esc(x.title)+'</span><small>'+(x.checks?x.checks.length+' نقط':'')+'</small></a>'}).join('')+'</div>';
+    });
+    return h;
+  };
+})();
+
 boot();
 })();
