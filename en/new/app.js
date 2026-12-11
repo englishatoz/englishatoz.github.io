@@ -50,7 +50,7 @@ document.addEventListener('click',function(e){
   }
   var rb=e.target.closest('[data-rate]');if(rb){
     e.preventDefault();
-    var s=st();s.rate=rateVal()===1?0.6:1;save(s);
+    var s=st();s.rate=rateVal()===1?0.75:1;save(s);
     if(curAudio){try{curAudio.playbackRate=s.rate}catch(err){}}
     paintRate();return;
   }
@@ -88,14 +88,14 @@ function paintAccent(){
   b.setAttribute('aria-label',uk?'الصوت بريطاني، اضغط للتبديل لأمريكي':'الصوت أمريكي، اضغط للتبديل لبريطاني');
   b.classList.toggle('on',uk);
 }
-function rateVal(){var s=load();return s.rate===0.6?0.6:1}
+function rateVal(){var s=load();return s.rate===0.75?0.75:1}
 function paintRate(){
   var b=document.querySelector('[data-rate]');if(!b)return;
   var v=rateVal();
-  b.textContent=v===1?'×1':'×0.6';
+  b.textContent=v===1?'×1':'×0.75';
   b.setAttribute('aria-label',v===1?'سرعة النطق عادية، اضغط للتباطؤ':'سرعة النطق بطيئة، اضغط للعودة للعادي');
-  b.setAttribute('aria-pressed',v===0.6?'true':'false');
-  b.classList.toggle('on',v===0.6);
+  b.setAttribute('aria-pressed',v===0.75?'true':'false');
+  b.classList.toggle('on',v===0.75);
 }
 function starBtn(w){
   var on=isSaved(w);
@@ -689,7 +689,11 @@ function notFound(){return '<h1>الصفحة دي مش موجودة</h1><p class
 function route(){
   var h=(location.hash||'#home').slice(1),parts=h.split('/'),a=parts[0],b=parts[1],r;
   if(a==='home'||!a)r=pages.home();
-  else if(a==='abc')r=b?pages.letter(b):pages.abc();
+  else if(a==='abc'||a==='map')r=(b&&a==='abc')?pages.letter(b):pages.abc();
+  else if(a==='l')r=pages.letter(b);
+  else if(a==='t')r=pages.topic(b);
+  else if(a==='g')r=b?pages.lesson(b):pages.gram();
+  else if(a==='w')r=b?pages.topic(b):pages.vocab();
   else if(a==='vocab')r=b?pages.topic(b):pages.vocab();
   else if(a==='cards')r=pages.cards(b);
   else if(a==='gram')r=b?pages.lesson(b):pages.gram();
