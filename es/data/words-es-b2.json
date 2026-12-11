@@ -26,7 +26,8 @@
 "batch 15 (PCIC B2 collocations + expressions): 10 topics, 116 words. total 1782",
 "batch 16 (PCIC B2 remaining collocations): 9 topics, 106 words. total 1888",
 "batch 17 (PCIC B2 remaining collocations): 8 topics, 84 words. total 1972",
-"batch 17b (PCIC B2 remaining collocations): 2 topics, 12 words. total 1984"
+"batch 17b (PCIC B2 remaining collocations): 2 topics, 12 words. total 1984",
+"batch 18 (PCIC B2 remaining collocations): 10 topics, 107 words. total 2091"
 ],
 "topics": [
 {
@@ -23116,6 +23117,1253 @@
 "exar": "سيب مفتاح احتياطي عند الجار.",
 "a": "w-la-llave-de-repuesto",
 "s": "s-deja-una-llave-de-repuesto-al-vecino",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-casa-8",
+"title": "بيت وأثاث 8",
+"intro": "كلام البيت: توفير الطاقة، مفروش، وبلايزر.",
+"words": [
+{
+"es": "el ahorro energético",
+"pron": "إل أورّو إنيرخيتيكو",
+"pos": "تعبير",
+"ar": "توفير الطاقة",
+"ex": "El ahorro energético baja la factura.",
+"exar": "توفير الطاقة بيقلل الفاتورة.",
+"a": "w-el-ahorro-energetico",
+"s": "s-el-ahorro-energetico-baja-la-factura",
+"src": "pcic"
+},
+{
+"es": "amueblar una habitación",
+"pron": "أمويبلار أونا أبيتاثيون",
+"pos": "تعبير",
+"ar": "يفرش أوضة",
+"ex": "Amueblaron la habitación en un día.",
+"exar": "فرشوا الأوضة في يوم.",
+"a": "w-amueblar-una-habitacion",
+"s": "s-amueblaron-la-habitacion-en-un-dia",
+"src": "pcic"
+},
+{
+"es": "la pantalla plana",
+"pron": "لا بانتايا بلانا",
+"pos": "تعبير",
+"ar": "شاشة مسطحة",
+"ex": "Compró una pantalla plana grande.",
+"exar": "اشترى شاشة مسطحة كبيرة.",
+"a": "w-la-pantalla-plana",
+"s": "s-compro-una-pantalla-plana-grande",
+"src": "pcic"
+},
+{
+"es": "el papel cuadriculado",
+"pron": "إل بابيل كوادريكولادو",
+"pos": "تعبير",
+"ar": "ورق مربعات",
+"ex": "Usa papel cuadriculado para el dibujo.",
+"exar": "بيستعمل ورق مربعات للرسم.",
+"a": "w-el-papel-cuadriculado",
+"s": "s-usa-papel-cuadriculado-para-el-dibujo",
+"src": "pcic"
+},
+{
+"es": "el suavizante",
+"pron": "إل سوابيثانتي",
+"pos": "اسم",
+"ar": "منعّم الملابس",
+"ex": "Pon suavizante en la lavadora.",
+"exar": "حط منعّم في الغسالة.",
+"a": "w-el-suavizante",
+"s": "s-pon-suavizante-en-la-lavadora",
+"src": "pcic"
+},
+{
+"es": "el poliéster",
+"pron": "إل بوليستير",
+"pos": "اسم",
+"ar": "البوليستر",
+"ex": "La camiseta es de poliéster.",
+"exar": "التيشيرت من بوليستر.",
+"a": "w-el-poliester",
+"s": "s-la-camiseta-es-de-poliester",
+"src": "pcic"
+},
+{
+"es": "la pana",
+"pron": "لا بانا",
+"pos": "اسم",
+"ar": "القطيفة",
+"ex": "El pantalón de pana es caliente.",
+"exar": "بنطلون القطيفة دافي.",
+"a": "w-la-pana",
+"s": "s-el-pantalon-de-pana-es-caliente",
+"src": "pcic"
+},
+{
+"es": "el vestíbulo",
+"pron": "إل بيستيبولو",
+"pos": "اسم",
+"ar": "الصالة/المدخل",
+"ex": "Te espero en el vestíbulo.",
+"exar": "مستنيك في المدخل.",
+"a": "w-el-vestibulo",
+"s": "s-te-espero-en-el-vestibulo",
+"src": "pcic"
+},
+{
+"es": "la segunda residencia",
+"pron": "لا سيغوندا ريسيدينثيا",
+"pos": "تعبير",
+"ar": "بيت العطلة",
+"ex": "Tienen una segunda residencia en la costa.",
+"exar": "عندهم بيت عطلة على الساحل.",
+"a": "w-la-segunda-residencia",
+"s": "s-tienen-una-segunda-residencia-en-la-costa",
+"src": "pcic"
+},
+{
+"es": "el paseo marítimo",
+"pron": "إل باسيو ماريتيمو",
+"pos": "تعبير",
+"ar": "كورنيش البحر",
+"ex": "Paseamos por el paseo marítimo.",
+"exar": "اتمشينا على كورنيش البحر.",
+"a": "w-el-paseo-maritimo",
+"s": "s-paseamos-por-el-paseo-maritimo",
+"src": "pcic"
+},
+{
+"es": "la pancarta",
+"pron": "لا بانكارتا",
+"pos": "اسم",
+"ar": "لافتة احتجاج",
+"ex": "Los vecinos llevaron una pancarta.",
+"exar": "السكان شالوا لافتة.",
+"a": "w-la-pancarta",
+"s": "s-los-vecinos-llevaron-una-pancarta",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-verbos-63",
+"title": "أفعال 63",
+"intro": "أفعال مع حروف جر: يمتنع عن، يخبط في، وريحته زي.",
+"words": [
+{
+"es": "abstenerse",
+"pron": "أبستينيرسي",
+"pos": "فعل",
+"ar": "يمتنع",
+"ex": "Se abstuvo de votar.",
+"exar": "امتنع عن التصويت.",
+"a": "w-abstenerse",
+"s": "s-se-abstuvo-de-votar",
+"src": "pcic"
+},
+{
+"es": "chocar contra algo",
+"pron": "تشوكار كونترا ألغو",
+"pos": "تعبير",
+"ar": "يخبط في حاجة",
+"ex": "Chocó contra una farola.",
+"exar": "خبط في عمود نور.",
+"a": "w-chocar-contra-algo",
+"s": "s-choco-contra-una-farola",
+"src": "pcic"
+},
+{
+"es": "convertirse",
+"pron": "كونبيرتيرسي",
+"pos": "فعل",
+"ar": "يتحول لـ",
+"ex": "Se convirtió en escritor.",
+"exar": "اتحول لكاتب.",
+"a": "w-convertirse",
+"s": "s-se-convirtio-en-escritor",
+"src": "pcic"
+},
+{
+"es": "estar bañado en",
+"pron": "إستار بانيادو إن",
+"pos": "تعبير",
+"ar": "يبقى مغرق في",
+"ex": "Estaba bañado en sudor.",
+"exar": "كان مغرق في العرق.",
+"a": "w-estar-banado-en",
+"s": "s-estaba-banado-en-sudor",
+"src": "pcic"
+},
+{
+"es": "domiciliar",
+"pron": "دوميثيليار",
+"pos": "فعل",
+"ar": "يخصم من الحساب",
+"ex": "Domiciliaron el pago del alquiler.",
+"exar": "خصموا إيجار الشقة من الحساب.",
+"a": "w-domiciliar",
+"s": "s-domiciliaron-el-pago-del-alquiler",
+"src": "pcic"
+},
+{
+"es": "obedecer una ley",
+"pron": "أوبيديثر أونا ليي",
+"pos": "تعبير",
+"ar": "يطيع قانون",
+"ex": "Todos deben obedecer una ley.",
+"exar": "الكل لازم يطيع القانون.",
+"a": "w-obedecer-una-ley",
+"s": "s-todos-deben-obedecer-una-ley",
+"src": "pcic"
+},
+{
+"es": "obtener un descuento",
+"pron": "أوبتينير أون ديسكوينتو",
+"pos": "تعبير",
+"ar": "ياخد خصم",
+"ex": "Obtuve un descuento del diez por ciento.",
+"exar": "خدت خصم عشرة في المية.",
+"a": "w-obtener-un-descuento",
+"s": "s-obtuve-un-descuento-del-diez-por-ciento",
+"src": "pcic"
+},
+{
+"es": "ocurrírsele algo",
+"pron": "أوكورّيرسيلي ألغو",
+"pos": "تعبير",
+"ar": "تخطرله فكرة",
+"ex": "Se le ocurrió una idea buena.",
+"exar": "خطرتله فكرة حلوة.",
+"a": "w-ocurrirsele-algo",
+"s": "s-se-le-ocurrio-una-idea-buena",
+"src": "pcic"
+},
+{
+"es": "oler a",
+"pron": "أولير آ",
+"pos": "تعبير",
+"ar": "ريحته زي",
+"ex": "Huele a café recién hecho.",
+"exar": "ريحته زي القهوة الطازة.",
+"a": "w-oler-a",
+"s": "s-huele-a-cafe-recien-hecho",
+"src": "pcic"
+},
+{
+"es": "participar en el entrenamiento",
+"pron": "بارتيثيبار إن إل إنتريناميينتو",
+"pos": "تعبير",
+"ar": "يشارك في التمرين",
+"ex": "Participa en el entrenamiento cada tarde.",
+"exar": "بيشارك في التمرين كل بعد الضهر.",
+"a": "w-participar-en-el-entrenamiento",
+"s": "s-participa-en-el-entrenamiento-cada-tarde",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-verbos-64",
+"title": "أفعال 64",
+"intro": "أفعال حركة: يعدّي وقته، يعدّي الجمارك، ويحط درجات.",
+"words": [
+{
+"es": "pasar el rato",
+"pron": "باسار إل راتو",
+"pos": "تعبير",
+"ar": "يعدّي وقته",
+"ex": "Pasa el rato leyendo.",
+"exar": "بيعدّي وقته في القراية.",
+"a": "w-pasar-el-rato",
+"s": "s-pasa-el-rato-leyendo",
+"src": "pcic"
+},
+{
+"es": "pasar el verano",
+"pron": "باسار إل بيرانو",
+"pos": "تعبير",
+"ar": "يقضي الصيف",
+"ex": "Pasan el verano en la playa.",
+"exar": "بيقضوا الصيف على البحر.",
+"a": "w-pasar-el-verano",
+"s": "s-pasan-el-verano-en-la-playa",
+"src": "pcic"
+},
+{
+"es": "pasar la aduana",
+"pron": "باسار لا أدوانا",
+"pos": "تعبير",
+"ar": "يعدّي الجمارك",
+"ex": "Tardamos una hora en pasar la aduana.",
+"exar": "خدنا ساعة نعدّي الجمارك.",
+"a": "w-pasar-la-aduana",
+"s": "s-tardamos-una-hora-en-pasar-la-aduana",
+"src": "pcic"
+},
+{
+"es": "pasar lista",
+"pron": "باسار ليستا",
+"pos": "تعبير",
+"ar": "ينادي الأسماء",
+"ex": "El profesor pasa lista al empezar.",
+"exar": "المدرس بينادي الأسماء في أول الحصة.",
+"a": "w-pasar-lista",
+"s": "s-el-profesor-pasa-lista-al-empezar",
+"src": "pcic"
+},
+{
+"es": "pasar un control",
+"pron": "باسار أون كونترول",
+"pos": "تعبير",
+"ar": "يعدّي تفتيش",
+"ex": "Pasamos un control en la carretera.",
+"exar": "عدّينا تفتيش على الطريق.",
+"a": "w-pasar-un-control",
+"s": "s-pasamos-un-control-en-la-carretera",
+"src": "pcic"
+},
+{
+"es": "perder el control",
+"pron": "بيردير إل كونترول",
+"pos": "تعبير",
+"ar": "يفقد السيطرة",
+"ex": "El coche perdió el control.",
+"exar": "العربية فقدت السيطرة.",
+"a": "w-perder-el-control",
+"s": "s-el-coche-perdio-el-control",
+"src": "pcic"
+},
+{
+"es": "perder el empleo",
+"pron": "بيردير إل إمبليو",
+"pos": "تعبير",
+"ar": "يفقد الشغل",
+"ex": "Perdió el empleo en enero.",
+"exar": "فقد شغله في يناير.",
+"a": "w-perder-el-empleo",
+"s": "s-perdio-el-empleo-en-enero",
+"src": "pcic"
+},
+{
+"es": "picar carne",
+"pron": "بيكار كارني",
+"pos": "تعبير",
+"ar": "يفرم لحمة",
+"ex": "Pica la carne para las albóndigas.",
+"exar": "افرم اللحمة للكفتة.",
+"a": "w-picar-carne",
+"s": "s-pica-la-carne-para-las-albondigas",
+"src": "pcic"
+},
+{
+"es": "plastificar",
+"pron": "بلاستيفيكار",
+"pos": "فعل",
+"ar": "يغلّف بالبلاستيك",
+"ex": "Plastificaron el carné.",
+"exar": "غلّفوا الكارنيه بالبلاستيك.",
+"a": "w-plastificar",
+"s": "s-plastificaron-el-carne",
+"src": "pcic"
+},
+{
+"es": "poner el intermitente",
+"pron": "بونير إل إنترميتينتي",
+"pos": "تعبير",
+"ar": "يشغّل إشارة العربية",
+"ex": "Pon el intermitente antes de girar.",
+"exar": "شغّل الإشارة قبل ما تلف.",
+"a": "w-poner-el-intermitente",
+"s": "s-pon-el-intermitente-antes-de-girar",
+"src": "pcic"
+},
+{
+"es": "poner notas",
+"pron": "بونير نوتاس",
+"pos": "تعبير",
+"ar": "يحط درجات",
+"ex": "El profesor puso las notas hoy.",
+"exar": "المدرس حط الدرجات النهاردة.",
+"a": "w-poner-notas",
+"s": "s-el-profesor-puso-las-notas-hoy",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-verbos-65",
+"title": "أفعال 65",
+"intro": "أفعال عملية: يحط بلاغ، يقدّم شكوى، ويبقى البطل.",
+"words": [
+{
+"es": "poner un huevo",
+"pron": "بونير أون أويبو",
+"pos": "تعبير",
+"ar": "يحط بيضة",
+"ex": "Pon un huevo en la sartén.",
+"exar": "حط بيضة في الطاسة.",
+"a": "w-poner-un-huevo",
+"s": "s-pon-un-huevo-en-la-sarten",
+"src": "pcic"
+},
+{
+"es": "poner una denuncia",
+"pron": "بونير أونا دينونثيا",
+"pos": "تعبير",
+"ar": "يحرّر محضر",
+"ex": "Puso una denuncia en la comisaría.",
+"exar": "حرّر محضر في القسم.",
+"a": "w-poner-una-denuncia",
+"s": "s-puso-una-denuncia-en-la-comisaria",
+"src": "pcic"
+},
+{
+"es": "poner una reclamación",
+"pron": "بونير أونا ريكلاماثيون",
+"pos": "تعبير",
+"ar": "يقدّم شكوى",
+"ex": "Puso una reclamación por el retraso.",
+"exar": "قدّم شكوى بسبب التأخير.",
+"a": "w-poner-una-reclamacion",
+"s": "s-puso-una-reclamacion-por-el-retraso",
+"src": "pcic"
+},
+{
+"es": "ponerse guapo",
+"pron": "بونيرسي غوابو",
+"pos": "تعبير",
+"ar": "يتأنق",
+"ex": "Se puso guapo para la fiesta.",
+"exar": "اتأنق للحفلة.",
+"a": "w-ponerse-guapo",
+"s": "s-se-puso-guapo-para-la-fiesta",
+"src": "pcic"
+},
+{
+"es": "ponerse malo",
+"pron": "بونيرسي مالو",
+"pos": "تعبير",
+"ar": "يتعب/يمرض",
+"ex": "Se puso malo después de comer.",
+"exar": "تعب بعد الأكل.",
+"a": "w-ponerse-malo",
+"s": "s-se-puso-malo-despues-de-comer",
+"src": "pcic"
+},
+{
+"es": "preocuparse por",
+"pron": "بريوكوبارسي بور",
+"pos": "تعبير",
+"ar": "يقلق على",
+"ex": "No te preocupes por eso.",
+"exar": "متقلقش من ده.",
+"a": "w-preocuparse-por",
+"s": "s-no-te-preocupes-por-eso",
+"src": "pcic"
+},
+{
+"es": "presentar un proyecto",
+"pron": "بريسينتار أون بروييكتو",
+"pos": "تعبير",
+"ar": "يقدّم مشروع",
+"ex": "Presentaron un proyecto al ayuntamiento.",
+"exar": "قدّموا مشروع للبلدية.",
+"a": "w-presentar-un-proyecto",
+"s": "s-presentaron-un-proyecto-al-ayuntamiento",
+"src": "pcic"
+},
+{
+"es": "preservar el medio ambiente",
+"pron": "بريسيبار إل ميديو أمبيينتي",
+"pos": "تعبير",
+"ar": "يحافظ على البيئة",
+"ex": "Hay que preservar el medio ambiente.",
+"exar": "لازم نحافظ على البيئة.",
+"a": "w-preservar-el-medio-ambiente",
+"s": "s-hay-que-preservar-el-medio-ambiente",
+"src": "pcic"
+},
+{
+"es": "producirse un accidente",
+"pron": "برودوثيرسي أون أكثيدينتي",
+"pos": "تعبير",
+"ar": "يحصل حادث",
+"ex": "Se produjo un accidente en la curva.",
+"exar": "حصل حادث في المنحنى.",
+"a": "w-producirse-un-accidente",
+"s": "s-se-produjo-un-accidente-en-la-curva",
+"src": "pcic"
+},
+{
+"es": "quedar campeón",
+"pron": "كيدار تشامبيون",
+"pos": "تعبير",
+"ar": "يبقى البطل",
+"ex": "El equipo quedó campeón.",
+"exar": "الفريق بقى البطل.",
+"a": "w-quedar-campeon",
+"s": "s-el-equipo-quedo-campeon",
+"src": "pcic"
+},
+{
+"es": "quedarse huérfano",
+"pron": "كيدارسي أويرفانو",
+"pos": "تعبير",
+"ar": "يبقى يتيم",
+"ex": "Se quedó huérfano muy joven.",
+"exar": "بقى يتيم وهو صغير.",
+"a": "w-quedarse-huerfano",
+"s": "s-se-quedo-huerfano-muy-joven",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-verbos-66",
+"title": "أفعال 66",
+"intro": "أفعال البيت: ينفض التراب، يبشر جبنة، ويستعيد قوته.",
+"words": [
+{
+"es": "quedarse viudo",
+"pron": "كيدارسي بيودو",
+"pos": "تعبير",
+"ar": "يبقى أرمل",
+"ex": "Se quedó viudo hace dos años.",
+"exar": "بقى أرمل من سنتين.",
+"a": "w-quedarse-viudo",
+"s": "s-se-quedo-viudo-hace-dos-anos",
+"src": "pcic"
+},
+{
+"es": "quitar el polvo",
+"pron": "كيتار إل بولبو",
+"pos": "تعبير",
+"ar": "ينفض التراب",
+"ex": "Quita el polvo de los muebles.",
+"exar": "انفض التراب من الأثاث.",
+"a": "w-quitar-el-polvo",
+"s": "s-quita-el-polvo-de-los-muebles",
+"src": "pcic"
+},
+{
+"es": "rallar queso",
+"pron": "رايار كيسو",
+"pos": "تعبير",
+"ar": "يبشر جبنة",
+"ex": "Ralla el queso para la pasta.",
+"exar": "ابشر الجبنة للمكرونة.",
+"a": "w-rallar-queso",
+"s": "s-ralla-el-queso-para-la-pasta",
+"src": "pcic"
+},
+{
+"es": "recoger la basura",
+"pron": "ريكوخير لا باسورا",
+"pos": "تعبير",
+"ar": "يجمع الزبالة",
+"ex": "Recogen la basura los martes.",
+"exar": "بيجمعوا الزبالة يوم التلات.",
+"a": "w-recoger-la-basura",
+"s": "s-recogen-la-basura-los-martes",
+"src": "pcic"
+},
+{
+"es": "recortarse",
+"pron": "ريكورتارسي",
+"pos": "فعل",
+"ar": "يقصّ شعره",
+"ex": "Se recortó el pelo en casa.",
+"exar": "قصّ شعره في البيت.",
+"a": "w-recortarse",
+"s": "s-se-recorto-el-pelo-en-casa",
+"src": "pcic"
+},
+{
+"es": "relatar",
+"pron": "ريلاطار",
+"pos": "فعل",
+"ar": "يحكي/يسرد",
+"ex": "Relató lo que pasó.",
+"exar": "حكى اللي حصل.",
+"a": "w-relatar",
+"s": "s-relato-lo-que-paso",
+"src": "pcic"
+},
+{
+"es": "renovar un contrato",
+"pron": "رينوبار أون كونتراتو",
+"pos": "تعبير",
+"ar": "يجدد عقد",
+"ex": "Renovaron el contrato por un año.",
+"exar": "جدّدوا العقد لسنة.",
+"a": "w-renovar-un-contrato",
+"s": "s-renovaron-el-contrato-por-un-ano",
+"src": "pcic"
+},
+{
+"es": "reponer fuerzas",
+"pron": "ريبونير فويرثاس",
+"pos": "تعبير",
+"ar": "يستعيد قوته",
+"ex": "Comimos algo para reponer fuerzas.",
+"exar": "أكلنا حاجة نستعيد قوتنا.",
+"a": "w-reponer-fuerzas",
+"s": "s-comimos-algo-para-reponer-fuerzas",
+"src": "pcic"
+},
+{
+"es": "resignarse",
+"pron": "ريسيغنارسي",
+"pos": "فعل",
+"ar": "يتقبّل الأمر",
+"ex": "Se resignó a esperar.",
+"exar": "اتقبّل إنه يستنى.",
+"a": "w-resignarse",
+"s": "s-se-resigno-a-esperar",
+"src": "pcic"
+},
+{
+"es": "retirarse un deportista",
+"pron": "ريتيرارسي أون ديبورتيسْتا",
+"pos": "تعبير",
+"ar": "يعتزل لاعب",
+"ex": "Se retiró un deportista famoso.",
+"exar": "اعتزل لاعب مشهور.",
+"a": "w-retirarse-un-deportista",
+"s": "s-se-retiro-un-deportista-famoso",
+"src": "pcic"
+},
+{
+"es": "retrasarse",
+"pron": "ريتراسارسي",
+"pos": "فعل",
+"ar": "يتأخر",
+"ex": "El vuelo se retrasó dos horas.",
+"exar": "الطيارة اتأخرت ساعتين.",
+"a": "w-retrasarse",
+"s": "s-el-vuelo-se-retraso-dos-horas",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-verbos-67",
+"title": "أفعال 67",
+"intro": "أفعال عملية: يفحص الكهربا، يشترك في، ويقطّع تفاحة.",
+"words": [
+{
+"es": "revisar la instalación eléctrica",
+"pron": "ريبيسار لا إنستالاثيون إليكتريكا",
+"pos": "تعبير",
+"ar": "يفحص الكهربا",
+"ex": "Hay que revisar la instalación eléctrica.",
+"exar": "لازم نفحص الكهربا.",
+"a": "w-revisar-la-instalacion-electrica",
+"s": "s-hay-que-revisar-la-instalacion-electrica",
+"src": "pcic"
+},
+{
+"es": "rimar",
+"pron": "ريمار",
+"pos": "فعل",
+"ar": "يتسجّع/يعمل قافية",
+"ex": "Esas dos palabras riman.",
+"exar": "الكلمتين دول بيتسجّعوا.",
+"a": "w-rimar",
+"s": "s-esas-dos-palabras-riman",
+"src": "pcic"
+},
+{
+"es": "sacar conclusiones",
+"pron": "ساكار كونكلوسيونيس",
+"pos": "تعبير",
+"ar": "يستنتج",
+"ex": "Saca conclusiones del informe.",
+"exar": "استنتج من التقرير.",
+"a": "w-sacar-conclusiones",
+"s": "s-saca-conclusiones-del-informe",
+"src": "pcic"
+},
+{
+"es": "salir al recreo",
+"pron": "سالير آل ريكريو",
+"pos": "تعبير",
+"ar": "ينزل الفسحة",
+"ex": "Los niños salen al recreo a las once.",
+"exar": "الأطفال بينزلوا الفسحة الساعة حداشر.",
+"a": "w-salir-al-recreo",
+"s": "s-los-ninos-salen-al-recreo-a-las-once",
+"src": "pcic"
+},
+{
+"es": "sentarse a la mesa",
+"pron": "سينتارسي آ لا ميسا",
+"pos": "تعبير",
+"ar": "يقعد على السفرة",
+"ex": "Nos sentamos a la mesa a las dos.",
+"exar": "بنقعد على السفرة الساعة اتنين.",
+"a": "w-sentarse-a-la-mesa",
+"s": "s-nos-sentamos-a-la-mesa-a-las-dos",
+"src": "pcic"
+},
+{
+"es": "ser contratado",
+"pron": "سير كونتراتادو",
+"pos": "تعبير",
+"ar": "يتم توظيفه",
+"ex": "Fue contratado por una empresa nueva.",
+"exar": "اتوظّف في شركة جديدة.",
+"a": "w-ser-contratado",
+"s": "s-fue-contratado-por-una-empresa-nueva",
+"src": "pcic"
+},
+{
+"es": "ser despedido",
+"pron": "سير ديسْبِدِيدو",
+"pos": "تعبير",
+"ar": "يتم فصله",
+"ex": "Fue despedido sin aviso.",
+"exar": "اتفصل من غير إخطار.",
+"a": "w-ser-despedido",
+"s": "s-fue-despedido-sin-aviso",
+"src": "pcic"
+},
+{
+"es": "ser un experto en",
+"pron": "سير أون إكسبرتو إن",
+"pos": "تعبير",
+"ar": "يبقى خبير في",
+"ex": "Es un experto en derecho.",
+"exar": "هو خبير في القانون.",
+"a": "w-ser-un-experto-en",
+"s": "s-es-un-experto-en-derecho",
+"src": "pcic"
+},
+{
+"es": "sobrar",
+"pron": "سوبرار",
+"pos": "فعل",
+"ar": "يبقى فاضل/يزيد",
+"ex": "Sobró comida para mañana.",
+"exar": "فضل أكل لبكرة.",
+"a": "w-sobrar",
+"s": "s-sobro-comida-para-manana",
+"src": "pcic"
+},
+{
+"es": "suscribirse a",
+"pron": "سوسكريبيرسي آ",
+"pos": "تعبير",
+"ar": "يشترك في",
+"ex": "Me suscribí a una revista.",
+"exar": "اشتركت في مجلة.",
+"a": "w-suscribirse-a",
+"s": "s-me-suscribi-a-una-revista",
+"src": "pcic"
+},
+{
+"es": "talar un árbol",
+"pron": "تالار أون أربول",
+"pos": "تعبير",
+"ar": "يقطع شجرة",
+"ex": "Talaron un árbol del parque.",
+"exar": "قطعوا شجرة من الجنينة.",
+"a": "w-talar-un-arbol",
+"s": "s-talaron-un-arbol-del-parque",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-verbos-68",
+"title": "أفعال 68",
+"intro": "تعبيرات بـ tener: عندي شهية، عندي فضول، وبقى دوري.",
+"words": [
+{
+"es": "tapear",
+"pron": "تابيار",
+"pos": "فعل",
+"ar": "ياخد مقبلات في البار",
+"ex": "Fuimos a tapear por el centro.",
+"exar": "رُحنا ناخد مقبلات في وسط البلد.",
+"a": "w-tapear",
+"s": "s-fuimos-a-tapear-por-el-centro",
+"src": "pcic"
+},
+{
+"es": "tener acceso a",
+"pron": "تينير أكسيسو آ",
+"pos": "تعبير",
+"ar": "عنده وصول لـ",
+"ex": "No tengo acceso a ese archivo.",
+"exar": "معنديش وصول للملف ده.",
+"a": "w-tener-acceso-a",
+"s": "s-no-tengo-acceso-a-ese-archivo",
+"src": "pcic"
+},
+{
+"es": "tener apetito",
+"pron": "تينير أبيتيتو",
+"pos": "تعبير",
+"ar": "عنده شهية",
+"ex": "El niño no tiene apetito.",
+"exar": "الطفل معندوش شهية.",
+"a": "w-tener-apetito",
+"s": "s-el-nino-no-tiene-apetito",
+"src": "pcic"
+},
+{
+"es": "tener complejo",
+"pron": "تينير كومبليخو",
+"pos": "تعبير",
+"ar": "عنده عقدة",
+"ex": "Tiene complejo de inferioridad.",
+"exar": "عنده عقدة نقص.",
+"a": "w-tener-complejo",
+"s": "s-tiene-complejo-de-inferioridad",
+"src": "pcic"
+},
+{
+"es": "tener envidia",
+"pron": "تينير إنبيديا",
+"pos": "تعبير",
+"ar": "يحسد",
+"ex": "No tengo envidia de nadie.",
+"exar": "مش بحسد حد.",
+"a": "w-tener-envidia",
+"s": "s-no-tengo-envidia-de-nadie",
+"src": "pcic"
+},
+{
+"es": "tener fe",
+"pron": "تينير في",
+"pos": "تعبير",
+"ar": "عنده إيمان/ثقة",
+"ex": "Tiene fe en su equipo.",
+"exar": "عنده ثقة في فريقه.",
+"a": "w-tener-fe",
+"s": "s-tiene-fe-en-su-equipo",
+"src": "pcic"
+},
+{
+"es": "tener importancia",
+"pron": "تينير إمبورتونثيا",
+"pos": "تعبير",
+"ar": "يبقى مهم",
+"ex": "Eso no tiene importancia.",
+"exar": "ده مش مهم.",
+"a": "w-tener-importancia",
+"s": "s-eso-no-tiene-importancia",
+"src": "pcic"
+},
+{
+"es": "tener una deuda",
+"pron": "تينير أونا ديودا",
+"pos": "تعبير",
+"ar": "عليه دين",
+"ex": "Tiene una deuda con el banco.",
+"exar": "عليه دين للبنك.",
+"a": "w-tener-una-deuda",
+"s": "s-tiene-una-deuda-con-el-banco",
+"src": "pcic"
+},
+{
+"es": "tener vistas",
+"pron": "تينير بيستاس",
+"pos": "تعبير",
+"ar": "عنده منظر/إطلالة",
+"ex": "La casa tiene vistas al mar.",
+"exar": "البيت عنده إطلالة على البحر.",
+"a": "w-tener-vistas",
+"s": "s-la-casa-tiene-vistas-al-mar",
+"src": "pcic"
+},
+{
+"es": "tocar el claxon",
+"pron": "توكار إل كلاكسون",
+"pos": "تعبير",
+"ar": "يدق الكلاكس",
+"ex": "No toques el claxon aquí.",
+"exar": "متضربش كلاكس هنا.",
+"a": "w-tocar-el-claxon",
+"s": "s-no-toques-el-claxon-aqui",
+"src": "pcic"
+},
+{
+"es": "tocarle el turno a alguien",
+"pron": "توكارلي إل تورنو آ ألغيين",
+"pos": "تعبير",
+"ar": "يجي دوره",
+"ex": "Ya te toca el turno.",
+"exar": "دلوقتي جه دورك.",
+"a": "w-tocarle-el-turno-a-alguien",
+"s": "s-ya-te-toca-el-turno",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-salud-6",
+"title": "طب وصحة 6",
+"intro": "كلام الصحة: كوليسترول عالي، ضغط، وكسر في الكاحل.",
+"words": [
+{
+"es": "tener el colesterol alto",
+"pron": "تينير إل كوليستيرول ألتو",
+"pos": "تعبير",
+"ar": "عنده كوليسترول عالي",
+"ex": "Tiene el colesterol alto desde hace años.",
+"exar": "عنده كوليسترول عالي من سنين.",
+"a": "w-tener-el-colesterol-alto",
+"s": "s-tiene-el-colesterol-alto-desde-hace-anos",
+"src": "pcic"
+},
+{
+"es": "tener la tensión",
+"pron": "تينير لا تينسيون",
+"pos": "تعبير",
+"ar": "عنده ضغط",
+"ex": "Tiene la tensión alta.",
+"exar": "عنده الضغط عالي.",
+"a": "w-tener-la-tension",
+"s": "s-tiene-la-tension-alta",
+"src": "pcic"
+},
+{
+"es": "tomar la tensión",
+"pron": "تومار لا تينسيون",
+"pos": "تعبير",
+"ar": "يقيس الضغط",
+"ex": "La enfermera toma la tensión.",
+"exar": "الممرضة بتقيس الضغط.",
+"a": "w-tomar-la-tension",
+"s": "s-la-enfermera-toma-la-tension",
+"src": "pcic"
+},
+{
+"es": "torcerse un tobillo",
+"pron": "تورثيرسي أون توبييو",
+"pos": "تعبير",
+"ar": "يلوى كاحله",
+"ex": "Se torció un tobillo bajando.",
+"exar": "لوى كاحله وهو نازل.",
+"a": "w-torcerse-un-tobillo",
+"s": "s-se-torcio-un-tobillo-bajando",
+"src": "pcic"
+},
+{
+"es": "vacunarse",
+"pron": "باكونارسي",
+"pos": "فعل",
+"ar": "يتطعّم",
+"ex": "Hay que vacunarse antes del viaje.",
+"exar": "لازم تتطعم قبل السفر.",
+"a": "w-vacunarse",
+"s": "s-hay-que-vacunarse-antes-del-viaje",
+"src": "pcic"
+},
+{
+"es": "vendar",
+"pron": "بيندار",
+"pos": "فعل",
+"ar": "يربط/يعمل رباط",
+"ex": "Le vendaron la mano.",
+"exar": "ربطوا إيده.",
+"a": "w-vendar",
+"s": "s-le-vendaron-la-mano",
+"src": "pcic"
+},
+{
+"es": "transpirar",
+"pron": "ترانسبيرار",
+"pos": "فعل",
+"ar": "يعرق",
+"ex": "Transpira mucho con el calor.",
+"exar": "بيعرق كتير مع الحر.",
+"a": "w-transpirar",
+"s": "s-transpira-mucho-con-el-calor",
+"src": "pcic"
+},
+{
+"es": "la transpiración",
+"pron": "لا ترانسبيراثيون",
+"pos": "اسم",
+"ar": "العرق/التعرق",
+"ex": "La transpiración mancha la camisa.",
+"exar": "العرق بيوسّخ القميص.",
+"a": "w-la-transpiracion",
+"s": "s-la-transpiracion-mancha-la-camisa",
+"src": "pcic"
+},
+{
+"es": "la tercera edad",
+"pron": "لا ثيرثيرا إداد",
+"pos": "تعبير",
+"ar": "كبار السن",
+"ex": "Hay descuentos para la tercera edad.",
+"exar": "في خصومات لكبار السن.",
+"a": "w-la-tercera-edad",
+"s": "s-hay-descuentos-para-la-tercera-edad",
+"src": "pcic"
+},
+{
+"es": "sedentario",
+"pron": "سيدينتاريو",
+"pos": "صفة",
+"ar": "قليل الحركة",
+"ex": "El trabajo sedentario engorda.",
+"exar": "الشغل اللي فيه قعدة بيعمل تسمين.",
+"a": "w-sedentario",
+"s": "s-el-trabajo-sedentario-engorda",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-expresiones-14",
+"title": "تعبيرات 14",
+"intro": "تعبيرات بـ por: مقدماً، بالصدفة، وخالص.",
+"words": [
+{
+"es": "por adelantado",
+"pron": "بور أديلانتادو",
+"pos": "تعبير",
+"ar": "مقدماً",
+"ex": "Pagué por adelantado.",
+"exar": "دفعت مقدماً.",
+"a": "w-por-adelantado",
+"s": "s-pague-por-adelantado",
+"src": "pcic"
+},
+{
+"es": "por casualidad",
+"pron": "بور كاسوالي داد",
+"pos": "تعبير",
+"ar": "بالصدفة",
+"ex": "Nos vimos por casualidad.",
+"exar": "اتقابلنا بالصدفة.",
+"a": "w-por-casualidad",
+"s": "s-nos-vimos-por-casualidad",
+"src": "pcic"
+},
+{
+"es": "por completo",
+"pron": "بور كومبليتو",
+"pos": "تعبير",
+"ar": "بالكامل",
+"ex": "Cambió por completo.",
+"exar": "اتغير بالكامل.",
+"a": "w-por-completo",
+"s": "s-cambio-por-completo",
+"src": "pcic"
+},
+{
+"es": "por delante",
+"pron": "بور ديلانتي",
+"pos": "تعبير",
+"ar": "من قدام",
+"ex": "Lo vimos por delante del edificio.",
+"exar": "شفناه من قدام العمارة.",
+"a": "w-por-delante",
+"s": "s-lo-vimos-por-delante-del-edificio",
+"src": "pcic"
+},
+{
+"es": "por detrás",
+"pron": "بور ديتّراس",
+"pos": "تعبير",
+"ar": "من ورا",
+"ex": "Entraron por detrás.",
+"exar": "دخلوا من ورا.",
+"a": "w-por-detras",
+"s": "s-entraron-por-detras",
+"src": "pcic"
+},
+{
+"es": "por la espalda",
+"pron": "بور لا إسبالدا",
+"pos": "تعبير",
+"ar": "من ضهره",
+"ex": "Lo atacaron por la espalda.",
+"exar": "هجموا عليه من ضهره.",
+"a": "w-por-la-espalda",
+"s": "s-lo-atacaron-por-la-espalda",
+"src": "pcic"
+},
+{
+"es": "por norma",
+"pron": "بور نورما",
+"pos": "تعبير",
+"ar": "كقاعدة",
+"ex": "Por norma no contesto de noche.",
+"exar": "كقاعدة مش بردّ بالليل.",
+"a": "w-por-norma",
+"s": "s-por-norma-no-contesto-de-noche",
+"src": "pcic"
+},
+{
+"es": "por orden",
+"pron": "بور أوردين",
+"pos": "تعبير",
+"ar": "بالترتيب",
+"ex": "Llama por orden de llegada.",
+"exar": "اتصل بالترتيب حسب الوصول.",
+"a": "w-por-orden",
+"s": "s-llama-por-orden-de-llegada",
+"src": "pcic"
+},
+{
+"es": "para siempre",
+"pron": "بارا سييمبري",
+"pos": "تعبير",
+"ar": "للأبد",
+"ex": "Se despidieron para siempre.",
+"exar": "سلموا على بعض للأبد.",
+"a": "w-para-siempre",
+"s": "s-se-despidieron-para-siempre",
+"src": "pcic"
+},
+{
+"es": "sin duda",
+"pron": "سين دودا",
+"pos": "تعبير",
+"ar": "من غير شك",
+"ex": "Sin duda es el mejor.",
+"exar": "من غير شك ده الأحسن.",
+"a": "w-sin-duda",
+"s": "s-sin-duda-es-el-mejor",
+"src": "pcic"
+},
+{
+"es": "sin descanso",
+"pron": "سين ديسكانسو",
+"pos": "تعبير",
+"ar": "من غير راحة",
+"ex": "Trabajaron sin descanso.",
+"exar": "اشتغلوا من غير راحة.",
+"a": "w-sin-descanso",
+"s": "s-trabajaron-sin-descanso",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-adverbios-1",
+"title": "ظروف 6",
+"intro": "ظروف: بعدين، أسبوعياً، وبالتساوي.",
+"words": [
+{
+"es": "posteriormente",
+"pron": "بوستيريورمينتي",
+"pos": "ظرف",
+"ar": "بعد كده/لاحقاً",
+"ex": "Posteriormente hablamos del tema.",
+"exar": "بعد كده اتكلمنا في الموضوع.",
+"a": "w-posteriormente",
+"s": "s-posteriormente-hablamos-del-tema",
+"src": "pcic"
+},
+{
+"es": "periódicamente",
+"pron": "بيريوديكامينتي",
+"pos": "ظرف",
+"ar": "بشكل دوري",
+"ex": "Revisan el coche periódicamente.",
+"exar": "بيراجعوا العربية بشكل دوري.",
+"a": "w-periodicamente",
+"s": "s-revisan-el-coche-periodicamente",
+"src": "pcic"
+},
+{
+"es": "semanalmente",
+"pron": "سيمانيلمينتي",
+"pos": "ظرف",
+"ar": "أسبوعياً",
+"ex": "Se reúnen semanalmente.",
+"exar": "بيتجمعوا أسبوعياً.",
+"a": "w-semanalmente",
+"s": "s-se-reunen-semanalmente",
+"src": "pcic"
+},
+{
+"es": "quincenal",
+"pron": "كينثينال",
+"pos": "صفة",
+"ar": "كل أسبوعين",
+"ex": "La revista es quincenal.",
+"exar": "المجلة بتطلع كل أسبوعين.",
+"a": "w-quincenal",
+"s": "s-la-revista-es-quincenal",
+"src": "pcic"
+},
+{
+"es": "seguidamente",
+"pron": "سيغيدامينتي",
+"pos": "ظرف",
+"ar": "وعلى طول/تالياً",
+"ex": "Seguidamente, habló el director.",
+"exar": "تالياً اتكلم المدير.",
+"a": "w-seguidamente",
+"s": "s-seguidamente-hablo-el-director",
+"src": "pcic"
+},
+{
+"es": "simultáneamente",
+"pron": "سيمولتانيمينتي",
+"pos": "ظرف",
+"ar": "في نفس اللحظة",
+"ex": "Los dos sonaron simultáneamente.",
+"exar": "الاتنين رنّوا في نفس اللحظة.",
+"a": "w-simultaneamente",
+"s": "s-los-dos-sonaron-simultaneamente",
+"src": "pcic"
+},
+{
+"es": "próximamente",
+"pron": "بروكسيمامينتي",
+"pos": "ظرف",
+"ar": "قريباً",
+"ex": "Próximamente en cines.",
+"exar": "قريباً في السينمات.",
+"a": "w-proximamente",
+"s": "s-proximamente-en-cines",
+"src": "pcic"
+},
+{
+"es": "puntualmente",
+"pron": "بونتوالمنتي",
+"pos": "ظرف",
+"ar": "في الميعاد بالظبط",
+"ex": "Llegó puntualmente a la cita.",
+"exar": "وصل في الميعاد بالظبط.",
+"a": "w-puntualmente",
+"s": "s-llego-puntualmente-a-la-cita",
+"src": "pcic"
+},
+{
+"es": "únicamente",
+"pron": "أونيكامينتي",
+"pos": "ظرف",
+"ar": "فقط",
+"ex": "Únicamente aceptan efectivo.",
+"exar": "بيقبلوا كاش بس.",
+"a": "w-unicamente",
+"s": "s-unicamente-aceptan-efectivo",
+"src": "pcic"
+},
+{
+"es": "y otra vez",
+"pron": "إي أوترا بيز",
+"pos": "تعبير",
+"ar": "وتاني وكتير",
+"ex": "Lo intentó y otra vez falló.",
+"exar": "حاول وتاني فشل.",
+"a": "w-y-otra-vez",
+"s": "s-lo-intento-y-otra-vez-fallo",
 "src": "pcic"
 }
 ]
