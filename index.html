@@ -5,130 +5,20 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f7f6f3">
 <title>من الألف للياء — تعلّم اللغات بالعربي</title>
-<meta name="description" content="تعلّم اللغات بالعربي: الإنجليزي والإسباني من A1 لـ C2 — حروف، كلمات بنطق، قواعد، استماع، محادثة، قراءة وكتابة، اختبارات ومراجعة.">
+<meta name="description" content="تعلّم لغة كاملة بالعربي: كلمات بنطق وصوت، قواعد، استماع، محادثة، قراءة وكتابة، واختبارات مستوى. الإسباني والإنجليزي متاحين دلوقتي، وكل الدروس مفتوحة من أول زيارة.">
 <link rel="stylesheet" href="/assets/css/base.css">
 <link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/v3.css">
 <script src="/assets/js/theme.js"></script>
-</head>
-<body>
-<div class="wrap">
-
-  <div class="top">
-    <a class="brand" href="/"><span class="mark">أ–ي</span><span data-site-name>من الألف للياء</span></a>
-    <nav class="nav">
-      <a href="/en/">الإنجليزي</a>
-      <a href="/es/">الإسباني</a>
-    </nav>
-    <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الداكن">
-      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-    </button>
-  </div>
-  <div class="hero2">
-    <div class="heroL">
-      <h1>تعلّم لغة كاملة، من أول حرف</h1>
-      <p class="lead">كل الدروس مفتوحة من أول زيارة: حروف ونطق، كلمات بصوت وفلاش كاردز، قواعد، استماع، محادثة، قراءة وكتابة، اختبارات ومراجعة. اختار لغتك وابدأ من أي مكان.</p>
-    </div>
-    <div id="cont"></div>
-  </div>
-
-  <h2 class="sec">تقدّمك <small id="prog-note">على الجهاز ده بس</small></h2>
-  <div class="stats" id="stats"></div>
-
-  <h2 class="sec">اللغات <small>اختار اللي تحبه</small></h2>
-  <div class="langs" id="langs"></div>
-
-  <footer class="site">
-    <a id="f-channel" href="#">قناة اليوتيوب</a>
-    <a id="f-repo" href="#">المشروع على GitHub</a>
-    <span>© <span id="f-year">2026</span> <span data-site-name>من الألف للياء</span></span>
-  </footer>
-</div>
-
 <script src="/assets/js/site.js"></script>
 <script src="/assets/js/progress.js"></script>
-<script>
-(function(){
-  var NAME=(window.EAZ&&EAZ.name)||'من الألف للياء';
-  document.querySelectorAll('[data-site-name]').forEach(function(el){el.textContent=NAME});
-  document.title='تعلّم اللغات بالعربي — '+NAME;
-  var ch=document.getElementById('f-channel'), rp=document.getElementById('f-repo');
-  if(window.EAZ&&EAZ.channel)ch.href=EAZ.channel;
-  if(window.EAZ&&EAZ.repo)rp.href=EAZ.repo;
-  document.getElementById('f-year').textContent=new Date().getFullYear();
-
-  /* old English deep links (#abc, #t/xxx, #lv/A1 ...) still land on the English section */
-  if(location.hash&&/^#(l|t|g|lv|w|map|test|abc|vocab|gram)(\/|$)/.test(location.hash)){location.replace('/en/'+location.hash);return}
-
-  var LANGS=[
-    {id:'en',name:'إنجليزي',latin:'English',href:'/en/',prefix:'/data/words-',case:'up',
-     meta:'حروف، كلمات، قواعد، واختبار مستوى',sections:['test','abc','vocab','gram'],of:4},
-    {id:'es',name:'إسباني',latin:'Español',href:'/es/',prefix:'/es/data/words-es-',case:'low',
-     meta:'تسع أقسام: حروف، كلمات، قواعد، استماع، محادثة، قراءة وكتابة، اختبارات، مراجعة',sections:['test','abc','vocab','gram','listen','speak','read','quiz'],of:9},
-    {id:'it',name:'إيطالي',latin:'Italiano',soon:true,meta:'هيبدأ بعد ما الإسباني يخلص'},
-    {id:'de',name:'ألماني',latin:'Deutsch',soon:true,meta:'في الخطة، مش متاح دلوقتي'},
-    {id:'tr',name:'تركي',latin:'Türkçe',soon:true,meta:'في الخطة، مش متاح دلوقتي'}
-  ];
-  var LV=['A1','A2','B1','B2','C1','C2'];
-
-  function hasLevel(l,code){
-    var f=l.prefix+(l.case==='up'?code:code.toLowerCase())+'.json';
-    return fetch(f,{method:'HEAD'}).then(function(r){return r.ok}).catch(function(){return false});
-  }
-  function levelText(found){
-    if(!found.length)return 'لسه';
-    var a=found[0],b=found[found.length-1];
-    return a===b?a:a+' → '+b;
-  }
-  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-
-  /* language cards */
-  var box=document.getElementById('langs');
-  LANGS.forEach(function(l){
-    var el=document.createElement('a');
-    el.className='lang'+(l.soon?' soon':'');
-    el.href=l.soon?'#':l.href;
-    if(l.soon)el.setAttribute('aria-disabled','true');
-    var ar=(window.EAZ&&EAZ.ar)||function(x){return x};
-    var n=l.soon?0:(window.EazProgress?EazProgress.countIn(l.id,l.sections):0);
-    var pct=l.soon||!l.of?0:Math.round(100*n/l.of);
-    el.innerHTML='<span class="glyph">'+l.id.toUpperCase()+'</span><span class="body">'+
-      '<span class="name">'+esc(l.name)+' <em>'+esc(l.latin)+'</em> <span class="tag'+(l.soon?'':' live')+'">'+(l.soon?'قريبًا':'متاح')+'</span></span>'+
-      '<span class="meta" data-meta>'+esc(l.meta)+'</span>'+
-      (l.soon?'':'<span class="prog"><span class="bar"><i style="width:'+pct+'%"></i></span><small>'+ar(n)+' من '+ar(l.of)+' أقسام</small></span>')+
-      '</span>';
-    box.appendChild(el);
-    if(l.soon)return;
-    Promise.all(LV.map(function(c){return hasLevel(l,c)})).then(function(ok){
-      var found=LV.filter(function(c,i){return ok[i]});
-      var m=el.querySelector('[data-meta]');
-      m.textContent=found.length?(levelText(found)+' · '+l.meta):'لسه مفيش محتوى';
-    });
-  });
-
-  /* continue card */
-  var last=window.EazProgress?EazProgress.last():null;
-  var cont=document.getElementById('cont');
-  if(last&&last.href&&last.lang!=='hub'){
-    var lg=LANGS.filter(function(x){return x.id===last.lang})[0];
-    var when='';
-    try{when=new Date(last.ts).toLocaleString('ar-EG',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}catch(e){}
-    cont.innerHTML='<a class="cont" href="'+esc(last.href)+'">'+
-      '<div class="row"><span class="pill">'+esc(lg?lg.name:last.lang)+'</span>'+(when?'<span class="pill">آخر مرة: '+esc(when)+'</span>':'')+'</div>'+
-      '<h2>كمّل من حيث وقفت</h2><p>'+esc(last.title||'آخر صفحة فتحتها')+'</p>'+
-      '<span class="go">كمّل</span></a>';
-  }
-
-  /* stats */
-  var st=document.getElementById('stats');
-  var nSec=window.EazProgress?EazProgress.totalSections():0;
-  var nLang=window.EazProgress?EazProgress.languagesStarted():0;
-  var ar2=(window.EAZ&&EAZ.ar)||function(x){return x};
-  st.innerHTML='<div class="stat"><b>'+ar2(nSec)+'</b><span>قسم فتحته</span></div>'+
-    '<div class="stat"><b>'+ar2(nLang)+'</b><span>لغة بدأتها</span></div>'+
-    '<div class="stat"><b>'+ar2(LANGS.filter(function(l){return !l.soon}).length)+'</b><span>لغة متاحة</span></div>'+
-    '<div class="stat"><b>'+ar2(LANGS.filter(function(l){return l.soon}).length)+'</b><span>لغة في الطريق</span></div>';
-})();
-</script>
+</head>
+<body>
+<div id="root">
+  <noscript><div class="wrap"><h1>اختار لغتك</h1>
+  <p><a href="/es/">الإسباني</a> · <a href="/en/">الإنجليزي</a></p></div></noscript>
+</div>
+<script src="/assets/js/v3.js"></script>
+<script>V3.home(document.getElementById('root'));</script>
 </body>
 </html>
