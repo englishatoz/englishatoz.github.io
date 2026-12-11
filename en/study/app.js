@@ -1,6 +1,6 @@
 /* English from zero — Arabic-taught English course. Mirrors the Spanish section shell. */
 (function(){
-var KEY='es-atoz.v1', app=document.getElementById('app'), cur=null, DB={}, curAudio=null;
+var KEY='eng-atoz.v2', app=document.getElementById('app'), cur=null, DB={}, curAudio=null;
 var LV=['A1','A2','B1','B2','C1','C2'];
 var LVNAME={A1:'مبتدئ',A2:'ابتدائي',B1:'متوسط',B2:'متوسط عالي',C1:'متقدم',C2:'إتقان'};
 var READY={};   // which levels actually have any content, computed from the loaded data
@@ -103,7 +103,7 @@ pages.home=function(){
   var words=(DB.vocab||[]).reduce(function(a,t){return a+t.words.length},0);
   var topics=(DB.vocab||[]).length;
   var last=(window.EazProgress?EazProgress.last():null);
-  var canCont=!!(last&&last.lang==='es'&&last.href&&last.section&&last.section!=='home');
+  var canCont=!!(last&&last.lang==='en'&&last.href&&last.section&&last.section!=='home');
   h+='<div class="langhead"><div class="row1"><span class="glyph">EN</span><div><h1>إنجليزي</h1><div class="latin">English from zero</div></div></div>'+
      '<p class="lead">من الصفر للإتقان، بالعربي. كل الأقسام مفتوحة من أول زيارة، والشرح كله بالمصري.</p>'+
      '<div class="bar"><i style="width:'+pct+'%"></i></div>'+
@@ -554,7 +554,7 @@ function route(){
   else r=notFound();
   var html=typeof r==='string'?r:r.html;
   app.innerHTML=top()+html;
-  try{if(window.EazProgress)EazProgress.visit('es',a||'home',SECNAME[a]?(SECNAME[a]+(a==='lv'&&b?' '+b:'')):'قسم')}catch(e){}
+  try{if(window.EazProgress)EazProgress.visit('en',a||'home',SECNAME[a]?(SECNAME[a]+(a==='lv'&&b?' '+b:'')):'قسم')}catch(e){}
   window.scrollTo(0,0);
   if(r&&r.after)r.after();
 }
