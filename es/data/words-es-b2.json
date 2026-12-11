@@ -27,7 +27,8 @@
 "batch 16 (PCIC B2 remaining collocations): 9 topics, 106 words. total 1888",
 "batch 17 (PCIC B2 remaining collocations): 8 topics, 84 words. total 1972",
 "batch 17b (PCIC B2 remaining collocations): 2 topics, 12 words. total 1984",
-"batch 18 (PCIC B2 remaining collocations): 10 topics, 107 words. total 2091"
+"batch 18 (PCIC B2 remaining collocations): 10 topics, 107 words. total 2091",
+"batch 19 (PCIC B2: sociedad, ciencia, trabajo, medios, caracter, tiempo, expresiones, creencias, cosmetica): 9 topics, 117 words. total 2208"
 ],
 "topics": [
 {
@@ -24364,6 +24365,1356 @@
 "exar": "حاول وتاني فشل.",
 "a": "w-y-otra-vez",
 "s": "s-lo-intento-y-otra-vez-fallo",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-sociedad-2",
+"title": "مجتمع وسكان 2",
+"intro": "كلام السكان والمجتمع: زيادة سكانية، خدمة عسكرية، وتوائم تلاتة.",
+"words": [
+{
+"es": "la superpoblación",
+"pron": "لا سوبيربوبلاسيون",
+"pos": "اسم",
+"ar": "الزيادة السكانية المفرطة",
+"ex": "La superpoblación agrava la falta de agua.",
+"exar": "الزيادة السكانية بتزوّد مشكلة نقص المية.",
+"a": "w-la-superpoblacion",
+"s": "s-la-superpoblacion-agrava-la-falta-de-agua",
+"src": "pcic"
+},
+{
+"es": "habitantes por metro cuadrado",
+"pron": "أبيتانتيسبور ميترو كوادرادو",
+"pos": "تعبير",
+"ar": "نسمة لكل متر مربع",
+"ex": "La ciudad tiene veinte mil habitantes por metro cuadrado.",
+"exar": "المدينة فيها عشرين ألف نسمة لكل متر مربع.",
+"a": "w-habitantes-por-metro-cuadrado",
+"s": "s-la-ciudad-tiene-veinte-mil-habitantes-por-metro-cuadrado",
+"src": "pcic"
+},
+{
+"es": "el servicio militar",
+"pron": "إل سيربيثيو ميليتار",
+"pos": "تعبير",
+"ar": "الخدمة العسكرية",
+"ex": "Hizo el servicio militar a los veinte años.",
+"exar": "عمل الخدمة العسكرية وهو عنده عشرين سنة.",
+"a": "w-el-servicio-militar",
+"s": "s-hizo-el-servicio-militar-a-los-veinte-anos",
+"src": "pcic"
+},
+{
+"es": "la preadolescencia",
+"pron": "لا بريأدوليسثينثيا",
+"pos": "اسم",
+"ar": "مرحلة ما قبل المراهقة",
+"ex": "La preadolescencia trae muchos cambios.",
+"exar": "مرحلة ما قبل المراهقة فيها تغييرات كتير.",
+"a": "w-la-preadolescencia",
+"s": "s-la-preadolescencia-trae-muchos-cambios",
+"src": "pcic"
+},
+{
+"es": "el niño probeta",
+"pron": "إل نينيو بروبيتا",
+"pos": "تعبير",
+"ar": "طفل الأنبوب",
+"ex": "El niño probeta nació en 1978.",
+"exar": "طفل الأنبوب اتولد سنة 1978.",
+"a": "w-el-nino-probeta",
+"s": "s-el-nino-probeta-nacio-en-1978",
+"src": "pcic"
+},
+{
+"es": "los trillizos",
+"pron": "لوس ترييّيثوس",
+"pos": "اسم",
+"ar": "التوائم التلاتة",
+"ex": "Tuvieron trillizos en el mismo parto.",
+"exar": "خلفوا توائم تلاتة في نفس الولادة.",
+"a": "w-los-trillizos",
+"s": "s-tuvieron-trillizos-en-el-mismo-parto",
+"src": "pcic"
+},
+{
+"es": "tutear",
+"pron": "توتيار",
+"pos": "فعل",
+"ar": "يقول له أنت بدل حضرتك",
+"ex": "No me tutees, somos desconocidos.",
+"exar": "ماتقولّيش أنت، إحنا مانعرفش بعض.",
+"a": "w-tutear",
+"s": "s-no-me-tutees-somos-desconocidos",
+"src": "pcic"
+},
+{
+"es": "la rebeldía",
+"pron": "لا ريبيلديا",
+"pos": "اسم",
+"ar": "التمرد",
+"ex": "Su rebeldía preocupaba a los profesores.",
+"exar": "تمرده كان بيقلق المدرسين.",
+"a": "w-la-rebeldia",
+"s": "s-su-rebeldia-preocupaba-a-los-profesores",
+"src": "pcic"
+},
+{
+"es": "la valentía",
+"pron": "لا بالينتيا",
+"pos": "اسم",
+"ar": "الشجاعة",
+"ex": "Admiro la valentía de esa mujer.",
+"exar": "أنا معجب بشجاعة الست دي.",
+"a": "w-la-valentia",
+"s": "s-admiro-la-valentia-de-esa-mujer",
+"src": "pcic"
+},
+{
+"es": "la compasión",
+"pron": "لا كومباسيون",
+"pos": "اسم",
+"ar": "الرحمة والشفقة",
+"ex": "Habló con compasión de los refugiados.",
+"exar": "اتكلم برحمة عن اللاجئين.",
+"a": "w-la-compasion",
+"s": "s-hablo-con-compasion-de-los-refugiados",
+"src": "pcic"
+},
+{
+"es": "solidario",
+"pron": "سوليداريو",
+"pos": "صفة",
+"ar": "متضامن",
+"ex": "Es muy solidario con los vecinos.",
+"exar": "هو متضامن جداً مع الجيران.",
+"a": "w-solidario",
+"s": "s-es-muy-solidario-con-los-vecinos",
+"src": "pcic"
+},
+{
+"es": "resignado",
+"pron": "ريسنيادو",
+"pos": "صفة",
+"ar": "مستسلم للأمر",
+"ex": "Se quedó resignado con la decisión.",
+"exar": "اتقبل القرار وهو مستسلم.",
+"a": "w-resignado",
+"s": "s-se-quedo-resignado-con-la-decision",
+"src": "pcic"
+},
+{
+"es": "pensativo",
+"pron": "بنساتيبو",
+"pos": "صفة",
+"ar": "سرحان ومفكر",
+"ex": "Estaba pensativo toda la tarde.",
+"exar": "كان سرحان طول بعد الضهر.",
+"a": "w-pensativo",
+"s": "s-estaba-pensativo-toda-la-tarde",
+"src": "pcic"
+},
+{
+"es": "la zona nudista",
+"pron": "لا ثونا نوديستا",
+"pos": "تعبير",
+"ar": "منطقة العراة",
+"ex": "Prohibieron bañarse fuera de la zona nudista.",
+"exar": "منعوا السباحة بره منطقة العراة.",
+"a": "w-la-zona-nudista",
+"s": "s-prohibieron-banarse-fuera-de-la-zona-nudista",
+"src": "pcic"
+},
+{
+"es": "la procesión",
+"pron": "لا بروثيسيون",
+"pos": "اسم",
+"ar": "الموكب الديني",
+"ex": "La procesión pasó por la calle Mayor.",
+"exar": "الموكب الديني عدى من شارع مايور.",
+"a": "w-la-procesion",
+"s": "s-la-procesion-paso-por-la-calle-mayor",
+"src": "pcic"
+},
+{
+"es": "la clínica veterinaria",
+"pron": "لا كلينيكا بيتريناريا",
+"pos": "تعبير",
+"ar": "العيادة البيطرية",
+"ex": "Llevó al perro a la clínica veterinaria.",
+"exar": "ودّى الكلب للعيادة البيطرية.",
+"a": "w-la-clinica-veterinaria",
+"s": "s-llevo-al-perro-a-la-clinica-veterinaria",
+"src": "pcic"
+},
+{
+"es": "el ganado",
+"pron": "إل غانادو",
+"pos": "اسم",
+"ar": "المواشي",
+"ex": "El ganado bebe en el río.",
+"exar": "المواشي بتشرب من النهر.",
+"a": "w-el-ganado",
+"s": "s-el-ganado-bebe-en-el-rio",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-ciencia-1",
+"title": "علوم وبيئة 1",
+"intro": "كلام العلوم: موارد طبيعية، تقنيات حديثة، ومشاكل البيئة.",
+"words": [
+{
+"es": "el problema medioambiental",
+"pron": "إل بروبليما ميديوأمبيينتال",
+"pos": "تعبير",
+"ar": "المشكلة البيئية",
+"ex": "El reciclaje reduce el problema medioambiental.",
+"exar": "إعادة التدوير بتقلل المشكلة البيئية.",
+"a": "w-el-problema-medioambiental",
+"s": "s-el-reciclaje-reduce-el-problema-medioambiental",
+"src": "pcic"
+},
+{
+"es": "los recursos naturales",
+"pron": "لوس ريكورسوس ناتوراليس",
+"pos": "تعبير",
+"ar": "الموارد الطبيعية",
+"ex": "El país vive de sus recursos naturales.",
+"exar": "البلد عايش على موارده الطبيعية.",
+"a": "w-los-recursos-naturales",
+"s": "s-el-pais-vive-de-sus-recursos-naturales",
+"src": "pcic"
+},
+{
+"es": "las nuevas tecnologías",
+"pron": "لاس نويفاس تيكنولوخياس",
+"pos": "تعبير",
+"ar": "التقنيات الحديثة",
+"ex": "Las nuevas tecnologías cambian el trabajo.",
+"exar": "التقنيات الحديثة بتغيّر الشغل.",
+"a": "w-las-nuevas-tecnologias",
+"s": "s-las-nuevas-tecnologias-cambian-el-trabajo",
+"src": "pcic"
+},
+{
+"es": "la videoconferencia",
+"pron": "لا بيديوكونفيرينثيا",
+"pos": "اسم",
+"ar": "اجتماع الفيديو",
+"ex": "La reunión será por videoconferencia.",
+"exar": "الاجتماع هيبقى بالفيديو.",
+"a": "w-la-videoconferencia",
+"s": "s-la-reunion-sera-por-videoconferencia",
+"src": "pcic"
+},
+{
+"es": "la comunicación a través del ordenador",
+"pron": "لا كومونيكاثيون أترابيس ديل أوردينادور",
+"pos": "تعبير",
+"ar": "التواصل عن طريق الكمبيوتر",
+"ex": "La comunicación a través del ordenador ahorra viajes.",
+"exar": "التواصل عن طريق الكمبيوتر بيوفّر سفر.",
+"a": "w-la-comunicacion-a-traves-del-ordenador",
+"s": "s-la-comunicacion-a-traves-del-ordenador-ahorra-viajes",
+"src": "pcic"
+},
+{
+"es": "la revolución industrial",
+"pron": "لا ريبولوثيون إندوستريال",
+"pos": "تعبير",
+"ar": "الثورة الصناعية",
+"ex": "La revolución industrial empezó en Inglaterra.",
+"exar": "الثورة الصناعية بدأت في إنجلترا.",
+"a": "w-la-revolucion-industrial",
+"s": "s-la-revolucion-industrial-empezo-en-inglaterra",
+"src": "pcic"
+},
+{
+"es": "genético",
+"pron": "خينيتيكو",
+"pos": "صفة",
+"ar": "وراثي جيني",
+"ex": "El estudio genético salió normal.",
+"exar": "التحليل الوراثي طلع طبيعي.",
+"a": "w-genetico",
+"s": "s-el-estudio-genetico-salio-normal",
+"src": "pcic"
+},
+{
+"es": "cíclico",
+"pron": "ثيكليكو",
+"pos": "صفة",
+"ar": "دوري متكرر",
+"ex": "La crisis es cíclica en ese sector.",
+"exar": "الأزمة دورية في القطاع ده.",
+"a": "w-ciclico",
+"s": "s-la-crisis-es-ciclica-en-ese-sector",
+"src": "pcic"
+},
+{
+"es": "ecuatorial",
+"pron": "إكواتوريال",
+"pos": "صفة",
+"ar": "استوائي",
+"ex": "El clima ecuatorial es muy húmedo.",
+"exar": "المناخ الاستوائي رطب جداً.",
+"a": "w-ecuatorial",
+"s": "s-el-clima-ecuatorial-es-muy-humedo",
+"src": "pcic"
+},
+{
+"es": "proporcional",
+"pron": "بروبورثيونال",
+"pos": "صفة",
+"ar": "متناسب",
+"ex": "El sueldo es proporcional a las horas.",
+"exar": "المرتب متناسب مع الساعات.",
+"a": "w-proporcional",
+"s": "s-el-sueldo-es-proporcional-a-las-horas",
+"src": "pcic"
+},
+{
+"es": "proporcionalmente",
+"pron": "بروبورثيونالمنتي",
+"pos": "ظرف",
+"ar": "بشكل متناسب",
+"ex": "Subió proporcionalmente con la inflación.",
+"exar": "زاد بشكل متناسب مع التضخم.",
+"a": "w-proporcionalmente",
+"s": "s-subio-proporcionalmente-con-la-inflacion",
+"src": "pcic"
+},
+{
+"es": "la proporción",
+"pron": "لا بروبورثيون",
+"pos": "اسم",
+"ar": "النسبة",
+"ex": "Guarda la proporción de agua y arroz.",
+"exar": "حافظ على نسبة المية للرز.",
+"a": "w-la-proporcion",
+"s": "s-guarda-la-proporcion-de-agua-y-arroz",
+"src": "pcic"
+},
+{
+"es": "el relámpago",
+"pron": "إل ريلامباغو",
+"pos": "اسم",
+"ar": "البرق",
+"ex": "Un relámpago iluminó todo el cielo.",
+"exar": "برق نوّر السما كلها.",
+"a": "w-el-relampago",
+"s": "s-un-relampago-ilumino-todo-el-cielo",
+"src": "pcic"
+},
+{
+"es": "ver con rayos X",
+"pron": "بير كون رايوس إكيس",
+"pos": "تعبير",
+"ar": "يشوف بأشعة إكس",
+"ex": "El médico quiere ver con rayos X la pierna.",
+"exar": "الدكتور عايز يشوف الرجل بأشعة إكس.",
+"a": "w-ver-con-rayos-x",
+"s": "s-el-medico-quiere-ver-con-rayos-x-la-pierna",
+"src": "pcic"
+},
+{
+"es": "el retrato robot",
+"pron": "إل ريتيراتو روبوت",
+"pos": "تعبير",
+"ar": "الصورة التقريبية للمشتبه فيه",
+"ex": "La policía difundió un retrato robot.",
+"exar": "الشرطة نشرت صورة تقريبية.",
+"a": "w-el-retrato-robot",
+"s": "s-la-policia-difundio-un-retrato-robot",
+"src": "pcic"
+},
+{
+"es": "el retroproyector",
+"pron": "إل ريتوبرويتكتور",
+"pos": "اسم",
+"ar": "جهاز العرض العلوي",
+"ex": "El retroproyector no funciona en esta aula.",
+"exar": "جهاز العرض مش شغال في القاعة دي.",
+"a": "w-el-retroproyector",
+"s": "s-el-retroproyector-no-funciona-en-esta-aula",
+"src": "pcic"
+},
+{
+"es": "óptico",
+"pron": "أوبتيكو",
+"pos": "صفة",
+"ar": "بصري",
+"ex": "El nervio óptico transmite la imagen.",
+"exar": "العصب البصري بينقل الصورة.",
+"a": "w-optico",
+"s": "s-el-nervio-optico-transmite-la-imagen",
+"src": "pcic"
+},
+{
+"es": "elástico",
+"pron": "إلاستيكو",
+"pos": "صفة",
+"ar": "مطاطي مرن",
+"ex": "El pantalón tiene la cintura elástica.",
+"exar": "البنطلون فيه وسط مطاطي.",
+"a": "w-elastico",
+"s": "s-el-pantalon-tiene-la-cintura-elastica",
+"src": "pcic"
+},
+{
+"es": "rígido",
+"pron": "ريخيدو",
+"pos": "صفة",
+"ar": "جامد صارم",
+"ex": "El reglamento es demasiado rígido.",
+"exar": "اللوايح جامدة زيادة عن اللزوم.",
+"a": "w-rigido",
+"s": "s-el-reglamento-es-demasiado-rigido",
+"src": "pcic"
+},
+{
+"es": "la rigidez",
+"pron": "لا ريخيديث",
+"pos": "اسم",
+"ar": "الجمود والصلابة",
+"ex": "La rigidez del horario molesta a todos.",
+"exar": "جمود المواعيد بيضايق الكل.",
+"a": "w-la-rigidez",
+"s": "s-la-rigidez-del-horario-molesta-a-todos",
+"src": "pcic"
+},
+{
+"es": "la solidez",
+"pron": "لا سوليديث",
+"pos": "اسم",
+"ar": "المتانة",
+"ex": "Comprobaron la solidez del edificio.",
+"exar": "اتأكدوا من متانة المبنى.",
+"a": "w-la-solidez",
+"s": "s-comprobaron-la-solidez-del-edificio",
+"src": "pcic"
+},
+{
+"es": "textil",
+"pron": "تيكستيل",
+"pos": "صفة",
+"ar": "خاص بالمنسوجات",
+"ex": "Trabaja en la industria textil.",
+"exar": "بيشتغل في صناعة المنسوجات.",
+"a": "w-textil",
+"s": "s-trabaja-en-la-industria-textil",
+"src": "pcic"
+},
+{
+"es": "plastificado",
+"pron": "بلاستيفيكادو",
+"pos": "صفة",
+"ar": "مغلّف بالبلاستيك",
+"ex": "El carné va plastificado.",
+"exar": "الكرنيه مغلّف بلاستيك.",
+"a": "w-plastificado",
+"s": "s-el-carne-va-plastificado",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-trabajo-3",
+"title": "شغل ومصالح 3",
+"intro": "كلام الشغل: مكتب العمل، التأمينات، والشغل الحر.",
+"words": [
+{
+"es": "la ocupación",
+"pron": "لا أوكوباثيون",
+"pos": "اسم",
+"ar": "الوظيفة والانشغال",
+"ex": "Su ocupación principal es profesora.",
+"exar": "وظيفتها الأساسية مدرّسة.",
+"a": "w-la-ocupacion",
+"s": "s-su-ocupacion-principal-es-profesora",
+"src": "pcic"
+},
+{
+"es": "la oficina del INEM",
+"pron": "لا أوفيثينا ديل إينيم",
+"pos": "تعبير",
+"ar": "مكتب العمل في إسبانيا",
+"ex": "Fue a la oficina del INEM a pedir cita.",
+"exar": "راح مكتب العمل يطلب ميعاد.",
+"a": "w-la-oficina-del-inem",
+"s": "s-fue-a-la-oficina-del-inem-a-pedir-cita",
+"src": "pcic"
+},
+{
+"es": "la cotización a la seguridad social",
+"pron": "لا كوتيثاثيون ألا سيغوريداد سوثيال",
+"pos": "تعبير",
+"ar": "الاشتراك في التأمينات",
+"ex": "La empresa paga la cotización a la seguridad social.",
+"exar": "الشركة بتدفع الاشتراك في التأمينات.",
+"a": "w-la-cotizacion-a-la-seguridad-social",
+"s": "s-la-empresa-paga-la-cotizacion-a-la-seguridad-social",
+"src": "pcic"
+},
+{
+"es": "el trabajador en prácticas",
+"pron": "إل تراباخادور إن براكتيكاس",
+"pos": "تعبير",
+"ar": "المتدرب في الشغل",
+"ex": "El trabajador en prácticas cobra poco.",
+"exar": "المتدرب بياخد قليل.",
+"a": "w-el-trabajador-en-practicas",
+"s": "s-el-trabajador-en-practicas-cobra-poco",
+"src": "pcic"
+},
+{
+"es": "trabajar como autónomo",
+"pron": "تراباخار كومو أوتونومو",
+"pos": "تعبير",
+"ar": "يشتغل لحسابه",
+"ex": "Prefiero trabajar como autónomo.",
+"exar": "أنا أفضل أشتغل لحسابي.",
+"a": "w-trabajar-como-autonomo",
+"s": "s-prefiero-trabajar-como-autonomo",
+"src": "pcic"
+},
+{
+"es": "tener un empleo",
+"pron": "تينير أون إمبلير",
+"pos": "تعبير",
+"ar": "يكون عنده شغل",
+"ex": "Necesita tener un empleo fijo.",
+"exar": "محتاج يكون عنده شغل ثابت.",
+"a": "w-tener-un-empleo",
+"s": "s-necesita-tener-un-empleo-fijo",
+"src": "pcic"
+},
+{
+"es": "el cartero comercial",
+"pron": "إل كارتيبو كوميرثيال",
+"pos": "تعبير",
+"ar": "موزّع الدعاية التجارية",
+"ex": "El cartero comercial deja publicidad en los buzones.",
+"exar": "موزّع الدعاية بيسيب إعلانات في الصناديق.",
+"a": "w-el-cartero-comercial",
+"s": "s-el-cartero-comercial-deja-publicidad-en-los-buzones",
+"src": "pcic"
+},
+{
+"es": "titularse",
+"pron": "تيتولارسي",
+"pos": "فعل",
+"ar": "يتخرّج وياخد شهادة",
+"ex": "Se tituló en Derecho en 2010.",
+"exar": "اتخرج في الحقوق سنة 2010.",
+"a": "w-titularse",
+"s": "s-se-titulo-en-derecho-en-2010",
+"src": "pcic"
+},
+{
+"es": "territorial",
+"pron": "تيريتوريال",
+"pos": "صفة",
+"ar": "إقليمي",
+"ex": "La ley territorial cambió este año.",
+"exar": "القانون الإقليمي اتغير السنة دي.",
+"a": "w-territorial",
+"s": "s-la-ley-territorial-cambio-este-ano",
+"src": "pcic"
+},
+{
+"es": "la procedencia",
+"pron": "لا بروثيدينثيا",
+"pos": "اسم",
+"ar": "المصدر والمنشأ",
+"ex": "Indica la procedencia del producto.",
+"exar": "اكتب مصدر المنتج.",
+"a": "w-la-procedencia",
+"s": "s-indica-la-procedencia-del-producto",
+"src": "pcic"
+},
+{
+"es": "el proyecto futuro",
+"pron": "إل برويكتو فوتورو",
+"pos": "تعبير",
+"ar": "مشروع المستقبل",
+"ex": "Su proyecto futuro es abrir un taller.",
+"exar": "مشروعه للمستقبل إنه يفتح ورشة.",
+"a": "w-el-proyecto-futuro",
+"s": "s-su-proyecto-futuro-es-abrir-un-taller",
+"src": "pcic"
+},
+{
+"es": "la orientación",
+"pron": "لا أوريينتاثيون",
+"pos": "اسم",
+"ar": "التوجيه",
+"ex": "Pidió orientación al profesor.",
+"exar": "طلب توجيه من المدرّس.",
+"a": "w-la-orientacion",
+"s": "s-pidio-orientacion-al-profesor",
+"src": "pcic"
+},
+{
+"es": "orientado",
+"pron": "أوريينتادو",
+"pos": "صفة",
+"ar": "موجّه",
+"ex": "Es un curso orientado al trabajo.",
+"exar": "ده كورس موجّه للشغل.",
+"a": "w-orientado",
+"s": "s-es-un-curso-orientado-al-trabajo",
+"src": "pcic"
+},
+{
+"es": "la profesionalidad",
+"pron": "لا بروفيسيوناليداد",
+"pos": "اسم",
+"ar": "الاحترافية",
+"ex": "Todos destacan su profesionalidad.",
+"exar": "الكل بيشيد باحترافيتها.",
+"a": "w-la-profesionalidad",
+"s": "s-todos-destacan-su-profesionalidad",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-medios-2",
+"title": "إعلام وترفيه 2",
+"intro": "كلام التلفزيون والسينما والصحافة: المشاهد، اللقطة القريبة، والبازل.",
+"words": [
+{
+"es": "el telespectador",
+"pron": "تيليسسبكتادور",
+"pos": "اسم",
+"ar": "المشاهد التلفزيوني",
+"ex": "El telespectador cambió de canal.",
+"exar": "المشاهد غيّر القناة.",
+"a": "w-el-telespectador",
+"s": "s-el-telespectador-cambio-de-canal",
+"src": "pcic"
+},
+{
+"es": "el teleadicto",
+"pron": "تيليأديكتو",
+"pos": "اسم",
+"ar": "مدمن التلفزيون",
+"ex": "Es un teleadicto: ve la tele todo el día.",
+"exar": "هو مدمن تلفزيون: بيتفرج طول اليوم.",
+"a": "w-el-teleadicto",
+"s": "s-es-un-teleadicto-ve-la-tele-todo-el-dia",
+"src": "pcic"
+},
+{
+"es": "zapear",
+"pron": "ثابيار",
+"pos": "فعل",
+"ar": "يتنقل بين القنوات",
+"ex": "Zapeo cuando hay anuncios.",
+"exar": "بتنقل بين القنوات لما تيجي الإعلانات.",
+"a": "w-zapear",
+"s": "s-zapeo-cuando-hay-anuncios",
+"src": "pcic"
+},
+{
+"es": "el primer plano",
+"pron": "إل بريمير بلانو",
+"pos": "تعبير",
+"ar": "اللقطة القريبة",
+"ex": "La película acaba con un primer plano.",
+"exar": "الفيلم بيخلص بلقطة قريبة.",
+"a": "w-el-primer-plano",
+"s": "s-la-pelicula-acaba-con-un-primer-plano",
+"src": "pcic"
+},
+{
+"es": "la primera página",
+"pron": "لا بريميرا باخينا",
+"pos": "تعبير",
+"ar": "الصفحة الأولى",
+"ex": "La noticia salió en primera página.",
+"exar": "الخبر طلع في الصفحة الأولى.",
+"a": "w-la-primera-pagina",
+"s": "s-la-noticia-salio-en-primera-pagina",
+"src": "pcic"
+},
+{
+"es": "el subtítulo",
+"pron": "إل سوبتيتولو",
+"pos": "اسم",
+"ar": "الترجمة المكتوبة والعنوان الفرعي",
+"ex": "Pon los subtítulos en español.",
+"exar": "حط الترجمة بالإسباني.",
+"a": "w-el-subtitulo",
+"s": "s-pon-los-subtitulos-en-espanol",
+"src": "pcic"
+},
+{
+"es": "el periódico",
+"pron": "إل بيريوديكو",
+"pos": "اسم",
+"ar": "الجريدة",
+"ex": "Lee el periódico cada mañana.",
+"exar": "بيقرا الجريدة كل صباح.",
+"a": "w-el-periodico",
+"s": "s-lee-el-periodico-cada-manana",
+"src": "pcic"
+},
+{
+"es": "el parte meteorológico",
+"pron": "إل بارتي ميتيورولوخيكو",
+"pos": "تعبير",
+"ar": "نشرة الأحوال الجوية",
+"ex": "El parte meteorológico anuncia lluvia.",
+"exar": "نشرة الجو بتقول في مطر.",
+"a": "w-el-parte-meteorologico",
+"s": "s-el-parte-meteorologico-anuncia-lluvia",
+"src": "pcic"
+},
+{
+"es": "la representación teatral",
+"pron": "لا ريبريسنتاثيون تياترال",
+"pos": "تعبير",
+"ar": "العرض المسرحي",
+"ex": "La representación teatral duró dos horas.",
+"exar": "العرض المسرحي طول ساعتين.",
+"a": "w-la-representacion-teatral",
+"s": "s-la-representacion-teatral-duro-dos-horas",
+"src": "pcic"
+},
+{
+"es": "el espectáculo apto",
+"pron": "إل إسبكتاكولو أبتو",
+"pos": "تعبير",
+"ar": "عرض مناسب لكل الأعمار",
+"ex": "Es un espectáculo apto para niños.",
+"exar": "ده عرض مناسب للأطفال.",
+"a": "w-el-espectaculo-apto",
+"s": "s-es-un-espectaculo-apto-para-ninos",
+"src": "pcic"
+},
+{
+"es": "resolver pasatiempos",
+"pron": "ريسولبير باساتيمبوس",
+"pos": "تعبير",
+"ar": "يحل الألغاز والكلمات المتقاطعة",
+"ex": "Resuelve pasatiempos en el tren.",
+"exar": "بيحل الكلمات المتقاطعة في القطر.",
+"a": "w-resolver-pasatiempos",
+"s": "s-resuelve-pasatiempos-en-el-tren",
+"src": "pcic"
+},
+{
+"es": "el puzle",
+"pron": "إل بوزلي",
+"pos": "اسم",
+"ar": "البازل",
+"ex": "Terminamos el puzle de mil piezas.",
+"exar": "خلصنا بازل الألف قطعة.",
+"a": "w-el-puzle",
+"s": "s-terminamos-el-puzle-de-mil-piezas",
+"src": "pcic"
+},
+{
+"es": "la olimpiada",
+"pron": "لا أوليمبيادا",
+"pos": "اسم",
+"ar": "الأولمبياد",
+"ex": "La olimpiada se celebra cada cuatro años.",
+"exar": "الأولمبياد بتتعمل كل أربع سنين.",
+"a": "w-la-olimpiada",
+"s": "s-la-olimpiada-se-celebra-cada-cuatro-anos",
+"src": "pcic"
+},
+{
+"es": "ver escaparates",
+"pron": "بير إسكاباراتيس",
+"pos": "تعبير",
+"ar": "يتفرج على واجهات المحلات",
+"ex": "Los domingos vamos a ver escaparates.",
+"exar": "يوم الحد بنروح نتفرج على الواجهات.",
+"a": "w-ver-escaparates",
+"s": "s-los-domingos-vamos-a-ver-escaparates",
+"src": "pcic"
+},
+{
+"es": "la prosa",
+"pron": "لا بروسا",
+"pos": "اسم",
+"ar": "النثر",
+"ex": "Su prosa es clara y sencilla.",
+"exar": "نثره واضح وبسيط.",
+"a": "w-la-prosa",
+"s": "s-su-prosa-es-clara-y-sencilla",
+"src": "pcic"
+},
+{
+"es": "la actuación",
+"pron": "لا أكتواثيون",
+"pos": "اسم",
+"ar": "الأداء والعرض",
+"ex": "Su actuación en el escenario fue brillante.",
+"exar": "أدائه على المسرح كان رائع.",
+"a": "w-la-actuacion",
+"s": "s-su-actuacion-en-el-escenario-fue-brillante",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-caracter-4",
+"title": "طبع ومشاعر 4",
+"intro": "تعبيرات بالطبع: عادل، واعي، ويجنّن.",
+"words": [
+{
+"es": "ser atento",
+"pron": "سير أتينتو",
+"pos": "تعبير",
+"ar": "يكون لطيف ومنتبه",
+"ex": "Es atento con todos los clientes.",
+"exar": "هو لطيف مع كل العملاء.",
+"a": "w-ser-atento",
+"s": "s-es-atento-con-todos-los-clientes",
+"src": "pcic"
+},
+{
+"es": "ser justo",
+"pron": "سير خوستو",
+"pos": "تعبير",
+"ar": "يكون عادل",
+"ex": "El árbitro intentó ser justo.",
+"exar": "الحكم حاول يكون عادل.",
+"a": "w-ser-justo",
+"s": "s-el-arbitro-intento-ser-justo",
+"src": "pcic"
+},
+{
+"es": "ser consciente de algo",
+"pron": "سير كونسيينتي دي ألغو",
+"pos": "تعبير",
+"ar": "يكون واعي بحاجة",
+"ex": "Soy consciente de mis errores.",
+"exar": "أنا واعي بأخطائي.",
+"a": "w-ser-consciente-de-algo",
+"s": "s-soy-consciente-de-mis-errores",
+"src": "pcic"
+},
+{
+"es": "ser campeón",
+"pron": "سير كامبيون",
+"pos": "تعبير",
+"ar": "يكون بطل ويفوز",
+"ex": "Quiere ser campeón del torneo.",
+"exar": "عايز يبقى بطل البطولة.",
+"a": "w-ser-campeon",
+"s": "s-quiere-ser-campeon-del-torneo",
+"src": "pcic"
+},
+{
+"es": "ser perfecto",
+"pron": "سير بيرفيكتو",
+"pos": "تعبير",
+"ar": "يكون كامل ومثالي",
+"ex": "Nadie puede ser perfecto.",
+"exar": "مفيش حد يقدر يكون كامل.",
+"a": "w-ser-perfecto",
+"s": "s-nadie-puede-ser-perfecto",
+"src": "pcic"
+},
+{
+"es": "volver loco",
+"pron": "بولبير لوكو",
+"pos": "تعبير",
+"ar": "يجنّن",
+"ex": "El ruido me vuelve loco.",
+"exar": "الصوت بيجنّني.",
+"a": "w-volver-loco",
+"s": "s-el-ruido-me-vuelve-loco",
+"src": "pcic"
+},
+{
+"es": "valer la pena",
+"pron": "بالير لا بينا",
+"pos": "تعبير",
+"ar": "يستاهل التعب",
+"ex": "Vale la pena esperar dos horas.",
+"exar": "يستاهل نستنى ساعتين.",
+"a": "w-valer-la-pena",
+"s": "s-vale-la-pena-esperar-dos-horas",
+"src": "pcic"
+},
+{
+"es": "sin ánimos",
+"pron": "سين أنيموس",
+"pos": "تعبير",
+"ar": "من غير نفس ولا حماس",
+"ex": "Está sin ánimos para salir.",
+"exar": "هو من غير نفس يخرج.",
+"a": "w-sin-animos",
+"s": "s-esta-sin-animos-para-salir",
+"src": "pcic"
+},
+{
+"es": "sin dudar",
+"pron": "سين دودار",
+"pos": "تعبير",
+"ar": "من غير تردد",
+"ex": "Aceptó sin dudar la oferta.",
+"exar": "قبل العرض من غير تردد.",
+"a": "w-sin-dudar",
+"s": "s-acepto-sin-dudar-la-oferta",
+"src": "pcic"
+},
+{
+"es": "sin pausa",
+"pron": "سين باوسا",
+"pos": "تعبير",
+"ar": "من غير توقف",
+"ex": "Trabajó sin pausa hasta la noche.",
+"exar": "اشتغل من غير توقف لحد بالليل.",
+"a": "w-sin-pausa",
+"s": "s-trabajo-sin-pausa-hasta-la-noche",
+"src": "pcic"
+},
+{
+"es": "subjetivo",
+"pron": "سوبخيتيبو",
+"pos": "صفة",
+"ar": "شخصي ذاتي",
+"ex": "Es una opinión subjetiva.",
+"exar": "ده رأي شخصي.",
+"a": "w-subjetivo",
+"s": "s-es-una-opinion-subjetiva",
+"src": "pcic"
+},
+{
+"es": "reflexivo",
+"pron": "ريفلكسيبو",
+"pos": "صفة",
+"ar": "متأمل وهادي",
+"ex": "Es un chico callado y reflexivo.",
+"exar": "هو شاب هادي ومتأمل.",
+"a": "w-reflexivo",
+"s": "s-es-un-chico-callado-y-reflexivo",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-tiempo-3",
+"title": "وقت وزمن 3",
+"intro": "تعبيرات الوقت: من دلوقتي، الأيام دي، واليوم اللي قبل.",
+"words": [
+{
+"es": "desde ahora",
+"pron": "ديسدي أورا",
+"pos": "تعبير",
+"ar": "من دلوقتي",
+"ex": "Desde ahora estudio por la mañana.",
+"exar": "من دلوقتي هدرس الصبح.",
+"a": "w-desde-ahora",
+"s": "s-desde-ahora-estudio-por-la-manana",
+"src": "pcic"
+},
+{
+"es": "nunca más",
+"pron": "نونكا ماس",
+"pos": "تعبير",
+"ar": "مش تاني أبداً",
+"ex": "Nunca más volveré a ese sitio.",
+"exar": "مش هرجع للمكان ده تاني أبداً.",
+"a": "w-nunca-mas",
+"s": "s-nunca-mas-volvere-a-ese-sitio",
+"src": "pcic"
+},
+{
+"es": "para toda la vida",
+"pron": "بارا تودا لا بيدا",
+"pos": "تعبير",
+"ar": "لطول العمر",
+"ex": "Firmaron para toda la vida.",
+"exar": "وقّعوا لطول العمر.",
+"a": "w-para-toda-la-vida",
+"s": "s-firmaron-para-toda-la-vida",
+"src": "pcic"
+},
+{
+"es": "estos días",
+"pron": "إستوس دياس",
+"pos": "تعبير",
+"ar": "الأيام دي",
+"ex": "Estos días no duermo bien.",
+"exar": "الأيام دي مابناشش كويس.",
+"a": "w-estos-dias",
+"s": "s-estos-dias-no-duermo-bien",
+"src": "pcic"
+},
+{
+"es": "la víspera",
+"pron": "لا بيسبرا",
+"pos": "اسم",
+"ar": "اليوم اللي قبل المناسبة",
+"ex": "La víspera de la boda hubo fiesta.",
+"exar": "اليوم اللي قبل الفرح كان في حفلة.",
+"a": "w-la-vispera",
+"s": "s-la-vispera-de-la-boda-hubo-fiesta",
+"src": "pcic"
+},
+{
+"es": "ser anterior a",
+"pron": "سير أنتيريور أ",
+"pos": "تعبير",
+"ar": "يكون قبل حاجة",
+"ex": "Ese cuadro es anterior a la guerra.",
+"exar": "اللوحة دي قبل الحرب.",
+"a": "w-ser-anterior-a",
+"s": "s-ese-cuadro-es-anterior-a-la-guerra",
+"src": "pcic"
+},
+{
+"es": "ser posterior a",
+"pron": "سير بوستيريور أ",
+"pos": "تعبير",
+"ar": "يكون بعد حاجة",
+"ex": "El documento es posterior al contrato.",
+"exar": "الورقة دي بعد العقد.",
+"a": "w-ser-posterior-a",
+"s": "s-el-documento-es-posterior-al-contrato",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-expresiones-16",
+"title": "تعبيرات ومواضع 2",
+"intro": "مواضع وتعبيرات: من فوق، في عمود، وقيمة عاطفية.",
+"words": [
+{
+"es": "por arriba",
+"pron": "بور أريبا",
+"pos": "تعبير",
+"ar": "من فوق",
+"ex": "El agua entra por arriba.",
+"exar": "المية بتدخل من فوق.",
+"a": "w-por-arriba",
+"s": "s-el-agua-entra-por-arriba",
+"src": "pcic"
+},
+{
+"es": "por abajo",
+"pron": "بور أباخو",
+"pos": "تعبير",
+"ar": "من تحت",
+"ex": "Se sale por abajo del edificio.",
+"exar": "بتخرج من تحت المبنى.",
+"a": "w-por-abajo",
+"s": "s-se-sale-por-abajo-del-edificio",
+"src": "pcic"
+},
+{
+"es": "por el principio",
+"pron": "بور إل برينثيبو",
+"pos": "تعبير",
+"ar": "من الأول",
+"ex": "Empieza a leer por el principio.",
+"exar": "ابدأ تقرا من الأول.",
+"a": "w-por-el-principio",
+"s": "s-empieza-a-leer-por-el-principio",
+"src": "pcic"
+},
+{
+"es": "por el final",
+"pron": "بور إل فينال",
+"pos": "تعبير",
+"ar": "من الآخر",
+"ex": "Prefiero empezar por el final.",
+"exar": "أنا أفضل أبدأ من الآخر.",
+"a": "w-por-el-final",
+"s": "s-prefiero-empezar-por-el-final",
+"src": "pcic"
+},
+{
+"es": "por los lados",
+"pron": "بور لوس لادوس",
+"pos": "تعبير",
+"ar": "من الجناب",
+"ex": "La casa tiene ventanas por los lados.",
+"exar": "البيت فيه شبابيك من الجناب.",
+"a": "w-por-los-lados",
+"s": "s-la-casa-tiene-ventanas-por-los-lados",
+"src": "pcic"
+},
+{
+"es": "en columna",
+"pron": "إن كولومنا",
+"pos": "تعبير",
+"ar": "في عمود",
+"ex": "Escribe los números en columna.",
+"exar": "اكتب الأرقام في عمود.",
+"a": "w-en-columna",
+"s": "s-escribe-los-numeros-en-columna",
+"src": "pcic"
+},
+{
+"es": "tener origen",
+"pron": "تينير أوريخين",
+"pos": "تعبير",
+"ar": "يكون أصله من",
+"ex": "La palabra tiene origen árabe.",
+"exar": "الكلمة أصلها عربي.",
+"a": "w-tener-origen",
+"s": "s-la-palabra-tiene-origen-arabe",
+"src": "pcic"
+},
+{
+"es": "tener valor",
+"pron": "تينير بالور",
+"pos": "تعبير",
+"ar": "يكون له قيمة",
+"ex": "Este anillo tiene valor para mí.",
+"exar": "الخاتم ده ليه قيمة عندي.",
+"a": "w-tener-valor",
+"s": "s-este-anillo-tiene-valor-para-mi",
+"src": "pcic"
+},
+{
+"es": "tener un valor sentimental",
+"pron": "تينير أون بالور سينتيمينتال",
+"pos": "تعبير",
+"ar": "له قيمة عاطفية",
+"ex": "El reloj tiene un valor sentimental.",
+"exar": "الساعة ليها قيمة عاطفية.",
+"a": "w-tener-un-valor-sentimental",
+"s": "s-el-reloj-tiene-un-valor-sentimental",
+"src": "pcic"
+},
+{
+"es": "tener azúcar",
+"pron": "تينير أثوكار",
+"pos": "تعبير",
+"ar": "يكون عنده سكر",
+"ex": "Mi abuelo tiene azúcar.",
+"exar": "جدي عنده سكر.",
+"a": "w-tener-azucar",
+"s": "s-mi-abuelo-tiene-azucar",
+"src": "pcic"
+},
+{
+"es": "poner algo en conocimiento de alguien",
+"pron": "بونير ألغو إن كونوثيميينتو دي ألغيين",
+"pos": "تعبير",
+"ar": "يبلّغ حد بحاجة",
+"ex": "Puse el problema en conocimiento de la dirección.",
+"exar": "بلّغت الإدارة بالمشكلة.",
+"a": "w-poner-algo-en-conocimiento-de-alguien",
+"s": "s-puse-el-problema-en-conocimiento-de-la-direccion",
+"src": "pcic"
+},
+{
+"es": "verde limón",
+"pron": "بيردي ليمون",
+"pos": "تعبير",
+"ar": "أخضر لموني",
+"ex": "Pintó la cocina de verde limón.",
+"exar": "دهن المطبخ أخضر لموني.",
+"a": "w-verde-limon",
+"s": "s-pinto-la-cocina-de-verde-limon",
+"src": "pcic"
+},
+{
+"es": "el sorbete al cava",
+"pron": "إل سوربيتي أل كابا",
+"pos": "تعبير",
+"ar": "شربات بالشامبانيا",
+"ex": "De postre pedimos sorbete al cava.",
+"exar": "ع الحلو طلبنا شربات بالشامبانيا.",
+"a": "w-el-sorbete-al-cava",
+"s": "s-de-postre-pedimos-sorbete-al-cava",
+"src": "pcic"
+},
+{
+"es": "las manchas",
+"pron": "لاس مانتشاس",
+"pos": "اسم",
+"ar": "البقع",
+"ex": "La camisa tiene manchas de café.",
+"exar": "القميص فيه بقع بن.",
+"a": "w-las-manchas",
+"s": "s-la-camisa-tiene-manchas-de-cafe",
+"src": "pcic"
+},
+{
+"es": "básico",
+"pron": "باسيكو",
+"pos": "صفة",
+"ar": "أساسي",
+"ex": "Solo necesito lo básico.",
+"exar": "محتاج الأساسيات بس.",
+"a": "w-basico",
+"s": "s-solo-necesito-lo-basico",
+"src": "pcic"
+},
+{
+"es": "el bufé",
+"pron": "إل بوفي",
+"pos": "اسم",
+"ar": "البوفيه",
+"ex": "El desayuno es bufé libre.",
+"exar": "الفطار بوفيه مفتوح.",
+"a": "w-el-bufe",
+"s": "s-el-desayuno-es-bufe-libre",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-creencias-1",
+"title": "دين ومعتقدات",
+"intro": "كلام المعتقدات: الأبراج، الكواكب، والاستفتاء.",
+"words": [
+{
+"es": "el protestantismo",
+"pron": "إل بروتيستانتيزمو",
+"pos": "اسم",
+"ar": "المذهب البروتستانتي",
+"ex": "El protestantismo llegó tarde a España.",
+"exar": "البروتستانتية وصلت إسبانيا متأخر.",
+"a": "w-el-protestantismo",
+"s": "s-el-protestantismo-llego-tarde-a-espana",
+"src": "pcic"
+},
+{
+"es": "las sagradas escrituras",
+"pron": "لاس ساغراداس إسكريتوراس",
+"pos": "تعبير",
+"ar": "الكتب المقدسة",
+"ex": "Estudia las sagradas escrituras.",
+"exar": "بيدرس الكتب المقدسة.",
+"a": "w-las-sagradas-escrituras",
+"s": "s-estudia-las-sagradas-escrituras",
+"src": "pcic"
+},
+{
+"es": "el referéndum",
+"pron": "إل ريفيريندوم",
+"pos": "اسم",
+"ar": "الاستفتاء الشعبي",
+"ex": "El referéndum se celebró en octubre.",
+"exar": "الاستفتاء اتعمل في أكتوبر.",
+"a": "w-el-referendum",
+"s": "s-el-referendum-se-celebro-en-octubre",
+"src": "pcic"
+},
+{
+"es": "el signo del zodiaco",
+"pron": "إل سيغنو ديل ثودياكو",
+"pos": "تعبير",
+"ar": "برج الحظ",
+"ex": "¿Cuál es tu signo del zodiaco?",
+"exar": "إيه برجك؟",
+"a": "w-el-signo-del-zodiaco",
+"s": "s-cual-es-tu-signo-del-zodiaco",
+"src": "pcic"
+},
+{
+"es": "capricornio",
+"pron": "كابريكورنيو",
+"pos": "اسم",
+"ar": "برج الجدي",
+"ex": "Nací en enero, soy capricornio.",
+"exar": "اتولدت في يناير، أنا الجدي.",
+"a": "w-capricornio",
+"s": "s-naci-en-enero-soy-capricornio",
+"src": "pcic"
+},
+{
+"es": "saturno",
+"pron": "ساتورنو",
+"pos": "اسم",
+"ar": "كوكب زحل",
+"ex": "Saturno tiene muchos anillos.",
+"exar": "زحل ليه حلقات كتير.",
+"a": "w-saturno",
+"s": "s-saturno-tiene-muchos-anillos",
+"src": "pcic"
+},
+{
+"es": "venus",
+"pron": "بينوس",
+"pos": "اسم",
+"ar": "كوكب الزهرة",
+"ex": "Venus es el planeta más caliente.",
+"exar": "الزهرة أحر كوكب.",
+"a": "w-venus",
+"s": "s-venus-es-el-planeta-mas-caliente",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-cosmetica-1",
+"title": "تجميل وغذاء",
+"intro": "كلام التجميل والمنتجات: مستحضرات، معطّر، ومنتج غذائي.",
+"words": [
+{
+"es": "la cosmética",
+"pron": "لا كوزميتيكا",
+"pos": "اسم",
+"ar": "مستحضرات التجميل",
+"ex": "La cosmética natural crece mucho.",
+"exar": "مستحضرات التجميل الطبيعية بتزيد كتير.",
+"a": "w-la-cosmetica",
+"s": "s-la-cosmetica-natural-crece-mucho",
+"src": "pcic"
+},
+{
+"es": "los productos cosméticos",
+"pron": "لوس برودوكتوس كوزميتيكوس",
+"pos": "تعبير",
+"ar": "منتجات التجميل",
+"ex": "Los productos cosméticos caducan.",
+"exar": "منتجات التجميل ليها صلاحية.",
+"a": "w-los-productos-cosmeticos",
+"s": "s-los-productos-cosmeticos-caducan",
+"src": "pcic"
+},
+{
+"es": "perfumado",
+"pron": "بيرفومادو",
+"pos": "صفة",
+"ar": "معطّر",
+"ex": "El jabón está perfumado con limón.",
+"exar": "الصابونة معطّرة بالليمون.",
+"a": "w-perfumado",
+"s": "s-el-jabon-esta-perfumado-con-limon",
+"src": "pcic"
+},
+{
+"es": "el producto alimenticio",
+"pron": "إل برودوكتو أليمنتيثيو",
+"pos": "تعبير",
+"ar": "منتج غذائي",
+"ex": "Es un producto alimenticio envasado.",
+"exar": "ده منتج غذائي معلّب.",
+"a": "w-el-producto-alimenticio",
+"s": "s-es-un-producto-alimenticio-envasado",
+"src": "pcic"
+},
+{
+"es": "la armonía",
+"pron": "لا أرمونيا",
+"pos": "اسم",
+"ar": "التناغم والانسجام",
+"ex": "Hay mucha armonía en ese equipo.",
+"exar": "في تناغم كبير في الفريق ده.",
+"a": "w-la-armonia",
+"s": "s-hay-mucha-armonia-en-ese-equipo",
 "src": "pcic"
 }
 ]
