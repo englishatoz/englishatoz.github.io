@@ -20,7 +20,8 @@
 "batch 9 (C1 PCIC: nombres, verbos, adjetivos): 8 topics, 112 words. total 983",
 "batch 10 (C1 PCIC: nombres, verbos, adjetivos): 8 topics, 112 words. total 1095",
 "batch 11 (C1 PCIC: nombres, verbos, adjetivos): 8 topics, 112 words. total 1207",
-"batch 12 (C1 PCIC: nombres, verbos): 8 topics, 112 words. total 1319"
+"batch 12 (C1 PCIC: nombres, verbos): 8 topics, 112 words. total 1319",
+"batch 13 (C1 PCIC: expresiones): 8 topics, 112 words. total 1431"
 ],
 "topics": [
 {
@@ -15214,6 +15215,1294 @@
 "exar": "اشترى عقد يشب.",
 "a": "w-el-jade",
 "s": "s-compro-un-collar-de-jade",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-18",
+"title": "تعبيرات C1 18",
+"desc": "تعبيرات مالية: سمسار بورصة، مصاريف، وكفالة.",
+"words": [
+{
+"es": "agente de bolsa",
+"pron": "أخينتي دي بولسا",
+"pos": "تعبير",
+"ar": "سمسار بورصة",
+"ex": "Trabaja como agente de bolsa.",
+"exar": "بيشتغل سمسار بورصة.",
+"a": "w-agente-de-bolsa",
+"s": "s-trabaja-como-agente-de-bolsa",
+"src": "pcic"
+},
+{
+"es": "entidad financiera",
+"pron": "إنتيداد فينانثييرا",
+"pos": "تعبير",
+"ar": "مؤسسة مالية",
+"ex": "La entidad financiera subió las comisiones.",
+"exar": "المؤسسة المالية زوّدت العمولات.",
+"a": "w-entidad-financiera",
+"s": "s-la-entidad-financiera-subio-las-comisiones",
+"src": "pcic"
+},
+{
+"es": "cobrar intereses",
+"pron": "كوبرار إنترێسيس",
+"pos": "تعبير",
+"ar": "يقبض فوائد",
+"ex": "El banco cobra intereses altos.",
+"exar": "البنك بيقبض فوائد عالية.",
+"a": "w-cobrar-intereses",
+"s": "s-el-banco-cobra-intereses-altos",
+"src": "pcic"
+},
+{
+"es": "cerrar una operación",
+"pron": "ثيرار أونا أوبيراثيون",
+"pos": "تعبير",
+"ar": "يقفل عملية",
+"ex": "Cerraron la operación ayer.",
+"exar": "قفلوا العملية امبارح.",
+"a": "w-cerrar-una-operacion",
+"s": "s-cerraron-la-operacion-ayer",
+"src": "pcic"
+},
+{
+"es": "consultar los últimos movimientos",
+"pron": "كونسولتار لوس أولتيموس موبيميينتوس",
+"pos": "تعبير",
+"ar": "يراجع آخر الحركات",
+"ex": "Consulta los últimos movimientos.",
+"exar": "راجع آخر حركات الحساب.",
+"a": "w-consultar-los-ultimos-movimientos",
+"s": "s-consulta-los-ultimos-movimientos",
+"src": "pcic"
+},
+{
+"es": "precio de venta al público",
+"pron": "بريثيو دي بينتا آل بوبليكو",
+"pos": "تعبير",
+"ar": "سعر البيع للجمهور",
+"ex": "El precio de venta al público incluye IVA.",
+"exar": "سعر البيع للجمهور شامل الضريبة.",
+"a": "w-precio-de-venta-al-publico",
+"s": "s-el-precio-de-venta-al-publico-incluye-iva",
+"src": "pcic"
+},
+{
+"es": "pagos en especie",
+"pron": "باغوس إن إسبيثي",
+"pos": "تعبير",
+"ar": "دفع عيني",
+"ex": "Aceptan pagos en especie.",
+"exar": "بيقبلوا دفع عيني.",
+"a": "w-pagos-en-especie",
+"s": "s-aceptan-pagos-en-especie",
+"src": "pcic"
+},
+{
+"es": "pagar una indemnización",
+"pron": "باغار أونا إنديمنياثيون",
+"pos": "تعبير",
+"ar": "يدفع تعويض",
+"ex": "La empresa pagó una indemnización.",
+"exar": "الشركة دفعت تعويض.",
+"a": "w-pagar-una-indemnizacion",
+"s": "s-la-empresa-pago-una-indemnizacion",
+"src": "pcic"
+},
+{
+"es": "obtener un indulto",
+"pron": "أوبتينير أون إندولتو",
+"pos": "تعبير",
+"ar": "يحصل على عفو",
+"ex": "Obtuvo un indulto del gobierno.",
+"exar": "حصل على عفو من الحكومة.",
+"a": "w-obtener-un-indulto",
+"s": "s-obtuvo-un-indulto-del-gobierno",
+"src": "pcic"
+},
+{
+"es": "fondo monetario internacional",
+"pron": "فوندو مونيتاريو إنترناثيونال",
+"pos": "تعبير",
+"ar": "صندوق النقد الدولي",
+"ex": "El fondo monetario internacional publicó el informe.",
+"exar": "صندوق النقد الدولي نشر التقرير.",
+"a": "w-fondo-monetario-internacional",
+"s": "s-el-fondo-monetario-internacional-publico-el-informe",
+"src": "pcic"
+},
+{
+"es": "banco mundial",
+"pron": "بانكو مونديال",
+"pos": "تعبير",
+"ar": "البنك الدولي",
+"ex": "El banco mundial financió la obra.",
+"exar": "البنك الدولي موّل الشغل.",
+"a": "w-banco-mundial",
+"s": "s-el-banco-mundial-financio-la-obra",
+"src": "pcic"
+},
+{
+"es": "garantía de calidad",
+"pron": "غارانتيا دي كاليداد",
+"pos": "تعبير",
+"ar": "ضمان جودة",
+"ex": "El sello es garantía de calidad.",
+"exar": "الختم ضمان جودة.",
+"a": "w-garantia-de-calidad",
+"s": "s-el-sello-es-garantia-de-calidad",
+"src": "pcic"
+},
+{
+"es": "ayuda jurídica",
+"pron": "أيودا خوريديكا",
+"pos": "تعبير",
+"ar": "مساعدة قانونية",
+"ex": "Pidió ayuda jurídica gratuita.",
+"exar": "طلب مساعدة قانونية مجانية.",
+"a": "w-ayuda-juridica",
+"s": "s-pidio-ayuda-juridica-gratuita",
+"src": "pcic"
+},
+{
+"es": "recogida de firmas",
+"pron": "ريكوخيدا دي فيرماس",
+"pos": "تعبير",
+"ar": "جمع توقيعات",
+"ex": "Organizaron una recogida de firmas.",
+"exar": "نظموا جمع توقيعات.",
+"a": "w-recogida-de-firmas",
+"s": "s-organizaron-una-recogida-de-firmas",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-19",
+"title": "تعبيرات C1 19",
+"desc": "تعبيرات مرور: محطة وقود، خط متصل، ومزلق.",
+"words": [
+{
+"es": "estación de servicio",
+"pron": "إستاثيون دي سيربيسيو",
+"pos": "تعبير",
+"ar": "محطة وقود",
+"ex": "Paramos en la estación de servicio.",
+"exar": "وقفنا في محطة الوقود.",
+"a": "w-estacion-de-servicio",
+"s": "s-paramos-en-la-estacion-de-servicio",
+"src": "pcic"
+},
+{
+"es": "carril para bicicletas",
+"pron": "كارييل بارا بيثيكليتاس",
+"pos": "تعبير",
+"ar": "مسار دراجات",
+"ex": "El carril para bicicletas es nuevo.",
+"exar": "مسار الدراجات جديد.",
+"a": "w-carril-para-bicicletas",
+"s": "s-el-carril-para-bicicletas-es-nuevo",
+"src": "pcic"
+},
+{
+"es": "línea continua",
+"pron": "لينيا كونتينوا",
+"pos": "تعبير",
+"ar": "خط متصل",
+"ex": "No cruces la línea continua.",
+"exar": "متعديش الخط المتصل.",
+"a": "w-linea-continua",
+"s": "s-no-cruces-la-linea-continua",
+"src": "pcic"
+},
+{
+"es": "paso a nivel",
+"pron": "باسو أ نيبيل",
+"pos": "تعبير",
+"ar": "مزلقان",
+"ex": "El paso a nivel está cerrado.",
+"exar": "المزلقان مقفول.",
+"a": "w-paso-a-nivel",
+"s": "s-el-paso-a-nivel-esta-cerrado",
+"src": "pcic"
+},
+{
+"es": "ciudad dormitorio",
+"pron": "ثيوداد دورميتوريو",
+"pos": "تعبير",
+"ar": "مدينة نوم",
+"ex": "Es una ciudad dormitorio sin centro.",
+"exar": "دي مدينة نوم من غير مركز.",
+"a": "w-ciudad-dormitorio",
+"s": "s-es-una-ciudad-dormitorio-sin-centro",
+"src": "pcic"
+},
+{
+"es": "hacer peatonal el centro",
+"pron": "أثير بيأتونال إل ثينترو",
+"pos": "تعبير",
+"ar": "يجعل المركز للمشاة",
+"ex": "Quieren hacer peatonal el centro.",
+"exar": "عايزين يعملوا المركز للمشاة.",
+"a": "w-hacer-peatonal-el-centro",
+"s": "s-quieren-hacer-peatonal-el-centro",
+"src": "pcic"
+},
+{
+"es": "coche cama",
+"pron": "كوتشي كاما",
+"pos": "تعبير",
+"ar": "عربة نوم",
+"ex": "Reservó un coche cama.",
+"exar": "حجز عربة نوم.",
+"a": "w-coche-cama",
+"s": "s-reservo-un-coche-cama",
+"src": "pcic"
+},
+{
+"es": "camión cisterna",
+"pron": "كاميون ثيستيرنا",
+"pos": "تعبير",
+"ar": "صهريج",
+"ex": "El camión cisterna llenó el depósito.",
+"exar": "الصهريج ملأ الخزان.",
+"a": "w-camion-cisterna",
+"s": "s-el-camion-cisterna-lleno-el-deposito",
+"src": "pcic"
+},
+{
+"es": "avión de carga",
+"pron": "أبيون دي كارغا",
+"pos": "تعبير",
+"ar": "طائرة شحن",
+"ex": "El avión de carga aterrizó de noche.",
+"exar": "طائرة الشحن هبطت بالليل.",
+"a": "w-avion-de-carga",
+"s": "s-el-avion-de-carga-aterrizo-de-noche",
+"src": "pcic"
+},
+{
+"es": "lancha motora",
+"pron": "لانتشا موتورا",
+"pos": "تعبير",
+"ar": "لنش سريع",
+"ex": "Alquilaron una lancha motora.",
+"exar": "أجّروا لنش سريع.",
+"a": "w-lancha-motora",
+"s": "s-alquilaron-una-lancha-motora",
+"src": "pcic"
+},
+{
+"es": "antena parabólica",
+"pron": "أنتينا بارابوليكا",
+"pos": "تعبير",
+"ar": "طبق استقبال",
+"ex": "Instalaron una antena parabólica.",
+"exar": "ركّبوا طبق استقبال.",
+"a": "w-antena-parabolica",
+"s": "s-instalaron-una-antena-parabolica",
+"src": "pcic"
+},
+{
+"es": "dar alumbrado público",
+"pron": "دار ألومبرادو بوبليكو",
+"pos": "تعبير",
+"ar": "يمد إنارة عامة",
+"ex": "El municipio da alumbrado público.",
+"exar": "البلدية بتمد إنارة عامة.",
+"a": "w-dar-alumbrado-publico",
+"s": "s-el-municipio-da-alumbrado-publico",
+"src": "pcic"
+},
+{
+"es": "desvío de llamadas",
+"pron": "ديسفيو دي ياماداس",
+"pos": "تعبير",
+"ar": "تحويل المكالمات",
+"ex": "Activó el desvío de llamadas.",
+"exar": "فعّل تحويل المكالمات.",
+"a": "w-desvio-de-llamadas",
+"s": "s-activo-el-desvio-de-llamadas",
+"src": "pcic"
+},
+{
+"es": "identificación de llamadas",
+"pron": "إيدينتيفيكاثيون دي ياماداس",
+"pos": "تعبير",
+"ar": "معرفة المتصل",
+"ex": "Tengo la identificación de llamadas activa.",
+"exar": "عندي معرفة المتصل مفعّلة.",
+"a": "w-identificacion-de-llamadas",
+"s": "s-tengo-la-identificacion-de-llamadas-activa",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-20",
+"title": "تعبيرات C1 20",
+"desc": "تعبير منزل: طقم أواني، وتاريخ صلاحية.",
+"words": [
+{
+"es": "batería de cocina",
+"pron": "باتيريا دي كوثينا",
+"pos": "تعبير",
+"ar": "طقم أواني مطبخ",
+"ex": "Regalaron una batería de cocina.",
+"exar": "أهدوا طقم أواني مطبخ.",
+"a": "w-bateria-de-cocina",
+"s": "s-regalaron-una-bateria-de-cocina",
+"src": "pcic"
+},
+{
+"es": "carpeta de anillas",
+"pron": "كاربيتا دي أنيياس",
+"pos": "تعبير",
+"ar": "ملف حلقات",
+"ex": "Guarda los papeles en la carpeta de anillas.",
+"exar": "بيحفظ الورق في ملف الحلقات.",
+"a": "w-carpeta-de-anillas",
+"s": "s-guarda-los-papeles-en-la-carpeta-de-anillas",
+"src": "pcic"
+},
+{
+"es": "mesa camilla",
+"pron": "ميسا كامييا",
+"pos": "تعبير",
+"ar": "ترابيزة مدفأة",
+"ex": "Se sentaron alrededor de la mesa camilla.",
+"exar": "قعدوا حوالين ترابيزة المدفأة.",
+"a": "w-mesa-camilla",
+"s": "s-se-sentaron-alrededor-de-la-mesa-camilla",
+"src": "pcic"
+},
+{
+"es": "pared hueca",
+"pron": "باريد أويكا",
+"pos": "تعبير",
+"ar": "حائط جوفاء",
+"ex": "La pared hueca transmite ruido.",
+"exar": "الحائط الجوفاء بينقل الصوت.",
+"a": "w-pared-hueca",
+"s": "s-la-pared-hueca-transmite-ruido",
+"src": "pcic"
+},
+{
+"es": "envasado al vacío",
+"pron": "إمباسادو آل باثيو",
+"pos": "تعبير",
+"ar": "تغليف مفرغ",
+"ex": "El queso viene envasado al vacío.",
+"exar": "الجبنة بتيجي مغلفة مفرغة.",
+"a": "w-envasado-al-vacio",
+"s": "s-el-queso-viene-envasado-al-vacio",
+"src": "pcic"
+},
+{
+"es": "fecha de caducidad",
+"pron": "فيتشا دي كادوثيداد",
+"pos": "تعبير",
+"ar": "تاريخ الصلاحية",
+"ex": "Mira la fecha de caducidad.",
+"exar": "بص على تاريخ الصلاحية.",
+"a": "w-fecha-de-caducidad",
+"s": "s-mira-la-fecha-de-caducidad",
+"src": "pcic"
+},
+{
+"es": "escurrir la pasta",
+"pron": "إسكورير لا باستا",
+"pos": "تعبير",
+"ar": "يصفي المكرونة",
+"ex": "Escurre la pasta antes de servirla.",
+"exar": "صفّي المكرونة قبل التقديم.",
+"a": "w-escurrir-la-pasta",
+"s": "s-escurre-la-pasta-antes-de-servirla",
+"src": "pcic"
+},
+{
+"es": "pizca de",
+"pron": "بيثكا دي",
+"pos": "تعبير",
+"ar": "رشة من",
+"ex": "Añade una pizca de sal.",
+"exar": "ضيف رشة ملح.",
+"a": "w-pizca-de",
+"s": "s-anade-una-pizca-de-sal",
+"src": "pcic"
+},
+{
+"es": "puñado de",
+"pron": "بونيادو دي",
+"pos": "تعبير",
+"ar": "حفنة من",
+"ex": "Echó un puñado de arroz.",
+"exar": "حط حفنة رز.",
+"a": "w-punado-de",
+"s": "s-echo-un-punado-de-arroz",
+"src": "pcic"
+},
+{
+"es": "comer sin medida",
+"pron": "كومير سين ميديدا",
+"pos": "تعبير",
+"ar": "ياكل بلا حساب",
+"ex": "Come sin medida en las fiestas.",
+"exar": "بياكل بلا حساب في الحفلات.",
+"a": "w-comer-sin-medida",
+"s": "s-come-sin-medida-en-las-fiestas",
+"src": "pcic"
+},
+{
+"es": "comer con la vista",
+"pron": "كومير كون لا بيستا",
+"pos": "تعبير",
+"ar": "ياكل بعينه",
+"ex": "Come con la vista antes de probar.",
+"exar": "بياكل بعينه قبل ما يدوق.",
+"a": "w-comer-con-la-vista",
+"s": "s-come-con-la-vista-antes-de-probar",
+"src": "pcic"
+},
+{
+"es": "agua bendita",
+"pron": "أغوا بينديتا",
+"pos": "تعبير",
+"ar": "مية مقدسة",
+"ex": "Roció la casa con agua bendita.",
+"exar": "رشّ البيت بمية مقدسة.",
+"a": "w-agua-bendita",
+"s": "s-rocio-la-casa-con-agua-bendita",
+"src": "pcic"
+},
+{
+"es": "fuente de agua potable",
+"pron": "فونتي دي أغوا بوتابلي",
+"pos": "تعبير",
+"ar": "نافورة مية شرب",
+"ex": "Bebió de la fuente de agua potable.",
+"exar": "شرب من نافورة مية الشرب.",
+"a": "w-fuente-de-agua-potable",
+"s": "s-bebio-de-la-fuente-de-agua-potable",
+"src": "pcic"
+},
+{
+"es": "alimento de primera necesidad",
+"pron": "أليمينتو دي بريميرا نيثيسيداد",
+"pos": "تعبير",
+"ar": "غذاء أساسي",
+"ex": "El pan es un alimento de primera necesidad.",
+"exar": "العيش غذاء أساسي.",
+"a": "w-alimento-de-primera-necesidad",
+"s": "s-el-pan-es-un-alimento-de-primera-necesidad",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-21",
+"title": "تعبيرات C1 21",
+"desc": "تعبير صحي: ملف طبي، وضربة شمس.",
+"words": [
+{
+"es": "historia clínica",
+"pron": "إستوريا كلينيكا",
+"pos": "تعبير",
+"ar": "ملف طبي",
+"ex": "Pidió copia de su historia clínica.",
+"exar": "طلب صورة من ملفه الطبي.",
+"a": "w-historia-clinica",
+"s": "s-pidio-copia-de-su-historia-clinica",
+"src": "pcic"
+},
+{
+"es": "centro de día",
+"pron": "ثينترو دي ديا",
+"pos": "تعبير",
+"ar": "مركز نهاري",
+"ex": "Su madre va a un centro de día.",
+"exar": "أمه بتروح مركز نهاري.",
+"a": "w-centro-de-dia",
+"s": "s-su-madre-va-a-un-centro-de-dia",
+"src": "pcic"
+},
+{
+"es": "coger una insolación",
+"pron": "كوخير أونا إنسولاثيون",
+"pos": "تعبير",
+"ar": "يجيله ضربة شمس",
+"ex": "Cogió una insolación en la playa.",
+"exar": "جاله ضربة شمس على الشط.",
+"a": "w-coger-una-insolacion",
+"s": "s-cogio-una-insolacion-en-la-playa",
+"src": "pcic"
+},
+{
+"es": "dar arcadas",
+"pron": "دار أركاداس",
+"pos": "تعبير",
+"ar": "يحس بالغثيان",
+"ex": "Le dio arcadas con el olor.",
+"exar": "حس بغثيان من الريحة.",
+"a": "w-dar-arcadas",
+"s": "s-le-dio-arcadas-con-el-olor",
+"src": "pcic"
+},
+{
+"es": "estar inconsciente",
+"pron": "إستار إنكونسيينتي",
+"pos": "تعبير",
+"ar": "فاقد الوعي",
+"ex": "Estuvo inconsciente unos minutos.",
+"exar": "كان فاقد الوعي كام دقيقة.",
+"a": "w-estar-inconsciente",
+"s": "s-estuvo-inconsciente-unos-minutos",
+"src": "pcic"
+},
+{
+"es": "estar indicado para una enfermedad",
+"pron": "إستار إنديكادو بارا أونا إنفيرميداد",
+"pos": "تعبير",
+"ar": "موصوف لمرض",
+"ex": "Ese jarabe está indicado para la tos.",
+"exar": "الشراب ده موصوف للكحة.",
+"a": "w-estar-indicado-para-una-enfermedad",
+"s": "s-ese-jarabe-esta-indicado-para-la-tos",
+"src": "pcic"
+},
+{
+"es": "célula madre",
+"pron": "ثيلولا مادري",
+"pos": "تعبير",
+"ar": "خلية جذعية",
+"ex": "Investigan las células madre.",
+"exar": "بيدرسوا الخلايا الجذعية.",
+"a": "w-celula-madre",
+"s": "s-investigan-las-celulas-madre",
+"src": "pcic"
+},
+{
+"es": "bebé prematuro",
+"pron": "بيبيه بريماتورو",
+"pos": "تعبير",
+"ar": "طفل مبتسر",
+"ex": "El bebé prematuro pesó dos kilos.",
+"exar": "الطفل المبتسر وزنه كان كيلوين.",
+"a": "w-bebe-prematuro",
+"s": "s-el-bebe-prematuro-peso-dos-kilos",
+"src": "pcic"
+},
+{
+"es": "interrupción voluntaria del embarazo",
+"pron": "إنتيروبثيون بولونتاريا ديل إمباراثو",
+"pos": "تعبير",
+"ar": "إجهاض اختياري",
+"ex": "La ley regula la interrupción voluntaria del embarazo.",
+"exar": "القانون بينظم الإجهاض الاختياري.",
+"a": "w-interrupcion-voluntaria-del-embarazo",
+"s": "s-la-ley-regula-la-interrupcion-voluntaria-del-embarazo",
+"src": "pcic"
+},
+{
+"es": "gratuidad de los medicamentos",
+"pron": "غراتويداد دي لوس ميديكامينتوس",
+"pos": "تعبير",
+"ar": "مجانية الأدوية",
+"ex": "Reclaman la gratuidad de los medicamentos.",
+"exar": "بيطالبوا بمجانية الأدوية.",
+"a": "w-gratuidad-de-los-medicamentos",
+"s": "s-reclaman-la-gratuidad-de-los-medicamentos",
+"src": "pcic"
+},
+{
+"es": "financiar las medicinas",
+"pron": "فينانثيار لاس ميديثيناس",
+"pos": "تعبير",
+"ar": "يموّل الأدوية",
+"ex": "El estado financia las medicinas.",
+"exar": "الدولة بتموّل الأدوية.",
+"a": "w-financiar-las-medicinas",
+"s": "s-el-estado-financia-las-medicinas",
+"src": "pcic"
+},
+{
+"es": "centro acreditado",
+"pron": "ثينترو أكريديتادو",
+"pos": "تعبير",
+"ar": "مركز معتمد",
+"ex": "Es un centro acreditado por sanidad.",
+"exar": "ده مركز معتمد من الصحة.",
+"a": "w-centro-acreditado",
+"s": "s-es-un-centro-acreditado-por-sanidad",
+"src": "pcic"
+},
+{
+"es": "recuperarse de",
+"pron": "ريكوبيرارسي دي",
+"pos": "تعبير",
+"ar": "يتعافى من",
+"ex": "Se recuperó de la operación rápido.",
+"exar": "اتعافى من العملية بسرعة.",
+"a": "w-recuperarse-de",
+"s": "s-se-recupero-de-la-operacion-rapido",
+"src": "pcic"
+},
+{
+"es": "análisis de sangre",
+"pron": "أناليسيس دي سانغري",
+"pos": "تعبير",
+"ar": "تحليل دم",
+"ex": "Le mandaron análisis de sangre.",
+"exar": "طلبوا له تحليل دم.",
+"a": "w-analisis-de-sangre",
+"s": "s-le-mandaron-analisis-de-sangre",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-22",
+"title": "تعبيرات C1 22",
+"desc": "تعبير سلوك: يصمت، يغمز، ويفرمل فجأة.",
+"words": [
+{
+"es": "guardar silencio",
+"pron": "غواردار سيلينثيو",
+"pos": "تعبير",
+"ar": "يصمت",
+"ex": "Guardó silencio toda la reunión.",
+"exar": "سكت طول الاجتماع.",
+"a": "w-guardar-silencio",
+"s": "s-guardo-silencio-toda-la-reunion",
+"src": "pcic"
+},
+{
+"es": "fruncir el ceño",
+"pron": "فرونثير إل ثينيو",
+"pos": "تعبير",
+"ar": "يعقد حاجبيه",
+"ex": "Frunció el ceño al leerlo.",
+"exar": "عقد حاجبيه وهو بيقراه.",
+"a": "w-fruncir-el-ceno",
+"s": "s-fruncio-el-ceno-al-leerlo",
+"src": "pcic"
+},
+{
+"es": "guiñar un ojo",
+"pron": "غينييار أون أوخو",
+"pos": "تعبير",
+"ar": "يغمز",
+"ex": "Le guiñó un ojo al salir.",
+"exar": "غمزله وهو طالع.",
+"a": "w-guinar-un-ojo",
+"s": "s-le-guino-un-ojo-al-salir",
+"src": "pcic"
+},
+{
+"es": "estar como una tapia",
+"pron": "إستار كومو أونا تابيا",
+"pos": "تعبير",
+"ar": "نائم بعمق",
+"ex": "Estaba como una tapia a las diez.",
+"exar": "كان نايم بعمق الساعة عشرة.",
+"a": "w-estar-como-una-tapia",
+"s": "s-estaba-como-una-tapia-a-las-diez",
+"src": "pcic"
+},
+{
+"es": "estar de pena",
+"pron": "إستار دي بينا",
+"pos": "تعبير",
+"ar": "حالته صعبة",
+"ex": "El local está de pena.",
+"exar": "المحل حالته صعبة.",
+"a": "w-estar-de-pena",
+"s": "s-el-local-esta-de-pena",
+"src": "pcic"
+},
+{
+"es": "estar en auge",
+"pron": "إستار إن أوخي",
+"pos": "تعبير",
+"ar": "في ازدهار",
+"ex": "Ese deporte está en auge.",
+"exar": "الرياضة دي في ازدهار.",
+"a": "w-estar-en-auge",
+"s": "s-ese-deporte-esta-en-auge",
+"src": "pcic"
+},
+{
+"es": "estar fichado",
+"pron": "إستار فيتشادو",
+"pos": "تعبير",
+"ar": "مسجل عند الشرطة",
+"ex": "El ladrón está fichado.",
+"exar": "الحرامي مسجل عند الشرطة.",
+"a": "w-estar-fichado",
+"s": "s-el-ladron-esta-fichado",
+"src": "pcic"
+},
+{
+"es": "estar hasta arriba",
+"pron": "إستار أستا أريبا",
+"pos": "تعبير",
+"ar": "مليان لآخره",
+"ex": "El bar está hasta arriba.",
+"exar": "البار مليان لآخره.",
+"a": "w-estar-hasta-arriba",
+"s": "s-el-bar-esta-hasta-arriba",
+"src": "pcic"
+},
+{
+"es": "frenar en seco",
+"pron": "فرينار إن سيكو",
+"pos": "تعبير",
+"ar": "يفرمل فجأة",
+"ex": "Frenó en seco en el cruce.",
+"exar": "فرمل فجأة في التقاطع.",
+"a": "w-frenar-en-seco",
+"s": "s-freno-en-seco-en-el-cruce",
+"src": "pcic"
+},
+{
+"es": "frente a frente",
+"pron": "فرينتي أ فرينتي",
+"pos": "تعبير",
+"ar": "وجهاً لوجه",
+"ex": "Se vieron frente a frente.",
+"exar": "اتقابلوا وجهاً لوجه.",
+"a": "w-frente-a-frente",
+"s": "s-se-vieron-frente-a-frente",
+"src": "pcic"
+},
+{
+"es": "erre que erre",
+"pron": "إيري كي إيري",
+"pos": "تعبير",
+"ar": "على رأيه",
+"ex": "Erre que erre con la misma idea.",
+"exar": "على رأيه بنفس الفكرة.",
+"a": "w-erre-que-erre",
+"s": "s-erre-que-erre-con-la-misma-idea",
+"src": "pcic"
+},
+{
+"es": "dejar caer",
+"pron": "ديخار كاير",
+"pos": "تعبير",
+"ar": "يسقط ويلمّح",
+"ex": "Dejó caer una indirecta.",
+"exar": "لمّح بتلميح.",
+"a": "w-dejar-caer",
+"s": "s-dejo-caer-una-indirecta",
+"src": "pcic"
+},
+{
+"es": "dejar pasar el tiempo",
+"pron": "ديخار باسار إل تيمبو",
+"pos": "تعبير",
+"ar": "يترك الوقت يعدي",
+"ex": "Decidió dejar pasar el tiempo.",
+"exar": "قرر يترك الوقت يعدي.",
+"a": "w-dejar-pasar-el-tiempo",
+"s": "s-decidio-dejar-pasar-el-tiempo",
+"src": "pcic"
+},
+{
+"es": "hablar a espaldas de alguien",
+"pron": "أبلار أ إسبالداس دي ألغيين",
+"pos": "تعبير",
+"ar": "يتكلم من ورا حد",
+"ex": "No me gusta que hablen a mis espaldas.",
+"exar": "مش بحب اللي يتكلم من ورايا.",
+"a": "w-hablar-a-espaldas-de-alguien",
+"s": "s-no-me-gusta-que-hablen-a-mis-espaldas",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-23",
+"title": "تعبيرات C1 23",
+"desc": "تعبير عام: في كل لحظة، ونقطة انطلاق.",
+"words": [
+{
+"es": "en todo momento",
+"pron": "إن تودو مومينتو",
+"pos": "تعبير",
+"ar": "في كل لحظة",
+"ex": "Estuvo en todo momento pendiente.",
+"exar": "كان في كل لحظة متابع.",
+"a": "w-en-todo-momento",
+"s": "s-estuvo-en-todo-momento-pendiente",
+"src": "pcic"
+},
+{
+"es": "en proporción",
+"pron": "إن بروبورثيون",
+"pos": "تعبير",
+"ar": "بالنسبة",
+"ex": "Aumentó en proporción al gasto.",
+"exar": "زاد بالنسبة للمصروف.",
+"a": "w-en-proporcion",
+"s": "s-aumento-en-proporcion-al-gasto",
+"src": "pcic"
+},
+{
+"es": "en espiral",
+"pron": "إن إسبيرال",
+"pos": "تعبير",
+"ar": "حلزوني ومتصاعد",
+"ex": "Los precios suben en espiral.",
+"exar": "الأسعار بتزيد حلزوني.",
+"a": "w-en-espiral",
+"s": "s-los-precios-suben-en-espiral",
+"src": "pcic"
+},
+{
+"es": "en la época de",
+"pron": "إن لا إيبوكا دي",
+"pos": "تعبير",
+"ar": "في زمن",
+"ex": "En la época de mi abuelo no había.",
+"exar": "في زمن جدي ماكانش في.",
+"a": "w-en-la-epoca-de",
+"s": "s-en-la-epoca-de-mi-abuelo-no-habia",
+"src": "pcic"
+},
+{
+"es": "en otros tiempos",
+"pron": "إن أوتروس تيمبوس",
+"pos": "تعبير",
+"ar": "في أزمنة سابقة",
+"ex": "En otros tiempos se viajaba en tren.",
+"exar": "في أزمنة سابقة كانوا بيسافروا بالقطر.",
+"a": "w-en-otros-tiempos",
+"s": "s-en-otros-tiempos-se-viajaba-en-tren",
+"src": "pcic"
+},
+{
+"es": "en el momento presente",
+"pron": "إن إل مومينتو بريسينتي",
+"pos": "تعبير",
+"ar": "في الوقت الحالي",
+"ex": "En el momento presente no hay plazas.",
+"exar": "في الوقت الحالي مافيش أماكن.",
+"a": "w-en-el-momento-presente",
+"s": "s-en-el-momento-presente-no-hay-plazas",
+"src": "pcic"
+},
+{
+"es": "en esta era",
+"pron": "إن إيستا إيرا",
+"pos": "تعبير",
+"ar": "في العصر ده",
+"ex": "En esta era todo es digital.",
+"exar": "في العصر ده كل حاجة رقمية.",
+"a": "w-en-esta-era",
+"s": "s-en-esta-era-todo-es-digital",
+"src": "pcic"
+},
+{
+"es": "en la medida de sus posibilidades",
+"pron": "إن لا ميديدا دي سوس بوسيبيلداسيس",
+"pos": "تعبير",
+"ar": "في حدود إمكانياته",
+"ex": "Ayuda en la medida de sus posibilidades.",
+"exar": "بيساعد في حدود إمكانياته.",
+"a": "w-en-la-medida-de-sus-posibilidades",
+"s": "s-ayuda-en-la-medida-de-sus-posibilidades",
+"src": "pcic"
+},
+{
+"es": "por circunstancias",
+"pron": "بور ثيركونستانثياس",
+"pos": "تعبير",
+"ar": "بسبب ظروف",
+"ex": "Lo dejó por circunstancias.",
+"exar": "سابه بسبب ظروف.",
+"a": "w-por-circunstancias",
+"s": "s-lo-dejo-por-circunstancias",
+"src": "pcic"
+},
+{
+"es": "fuera de lo común",
+"pron": "فويرا دي لو كومون",
+"pos": "تعبير",
+"ar": "خارج المألوف",
+"ex": "Su talento está fuera de lo común.",
+"exar": "موهبته خارج المألوف.",
+"a": "w-fuera-de-lo-comun",
+"s": "s-su-talento-esta-fuera-de-lo-comun",
+"src": "pcic"
+},
+{
+"es": "poco común",
+"pron": "بوكو كومون",
+"pos": "تعبير",
+"ar": "قليل الشيوع",
+"ex": "Es un nombre poco común.",
+"exar": "ده اسم قليل الشيوع.",
+"a": "w-poco-comun",
+"s": "s-es-un-nombre-poco-comun",
+"src": "pcic"
+},
+{
+"es": "punto de partida",
+"pron": "بونتو دي بارتيدا",
+"pos": "تعبير",
+"ar": "نقطة انطلاق",
+"ex": "Ese dato es el punto de partida.",
+"exar": "المعلومة دي هي نقطة الانطلاق.",
+"a": "w-punto-de-partida",
+"s": "s-ese-dato-es-el-punto-de-partida",
+"src": "pcic"
+},
+{
+"es": "extraer conclusiones",
+"pron": "إكستراير كونكلوسيونيس",
+"pos": "تعبير",
+"ar": "يستخلص نتائج",
+"ex": "Todavía no se pueden extraer conclusiones.",
+"exar": "لسه مينفعش نستخلص نتائج.",
+"a": "w-extraer-conclusiones",
+"s": "s-todavia-no-se-pueden-extraer-conclusiones",
+"src": "pcic"
+},
+{
+"es": "principio de",
+"pron": "برينثيبـيو دي",
+"pos": "تعبير",
+"ar": "مبدأ وبداية",
+"ex": "Al principio de la calle hay una farmacia.",
+"exar": "في أول الشارع في صيدلية.",
+"a": "w-principio-de",
+"s": "s-al-principio-de-la-calle-hay-una-farmacia",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-24",
+"title": "تعبيرات C1 24",
+"desc": "تعبير طبيعة: بركان، مدار، ونجم.",
+"words": [
+{
+"es": "erupción volcánica",
+"pron": "إيروبثيون بولكانيكا",
+"pos": "تعبير",
+"ar": "ثوران بركاني",
+"ex": "La erupción volcánica duró semanas.",
+"exar": "الثوران البركاني استمر أسابيع.",
+"a": "w-erupcion-volcanica",
+"s": "s-la-erupcion-volcanica-duro-semanas",
+"src": "pcic"
+},
+{
+"es": "entrar en erupción",
+"pron": "إنترار إن إيروبثيون",
+"pos": "تعبير",
+"ar": "يبدأ بالثوران",
+"ex": "El volcán entró en erupción de noche.",
+"exar": "البركان بدأ ثورانه بالليل.",
+"a": "w-entrar-en-erupcion",
+"s": "s-el-volcan-entro-en-erupcion-de-noche",
+"src": "pcic"
+},
+{
+"es": "entrar en órbita",
+"pron": "إنترار إن أوربيتا",
+"pos": "تعبير",
+"ar": "يدخل المدار",
+"ex": "El satélite entró en órbita.",
+"exar": "القمر الصناعي دخل المدار.",
+"a": "w-entrar-en-orbita",
+"s": "s-el-satelite-entro-en-orbita",
+"src": "pcic"
+},
+{
+"es": "espacio exterior",
+"pron": "إسباثيو إكستيريور",
+"pos": "تعبير",
+"ar": "الفضاء الخارجي",
+"ex": "Investigan el espacio exterior.",
+"exar": "بيدرسوا الفضاء الخارجي.",
+"a": "w-espacio-exterior",
+"s": "s-investigan-el-espacio-exterior",
+"src": "pcic"
+},
+{
+"es": "estrella fugaz",
+"pron": "إسترييا فوغاث",
+"pos": "تعبير",
+"ar": "شهاب",
+"ex": "Vimos una estrella fugaz anoche.",
+"exar": "شفنا شهاب امبارح بالليل.",
+"a": "w-estrella-fugaz",
+"s": "s-vimos-una-estrella-fugaz-anoche",
+"src": "pcic"
+},
+{
+"es": "movimiento sísmico",
+"pron": "موبيميينتو سيسميكو",
+"pos": "تعبير",
+"ar": "هزة أرضية",
+"ex": "El movimiento sísmico fue leve.",
+"exar": "الهزة الأرضية كانت خفيفة.",
+"a": "w-movimiento-sismico",
+"s": "s-el-movimiento-sismico-fue-leve",
+"src": "pcic"
+},
+{
+"es": "presión atmosférica",
+"pron": "بريسيون أتموسفيريكا",
+"pos": "تعبير",
+"ar": "الضغط الجوي",
+"ex": "La presión atmosférica bajó.",
+"exar": "الضغط الجوي نزل.",
+"a": "w-presion-atmosferica",
+"s": "s-la-presion-atmosferica-bajo",
+"src": "pcic"
+},
+{
+"es": "ráfaga de viento",
+"pron": "رافاغا دي بيينتو",
+"pos": "تعبير",
+"ar": "هبة ريح",
+"ex": "Una ráfaga de viento tiró la valla.",
+"exar": "هبة ريح وقّعت السور.",
+"a": "w-rafaga-de-viento",
+"s": "s-una-rafaga-de-viento-tiro-la-valla",
+"src": "pcic"
+},
+{
+"es": "cielo estrellado",
+"pron": "ثييلو إسترييادو",
+"pos": "تعبير",
+"ar": "سماء مرصعة بالنجوم",
+"ex": "El cielo estrellado era increíble.",
+"exar": "السماء المرصعة كانت تحفة.",
+"a": "w-cielo-estrellado",
+"s": "s-el-cielo-estrellado-era-increible",
+"src": "pcic"
+},
+{
+"es": "agujero negro",
+"pron": "أغوخيرو نيغرو",
+"pos": "تعبير",
+"ar": "ثقب أسود",
+"ex": "El agujero negro absorbe la luz.",
+"exar": "الثقب الأسود بيمتص النور.",
+"a": "w-agujero-negro",
+"s": "s-el-agujero-negro-absorbe-la-luz",
+"src": "pcic"
+},
+{
+"es": "accidente geográfico",
+"pron": "أكثيدينتي خيوغرافيكو",
+"pos": "تعبير",
+"ar": "ظاهرة جغرافية",
+"ex": "El cañón es un accidente geográfico.",
+"exar": "الوادي شق ظاهرة جغرافية.",
+"a": "w-accidente-geografico",
+"s": "s-el-canon-es-un-accidente-geografico",
+"src": "pcic"
+},
+{
+"es": "árbol de hoja",
+"pron": "أربول دي أوخا",
+"pos": "تعبير",
+"ar": "شجرة ورقية",
+"ex": "Plantaron un árbol de hoja perenne.",
+"exar": "زرعوا شجرة دائمة الخضرة.",
+"a": "w-arbol-de-hoja",
+"s": "s-plantaron-un-arbol-de-hoja-perenne",
+"src": "pcic"
+},
+{
+"es": "animal de carga",
+"pron": "أنيمال دي كارغا",
+"pos": "تعبير",
+"ar": "حيوان حمل",
+"ex": "El burro es un animal de carga.",
+"exar": "الحمار حيوان حمل.",
+"a": "w-animal-de-carga",
+"s": "s-el-burro-es-un-animal-de-carga",
+"src": "pcic"
+},
+{
+"es": "pesado como el plomo",
+"pron": "بيسادو كومو إل بلومو",
+"pos": "تعبير",
+"ar": "تقيل زي الرصاص",
+"ex": "El maletín era pesado como el plomo.",
+"exar": "الشنطة كانت تقيلة زي الرصاص.",
+"a": "w-pesado-como-el-plomo",
+"s": "s-el-maletin-era-pesado-como-el-plomo",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-25",
+"title": "تعبيرات C1 25",
+"desc": "تعبير عمل ودراسة: دورة، امتحان، وتدريب.",
+"words": [
+{
+"es": "hacer un curso de reciclaje",
+"pron": "أثير أون كورسو دي ريثيكلاخي",
+"pos": "تعبير",
+"ar": "يعمل دورة إعادة تأهيل",
+"ex": "Hizo un curso de reciclaje profesional.",
+"exar": "عمل دورة إعادة تأهيل مهني.",
+"a": "w-hacer-un-curso-de-reciclaje",
+"s": "s-hizo-un-curso-de-reciclaje-profesional",
+"src": "pcic"
+},
+{
+"es": "hacer un examen",
+"pron": "أثير أون إكسامين",
+"pos": "تعبير",
+"ar": "يدخل امتحان",
+"ex": "Hizo el examen en junio.",
+"exar": "دخل الامتحان في يونيو.",
+"a": "w-hacer-un-examen",
+"s": "s-hizo-el-examen-en-junio",
+"src": "pcic"
+},
+{
+"es": "recibir formación",
+"pron": "ريثيبير فورماثيون",
+"pos": "تعبير",
+"ar": "يتلقى تدريب",
+"ex": "Recibieron formación durante un mes.",
+"exar": "اتلقوا تدريب لمدة شهر.",
+"a": "w-recibir-formacion",
+"s": "s-recibieron-formacion-durante-un-mes",
+"src": "pcic"
+},
+{
+"es": "estrategia de aprendizaje",
+"pron": "إستراتيخيا دي أبرينديثاخي",
+"pos": "تعبير",
+"ar": "استراتيجية تعلم",
+"ex": "Cambió su estrategia de aprendizaje.",
+"exar": "غيّر استراتيجية تعلمه.",
+"a": "w-estrategia-de-aprendizaje",
+"s": "s-cambio-su-estrategia-de-aprendizaje",
+"src": "pcic"
+},
+{
+"es": "estudios de grado",
+"pron": "إستوديوس دي غرادو",
+"pos": "تعبير",
+"ar": "دراسة جامعية",
+"ex": "Cursa estudios de grado en Sevilla.",
+"exar": "بيدرس دراسة جامعية في إشبيلية.",
+"a": "w-estudios-de-grado",
+"s": "s-cursa-estudios-de-grado-en-sevilla",
+"src": "pcic"
+},
+{
+"es": "fracaso escolar",
+"pron": "فراكاسو إسكولار",
+"pos": "تعبير",
+"ar": "فشل دراسي",
+"ex": "El fracaso escolar preocupa.",
+"exar": "الفشل الدراسي مقلق.",
+"a": "w-fracaso-escolar",
+"s": "s-el-fracaso-escolar-preocupa",
+"src": "pcic"
+},
+{
+"es": "libro de escolaridad",
+"pron": "ليبـرو دي إسكولاريداد",
+"pos": "تعبير",
+"ar": "سجل دراسي",
+"ex": "Pidió el libro de escolaridad.",
+"exar": "طلب السجل الدراسي.",
+"a": "w-libro-de-escolaridad",
+"s": "s-pidio-el-libro-de-escolaridad",
+"src": "pcic"
+},
+{
+"es": "formalizar la matrícula",
+"pron": "فورماليثار لا ماتريكولا",
+"pos": "تعبير",
+"ar": "يستكمل التسجيل",
+"ex": "Formalizó la matrícula en julio.",
+"exar": "استكمل التسجيل في يوليو.",
+"a": "w-formalizar-la-matricula",
+"s": "s-formalizo-la-matricula-en-julio",
+"src": "pcic"
+},
+{
+"es": "concurso de méritos",
+"pron": "كونكورسو دي ميريتوس",
+"pos": "تعبير",
+"ar": "مسابقة أفضليات",
+"ex": "Aprobó el concurso de méritos.",
+"exar": "نجح في مسابقة الأفضليات.",
+"a": "w-concurso-de-meritos",
+"s": "s-aprobo-el-concurso-de-meritos",
+"src": "pcic"
+},
+{
+"es": "obtener una plaza",
+"pron": "أوبتينير أونا بلاثا",
+"pos": "تعبير",
+"ar": "يحصل على مقعد وظيفي",
+"ex": "Obtuvo una plaza de profesor.",
+"exar": "حصل على وظيفة مدرّس.",
+"a": "w-obtener-una-plaza",
+"s": "s-obtuvo-una-plaza-de-profesor",
+"src": "pcic"
+},
+{
+"es": "colocarse en una empresa",
+"pron": "كولوكارسي إن أونا إمبريسا",
+"pos": "تعبير",
+"ar": "يتعين في شركة",
+"ex": "Se colocó en una empresa pequeña.",
+"exar": "اتعين في شركة صغيرة.",
+"a": "w-colocarse-en-una-empresa",
+"s": "s-se-coloco-en-una-empresa-pequena",
+"src": "pcic"
+},
+{
+"es": "hacer turnos",
+"pron": "أثير تورنوس",
+"pos": "تعبير",
+"ar": "يشتغل بالورديات",
+"ex": "Hace turnos de noche.",
+"exar": "بيشتغل ورديات ليل.",
+"a": "w-hacer-turnos",
+"s": "s-hace-turnos-de-noche",
+"src": "pcic"
+},
+{
+"es": "informatizar una empresa",
+"pron": "إنفورماتيثار أونا إمبريسا",
+"pos": "تعبير",
+"ar": "يحوّل شركة لأنظمة حاسوب",
+"ex": "Informatizaron toda la empresa.",
+"exar": "حوّلوا الشركة كلها لأنظمة.",
+"a": "w-informatizar-una-empresa",
+"s": "s-informatizaron-toda-la-empresa",
+"src": "pcic"
+},
+{
+"es": "tener plaza",
+"pron": "تينير بلاثا",
+"pos": "تعبير",
+"ar": "عنده مقعد",
+"ex": "Ya tiene plaza en la guardería.",
+"exar": "بقى عنده مقعد في الحضانة.",
+"a": "w-tener-plaza",
+"s": "s-ya-tiene-plaza-en-la-guarderia",
 "src": "pcic"
 }
 ]
