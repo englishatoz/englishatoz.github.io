@@ -1,0 +1,997 @@
+[
+{
+"id": "a",
+"l": "A",
+"name": "/a/",
+"ipa": "/a/",
+"ar": "آ",
+"sound": "/a/",
+"tip": "اسم الحرف A بيتنطق «آ» مفتوحة زي الألف في «باب». وصوته في الكلمات هو نفسه /a/، ومفيش في الإيطالي فرق بين اسم الحرف وصوته زي الإنجليزي.",
+"a": "it-letter-a",
+"video": null,
+"words": [
+{
+"es": "acqua",
+"pron": "أكّوا",
+"ar": "ماء",
+"ex": "Bevo acqua ogni giorno.",
+"exar": "بشرب مية كل يوم.",
+"a": "acqua",
+"s": "bevo-acqua-ogni-giorno"
+},
+{
+"es": "amico",
+"pron": "أميكو",
+"ar": "صديق",
+"ex": "Marco è il mio migliore amico.",
+"exar": "ماركو أعز صديق ليا.",
+"a": "amico",
+"s": "marco-e-il-mio-migliore-amico"
+},
+{
+"es": "amore",
+"pron": "أموريه",
+"ar": "حب",
+"ex": "L amore è importante.",
+"exar": "الحب مهم.",
+"a": "amore",
+"s": "l-amore-e-importante"
+}
+]
+},
+{
+"id": "b",
+"l": "B",
+"name": "/bi/",
+"ipa": "/bi/",
+"ar": "بي",
+"sound": "/b/",
+"tip": "اسم الحرف B «بي». صوته /b/ زي الباء، وبينطق واضح وقوي مش زي الإنجليزي اللي ساعات بيبقى خفيف.",
+"a": "it-letter-b",
+"video": null,
+"words": [
+{
+"es": "bambino",
+"pron": "بامبينو",
+"ar": "طفل",
+"ex": "Il bambino gioca in giardino.",
+"exar": "الطفل بيلعب في الجنينة.",
+"a": "bambino",
+"s": "il-bambino-gioca-in-giardino"
+},
+{
+"es": "bello",
+"pron": "بيلّو",
+"ar": "جميل",
+"ex": "Che vestito bello!",
+"exar": "إيه الفستان الجميل ده!",
+"a": "bello",
+"s": "che-vestito-bello"
+},
+{
+"es": "bianco",
+"pron": "بيانكو",
+"ar": "أبيض",
+"ex": "Mi piace il vino bianco.",
+"exar": "بحب النبيت الأبيض.",
+"a": "bianco",
+"s": "mi-piace-il-vino-bianco"
+}
+]
+},
+{
+"id": "c",
+"l": "C",
+"name": "/tʃi/",
+"ipa": "/tʃi/",
+"ar": "تشي",
+"sound": "/k/ و /tʃ/",
+"tip": "اسم الحرف C «تشي». صوته بيتغير: قبل a و o و u بينطق /k/ زي «كازا»، وقبل e و i بينطق /tʃ/ زي «تشاو». ده أهم فرق لازم تاخد بالك منه في الإيطالي.",
+"a": "it-letter-c",
+"video": null,
+"words": [
+{
+"es": "casa",
+"pron": "كازا",
+"ar": "بيت",
+"ex": "La mia casa è piccola.",
+"exar": "بيتي صغير.",
+"a": "casa",
+"s": "la-mia-casa-e-piccola"
+},
+{
+"es": "ciao",
+"pron": "تشاو",
+"ar": "أهلاً / باي",
+"ex": "Ciao, come stai?",
+"exar": "أهلاً، إزيك؟",
+"a": "ciao",
+"s": "ciao-come-stai"
+},
+{
+"es": "cinema",
+"pron": "تشينِما",
+"ar": "سينما",
+"ex": "Andiamo al cinema stasera.",
+"exar": "هنروح السينما النهاردة بالليل.",
+"a": "cinema",
+"s": "andiamo-al-cinema-stasera"
+}
+]
+},
+{
+"id": "d",
+"l": "D",
+"name": "/di/",
+"ipa": "/di/",
+"ar": "دي",
+"sound": "/d/",
+"tip": "اسم الحرف D «دي». صوته /d/ زي الدال، وبينطق بضغط خفيف باللسان على السقف ورا السنان.",
+"a": "it-letter-d",
+"video": null,
+"words": [
+{
+"es": "donna",
+"pron": "دونّا",
+"ar": "ست / امرأة",
+"ex": "Quella donna è mia zia.",
+"exar": "الست دي خالتي.",
+"a": "donna",
+"s": "quella-donna-e-mia-zia"
+},
+{
+"es": "dente",
+"pron": "دينتِه",
+"ar": "سنّة",
+"ex": "Mi fa male un dente.",
+"exar": "سنّي بيوجعني.",
+"a": "dente",
+"s": "mi-fa-male-un-dente"
+},
+{
+"es": "dove",
+"pron": "دوڤِه",
+"ar": "فين",
+"ex": "Dove abiti?",
+"exar": "إنت ساكن فين؟",
+"a": "dove",
+"s": "dove-abiti"
+}
+]
+},
+{
+"id": "e",
+"l": "E",
+"name": "/e/",
+"ipa": "/e/",
+"ar": "إيه",
+"sound": "/e/ و /ɛ/",
+"tip": "اسم الحرف E «إيه». صوته /e/ زي الكسرة الممالة، وفيه كمان /ɛ/ مفتوحة في كلمات زي «بيلّو».",
+"a": "it-letter-e",
+"video": null,
+"words": [
+{
+"es": "essere",
+"pron": "إسِّيريه",
+"ar": "يكون",
+"ex": "Voglio essere felice.",
+"exar": "عايز أكون سعيد.",
+"a": "essere",
+"s": "voglio-essere-felice"
+},
+{
+"es": "estate",
+"pron": "إستاتِه",
+"ar": "صيف",
+"ex": "In estate fa caldo.",
+"exar": "في الصيف بيبقى حر.",
+"a": "estate",
+"s": "in-estate-fa-caldo"
+},
+{
+"es": "erba",
+"pron": "إربا",
+"ar": "عشب",
+"ex": "L erba è verde.",
+"exar": "العشب أخضر.",
+"a": "erba",
+"s": "l-erba-e-verde"
+}
+]
+},
+{
+"id": "f",
+"l": "F",
+"name": "/ˈɛffe/",
+"ipa": "/ˈɛffe/",
+"ar": "إفِّي",
+"sound": "/f/",
+"tip": "اسم الحرف F «إفِّي». صوته /f/ زي الفاء.",
+"a": "it-letter-f",
+"video": null,
+"words": [
+{
+"es": "famiglia",
+"pron": "فاميليا",
+"ar": "عيلة",
+"ex": "La mia famiglia è grande.",
+"exar": "عيلتي كبيرة.",
+"a": "famiglia",
+"s": "la-mia-famiglia-e-grande"
+},
+{
+"es": "fiore",
+"pron": "فيوريه",
+"ar": "زهرة",
+"ex": "Questo fiore profuma.",
+"exar": "الزهرة دي ريحتها حلوة.",
+"a": "fiore",
+"s": "questo-fiore-profuma"
+},
+{
+"es": "freddo",
+"pron": "فريدّو",
+"ar": "برد",
+"ex": "Oggi fa freddo.",
+"exar": "النهاردة في برد.",
+"a": "freddo",
+"s": "oggi-fa-freddo"
+}
+]
+},
+{
+"id": "g",
+"l": "G",
+"name": "/dʒi/",
+"ipa": "/dʒi/",
+"ar": "جي",
+"sound": "/g/ و /dʒ/",
+"tip": "اسم الحرف G «جي». زي الـC بالظبط: قبل a و o و u بينطق /g/ زي «جاتّو»، وقبل e و i بينطق /dʒ/ زي «جورنو».",
+"a": "it-letter-g",
+"video": null,
+"words": [
+{
+"es": "gatto",
+"pron": "جاتّو",
+"ar": "قط",
+"ex": "Il gatto dorme sul divano.",
+"exar": "القط بينام على الكنبة.",
+"a": "gatto",
+"s": "il-gatto-dorme-sul-divano"
+},
+{
+"es": "giorno",
+"pron": "جورنو",
+"ar": "يوم",
+"ex": "Buon giorno!",
+"exar": "نهارك سعيد!",
+"a": "giorno",
+"s": "buon-giorno"
+},
+{
+"es": "gente",
+"pron": "جينتِه",
+"ar": "ناس",
+"ex": "C è molta gente qui.",
+"exar": "فيه ناس كتير هنا.",
+"a": "gente",
+"s": "c-e-molta-gente-qui"
+}
+]
+},
+{
+"id": "h",
+"l": "H",
+"name": "/ˈakka/",
+"ipa": "/ˈakka/",
+"ar": "أكّا",
+"sound": "صامت",
+"tip": "اسم الحرف H «أكّا». الحرف نفسه مش بيتنطق أبدًا في الإيطالي. وظيفته الوحيدة إنه يخلّي الـc والـg ينطقوا /k/ و /g/ قبل e و i زي «كي» و«كي سا».",
+"a": "it-letter-h",
+"video": null,
+"words": [
+{
+"es": "ho",
+"pron": "أو",
+"ar": "عندي",
+"ex": "Ho due fratelli.",
+"exar": "عندي أخين.",
+"a": "ho",
+"s": "ho-due-fratelli"
+},
+{
+"es": "hotel",
+"pron": "أوتيل",
+"ar": "فندق",
+"ex": "L hotel è vicino.",
+"exar": "الفندق قريب.",
+"a": "hotel",
+"s": "l-hotel-e-vicino"
+},
+{
+"es": "hanno",
+"pron": "أنّو",
+"ar": "عندهم",
+"ex": "Loro hanno una casa.",
+"exar": "عندهم بيت.",
+"a": "hanno",
+"s": "loro-hanno-una-casa"
+}
+]
+},
+{
+"id": "i",
+"l": "I",
+"name": "/i/",
+"ipa": "/i/",
+"ar": "إي",
+"sound": "/i/",
+"tip": "اسم الحرف I «إي». صوته /i/ زي الياء المكسورة، وقصير مش ممدود.",
+"a": "it-letter-i",
+"video": null,
+"words": [
+{
+"es": "isola",
+"pron": "إيزولا",
+"ar": "جزيرة",
+"ex": "La Sicilia è un isola.",
+"exar": "صقلية جزيرة.",
+"a": "isola",
+"s": "la-sicilia-e-un-isola"
+},
+{
+"es": "inverno",
+"pron": "إنڤيرنو",
+"ar": "شتا",
+"ex": "In inverno nevica.",
+"exar": "في الشتا بيتلّج.",
+"a": "inverno",
+"s": "in-inverno-nevica"
+},
+{
+"es": "italiano",
+"pron": "إيتاليانو",
+"ar": "إيطالي",
+"ex": "Parlo italiano un po.",
+"exar": "بتكلم إيطالي شوية.",
+"a": "italiano",
+"s": "parlo-italiano-un-po"
+}
+]
+},
+{
+"id": "l",
+"l": "L",
+"name": "/ˈɛlle/",
+"ipa": "/ˈɛlle/",
+"ar": "إلِّي",
+"sound": "/l/",
+"tip": "اسم الحرف L «إلِّي». صوته /l/ زي اللام.",
+"a": "it-letter-l",
+"video": null,
+"words": [
+{
+"es": "latte",
+"pron": "لاتِّه",
+"ar": "لبن",
+"ex": "Bevo latte la mattina.",
+"exar": "بشرب لبن الصبح.",
+"a": "latte",
+"s": "bevo-latte-la-mattina"
+},
+{
+"es": "libro",
+"pron": "ليبّرو",
+"ar": "كتاب",
+"ex": "Leggo un libro ogni sera.",
+"exar": "بقرا كتاب كل ليلة.",
+"a": "libro",
+"s": "leggo-un-libro-ogni-sera"
+},
+{
+"es": "luna",
+"pron": "لونا",
+"ar": "قمر",
+"ex": "La luna è piena.",
+"exar": "القمر بدر.",
+"a": "luna",
+"s": "la-luna-e-piena"
+}
+]
+},
+{
+"id": "m",
+"l": "M",
+"name": "/ˈɛmme/",
+"ipa": "/ˈɛmme/",
+"ar": "إمِّي",
+"sound": "/m/",
+"tip": "اسم الحرف M «إمِّي». صوته /m/ زي الميم.",
+"a": "it-letter-m",
+"video": null,
+"words": [
+{
+"es": "mamma",
+"pron": "مامّا",
+"ar": "ماما",
+"ex": "Mia mamma cucina bene.",
+"exar": "ماما بتطبخ حلو.",
+"a": "mamma",
+"s": "mia-mamma-cucina-bene"
+},
+{
+"es": "mare",
+"pron": "ماريه",
+"ar": "بحر",
+"ex": "Andiamo al mare domani.",
+"exar": "هنروح البحر بكرة.",
+"a": "mare",
+"s": "andiamo-al-mare-domani"
+},
+{
+"es": "mela",
+"pron": "ميلا",
+"ar": "تفاحة",
+"ex": "Mangio una mela.",
+"exar": "بأكل تفاحة.",
+"a": "mela",
+"s": "mangio-una-mela"
+}
+]
+},
+{
+"id": "n",
+"l": "N",
+"name": "/ˈɛnne/",
+"ipa": "/ˈɛnne/",
+"ar": "إنِّي",
+"sound": "/n/",
+"tip": "اسم الحرف N «إنِّي». صوته /n/ زي النون.",
+"a": "it-letter-n",
+"video": null,
+"words": [
+{
+"es": "notte",
+"pron": "نوتِّه",
+"ar": "ليل",
+"ex": "La notte è tranquilla.",
+"exar": "الليل هادي.",
+"a": "notte",
+"s": "la-notte-e-tranquilla"
+},
+{
+"es": "numero",
+"pron": "نوميرو",
+"ar": "رقم",
+"ex": "Qual è il tuo numero?",
+"exar": "إيه رقمك؟",
+"a": "numero",
+"s": "qual-e-il-tuo-numero"
+},
+{
+"es": "nero",
+"pron": "نيرو",
+"ar": "أسود",
+"ex": "Ho un gatto nero.",
+"exar": "عندي قط أسود.",
+"a": "nero",
+"s": "ho-un-gatto-nero"
+}
+]
+},
+{
+"id": "o",
+"l": "O",
+"name": "/o/",
+"ipa": "/o/",
+"ar": "أو",
+"sound": "/o/ و /ɔ/",
+"tip": "اسم الحرف O «أو». صوته /o/ مدوّرة الشفايف، وفيه /ɔ/ مفتوحة في كلمات زي «نوتِّه».",
+"a": "it-letter-o",
+"video": null,
+"words": [
+{
+"es": "occhio",
+"pron": "أوكّيو",
+"ar": "عين",
+"ex": "Ho gli occhi azzurri.",
+"exar": "عندي عيون زرقا.",
+"a": "occhio",
+"s": "ho-gli-occhi-azzurri"
+},
+{
+"es": "ora",
+"pron": "أورا",
+"ar": "دلوقتي / ساعة",
+"ex": "Devo andare ora.",
+"exar": "لازم أمشي دلوقتي.",
+"a": "ora",
+"s": "devo-andare-ora"
+},
+{
+"es": "otto",
+"pron": "أوتّو",
+"ar": "تمانية",
+"ex": "Sono le otto.",
+"exar": "الساعة تمانية.",
+"a": "otto",
+"s": "sono-le-otto"
+}
+]
+},
+{
+"id": "p",
+"l": "P",
+"name": "/pi/",
+"ipa": "/pi/",
+"ar": "بي",
+"sound": "/p/",
+"tip": "اسم الحرف P «بي». صوته /p/ زي الباء المهموسة، وبيتنطق بنفخة هوا من غير صوت.",
+"a": "it-letter-p",
+"video": null,
+"words": [
+{
+"es": "padre",
+"pron": "بادريه",
+"ar": "أب",
+"ex": "Mio padre lavora qui.",
+"exar": "أبويا بيشتغل هنا.",
+"a": "padre",
+"s": "mio-padre-lavora-qui"
+},
+{
+"es": "pane",
+"pron": "بانِه",
+"ar": "عيش",
+"ex": "Compro il pane fresco.",
+"exar": "بشتري عيش طازة.",
+"a": "pane",
+"s": "compro-il-pane-fresco"
+},
+{
+"es": "piccolo",
+"pron": "بيكّولو",
+"ar": "صغير",
+"ex": "Il mio cane è piccolo.",
+"exar": "كلبي صغير.",
+"a": "piccolo",
+"s": "il-mio-cane-e-piccolo"
+}
+]
+},
+{
+"id": "q",
+"l": "Q",
+"name": "/ku/",
+"ipa": "/ku/",
+"ar": "كو",
+"sound": "/k/",
+"tip": "اسم الحرف Q «كو». صوته /k/ وبيلزمه دايمًا حرف u بعده، زي «كوا» في «كوادرو».",
+"a": "it-letter-q",
+"video": null,
+"words": [
+{
+"es": "quadro",
+"pron": "كوادرو",
+"ar": "لوحة",
+"ex": "Il quadro è al muro.",
+"exar": "اللوحة على الحيطة.",
+"a": "quadro",
+"s": "il-quadro-e-al-muro"
+},
+{
+"es": "questo",
+"pron": "كوِستو",
+"ar": "ده",
+"ex": "Questo è il mio libro.",
+"exar": "ده كتابي.",
+"a": "questo",
+"s": "questo-e-il-mio-libro"
+},
+{
+"es": "quattro",
+"pron": "كواتّرو",
+"ar": "أربعة",
+"ex": "Ho quattro sorelle.",
+"exar": "عندي أربع أخوات.",
+"a": "quattro",
+"s": "ho-quattro-sorelle"
+}
+]
+},
+{
+"id": "r",
+"l": "R",
+"name": "/ˈɛrre/",
+"ipa": "/ˈɛrre/",
+"ar": "إرِّي",
+"sound": "/r/",
+"tip": "اسم الحرف R «إرِّي». صوته /r/ مكرر بطرقة واحدة على اللسان، مش زي الراء العربي المكررة كتير.",
+"a": "it-letter-r",
+"video": null,
+"words": [
+{
+"es": "ragazzo",
+"pron": "راجاتّزو",
+"ar": "ولد / شاب",
+"ex": "Quel ragazzo è mio cugino.",
+"exar": "الولد ده ابن عمي.",
+"a": "ragazzo",
+"s": "quel-ragazzo-e-mio-cugino"
+},
+{
+"es": "rosso",
+"pron": "روسّو",
+"ar": "أحمر",
+"ex": "Mi piace il colore rosso.",
+"exar": "بحب اللون الأحمر.",
+"a": "rosso",
+"s": "mi-piace-il-colore-rosso"
+},
+{
+"es": "Roma",
+"pron": "روما",
+"ar": "روما",
+"ex": "Roma è una città grande.",
+"exar": "روما مدينة كبيرة.",
+"a": "roma",
+"s": "roma-e-una-citta-grande"
+}
+]
+},
+{
+"id": "s",
+"l": "S",
+"name": "/ˈɛsse/",
+"ipa": "/ˈɛsse/",
+"ar": "إسِّي",
+"sound": "/s/ و /z/",
+"tip": "اسم الحرف S «إسِّي». صوته /s/ زي السين، وبينطق /z/ بين حرفين متحركين زي «كازا».",
+"a": "it-letter-s",
+"video": null,
+"words": [
+{
+"es": "sole",
+"pron": "سولِه",
+"ar": "شمس",
+"ex": "Il sole è forte oggi.",
+"exar": "الشمس قوية النهاردة.",
+"a": "sole",
+"s": "il-sole-e-forte-oggi"
+},
+{
+"es": "sera",
+"pron": "سيرا",
+"ar": "مسا",
+"ex": "Buona sera!",
+"exar": "مسا الخير!",
+"a": "sera",
+"s": "buona-sera"
+},
+{
+"es": "scuola",
+"pron": "سكوولا",
+"ar": "مدرسة",
+"ex": "Vado a scuola ogni giorno.",
+"exar": "بروح المدرسة كل يوم.",
+"a": "scuola",
+"s": "vado-a-scuola-ogni-giorno"
+}
+]
+},
+{
+"id": "t",
+"l": "T",
+"name": "/ti/",
+"ipa": "/ti/",
+"ar": "تي",
+"sound": "/t/",
+"tip": "اسم الحرف T «تي». صوته /t/ زي التاء.",
+"a": "it-letter-t",
+"video": null,
+"words": [
+{
+"es": "tavolo",
+"pron": "تافولو",
+"ar": "ترابيزة",
+"ex": "Il libro è sul tavolo.",
+"exar": "الكتاب على الترابيزة.",
+"a": "tavolo",
+"s": "il-libro-e-sul-tavolo"
+},
+{
+"es": "tempo",
+"pron": "تيمبو",
+"ar": "وقت",
+"ex": "Non ho tempo oggi.",
+"exar": "معنديش وقت النهاردة.",
+"a": "tempo",
+"s": "non-ho-tempo-oggi"
+},
+{
+"es": "terra",
+"pron": "تيرّا",
+"ar": "أرض",
+"ex": "La terra è bagnata.",
+"exar": "الأرض مبلولة.",
+"a": "terra",
+"s": "la-terra-e-bagnata"
+}
+]
+},
+{
+"id": "u",
+"l": "U",
+"name": "/u/",
+"ipa": "/u/",
+"ar": "أو",
+"sound": "/u/",
+"tip": "اسم الحرف U «أو». صوته /u/ مدوّرة الشفايف زي الضمة.",
+"a": "it-letter-u",
+"video": null,
+"words": [
+{
+"es": "uomo",
+"pron": "وومو",
+"ar": "راجل",
+"ex": "Quell uomo è mio padre.",
+"exar": "الراجل ده أبويا.",
+"a": "uomo",
+"s": "quell-uomo-e-mio-padre"
+},
+{
+"es": "uno",
+"pron": "أونو",
+"ar": "واحد",
+"ex": "Ho solo uno.",
+"exar": "عندي واحد بس.",
+"a": "uno",
+"s": "ho-solo-uno"
+},
+{
+"es": "uva",
+"pron": "أوڤا",
+"ar": "عنب",
+"ex": "L uva è dolce.",
+"exar": "العنب حلو.",
+"a": "uva",
+"s": "l-uva-e-dolce"
+}
+]
+},
+{
+"id": "v",
+"l": "V",
+"name": "/vu/",
+"ipa": "/vu/",
+"ar": "فو",
+"sound": "/v/",
+"tip": "اسم الحرف V «فو». صوته /v/ زي الفاء بس مع اهتزاز الحبال الصوتية.",
+"a": "it-letter-v",
+"video": null,
+"words": [
+{
+"es": "vino",
+"pron": "ڤينو",
+"ar": "نبيت",
+"ex": "Bevo un bicchiere di vino.",
+"exar": "بشرب كوباية نبيت.",
+"a": "vino",
+"s": "bevo-un-bicchiere-di-vino"
+},
+{
+"es": "verde",
+"pron": "ڤيردِه",
+"ar": "أخضر",
+"ex": "La porta è verde.",
+"exar": "الباب أخضر.",
+"a": "verde",
+"s": "la-porta-e-verde"
+},
+{
+"es": "vita",
+"pron": "ڤيتا",
+"ar": "حياة",
+"ex": "La vita è bella.",
+"exar": "الحياة حلوة.",
+"a": "vita",
+"s": "la-vita-e-bella"
+}
+]
+},
+{
+"id": "z",
+"l": "Z",
+"name": "/ˈdzɛta/",
+"ipa": "/ˈdzɛta/",
+"ar": "زيتا",
+"sound": "/dz/ و /ts/",
+"tip": "اسم الحرف Z «زيتا». صوته /dz/ زي «زيرو»، وساعات /ts/ زي «بيتزا».",
+"a": "it-letter-z",
+"video": null,
+"words": [
+{
+"es": "zero",
+"pron": "دزيرو",
+"ar": "صفر",
+"ex": "Ho zero tempo.",
+"exar": "معنديش أي وقت.",
+"a": "zero",
+"s": "ho-zero-tempo"
+},
+{
+"es": "zio",
+"pron": "دزيو",
+"ar": "عم / خال",
+"ex": "Mio zio abita a Milano.",
+"exar": "عمي ساكن في ميلانو.",
+"a": "zio",
+"s": "mio-zio-abita-a-milano"
+},
+{
+"es": "zucchero",
+"pron": "دزوكِّيرو",
+"ar": "سكر",
+"ex": "Metto lo zucchero nel caffè.",
+"exar": "بحط سكر في القهوة.",
+"a": "zucchero",
+"s": "metto-lo-zucchero-nel-caffe"
+}
+]
+},
+{
+"id": "j",
+"l": "J",
+"name": "/ˈi ˈluŋɡa/",
+"ipa": "/ˈi ˈluŋɡa/",
+"ar": "إي لونجا",
+"sound": "/j/ و /dʒ/",
+"tip": "حرف أجنبي، اسمه «إي لونجا» يعني «الـi الطويلة». بيتنطق /j/ في كلمات أجنبية زي «يوجا»، وساعات /dʒ/ زي «جينز».",
+"a": "it-letter-j",
+"video": null,
+"words": [
+{
+"es": "jeans",
+"pron": "جينز",
+"ar": "جينز",
+"ex": "Porto i jeans oggi.",
+"exar": "لابس جينز النهاردة.",
+"a": "jeans",
+"s": "porto-i-jeans-oggi"
+},
+{
+"es": "judo",
+"pron": "يودو",
+"ar": "جودو",
+"ex": "Mio fratello fa judo.",
+"exar": "أخويا بيلعب جودو.",
+"a": "judo",
+"s": "mio-fratello-fa-judo"
+}
+]
+},
+{
+"id": "k",
+"l": "K",
+"name": "/ˈkappa/",
+"ipa": "/ˈkappa/",
+"ar": "كابّا",
+"sound": "/k/",
+"tip": "حرف أجنبي، اسمه «كابّا». بيتنطق /k/ زي الكاف، وبيظهر في كلمات مستعارة بس.",
+"a": "it-letter-k",
+"video": null,
+"words": [
+{
+"es": "kiwi",
+"pron": "كيوي",
+"ar": "كيوي",
+"ex": "Mangio un kiwi.",
+"exar": "بأكل كيوي.",
+"a": "kiwi",
+"s": "mangio-un-kiwi"
+},
+{
+"es": "kayak",
+"pron": "كاياك",
+"ar": "كاياك",
+"ex": "Il kayak è sul lago.",
+"exar": "الكاياك على البحيرة.",
+"a": "kayak",
+"s": "il-kayak-e-sul-lago"
+}
+]
+},
+{
+"id": "w",
+"l": "W",
+"name": "/ˈdoppja vu/",
+"ipa": "/ˈdoppja vu/",
+"ar": "دوپِّيا فو",
+"sound": "/w/ و /v/",
+"tip": "حرف أجنبي، اسمه «دوپِّيا فو» يعني «الـv المزدوجة». بيتنطق /w/ زي «ويب»، أو /v/ زي «ڤولفو».",
+"a": "it-letter-w",
+"video": null,
+"words": [
+{
+"es": "web",
+"pron": "ويب",
+"ar": "ويب",
+"ex": "Cerco sul web.",
+"exar": "بدوّر على الويب.",
+"a": "web",
+"s": "cerco-sul-web"
+},
+{
+"es": "whisky",
+"pron": "ويسكي",
+"ar": "ويسكي",
+"ex": "Beve un whisky.",
+"exar": "بيشرب ويسكي.",
+"a": "whisky",
+"s": "beve-un-whisky"
+}
+]
+},
+{
+"id": "x",
+"l": "X",
+"name": "/iks/",
+"ipa": "/iks/",
+"ar": "إكس",
+"sound": "/ks/",
+"tip": "حرف أجنبي، اسمه «إكس». بيتنطق /ks/ زي «تاكسي».",
+"a": "it-letter-x",
+"video": null,
+"words": [
+{
+"es": "taxi",
+"pron": "تاكسي",
+"ar": "تاكسي",
+"ex": "Prendo un taxi.",
+"exar": "باخد تاكسي.",
+"a": "taxi",
+"s": "prendo-un-taxi"
+},
+{
+"es": "xilofono",
+"pron": "كسيلوفونو",
+"ar": "زيلوفون",
+"ex": "Suona lo xilofono.",
+"exar": "بيدق الزيلوفون.",
+"a": "xilofono",
+"s": "suona-lo-xilofono"
+}
+]
+},
+{
+"id": "y",
+"l": "Y",
+"name": "/ˈipsilon/",
+"ipa": "/ˈipsilon/",
+"ar": "إپسيلون",
+"sound": "/j/",
+"tip": "حرف أجنبي، اسمه «إپسيلون». بيتنطق /j/ زي الياء في كلمات مستعارة زي «يوجا».",
+"a": "it-letter-y",
+"video": null,
+"words": [
+{
+"es": "yoga",
+"pron": "يوجا",
+"ar": "يوجا",
+"ex": "Faccio yoga la mattina.",
+"exar": "بعمل يوجا الصبح.",
+"a": "yoga",
+"s": "faccio-yoga-la-mattina"
+},
+{
+"es": "yogurt",
+"pron": "يوجورت",
+"ar": "زبادي",
+"ex": "Mangio yogurt a colazione.",
+"exar": "بأكل زبادي في الفطار.",
+"a": "yogurt",
+"s": "mangio-yogurt-a-colazione"
+}
+]
+}
+]
