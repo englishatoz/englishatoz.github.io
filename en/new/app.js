@@ -18,10 +18,15 @@ function playFile(id,btn){
   if(curAudio){try{curAudio.pause()}catch(e){}}
   document.querySelectorAll('.play.on').forEach(function(b){b.classList.remove('on')});
   if(btn)btn.classList.add('on');
-  var a=new Audio('/audio/'+id+'.mp3');curAudio=a;a.preload='auto';
+  var uk=accent()==='uk';
+  var a=new Audio((uk?'/audio-uk/':'/audio/')+id+'.mp3');curAudio=a;a.preload='auto';
   try{a.playbackRate=rateVal()}catch(e){}
   a.addEventListener('ended',function(){if(btn)btn.classList.remove('on')});
-  a.addEventListener('error',function(){if(btn)btn.classList.remove('on');if(window.speechSynthesis){var u=new SpeechSynthesisUtterance(btn?btn.getAttribute('data-text')||'':'');u.lang='es-ES';speechSynthesis.speak(u)}});
+  a.addEventListener('error',function(){
+    if(uk&&!a.__fb){a.__fb=1;a.src='/audio/'+id+'.mp3';try{a.playbackRate=rateVal()}catch(e){};var p2=a.play();if(p2&&p2.catch)p2.catch(function(){});return}
+    if(btn)btn.classList.remove('on');
+    if(window.speechSynthesis){var u=new SpeechSynthesisUtterance(btn?btn.getAttribute('data-text')||'':'');u.lang='en-US';speechSynthesis.speak(u)}
+  });
   var p=a.play();if(p&&p.catch)p.catch(function(){});
 }
 document.addEventListener('click',function(e){
@@ -37,6 +42,11 @@ document.addEventListener('click',function(e){
     st1.setAttribute('aria-label',on?'شيل من المحفوظات':'حفظ الكلمة');
     paintSavedCount();
     return;
+  }
+  var ab=e.target.closest('[data-accent]');if(ab){
+    e.preventDefault();
+    var sa=st();sa.accent=accent()==='uk'?'us':'uk';save(sa);
+    paintAccent();route();return;
   }
   var rb=e.target.closest('[data-rate]');if(rb){
     e.preventDefault();
@@ -68,6 +78,15 @@ function savedCount(){var s=load();return (s.saved||[]).length}
 function paintSavedCount(){
   var b=document.querySelector('[data-saved-badge]');if(!b)return;
   var n=savedCount();b.textContent=n?String(n):'';b.style.display=n?'':'none';
+}
+function accent(){var s=load();return s.accent==='uk'?'uk':'us'}
+function paintAccent(){
+  var b=document.querySelector('[data-accent]');if(!b)return;
+  var uk=accent()==='uk';
+  b.textContent=uk?'UK':'US';
+  b.setAttribute('aria-pressed',uk?'true':'false');
+  b.setAttribute('aria-label',uk?'الصوت بريطاني، اضغط للتبديل لأمريكي':'الصوت أمريكي، اضغط للتبديل لبريطاني');
+  b.classList.toggle('on',uk);
 }
 function rateVal(){var s=load();return s.rate===0.6?0.6:1}
 function paintRate(){
@@ -141,10 +160,12 @@ function top(){
    '<nav class="nav"><a href="#test">اختبار المستوى</a><a href="#progress">تقدمي</a><a href="/en/">English</a></nav>'+
    '<a class="icon-btn" href="#search" aria-label="بحث في الكلمات" title="بحث"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>'+
    '<a class="icon-btn" href="#saved" aria-label="المحفوظات" title="المحفوظات"><span class="star-ic">★</span><b class="cnt" data-saved-badge></b></a>'+
+   '<button class="icon-btn acc" type="button" data-accent aria-pressed="false" aria-label="لكنة النطق">US</button>'+
    '<button class="icon-btn rate" type="button" data-rate aria-pressed="false" aria-label="سرعة النطق">×1</button>'+
    '<button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الداكن">'+
    '<svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'+
-   '<svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>';
+   '<svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>'+
+   (accent()==='uk'?'<p class="note accnote">الصوت البريطاني متاح للحروف وكلمات A1 (كلماتهم وجملهم). أي كلمة لسه من غير صوت بريطاني بتشتغل بالصوت الأمريكي تلقائي.</p>':'');
 }
 function crumb(t){return '<p class="note"><a href="#home">الرئيسية</a> · '+t+'</p>'}
 function lvBadge(l){return '<span class="lv">'+l+'</span>'}
@@ -688,7 +709,7 @@ function route(){
   app.innerHTML=top()+html;
   try{if(window.EazProgress)EazProgress.visit('es',a||'home',SECNAME[a]?(SECNAME[a]+(a==='lv'&&b?' '+b:'')):'قسم')}catch(e){}
   window.scrollTo(0,0);
-  paintSavedCount();paintRate();
+  paintSavedCount();paintRate();paintAccent();
   if(r&&r.after)r.after();
 }
 /* ---------- boot ---------- */
