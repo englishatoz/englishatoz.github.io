@@ -19,7 +19,8 @@
 "batch 8 (official PCIC B2 items): 12 topics, 127 words. total 961",
 "batch 9 (official PCIC B2 items): 12 topics, 130 words. total 1091",
 "batch 10 (official PCIC B2 items): 12 topics, 132 words. total 1223",
-"batch 11 (PCIC B2 collocations + residual words): 12 topics, 137 words. total 1360"
+"batch 11 (PCIC B2 collocations + residual words): 12 topics, 137 words. total 1360",
+"batch 12 (PCIC B2 collocations + residual words): 11 topics, 98 words. total 1458"
 ],
 "topics": [
 {
@@ -15839,6 +15840,1161 @@
 "exar": "بالتحديد ده اللي كنت عايز أقوله.",
 "a": "w-precisamente",
 "s": "s-precisamente-eso-queria-decir",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-instituciones-1",
+"title": "مؤسسات وسياسة 1",
+"intro": "وزارات ومؤسسات: وزارة المالية، التأمينات، وفصل السلطات.",
+"words": [
+{
+"es": "el ministerio de hacienda",
+"pron": "إل مينيستيريو دي أثييندا",
+"pos": "تعبير",
+"ar": "وزارة المالية",
+"ex": "Trabaja en el ministerio de hacienda.",
+"exar": "بيشتغل في وزارة المالية.",
+"a": "w-el-ministerio-de-hacienda",
+"s": "s-trabaja-en-el-ministerio-de-hacienda",
+"src": "pcic"
+},
+{
+"es": "el inspector de hacienda",
+"pron": "إل إنسبكتور دي أثييندا",
+"pos": "تعبير",
+"ar": "مفتش الضرائب",
+"ex": "Vino el inspector de hacienda.",
+"exar": "جه مفتش الضرايب.",
+"a": "w-el-inspector-de-hacienda",
+"s": "s-vino-el-inspector-de-hacienda",
+"src": "pcic"
+},
+{
+"es": "el instituto nacional de empleo",
+"pron": "إل إنستيتوتو ناثيونال دي إمبليو",
+"pos": "تعبير",
+"ar": "مكتب العمل الوطني",
+"ex": "Se apuntó en el instituto nacional de empleo.",
+"exar": "اتسجل في مكتب العمل.",
+"a": "w-el-instituto-nacional-de-empleo",
+"s": "s-se-apunto-en-el-instituto-nacional-de-empleo",
+"src": "pcic"
+},
+{
+"es": "la sociedad de consumo",
+"pron": "لا سوسييداد دي كونسومو",
+"pos": "تعبير",
+"ar": "مجتمع الاستهلاك",
+"ex": "Vivimos en una sociedad de consumo.",
+"exar": "إحنا عايشين في مجتمع استهلاك.",
+"a": "w-la-sociedad-de-consumo",
+"s": "s-vivimos-en-una-sociedad-de-consumo",
+"src": "pcic"
+},
+{
+"es": "la separación de poderes",
+"pron": "لا سيباراثيون دي بوديريس",
+"pos": "تعبير",
+"ar": "فصل السلطات",
+"ex": "La separación de poderes es básica.",
+"exar": "فصل السلطات حاجة أساسية.",
+"a": "w-la-separacion-de-poderes",
+"s": "s-la-separacion-de-poderes-es-basica",
+"src": "pcic"
+},
+{
+"es": "el tratado de paz",
+"pron": "إل تراتادو دي باث",
+"pos": "تعبير",
+"ar": "معاهدة سلام",
+"ex": "Firmaron el tratado de paz.",
+"exar": "وقّعوا معاهدة السلام.",
+"a": "w-el-tratado-de-paz",
+"s": "s-firmaron-el-tratado-de-paz",
+"src": "pcic"
+},
+{
+"es": "dar un golpe de estado",
+"pron": "دار أون غولبي دي إستادو",
+"pos": "تعبير",
+"ar": "يعمل انقلاب",
+"ex": "Intentaron dar un golpe de estado.",
+"exar": "حاولوا يعملوا انقلاب.",
+"a": "w-dar-un-golpe-de-estado",
+"s": "s-intentaron-dar-un-golpe-de-estado",
+"src": "pcic"
+},
+{
+"es": "la jornada de reflexión",
+"pron": "لا خورنادا دي ريفليكسيون",
+"pos": "تعبير",
+"ar": "يوم الصمت الانتخابي",
+"ex": "Mañana es la jornada de reflexión.",
+"exar": "بكرة يوم الصمت الانتخابي.",
+"a": "w-la-jornada-de-reflexion",
+"s": "s-manana-es-la-jornada-de-reflexion",
+"src": "pcic"
+},
+{
+"es": "las noticias de actualidad",
+"pron": "لاس نوتيثياس دي أكتوالي داد",
+"pos": "تعبير",
+"ar": "أخبار الساعة",
+"ex": "Veo las noticias de actualidad cada noche.",
+"exar": "بتفرج على أخبار الساعة كل ليلة.",
+"a": "w-las-noticias-de-actualidad",
+"s": "s-veo-las-noticias-de-actualidad-cada-noche",
+"src": "pcic"
+},
+{
+"es": "la asociación de vecinos",
+"pron": "لا أسوسياثيون دي بيثينوس",
+"pos": "تعبير",
+"ar": "جمعية السكان",
+"ex": "La asociación de vecinos protestó.",
+"exar": "جمعية السكان اعترضت.",
+"a": "w-la-asociacion-de-vecinos",
+"s": "s-la-asociacion-de-vecinos-protesto",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-trabajo-4",
+"title": "شغل ومهن 4",
+"intro": "مناصب الشغل: رئيس قسم، مدير مشروع، وعقد مؤقت.",
+"words": [
+{
+"es": "el jefe de estudios",
+"pron": "إل خيفي دي إستوديوس",
+"pos": "تعبير",
+"ar": "رئيس القسم التعليمي",
+"ex": "El jefe de estudios cambió el horario.",
+"exar": "رئيس القسم التعليمي غيّر الجدول.",
+"a": "w-el-jefe-de-estudios",
+"s": "s-el-jefe-de-estudios-cambio-el-horario",
+"src": "pcic"
+},
+{
+"es": "el jefe de obra",
+"pron": "إل خيفي دي أوبْرا",
+"pos": "تعبير",
+"ar": "مدير المشروع الإنشائي",
+"ex": "El jefe de obra llegó temprano.",
+"exar": "مدير المشروع وصل بدري.",
+"a": "w-el-jefe-de-obra",
+"s": "s-el-jefe-de-obra-llego-temprano",
+"src": "pcic"
+},
+{
+"es": "el jefe de personal",
+"pron": "إل خيفي دي بيرسونال",
+"pos": "تعبير",
+"ar": "مدير الموظفين",
+"ex": "Habla con el jefe de personal.",
+"exar": "اتكلم مع مدير الموظفين.",
+"a": "w-el-jefe-de-personal",
+"s": "s-habla-con-el-jefe-de-personal",
+"src": "pcic"
+},
+{
+"es": "el delegado de curso",
+"pron": "إل ديليغادو دي كورسو",
+"pos": "تعبير",
+"ar": "مندوب الفصل",
+"ex": "El delegado de curso habló con el profesor.",
+"exar": "مندوب الفصل اتكلم مع المدرس.",
+"a": "w-el-delegado-de-curso",
+"s": "s-el-delegado-de-curso-hablo-con-el-profesor",
+"src": "pcic"
+},
+{
+"es": "el director de tesis",
+"pron": "إل ديريكتور دي تيسيس",
+"pos": "تعبير",
+"ar": "المشرف على الرسالة",
+"ex": "Mi director de tesis está de viaje.",
+"exar": "المشرف على رسالتي مسافر.",
+"a": "w-el-director-de-tesis",
+"s": "s-mi-director-de-tesis-esta-de-viaje",
+"src": "pcic"
+},
+{
+"es": "el monitor de actividades",
+"pron": "إل مونيتور دي أكتيبي داديس",
+"pos": "تعبير",
+"ar": "مشرف الأنشطة",
+"ex": "El monitor de actividades preparó el viaje.",
+"exar": "مشرف الأنشطة حضّر الرحلة.",
+"a": "w-el-monitor-de-actividades",
+"s": "s-el-monitor-de-actividades-preparo-el-viaje",
+"src": "pcic"
+},
+{
+"es": "la flexibilidad de horario",
+"pron": "لا فليكسيبيليداد دي أوراريو",
+"pos": "تعبير",
+"ar": "مرونة المواعيد",
+"ex": "Este trabajo tiene flexibilidad de horario.",
+"exar": "الشغل ده فيه مرونة في المواعيد.",
+"a": "w-la-flexibilidad-de-horario",
+"s": "s-este-trabajo-tiene-flexibilidad-de-horario",
+"src": "pcic"
+},
+{
+"es": "el lanzamiento de un producto",
+"pron": "إل لانثاميينتو دي أون برودوكتو",
+"pos": "تعبير",
+"ar": "إطلاق منتج",
+"ex": "El lanzamiento de un producto nuevo es caro.",
+"exar": "إطلاق منتج جديد مكلف.",
+"a": "w-el-lanzamiento-de-un-producto",
+"s": "s-el-lanzamiento-de-un-producto-nuevo-es-caro",
+"src": "pcic"
+},
+{
+"es": "la empresa de trabajo temporal",
+"pron": "لا إمبريزا دي تراباخو تيمبورال",
+"pos": "تعبير",
+"ar": "شركة توظيف مؤقت",
+"ex": "Encontró el trabajo por una empresa de trabajo temporal.",
+"exar": "لقى الشغل عن طريق شركة توظيف مؤقت.",
+"a": "w-la-empresa-de-trabajo-temporal",
+"s": "s-encontro-el-trabajo-por-una-empresa-de-trabajo-temporal",
+"src": "pcic"
+},
+{
+"es": "la empresa de mensajería",
+"pron": "لا إمبريزا دي مينساخيريا",
+"pos": "تعبير",
+"ar": "شركة شحن سريع",
+"ex": "La empresa de mensajería llegó tarde.",
+"exar": "شركة الشحن وصلت متأخر.",
+"a": "w-la-empresa-de-mensajeria",
+"s": "s-la-empresa-de-mensajeria-llego-tarde",
+"src": "pcic"
+},
+{
+"es": "el material de construcción",
+"pron": "إل ماتيريال دي كونستروكسيون",
+"pos": "تعبير",
+"ar": "مواد البناء",
+"ex": "El material de construcción subió de precio.",
+"exar": "مواد البناء غليت.",
+"a": "w-el-material-de-construccion",
+"s": "s-el-material-de-construccion-subio-de-precio",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-lugares-3",
+"title": "أماكن وفعاليات 3",
+"intro": "أماكن: بيت ريفي، قاعة رياضة، وكابينة دش.",
+"words": [
+{
+"es": "la casa de campo",
+"pron": "لا كاسا دي كامبو",
+"pos": "تعبير",
+"ar": "بيت ريفي",
+"ex": "Pasamos el verano en la casa de campo.",
+"exar": "قضينا الصيف في البيت الريفي.",
+"a": "w-la-casa-de-campo",
+"s": "s-pasamos-el-verano-en-la-casa-de-campo",
+"src": "pcic"
+},
+{
+"es": "el centro de interés",
+"pron": "إل ثينترو دي إنترريس",
+"pos": "تعبير",
+"ar": "مركز الاهتمام",
+"ex": "Ese tema es el centro de interés del curso.",
+"exar": "الموضوع ده مركز اهتمام الكورس.",
+"a": "w-el-centro-de-interes",
+"s": "s-ese-tema-es-el-centro-de-interes-del-curso",
+"src": "pcic"
+},
+{
+"es": "el palacio de deportes",
+"pron": "إل بالاثيو دي ديبورتيس",
+"pos": "تعبير",
+"ar": "صالة رياضية كبيرة",
+"ex": "El concierto es en el palacio de deportes.",
+"exar": "الحفلة في الصالة الرياضية الكبيرة.",
+"a": "w-el-palacio-de-deportes",
+"s": "s-el-concierto-es-en-el-palacio-de-deportes",
+"src": "pcic"
+},
+{
+"es": "el festival de música",
+"pron": "إل فيستيبال دي موزيكا",
+"pos": "تعبير",
+"ar": "مهرجان موسيقى",
+"ex": "El festival de música dura tres días.",
+"exar": "مهرجان الموسيقى بيستمر تلات أيام.",
+"a": "w-el-festival-de-musica",
+"s": "s-el-festival-de-musica-dura-tres-dias",
+"src": "pcic"
+},
+{
+"es": "la cabina de ducha",
+"pron": "لا كابينا دي دوتشا",
+"pos": "تعبير",
+"ar": "كابينة الدش",
+"ex": "La cabina de ducha está sucia.",
+"exar": "كابينة الدش وسخة.",
+"a": "w-la-cabina-de-ducha",
+"s": "s-la-cabina-de-ducha-esta-sucia",
+"src": "pcic"
+},
+{
+"es": "la bañera de hidromasaje",
+"pron": "لا بانييرا دي إيدروماساخي",
+"pos": "تعبير",
+"ar": "بانيو جاكوزي",
+"ex": "El hotel tiene bañera de hidromasaje.",
+"exar": "الفندق فيه بانيو جاكوزي.",
+"a": "w-la-banera-de-hidromasaje",
+"s": "s-el-hotel-tiene-banera-de-hidromasaje",
+"src": "pcic"
+},
+{
+"es": "las gafas de protección",
+"pron": "لاس غافاس دي بروتيكثيون",
+"pos": "تعبير",
+"ar": "نظارة حماية",
+"ex": "Ponte las gafas de protección.",
+"exar": "البس نظارة الحماية.",
+"a": "w-las-gafas-de-proteccion",
+"s": "s-ponte-las-gafas-de-proteccion",
+"src": "pcic"
+},
+{
+"es": "el tren de cercanías",
+"pron": "إل ترين دي ثيركانياس",
+"pos": "تعبير",
+"ar": "قطر الضواحي",
+"ex": "Coge el tren de cercanías.",
+"exar": "خد قطر الضواحي.",
+"a": "w-el-tren-de-cercanias",
+"s": "s-coge-el-tren-de-cercanias",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-cantidad-1",
+"title": "كميات 1",
+"intro": "كلام الكمية: كمية من، كومة من، وفقدان الاهتمام.",
+"words": [
+{
+"es": "la cantidad de",
+"pron": "لا كانتيداد دي",
+"pos": "تعبير",
+"ar": "كمية من",
+"ex": "Hay una cantidad de gente enorme.",
+"exar": "في كمية ناس ضخمة.",
+"a": "w-la-cantidad-de",
+"s": "s-hay-una-cantidad-de-gente-enorme",
+"src": "pcic"
+},
+{
+"es": "el montón de",
+"pron": "إل مونتون دي",
+"pos": "تعبير",
+"ar": "كومة من/كتير من",
+"ex": "Tengo un montón de trabajo.",
+"exar": "عندي كومة شغل.",
+"a": "w-el-monton-de",
+"s": "s-tengo-un-monton-de-trabajo",
+"src": "pcic"
+},
+{
+"es": "la multitud de",
+"pron": "لا مولتيتود دي",
+"pos": "تعبير",
+"ar": "حشد من/عدد كبير من",
+"ex": "Una multitud de personas esperaba.",
+"exar": "حشد من الناس كان مستني.",
+"a": "w-la-multitud-de",
+"s": "s-una-multitud-de-personas-esperaba",
+"src": "pcic"
+},
+{
+"es": "la miga de",
+"pron": "لا ميغا دي",
+"pos": "تعبير",
+"ar": "فتافيت/لبّ الخبز",
+"ex": "Limpia las migas de la mesa.",
+"exar": "نضّف فتافيت الخبز من الترابيزة.",
+"a": "w-la-miga-de",
+"s": "s-limpia-las-migas-de-la-mesa",
+"src": "pcic"
+},
+{
+"es": "el grano de",
+"pron": "إل غرانو دي",
+"pos": "تعبير",
+"ar": "حبة من",
+"ex": "Un grano de arroz no es nada.",
+"exar": "حبة رز واحدة مش حاجة.",
+"a": "w-el-grano-de",
+"s": "s-un-grano-de-arroz-no-es-nada",
+"src": "pcic"
+},
+{
+"es": "el índice de",
+"pron": "إل إنديثي دي",
+"pos": "تعبير",
+"ar": "مؤشر/معدل",
+"ex": "El índice de paro bajó.",
+"exar": "معدل البطالة قل.",
+"a": "w-el-indice-de",
+"s": "s-el-indice-de-paro-bajo",
+"src": "pcic"
+},
+{
+"es": "la falta de interés",
+"pron": "لا فالتا دي إنترريس",
+"pos": "تعبير",
+"ar": "قلة الاهتمام",
+"ex": "La falta de interés se nota.",
+"exar": "قلة الاهتمام باينة.",
+"a": "w-la-falta-de-interes",
+"s": "s-la-falta-de-interes-se-nota",
+"src": "pcic"
+},
+{
+"es": "la necesidad de diálogo",
+"pron": "لا نيثيسيداد دي ديالوغو",
+"pos": "تعبير",
+"ar": "الحاجة للحوار",
+"ex": "Hay una necesidad de diálogo real.",
+"exar": "في حاجة حقيقية للحوار.",
+"a": "w-la-necesidad-de-dialogo",
+"s": "s-hay-una-necesidad-de-dialogo-real",
+"src": "pcic"
+},
+{
+"es": "la distribución de la riqueza",
+"pron": "لا ديستريبوثيون دي لا ريكيزا",
+"pos": "تعبير",
+"ar": "توزيع الثروة",
+"ex": "La distribución de la riqueza es desigual.",
+"exar": "توزيع الثروة غير عادل.",
+"a": "w-la-distribucion-de-la-riqueza",
+"s": "s-la-distribucion-de-la-riqueza-es-desigual",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-expresiones-5",
+"title": "تعبيرات 5",
+"intro": "تعبيرات: قبل الميعاد، من اليمين للشمال، ومن عيلة.",
+"words": [
+{
+"es": "antes de tiempo",
+"pron": "أنتيس دي تيمبو",
+"pos": "تعبير",
+"ar": "قبل الميعاد",
+"ex": "Salió antes de tiempo.",
+"exar": "خرج قبل الميعاد.",
+"a": "w-antes-de-tiempo",
+"s": "s-salio-antes-de-tiempo",
+"src": "pcic"
+},
+{
+"es": "antes de la hora",
+"pron": "أنتيس دي لا أورا",
+"pos": "تعبير",
+"ar": "قبل الساعة المحددة",
+"ex": "Llegó antes de la hora.",
+"exar": "وصل قبل الساعة.",
+"a": "w-antes-de-la-hora",
+"s": "s-llego-antes-de-la-hora",
+"src": "pcic"
+},
+{
+"es": "de derecha a izquierda",
+"pron": "دي ديريتشا آ إسكييردا",
+"pos": "تعبير",
+"ar": "من اليمين للشمال",
+"ex": "El árabe se escribe de derecha a izquierda.",
+"exar": "العربي بيتكتب من اليمين للشمال.",
+"a": "w-de-derecha-a-izquierda",
+"s": "s-el-arabe-se-escribe-de-derecha-a-izquierda",
+"src": "pcic"
+},
+{
+"es": "de izquierda a derecha",
+"pron": "دي إسكييردا آ ديريتشا",
+"pos": "تعبير",
+"ar": "من الشمال لليمين",
+"ex": "Lee de izquierda a derecha.",
+"exar": "اقرا من الشمال لليمين.",
+"a": "w-de-izquierda-a-derecha",
+"s": "s-lee-de-izquierda-a-derecha",
+"src": "pcic"
+},
+{
+"es": "ser de familia",
+"pron": "سير دي فاميليا",
+"pos": "تعبير",
+"ar": "يبقى من عيلة معروفة",
+"ex": "Es de familia, todos son médicos.",
+"exar": "هو من عيلة، كلهم دكاترة.",
+"a": "w-ser-de-familia",
+"s": "s-es-de-familia-todos-son-medicos",
+"src": "pcic"
+},
+{
+"es": "ser de un equipo",
+"pron": "سير دي أون إكيبو",
+"pos": "تعبير",
+"ar": "يشجع فريق",
+"ex": "Soy de un equipo pequeño.",
+"exar": "أنا بشجع فريق صغير.",
+"a": "w-ser-de-un-equipo",
+"s": "s-soy-de-un-equipo-pequeno",
+"src": "pcic"
+},
+{
+"es": "ser de clase",
+"pron": "سير دي كلاسي",
+"pos": "تعبير",
+"ar": "يبقى من طبقة",
+"ex": "Es gente de clase media.",
+"exar": "دول ناس من الطبقة الوسطى.",
+"a": "w-ser-de-clase",
+"s": "s-es-gente-de-clase-media",
+"src": "pcic"
+},
+{
+"es": "ser de antes de",
+"pron": "سير دي أنتيس دي",
+"pos": "تعبير",
+"ar": "يبقى من أيام قبل",
+"ex": "Ese edificio es de antes de la guerra.",
+"exar": "العمارة دي من أيام قبل الحرب.",
+"a": "w-ser-de-antes-de",
+"s": "s-ese-edificio-es-de-antes-de-la-guerra",
+"src": "pcic"
+},
+{
+"es": "tener forma de",
+"pron": "تينير فورما دي",
+"pos": "تعبير",
+"ar": "شكله زي",
+"ex": "Tiene forma de triángulo.",
+"exar": "شكله زي المثلث.",
+"a": "w-tener-forma-de",
+"s": "s-tiene-forma-de-triangulo",
+"src": "pcic"
+},
+{
+"es": "más tarde de",
+"pron": "ماس لارتي دي",
+"pos": "تعبير",
+"ar": "بعد أكتر من",
+"ex": "Llegó más tarde de lo normal.",
+"exar": "وصل بعد أكتر من العادي.",
+"a": "w-mas-tarde-de",
+"s": "s-llego-mas-tarde-de-lo-normal",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-expresiones-6",
+"title": "تعبيرات 6",
+"intro": "تعبيرات بـ a: بالمناسبة، للتوصيل، وبصوت عالي.",
+"words": [
+{
+"es": "a distancia",
+"pron": "آ ديستانثيا",
+"pos": "تعبير",
+"ar": "عن بُعد",
+"ex": "Estudia a distancia.",
+"exar": "بيدرس عن بُعد.",
+"a": "w-a-distancia",
+"s": "s-estudia-a-distancia",
+"src": "pcic"
+},
+{
+"es": "a domicilio",
+"pron": "آ دوميثيليو",
+"pos": "تعبير",
+"ar": "لحد البيت",
+"ex": "El pedido llega a domicilio.",
+"exar": "الطلب بيوصل لحد البيت.",
+"a": "w-a-domicilio",
+"s": "s-el-pedido-llega-a-domicilio",
+"src": "pcic"
+},
+{
+"es": "a gritos",
+"pron": "آ غريتوس",
+"pos": "تعبير",
+"ar": "بالصياح",
+"ex": "Me habló a gritos.",
+"exar": "كلمني بالصياح.",
+"a": "w-a-gritos",
+"s": "s-me-hablo-a-gritos",
+"src": "pcic"
+},
+{
+"es": "a la venta",
+"pron": "آ لا بينتا",
+"pos": "تعبير",
+"ar": "معروض للبيع",
+"ex": "La casa está a la venta.",
+"exar": "البيت معروض للبيع.",
+"a": "w-a-la-venta",
+"s": "s-la-casa-esta-a-la-venta",
+"src": "pcic"
+},
+{
+"es": "a la vez",
+"pron": "آ لا بيث",
+"pos": "تعبير",
+"ar": "في نفس الوقت",
+"ex": "No hables todo a la vez.",
+"exar": "متتكلمش كله في نفس الوقت.",
+"a": "w-a-la-vez",
+"s": "s-no-hables-todo-a-la-vez",
+"src": "pcic"
+},
+{
+"es": "a la vista",
+"pron": "آ لا بيستا",
+"pos": "تعبير",
+"ar": "في المرأى/واضح",
+"ex": "El mar está a la vista.",
+"exar": "البحر باين قدامك.",
+"a": "w-a-la-vista",
+"s": "s-el-mar-esta-a-la-vista",
+"src": "pcic"
+},
+{
+"es": "a medianoche",
+"pron": "آ ميديانوتشي",
+"pos": "تعبير",
+"ar": "نص الليل",
+"ex": "El tren sale a medianoche.",
+"exar": "القطر بيقوم نص الليل.",
+"a": "w-a-medianoche",
+"s": "s-el-tren-sale-a-medianoche",
+"src": "pcic"
+},
+{
+"es": "a medida",
+"pron": "آ ميديدا",
+"pos": "تعبير",
+"ar": "على المقاس/حسب الطلب",
+"ex": "Hicieron el traje a medida.",
+"exar": "عملوا البدلة على المقاس.",
+"a": "w-a-medida",
+"s": "s-hicieron-el-traje-a-medida",
+"src": "pcic"
+},
+{
+"es": "a todas horas",
+"pron": "آ توداس أوراس",
+"pos": "تعبير",
+"ar": "في كل وقت",
+"ex": "Llama a todas horas.",
+"exar": "بيتصل في كل وقت.",
+"a": "w-a-todas-horas",
+"s": "s-llama-a-todas-horas",
+"src": "pcic"
+},
+{
+"es": "a todo volumen",
+"pron": "آ تودو بولومين",
+"pos": "تعبير",
+"ar": "على أعلى صوت",
+"ex": "Puso la música a todo volumen.",
+"exar": "شغّل الموسيقى على أعلى صوت.",
+"a": "w-a-todo-volumen",
+"s": "s-puso-la-musica-a-todo-volumen",
+"src": "pcic"
+},
+{
+"es": "a voces",
+"pron": "آ بوثيس",
+"pos": "تعبير",
+"ar": "بصوت عالي",
+"ex": "Se oía a voces desde fuera.",
+"exar": "كان بيتسمع بصوت عالي من برّه.",
+"a": "w-a-voces",
+"s": "s-se-oia-a-voces-desde-fuera",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-expresiones-7",
+"title": "تعبيرات 7",
+"intro": "تعبيرات وقت ومكان: على المدى القصير، آخر الشهر، ومن أول نظرة.",
+"words": [
+{
+"es": "a corto plazo",
+"pron": "آ كورتوبلاثو",
+"pos": "تعبير",
+"ar": "على المدى القصير",
+"ex": "A corto plazo no hay solución.",
+"exar": "على المدى القصير مفيش حل.",
+"a": "w-a-corto-plazo",
+"s": "s-a-corto-plazo-no-hay-solucion",
+"src": "pcic"
+},
+{
+"es": "a medio plazo",
+"pron": "آ ميديوبلاثو",
+"pos": "تعبير",
+"ar": "على المدى المتوسط",
+"ex": "A medio plazo los precios bajarán.",
+"exar": "على المدى المتوسط الأسعار هتنزل.",
+"a": "w-a-medio-plazo",
+"s": "s-a-medio-plazo-los-precios-bajaran",
+"src": "pcic"
+},
+{
+"es": "a largo plazo",
+"pron": "آ لارغوبلاثو",
+"pos": "تعبير",
+"ar": "على المدى البعيد",
+"ex": "A largo plazo sale más barato.",
+"exar": "على المدى البعيد بيطلع أرخص.",
+"a": "w-a-largo-plazo",
+"s": "s-a-largo-plazo-sale-mas-barato",
+"src": "pcic"
+},
+{
+"es": "a este lado",
+"pron": "آ إستي لادو",
+"pos": "تعبير",
+"ar": "على الناحية دي",
+"ex": "Vivo a este lado del río.",
+"exar": "أنا ساكن على الناحية دي من النهر.",
+"a": "w-a-este-lado",
+"s": "s-vivo-a-este-lado-del-rio",
+"src": "pcic"
+},
+{
+"es": "a la media hora",
+"pron": "آ لا ميديا أورا",
+"pos": "تعبير",
+"ar": "بعد نص ساعة",
+"ex": "Llegó a la media hora.",
+"exar": "وصل بعد نص ساعة.",
+"a": "w-a-la-media-hora",
+"s": "s-llego-a-la-media-hora",
+"src": "pcic"
+},
+{
+"es": "a principios de",
+"pron": "آ برينثيبيوس دي",
+"pos": "تعبير",
+"ar": "في أول",
+"ex": "Volvemos a principios de mes.",
+"exar": "هنرجع في أول الشهر.",
+"a": "w-a-principios-de",
+"s": "s-volvemos-a-principios-de-mes",
+"src": "pcic"
+},
+{
+"es": "a mediados de",
+"pron": "آ ميديادوس دي",
+"pos": "تعبير",
+"ar": "في نص",
+"ex": "Empieza a mediados de septiembre.",
+"exar": "بيبدأ في نص سبتمبر.",
+"a": "w-a-mediados-de",
+"s": "s-empieza-a-mediados-de-septiembre",
+"src": "pcic"
+},
+{
+"es": "a finales de",
+"pron": "آ فيناليس دي",
+"pos": "تعبير",
+"ar": "في آخر",
+"ex": "Nos vemos a finales de año.",
+"exar": "هنتقابل في آخر السنة.",
+"a": "w-a-finales-de",
+"s": "s-nos-vemos-a-finales-de-ano",
+"src": "pcic"
+},
+{
+"es": "a primera vista",
+"pron": "آ بريميرا بيستا",
+"pos": "تعبير",
+"ar": "من أول نظرة",
+"ex": "A primera vista parece fácil.",
+"exar": "من أول نظرة بيبان سهل.",
+"a": "w-a-primera-vista",
+"s": "s-a-primera-vista-parece-facil",
+"src": "pcic"
+},
+{
+"es": "a simple vista",
+"pron": "آ سيمبلي بيستا",
+"pos": "تعبير",
+"ar": "بالعين المجردة",
+"ex": "A simple vista no se ve.",
+"exar": "بالعين المجردة مش بيبان.",
+"a": "w-a-simple-vista",
+"s": "s-a-simple-vista-no-se-ve",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-expresiones-8",
+"title": "تعبيرات 8",
+"intro": "تعبيرات عملية: يروح يتمشى، منحة دراسية، وطلب مراجعة.",
+"words": [
+{
+"es": "ir de acampada",
+"pron": "إير دي أكامبادا",
+"pos": "تعبير",
+"ar": "يروح تخييم",
+"ex": "Vamos de acampada el fin de semana.",
+"exar": "رايحين تخييم الويك إند.",
+"a": "w-ir-de-acampada",
+"s": "s-vamos-de-acampada-el-fin-de-semana",
+"src": "pcic"
+},
+{
+"es": "ir de pesca",
+"pron": "إير دي بيسكا",
+"pos": "تعبير",
+"ar": "يروح يصطاد سمك",
+"ex": "Mi padre va de pesca los domingos.",
+"exar": "أبويا بيروح يصطاد الأحد.",
+"a": "w-ir-de-pesca",
+"s": "s-mi-padre-va-de-pesca-los-domingos",
+"src": "pcic"
+},
+{
+"es": "ir de visita",
+"pron": "إير دي بيستا",
+"pos": "تعبير",
+"ar": "يروح في زيارة",
+"ex": "Fuimos de visita al museo.",
+"exar": "رُحنا زيارة المتحف.",
+"a": "w-ir-de-visita",
+"s": "s-fuimos-de-visita-al-museo",
+"src": "pcic"
+},
+{
+"es": "disfrutar de una beca",
+"pron": "ديسفروتار دي أونا بيكا",
+"pos": "تعبير",
+"ar": "يستمتع بمنحة دراسية",
+"ex": "Disfruta de una beca completa.",
+"exar": "هو ماخد منحة كاملة.",
+"a": "w-disfrutar-de-una-beca",
+"s": "s-disfruta-de-una-beca-completa",
+"src": "pcic"
+},
+{
+"es": "enterarse de una noticia",
+"pron": "إينتيرارسي دي أونا نوتيثيا",
+"pos": "تعبير",
+"ar": "يعرف خبر",
+"ex": "Me enteré de una noticia rara.",
+"exar": "عرفت خبر غريب.",
+"a": "w-enterarse-de-una-noticia",
+"s": "s-me-entere-de-una-noticia-rara",
+"src": "pcic"
+},
+{
+"es": "pedir revisión de examen",
+"pron": "بيدير ريبيسيون دي إكسامين",
+"pos": "تعبير",
+"ar": "يطلب مراجعة الامتحان",
+"ex": "Pidió revisión de examen.",
+"exar": "طلب مراجعة امتحانه.",
+"a": "w-pedir-revision-de-examen",
+"s": "s-pidio-revision-de-examen",
+"src": "pcic"
+},
+{
+"es": "ser coleccionista de",
+"pron": "سير كوليكثيونيستا دي",
+"pos": "تعبير",
+"ar": "يبقى جامع حاجات",
+"ex": "Es coleccionista de sellos.",
+"exar": "هو جامع طوابع.",
+"a": "w-ser-coleccionista-de",
+"s": "s-es-coleccionista-de-sellos",
+"src": "pcic"
+},
+{
+"es": "la madre de alquiler",
+"pron": "لا مادري دي ألكيلير",
+"pos": "تعبير",
+"ar": "أم بديلة (تأجير رحم)",
+"ex": "El tema de la madre de alquiler es polémico.",
+"exar": "موضوع تأجير الرحم فيه جدل.",
+"a": "w-la-madre-de-alquiler",
+"s": "s-el-tema-de-la-madre-de-alquiler-es-polemico",
+"src": "pcic"
+},
+{
+"es": "la pierna de cordero",
+"pron": "لا بييرنا دي كورديرو",
+"pos": "تعبير",
+"ar": "فخذ خروف",
+"ex": "Compré una pierna de cordero.",
+"exar": "اشتريت فخذ خروف.",
+"a": "w-la-pierna-de-cordero",
+"s": "s-compre-una-pierna-de-cordero",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-expresiones-9",
+"title": "تعبيرات 9",
+"intro": "تعبيرات نفي: خلاص مش، ولا عندي فكرة، ومتضيّعش وقتك.",
+"words": [
+{
+"es": "ya no",
+"pron": "يا نو",
+"pos": "تعبير",
+"ar": "خلاص مش",
+"ex": "Ya no trabajo allí.",
+"exar": "خلاص مش بشتغل هناك.",
+"a": "w-ya-no",
+"s": "s-ya-no-trabajo-alli",
+"src": "pcic"
+},
+{
+"es": "no tener ni idea",
+"pron": "نو تينير ني إيديا",
+"pos": "تعبير",
+"ar": "مالوش فكرة خالص",
+"ex": "No tengo ni idea de eso.",
+"exar": "ماليش فكرة خالص عن ده.",
+"a": "w-no-tener-ni-idea",
+"s": "s-no-tengo-ni-idea-de-eso",
+"src": "pcic"
+},
+{
+"es": "no pierdas el tiempo",
+"pron": "نو بييرداس إل تيمبو",
+"pos": "تعبير",
+"ar": "متضيّعش وقتك",
+"ex": "No pierdas el tiempo con él.",
+"exar": "متضيّعش وقتك معاه.",
+"a": "w-no-pierdas-el-tiempo",
+"s": "s-no-pierdas-el-tiempo-con-el",
+"src": "pcic"
+},
+{
+"es": "no me cuentes más",
+"pron": "نو مي كوينتيس ماس",
+"pos": "تعبير",
+"ar": "متقولّيش أكتر",
+"ex": "No me cuentes más, por favor.",
+"exar": "متقولّيش أكتر لو سمحت.",
+"a": "w-no-me-cuentes-mas",
+"s": "s-no-me-cuentes-mas-por-favor",
+"src": "pcic"
+},
+{
+"es": "no puedo creer lo que está pasando",
+"pron": "نو بويدو كريير لو كي إستا باساندو",
+"pos": "تعبير",
+"ar": "مش مصدق اللي بيحصل",
+"ex": "No puedo creer lo que está pasando.",
+"exar": "مش مصدق اللي بيحصل.",
+"a": "w-no-puedo-creer-lo-que-esta-pasando",
+"s": "s-no-puedo-creer-lo-que-esta-pasando",
+"src": "pcic"
+},
+{
+"es": "día sí y otro no",
+"pron": "ديا سي إي أوترو نو",
+"pos": "تعبير",
+"ar": "يوم آه ويوم لأ",
+"ex": "Va al gimnasio día sí y otro no.",
+"exar": "بيروح الجيم يوم آه ويوم لأ.",
+"a": "w-dia-si-y-otro-no",
+"s": "s-va-al-gimnasio-dia-si-y-otro-no",
+"src": "pcic"
+},
+{
+"es": "veces sí y otras no",
+"pron": "بيثيس سي إي أوتراس نو",
+"pos": "تعبير",
+"ar": "مرة آه ومرة لأ",
+"ex": "Me acuerdo veces sí y otras no.",
+"exar": "بفتكر مرة آه ومرة لأ.",
+"a": "w-veces-si-y-otras-no",
+"s": "s-me-acuerdo-veces-si-y-otras-no",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-verbos-38",
+"title": "أفعال 38",
+"intro": "أفعال مع حروف الجر: يتأقلم مع، يترقّى لـ، ويعتني بمريض.",
+"words": [
+{
+"es": "adaptar a",
+"pron": "أدابتار آ",
+"pos": "فعل",
+"ar": "يأقلم مع",
+"ex": "Adaptó el texto a los niños.",
+"exar": "أقلم النص للأطفال.",
+"a": "w-adaptar-a",
+"s": "s-adapto-el-texto-a-los-ninos",
+"src": "pcic"
+},
+{
+"es": "ascender a",
+"pron": "أثيندير آ",
+"pos": "فعل",
+"ar": "يترقّى لـ",
+"ex": "Ascendió a jefe de equipo.",
+"exar": "اترقّى لرئيس فريق.",
+"a": "w-ascender-a",
+"s": "s-ascendio-a-jefe-de-equipo",
+"src": "pcic"
+},
+{
+"es": "atender a un enfermo",
+"pron": "أتيندير آ أون إنفيرمو",
+"pos": "تعبير",
+"ar": "يعتني بمريض",
+"ex": "Atiende a un enfermo en casa.",
+"exar": "بيعتني بمريض في البيت.",
+"a": "w-atender-a-un-enfermo",
+"s": "s-atiende-a-un-enfermo-en-casa",
+"src": "pcic"
+},
+{
+"es": "darse de sí",
+"pron": "دارسي دي سي",
+"pos": "تعبير",
+"ar": "يتمطّط/يتوسّع",
+"ex": "El jersey se dio de sí.",
+"exar": "البلوفر اتوسّع.",
+"a": "w-darse-de-si",
+"s": "s-el-jersey-se-dio-de-si",
+"src": "pcic"
+},
+{
+"es": "ir de",
+"pron": "إير دي",
+"pos": "تعبير",
+"ar": "يبقى في دور/يتصرف كـ",
+"ex": "Va de listo por la vida.",
+"exar": "بيتصرف كإنه شاطر على طول.",
+"a": "w-ir-de",
+"s": "s-va-de-listo-por-la-vida",
+"src": "pcic"
+},
+{
+"es": "estar de",
+"pron": "إستار دي",
+"pos": "تعبير",
+"ar": "يبقى في وضع",
+"ex": "Está de camarero este verano.",
+"exar": "هو شغال ويتر الصيف ده.",
+"a": "w-estar-de",
+"s": "s-esta-de-camarero-este-verano",
+"src": "pcic"
+},
+{
+"es": "dar de",
+"pron": "دار دي",
+"pos": "تعبير",
+"ar": "يدّي من",
+"ex": "Dale de comer al gato.",
+"exar": "ادّي الأكل للقط.",
+"a": "w-dar-de",
+"s": "s-dale-de-comer-al-gato",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-sustantivos-5",
+"title": "أسماء 15",
+"intro": "كلمات مفردة: زبالة، رومانسية، وفي الوقت نفسه.",
+"words": [
+{
+"es": "el basurero",
+"pron": "إل باسوريرو",
+"pos": "اسم",
+"ar": "الزبال/سلة الزبالة",
+"ex": "Tira eso al basurero.",
+"exar": "ارمي ده في الزبالة.",
+"a": "w-el-basurero",
+"s": "s-tira-eso-al-basurero",
+"src": "pcic"
+},
+{
+"es": "el romanticismo",
+"pron": "إل رومانتيثيسمو",
+"pos": "اسم",
+"ar": "الرومانسية",
+"ex": "El romanticismo es un movimiento artístico.",
+"exar": "الرومانسية حركة فنية.",
+"a": "w-el-romanticismo",
+"s": "s-el-romanticismo-es-un-movimiento-artistico",
+"src": "pcic"
+},
+{
+"es": "entretanto",
+"pron": "إنترِتانتو",
+"pos": "ظرف",
+"ar": "في الوقت نفسه/لحد ما",
+"ex": "Entretanto, prepara el café.",
+"exar": "لحد ما ده يحصل، حضّر القهوة.",
+"a": "w-entretanto",
+"s": "s-entretanto-prepara-el-cafe",
+"src": "pcic"
+},
+{
+"es": "registrarse",
+"pron": "ريخيسترارسي",
+"pos": "فعل",
+"ar": "يسجّل نفسه",
+"ex": "Tienes que registrarte en la web.",
+"exar": "لازم تسجّل نفسك على الموقع.",
+"a": "w-registrarse",
+"s": "s-tienes-que-registrarte-en-la-web",
+"src": "pcic"
+},
+{
+"es": "relacionarse",
+"pron": "ريلاثيونارسي",
+"pos": "فعل",
+"ar": "يتواصل/يتعامل",
+"ex": "Le cuesta relacionarse con la gente.",
+"exar": "صعب عليه يتعامل مع الناس.",
+"a": "w-relacionarse",
+"s": "s-le-cuesta-relacionarse-con-la-gente",
+"src": "pcic"
+},
+{
+"es": "fácilmente",
+"pron": "فاثيلمينتي",
+"pos": "ظرف",
+"ar": "بسهولة",
+"ex": "Se aprende fácilmente.",
+"exar": "بيتعلّم بسهولة.",
+"a": "w-facilmente",
+"s": "s-se-aprende-facilmente",
 "src": "pcic"
 }
 ]
