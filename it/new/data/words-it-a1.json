@@ -737,15 +737,898 @@
 "s": "manca-il-sale"
 }
 ]
+},
+{
+"id": "it-a1-time",
+"title": "وقت A1 · 1",
+"desc": "كلمات الوقت والنهاردة وبكرة.",
+"words": [
+{
+"es": "oggi",
+"pron": "أوجّي",
+"pos": "ظرف",
+"ar": "النهاردة",
+"ex": "Oggi lavoro da casa.",
+"exar": "النهاردة بشتغل من البيت.",
+"a": "oggi",
+"s": "oggi-lavoro-da-casa"
+},
+{
+"es": "domani",
+"pron": "دوماني",
+"pos": "ظرف",
+"ar": "بكرة",
+"ex": "Domani parto per Roma.",
+"exar": "بكرة مسافر روما.",
+"a": "domani",
+"s": "domani-parto-per-roma"
+},
+{
+"es": "ieri",
+"pron": "ييري",
+"pos": "ظرف",
+"ar": "امبارح",
+"ex": "Ieri sono andato al mare.",
+"exar": "امبارح رحت البحر.",
+"a": "ieri",
+"s": "ieri-sono-andato-al-mare"
+},
+{
+"es": "mattina",
+"pron": "ماتّينا",
+"pos": "اسم",
+"ar": "صبح",
+"ex": "Mi alzo la mattina presto.",
+"exar": "بصحى الصبح بدري.",
+"a": "mattina",
+"s": "mi-alzo-la-mattina-presto"
+},
+{
+"es": "pomeriggio",
+"pron": "بوميريجّو",
+"pos": "اسم",
+"ar": "بعد الضهر",
+"ex": "Nel pomeriggio studio.",
+"exar": "بعد الضهر بذاكر.",
+"a": "pomeriggio",
+"s": "nel-pomeriggio-studio"
+},
+{
+"es": "sera",
+"pron": "سيرا",
+"pos": "اسم",
+"ar": "مسا",
+"ex": "La sera guardo la TV.",
+"exar": "بالليل بتفرج على التليفزيون.",
+"a": "sera",
+"s": "la-sera-guardo-la-tv"
+},
+{
+"es": "notte",
+"pron": "نوتِّه",
+"pos": "اسم",
+"ar": "ليل",
+"ex": "La notte dormo otto ore.",
+"exar": "بالليل بنام تمان ساعات.",
+"a": "notte",
+"s": "la-notte-dormo-otto-ore"
+},
+{
+"es": "ora",
+"pron": "أورا",
+"pos": "اسم",
+"ar": "ساعة / دلوقتي",
+"ex": "Che ora è?",
+"exar": "الساعة كام؟",
+"a": "ora",
+"s": "che-ora-e"
+},
+{
+"es": "minuto",
+"pron": "مينوتو",
+"pos": "اسم",
+"ar": "دقيقة",
+"ex": "Aspetta un minuto.",
+"exar": "استنى دقيقة.",
+"a": "minuto",
+"s": "aspetta-un-minuto"
+},
+{
+"es": "settimana",
+"pron": "سيتّيمانا",
+"pos": "اسم",
+"ar": "أسبوع",
+"ex": "Questa settimana è lunga.",
+"exar": "الأسبوع ده طويل.",
+"a": "settimana",
+"s": "questa-settimana-e-lunga"
+},
+{
+"es": "mese",
+"pron": "ميزِه",
+"pos": "اسم",
+"ar": "شهر",
+"ex": "Il mese prossimo viaggio.",
+"exar": "الشهر الجاي هسافر.",
+"a": "mese",
+"s": "il-mese-prossimo-viaggio"
+},
+{
+"es": "anno",
+"pron": "أنّو",
+"pos": "اسم",
+"ar": "سنة",
+"ex": "Studio italiano da un anno.",
+"exar": "بتعلم إيطالي من سنة.",
+"a": "anno",
+"s": "studio-italiano-da-un-anno"
+},
+{
+"es": "adesso",
+"pron": "أديسّو",
+"pos": "ظرف",
+"ar": "دلوقتي",
+"ex": "Adesso non posso.",
+"exar": "دلوقتي مش قادر.",
+"a": "adesso",
+"s": "adesso-non-posso"
+},
+{
+"es": "presto",
+"pron": "بريستو",
+"pos": "ظرف",
+"ar": "بدري / قريب",
+"ex": "Arrivo presto.",
+"exar": "هوصل بدري.",
+"a": "presto",
+"s": "arrivo-presto"
+}
+]
+},
+{
+"id": "it-a1-days",
+"title": "أيام وتكرار A1 · 1",
+"desc": "أيام الأسبوع وكلمات التكرار.",
+"words": [
+{
+"es": "lunedì",
+"pron": "لونيدي",
+"pos": "اسم",
+"ar": "الاتنين",
+"ex": "Lunedì comincio il corso.",
+"exar": "الاتنين ببدأ الكورس.",
+"a": "lunedi",
+"s": "lunedi-comincio-il-corso"
+},
+{
+"es": "martedì",
+"pron": "مارتيدي",
+"pos": "اسم",
+"ar": "التلات",
+"ex": "Martedì ho una lezione.",
+"exar": "التلات عندي درس.",
+"a": "martedi",
+"s": "martedi-ho-una-lezione"
+},
+{
+"es": "mercoledì",
+"pron": "ميركوليدي",
+"pos": "اسم",
+"ar": "الأربع",
+"ex": "Mercoledì lavoro tardi.",
+"exar": "الأربع بشتغل لوقت متأخر.",
+"a": "mercoledi",
+"s": "mercoledi-lavoro-tardi"
+},
+{
+"es": "giovedì",
+"pron": "جوفيدي",
+"pos": "اسم",
+"ar": "الخميس",
+"ex": "Giovedì vado in palestra.",
+"exar": "الخميس بروح الجيم.",
+"a": "giovedi",
+"s": "giovedi-vado-in-palestra"
+},
+{
+"es": "venerdì",
+"pron": "ڤينيردي",
+"pos": "اسم",
+"ar": "الجمعة",
+"ex": "Venerdì esco con amici.",
+"exar": "الجمعة بخروج مع أصحابي.",
+"a": "venerdi",
+"s": "venerdi-esco-con-amici"
+},
+{
+"es": "sabato",
+"pron": "ساباتو",
+"pos": "اسم",
+"ar": "السبت",
+"ex": "Sabato dormo fino a tardi.",
+"exar": "السبت بنام لوقت متأخر.",
+"a": "sabato",
+"s": "sabato-dormo-fino-a-tardi"
+},
+{
+"es": "domenica",
+"pron": "دومينيكا",
+"pos": "اسم",
+"ar": "الحد",
+"ex": "Domenica stiamo a casa.",
+"exar": "الحد بنقعد في البيت.",
+"a": "domenica",
+"s": "domenica-stiamo-a-casa"
+},
+{
+"es": "giorno",
+"pron": "جورنو",
+"pos": "اسم",
+"ar": "يوم",
+"ex": "Ogni giorno leggo.",
+"exar": "كل يوم بقرا.",
+"a": "giorno",
+"s": "ogni-giorno-leggo"
+},
+{
+"es": "fine settimana",
+"pron": "فينِه سيتّيمانا",
+"pos": "اسم",
+"ar": "ويك إند",
+"ex": "Nel fine settimana riposo.",
+"exar": "في الويك إند برتاح.",
+"a": "fine-settimana",
+"s": "nel-fine-settimana-riposo"
+},
+{
+"es": "sempre",
+"pron": "سيمبريه",
+"pos": "ظرف",
+"ar": "دايمًا",
+"ex": "Bevo sempre acqua.",
+"exar": "بشرب مية دايمًا.",
+"a": "sempre",
+"s": "bevo-sempre-acqua"
+},
+{
+"es": "mai",
+"pron": "ماي",
+"pos": "ظرف",
+"ar": "أبدًا",
+"ex": "Non bevo mai caffè.",
+"exar": "مش بشرب قهوة أبدًا.",
+"a": "mai",
+"s": "non-bevo-mai-caffe"
+},
+{
+"es": "spesso",
+"pron": "سبيسّو",
+"pos": "ظرف",
+"ar": "كتير",
+"ex": "Vado spesso al cinema.",
+"exar": "بروح السينما كتير.",
+"a": "spesso",
+"s": "vado-spesso-al-cinema"
+},
+{
+"es": "a volte",
+"pron": "أ ڤولتِه",
+"pos": "تعبير",
+"ar": "ساعات",
+"ex": "A volte cucino io.",
+"exar": "ساعات أنا بطبخ.",
+"a": "a-volte",
+"s": "a-volte-cucino-io"
+},
+{
+"es": "subito",
+"pron": "سوبيتو",
+"pos": "ظرف",
+"ar": "على طول",
+"ex": "Arrivo subito.",
+"exar": "جاي على طول.",
+"a": "subito",
+"s": "arrivo-subito"
+}
+]
+},
+{
+"id": "it-a1-house",
+"title": "بيت A1 · 1",
+"desc": "أوض البيت والحاجات اللي جواه.",
+"words": [
+{
+"es": "casa",
+"pron": "كازا",
+"pos": "اسم",
+"ar": "بيت",
+"ex": "La mia casa è piccola.",
+"exar": "بيتي صغير.",
+"a": "casa",
+"s": "la-mia-casa-e-piccola-2"
+},
+{
+"es": "stanza",
+"pron": "ستانزا",
+"pos": "اسم",
+"ar": "أوضة",
+"ex": "Questa stanza è grande.",
+"exar": "الأوضة دي كبيرة.",
+"a": "stanza",
+"s": "questa-stanza-e-grande"
+},
+{
+"es": "cucina",
+"pron": "كوتشينا",
+"pos": "اسم",
+"ar": "مطبخ",
+"ex": "La cucina è nuova.",
+"exar": "المطبخ جديد.",
+"a": "cucina",
+"s": "la-cucina-e-nuova"
+},
+{
+"es": "bagno",
+"pron": "بانيو",
+"pos": "اسم",
+"ar": "حمام",
+"ex": "Il bagno è a destra.",
+"exar": "الحمام على اليمين.",
+"a": "bagno",
+"s": "il-bagno-e-a-destra"
+},
+{
+"es": "camera",
+"pron": "كاميرا",
+"pos": "اسم",
+"ar": "أوضة نوم",
+"ex": "La camera ha un letto grande.",
+"exar": "أوضة النوم فيها سرير كبير.",
+"a": "camera",
+"s": "la-camera-ha-un-letto-grande"
+},
+{
+"es": "porta",
+"pron": "بورتا",
+"pos": "اسم",
+"ar": "باب",
+"ex": "Chiudi la porta, per favore.",
+"exar": "اقفل الباب لو سمحت.",
+"a": "porta",
+"s": "chiudi-la-porta-per-favore"
+},
+{
+"es": "finestra",
+"pron": "فينيسترا",
+"pos": "اسم",
+"ar": "شباك",
+"ex": "Apri la finestra.",
+"exar": "افتح الشباك.",
+"a": "finestra",
+"s": "apri-la-finestra"
+},
+{
+"es": "tavolo",
+"pron": "تافولو",
+"pos": "اسم",
+"ar": "ترابيزة",
+"ex": "Il libro è sul tavolo.",
+"exar": "الكتاب على الترابيزة.",
+"a": "tavolo",
+"s": "il-libro-e-sul-tavolo-2"
+},
+{
+"es": "sedia",
+"pron": "سيديا",
+"pos": "اسم",
+"ar": "كرسي",
+"ex": "Siediti sulla sedia.",
+"exar": "اقعد على الكرسي.",
+"a": "sedia",
+"s": "siediti-sulla-sedia"
+},
+{
+"es": "letto",
+"pron": "ليتّو",
+"pos": "اسم",
+"ar": "سرير",
+"ex": "Il letto è comodo.",
+"exar": "السرير مريح.",
+"a": "letto",
+"s": "il-letto-e-comodo"
+},
+{
+"es": "chiave",
+"pron": "كيافِه",
+"pos": "اسم",
+"ar": "مفتاح",
+"ex": "Dove sono le chiavi?",
+"exar": "فين المفاتيح؟",
+"a": "chiave",
+"s": "dove-sono-le-chiavi"
+},
+{
+"es": "piano",
+"pron": "بيانو",
+"pos": "اسم",
+"ar": "دور / طابق",
+"ex": "Abito al secondo piano.",
+"exar": "ساكن في الدور التاني.",
+"a": "piano",
+"s": "abito-al-secondo-piano"
+},
+{
+"es": "giardino",
+"pron": "جاردينو",
+"pos": "اسم",
+"ar": "جنينة",
+"ex": "Il giardino è verde.",
+"exar": "الجنينة خضرا.",
+"a": "giardino",
+"s": "il-giardino-e-verde"
+},
+{
+"es": "muro",
+"pron": "مورو",
+"pos": "اسم",
+"ar": "حيطة",
+"ex": "Il quadro è al muro.",
+"exar": "اللوحة على الحيطة.",
+"a": "muro",
+"s": "il-quadro-e-al-muro-2"
+}
+]
+},
+{
+"id": "it-a1-body",
+"title": "جسم A1 · 1",
+"desc": "أجزاء الجسم الأساسية.",
+"words": [
+{
+"es": "corpo",
+"pron": "كوربو",
+"pos": "اسم",
+"ar": "جسم",
+"ex": "Il corpo ha bisogno di acqua.",
+"exar": "الجسم محتاج مية.",
+"a": "corpo",
+"s": "il-corpo-ha-bisogno-di-acqua"
+},
+{
+"es": "testa",
+"pron": "تيستا",
+"pos": "اسم",
+"ar": "راس",
+"ex": "Mi fa male la testa.",
+"exar": "راسي بتوجعني.",
+"a": "testa",
+"s": "mi-fa-male-la-testa"
+},
+{
+"es": "occhio",
+"pron": "أوكّيو",
+"pos": "اسم",
+"ar": "عين",
+"ex": "Ho gli occhi azzurri.",
+"exar": "عندي عيون زرقا.",
+"a": "occhio",
+"s": "ho-gli-occhi-azzurri-2"
+},
+{
+"es": "mano",
+"pron": "مانو",
+"pos": "اسم",
+"ar": "إيد",
+"ex": "Lavati le mani.",
+"exar": "اغسل إيديك.",
+"a": "mano",
+"s": "lavati-le-mani"
+},
+{
+"es": "piede",
+"pron": "بييدِه",
+"pos": "اسم",
+"ar": "رجل",
+"ex": "Mi fa male il piede.",
+"exar": "رجلي بتوجعني.",
+"a": "piede",
+"s": "mi-fa-male-il-piede"
+},
+{
+"es": "braccio",
+"pron": "براتّشو",
+"pos": "اسم",
+"ar": "دراع",
+"ex": "Ho il braccio rotto.",
+"exar": "دراعي مكسور.",
+"a": "braccio",
+"s": "ho-il-braccio-rotto"
+},
+{
+"es": "gamba",
+"pron": "جامبا",
+"pos": "اسم",
+"ar": "ساق",
+"ex": "Mi fa male la gamba.",
+"exar": "ساقي بتوجعني.",
+"a": "gamba",
+"s": "mi-fa-male-la-gamba"
+},
+{
+"es": "cuore",
+"pron": "كوورِه",
+"pos": "اسم",
+"ar": "قلب",
+"ex": "Il cuore batte forte.",
+"exar": "القلب بيدق جامد.",
+"a": "cuore",
+"s": "il-cuore-batte-forte"
+},
+{
+"es": "dente",
+"pron": "دينتِه",
+"pos": "اسم",
+"ar": "سنّة",
+"ex": "Mi fa male un dente.",
+"exar": "سنّي بيوجعني.",
+"a": "dente",
+"s": "mi-fa-male-un-dente-2"
+},
+{
+"es": "naso",
+"pron": "نازو",
+"pos": "اسم",
+"ar": "مناخير",
+"ex": "Ho il naso chiuso.",
+"exar": "مناخيري مسدودة.",
+"a": "naso",
+"s": "ho-il-naso-chiuso"
+},
+{
+"es": "bocca",
+"pron": "بوكّا",
+"pos": "اسم",
+"ar": "بق",
+"ex": "Apri la bocca.",
+"exar": "افتح بقك.",
+"a": "bocca",
+"s": "apri-la-bocca"
+},
+{
+"es": "orecchio",
+"pron": "أوريكّيو",
+"pos": "اسم",
+"ar": "ودن",
+"ex": "Mi fa male l'orecchio.",
+"exar": "ودني بتوجعني.",
+"a": "orecchio",
+"s": "mi-fa-male-l-orecchio"
+},
+{
+"es": "capelli",
+"pron": "كابيلّي",
+"pos": "اسم",
+"ar": "شعر",
+"ex": "Ha i capelli neri.",
+"exar": "شعره أسود.",
+"a": "capelli",
+"s": "ha-i-capelli-neri"
+},
+{
+"es": "pelle",
+"pron": "بيلِّه",
+"pos": "اسم",
+"ar": "جلد",
+"ex": "La pelle è secca.",
+"exar": "الجلد ناشف.",
+"a": "pelle",
+"s": "la-pelle-e-secca"
+}
+]
+},
+{
+"id": "it-a1-verbs",
+"title": "أفعال A1 · 1",
+"desc": "أهم 14 فعل في الإيطالي.",
+"words": [
+{
+"es": "essere",
+"pron": "إسِّيريه",
+"pos": "فعل",
+"ar": "يكون",
+"ex": "Sono italiano.",
+"exar": "أنا إيطالي.",
+"a": "essere",
+"s": "sono-italiano"
+},
+{
+"es": "avere",
+"pron": "أڤيريه",
+"pos": "فعل",
+"ar": "يملك / عنده",
+"ex": "Ho una sorella.",
+"exar": "عندي أخت.",
+"a": "avere",
+"s": "ho-una-sorella"
+},
+{
+"es": "fare",
+"pron": "فاريه",
+"pos": "فعل",
+"ar": "يعمل",
+"ex": "Cosa fai oggi?",
+"exar": "بتعمل إيه النهاردة؟",
+"a": "fare",
+"s": "cosa-fai-oggi"
+},
+{
+"es": "andare",
+"pron": "أنداريه",
+"pos": "فعل",
+"ar": "يروح",
+"ex": "Vado a casa.",
+"exar": "بروح البيت.",
+"a": "andare",
+"s": "vado-a-casa"
+},
+{
+"es": "venire",
+"pron": "ڤينيريه",
+"pos": "فعل",
+"ar": "يجي",
+"ex": "Vieni con me?",
+"exar": "تيجي معايا؟",
+"a": "venire",
+"s": "vieni-con-me"
+},
+{
+"es": "vedere",
+"pron": "ڤيديريه",
+"pos": "فعل",
+"ar": "يشوف",
+"ex": "Vedo una casa grande.",
+"exar": "بشوف بيت كبير.",
+"a": "vedere",
+"s": "vedo-una-casa-grande"
+},
+{
+"es": "sapere",
+"pron": "سابيريه",
+"pos": "فعل",
+"ar": "يعرف",
+"ex": "Non so il suo nome.",
+"exar": "معرفش اسمه.",
+"a": "sapere",
+"s": "non-so-il-suo-nome"
+},
+{
+"es": "parlare",
+"pron": "بارلاريه",
+"pos": "فعل",
+"ar": "يتكلم",
+"ex": "Parlo italiano e arabo.",
+"exar": "بتكلم إيطالي وعربي.",
+"a": "parlare",
+"s": "parlo-italiano-e-arabo"
+},
+{
+"es": "mangiare",
+"pron": "مانجاريه",
+"pos": "فعل",
+"ar": "ياكل",
+"ex": "Mangio la pasta.",
+"exar": "بأكل المكرونة.",
+"a": "mangiare",
+"s": "mangio-la-pasta"
+},
+{
+"es": "bere",
+"pron": "بيريه",
+"pos": "فعل",
+"ar": "يشرب",
+"ex": "Bevo un caffè.",
+"exar": "بشرب قهوة.",
+"a": "bere",
+"s": "bevo-un-caffe"
+},
+{
+"es": "dormire",
+"pron": "دورميريه",
+"pos": "فعل",
+"ar": "ينام",
+"ex": "Dormo otto ore.",
+"exar": "بنام تمان ساعات.",
+"a": "dormire",
+"s": "dormo-otto-ore"
+},
+{
+"es": "lavorare",
+"pron": "لاڤوراريه",
+"pos": "فعل",
+"ar": "يشتغل",
+"ex": "Lavoro in ufficio.",
+"exar": "بشتغل في المكتب.",
+"a": "lavorare",
+"s": "lavoro-in-ufficio"
+},
+{
+"es": "studiare",
+"pron": "ستودياريه",
+"pos": "فعل",
+"ar": "يذاكر",
+"ex": "Studio ogni sera.",
+"exar": "بذاكر كل ليلة.",
+"a": "studiare",
+"s": "studio-ogni-sera"
+},
+{
+"es": "abitare",
+"pron": "أبيتاريه",
+"pos": "فعل",
+"ar": "يسكن",
+"ex": "Abito a Milano.",
+"exar": "ساكن في ميلانو.",
+"a": "abitare",
+"s": "abito-a-milano"
+}
+]
+},
+{
+"id": "it-a1-adjectives",
+"title": "صفات A1 · 1",
+"desc": "صفات بتستخدمها كل يوم.",
+"words": [
+{
+"es": "grande",
+"pron": "جراندِه",
+"pos": "صفة",
+"ar": "كبير",
+"ex": "Roma è una città grande.",
+"exar": "روما مدينة كبيرة.",
+"a": "grande",
+"s": "roma-e-una-citta-grande-2"
+},
+{
+"es": "piccolo",
+"pron": "بيكّولو",
+"pos": "صفة",
+"ar": "صغير",
+"ex": "Il mio cane è piccolo.",
+"exar": "كلبي صغير.",
+"a": "piccolo",
+"s": "il-mio-cane-e-piccolo-2"
+},
+{
+"es": "buono",
+"pron": "بوونو",
+"pos": "صفة",
+"ar": "حلو / طيب",
+"ex": "Questo pane è buono.",
+"exar": "العيش ده حلو.",
+"a": "buono",
+"s": "questo-pane-e-buono"
+},
+{
+"es": "cattivo",
+"pron": "كاتّيڤو",
+"pos": "صفة",
+"ar": "وحش / شرير",
+"ex": "Non è un uomo cattivo.",
+"exar": "مش راجل وحش.",
+"a": "cattivo",
+"s": "non-e-un-uomo-cattivo"
+},
+{
+"es": "nuovo",
+"pron": "نووڤو",
+"pos": "صفة",
+"ar": "جديد",
+"ex": "Ho un telefono nuovo.",
+"exar": "عندي تليفون جديد.",
+"a": "nuovo",
+"s": "ho-un-telefono-nuovo"
+},
+{
+"es": "vecchio",
+"pron": "ڤيكّيو",
+"pos": "صفة",
+"ar": "قديم / عجوز",
+"ex": "Questo libro è vecchio.",
+"exar": "الكتاب ده قديم.",
+"a": "vecchio",
+"s": "questo-libro-e-vecchio"
+},
+{
+"es": "giovane",
+"pron": "جوفانِه",
+"pos": "صفة",
+"ar": "شاب",
+"ex": "È un ragazzo giovane.",
+"exar": "ده شاب صغير.",
+"a": "giovane",
+"s": "e-un-ragazzo-giovane"
+},
+{
+"es": "facile",
+"pron": "فاتشيلِه",
+"pos": "صفة",
+"ar": "ساهل",
+"ex": "L'italiano è facile per me.",
+"exar": "الإيطالي ساهل عليّا.",
+"a": "facile",
+"s": "l-italiano-e-facile-per-me"
+},
+{
+"es": "difficile",
+"pron": "ديفّيتشيلِه",
+"pos": "صفة",
+"ar": "صعب",
+"ex": "Questa parola è difficile.",
+"exar": "الكلمة دي صعبة.",
+"a": "difficile",
+"s": "questa-parola-e-difficile"
+},
+{
+"es": "caldo",
+"pron": "كالدو",
+"pos": "صفة",
+"ar": "حر / سخن",
+"ex": "Oggi fa caldo.",
+"exar": "النهاردة في حر.",
+"a": "caldo",
+"s": "oggi-fa-caldo"
+},
+{
+"es": "freddo",
+"pron": "فريدّو",
+"pos": "صفة",
+"ar": "برد / بارد",
+"ex": "L'acqua è fredda.",
+"exar": "المية باردة.",
+"a": "freddo",
+"s": "l-acqua-e-fredda"
+},
+{
+"es": "veloce",
+"pron": "ڤيلوتشِه",
+"pos": "صفة",
+"ar": "سريع",
+"ex": "Il treno è veloce.",
+"exar": "القطار سريع.",
+"a": "veloce",
+"s": "il-treno-e-veloce"
+},
+{
+"es": "lento",
+"pron": "لينتو",
+"pos": "صفة",
+"ar": "بطيء",
+"ex": "Il bus è lento.",
+"exar": "الأتوبيس بطيء.",
+"a": "lento",
+"s": "il-bus-e-lento"
+},
+{
+"es": "contento",
+"pron": "كونتينتو",
+"pos": "صفة",
+"ar": "مبسوط",
+"ex": "Sono contento oggi.",
+"exar": "أنا مبسوط النهاردة.",
+"a": "contento",
+"s": "sono-contento-oggi"
+}
+]
 }
 ],
 "source": {
 "name": "بناء يدوي لمفردات A1 الإيطالية",
 "url": "https://englishatoz.github.io/it/new/",
-"officialItems": 70,
-"note": "الكلمات دي مكتوبة بالإيد واحدة واحدة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم للعربي. المستوى A1 لسه مش مكتمل، والمبني منه دلوقتي 70 كلمة في 5 موضوع."
+"officialItems": 154,
+"note": "الكلمات دي مكتوبة بالإيد واحدة واحدة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم للعربي. المستوى A1 لسه مش مكتمل، والمبني منه دلوقتي 154 كلمة في 11 موضوع."
 },
 "log": [
-"A1 batch 1: 5 topics / 70 words"
+"A1 batch 1: 5 topics / 70 words",
+"A1 batch 2: +84 words"
 ]
 }

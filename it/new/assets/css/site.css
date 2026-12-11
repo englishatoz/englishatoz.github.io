@@ -1,0 +1,113 @@
+/* English A to Z - home hub + language page components. */
+
+h2.sec{font-size:18px;margin:26px 0 10px;color:var(--ink);display:flex;align-items:baseline;gap:8px}
+h2.sec small{font-size:12.5px;font-weight:500;color:var(--mute)}
+
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:none;display:inline-flex;flex-direction:column;align-items:center;gap:1px;min-width:66px;
+  padding:8px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);
+  color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;direction:ltr;line-height:1.25;
+}
+.chip small{font-size:11px;font-weight:600;color:var(--mute);direction:rtl}
+.chip[aria-current="true"]{background:var(--card2);border-color:var(--gold);color:var(--gold2)}
+
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:640px){.cards{grid-template-columns:repeat(3,1fr)}}
+.scard{
+  position:relative;display:flex;flex-direction:column;gap:6px;min-height:118px;padding:13px;
+  border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;
+}
+.scard:hover{border-color:var(--gold)}
+.scard .ic{width:36px;height:36px;border-radius:11px;background:var(--card2);color:var(--gold2);display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
+.scard .ic svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.scard .t{font-weight:700;font-size:15px;line-height:1.3}
+.scard .m{font-size:12.5px;color:var(--mute);line-height:1.45;margin-top:auto}
+.scard .mini{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--mute)}
+.scard .mini .bar{flex:1;height:4px}
+.scard.wide{grid-column:1/-1;flex-direction:row;align-items:center;gap:12px;min-height:0}
+.scard.wide .body{min-width:0;display:flex;flex-direction:column;gap:2px}
+.scard.wide .m{margin:0}
+.scard.soon{opacity:.55}
+
+.langs{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:640px){.langs{grid-template-columns:repeat(2,1fr)}}
+.lang{
+  display:flex;align-items:center;gap:12px;padding:14px;border-radius:16px;background:var(--card);
+  border:1px solid var(--line);color:var(--ink);text-decoration:none;
+}
+.lang:hover{border-color:var(--gold)}
+.lang .glyph{
+  width:46px;height:46px;border-radius:13px;background:var(--card2);border:1px solid var(--line);
+  color:var(--gold2);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;
+  direction:ltr;flex:none;
+}
+.lang .body{min-width:0;flex:1}
+.lang .name{display:flex;align-items:center;gap:8px;font-weight:700;font-size:16px;flex-wrap:wrap}
+.lang .name em{font-style:normal;font-size:12px;font-weight:600;color:var(--mute);direction:ltr}
+.lang .meta{display:block;font-size:12.5px;color:var(--mute);margin-top:1px}
+.lang .prog{display:flex;align-items:center;gap:8px;margin-top:7px}
+.lang .prog .bar{flex:1;height:6px}
+.lang .prog small{font-size:11.5px;color:var(--mute)}
+.tag{font-size:11px;font-weight:700;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mute);background:var(--card2)}
+.tag.live{color:var(--ok);border-color:var(--ok)}
+.lang.soon{opacity:.6}
+
+.cont{
+  display:block;margin:14px 0 0;padding:16px;border-radius:18px;border:1px solid var(--gold);
+  background:linear-gradient(160deg,var(--hero1),var(--hero2));color:var(--ink);text-decoration:none;
+}
+.cont .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.cont h2{margin:0 0 4px;font-size:19px;color:var(--ink)}
+.cont p{margin:0 0 10px;color:var(--mute);font-size:13.5px}
+.cont .go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:12px;background:var(--gold);color:var(--btnink);font-weight:700;font-size:15px}
+.pill{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--gold2)}
+
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:560px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.stat b{display:block;font-size:20px;line-height:1.15;color:var(--ink)}
+.stat span{font-size:12px;color:var(--mute);display:block;margin-top:2px}
+
+.langhead{margin:8px 0 0;padding:16px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.langhead .row1{display:flex;align-items:center;gap:12px}
+.langhead .glyph{width:50px;height:50px;border-radius:14px;background:var(--gold);color:var(--btnink);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;direction:ltr;flex:none}
+.langhead h1{margin:0;font-size:22px;line-height:1.25;color:var(--gold)}
+.langhead .latin{font-size:12.5px;color:var(--mute);direction:ltr;text-align:right}
+.langhead .lead{margin:10px 0 12px}
+.langhead .bar{margin-bottom:6px}
+.langhead .go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:12px;background:var(--gold);color:var(--btnink);font-weight:700;font-size:15px;text-decoration:none}
+
+footer.site{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13px;color:var(--mute)}
+footer.site a{color:var(--mute);text-decoration:none}
+footer.site a:hover{color:var(--gold2)}
+
+/* header: brand right, toggle left, nav on its own row */
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:8px 10px}
+.top .brand{margin-inline-end:auto}
+.top .icon-btn{order:2}
+.top .nav{order:3;flex:1 0 100%;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.top .nav::-webkit-scrollbar{display:none}
+
+/* level chips: all of them fit on a phone */
+.chips{gap:6px}
+.chip{flex:1 1 0;min-width:0;padding:7px 4px;font-size:13px}
+.chip small{font-size:10.5px}
+
+/* Desktop: use the width the approved mockup uses. Phones and tablets stay exactly as they are. */
+.heroL h1{margin:18px 0 6px}
+@media(min-width:900px){
+  .hero2{display:grid;grid-template-columns:1fr minmax(0,440px);gap:22px;align-items:start}
+  .heroL h1{margin:10px 0 8px}
+  #cont{margin:0}
+  #cont .cont{margin:0}
+  .langs{grid-template-columns:repeat(3,1fr)}
+  .chip{flex:0 0 auto;min-width:96px}
+  .cards{gap:12px}
+}
+@media(min-width:1024px){
+  .wrap{max-width:1140px;padding:20px 24px 72px}
+  .stats{gap:12px}
+  footer.site{margin-top:36px}
+}
