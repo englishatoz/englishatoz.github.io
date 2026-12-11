@@ -1,6 +1,6 @@
 /* English from zero — Arabic-taught English course. Mirrors the Spanish section shell. */
 (function(){
-var KEY='es-atoz.v1', app=document.getElementById('app'), cur=null, DB={}, curAudio=null;
+var KEY='eng-atoz.v2', app=document.getElementById('app'), cur=null, DB={}, curAudio=null;
 var LV=['A1','A2','B1','B2','C1','C2'];
 var LVNAME={A1:'مبتدئ',A2:'ابتدائي',B1:'متوسط',B2:'متوسط عالي',C1:'متقدم',C2:'إتقان'};
 var READY={};   // which levels actually have any content, computed from the loaded data
@@ -63,7 +63,7 @@ function markDone(k){var s=st();s.done[k]=Date.now();save(s)}
 function addMistake(m){var s=st();s.mistakes.unshift(m);s.mistakes=s.mistakes.slice(0,120);save(s)}
 function cardSet(w,ok){var s=st();s.cards[w]=ok?'ok':'no';save(s)}
 /* ---------- المحفوظات + البحث + السرعة ---------- */
-var WMAP={},ALLW=[];
+var WMAP={},ALLW=[],WBCOUNT={A1:657,A2:927,B1:1254,B2:1096,C1:569,C2:484};
 function wkey(w){return w.es+'|'+w.lv}
 function isSaved(w){var s=load();return (s.saved||[]).some(function(x){return x.es===w.es&&x.lv===w.lv})}
 function toggleSave(w){
@@ -193,7 +193,7 @@ pages.home=function(){
   var words=(DB.vocab||[]).reduce(function(a,t){return a+t.words.length},0);
   var topics=(DB.vocab||[]).length;
   var last=(window.EazProgress?EazProgress.last():null);
-  var canCont=!!(last&&last.lang==='es'&&last.href&&last.section&&last.section!=='home');
+  var canCont=!!(last&&last.lang==='en'&&last.href&&last.section&&last.section!=='home');
   h+='<div class="langhead"><div class="row1"><span class="glyph">EN</span><div><h1>إنجليزي</h1><div class="latin">English from zero</div></div></div>'+
      '<p class="lead">من الصفر للإتقان، بالعربي. كل الأقسام مفتوحة من أول زيارة، والشرح كله بالمصري.</p>'+
      '<div class="bar"><i style="width:'+pct+'%"></i></div>'+
@@ -683,6 +683,34 @@ pages.levelQuiz=function(code,mode){
     quiz(document.getElementById('quiz'),qs,'lq:'+code+':'+(listen?'l':'m'));
   }};
 };
+pages.map=function(){
+  var h=crumb('كل الدروس')+'<h1>كل الدروس</h1><p class="lead">كل حاجة مفتوحة، من غير ما تفتح حاجة قبل التانية.</p>';
+  h+='<h2>الحروف</h2><div class="grid ltr">';
+  (DB.letters||[]).forEach(function(l){h+=tile('#abc/'+l.id,l.l,l.video?'▶ فيديو':'درس')});
+  h+='</div><h2>بنك الكلمات (المستويات)</h2><div class="grid">';
+  LV.forEach(function(c){var n=WBCOUNT[c]||0;h+=tile('#w/'+c,c,n?ar(n)+' كلمة':'لسه مش موجود')});
+  h+='</div><h2>المفردات بالموضوع</h2><div class="list">';
+  (DB.vocab||[]).forEach(function(t){h+='<a class="li" href="#vocab/'+t.id+'"><span>'+esc(t.title)+'</span><small>'+lvBadge(t.lv)+' '+ar(t.words.length)+' كلمة</small></a>'});
+  h+='</div><h2>القواعد</h2><div class="list">';
+  (DB.grammar||[]).forEach(function(g){h+='<a class="li" href="#gram/'+g.id+'"><span>'+esc(g.title)+'</span><small>'+lvBadge(g.lv)+'</small></a>'});
+  h+='</div>';
+  return h;
+};
+pages.wordbank=function(code){
+  if(LV.indexOf(code)<0)return notFound();
+  var h=crumb('بنك الكلمات')+'<h1>بنك كلمات <span class="en">'+code+'</span></h1>';
+  h+='<div class="card"><p class="note">ده بنك الكلمات الأصلي اللي كان على الموقع من الأول: كل كلمة بمعناها ونوعها وجملة إنجليزية. النطق العربي المكتوب والمثال المترجم والفلاش كاردز لسه مش مبنيين لبنك '+code+' — اللي مبني كامل بالشكل ده هو A1 و A2 في قسم <a href="#vocab">الكلمات</a>.</p><p id="wbn" class="note">بيحمّل…</p><div id="wbl"></div></div>';
+  return {html:h,after:function(){
+    var box=document.getElementById('wbl'),cnt=document.getElementById('wbn');
+    fetch('/data/words-'+code+'.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(list){
+      cnt.innerHTML='<b>'+ar(list.length)+'</b> كلمة في بنك '+code+'.';
+      var POS={n:'اسم',v:'فعل',adj:'صفة',adv:'ظرف',prep:'حرف جر',pron:'ضمير',conj:'حرف ربط',num:'عدد',det:'أداة',phr:'تعبير'};
+      box.innerHTML=list.map(function(x){
+        return '<div class="wrow" style="grid-template-columns:1fr 1fr"><span class="en we">'+esc(x.w)+'</span><span class="wa">'+esc(x.ar)+' <small class="note">'+(POS[x.p]||esc(x.p||''))+'</small></span></div>'+(x.e?'<div class="note" style="margin:-2px 0 10px;direction:ltr;text-align:left">'+esc(x.e)+'</div>':'');
+      }).join('');
+    }).catch(function(){cnt.innerHTML='ملف بنك '+code+' مش موجود.';});
+  }};
+};
 /* ---------- router ---------- */
 var SECNAME={home:'الرئيسية',abc:'الحروف والنطق',vocab:'الكلمات',cards:'فلاش كاردز',gram:'القواعد',listen:'الاستماع',speak:'المحادثة',read:'القراءة',write:'الكتابة',quiz:'الاختبارات',test:'اختبار المستوى',progress:'التقدم والمراجعة',lv:'مستوى',saved:'المحفوظات',search:'بحث',lquiz:'كويز مستوى'};
 function notFound(){return '<h1>الصفحة دي مش موجودة</h1><p class="lead"><a href="#home">ارجع للرئيسية</a></p>'}
@@ -692,7 +720,9 @@ function oldLink(kind,listHref,listHtml){
 function route(){
   var h=(location.hash||'#home').slice(1),parts=h.split('/'),a=parts[0],b=parts[1],r;
   if(a==='home'||!a)r=pages.home();
-  else if(a==='abc'||a==='map')r=(b&&a==='abc')?pages.letter(b):pages.abc();
+  else if(a==='map')r=pages.map();
+  else if(a==='abc')r=b?pages.letter(b):pages.abc();
+  else if(a==='w')r=b?pages.wordbank(b):pages.map();
   else if(a==='l')r=(DB.letters||[]).map(function(x){return x.id}).indexOf(b)>=0?pages.letter(b):oldLink('حرف','#abc',pages.abc());
   else if(a==='t')r=(DB.vocab||[]).map(function(x){return x.id}).indexOf(b)>=0?pages.topic(b):oldLink('موضوع','#vocab',pages.vocab());
   else if(a==='g')r=(b&&(DB.grammar||[]).map(function(x){return x.id}).indexOf(b)>=0)?pages.lesson(b):oldLink('درس قواعد','#gram',pages.gram());
@@ -714,7 +744,7 @@ function route(){
   else r=notFound();
   var html=typeof r==='string'?r:r.html;
   app.innerHTML=top()+html;
-  try{if(window.EazProgress)EazProgress.visit('es',a||'home',SECNAME[a]?(SECNAME[a]+(a==='lv'&&b?' '+b:'')):'قسم')}catch(e){}
+  try{if(window.EazProgress)EazProgress.visit('en',a||'home',SECNAME[a]?(SECNAME[a]+(a==='lv'&&b?' '+b:'')):'قسم')}catch(e){}
   window.scrollTo(0,0);
   paintSavedCount();paintRate();paintAccent();
   if(r&&r.after)r.after();
