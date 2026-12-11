@@ -602,7 +602,10 @@ function boot(){
   pages.home=function(){
     var wc=0,tt=0,lv=[],k,t;
     for(k in DB.wordCount){wc+=DB.wordCount[k]||0;tt+=((DB.wordsMeta&&DB.wordsMeta[k]&&DB.wordsMeta[k].topics)?DB.wordsMeta[k].topics.length:0)}
-    LV.forEach(function(c){lv.push({code:c,words:DB.wordCount[c]||0,on:!!READY[c]})});
+    LV.forEach(function(c){
+      var hasGram=(DB.grammar||[]).some(function(g){return g.lv===c});
+      lv.push({code:c,words:DB.wordCount[c]||0,on:!!READY[c],partial:(!!DB.wordCount[c]&&!hasGram)});
+    });
     var tests=0;for(t in (DB.test||{})){tests+=((DB.test[t]&&DB.test[t].qs)?DB.test[t].qs.length:0)}
     var sm=[];
     (DB.vocab||[]).forEach(function(tp){
