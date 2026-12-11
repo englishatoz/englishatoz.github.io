@@ -1,15 +1,4 @@
-{
-"lang": "en",
-"langName": "الإنجليزية",
-"lv": "letters",
-"source": {
-"name": "بيانات قسم الحروف من صفحة الإنجليزي الحية (window.SITE_DATA.letters)",
-"url": "https://englishatoz.github.io/en/index.html",
-"officialItems": 26,
-"note": "٢٦ حرف إنجليزي، كل حرف بكلمتين وجملة وصوت، وفيديو درس للحروف A–I."
-},
-"log": [],
-"letters": [
+[
 {
 "id": "a",
 "l": "A",
@@ -1051,4 +1040,3 @@
 ]
 }
 ]
-}
