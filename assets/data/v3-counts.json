@@ -64,9 +64,26 @@
    "id": "it",
    "name": "الإيطالي",
    "latin": "Italiano",
-   "wip": true,
+   "href": "/it/new/",
    "img": "/assets/img/v3/lang-it.png",
-   "note": "بنبني مستوى A1 دلوقتي، مستوى مستوى. أول ما يخلص بيظهر هنا بأرقامه."
+   "on": true,
+   "words": 2710,
+   "topics": 220,
+   "grammar": 45,
+   "range": "A1 → B1",
+   "sections": "٩",
+   "sectionIds": [
+    "test",
+    "abc",
+    "vocab",
+    "gram",
+    "listen",
+    "speak",
+    "read",
+    "write",
+    "quiz"
+   ],
+   "sub": "الصوت بيتجهز دلوقتي · المستويات A1–B1"
   },
   {
    "id": "de",
