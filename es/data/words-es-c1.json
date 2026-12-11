@@ -6,7 +6,7 @@
 "name": "Instituto Cervantes — Plan Curricular del Instituto Cervantes (PCIC), inventarios de nociones específicas y generales",
 "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/",
 "officialItems": 3020,
-"note": "الترتيب من الأكثر استخداماً للأقل. عدد العناصر الرسمي هو عدد العناصر القابلة للاستخدام في مخزون PCIC للمستوى بعد استبعاد المكرر والعناصر الناقصة في القائمة نفسها. ولو القائمة الرسمية ما غطّتش كلام شائع، بنكمّل من قائمة تكرار (frequency list) وبنقول ده في الصفحة."
+"note": "الترتيب من الأكثر استخداماً للأقل. مخزون PCIC لمستوى C1 فيه 3020 مدخل رسمي، واتستخدم منه 2278 عنصر صالح للتدريس بعد استبعاد المكرر والعبارات المقطوعة والجزيئات اللي مش صالحة كعنصر تعليمي مستقل. مفيش أي كلمة مضافة من برّه PCIC في المستوى ده: كل الكلمات من المخزون الرسمي نفسه. الأوديو متاح لكل كلمة، وللأمثلة كمان في A1 وA2 وB1؛ في C1 فيه نطق مكتوب لكل كلمة والأمثلة نص مكتوب من غير أوديو."
 },
 "log": [
 "batch 1 (C1 PCIC: verbos, nombres, adjetivos, expresiones): 8 topics, 100 words. total 100",
@@ -29,7 +29,8 @@
 "batch 18 (C1 PCIC: expresiones y nombres): 9 topics, 121 words. total 1987",
 "batch 19 (C1 PCIC: expresiones y nombres): 8 topics, 112 words. total 2099",
 "batch 20 (C1 PCIC: expresiones y nombres): 8 topics, 111 words. total 2210",
-"batch 21 (C1 PCIC: expresiones y nombres): 5 topics, 68 words. total 2278"
+"batch 21 (C1 PCIC: expresiones y nombres): 5 topics, 68 words. total 2278",
+"C1 closed at 2278 words / 168 topics: every usable PCIC C1 item taught, no additions, floor 2000 met."
 ],
 "topics": [
 {
