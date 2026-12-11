@@ -63,7 +63,7 @@ function markDone(k){var s=st();s.done[k]=Date.now();save(s)}
 function addMistake(m){var s=st();s.mistakes.unshift(m);s.mistakes=s.mistakes.slice(0,120);save(s)}
 function cardSet(w,ok){var s=st();s.cards[w]=ok?'ok':'no';save(s)}
 /* ---------- المحفوظات + البحث + السرعة ---------- */
-var WMAP={},ALLW=[],WBCOUNT={A1:657,A2:927,B1:1254,B2:1096,C1:569,C2:484};
+var WMAP={},ALLW=[];
 function wkey(w){return w.es+'|'+w.lv}
 function isSaved(w){var s=load();return (s.saved||[]).some(function(x){return x.es===w.es&&x.lv===w.lv})}
 function toggleSave(w){
@@ -531,14 +531,14 @@ pages.levelTest=function(code){
 /* ---------- adaptive placement ---------- */
 var SKILL={g:'قواعد',v:'كلمات',r:'قراءة',l:'استماع'};
 pages.test=function(){
-  return {html:'<h1>اختبار تحديد المستوى</h1><p class="lead">الاختبار بيغطي القواعد والكلمات والقراءة والاستماع، من A1 لـ C2. الأسئلة بتصعب لو جاوبت صح، وبتسهّل لو غلطت، فمش هتجاوب ٣٦ سؤال — هتجاوب حوالي ٢٤. في الآخر بيطلع مستواك ونقاط قوتك وضعفك، وبيوديك على الدرس المناسب.</p><p class="note">ده تقدير لمستوى البداية على الموقع ده، مش شهادة معتمدة: مفيش كلام ولا كتابة هنا.</p><div class="card" id="placement"><button type="button" class="btn" id="go">ابدأ الاختبار</button></div>',after:function(){
+  return {html:'اختبار تحديد المستوى</h1><p class="lead">الاختبار بيغطي القواعد والكلمات والقراءة والاستماع. الأسئلة دلوقتي من مستويات A1 و A2 و B1، وكلها من بنوك أسئلة المستويات اللي على الموقع. السؤال بيصعب لو جاوبت صح ويسهّل لو غلطت، فمش هتجاوب الستين — هتجاوب حوالي ٢٤. في الآخر بيطلع مستواك ونقاط قوتك وضعفك، وبيوديك على دروس المستوى المناسب. أسئلة C1 و C2 هتتضاف أول ما محتواهم يتبني."<p class="note">ده تقدير لمستوى البداية على الموقع ده، مش شهادة معتمدة: مفيش كلام ولا كتابة هنا.</p><div class="card" id="placement"><button type="button" class="btn" id="go">ابدأ الاختبار</button></div>',after:function(){
     document.getElementById('go').addEventListener('click',function(){startTest()});
   }};
 };
 function startTest(){
   var bank=DB.placement||[],box=document.getElementById('placement');
   if(!bank.length){
-    box.innerHTML='<div class="card"><p><b>بنك أسئلة اختبار المستوى لسه مش مبني.</b></p><p class="note">الاختبار محتاج أسئلة من A1 لـ C2. اللي جاهز دلوقتي: الحروف (٢٦ حرف) ومستوى A1 (٧٠٦ كلمة). الاختبار هيتبني مع المستويات، ومش بنعرض أسئلة ناقصة.</p><a class="btn" href="#lv/A1">ابدأ من A1</a></div>';
+    box.innerHTML='<div class="card"><p><b>أسئلة اختبار المستوى مش موجودة.</b></p><p class="note">مش بنعرض اختبار من غير أسئلة، ولا أسئلة ناقصة.</p><a class="btn" href="#lv/A1">ابدأ من A1</a></div>';
     return;
   }
   var byLevel={};LV.forEach(function(c){byLevel[c]=bank.filter(function(q){return q.lv===c})});
@@ -686,8 +686,6 @@ pages.map=function(){
   var h=crumb('كل الدروس')+'<h1>كل الدروس</h1><p class="lead">كل حاجة مفتوحة، من غير ما تفتح حاجة قبل التانية.</p>';
   h+='<h2>الحروف</h2><div class="grid ltr">';
   (DB.letters||[]).forEach(function(l){h+=tile('#abc/'+l.id,l.l,l.video?'▶ فيديو':'درس')});
-  h+='</div><h2>بنك الكلمات (المستويات)</h2><div class="grid">';
-  LV.forEach(function(c){var n=WBCOUNT[c]||0;h+=tile('#w/'+c,c,n?ar(n)+' كلمة':'لسه مش موجود')});
   h+='</div><h2>المفردات بالموضوع</h2><div class="list">';
   (DB.vocab||[]).forEach(function(t){h+='<a class="li" href="#vocab/'+t.id+'"><span>'+esc(t.title)+'</span><small>'+lvBadge(t.lv)+' '+ar(t.words.length)+' كلمة</small></a>'});
   h+='</div><h2>القواعد</h2><div class="list">';
@@ -721,7 +719,6 @@ function route(){
   if(a==='home'||!a)r=pages.home();
   else if(a==='map')r=pages.map();
   else if(a==='abc')r=b?pages.letter(b):pages.abc();
-  else if(a==='w')r=b?pages.wordbank(b):pages.map();
   else if(a==='l')r=(DB.letters||[]).map(function(x){return x.id}).indexOf(b)>=0?pages.letter(b):oldLink('حرف','#abc',pages.abc());
   else if(a==='t')r=(DB.vocab||[]).map(function(x){return x.id}).indexOf(b)>=0?pages.topic(b):oldLink('موضوع','#vocab',pages.vocab());
   else if(a==='g')r=(b&&(DB.grammar||[]).map(function(x){return x.id}).indexOf(b)>=0)?pages.lesson(b):oldLink('درس قواعد','#gram',pages.gram());
