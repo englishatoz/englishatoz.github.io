@@ -11,9 +11,29 @@
 <script src="/assets/js/theme.js"></script>
 <script src="/assets/js/site.js"></script>
 <script src="/assets/js/progress.js"></script>
+<style>
+/* المحفوظات + البحث + السرعة */
+.star-ic{font-size:16px;line-height:1;color:var(--muted,#8a8377)}
+.star-ic.on{color:var(--gold)}
+.icon-btn{position:relative}
+.icon-btn .cnt{position:absolute;top:-4px;inset-inline-start:-4px;min-width:16px;height:16px;padding:0 3px;border-radius:9px;background:var(--gold);color:var(--btnink,#fff);font-size:11px;line-height:16px;text-align:center;font-weight:700}
+.icon-btn.rate{font-size:12px;font-weight:700;letter-spacing:.2px;min-width:38px}
+.icon-btn.rate.on{border-color:var(--gold);color:var(--gold)}
+.star{border:0;background:transparent;color:var(--muted,#8a8377);font-size:20px;line-height:1;cursor:pointer;padding:6px 8px;border-radius:10px}
+.star:hover{background:var(--card2,rgba(0,0,0,.04))}
+.star.on{color:var(--gold)}
+.star:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wfoot{display:flex;align-items:center;gap:8px;margin-top:4px}
+.wfoot .lv{font-size:12px}
+.srch{width:100%;min-height:48px;padding:10px 14px;font-size:17px;font-family:inherit;color:var(--ink);background:var(--card2,rgba(0,0,0,.03));border:1px solid var(--line);border-radius:12px}
+.srch:focus{outline:2px solid var(--gold);outline-offset:1px}
+.list .li{cursor:default}
+.list a.li{cursor:pointer}
+@media(max-width:420px){.top .icon-btn{min-width:40px}}
+</style>
 </head>
 <body>
 <div class="wrap" id="app"><p class="note">بيحمّل…</p></div>
-<script src="app.js?v=20261211c"></script>
+<script src="app.js?v=20261211d"></script>
 </body>
 </html>
