@@ -19,7 +19,7 @@ function playFile(id,btn){
   document.querySelectorAll('.play.on').forEach(function(b){b.classList.remove('on')});
   if(btn)btn.classList.add('on');
   var uk=false;
-  var a=new Audio('/it/audio/'+id+'.mp3');curAudio=a;a.preload='auto';
+  var a=new Audio('audio/'+id+'.mp3');curAudio=a;a.preload='auto';
   try{a.playbackRate=rateVal()}catch(e){}
   a.addEventListener('ended',function(){if(btn)btn.classList.remove('on')});
   a.addEventListener('error',function(){
