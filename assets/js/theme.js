@@ -19,8 +19,16 @@
     }
   }
   paint(pick());
-  /* the toggle button may not exist yet when this runs in <head>; paint it once the DOM is ready */
-  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){paint(root.getAttribute('data-theme')||pick())})}
+  /* the toggle may be rendered after this runs (the language pages build it from script),
+     so keep its aria state in step with the theme whenever the page changes */
+  function syncBtn(){
+    var b=document.querySelector('[data-theme-toggle]');if(!b)return;
+    var t=root.getAttribute('data-theme')||'light';
+    if(b.getAttribute('aria-pressed')!==(t==='dark'?'true':'false'))paint(t);
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',syncBtn)}
+  syncBtn();
+  if(window.MutationObserver){var mo=new MutationObserver(syncBtn);mo.observe(document.documentElement,{childList:true,subtree:true})}
   document.addEventListener('click',function(e){
     var el=e.target.closest?e.target.closest('[data-theme-toggle]'):null;
     if(!el)return;
