@@ -1619,16 +1619,752 @@
 "s": "sono-contento-oggi"
 }
 ]
+},
+{
+"id": "it-a1-clothes",
+"title": "هدوم A1 · 1",
+"desc": "الهدوم واللبس اليومي.",
+"words": [
+{
+"es": "vestito",
+"pron": "ڤيستيتو",
+"pos": "اسم",
+"ar": "فستان / بدلة",
+"ex": "Questo vestito è nuovo.",
+"exar": "الفستان ده جديد.",
+"a": "vestito",
+"s": "questo-vestito-e-nuovo"
+},
+{
+"es": "camicia",
+"pron": "كاميتشا",
+"pos": "اسم",
+"ar": "قميص",
+"ex": "Porto una camicia bianca.",
+"exar": "لابس قميص أبيض.",
+"a": "camicia",
+"s": "porto-una-camicia-bianca"
+},
+{
+"es": "pantaloni",
+"pron": "بانتالوني",
+"pos": "اسم",
+"ar": "بنطلون",
+"ex": "I pantaloni sono neri.",
+"exar": "البنطلون أسود.",
+"a": "pantaloni",
+"s": "i-pantaloni-sono-neri"
+},
+{
+"es": "scarpe",
+"pron": "سكاربِه",
+"pos": "اسم",
+"ar": "جزمة",
+"ex": "Le scarpe sono nuove.",
+"exar": "الجزمة جديدة.",
+"a": "scarpe",
+"s": "le-scarpe-sono-nuove"
+},
+{
+"es": "giacca",
+"pron": "جاكّا",
+"pos": "اسم",
+"ar": "جاكت",
+"ex": "Prendo la giacca.",
+"exar": "هاخد الجاكت.",
+"a": "giacca",
+"s": "prendo-la-giacca"
+},
+{
+"es": "maglia",
+"pron": "ماليا",
+"pos": "اسم",
+"ar": "بلوڤر",
+"ex": "Ho freddo, metto la maglia.",
+"exar": "حاسس ببرد، هلبس البلوڤر.",
+"a": "maglia",
+"s": "ho-freddo-metto-la-maglia"
+},
+{
+"es": "cappello",
+"pron": "كابّيلّو",
+"pos": "اسم",
+"ar": "طاقية",
+"ex": "Porto un cappello.",
+"exar": "لابس طاقية.",
+"a": "cappello",
+"s": "porto-un-cappello"
+},
+{
+"es": "borsa",
+"pron": "بورسا",
+"pos": "اسم",
+"ar": "شنطة",
+"ex": "La borsa è pesante.",
+"exar": "الشنطة تقيلة.",
+"a": "borsa",
+"s": "la-borsa-e-pesante"
+},
+{
+"es": "occhiali",
+"pron": "أوكّيالي",
+"pos": "اسم",
+"ar": "نضارة",
+"ex": "Ho bisogno degli occhiali.",
+"exar": "محتاج النضارة.",
+"a": "occhiali",
+"s": "ho-bisogno-degli-occhiali"
+},
+{
+"es": "orologio",
+"pron": "أورولوجّو",
+"pos": "اسم",
+"ar": "ساعة يد",
+"ex": "L'orologio è rotto.",
+"exar": "الساعة مكسورة.",
+"a": "orologio",
+"s": "l-orologio-e-rotto"
+},
+{
+"es": "cintura",
+"pron": "تشينتورا",
+"pos": "اسم",
+"ar": "حزام",
+"ex": "La cintura è di pelle.",
+"exar": "الحزام جلد.",
+"a": "cintura",
+"s": "la-cintura-e-di-pelle"
+},
+{
+"es": "calze",
+"pron": "كالزِه",
+"pos": "اسم",
+"ar": "شرابات",
+"ex": "Compro due paia di calze.",
+"exar": "بشتري فردتين شرابات.",
+"a": "calze",
+"s": "compro-due-paia-di-calze"
+},
+{
+"es": "taglia",
+"pron": "تاليا",
+"pos": "اسم",
+"ar": "مقاس",
+"ex": "Che taglia porti?",
+"exar": "بتلبس مقاس كام؟",
+"a": "taglia",
+"s": "che-taglia-porti"
+},
+{
+"es": "provare",
+"pron": "بروڤاريه",
+"pos": "فعل",
+"ar": "يقيس / يجرب",
+"ex": "Posso provare la giacca?",
+"exar": "ممكن أقيس الجاكت؟",
+"a": "provare",
+"s": "posso-provare-la-giacca"
+}
+]
+},
+{
+"id": "it-a1-weather",
+"title": "طقس A1 · 1",
+"desc": "كلام عن الجو والطقس.",
+"words": [
+{
+"es": "tempo",
+"pron": "تيمبو",
+"pos": "اسم",
+"ar": "جو / وقت",
+"ex": "Il tempo è bello oggi.",
+"exar": "الجو حلو النهاردة.",
+"a": "tempo",
+"s": "il-tempo-e-bello-oggi"
+},
+{
+"es": "sole",
+"pron": "سولِه",
+"pos": "اسم",
+"ar": "شمس",
+"ex": "C'è il sole.",
+"exar": "فيه شمس.",
+"a": "sole",
+"s": "c-e-il-sole"
+},
+{
+"es": "pioggia",
+"pron": "بيوجّا",
+"pos": "اسم",
+"ar": "مطر",
+"ex": "Oggi c'è pioggia.",
+"exar": "النهاردة فيه مطر.",
+"a": "pioggia",
+"s": "oggi-c-e-pioggia"
+},
+{
+"es": "neve",
+"pron": "نيڤِه",
+"pos": "اسم",
+"ar": "تلج",
+"ex": "In montagna c'è la neve.",
+"exar": "في الجبل فيه تلج.",
+"a": "neve",
+"s": "in-montagna-c-e-la-neve"
+},
+{
+"es": "vento",
+"pron": "ڤينتو",
+"pos": "اسم",
+"ar": "ريح",
+"ex": "C'è molto vento.",
+"exar": "فيه ريح كتير.",
+"a": "vento",
+"s": "c-e-molto-vento"
+},
+{
+"es": "nuvola",
+"pron": "نوڤولا",
+"pos": "اسم",
+"ar": "سحابة",
+"ex": "Il cielo ha nuvole.",
+"exar": "السما فيها سحاب.",
+"a": "nuvola",
+"s": "il-cielo-ha-nuvole"
+},
+{
+"es": "piovere",
+"pron": "بيوڤيريه",
+"pos": "فعل",
+"ar": "تمطر",
+"ex": "Sta per piovere.",
+"exar": "هتمطر حالاً.",
+"a": "piovere",
+"s": "sta-per-piovere"
+},
+{
+"es": "nevicare",
+"pron": "نيڤيكاريه",
+"pos": "فعل",
+"ar": "تتلّج",
+"ex": "Oggi nevica.",
+"exar": "النهاردة بتتلّج.",
+"a": "nevicare",
+"s": "oggi-nevica"
+},
+{
+"es": "soleggiato",
+"pron": "سوليدجاتو",
+"pos": "صفة",
+"ar": "مشمس",
+"ex": "Oggi è una giornata soleggiata.",
+"exar": "النهاردة يوم مشمس.",
+"a": "soleggiato",
+"s": "oggi-e-una-giornata-soleggiata"
+},
+{
+"es": "fresco",
+"pron": "فريسكو",
+"pos": "صفة",
+"ar": "منعش / بارد شوية",
+"ex": "La sera è fresca.",
+"exar": "بالليل الجو منعش.",
+"a": "fresco",
+"s": "la-sera-e-fresca"
+},
+{
+"es": "umido",
+"pron": "أوميدو",
+"pos": "صفة",
+"ar": "رطب",
+"ex": "Oggi è umido.",
+"exar": "النهاردة الجو رطب.",
+"a": "umido",
+"s": "oggi-e-umido"
+},
+{
+"es": "cielo",
+"pron": "تشيلو",
+"pos": "اسم",
+"ar": "سما",
+"ex": "Il cielo è blu.",
+"exar": "السما زرقا.",
+"a": "cielo",
+"s": "il-cielo-e-blu-2"
+},
+{
+"es": "estate",
+"pron": "إستاتِه",
+"pos": "اسم",
+"ar": "صيف",
+"ex": "In estate andiamo al mare.",
+"exar": "في الصيف بنروح البحر.",
+"a": "estate",
+"s": "in-estate-andiamo-al-mare"
+},
+{
+"es": "inverno",
+"pron": "إنڤيرنو",
+"pos": "اسم",
+"ar": "شتا",
+"ex": "In inverno fa freddo.",
+"exar": "في الشتا بيبقى برد.",
+"a": "inverno",
+"s": "in-inverno-fa-freddo"
+}
+]
+},
+{
+"id": "it-a1-city",
+"title": "مدينة A1 · 1",
+"desc": "أماكن في المدينة.",
+"words": [
+{
+"es": "città",
+"pron": "تشيتّا",
+"pos": "اسم",
+"ar": "مدينة",
+"ex": "Milano è una città grande.",
+"exar": "ميلانو مدينة كبيرة.",
+"a": "citta",
+"s": "milano-e-una-citta-grande"
+},
+{
+"es": "strada",
+"pron": "سترادا",
+"pos": "اسم",
+"ar": "شارع",
+"ex": "Abito in questa strada.",
+"exar": "ساكن في الشارع ده.",
+"a": "strada",
+"s": "abito-in-questa-strada"
+},
+{
+"es": "piazza",
+"pron": "بياتسا",
+"pos": "اسم",
+"ar": "ميدان",
+"ex": "Ci vediamo in piazza.",
+"exar": "هنتقابل في الميدان.",
+"a": "piazza",
+"s": "ci-vediamo-in-piazza"
+},
+{
+"es": "negozio",
+"pron": "نيجوتسيو",
+"pos": "اسم",
+"ar": "محل",
+"ex": "Il negozio è chiuso.",
+"exar": "المحل مقفول.",
+"a": "negozio",
+"s": "il-negozio-e-chiuso"
+},
+{
+"es": "mercato",
+"pron": "ميركاتو",
+"pos": "اسم",
+"ar": "سوق",
+"ex": "Compro la frutta al mercato.",
+"exar": "بشتري الفاكهة من السوق.",
+"a": "mercato",
+"s": "compro-la-frutta-al-mercato"
+},
+{
+"es": "banca",
+"pron": "بانكا",
+"pos": "اسم",
+"ar": "بنك",
+"ex": "La banca apre alle nove.",
+"exar": "البنك بيفتح الساعة تسعة.",
+"a": "banca",
+"s": "la-banca-apre-alle-nove"
+},
+{
+"es": "farmacia",
+"pron": "فارماتشا",
+"pos": "اسم",
+"ar": "صيدلية",
+"ex": "Dov'è la farmacia?",
+"exar": "فين الصيدلية؟",
+"a": "farmacia",
+"s": "dove-e-la-farmacia"
+},
+{
+"es": "ospedale",
+"pron": "أوسبيدالِه",
+"pos": "اسم",
+"ar": "مستشفى",
+"ex": "L'ospedale è lontano.",
+"exar": "المستشفى بعيد.",
+"a": "ospedale",
+"s": "l-ospedale-e-lontano"
+},
+{
+"es": "scuola",
+"pron": "سكوولا",
+"pos": "اسم",
+"ar": "مدرسة",
+"ex": "I bambini vanno a scuola.",
+"exar": "الأطفال بيروحوا المدرسة.",
+"a": "scuola",
+"s": "i-bambini-vanno-a-scuola"
+},
+{
+"es": "ristorante",
+"pron": "ريستورانتِه",
+"pos": "اسم",
+"ar": "مطعم",
+"ex": "Mangiamo al ristorante.",
+"exar": "هناكل في المطعم.",
+"a": "ristorante",
+"s": "mangiamo-al-ristorante"
+},
+{
+"es": "albergo",
+"pron": "ألبيرجو",
+"pos": "اسم",
+"ar": "فندق",
+"ex": "L'albergo è in centro.",
+"exar": "الفندق في وسط البلد.",
+"a": "albergo",
+"s": "l-albergo-e-in-centro"
+},
+{
+"es": "centro",
+"pron": "تشينترو",
+"pos": "اسم",
+"ar": "وسط",
+"ex": "Abito in centro.",
+"exar": "ساكن في الوسط.",
+"a": "centro",
+"s": "abito-in-centro"
+},
+{
+"es": "lontano",
+"pron": "لونتانو",
+"pos": "ظرف",
+"ar": "بعيد",
+"ex": "La stazione è lontana.",
+"exar": "المحطة بعيدة.",
+"a": "lontano",
+"s": "la-stazione-e-lontana"
+},
+{
+"es": "vicino",
+"pron": "ڤيتشينو",
+"pos": "ظرف",
+"ar": "قريب",
+"ex": "Il bar è vicino.",
+"exar": "البار قريب.",
+"a": "vicino",
+"s": "il-bar-e-vicino"
+}
+]
+},
+{
+"id": "it-a1-transport",
+"title": "مواصلات A1 · 1",
+"desc": "التحرك في المدينة والسفر.",
+"words": [
+{
+"es": "treno",
+"pron": "ترينو",
+"pos": "اسم",
+"ar": "قطار",
+"ex": "Il treno parte alle otto.",
+"exar": "القطار بيقوم الساعة تمانية.",
+"a": "treno",
+"s": "il-treno-parte-alle-otto"
+},
+{
+"es": "autobus",
+"pron": "أوتوبوس",
+"pos": "اسم",
+"ar": "أتوبيس",
+"ex": "Prendo l'autobus.",
+"exar": "بركب الأتوبيس.",
+"a": "autobus",
+"s": "prendo-l-autobus"
+},
+{
+"es": "macchina",
+"pron": "ماكّينا",
+"pos": "اسم",
+"ar": "عربية",
+"ex": "La macchina è nuova.",
+"exar": "العربية جديدة.",
+"a": "macchina",
+"s": "la-macchina-e-nuova"
+},
+{
+"es": "bicicletta",
+"pron": "بيتشيكليتّا",
+"pos": "اسم",
+"ar": "عجلة",
+"ex": "Vado in bicicletta.",
+"exar": "بروح بالعجلة.",
+"a": "bicicletta",
+"s": "vado-in-bicicletta"
+},
+{
+"es": "aereo",
+"pron": "أيرييو",
+"pos": "اسم",
+"ar": "طيارة",
+"ex": "L'aereo è in ritardo.",
+"exar": "الطيارة متأخرة.",
+"a": "aereo",
+"s": "l-aereo-e-in-ritardo"
+},
+{
+"es": "stazione",
+"pron": "ستاتسيونِه",
+"pos": "اسم",
+"ar": "محطة",
+"ex": "La stazione è qui.",
+"exar": "المحطة هنا.",
+"a": "stazione",
+"s": "la-stazione-e-qui"
+},
+{
+"es": "aeroporto",
+"pron": "أيروبورتو",
+"pos": "اسم",
+"ar": "مطار",
+"ex": "Vado all'aeroporto.",
+"exar": "بروح المطار.",
+"a": "aeroporto",
+"s": "vado-all-aeroporto"
+},
+{
+"es": "biglietto",
+"pron": "بيليتّو",
+"pos": "اسم",
+"ar": "تذكرة",
+"ex": "Vorrei un biglietto.",
+"exar": "عايز تذكرة.",
+"a": "biglietto",
+"s": "vorrei-un-biglietto"
+},
+{
+"es": "viaggiare",
+"pron": "ڤياجّاريه",
+"pos": "فعل",
+"ar": "يسافر",
+"ex": "Mi piace viaggiare.",
+"exar": "بحب أسافر.",
+"a": "viaggiare",
+"s": "mi-piace-viaggiare"
+},
+{
+"es": "partire",
+"pron": "بارتيريه",
+"pos": "فعل",
+"ar": "يسافر / يقوم",
+"ex": "Parto domani mattina.",
+"exar": "مسافر بكرة الصبح.",
+"a": "partire",
+"s": "parto-domani-mattina"
+},
+{
+"es": "arrivare",
+"pron": "أرّيڤاريه",
+"pos": "فعل",
+"ar": "يوصل",
+"ex": "Arrivo alle sei.",
+"exar": "هوصل الساعة ستة.",
+"a": "arrivare",
+"s": "arrivo-alle-sei"
+},
+{
+"es": "prendere",
+"pron": "برينديريه",
+"pos": "فعل",
+"ar": "ياخد / يركب",
+"ex": "Prendo un taxi.",
+"exar": "باخد تاكسي.",
+"a": "prendere",
+"s": "prendo-un-taxi-2"
+},
+{
+"es": "aspettare",
+"pron": "أسبيتّاريه",
+"pos": "فعل",
+"ar": "يستنى",
+"ex": "Aspetto il treno.",
+"exar": "بستنى القطار.",
+"a": "aspettare",
+"s": "aspetto-il-treno"
+},
+{
+"es": "ritardo",
+"pron": "ريتاردو",
+"pos": "اسم",
+"ar": "تأخير",
+"ex": "Sono in ritardo.",
+"exar": "أنا متأخر.",
+"a": "ritardo",
+"s": "sono-in-ritardo"
+}
+]
+},
+{
+"id": "it-a1-work",
+"title": "شغل ودراسة A1 · 1",
+"desc": "كلمات الشغل والمدرسة.",
+"words": [
+{
+"es": "lavoro",
+"pron": "لاڤورو",
+"pos": "اسم",
+"ar": "شغل",
+"ex": "Il mio lavoro è interessante.",
+"exar": "شغلي مثير للاهتمام.",
+"a": "lavoro",
+"s": "il-mio-lavoro-e-interessante"
+},
+{
+"es": "ufficio",
+"pron": "أوفيتشو",
+"pos": "اسم",
+"ar": "مكتب",
+"ex": "Lavoro in ufficio.",
+"exar": "بشتغل في المكتب.",
+"a": "ufficio",
+"s": "lavoro-in-ufficio-2"
+},
+{
+"es": "studente",
+"pron": "ستودينتِه",
+"pos": "اسم",
+"ar": "طالب",
+"ex": "Sono uno studente.",
+"exar": "أنا طالب.",
+"a": "studente",
+"s": "sono-uno-studente"
+},
+{
+"es": "insegnante",
+"pron": "إنسينيانتي",
+"pos": "اسم",
+"ar": "مدرّس",
+"ex": "Mia madre è insegnante.",
+"exar": "أمي مدرّسة.",
+"a": "insegnante",
+"s": "mia-madre-e-insegnante-2"
+},
+{
+"es": "medico",
+"pron": "ميديكو",
+"pos": "اسم",
+"ar": "دكتور",
+"ex": "Il medico è bravo.",
+"exar": "الدكتور شاطر.",
+"a": "medico",
+"s": "il-medico-e-bravo"
+},
+{
+"es": "lezione",
+"pron": "ليتسيونِه",
+"pos": "اسم",
+"ar": "درس",
+"ex": "La lezione comincia ora.",
+"exar": "الدرس بيبدأ دلوقتي.",
+"a": "lezione",
+"s": "la-lezione-comincia-ora"
+},
+{
+"es": "compito",
+"pron": "كومبيتو",
+"pos": "اسم",
+"ar": "واجب",
+"ex": "Faccio i compiti.",
+"exar": "بعمل الواجب.",
+"a": "compito",
+"s": "faccio-i-compiti"
+},
+{
+"es": "esame",
+"pron": "إيزامِه",
+"pos": "اسم",
+"ar": "امتحان",
+"ex": "Ho un esame domani.",
+"exar": "عندي امتحان بكرة.",
+"a": "esame",
+"s": "ho-un-esame-domani"
+},
+{
+"es": "libro",
+"pron": "ليبّرو",
+"pos": "اسم",
+"ar": "كتاب",
+"ex": "Leggo un libro.",
+"exar": "بقرا كتاب.",
+"a": "libro",
+"s": "leggo-un-libro-2"
+},
+{
+"es": "penna",
+"pron": "بينّا",
+"pos": "اسم",
+"ar": "قلم",
+"ex": "Mi serve una penna.",
+"exar": "محتاج قلم.",
+"a": "penna",
+"s": "mi-serve-una-penna"
+},
+{
+"es": "scrivere",
+"pron": "سكريڤيريه",
+"pos": "فعل",
+"ar": "يكتب",
+"ex": "Scrivo una lettera.",
+"exar": "بكتب جواب.",
+"a": "scrivere",
+"s": "scrivo-una-lettera"
+},
+{
+"es": "leggere",
+"pron": "ليدجيريه",
+"pos": "فعل",
+"ar": "يقرا",
+"ex": "Leggo ogni giorno.",
+"exar": "بقرا كل يوم.",
+"a": "leggere",
+"s": "leggo-ogni-giorno"
+},
+{
+"es": "capire",
+"pron": "كابيريه",
+"pos": "فعل",
+"ar": "يفهم",
+"ex": "Non capisco questa parola.",
+"exar": "مش فاهم الكلمة دي.",
+"a": "capire",
+"s": "non-capisco-questa-parola"
+},
+{
+"es": "imparare",
+"pron": "إمباراريه",
+"pos": "فعل",
+"ar": "يتعلم",
+"ex": "Imparo l'italiano.",
+"exar": "بتعلم الإيطالي.",
+"a": "imparare",
+"s": "imparo-l-italiano"
+}
+]
 }
 ],
 "source": {
 "name": "بناء يدوي لمفردات A1 الإيطالية",
 "url": "https://englishatoz.github.io/it/new/",
-"officialItems": 154,
-"note": "الكلمات دي مكتوبة بالإيد واحدة واحدة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم للعربي. المستوى A1 لسه مش مكتمل، والمبني منه دلوقتي 154 كلمة في 11 موضوع."
+"officialItems": 224,
+"note": "الكلمات دي مكتوبة بالإيد واحدة واحدة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم للعربي. المستوى A1 لسه مش مكتمل، والمبني منه دلوقتي 224 كلمة في 16 موضوع."
 },
 "log": [
 "A1 batch 1: 5 topics / 70 words",
-"A1 batch 2: +84 words"
+"A1 batch 2: +84 words",
+"A1 batch 3: +70 words"
 ]
 }
