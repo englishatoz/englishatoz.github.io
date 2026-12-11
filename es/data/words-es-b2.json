@@ -20,7 +20,8 @@
 "batch 9 (official PCIC B2 items): 12 topics, 130 words. total 1091",
 "batch 10 (official PCIC B2 items): 12 topics, 132 words. total 1223",
 "batch 11 (PCIC B2 collocations + residual words): 12 topics, 137 words. total 1360",
-"batch 12 (PCIC B2 collocations + residual words): 11 topics, 98 words. total 1458"
+"batch 12 (PCIC B2 collocations + residual words): 11 topics, 98 words. total 1458",
+"batch 13 (PCIC B2 collocations + frequency top-up): 9 topics, 102 words. total 1560"
 ],
 "topics": [
 {
@@ -16995,6 +16996,1191 @@
 "exar": "بيتعلّم بسهولة.",
 "a": "w-facilmente",
 "s": "s-se-aprende-facilmente",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-verbos-39",
+"title": "أفعال 39",
+"intro": "أفعال شائعة: يستفسر، يستعيد، يكتشف، ويخفّي.",
+"words": [
+{
+"es": "averiguar",
+"pron": "أبيريغوار",
+"pos": "فعل",
+"ar": "يستفسر/يتحقق",
+"ex": "Quiero averiguar la verdad.",
+"exar": "عايز أتحقق من الحقيقة.",
+"a": "w-averiguar",
+"s": "s-quiero-averiguar-la-verdad",
+"src": "freq"
+},
+{
+"es": "recuperar",
+"pron": "ريكوبيرار",
+"pos": "فعل",
+"ar": "يستعيد",
+"ex": "Recuperó el dinero perdido.",
+"exar": "استرجع الفلوس المفقودة.",
+"a": "w-recuperar",
+"s": "s-recupero-el-dinero-perdido",
+"src": "freq"
+},
+{
+"es": "descubrir",
+"pron": "ديسكوبري",
+"pos": "فعل",
+"ar": "يكتشف",
+"ex": "Descubrió un error en la cuenta.",
+"exar": "اكتشف غلطة في الحساب.",
+"a": "w-descubrir",
+"s": "s-descubrio-un-error-en-la-cuenta",
+"src": "freq"
+},
+{
+"es": "atrapar",
+"pron": "أترابار",
+"pos": "فعل",
+"ar": "يمسك/يقبض على",
+"ex": "La policía atrapó al ladrón.",
+"exar": "الشرطة مسكت الحرامي.",
+"a": "w-atrapar",
+"s": "s-la-policia-atrapo-al-ladron",
+"src": "freq"
+},
+{
+"es": "golpear",
+"pron": "غولبيار",
+"pos": "فعل",
+"ar": "يضرب",
+"ex": "No golpees la mesa.",
+"exar": "متضربش الترابيزة.",
+"a": "w-golpear",
+"s": "s-no-golpees-la-mesa",
+"src": "freq"
+},
+{
+"es": "fingir",
+"pron": "فينخير",
+"pos": "فعل",
+"ar": "يتظاهر",
+"ex": "Finge que no le importa.",
+"exar": "بيتظاهر إنه مش مهتم.",
+"a": "w-fingir",
+"s": "s-finge-que-no-le-importa",
+"src": "freq"
+},
+{
+"es": "mencionar",
+"pron": "مينثيونار",
+"pos": "فعل",
+"ar": "يذكر",
+"ex": "Mencionó tu nombre en la reunión.",
+"exar": "ذكر اسمك في الاجتماع.",
+"a": "w-mencionar",
+"s": "s-menciono-tu-nombre-en-la-reunion",
+"src": "freq"
+},
+{
+"es": "arruinar",
+"pron": "أروينار",
+"pos": "فعل",
+"ar": "يخرّب/يفلس",
+"ex": "La lluvia arruinó la cosecha.",
+"exar": "المطر خرّب المحصول.",
+"a": "w-arruinar",
+"s": "s-la-lluvia-arruino-la-cosecha",
+"src": "freq"
+},
+{
+"es": "ocultar",
+"pron": "أوكولتار",
+"pos": "فعل",
+"ar": "يخفي",
+"ex": "Ocultó las pruebas.",
+"exar": "خبّى الأدلة.",
+"a": "w-ocultar",
+"s": "s-oculto-las-pruebas",
+"src": "freq"
+},
+{
+"es": "superar",
+"pron": "سوبيرار",
+"pos": "فعل",
+"ar": "يتجاوز/يتغلب على",
+"ex": "Superó el récord del año pasado.",
+"exar": "تجاوز رقم السنة اللي فاتت.",
+"a": "w-superar",
+"s": "s-supero-el-record-del-ano-pasado",
+"src": "freq"
+},
+{
+"es": "hallar",
+"pron": "أييار",
+"pos": "فعل",
+"ar": "يلاقي/يجد",
+"ex": "Hallaron el coche abandonado.",
+"exar": "لقوا العربية مسيبة.",
+"a": "w-hallar",
+"s": "s-hallaron-el-coche-abandonado",
+"src": "freq"
+},
+{
+"es": "lidiar con",
+"pron": "ليدير كون",
+"pos": "فعل",
+"ar": "يتعامل مع",
+"ex": "Es difícil lidiar con él.",
+"exar": "صعب تتعامل معاه.",
+"a": "w-lidiar-con",
+"s": "s-es-dificil-lidiar-con-el",
+"src": "freq"
+}
+]
+},
+{
+"id": "b2-verbos-40",
+"title": "أفعال 40",
+"intro": "أفعال شائعة: يقاطع، يقنع، يعترف، ويتابع عن قرب.",
+"words": [
+{
+"es": "interrumpir",
+"pron": "إنترّومبير",
+"pos": "فعل",
+"ar": "يقاطع",
+"ex": "No me interrumpas mientras hablo.",
+"exar": "متقاطعنيش وأنا بتكلم.",
+"a": "w-interrumpir",
+"s": "s-no-me-interrumpas-mientras-hablo",
+"src": "freq"
+},
+{
+"es": "causar",
+"pron": "كاوسار",
+"pos": "فعل",
+"ar": "يسبب",
+"ex": "El ruido causó problemas.",
+"exar": "الدوشة سببت مشاكل.",
+"a": "w-causar",
+"s": "s-el-ruido-causo-problemas",
+"src": "freq"
+},
+{
+"es": "convencer",
+"pron": "كونبينثير",
+"pos": "فعل",
+"ar": "يقنع",
+"ex": "Convenció a todos con datos.",
+"exar": "أقنع الكل بالأرقام.",
+"a": "w-convencer",
+"s": "s-convencio-a-todos-con-datos",
+"src": "freq"
+},
+{
+"es": "identificar",
+"pron": "إيدينتيفيكار",
+"pos": "فعل",
+"ar": "يتعرف على/يحدد",
+"ex": "Identificaron al culpable.",
+"exar": "حددوا اللي غلط.",
+"a": "w-identificar",
+"s": "s-identificaron-al-culpable",
+"src": "freq"
+},
+{
+"es": "reconocer",
+"pron": "ريكونوثير",
+"pos": "فعل",
+"ar": "يعترف/يتعرّف",
+"ex": "Reconoció su error delante de todos.",
+"exar": "اعترف بغلطته قدام الكل.",
+"a": "w-reconocer",
+"s": "s-reconocio-su-error-delante-de-todos",
+"src": "freq"
+},
+{
+"es": "enfrentar",
+"pron": "إنفرينتار",
+"pos": "فعل",
+"ar": "يواجه",
+"ex": "Enfrentó la situación con calma.",
+"exar": "واجه الموقف بهدوء.",
+"a": "w-enfrentar",
+"s": "s-enfrento-la-situacion-con-calma",
+"src": "freq"
+},
+{
+"es": "juzgar",
+"pron": "خوثغار",
+"pos": "فعل",
+"ar": "يحكم على",
+"ex": "No juzgues sin saber.",
+"exar": "متحكمش من غير ما تعرف.",
+"a": "w-juzgar",
+"s": "s-no-juzgues-sin-saber",
+"src": "freq"
+},
+{
+"es": "aclarar",
+"pron": "أكلارار",
+"pos": "فعل",
+"ar": "يوضّح",
+"ex": "Aclaró el malentendido.",
+"exar": "وضّح سوء الفهم.",
+"a": "w-aclarar",
+"s": "s-aclaro-el-malentendido",
+"src": "freq"
+},
+{
+"es": "reunir",
+"pron": "ريونير",
+"pos": "فعل",
+"ar": "يجمع",
+"ex": "Reunió a toda la familia.",
+"exar": "جمع العيلة كلها.",
+"a": "w-reunir",
+"s": "s-reunio-a-toda-la-familia",
+"src": "freq"
+},
+{
+"es": "agarrar",
+"pron": "أغارّار",
+"pos": "فعل",
+"ar": "يمسك",
+"ex": "Agarra bien la bolsa.",
+"exar": "امسك الشنطة كويس.",
+"a": "w-agarrar",
+"s": "s-agarra-bien-la-bolsa",
+"src": "freq"
+},
+{
+"es": "vigilar",
+"pron": "بيخيلار",
+"pos": "فعل",
+"ar": "يراقب",
+"ex": "Vigila la puerta un momento.",
+"exar": "راقب الباب لحظة.",
+"a": "w-vigilar",
+"s": "s-vigila-la-puerta-un-momento",
+"src": "freq"
+},
+{
+"es": "rastrear",
+"pron": "راستريار",
+"pos": "فعل",
+"ar": "يتتبع",
+"ex": "Rastrean el paquete por internet.",
+"exar": "بيتتبعوا الشحنة على النت.",
+"a": "w-rastrear",
+"s": "s-rastrean-el-paquete-por-internet",
+"src": "freq"
+}
+]
+},
+{
+"id": "b2-verbos-41",
+"title": "أفعال 41",
+"intro": "أفعال شائعة: ينافس، يلوم، يحلّ، ويصلّح.",
+"words": [
+{
+"es": "competir",
+"pron": "كومبيتير",
+"pos": "فعل",
+"ar": "ينافس",
+"ex": "Compiten por el mismo puesto.",
+"exar": "بيتنافسوا على نفس الوظيفة.",
+"a": "w-competir",
+"s": "s-compiten-por-el-mismo-puesto",
+"src": "freq"
+},
+{
+"es": "culpar",
+"pron": "كولبار",
+"pos": "فعل",
+"ar": "يلوم",
+"ex": "No culpes a los demás.",
+"exar": "متلومش غيرك.",
+"a": "w-culpar",
+"s": "s-no-culpes-a-los-demas",
+"src": "freq"
+},
+{
+"es": "ofender",
+"pron": "أوفيندير",
+"pos": "فعل",
+"ar": "يجرح/يهين",
+"ex": "Su broma ofendió a todos.",
+"exar": "تريقة جرحت الكل.",
+"a": "w-ofender",
+"s": "s-su-broma-ofendio-a-todos",
+"src": "freq"
+},
+{
+"es": "localizar",
+"pron": "لوكاليثار",
+"pos": "فعل",
+"ar": "يحدد مكان",
+"ex": "Localizaron el barco perdido.",
+"exar": "حددوا مكان المركب المفقود.",
+"a": "w-localizar",
+"s": "s-localizaron-el-barco-perdido",
+"src": "freq"
+},
+{
+"es": "perdonar",
+"pron": "بيردونار",
+"pos": "فعل",
+"ar": "يسامح",
+"ex": "Perdonó la deuda.",
+"exar": "سامح في الدين.",
+"a": "w-perdonar",
+"s": "s-perdono-la-deuda",
+"src": "freq"
+},
+{
+"es": "solucionar",
+"pron": "سولوثيونار",
+"pos": "فعل",
+"ar": "يحل",
+"ex": "Solucionaron el problema en una hora.",
+"exar": "حلّوا المشكلة في ساعة.",
+"a": "w-solucionar",
+"s": "s-solucionaron-el-problema-en-una-hora",
+"src": "freq"
+},
+{
+"es": "reparar",
+"pron": "ريبابار",
+"pos": "فعل",
+"ar": "يصلّح",
+"ex": "Repararon la lavadora.",
+"exar": "صلّحوا الغسالة.",
+"a": "w-reparar",
+"s": "s-repararon-la-lavadora",
+"src": "freq"
+},
+{
+"es": "impedir",
+"pron": "إمبيدير",
+"pos": "فعل",
+"ar": "يمنع",
+"ex": "La lluvia impidió el partido.",
+"exar": "المطر منع الماتش.",
+"a": "w-impedir",
+"s": "s-la-lluvia-impidio-el-partido",
+"src": "freq"
+},
+{
+"es": "conversar",
+"pron": "كونبيرسار",
+"pos": "فعل",
+"ar": "يتحاور",
+"ex": "Conversamos un buen rato.",
+"exar": "اتحاورنا فترة حلوة.",
+"a": "w-conversar",
+"s": "s-conversamos-un-buen-rato",
+"src": "freq"
+},
+{
+"es": "lastimar",
+"pron": "لاستيمار",
+"pos": "فعل",
+"ar": "يجرح/يأذي",
+"ex": "La caída le lastimó la rodilla.",
+"exar": "الوقعة جرحت ركبته.",
+"a": "w-lastimar",
+"s": "s-la-caida-le-lastimo-la-rodilla",
+"src": "freq"
+},
+{
+"es": "callar",
+"pron": "كايار",
+"pos": "فعل",
+"ar": "يسكت",
+"ex": "Calla un momento, por favor.",
+"exar": "اسكت لحظة لو سمحت.",
+"a": "w-callar",
+"s": "s-calla-un-momento-por-favor",
+"src": "freq"
+},
+{
+"es": "expresar",
+"pron": "إكسبريصار",
+"pos": "فعل",
+"ar": "يعبّر عن",
+"ex": "Expresó su opinión con respeto.",
+"exar": "عبّر عن رأيه باحترام.",
+"a": "w-expresar",
+"s": "s-expreso-su-opinion-con-respeto",
+"src": "freq"
+}
+]
+},
+{
+"id": "b2-verbos-42",
+"title": "أفعال 42",
+"intro": "أفعال شائعة: يخاطر، يعبّر عن معنى، ويستكشف.",
+"words": [
+{
+"es": "arriesgar",
+"pron": "أرييسغار",
+"pos": "فعل",
+"ar": "يخاطر",
+"ex": "No arriesgues tanto dinero.",
+"exar": "مخاطرش بالفلوس دي كلها.",
+"a": "w-arriesgar",
+"s": "s-no-arriesgues-tanto-dinero",
+"src": "freq"
+},
+{
+"es": "significar",
+"pron": "سيغنيفيكار",
+"pos": "فعل",
+"ar": "يعني",
+"ex": "¿Qué significa esta palabra?",
+"exar": "الكلمة دي معناها إيه؟",
+"a": "w-significar",
+"s": "s-que-significa-esta-palabra",
+"src": "freq"
+},
+{
+"es": "explorar",
+"pron": "إكسبلورار",
+"pos": "فعل",
+"ar": "يستكشف",
+"ex": "Exploraron la cueva.",
+"exar": "استكشفوا الكهف.",
+"a": "w-explorar",
+"s": "s-exploraron-la-cueva",
+"src": "freq"
+},
+{
+"es": "capturar",
+"pron": "كابتورار",
+"pos": "فعل",
+"ar": "يقبض على/يصوّر",
+"ex": "Capturaron la imagen del eclipse.",
+"exar": "صوّروا صورة الكسوف.",
+"a": "w-capturar",
+"s": "s-capturaron-la-imagen-del-eclipse",
+"src": "freq"
+},
+{
+"es": "desear",
+"pron": "ديسيار",
+"pos": "فعل",
+"ar": "يتمنى",
+"ex": "Te deseo mucha suerte.",
+"exar": "أتمنالك حظ كويس.",
+"a": "w-desear",
+"s": "s-te-deseo-mucha-suerte",
+"src": "freq"
+},
+{
+"es": "estallar",
+"pron": "إستايار",
+"pos": "فعل",
+"ar": "ينفجر/يشتعل",
+"ex": "Estalló una bomba cerca.",
+"exar": "انفجرت قنبلة قريبة.",
+"a": "w-estallar",
+"s": "s-estallo-una-bomba-cerca",
+"src": "freq"
+},
+{
+"es": "atraer",
+"pron": "أتراير",
+"pos": "فعل",
+"ar": "يجذب",
+"ex": "La oferta atrajo a mucha gente.",
+"exar": "العرض جذب ناس كتير.",
+"a": "w-atraer",
+"s": "s-la-oferta-atrajo-a-mucha-gente",
+"src": "freq"
+},
+{
+"es": "conectar",
+"pron": "كونكتار",
+"pos": "فعل",
+"ar": "يوصّل/يتصل",
+"ex": "Conecta el cargador al móvil.",
+"exar": "وصّل الشاحن بالموبايل.",
+"a": "w-conectar",
+"s": "s-conecta-el-cargador-al-movil",
+"src": "freq"
+},
+{
+"es": "enojar",
+"pron": "إنوخار",
+"pos": "فعل",
+"ar": "يعصّب",
+"ex": "Su actitud enojó al jefe.",
+"exar": "طريقته عصّبت المدير.",
+"a": "w-enojar",
+"s": "s-su-actitud-enojo-al-jefe",
+"src": "freq"
+},
+{
+"es": "perseguir",
+"pron": "بيرسيغير",
+"pos": "فعل",
+"ar": "يطارد",
+"ex": "El perro perseguía la moto.",
+"exar": "الكلب كان بيطارد الموتوسيكل.",
+"a": "w-perseguir",
+"s": "s-el-perro-perseguia-la-moto",
+"src": "freq"
+},
+{
+"es": "sostener",
+"pron": "سوستينير",
+"pos": "فعل",
+"ar": "يحمّل/يدعم",
+"ex": "Sostén la escalera un momento.",
+"exar": "امسك السلم لحظة.",
+"a": "w-sostener",
+"s": "s-sosten-la-escalera-un-momento",
+"src": "freq"
+},
+{
+"es": "combatir",
+"pron": "كومباتير",
+"pos": "فعل",
+"ar": "يحارب/يكافح",
+"ex": "Combaten la corrupción.",
+"exar": "بيكافحوا الفساد.",
+"a": "w-combatir",
+"s": "s-combaten-la-corrupcion",
+"src": "freq"
+}
+]
+},
+{
+"id": "b2-verbos-43",
+"title": "أفعال 43",
+"intro": "أفعال شائعة: يهزم، يتحقق من، وينقذ.",
+"words": [
+{
+"es": "derrotar",
+"pron": "ديرّوتار",
+"pos": "فعل",
+"ar": "يهزم",
+"ex": "Derrotaron al equipo local.",
+"exar": "هزموا الفريق المحلي.",
+"a": "w-derrotar",
+"s": "s-derrotaron-al-equipo-local",
+"src": "freq"
+},
+{
+"es": "asustar",
+"pron": "أسوستار",
+"pos": "فعل",
+"ar": "يخوّف",
+"ex": "La película asustó a los niños.",
+"exar": "الفيلم خوّف الأطفال.",
+"a": "w-asustar",
+"s": "s-la-pelicula-asusto-a-los-ninos",
+"src": "freq"
+},
+{
+"es": "verificar",
+"pron": "بيريفيكار",
+"pos": "فعل",
+"ar": "يتحقق من",
+"ex": "Verifica los datos antes de enviar.",
+"exar": "اتحقق من البيانات قبل الإرسال.",
+"a": "w-verificar",
+"s": "s-verifica-los-datos-antes-de-enviar",
+"src": "freq"
+},
+{
+"es": "examinar",
+"pron": "إكسامينار",
+"pos": "فعل",
+"ar": "يفحص",
+"ex": "El médico lo examinó con cuidado.",
+"exar": "الدكتور فحصه بعناية.",
+"a": "w-examinar",
+"s": "s-el-medico-lo-examino-con-cuidado",
+"src": "freq"
+},
+{
+"es": "rescatar",
+"pron": "ريسكاتار",
+"pos": "فعل",
+"ar": "ينقذ",
+"ex": "Rescataron a dos pescadores.",
+"exar": "أنقذوا صيادين.",
+"a": "w-rescatar",
+"s": "s-rescataron-a-dos-pescadores",
+"src": "freq"
+},
+{
+"es": "conquistar",
+"pron": "كونكيستار",
+"pos": "فعل",
+"ar": "يفتح/يغزو",
+"ex": "Conquistaron la ciudad en un día.",
+"exar": "فتحوا المدينة في يوم.",
+"a": "w-conquistar",
+"s": "s-conquistaron-la-ciudad-en-un-dia",
+"src": "freq"
+},
+{
+"es": "planear",
+"pron": "بلانيار",
+"pos": "فعل",
+"ar": "يخطّط",
+"ex": "Planean un viaje a Turquía.",
+"exar": "بيخطّطوا لرحلة لتركيا.",
+"a": "w-planear",
+"s": "s-planean-un-viaje-a-turquia",
+"src": "freq"
+},
+{
+"es": "ejecutar",
+"pron": "إيخيكوتار",
+"pos": "فعل",
+"ar": "ينفّذ",
+"ex": "Ejecutaron el plan sin cambios.",
+"exar": "نفّذوا الخطة من غير تغيير.",
+"a": "w-ejecutar",
+"s": "s-ejecutaron-el-plan-sin-cambios",
+"src": "freq"
+},
+{
+"es": "empacar",
+"pron": "إمباكار",
+"pos": "فعل",
+"ar": "يعبّي/يحزم",
+"ex": "Empaca la maleta esta noche.",
+"exar": "احزم الشنطة الليلة.",
+"a": "w-empacar",
+"s": "s-empaca-la-maleta-esta-noche",
+"src": "freq"
+},
+{
+"es": "garantizar",
+"pron": "غارانتيذار",
+"pos": "فعل",
+"ar": "يضمن",
+"ex": "El vendedor garantiza la pieza un año.",
+"exar": "البايع بيضمن القطعة سنة.",
+"a": "w-garantizar",
+"s": "s-el-vendedor-garantiza-la-pieza-un-ano",
+"src": "freq"
+},
+{
+"es": "impresionar",
+"pron": "إمبرسيونار",
+"pos": "فعل",
+"ar": "يأثر في/يبهر",
+"ex": "Su discurso impresionó a todos.",
+"exar": "كلامه أثر في الكل.",
+"a": "w-impresionar",
+"s": "s-su-discurso-impresiono-a-todos",
+"src": "freq"
+},
+{
+"es": "reemplazar",
+"pron": "رييمبلاثار",
+"pos": "فعل",
+"ar": "يستبدل",
+"ex": "Reemplazaron las piezas viejas.",
+"exar": "استبدلوا القطع القديمة.",
+"a": "w-reemplazar",
+"s": "s-reemplazaron-las-piezas-viejas",
+"src": "freq"
+}
+]
+},
+{
+"id": "b2-verbos-44",
+"title": "أفعال 44",
+"intro": "أفعال شائعة: يشك، يدّعي، ويطالب.",
+"words": [
+{
+"es": "sospechar",
+"pron": "سوسبيتشار",
+"pos": "فعل",
+"ar": "يشك",
+"ex": "Sospecho que no viene.",
+"exar": "بشك إنه مش جاي.",
+"a": "w-sospechar",
+"s": "s-sospecho-que-no-viene",
+"src": "freq"
+},
+{
+"es": "pretender",
+"pron": "بريتيندير",
+"pos": "فعل",
+"ar": "يدّعي/ينوي",
+"ex": "Pretende saberlo todo.",
+"exar": "بيدّعي إنه عارف كل حاجة.",
+"a": "w-pretender",
+"s": "s-pretende-saberlo-todo",
+"src": "freq"
+},
+{
+"es": "satisfacer",
+"pron": "ساتيسفاثير",
+"pos": "فعل",
+"ar": "يرضي",
+"ex": "La respuesta no satisfizo al cliente.",
+"exar": "الرد ما أرضاش العميل.",
+"a": "w-satisfacer",
+"s": "s-la-respuesta-no-satisfizo-al-cliente",
+"src": "freq"
+},
+{
+"es": "deshacer",
+"pron": "ديساثير",
+"pos": "فعل",
+"ar": "يفك/يلغي",
+"ex": "Deshizo el nudo con paciencia.",
+"exar": "فك العقدة بصبر.",
+"a": "w-deshacer",
+"s": "s-deshizo-el-nudo-con-paciencia",
+"src": "freq"
+},
+{
+"es": "presionar",
+"pron": "بريسيونار",
+"pos": "فعل",
+"ar": "يضغط على",
+"ex": "No presiones al niño.",
+"exar": "متضغطش على الطفل.",
+"a": "w-presionar",
+"s": "s-no-presiones-al-nino",
+"src": "freq"
+},
+{
+"es": "intervenir",
+"pron": "إنتربينير",
+"pos": "فعل",
+"ar": "يتدخل",
+"ex": "Intervino la policía.",
+"exar": "الشرطة تدخلت.",
+"a": "w-intervenir",
+"s": "s-intervino-la-policia",
+"src": "freq"
+},
+{
+"es": "forzar",
+"pron": "فورثار",
+"pos": "فعل",
+"ar": "يجبر/يكسر بالقوة",
+"ex": "No fuerces la puerta.",
+"exar": "متكسرش الباب بالقوة.",
+"a": "w-forzar",
+"s": "s-no-fuerces-la-puerta",
+"src": "freq"
+},
+{
+"es": "afrontar",
+"pron": "أفرونتار",
+"pos": "فعل",
+"ar": "يواجه",
+"ex": "Afronta el problema de frente.",
+"exar": "واجه المشكلة من قدام.",
+"a": "w-afrontar",
+"s": "s-afronta-el-problema-de-frente",
+"src": "freq"
+},
+{
+"es": "descifrar",
+"pron": "ديسيفرار",
+"pos": "فعل",
+"ar": "يفك الشفرة",
+"ex": "Descifraron el mensaje antiguo.",
+"exar": "فكّوا شفرة الرسالة القديمة.",
+"a": "w-descifrar",
+"s": "s-descifraron-el-mensaje-antiguo",
+"src": "freq"
+},
+{
+"es": "demandar",
+"pron": "ديماندّار",
+"pos": "فعل",
+"ar": "يقاضي",
+"ex": "Demandó a la empresa.",
+"exar": "قاضى الشركة.",
+"a": "w-demandar",
+"s": "s-demando-a-la-empresa",
+"src": "freq"
+},
+{
+"es": "reclamar",
+"pron": "ريكلامار",
+"pos": "فعل",
+"ar": "يطالب/يشتكي",
+"ex": "Reclamó el dinero al banco.",
+"exar": "طالب البنك بالفلوس.",
+"a": "w-reclamar",
+"s": "s-reclamo-el-dinero-al-banco",
+"src": "freq"
+},
+{
+"es": "expulsar",
+"pron": "إكسبولسار",
+"pos": "فعل",
+"ar": "يطرد",
+"ex": "Expulsaron a dos alumnos.",
+"exar": "طردوا طالبين.",
+"a": "w-expulsar",
+"s": "s-expulsaron-a-dos-alumnos",
+"src": "freq"
+}
+]
+},
+{
+"id": "b2-verbos-45",
+"title": "أفعال 45",
+"intro": "أفعال شائعة: يعيّن، يعوّض، ويخفف.",
+"words": [
+{
+"es": "nombrar",
+"pron": "نومبرار",
+"pos": "فعل",
+"ar": "يعيّن",
+"ex": "Nombraron director a ella.",
+"exar": "عيّنوها مديرة.",
+"a": "w-nombrar",
+"s": "s-nombraron-director-a-ella",
+"src": "freq"
+},
+{
+"es": "reaccionar",
+"pron": "رياكثيونار",
+"pos": "فعل",
+"ar": "يتفاعل/يرد",
+"ex": "Reaccionó con calma.",
+"exar": "رد بهدوء.",
+"a": "w-reaccionar",
+"s": "s-reacciono-con-calma",
+"src": "freq"
+},
+{
+"es": "variar",
+"pron": "باريار",
+"pos": "فعل",
+"ar": "يتغير/يختلف",
+"ex": "El precio varía según la temporada.",
+"exar": "السعر بيختلف حسب الموسم.",
+"a": "w-variar",
+"s": "s-el-precio-varia-segun-la-temporada",
+"src": "freq"
+},
+{
+"es": "compensar",
+"pron": "كومبينسار",
+"pos": "فعل",
+"ar": "يعوّض",
+"ex": "Compensaron el retraso con un descuento.",
+"exar": "عوّضوا التأخير بخصم.",
+"a": "w-compensar",
+"s": "s-compensaron-el-retraso-con-un-descuento",
+"src": "freq"
+},
+{
+"es": "morder",
+"pron": "موردير",
+"pos": "فعل",
+"ar": "يعض",
+"ex": "El perro mordió al cartero.",
+"exar": "الكلب عضّ عامل البريد.",
+"a": "w-morder",
+"s": "s-el-perro-mordio-al-cartero",
+"src": "freq"
+},
+{
+"es": "acusar",
+"pron": "أكوسار",
+"pos": "فعل",
+"ar": "يتهم",
+"ex": "Lo acusaron de fraude.",
+"exar": "اتهموه بالنصب.",
+"a": "w-acusar",
+"s": "s-lo-acusaron-de-fraude",
+"src": "freq"
+},
+{
+"es": "calmar",
+"pron": "كالمار",
+"pos": "فعل",
+"ar": "يهدّي",
+"ex": "Calma al bebé un momento.",
+"exar": "هدّي البيبي لحظة.",
+"a": "w-calmar",
+"s": "s-calma-al-bebe-un-momento",
+"src": "freq"
+},
+{
+"es": "castigar",
+"pron": "كاستيغار",
+"pos": "فعل",
+"ar": "يعاقب",
+"ex": "Castigaron al alumno sin recreo.",
+"exar": "عاقبوا الطالب من غير فسحة.",
+"a": "w-castigar",
+"s": "s-castigaron-al-alumno-sin-recreo",
+"src": "freq"
+},
+{
+"es": "tolerar",
+"pron": "توليرار",
+"pos": "فعل",
+"ar": "يتحمل",
+"ex": "No tolero ese ruido.",
+"exar": "مش متحمل الدوشة دي.",
+"a": "w-tolerar",
+"s": "s-no-tolero-ese-ruido",
+"src": "freq"
+},
+{
+"es": "aliviar",
+"pron": "أليبْيار",
+"pos": "فعل",
+"ar": "يخفف",
+"ex": "La pastilla alivió el dolor.",
+"exar": "الحباية خففت الوجع.",
+"a": "w-aliviar",
+"s": "s-la-pastilla-alivio-el-dolor",
+"src": "freq"
+},
+{
+"es": "procesar",
+"pron": "بروثيسار",
+"pos": "فعل",
+"ar": "يعالج/يعالج بيانات",
+"ex": "Procesan miles de pedidos al día.",
+"exar": "بيعالجوا آلاف الطلبات في اليوم.",
+"a": "w-procesar",
+"s": "s-procesan-miles-de-pedidos-al-dia",
+"src": "freq"
+},
+{
+"es": "empeorar",
+"pron": "إمبيورار",
+"pos": "فعل",
+"ar": "يسوء",
+"ex": "El tiempo empeoró por la tarde.",
+"exar": "الجو ساء بعد الضهر.",
+"a": "w-empeorar",
+"s": "s-el-tiempo-empeoro-por-la-tarde",
+"src": "freq"
+}
+]
+},
+{
+"id": "b2-verbos-46",
+"title": "أفعال 46",
+"intro": "أفعال شائعة: يتلاعب، يكرّم، ويستخرج.",
+"words": [
+{
+"es": "manipular",
+"pron": "مانيبولار",
+"pos": "فعل",
+"ar": "يتلاعب",
+"ex": "Manipuló las cifras del informe.",
+"exar": "تلاعب بأرقام التقرير.",
+"a": "w-manipular",
+"s": "s-manipulo-las-cifras-del-informe",
+"src": "freq"
+},
+{
+"es": "honrar",
+"pron": "أونرار",
+"pos": "فعل",
+"ar": "يكرّم",
+"ex": "Honraron a los veteranos.",
+"exar": "كرّموا القدامى.",
+"a": "w-honrar",
+"s": "s-honraron-a-los-veteranos",
+"src": "freq"
+},
+{
+"es": "extraer",
+"pron": "إكستراير",
+"pos": "فعل",
+"ar": "يستخرج",
+"ex": "Extraen aceite de la oliva.",
+"exar": "بيستخرجوا زيت من الزيتون.",
+"a": "w-extraer",
+"s": "s-extraen-aceite-de-la-oliva",
+"src": "freq"
+},
+{
+"es": "predecir",
+"pron": "بريديثير",
+"pos": "فعل",
+"ar": "يتوقع/يتنبأ",
+"ex": "Nadie puede predecir el futuro.",
+"exar": "مفيش حد يقدر يتنبأ بالمستقبل.",
+"a": "w-predecir",
+"s": "s-nadie-puede-predecir-el-futuro",
+"src": "freq"
+},
+{
+"es": "arrojar",
+"pron": "أروخار",
+"pos": "فعل",
+"ar": "يرمي/يطرح",
+"ex": "Arrojó los papeles a la basura.",
+"exar": "رمى الورق في الزبالة.",
+"a": "w-arrojar",
+"s": "s-arrojo-los-papeles-a-la-basura",
+"src": "freq"
+},
+{
+"es": "aplastar",
+"pron": "أبلاستار",
+"pos": "فعل",
+"ar": "يسحق",
+"ex": "El camión aplastó la valla.",
+"exar": "التريلا سحقت السور.",
+"a": "w-aplastar",
+"s": "s-el-camion-aplasto-la-valla",
+"src": "freq"
+},
+{
+"es": "ajustar",
+"pron": "أخوستار",
+"pos": "فعل",
+"ar": "يضبط/يعدّل",
+"ex": "Ajusta el volumen, por favor.",
+"exar": "اضبط الصوت لو سمحت.",
+"a": "w-ajustar",
+"s": "s-ajusta-el-volumen-por-favor",
+"src": "freq"
+},
+{
+"es": "encerrar",
+"pron": "إنثيرّار",
+"pos": "فعل",
+"ar": "يحبس/يقفل",
+"ex": "Encerraron al perro en casa.",
+"exar": "حبسوا الكلب في البيت.",
+"a": "w-encerrar",
+"s": "s-encerraron-al-perro-en-casa",
+"src": "freq"
+},
+{
+"es": "detectar",
+"pron": "ديتيكتار",
+"pos": "فعل",
+"ar": "يكتشف/يرصد",
+"ex": "Detectaron un fallo en el sistema.",
+"exar": "رصدوا عيب في النظام.",
+"a": "w-detectar",
+"s": "s-detectaron-un-fallo-en-el-sistema",
+"src": "freq"
+},
+{
+"es": "afectar",
+"pron": "أفيكتار",
+"pos": "فعل",
+"ar": "يؤثر على",
+"ex": "La sequía afecta al campo.",
+"exar": "الجفاف بيأثر على الزراعة.",
+"a": "w-afectar",
+"s": "s-la-sequia-afecta-al-campo",
+"src": "freq"
+}
+]
+},
+{
+"id": "b2-expresiones-10",
+"title": "تعبيرات 10",
+"intro": "تعبيرات باقية: عن طريق، مش موضة، وكريم جسم.",
+"words": [
+{
+"es": "a través de",
+"pron": "آ ترابيس دي",
+"pos": "تعبير",
+"ar": "عن طريق/من خلال",
+"ex": "Lo supe a través de un amigo.",
+"exar": "عرفته عن طريق صاحب.",
+"a": "w-a-traves-de",
+"s": "s-lo-supe-a-traves-de-un-amigo",
+"src": "pcic"
+},
+{
+"es": "pasado de moda",
+"pron": "باسادو دي مودا",
+"pos": "تعبير",
+"ar": "قديم/مش موضة",
+"ex": "Ese peinado está pasado de moda.",
+"exar": "التسريحة دي بقت مش موضة.",
+"a": "w-pasado-de-moda",
+"s": "s-ese-peinado-esta-pasado-de-moda",
+"src": "pcic"
+},
+{
+"es": "pasar de moda",
+"pron": "باسار دي مودا",
+"pos": "تعبير",
+"ar": "يخرج من الموضة",
+"ex": "Ese estilo pasó de moda.",
+"exar": "الستايل ده خرج من الموضة.",
+"a": "w-pasar-de-moda",
+"s": "s-ese-estilo-paso-de-moda",
+"src": "pcic"
+},
+{
+"es": "pedir el libro de reclamaciones",
+"pron": "بيدير إل ليبْرو دي ريكلاماثيونيس",
+"pos": "تعبير",
+"ar": "يطلب دفتر الشكاوى",
+"ex": "Pidió el libro de reclamaciones.",
+"exar": "طلب دفتر الشكاوى.",
+"a": "w-pedir-el-libro-de-reclamaciones",
+"s": "s-pidio-el-libro-de-reclamaciones",
+"src": "pcic"
+},
+{
+"es": "el robot de cocina",
+"pron": "إل روبوت دي كوثينا",
+"pos": "تعبير",
+"ar": "محضر طعام كهربائي",
+"ex": "El robot de cocina lo hace todo.",
+"exar": "محضر الطعام بيعمل كل حاجة.",
+"a": "w-el-robot-de-cocina",
+"s": "s-el-robot-de-cocina-lo-hace-todo",
+"src": "pcic"
+},
+{
+"es": "las sales de baño",
+"pron": "لاس ساليس دي بانيو",
+"pos": "تعبير",
+"ar": "أملاح الاستحمام",
+"ex": "Le regalaron sales de baño.",
+"exar": "أهدوها أملاح استحمام.",
+"a": "w-las-sales-de-bano",
+"s": "s-le-regalaron-sales-de-bano",
+"src": "pcic"
+},
+{
+"es": "la transfusión de sangre",
+"pron": "لا ترانسفوسيون دي سانغري",
+"pos": "تعبير",
+"ar": "نقل الدم",
+"ex": "Necesita una transfusión de sangre.",
+"exar": "محتاج نقل دم.",
+"a": "w-la-transfusion-de-sangre",
+"s": "s-necesita-una-transfusion-de-sangre",
+"src": "pcic"
+},
+{
+"es": "protegerse de",
+"pron": "بروتيخيرسي دي",
+"pos": "تعبير",
+"ar": "يحمي نفسه من",
+"ex": "Protégete del sol al mediodía.",
+"exar": "احمي نفسك من الشمس وقت الضهر.",
+"a": "w-protegerse-de",
+"s": "s-protegete-del-sol-al-mediodia",
 "src": "pcic"
 }
 ]
