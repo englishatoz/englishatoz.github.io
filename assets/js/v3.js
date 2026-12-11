@@ -80,6 +80,7 @@ window.V3=(function(){
       nums(L.words,L.topics,L.grammar)+
       '<div class="lc-meta"><b class="latin">'+esc(L.range)+'</b><span>·</span><span>'+esc(L.sections)+' أقسام</span>'+
         (L.audio?'<span>·</span><span>'+ar(L.audio)+' ملف صوت</span>':'')+'</div>'+
+      (L.sub?'<div class="lc-sub">'+esc(L.sub)+'</div>':'')+
       '<div class="lc-bar"><i style="width:'+p.pct+'%"></i></div>'+
       '<div class="lc-prog"><span><b>'+ar(p.pct)+'٪</b> كمّلت</span>'+
         (p.last&&p.last.title?'<span>آخر موضع: '+esc(p.last.title)+'</span>':'<span>لسه ما بدأتش</span>')+'</div>'+
@@ -104,7 +105,7 @@ window.V3=(function(){
       '<span class="grow"></span>'+themeBtn()+'</div>'+
       '<h1 class="v3h1">اختار لغتك</h1>'+
       '<p class="v3sub">كل لغة قسم كامل لوحده: كلمات بصوت، قواعد، استماع، محادثة، واختبارات. كله مفتوح من أول زيارة ومن غير تسجيل.</p>'+
-      '<figure class="v3hero"><img src="/assets/img/v3/hero.jpg" alt="" width="1200" height="800"></figure>'+
+      '<figure class="v3hero"><img src="/assets/img/v3/hero.webp" alt="" width="1109" height="509"></figure>'+
       '<div id="v3body"><p class="v3sub" style="margin-top:20px">بيحمّل…</p></div></div>';
     fetch('/assets/data/v3-counts.json',{cache:'no-cache'}).then(function(r){return r.json()})
       .then(function(d){paint(d)}).catch(function(){paint(FALLBACK)});
