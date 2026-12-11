@@ -339,6 +339,15 @@ pages.topic=function(id){
 };
 /* ---------- flashcards ---------- */
 pages.cards=function(id){
+  if(!id){
+    var hh=crumb('فلاش كاردز')+'<h1>فلاش كاردز</h1><p class="lead">اختار موضوع، وهتلاقي كروت كلماته. الكارت بيوريك الكلمة الإيطالي، تقلب تشوف معناها ومثالها، وبعدها «عرفتها» أو «مش عارف».</p>';
+    LV.forEach(function(c){
+      var ts=(DB.vocab||[]).filter(function(x){return x.lv===c});
+      if(!ts.length)return;
+      hh+='<h2>مستوى <span class="en">'+c+'</span></h2><div class="list">'+ts.map(function(t){return '<a class="li" href="#cards/'+t.id+'"><span>'+esc(t.title)+'</span><small>'+t.words.length+' كارت</small></a>'}).join('')+'</div>';
+    });
+    return hh;
+  }
   var k=(DB.vocab||[]).map(function(t){return t.id}).indexOf(id);
   if(k<0)return notFound();
   var t=DB.vocab[k],s=st(),h=crumb('فلاش كاردز')+'<h1>فلاش كاردز · '+esc(t.title)+'</h1><p class="lead">الكارت بيوريك الكلمة الإيطالي. قول معناها بصوت عالي، بعدين اقلبه. لو عرفت اضغط «عرفتها»، لو لأ «مش عارف» — والكلمة الغلط بترجع في المراجعة في صفحة التقدم.</p><div id="deck"></div>';
