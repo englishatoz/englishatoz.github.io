@@ -1,0 +1,225 @@
+{
+"lv": "A1",
+"qs": [
+{
+"t": "g",
+"q": "Io ___ italiano. — «أنا إيطالي»",
+"opts": [
+"sono",
+"sei",
+"è"
+],
+"a": 0,
+"why": "مع io الفعل essere بيبقى sono."
+},
+{
+"t": "g",
+"q": "Lei ___ una sorella. — «هي عندها أخت»",
+"opts": [
+"ha",
+"ho",
+"hai"
+],
+"a": 0,
+"why": "مع lei الفعل avere بيبقى ha."
+},
+{
+"t": "g",
+"q": "___ libro è nuovo. — «الكتاب جديد»",
+"opts": [
+"Il",
+"La",
+"Lo"
+],
+"a": 0,
+"why": "libro مذكر عادي فأداته il."
+},
+{
+"t": "g",
+"q": "___ studente parla. — «الطالب بيتكلم»",
+"opts": [
+"Lo",
+"Il",
+"La"
+],
+"a": 0,
+"why": "studente بيبدأ بـ s+ساكن فأداته lo."
+},
+{
+"t": "g",
+"q": "Vorrei ___ caffè. — «عايز قهوة»",
+"opts": [
+"un",
+"uno",
+"una"
+],
+"a": 0,
+"why": "caffè مذكر عادي فأداته un."
+},
+{
+"t": "g",
+"q": "la casa → ___ — «البيوت»",
+"opts": [
+"le case",
+"i case",
+"le casa"
+],
+"a": 0,
+"why": "casa مؤنث، جمعه case وأداته le."
+},
+{
+"t": "g",
+"q": "Noi ___ la pasta. (mangiare) — «بناكل المكرونة»",
+"opts": [
+"mangiamo",
+"mangiate",
+"mangiano"
+],
+"a": 0,
+"why": "مع noi النهاية -iamo."
+},
+{
+"t": "g",
+"q": "Io non ___ la domanda. (capire) — «مش فاهم السؤال»",
+"opts": [
+"capisco",
+"capisce",
+"capire"
+],
+"a": 0,
+"why": "capire بتزود -isc مع io: capisco."
+},
+{
+"t": "g",
+"q": "___ abiti? — «إنت ساكن فين؟»",
+"opts": [
+"Dove",
+"Come",
+"Chi"
+],
+"a": 0,
+"why": "dove = فين."
+},
+{
+"t": "g",
+"q": "Vado ___ lavoro. (a + il) — «بروح الشغل»",
+"opts": [
+"al",
+"allo",
+"a il"
+],
+"a": 0,
+"why": "a + il = al."
+},
+{
+"t": "g",
+"q": "una casa ___ — «بيت جديد»",
+"opts": [
+"nuova",
+"nuovo",
+"nuove"
+],
+"a": 0,
+"why": "casa مؤنث مفرد فالصفة nuova."
+},
+{
+"t": "g",
+"q": "Non bevo ___ caffè. — «مش بشرب قهوة أبدًا»",
+"opts": [
+"mai",
+"niente",
+"non"
+],
+"a": 0,
+"why": "«أبدًا» = mai، وبييجي بعد الفعل."
+},
+{
+"t": "v",
+"q": "إيه معنى «grazie»؟",
+"opts": [
+"شكرًا",
+"العفو",
+"أهلاً"
+],
+"a": 0,
+"why": "grazie = شكرًا، و«العفو» = prego."
+},
+{
+"t": "v",
+"q": "إيه معنى «stanco»؟",
+"opts": [
+"تعبان",
+"زعلان",
+"مبسوط"
+],
+"a": 0,
+"why": "stanco = تعبان، و«زعلان» = triste."
+},
+{
+"t": "v",
+"q": "إيه معنى «comprare»؟",
+"opts": [
+"يشتري",
+"يبيع",
+"يدفع"
+],
+"a": 0,
+"why": "comprare = يشتري، و«يبيع» = vendere."
+},
+{
+"t": "v",
+"q": "إيه معنى «fame» في «ho fame»؟",
+"opts": [
+"جوع",
+"عطش",
+"خوف"
+],
+"a": 0,
+"why": "ho fame = أنا جعان، و«عطش» = sete."
+},
+{
+"t": "v",
+"q": "إزاي تقول «بكرة» بالإيطالي؟",
+"opts": [
+"domani",
+"ieri",
+"oggi"
+],
+"a": 0,
+"why": "domani = بكرة، و ieri = امبارح."
+},
+{
+"t": "r",
+"q": "«Buongiorno, mi chiamo Sara. Sono italiana e abito a Roma.» — سارة ساكنة فين؟",
+"opts": [
+"روما",
+"ميلانو",
+"إيطاليا كلها"
+],
+"a": 0,
+"why": "النص بيقول «abito a Roma» يعني ساكنة في روما."
+},
+{
+"t": "r",
+"q": "«Ho due fratelli e una sorella. Mia sorella studia medicina.» — عندها كام أخ؟",
+"opts": [
+"اتنين",
+"واحد",
+"تلاتة"
+],
+"a": 0,
+"why": "«due fratelli» يعني أخين، وأختها واحدة بس."
+},
+{
+"t": "l",
+"q": "اسمع: «Il treno parte alle otto.» — القطار بيقوم الساعة كام؟",
+"opts": [
+"تمانينة",
+"تسعة",
+"سبعة"
+],
+"a": 0,
+"why": "«alle otto» يعني الساعة تمانية."
+}
+]
+}

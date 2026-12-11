@@ -1,0 +1,225 @@
+{
+"lv": "B1",
+"qs": [
+{
+"t": "g",
+"q": "Penso che lui ___ ragione.",
+"opts": [
+"abbia",
+"ha",
+"avrebbe"
+],
+"a": 0,
+"why": "penso che + congiuntivo: abbia."
+},
+{
+"t": "g",
+"q": "Se ___ ricco, viaggerei.",
+"opts": [
+"fossi",
+"sono",
+"ero"
+],
+"a": 0,
+"why": "النوع التاني: fossi."
+},
+{
+"t": "g",
+"q": "Se avessi studiato, ___ l esame.",
+"opts": [
+"avrei superato",
+"superavo",
+"supererei"
+],
+"a": 0,
+"why": "النوع التالت: condizionale passato."
+},
+{
+"t": "g",
+"q": "Quando sono arrivato, lui ___ già ___.",
+"opts": [
+"era uscito",
+"è uscito",
+"usciva"
+],
+"a": 0,
+"why": "trapassato: era uscito."
+},
+{
+"t": "g",
+"q": "Il ponte ___ nel 2005.",
+"opts": [
+"è stato costruito",
+"ha costruito",
+"costruiva"
+],
+"a": 0,
+"why": "مجهول في الماضي: è stato costruito."
+},
+{
+"t": "g",
+"q": "In Italia ___ mangia bene.",
+"opts": [
+"si",
+"ci",
+"mi"
+],
+"a": 0,
+"why": "si impersonale."
+},
+{
+"t": "g",
+"q": "Sto ___ un libro.",
+"opts": [
+"leggendo",
+"leggo",
+"letto"
+],
+"a": 0,
+"why": "stare + gerundio."
+},
+{
+"t": "g",
+"q": "Benché ___ tardi, resto.",
+"opts": [
+"sia",
+"è",
+"sarà"
+],
+"a": 0,
+"why": "benché + congiuntivo."
+},
+{
+"t": "g",
+"q": "Quando arriverai, io ___ già ___.",
+"opts": [
+"avrò finito",
+"ho finito",
+"finirò"
+],
+"a": 0,
+"why": "futuro anteriore."
+},
+{
+"t": "g",
+"q": "___ voluto venire, ma ero malato.",
+"opts": [
+"Avrei",
+"Ho",
+"Avrò"
+],
+"a": 0,
+"why": "condizionale passato: Avrei voluto."
+},
+{
+"t": "v",
+"q": "«caparra» معناها:",
+"opts": [
+"عربون / مقدم",
+"إيجار شهري",
+"فاتورة"
+],
+"a": 0,
+"why": "caparra = عربون."
+},
+{
+"t": "v",
+"q": "«preventivo» معناها:",
+"opts": [
+"عرض سعر",
+"محضر",
+"عقد"
+],
+"a": 0,
+"why": "preventivo = عرض سعر."
+},
+{
+"t": "v",
+"q": "«resilienza» معناها:",
+"opts": [
+"مرونة نفسية",
+"نقاش",
+"تأخير"
+],
+"a": 0,
+"why": "resilienza = مرونة نفسية."
+},
+{
+"t": "v",
+"q": "«disoccupazione» معناها:",
+"opts": [
+"بطالة",
+"تضخم",
+"استثمار"
+],
+"a": 0,
+"why": "disoccupazione = بطالة."
+},
+{
+"t": "v",
+"q": "«bozza» معناها:",
+"opts": [
+"مسودة",
+"نسخة نهائية",
+"فهرس"
+],
+"a": 0,
+"why": "bozza = مسودة."
+},
+{
+"t": "l",
+"q": "اسمع: «Cerco più responsabilità e un lavoro più stimolante.» — المتقدم عايز إيه؟",
+"opts": [
+"مسؤولية أكبر",
+"فلوس أكتر",
+"إجازة أطول"
+],
+"a": 0,
+"why": "«più responsabilità»."
+},
+{
+"t": "l",
+"q": "اسمع: «La caparra è di due mensilità.» — المقدم قد إيه؟",
+"opts": [
+"إيجار شهرين",
+"إيجار شهر",
+"مية يورو"
+],
+"a": 0,
+"why": "«due mensilità»."
+},
+{
+"t": "r",
+"q": "«Il pacco è arrivato con una settimana di ritardo.» — معناها:",
+"opts": [
+"الباكو وصل متأخر أسبوع",
+"الباكو وصل بدري",
+"الباكو ضاع"
+],
+"a": 0,
+"why": "ritardo = تأخير."
+},
+{
+"t": "r",
+"q": "«Non ho ricevuto nessuna risposta.» — معناها:",
+"opts": [
+"مستلمتش أي رد",
+"استلمت رد",
+"مش عايز رد"
+],
+"a": 0,
+"why": "nessuna risposta = ولا رد."
+},
+{
+"t": "r",
+"q": "«Mi trasferisco il mese prossimo.» — معناها:",
+"opts": [
+"هنتقل الشهر الجاي",
+"انتقلت الشهر اللي فات",
+"ساكن من سنة"
+],
+"a": 0,
+"why": "mi trasferisco = هنتقل."
+}
+]
+}

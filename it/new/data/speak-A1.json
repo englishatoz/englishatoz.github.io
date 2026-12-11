@@ -1,0 +1,126 @@
+[
+{
+"id": "it-s-presentarsi",
+"title": "عرّف بنفسك",
+"intro": "أول موقف في أي لغة. اتكلم عن اسمك وبلدك وشغلك في تلات جمل بس.",
+"lv": "A1",
+"phrases": [
+{
+"es": "Mi chiamo Karim.",
+"ar": "اسمي كريم.",
+"tip": "«chiamo» بتنطق «كيامو» لأن ch = ك. الفعل chiamarsi معناه «يتسمى».",
+"a": "it-p-mi-chiamo-karim",
+"s": "it-p-mi-chiamo-karim-slow"
+},
+{
+"es": "Sono egiziano.",
+"ar": "أنا مصري.",
+"tip": "مع الراجل بنقول egiziano، ومع الست بنقول egiziana.",
+"a": "it-p-sono-egiziano",
+"s": "it-p-sono-egiziano-slow"
+},
+{
+"es": "Vivo al Cairo.",
+"ar": "ساكن في القاهرة.",
+"tip": "«al» = a + il، يعني «في».",
+"a": "it-p-vivo-al-cairo",
+"s": "it-p-vivo-al-cairo-slow"
+},
+{
+"es": "Lavoro in un ufficio.",
+"ar": "بشتغل في مكتب.",
+"tip": "«ufficio» بتنطق «أوفيتشو» لأن ci = تش.",
+"a": "it-p-lavoro-in-un-ufficio",
+"s": "it-p-lavoro-in-un-ufficio-slow"
+}
+],
+"tips": [
+"اتكلم ببطء في الأول، السرعة بتيجي لوحدها بعد التكرار.",
+"«sono» و«mi chiamo» مش بدائل: الأولى للحالة والجنسية، والتانية للاسم."
+],
+"qs": [
+{
+"q": "إزاي تقول «اسمي سارة»؟",
+"opts": [
+"Mi chiamo Sara.",
+"Sono Sara.",
+"Ho Sara."
+],
+"a": 0,
+"why": "الاسم بيتقال بـ mi chiamo."
+},
+{
+"q": "«أنا من مصر» بالإيطالي؟",
+"opts": [
+"Sono egiziano.",
+"Ho egiziano.",
+"Mi chiamo Egitto."
+],
+"a": 0,
+"why": "الجنسية بتتقال بفعل essere."
+}
+]
+},
+{
+"id": "it-s-bar",
+"title": "تطلب في بار",
+"intro": "تطلب قهوة وحاجة تاكلها، وتسأل على الحساب. جمل قصيرة وواضحة.",
+"lv": "A1",
+"phrases": [
+{
+"es": "Vorrei un caffè, per favore.",
+"ar": "عايز قهوة، لو سمحت.",
+"tip": "«vorrei» أأدب من «voglio» (عايز)، وبتستخدمها في الطلبات.",
+"a": "it-p-vorrei-un-caffe",
+"s": "it-p-vorrei-un-caffe-slow"
+},
+{
+"es": "Un cornetto, grazie.",
+"ar": "كرواسان، شكرًا.",
+"tip": "«cornetto» فطيرة إيطالية على شكل هلال.",
+"a": "it-p-un-cornetto-grazie",
+"s": "it-p-un-cornetto-grazie-slow"
+},
+{
+"es": "Quanto costa?",
+"ar": "بكام؟",
+"tip": "quanto = قد إيه، costa = بيكلف.",
+"a": "it-p-quanto-costa",
+"s": "it-p-quanto-costa-slow"
+},
+{
+"es": "Il conto, per favore.",
+"ar": "الحساب، لو سمحت.",
+"tip": "«conto» = الحساب في المطعم، مش «حساب بنك».",
+"a": "it-p-il-conto-per-favore",
+"s": "it-p-il-conto-per-favore-slow"
+}
+],
+"tips": [
+"دايمًا ضيف «per favore» و«grazie»، الإيطاليين بيهتموا بالأدب ده.",
+"لو عايز تدفع بالكارت قول: «Posso pagare con la carta?»"
+],
+"qs": [
+{
+"q": "إزاي تسأل عن السعر؟",
+"opts": [
+"Quanto costa?",
+"Come stai?",
+"Dove abiti?"
+],
+"a": 0,
+"why": "quanto costa = بكام."
+},
+{
+"q": "إزاي تطلب بأدب؟",
+"opts": [
+"Vorrei un caffè.",
+"Voglio un caffè, subito.",
+"Dammi un caffè."
+],
+"a": 0,
+"why": "vorrei أأدب من voglio، و«subito/dammi» أوامر مباشرة."
+}
+]
+}
+]

@@ -1,0 +1,40 @@
+[
+{
+"id": "it-w-b1-reclamo",
+"title": "اكتب شكوى رسمية",
+"intro": "طلبت خدمة ووصلت متأخرة وبها عيب. اكتب شكوى رسمية من ٦ لـ ٨ جمل: تعرّف بنفسك، تصف المشكلة بالتفصيل، وتطلب حل واضح بمدة.",
+"lv": "B1",
+"model": [
+[
+"Gentile Servizio Clienti, mi chiamo Karim Mostafa e il 3 maggio ho ordinato una stampante, numero d ordine 4821. Il pacco è arrivato con una settimana di ritardo e la stampante non funziona: quando la accendo, lo schermo resta nero. Ho già scritto due volte al vostro supporto, ma non ho ricevuto nessuna risposta. Vi chiedo quindi la sostituzione del prodotto o, in alternativa, il rimborso completo. Vi prego di rispondere entro dieci giorni lavorativi. In attesa di un vostro riscontro, porgo cordiali saluti. Karim Mostafa",
+"عزيزي خدمة العملاء، اسمي كريم مصطفى ويوم ٣ مايو طلبت طابعة، رقم الأوردر ٤٨٢١. الباكو وصل متأخر أسبوع والطابعة مش شغالة: لما بشغّلها الشاشة بتفضل سودا. كتبت مرتين للدعم ومستلمتش أي رد. بطلب تبديل المنتج أو استرداد كامل. أرجو الرد في خلال عشرة أيام عمل. في انتظار ردكم، تحياتي. كريم مصطفى"
+]
+],
+"checks": [
+"فيه اسمك ورقم الأوردر والتاريخ",
+"المشكلة موصوفة بتفاصيل (إيه اللي بيحصل بالظبط)",
+"ذكرت إنك حاولت تحل قبل كده",
+"طلبك واضح وفيه مدة للرد",
+"اللغة رسمية (Gentile، Vi chiedo، cordiali saluti)"
+]
+},
+{
+"id": "it-w-b1-candidatura",
+"title": "اكتب خطاب تقديم لوظيفة",
+"intro": "اكتب خطاب تقديم قصير (٧ جمل): تعرّف بنفسك، خبرتك، ليه الشركة دي، وإنك متاح لمقابلة.",
+"lv": "B1",
+"model": [
+[
+"Gentile Responsabile delle Risorse Umane, ho letto il vostro annuncio per la posizione di assistente commerciale e vorrei presentare la mia candidatura. Mi chiamo Karim Mostafa e ho tre anni di esperienza nella gestione dei clienti esteri. Parlo arabo, inglese e italiano e ho lavorato due anni con aziende italiane. Apprezzo molto la vostra attenzione alla formazione, che considero importante per crescere professionalmente. Sono disponibile per un colloquio in qualsiasi momento della prossima settimana e posso inviare le referenze su richiesta. Ringrazio per l attenzione e resto a disposizione. Cordiali saluti, Karim Mostafa",
+"عزيزي مسؤول الموارد البشرية، قريت إعلانكم لوظيفة مساعد تجاري وعايز أقدم. اسمي كريم مصطفى وعندي تلات سنين خبرة في إدارة العملاء الأجانب. بتكلم عربي وإنجليزي وإيطالي واشتغلت سنتين مع شركات إيطالية. بقدر جدًا اهتمامكم بالتدريب، وده مهم عندي للنمو المهني. متاح لمقابلة في أي وقت الأسبوع الجاي وأقدر أبعت التوصيات عند الطلب. شكرًا على اهتمامكم. تحياتي، كريم مصطفى"
+]
+],
+"checks": [
+"فيه الوظيفة اللي بتقدم عليها بالاسم",
+"ذكرت خبرتك بالأرقام (سنين، لغات)",
+"قولت ليه الشركة دي بالذات",
+"فيه جملة عن التوفر للمقابلة",
+"قفلت بتحية رسمية"
+]
+}
+]

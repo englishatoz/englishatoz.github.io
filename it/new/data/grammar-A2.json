@@ -1,0 +1,1986 @@
+[
+{
+"id": "it-gram-imperfetto",
+"lv": "A2",
+"title": "الماضي الناقص (imperfetto)",
+"summary": "بيستخدم للحكايات والوصف في الماضي، ولحاجات كانت بتتكرر. الفرق بينه وبين passato prossimo إن ده «كان بيحصل» وده «حصل مرة».",
+"blocks": [
+[
+"h",
+"التصريف: parlare (كان بيتكلم)"
+],
+[
+"t",
+[
+[
+"الضمير",
+"الفعل",
+"المعنى"
+],
+[
+"io",
+"parlavo",
+"كنت بتكلم"
+],
+[
+"tu",
+"parlavi",
+"كنت بتتكلم"
+],
+[
+"lui / lei",
+"parlava",
+"كان بيتكلم"
+],
+[
+"noi",
+"parlavamo",
+"كنا بنتكلم"
+],
+[
+"voi",
+"parlavate",
+"كنتوا بتتكلموا"
+],
+[
+"loro",
+"parlavano",
+"كانوا بيتكلموا"
+]
+]
+],
+[
+"p",
+"أفعال -ere و -ire بتاخد نفس النهايات على الجذر: prendevo، dormivo. وأفعال essere شاذة: ero, eri, era, eravamo, eravate, erano."
+],
+[
+"h",
+"إمتى imperfetto"
+],
+[
+"p",
+"للوصف في الماضي: «La casa era grande» (البيت كان كبير). وللعادات: «Da bambino giocavo sempre» (وأنا صغير كنت بلعب دايمًا). وللوقت والخلفية: «Erano le otto» (كانت الساعة تمانية)."
+],
+[
+"ex",
+[
+[
+"Da bambino abitavo al Cairo.",
+"وأنا صغير كنت ساكن في القاهرة."
+],
+[
+"La casa era piccola.",
+"البيت كان صغير."
+],
+[
+"Mentre studiavo, lui dormiva.",
+"وأنا بذاكر، هو كان بينام."
+],
+[
+"Ogni estate andavamo al mare.",
+"كل صيف كنا بنروح البحر."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Da bambino io ___ al Cairo. (abitare)",
+"opts": [
+"abitavo",
+"abitavo stato",
+"ho abitato"
+],
+"a": 0,
+"why": "imperfetto مع io: abitavo."
+},
+{
+"q": "La casa ___ grande. (essere)",
+"opts": [
+"era",
+"è stata",
+"fu"
+],
+"a": 0,
+"why": "essere شاذ في imperfetto، ومع la casa: era."
+},
+{
+"q": "Ogni estate ___ al mare. (andare)",
+"opts": [
+"andavamo",
+"siamo andati",
+"andremo"
+],
+"a": 0,
+"why": "عادة في الماضي = imperfetto: andavamo."
+}
+]
+},
+{
+"id": "it-gram-comparativi",
+"lv": "A2",
+"title": "المقارنة والتفضيل (più, meno, il più)",
+"summary": "بتقارن بين حاجتين بـ più (أكتر) و meno (أقل)، وبتقول إن حاجة هي الأفضل بـ il più.",
+"blocks": [
+[
+"h",
+"المقارنة"
+],
+[
+"t",
+[
+[
+"النوع",
+"الصيغة",
+"مثال"
+],
+[
+"أكتر من",
+"più … di / che",
+"Marco è più alto di me"
+],
+[
+"أقل من",
+"meno … di / che",
+"Questo è meno caro"
+],
+[
+"زي",
+"come / tanto quanto",
+"È alto come suo padre"
+]
+]
+],
+[
+"p",
+"بنستخدم di قبل الضمير أو الاسم، و che لما نقارن بين صفتين أو فعلين: «È più facile parlare che scrivere»."
+],
+[
+"h",
+"التفضيل"
+],
+[
+"t",
+[
+[
+"النوع",
+"الصيغة",
+"مثال"
+],
+[
+"الأفضل",
+"il più + صفة",
+"È il più bravo della classe"
+],
+[
+"الأقل",
+"il meno + صفة",
+"È il meno caro"
+]
+]
+],
+[
+"p",
+"فيه صيغ شاذة لازم تحفظها: buono → migliore/il migliore، cattivo → peggiore، grande → maggiore، piccolo → minore."
+],
+[
+"ex",
+[
+[
+"Roma è più grande di Firenze.",
+"روما أكبر من فلورنسا."
+],
+[
+"Questo libro è meno interessante.",
+"الكتاب ده أقل تشويقًا."
+],
+[
+"È il ristorante più buono qui.",
+"ده أحسن مطعم هنا."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Marco è più alto ___ me.",
+"opts": [
+"di",
+"che",
+"come"
+],
+"a": 0,
+"why": "قبل الضمير بنستخدم di."
+},
+{
+"q": "Parlare è più facile ___ scrivere.",
+"opts": [
+"che",
+"di",
+"come"
+],
+"a": 0,
+"why": "بين فعلين بنستخدم che."
+},
+{
+"q": "È il ___ bravo della classe.",
+"opts": [
+"più",
+"meno",
+"come"
+],
+"a": 0,
+"why": "التفضيل: il più + صفة."
+}
+]
+},
+{
+"id": "it-gram-pronomi-diretti",
+"lv": "A2",
+"title": "الضمائر المفعولية المباشرة (lo, la, li, le)",
+"summary": "بدل ما تكرر الاسم، بتستخدم ضمير: «الكتاب» → lo، «الأخبار» → le. الضمير بييجي قبل الفعل.",
+"blocks": [
+[
+"h",
+"الضمائر"
+],
+[
+"t",
+[
+[
+"الضمير",
+"بيحل محل",
+"مثال"
+],
+[
+"lo",
+"اسم مذكر مفرد",
+"Il libro? Lo leggo."
+],
+[
+"la",
+"اسم مؤنث مفرد",
+"La pizza? La mangio."
+],
+[
+"li",
+"اسم مذكر جمع",
+"I libri? Li leggo."
+],
+[
+"le",
+"اسم مؤنث جمع",
+"Le mele? Le compro."
+]
+]
+],
+[
+"p",
+"مع الماضي القريب، التصريف التالت بيتطابق مع الضمير: «L ho mangiata» (أكلتها — البيتزا)."
+],
+[
+"p",
+"مع الأفعال اللي بتاخد essere (andare, venire) الضمير بيبقى ci/ne ومش موضوع الدرس ده."
+],
+[
+"ex",
+[
+[
+"Il caffè? Lo prendo subito.",
+"القهوة؟ هاخدها على طول."
+],
+[
+"La borsa? La compro oggi.",
+"الشنطة؟ هشتريها النهاردة."
+],
+[
+"I biglietti? Li ho già.",
+"التذاكر؟ معايا خلاص."
+],
+[
+"Le chiavi? Le cerco.",
+"المفاتيح؟ بدوّر عليها."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Il libro? ___ leggo stasera.",
+"opts": [
+"Lo",
+"La",
+"Li"
+],
+"a": 0,
+"why": "libro مذكر مفرد، فالضمير lo."
+},
+{
+"q": "La pizza? ___ mangio volentieri.",
+"opts": [
+"La",
+"Lo",
+"Le"
+],
+"a": 0,
+"why": "pizza مؤنث مفرد، فالضمير la."
+},
+{
+"q": "I biglietti? ___ compro io.",
+"opts": [
+"Li",
+"Le",
+"Lo"
+],
+"a": 0,
+"why": "biglietti مذكر جمع، فالضمير li."
+},
+{
+"q": "Le mele? ___ prendo al mercato.",
+"opts": [
+"Le",
+"Li",
+"La"
+],
+"a": 0,
+"why": "mele مؤنث جمع، فالضمير le."
+}
+]
+},
+{
+"id": "it-gram-condizionale",
+"lv": "A2",
+"title": "الشرطي (vorrei, potrei) — الطلبات المهذبة",
+"summary": "صيغة بتستخدمها للطلبات المهذبة والنصايح. «voglio» بتبقى «vorrei» يعني «كنت عايز» وده أأدب بكتير.",
+"blocks": [
+[
+"h",
+"أهم صيغتين"
+],
+[
+"t",
+[
+[
+"الصيغة",
+"المعنى",
+"الاستخدام"
+],
+[
+"vorrei",
+"كنت عايز",
+"طلب مهذب"
+],
+[
+"potrei",
+"كنت أقدر",
+"طلب إذن"
+],
+[
+"dovresti",
+"كان لازم عليك",
+"نصيحة"
+],
+[
+"sarebbe",
+"كان هيبقى",
+"اقتراح"
+]
+]
+],
+[
+"h",
+"التكوين"
+],
+[
+"p",
+"بناخد جذر المستقبل ونضيف -ei, -esti, -ebbe, -emmo, -este, -ebbero: parlare → parler + ei = parlerei."
+],
+[
+"ex",
+[
+[
+"Vorrei un caffè, per favore.",
+"كنت عايز قهوة، لو سمحت."
+],
+[
+"Potrei parlare con il direttore?",
+"ممكن أتكلم مع المدير؟"
+],
+[
+"Dovresti riposare.",
+"لازم ترتاح."
+],
+[
+"Sarebbe meglio domani.",
+"يبقى أحسن بكرة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "___ un bicchiere d acqua, per favore.",
+"opts": [
+"Vorrei",
+"Voglio",
+"Volevo"
+],
+"a": 0,
+"why": "الطلب المهذب بـ vorrei."
+},
+{
+"q": "___ entrare?",
+"opts": [
+"Potrei",
+"Posso stato",
+"Potevo"
+],
+"a": 0,
+"why": "طلب إذن مهذب: potrei."
+},
+{
+"q": "___ riposare, sei stanco.",
+"opts": [
+"Dovresti",
+"Devi stato",
+"Dovevi"
+],
+"a": 0,
+"why": "نصيحة = dovresti."
+}
+]
+},
+{
+"id": "it-gram-pronomi-indiretti",
+"lv": "A2",
+"title": "ضمائر المفعول غير المباشر (mi, ti, gli, le)",
+"summary": "الضمير ده بيقوم مقام «لـ + حد»: بدل «do il libro a Marco» تقول «gli do il libro». شكله زي ضمائر المفعول المباشر بس فيه gli و le مختلفين.",
+"blocks": [
+[
+"h",
+"الضمائر"
+],
+[
+"t",
+[
+[
+"الضمير",
+"المعنى",
+"مثال",
+"الترجمة"
+],
+[
+"mi",
+"ليّا",
+"Mi dai una mano?",
+"تساعدني؟"
+],
+[
+"ti",
+"ليك",
+"Ti scrivo domani.",
+"هكتبلك بكرة."
+],
+[
+"gli",
+"ليه",
+"Gli parlo stasera.",
+"هكلمه النهاردة بالليل."
+],
+[
+"le",
+"ليها",
+"Le mando un messaggio.",
+"هبعتلها رسالة."
+],
+[
+"ci",
+"لينا",
+"Ci portano il conto.",
+"بيجيبولنا الحساب."
+],
+[
+"vi",
+"ليكوا",
+"Vi mando le foto.",
+"هبعتلكوا الصور."
+],
+[
+"gli",
+"ليهم",
+"Gli scrivo un email.",
+"هكتبلهم إيميل."
+]
+]
+],
+[
+"h",
+"المكان في الجملة"
+],
+[
+"p",
+"الضمير بيقعد قبل الفعل: «Gli telefono» (بتكلمه تليفونيًا). مع الماضي القريب يبقى قبل الفعل المساعد: «Gli ho telefonato» (كلمته تليفونيًا). ومع الفعل في المصدر بيلزق في آخره: «Voglio telefonargli» (عايز أكلمه)."
+],
+[
+"h",
+"خد بالك"
+],
+[
+"p",
+"«gli» بتستخدم للمفرد المذكر وللجمع كمان. والـ h في «ho» بتمنع الخلط في الكتابة: «Gli ho dato» مش «Gli o dato»."
+]
+],
+"ex": [
+{
+"q": "___ scrivo una lettera. (a Mariam)",
+"opts": [
+"le",
+"gli",
+"la"
+],
+"a": 0,
+"why": "a Mariam مفرد مؤنث، والضمير le."
+},
+{
+"q": "___ telefono domani. (a Ahmed)",
+"opts": [
+"gli",
+"le",
+"lo"
+],
+"a": 0,
+"why": "a Ahmed مفرد مذكر، والضمير gli."
+},
+{
+"q": "Voglio parlare___ con te. (a te)",
+"opts": [
+"ti",
+"gli",
+"mi"
+],
+"a": 0,
+"why": "مع المصدر الضمير بيلزق في آخره: parlarti."
+},
+{
+"q": "___ ho mandato un messaggio. (a loro)",
+"opts": [
+"Gli",
+"Le",
+"Li"
+],
+"a": 0,
+"why": "لـ هم = gli، وبيقعد قبل الفعل المساعد."
+},
+{
+"q": "Puoi dare___ il libro? (a me)",
+"opts": [
+"mi",
+"ti",
+"gli"
+],
+"a": 0,
+"why": "لـ أنا = mi، وبيلزق في آخر المصدر: darmi."
+}
+]
+},
+{
+"id": "it-gram-ne-ci",
+"lv": "A2",
+"title": "الضميرين ne و ci",
+"summary": "ne بتعوّض عن «منه / منهم» أو عن كمية، وci بتعوّض عن مكان أو عن «في كذا».",
+"blocks": [
+[
+"h",
+"ne = منه / عنهم"
+],
+[
+"p",
+"لو السؤال بـ di أو بـ quanto، الجواب بيبقى بـ ne: «Quanti fratelli hai?» → «Ne ho due» (عندي اتنين منهم). «Parliamo del problema?» → «Sì, ne parliamo» (أيوه، هنتكلم فيه)."
+],
+[
+"h",
+"ci = هناك / فيه"
+],
+[
+"p",
+"ci بتعوّض عن مكان: «Vai a Roma?» → «Sì, ci vado» (أيوه، بروح هناك). وبتيجي مع أفعال زي credere و pensare بمعنى «فيه»: «Ci credo» (بصدق فيه)، «Ci penso io» (أنا هفكر في الموضوع)."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Quanti caffè bevi? Ne bevo due.",
+"بتشرب كام قهوة؟ بشرب اتنين منهم."
+],
+[
+"Vai in palestra? Sì, ci vado.",
+"بتروح الجيم؟ أيوه بروح هناك."
+],
+[
+"Ne parliamo dopo.",
+"هنتكلم فيه بعدين."
+],
+[
+"Ci penso io.",
+"أنا هفكر في الموضوع."
+]
+]
+],
+[
+"h",
+"خد بالك"
+],
+[
+"p",
+"ne و ci بيقعدوا قبل الفعل زي باقي الضمائر: «Ne ho due» (عندي اتنين منهم)، «Ci sono andato» (رحت هناك)."
+]
+],
+"ex": [
+{
+"q": "Quanti fratelli hai? ___ ho due.",
+"opts": [
+"Ne",
+"Ci",
+"Li"
+],
+"a": 0,
+"why": "كمية من شيء = ne."
+},
+{
+"q": "Vai a Roma? Sì, ___ vado.",
+"opts": [
+"ci",
+"ne",
+"la"
+],
+"a": 0,
+"why": "مكان = ci."
+},
+{
+"q": "Parliamo del problema? Sì, ___ parliamo.",
+"opts": [
+"ne",
+"ci",
+"lo"
+],
+"a": 0,
+"why": "عن حاجة (di) = ne."
+},
+{
+"q": "___ penso io, non ti preoccupare.",
+"opts": [
+"Ci",
+"Ne",
+"Lo"
+],
+"a": 0,
+"why": "ci penso = أنا هفكر في الموضوع."
+},
+{
+"q": "Vuoi del pane? Sì, ___ voglio un po.",
+"opts": [
+"ne",
+"ci",
+"lo"
+],
+"a": 0,
+"why": "كمية من شيء = ne."
+}
+]
+},
+{
+"id": "it-gram-pronomi-relativi",
+"lv": "A2",
+"title": "ضمائر الوصل (che, cui, il quale)",
+"summary": "بتوصل جملتين وتشيل التكرار: «Il libro è bello. Leggo il libro» → «Il libro che leggo è bello».",
+"blocks": [
+[
+"h",
+"الضمائر"
+],
+[
+"t",
+[
+[
+"الضمير",
+"المعنى",
+"مثال",
+"الترجمة"
+],
+[
+"che",
+"اللي (فاعل أو مفعول)",
+"La ragazza che parla è mia sorella.",
+"البنت اللي بتتكلم أختي."
+],
+[
+"cui",
+"اللي (بعد حرف جر)",
+"La casa in cui vivo è piccola.",
+"البيت اللي ساكن فيه صغير."
+],
+[
+"il quale / la quale",
+"الذي / التي (رسمي)",
+"L uomo il quale parla è il capo.",
+"الراجل اللي بيتكلم هو المدير."
+],
+[
+"chi",
+"اللي (بمعنى الشخص اللي)",
+"Chi studia, impara.",
+"اللي بيذاكر، بيتعلم."
+]
+]
+],
+[
+"h",
+"إمتى che وإمتى cui"
+],
+[
+"p",
+"che بتستخدم من غير حرف جر: «Il film che ho visto» (الفيلم اللي شفته). لو فيه حرف جر (in, con, di, a) بتستخدم cui: «La persona con cui lavoro» (الشخص اللي بشتغل معاه)."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Il treno che prendo è veloce.",
+"القطر اللي بركبه سريع."
+],
+[
+"La città in cui abito è grande.",
+"المدينة اللي ساكن فيها كبيرة."
+],
+[
+"Chi vuole, può venire.",
+"اللي عايز، يقدر ييجي."
+],
+[
+"Questo è il motivo per cui sono qui.",
+"ده السبب اللي أنا هنا عشانه."
+]
+]
+],
+[
+"h",
+"خد بالك"
+],
+[
+"p",
+"che في الإيطالي بتتكتب من غير تشكيل وبتشتغل للفاعل والمفعول مع بعض، عكس الإنجليزي اللي بيفرّق بين who و which."
+]
+],
+"ex": [
+{
+"q": "La ragazza ___ parla è mia sorella.",
+"opts": [
+"che",
+"cui",
+"chi"
+],
+"a": 0,
+"why": "فاعل من غير حرف جر = che."
+},
+{
+"q": "La casa in ___ vivo è piccola.",
+"opts": [
+"cui",
+"che",
+"chi"
+],
+"a": 0,
+"why": "بعد حرف جر (in) = cui."
+},
+{
+"q": "Il film ___ ho visto è bello.",
+"opts": [
+"che",
+"cui",
+"quale"
+],
+"a": 0,
+"why": "مفعول من غير حرف جر = che."
+},
+{
+"q": "La persona con ___ lavoro è simpatica.",
+"opts": [
+"cui",
+"che",
+"chi"
+],
+"a": 0,
+"why": "بعد con = cui."
+},
+{
+"q": "___ studia, impara.",
+"opts": [
+"Chi",
+"Che",
+"Cui"
+],
+"a": 0,
+"why": "بمعنى «الشخص اللي» = chi."
+}
+]
+},
+{
+"id": "it-gram-imperativo",
+"lv": "A2",
+"title": "صيغة الأمر (imperativo)",
+"summary": "للطلب والنصيحة. في الإيطالي فيه شكل لـ tu و noi و voi، وشكل رسمي لـ Lei.",
+"blocks": [
+[
+"h",
+"التصريف"
+],
+[
+"t",
+[
+[
+"الضمير",
+"parlare",
+"prendere",
+"dormire",
+"المعنى"
+],
+[
+"tu",
+"parla!",
+"prendi!",
+"dormi!",
+"اتكلم!"
+],
+[
+"noi",
+"parliamo!",
+"prendiamo!",
+"dormiamo!",
+"خلينا نتكلم!"
+],
+[
+"voi",
+"parlate!",
+"prendete!",
+"dormite!",
+"اتكلموا!"
+],
+[
+"Lei (رسمي)",
+"parli!",
+"prenda!",
+"dorma!",
+"اتكلم حضرتك!"
+]
+]
+],
+[
+"p",
+"أفعال -are في tu بتاخد -a: parla. وأفعال -ere بتاخد -i: prendi. وأفعال -ire بتاخد -i: dormi."
+],
+[
+"h",
+"الشاذة المهمة"
+],
+[
+"t",
+[
+[
+"الفعل",
+"tu",
+"المعنى"
+],
+[
+"essere",
+"sii",
+"كون"
+],
+[
+"avere",
+"abbi",
+"خد / كون عندك"
+],
+[
+"andare",
+"va / vai",
+"روح"
+],
+[
+"fare",
+"fa / fai",
+"اعمل"
+],
+[
+"dire",
+"di",
+"قول"
+],
+[
+"dare",
+"da / dai",
+"ادّي"
+],
+[
+"stare",
+"sta / stai",
+"خليك"
+]
+]
+],
+[
+"h",
+"النفي"
+],
+[
+"p",
+"مع tu النفي بيبقى «non + المصدر»: «Non parlare!» (متتكلمش!). ومع voi العادي: «Non parlate!». ومع الرسمي Lei: «Non parli!»."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Prendi la giacca!",
+"خد الجاكت!"
+],
+[
+"Non andare via!",
+"متمشيش!"
+],
+[
+"Scusi, mi dica.",
+"لو سمحت، قولي."
+],
+[
+"Andiamo insieme!",
+"خلينا نروح مع بعض!"
+]
+]
+]
+],
+"ex": [
+{
+"q": "___ la porta, per favore. (chiudere, tu)",
+"opts": [
+"Chiudi",
+"Chiuda stato",
+"Chiudevo"
+],
+"a": 0,
+"why": "أمر مع tu لفعل -ere: chiudi."
+},
+{
+"q": "___ via! (non andare, tu)",
+"opts": [
+"Non andare",
+"Non vai",
+"Non andavi"
+],
+"a": 0,
+"why": "نفي الأمر مع tu = non + المصدر."
+},
+{
+"q": "___ insieme! (andare, noi)",
+"opts": [
+"Andiamo",
+"Andate",
+"Vada"
+],
+"a": 0,
+"why": "أمر noi = andiamo."
+},
+{
+"q": "Scusi, mi ___ la strada. (dire, Lei)",
+"opts": [
+"dica",
+"di",
+"dici"
+],
+"a": 0,
+"why": "الرسمي Lei من dire = dica."
+},
+{
+"q": "___ attento! (essere, tu)",
+"opts": [
+"Sii",
+"Sia",
+"Sei"
+],
+"a": 0,
+"why": "أمر essere مع tu = sii."
+}
+]
+},
+{
+"id": "it-gram-periodo-ipotetico",
+"lv": "A2",
+"title": "الجملة الشرطية (se…)",
+"summary": "«لو… يبقى…». في A2 بنستخدم شكلين: حاجة ممكنة في الحاضر، وحاجة خيالية أو مستبعدة.",
+"blocks": [
+[
+"h",
+"النوع الأول: حاجة ممكنة"
+],
+[
+"p",
+"se + مضارع، والجواب مضارع أو مستقبل: «Se piove, resto a casa» (لو بتشتي، هستنى في البيت). «Se vieni, ti aspetto» (لو جيت، هستناك)."
+],
+[
+"h",
+"النوع التاني: حاجة خيالية"
+],
+[
+"p",
+"se + imperfetto، والجواب condizionale: «Se avessi tempo, andrei in palestra» (لو كان عندي وقت، كنت رحت الجيم). «Se fossi ricco, viaggerei» (لو كنت غني، كنت هسافر)."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Se ho fame, mangio qualcosa.",
+"لو جعت، باكل حاجة."
+],
+[
+"Se domani fa bello, andiamo al mare.",
+"لو بكرة الجو حلو، بنروح البحر."
+],
+[
+"Se potessi, verrei subito.",
+"لو أقدر، كنت جيت على طول."
+],
+[
+"Se avessi saputo, te l avrei detto.",
+"لو كنت عرفت، كنت قلتلك."
+]
+]
+],
+[
+"h",
+"خد بالك"
+],
+[
+"p",
+"مينفعش مستقبل بعد se: «Se verrò» غلط، الصح «Se vengo». المستقبل يبقى في الجواب بس."
+]
+],
+"ex": [
+{
+"q": "Se ___ tempo, vengo con te. (avere, presente)",
+"opts": [
+"ho",
+"avrò",
+"avrei"
+],
+"a": 0,
+"why": "بعد se ممنوع المستقبل: ho."
+},
+{
+"q": "Se avessi soldi, ___ una casa. (comprare, condizionale)",
+"opts": [
+"comprerei",
+"compro",
+"comprerò"
+],
+"a": 0,
+"why": "se + imperfetto، والجواب condizionale: comprerei."
+},
+{
+"q": "Se piove, ___ a casa. (restare, presente)",
+"opts": [
+"resto",
+"resterò",
+"resterei"
+],
+"a": 0,
+"why": "النوع الممكن: مضارع في الجواب."
+},
+{
+"q": "Se ___ ricco, viaggerei. (essere, imperfetto)",
+"opts": [
+"fossi",
+"sono",
+"sarò"
+],
+"a": 0,
+"why": "imperfetto مع essere: fossi."
+},
+{
+"q": "Se domani fa bello, ___ al mare. (andare, futuro)",
+"opts": [
+"andremo",
+"andiamo stati",
+"andavamo"
+],
+"a": 0,
+"why": "مستقبل في الجواب: andremo."
+}
+]
+},
+{
+"id": "it-gram-riflessivi",
+"lv": "A2",
+"title": "الأفعال الانعكاسية (alzarsi, lavarsi…)",
+"summary": "أفعال بترجع على صاحبها: بصحى نفسي، بغسل نفسي. الضمير بيتغير مع الضمير الفاعل.",
+"blocks": [
+[
+"h",
+"التصريف: alzarsi (يصحى)"
+],
+[
+"t",
+[
+[
+"الضمير",
+"الفعل",
+"المعنى"
+],
+[
+"io",
+"mi alzo",
+"بصحى"
+],
+[
+"tu",
+"ti alzi",
+"بتصحى"
+],
+[
+"lui / lei",
+"si alza",
+"بيصحى"
+],
+[
+"noi",
+"ci alziamo",
+"بنصحى"
+],
+[
+"voi",
+"vi alzate",
+"بتصحوا"
+],
+[
+"loro",
+"si alzano",
+"بيصحوا"
+]
+]
+],
+[
+"h",
+"في الماضي"
+],
+[
+"p",
+"الفعل الانعكاسي بياخد essere في الماضي، والضمير بيتحط قبله: «mi sono alzato» (صحيت)، «si è lavata» (غسلت). والتطابق بيبقى مع الفاعل: alzato / alzata / alzati / alzate."
+],
+[
+"h",
+"أفعال شائعة"
+],
+[
+"p",
+"alzarsi (يقوم)، svegliarsi (يصحى)، lavarsi (يغسل)، vestirsi (يلبس)، pettinarsi (يمشط)، sedersi (يقعد)، addormentarsi (ينام)، divertirsi (يتسلى)، chiamarsi (يتسمى)."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Mi alzo alle sette.",
+"بصحى الساعة سبعة."
+],
+[
+"Ci siamo divertiti molto.",
+"اتسلّينا كتير."
+],
+[
+"Si chiama Marco.",
+"اسمه ماركو."
+],
+[
+"Ti sei lavato le mani?",
+"غسلت إيديك؟"
+]
+]
+]
+],
+"ex": [
+{
+"q": "Io ___ alle sette. (alzarsi)",
+"opts": [
+"mi alzo",
+"si alzo",
+"ti alzo"
+],
+"a": 0,
+"why": "مع io الضمير mi: mi alzo."
+},
+{
+"q": "Ieri lei ___ presto. (svegliarsi)",
+"opts": [
+"si è svegliata",
+"ha svegliato",
+"si ha svegliato"
+],
+"a": 0,
+"why": "انعكاسي في الماضي: si è svegliata (تطابق مؤنث)."
+},
+{
+"q": "Noi ___ alle otto. (alzarsi)",
+"opts": [
+"ci alziamo",
+"si alziamo",
+"vi alziamo"
+],
+"a": 0,
+"why": "مع noi الضمير ci."
+},
+{
+"q": "Loro ___ in centro. (divertirsi)",
+"opts": [
+"si divertono",
+"ci divertono",
+"si diverte"
+],
+"a": 0,
+"why": "مع loro الضمير si والفعل divertono."
+},
+{
+"q": "Tu ___ le mani prima di mangiare. (lavarsi)",
+"opts": [
+"ti lavi",
+"si lavi",
+"mi lavi"
+],
+"a": 0,
+"why": "مع tu الضمير ti."
+}
+]
+},
+{
+"id": "it-gram-pronomi-combinati",
+"lv": "A2",
+"title": "الضمائر المزدوجة (me lo, te la, glielo)",
+"summary": "لما يجتمع ضمير غير مباشر (ليّا) مع ضمير مباشر (هو)، الأول بيتحول: mi + lo = me lo.",
+"blocks": [
+[
+"h",
+"التحويل"
+],
+[
+"t",
+[
+[
+"الأصل",
+"الشكل الصح",
+"مثال",
+"الترجمة"
+],
+[
+"mi + lo",
+"me lo",
+"Me lo dai?",
+"تدينيه ليّا؟"
+],
+[
+"ti + la",
+"te la",
+"Te la mando.",
+"هبعتهالك."
+],
+[
+"gli + lo",
+"glielo",
+"Glielo dico.",
+"هقولهوله."
+],
+[
+"le + la",
+"gliela",
+"Gliela porto.",
+"هجيبهالها."
+],
+[
+"ci + li",
+"ce li",
+"Ce li porti?",
+"تجيبهالنا؟"
+],
+[
+"vi + le",
+"ve le",
+"Ve le spiego.",
+"هشرحهالكم."
+]
+]
+],
+[
+"p",
+"mi / ti / ci / vi / si بتحول لـ me / te / ce / ve / se قبل الضمير التاني. و gli و le الاتنين بيبقوا glielo / gliela."
+],
+[
+"h",
+"في الماضي"
+],
+[
+"p",
+"الضمير المزدوج بيقعد قبل الفعل المساعد: «Me lo hai detto» (إنت قلتلي). و«Gliel ho dato» (أنا ديتها له)."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Me lo puoi spiegare?",
+"تقدر تشرحهولي؟"
+],
+[
+"Glielo dico domani.",
+"هقولهوله بكرة."
+],
+[
+"Te la mando per email.",
+"هبعتهالك على الإيميل."
+],
+[
+"Ce l ha detto ieri.",
+"هو قالهالنا إمبارح."
+]
+]
+]
+],
+"ex": [
+{
+"q": "___ dai il libro? (a me, il libro)",
+"opts": [
+"Me lo",
+"Mi lo",
+"Te lo"
+],
+"a": 0,
+"why": "mi + lo = me lo."
+},
+{
+"q": "___ dico domani. (a lui, questo)",
+"opts": [
+"Glielo",
+"Gli lo",
+"Le lo"
+],
+"a": 0,
+"why": "gli + lo = glielo."
+},
+{
+"q": "___ mando subito. (a te, la foto)",
+"opts": [
+"Te la",
+"Ti la",
+"Me la"
+],
+"a": 0,
+"why": "ti + la = te la."
+},
+{
+"q": "___ hai portato i panini? (a noi)",
+"opts": [
+"Ce li",
+"Ci li",
+"Ce lo"
+],
+"a": 0,
+"why": "ci + li = ce li."
+},
+{
+"q": "___ spiego dopo. (a voi, le regole)",
+"opts": [
+"Ve le",
+"Vi le",
+"Ve li"
+],
+"a": 0,
+"why": "vi + le = ve le."
+}
+]
+},
+{
+"id": "it-gram-comparativi-irregolari",
+"lv": "A2",
+"title": "المقارنة الشاذة (migliore, peggiore, meglio)",
+"summary": "بعض الصفات مالهاش più: buono بيبقى migliore، و bene بيبقى meglio.",
+"blocks": [
+[
+"h",
+"أشكال شاذة"
+],
+[
+"t",
+[
+[
+"الأصل",
+"المقارنة",
+"المعنى",
+"مثال"
+],
+[
+"buono",
+"migliore",
+"أحسن (صفة)",
+"Questo vino è migliore."
+],
+[
+"cattivo",
+"peggiore",
+"أوحش (صفة)",
+"Oggi è peggiore di ieri."
+],
+[
+"bene (ظرف)",
+"meglio",
+"أحسن (حال)",
+"Sto meglio oggi."
+],
+[
+"male (ظرف)",
+"peggio",
+"أوحش (حال)",
+"Oggi va peggio."
+],
+[
+"grande",
+"maggiore",
+"أكبر (سن/قيمة)",
+"Mio fratello è maggiore."
+],
+[
+"piccolo",
+"minore",
+"أصغر",
+"Mia sorella è minore."
+]
+]
+],
+[
+"h",
+"الفرق بين migliore و meglio"
+],
+[
+"p",
+"migliore بتوصف اسم: «un libro migliore» (كتاب أحسن). meglio بتوصف فعل: «parlo meglio» (بتكلم أحسن). نفس الفرق بين good و well في الإنجليزي."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Questo è il migliore ristorante.",
+"ده أحسن مطعم."
+],
+[
+"Oggi sto meglio.",
+"أنا أحسن النهاردة."
+],
+[
+"È la peggiore idea.",
+"دي أوحش فكرة."
+],
+[
+"Parla meglio di me.",
+"بيتكلم أحسن مني."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Questo libro è ___ di quello.",
+"opts": [
+"migliore",
+"meglio",
+"più buono"
+],
+"a": 0,
+"why": "صفة لاسم = migliore."
+},
+{
+"q": "Oggi sto ___.",
+"opts": [
+"meglio",
+"migliore",
+"più bene"
+],
+"a": 0,
+"why": "مع فعل stare بنستخدم meglio."
+},
+{
+"q": "È la ___ esperienza della mia vita.",
+"opts": [
+"peggiore",
+"peggio",
+"più cattiva"
+],
+"a": 0,
+"why": "صفة = peggiore."
+},
+{
+"q": "Mio fratello è ___ di me di tre anni.",
+"opts": [
+"maggiore",
+"più grande stato",
+"meglio"
+],
+"a": 0,
+"why": "للسن بنقول maggiore."
+},
+{
+"q": "Parla inglese ___ di me.",
+"opts": [
+"meglio",
+"migliore",
+"più bene"
+],
+"a": 0,
+"why": "ظرف للفعل = meglio."
+}
+]
+},
+{
+"id": "it-gram-piacere",
+"lv": "A2",
+"title": "mi piace / mi piacciono",
+"summary": "في الإيطالي الحاجة هي اللي بتعجبك، مش إنت اللي بتحبها: «Mi piace il caffè» (القهوة عاجباني).",
+"blocks": [
+[
+"h",
+"الشكل"
+],
+[
+"t",
+[
+[
+"الضمير",
+"مفرد",
+"جمع",
+"المعنى"
+],
+[
+"a me",
+"mi piace",
+"mi piacciono",
+"عاجبني"
+],
+[
+"a te",
+"ti piace",
+"ti piacciono",
+"عاجبك"
+],
+[
+"a lui / lei",
+"gli / le piace",
+"gli / le piacciono",
+"عاجبه / عاجبها"
+],
+[
+"a noi",
+"ci piace",
+"ci piacciono",
+"عاجبنا"
+],
+[
+"a voi",
+"vi piace",
+"vi piacciono",
+"عاجبكم"
+],
+[
+"a loro",
+"gli piace",
+"gli piacciono",
+"عاجبهم"
+]
+]
+],
+[
+"p",
+"لو اللي عاجبك مفرد (il caffè) بنقول piace، ولو جمع (i libri) بنقول piacciono."
+],
+[
+"h",
+"أفعال شبهه"
+],
+[
+"p",
+"نفس الشكل مع: interessare (يهتم)، mancare (يوحش)، sembrare (يبان)، servire (يحتاج). مثال: «Mi manca l Egitto» (مصر وحشاني)."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Mi piace molto la musica italiana.",
+"بحب المزيكا الإيطالية جدًا."
+],
+[
+"Ti piacciono i gatti?",
+"بتحب القطط؟"
+],
+[
+"Gli piace cucinare.",
+"بيعجبه يطبخ."
+],
+[
+"Ci manca il mare.",
+"البحر وحشنا."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Mi ___ il caffè.",
+"opts": [
+"piace",
+"piacciono",
+"piaci"
+],
+"a": 0,
+"why": "caffè مفرد = piace."
+},
+{
+"q": "Ti ___ i libri gialli?",
+"opts": [
+"piacciono",
+"piace",
+"piaci"
+],
+"a": 0,
+"why": "libri جمع = piacciono."
+},
+{
+"q": "A lui ___ la cucina italiana.",
+"opts": [
+"piace",
+"piacciono",
+"piaci"
+],
+"a": 0,
+"why": "la cucina مفرد = piace."
+},
+{
+"q": "Ci ___ i tuoi amici.",
+"opts": [
+"piacciono",
+"piace",
+"piaci"
+],
+"a": 0,
+"why": "amici جمع = piacciono."
+},
+{
+"q": "Mi ___ l Egitto. (يوحشني)",
+"opts": [
+"manca",
+"mancano",
+"piaci"
+],
+"a": 0,
+"why": "mancare بنفس الشكل: mi manca l Egitto."
+}
+]
+},
+{
+"id": "it-gram-avverbi",
+"lv": "A2",
+"title": "الظروف ومكانها في الجملة",
+"summary": "ظروف زي sempre، spesso، mai، già، ancora، appena. مكانها ثابت وبيغير معنى الجملة.",
+"blocks": [
+[
+"h",
+"ظروف التكرار"
+],
+[
+"t",
+[
+[
+"الظرف",
+"المعنى",
+"مثال"
+],
+[
+"sempre",
+"دايمًا",
+"Vado sempre in palestra."
+],
+[
+"spesso",
+"كتير",
+"Mangio spesso fuori."
+],
+[
+"a volte",
+"أحيانًا",
+"A volte lavoro il sabato."
+],
+[
+"raramente",
+"نادرًا",
+"Raramente bevo caffè."
+],
+[
+"mai",
+"أبدًا",
+"Non bevo mai caffè."
+]
+]
+],
+[
+"p",
+"الظروف دي بتقعد بعد الفعل أو قبل الفعل المساعد في الماضي: «Ho sempre lavorato qui» (اشتغلت هنا دايمًا)."
+],
+[
+"h",
+"ظروف تانية"
+],
+[
+"p",
+"già (خلاص)، ancora (لسه)، appena (لسه حالًا)، quasi (تقريبًا)، presto (بدرّي)، tardi (متأخر)."
+],
+[
+"p",
+"«Non sono ancora arrivato» (لسه موصلتش) غير «Non sono già arrivato» (مش وصلت خلاص). الفرق بسيط بس مهم."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Non ho mai visto Roma.",
+"عمري ما شوفت روما."
+],
+[
+"Ho già mangiato.",
+"أنا خلاص أكلت."
+],
+[
+"Non ho ancora finito.",
+"لسه مخلصتش."
+],
+[
+"È appena arrivato.",
+"لسه واصل حالًا."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Non bevo ___ caffè la sera.",
+"opts": [
+"mai",
+"sempre",
+"già"
+],
+"a": 0,
+"why": "مع النفي mai = عمري ما."
+},
+{
+"q": "Ho ___ mangiato, grazie.",
+"opts": [
+"già",
+"ancora",
+"mai"
+],
+"a": 0,
+"why": "già = خلاص."
+},
+{
+"q": "Non ho ___ finito il lavoro.",
+"opts": [
+"ancora",
+"già",
+"mai"
+],
+"a": 0,
+"why": "ancora = لسه."
+},
+{
+"q": "Vado ___ in palestra il lunedì.",
+"opts": [
+"sempre",
+"mai",
+"ancora"
+],
+"a": 0,
+"why": "sempre = دايمًا."
+},
+{
+"q": "È ___ uscito, non c è.",
+"opts": [
+"appena",
+"sempre",
+"ancora"
+],
+"a": 0,
+"why": "appena = حالًا."
+}
+]
+},
+{
+"id": "it-gram-discorso-indiretto",
+"lv": "A2",
+"title": "الكلام غير المباشر (قال إنه…)",
+"summary": "لما تحكي كلام حد تاني، الأزمنة بتتغير خطوة للماضي والضمائر بتتغير.",
+"blocks": [
+[
+"h",
+"التغييرات الأساسية"
+],
+[
+"t",
+[
+[
+"الكلام المباشر",
+"غير المباشر",
+"المعنى"
+],
+[
+"«Sono stanco»",
+"Ha detto che era stanco.",
+"قال إنه كان تعبان."
+],
+[
+"«Ho fame»",
+"Ha detto che aveva fame.",
+"قال إنه كان جعان."
+],
+[
+"«Vengo domani»",
+"Ha detto che sarebbe venuto.",
+"قال إنه هاجي بكرة."
+],
+[
+"«Voglio uscire»",
+"Ha detto che voleva uscire.",
+"قال إنه عايز يخرج."
+]
+]
+],
+[
+"p",
+"مضارع ← imperfetto، ماضي ← trapassato (aveva fatto)، مستقبل ← condizionale passato (sarebbe venuto)."
+],
+[
+"h",
+"الكلمات اللي بتتغير"
+],
+[
+"p",
+"oggi ← quel giorno، domani ← il giorno dopo، ieri ← il giorno prima، qui ← lì، adesso ← allora."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Ha detto che sarebbe arrivato tardi.",
+"قال إنه هيوصل متأخر."
+],
+[
+"Mi ha chiesto se avevo tempo.",
+"سألني لو كان عندي وقت."
+],
+[
+"Ha spiegato che non poteva venire.",
+"شرح إنه مش قادر ييجي."
+]
+]
+]
+],
+"ex": [
+{
+"q": "«Sono stanco» ← Ha detto che ___ stanco.",
+"opts": [
+"era",
+"è",
+"sarà"
+],
+"a": 0,
+"why": "مضارع بيتحول imperfetto: era."
+},
+{
+"q": "«Vengo domani» ← Ha detto che ___ il giorno dopo.",
+"opts": [
+"sarebbe venuto",
+"viene",
+"verrà"
+],
+"a": 0,
+"why": "مستقبل ← condizionale passato."
+},
+{
+"q": "«Ho fame» ← Ha detto che ___ fame.",
+"opts": [
+"aveva",
+"ha",
+"avrà"
+],
+"a": 0,
+"why": "ماضي ← imperfetto."
+},
+{
+"q": "«Voglio uscire» ← Ha detto che ___ uscire.",
+"opts": [
+"voleva",
+"vuole",
+"vorrà"
+],
+"a": 0,
+"why": "مضارع ← imperfetto: voleva."
+},
+{
+"q": "Mi ha chiesto se ___ tempo.",
+"opts": [
+"avevo",
+"ho",
+"avrò"
+],
+"a": 0,
+"why": "سؤال غير مباشر بياخد imperfetto."
+}
+]
+}
+]

@@ -1,0 +1,1936 @@
+[
+{
+"id": "it-gram-essere",
+"lv": "A1",
+"title": "فعل essere (أكون)",
+"summary": "أهم فعل في الإيطالي. بيقول مين إنت وإيه حالتك، وبيلزمه صفة أو اسم بعده. في العربي بنقول «أنا مصري» من غير فعل، لكن في الإيطالي لازم «sono».",
+"blocks": [
+[
+"h",
+"التصريف في الحاضر"
+],
+[
+"t",
+[
+[
+"الضمير",
+"الفعل",
+"المعنى"
+],
+[
+"io",
+"sono",
+"أنا أكون"
+],
+[
+"tu",
+"sei",
+"إنت تكون"
+],
+[
+"lui / lei",
+"è",
+"هو / هي يكون"
+],
+[
+"noi",
+"siamo",
+"إحنا نكون"
+],
+[
+"voi",
+"siete",
+"إنتو تكونوا"
+],
+[
+"loro",
+"sono",
+"هم يكونوا"
+]
+]
+],
+[
+"p",
+"لاحظ إن io و loro بياخدوا نفس الشكل «sono». الفرق بيبان من الضمير أو من السياق."
+],
+[
+"ex",
+[
+[
+"Io sono italiano.",
+"أنا إيطالي."
+],
+[
+"Tu sei stanco.",
+"إنت تعبان."
+],
+[
+"Lei è a casa.",
+"هي في البيت."
+],
+[
+"Noi siamo pronti.",
+"إحنا جاهزين."
+]
+]
+],
+[
+"h",
+"متى تستخدمه"
+],
+[
+"p",
+"استخدم essere لما توصف حاجة أو حد: الجنسية، المهنة، الحالة، أو المكان."
+],
+[
+"p",
+"مش كل جملة فيها صفة محتاجة essere: «Ho fame» (أنا جعان) بتستخدم avere."
+]
+],
+"ex": [
+{
+"q": "Io ___ studente.",
+"opts": [
+"sono",
+"sei",
+"è",
+"siamo"
+],
+"a": 0,
+"why": "مع io الفعل بيبقى sono."
+},
+{
+"q": "Lei ___ a casa.",
+"opts": [
+"è",
+"sono",
+"sei",
+"siete"
+],
+"a": 0,
+"why": "مع lei (هي) الفعل بيبقى è."
+},
+{
+"q": "Noi ___ pronti.",
+"opts": [
+"siamo",
+"siete",
+"sono",
+"sei"
+],
+"a": 0,
+"why": "مع noi (إحنا) الفعل بيبقى siamo."
+},
+{
+"q": "Voi ___ italiani?",
+"opts": [
+"siete",
+"siamo",
+"sono",
+"è"
+],
+"a": 0,
+"why": "مع voi (إنتو) الفعل بيبقى siete."
+}
+]
+},
+{
+"id": "it-gram-avere",
+"lv": "A1",
+"title": "فعل avere (عندي)",
+"summary": "تاني أهم فعل. بتستخدمه لما تقول إنك عندك حاجة، أو لما تحس بحاجة زي الجوع والعطش والبرد.",
+"blocks": [
+[
+"h",
+"التصريف في الحاضر"
+],
+[
+"t",
+[
+[
+"الضمير",
+"الفعل",
+"المعنى"
+],
+[
+"io",
+"ho",
+"عندي"
+],
+[
+"tu",
+"hai",
+"عندك"
+],
+[
+"lui / lei",
+"ha",
+"عنده / عندها"
+],
+[
+"noi",
+"abbiamo",
+"عندنا"
+],
+[
+"voi",
+"avete",
+"عندكم"
+],
+[
+"loro",
+"hanno",
+"عندهم"
+]
+]
+],
+[
+"p",
+"حرف h في الأول مش بيتنطق، بس لازم تكتبه. من غيره الكلمة تبقى غلط."
+],
+[
+"ex",
+[
+[
+"Ho una sorella.",
+"عندي أخت."
+],
+[
+"Hai una macchina?",
+"عندك عربية؟"
+],
+[
+"Abbiamo due gatti.",
+"عندنا قطتين."
+],
+[
+"Hanno una casa grande.",
+"عندهم بيت كبير."
+]
+]
+],
+[
+"h",
+"تعبيرات لازم تحفظها"
+],
+[
+"t",
+[
+[
+"التعبير",
+"المعنى الحرفي",
+"المعنى"
+],
+[
+"ho fame",
+"عندي جوع",
+"أنا جعان"
+],
+[
+"ho sete",
+"عندي عطش",
+"أنا عطشان"
+],
+[
+"ho freddo",
+"عندي برد",
+"أنا بارد"
+],
+[
+"ho caldo",
+"عندي حر",
+"أنا حران"
+],
+[
+"ho paura",
+"عندي خوف",
+"أنا خايف"
+],
+[
+"ho sonno",
+"عندي نعاس",
+"أنا نعسان"
+]
+]
+]
+],
+"ex": [
+{
+"q": "Io ___ due fratelli.",
+"opts": [
+"ho",
+"hai",
+"ha",
+"abbiamo"
+],
+"a": 0,
+"why": "مع io الفعل ho."
+},
+{
+"q": "___ fame?",
+"opts": [
+"Hai",
+"Ho",
+"Ha",
+"Avete"
+],
+"a": 0,
+"why": "مع tu الفعل hai: «إنت جعان؟»."
+},
+{
+"q": "Noi ___ una casa.",
+"opts": [
+"abbiamo",
+"avete",
+"hanno",
+"ha"
+],
+"a": 0,
+"why": "مع noi الفعل abbiamo."
+},
+{
+"q": "Loro ___ un cane.",
+"opts": [
+"hanno",
+"ha",
+"abbiamo",
+"avete"
+],
+"a": 0,
+"why": "مع loro الفعل hanno."
+}
+]
+},
+{
+"id": "it-gram-articoli",
+"lv": "A1",
+"title": "أدوات التعريف (il, lo, la, i, gli, le)",
+"summary": "في الإيطالي أداة التعريف بتتغير حسب نوع الاسم وحسب أول حرف فيه. مش زي الإنجليزي اللي فيها the واحدة.",
+"blocks": [
+[
+"h",
+"المفرد"
+],
+[
+"t",
+[
+[
+"الأداة",
+"قبل إيه",
+"مثال"
+],
+[
+"il",
+"اسم مذكر عادي",
+"il libro (الكتاب)"
+],
+[
+"lo",
+"مذكر يبدأ بـ s+ساكن أو z أو gn",
+"lo studente (الطالب)"
+],
+[
+"la",
+"اسم مؤنث",
+"la casa (البيت)"
+],
+[
+"l'",
+"مذكر أو مؤنث يبدأ بحرف متحرك",
+"l'amico، l'amica"
+]
+]
+],
+[
+"h",
+"الجمع"
+],
+[
+"t",
+[
+[
+"الأداة",
+"قبل إيه",
+"مثال"
+],
+[
+"i",
+"جمع il",
+"i libri"
+],
+[
+"gli",
+"جمع lo أو حرف متحرك",
+"gli studenti"
+],
+[
+"le",
+"جمع la",
+"le case"
+]
+]
+],
+[
+"p",
+"قاعدة سريعة: il → i، lo → gli، la → le. ولو الاسم بيبدأ بحرف متحرك، l' في المفرد و gli في الجمع."
+],
+[
+"ex",
+[
+[
+"Il ragazzo è qui.",
+"الولد هنا."
+],
+[
+"Lo zaino è nuovo.",
+"الشنطة جديدة."
+],
+[
+"La porta è aperta.",
+"الباب مفتوح."
+],
+[
+"Gli amici arrivano.",
+"الأصحاب بيوصلوا."
+]
+]
+]
+],
+"ex": [
+{
+"q": "___ libro è sul tavolo.",
+"opts": [
+"Il",
+"La",
+"Lo",
+"Le"
+],
+"a": 0,
+"why": "libro اسم مذكر عادي، فأداته il."
+},
+{
+"q": "___ studente parla.",
+"opts": [
+"Lo",
+"Il",
+"La",
+"I"
+],
+"a": 0,
+"why": "studente بيبدأ بـ s+ساكن، فأداته lo."
+},
+{
+"q": "___ case sono grandi.",
+"opts": [
+"Le",
+"I",
+"Gli",
+"La"
+],
+"a": 0,
+"why": "case جمع مؤنث، فأداته le."
+},
+{
+"q": "___ amici arrivano.",
+"opts": [
+"Gli",
+"I",
+"Le",
+"Il"
+],
+"a": 0,
+"why": "amici جمع ويبدأ بحرف متحرك، فأداته gli."
+}
+]
+},
+{
+"id": "it-gram-indeterminativi",
+"lv": "A1",
+"title": "أدوات النكرة (un, uno, una)",
+"summary": "زي a/an في الإنجليزي. بتختار الأداة حسب نوع الاسم وأول حرف فيه.",
+"blocks": [
+[
+"h",
+"الاختيار"
+],
+[
+"t",
+[
+[
+"الأداة",
+"قبل إيه",
+"مثال"
+],
+[
+"un",
+"مذكر عادي أو مؤنث يبدأ بحرف متحرك",
+"un libro، un'amica"
+],
+[
+"uno",
+"مذكر يبدأ بـ s+ساكن أو z أو gn",
+"uno studente، uno zaino"
+],
+[
+"una",
+"مؤنث عادي",
+"una casa، una mela"
+]
+]
+],
+[
+"p",
+"المؤنث اللي بيبدأ بحرف متحرك بيتحول لـ un' بفاصلة عليا، زي un'amica."
+],
+[
+"ex",
+[
+[
+"Ho un gatto.",
+"عندي قط."
+],
+[
+"Cerco uno zaino.",
+"بدوّر على شنطة."
+],
+[
+"Mangio una mela.",
+"بأكل تفاحة."
+],
+[
+"È un'amica.",
+"دي صاحبة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Vorrei ___ caffè.",
+"opts": [
+"un",
+"uno",
+"una",
+"un'"
+],
+"a": 0,
+"why": "caffè مذكر عادي، فالأداة un."
+},
+{
+"q": "Cerco ___ studente.",
+"opts": [
+"uno",
+"un",
+"una",
+"un'"
+],
+"a": 0,
+"why": "studente بيبدأ بـ s+ساكن، فالأداة uno."
+},
+{
+"q": "Compro ___ mela.",
+"opts": [
+"una",
+"un",
+"uno",
+"un'"
+],
+"a": 0,
+"why": "mela مؤنث عادي، فالأداة una."
+}
+]
+},
+{
+"id": "it-gram-plurale",
+"lv": "A1",
+"title": "جمع الأسماء",
+"summary": "الجمع في الإيطالي بيتغير فيه آخر الكلمة، والأداة بتتغير معاه. القاعدة بسيطة ومفيش استثناءات كتير.",
+"blocks": [
+[
+"h",
+"القاعدة"
+],
+[
+"t",
+[
+[
+"المفرد ينتهي بـ",
+"الجمع ينتهي بـ",
+"مثال"
+],
+[
+"-o (مذكر)",
+"-i",
+"libro → libri"
+],
+[
+"-a (مؤنث)",
+"-e",
+"casa → case"
+],
+[
+"-e (مذكر أو مؤنث)",
+"-i",
+"fiore → fiori، notte → notti"
+]
+]
+],
+[
+"p",
+"في كلمات شاذة قليلة، زي uomo → uomini، وده لازم يتحفظ لوحده."
+],
+[
+"h",
+"تغيير الأداة"
+],
+[
+"p",
+"لما الاسم يتجمع، الأداة بتتغير معاه: il → i، la → le، lo → gli."
+],
+[
+"ex",
+[
+[
+"I libri sono nuovi.",
+"الكتب جديدة."
+],
+[
+"Le case sono vecchie.",
+"البيوت قديمة."
+],
+[
+"Le notti sono lunghe.",
+"الليالي طويلة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "il libro → ___",
+"opts": [
+"i libri",
+"le libri",
+"gli libri",
+"la libri"
+],
+"a": 0,
+"why": "libro مذكر، جمعه libri وأداته i."
+},
+{
+"q": "la casa → ___",
+"opts": [
+"le case",
+"i case",
+"gli case",
+"la case"
+],
+"a": 0,
+"why": "casa مؤنث، جمعه case وأداته le."
+},
+{
+"q": "la notte → ___",
+"opts": [
+"le notti",
+"le notte",
+"i notti",
+"gli notti"
+],
+"a": 0,
+"why": "notte ينتهي بـ e، جمعه notti وأداته le."
+}
+]
+},
+{
+"id": "it-gram-presente-are",
+"lv": "A1",
+"title": "المضارع لأفعال -are",
+"summary": "أكبر مجموعة أفعال في الإيطالي بتخلص بـ -are زي parlare و mangiare. بتتصرف بإزالة -are وإضافة النهاية اللي تناسب الضمير.",
+"blocks": [
+[
+"h",
+"التصريف: parlare (يتكلم)"
+],
+[
+"t",
+[
+[
+"الضمير",
+"النهاية",
+"الفعل",
+"المعنى"
+],
+[
+"io",
+"-o",
+"parlo",
+"بتكلم"
+],
+[
+"tu",
+"-i",
+"parli",
+"بتتكلم"
+],
+[
+"lui / lei",
+"-a",
+"parla",
+"بيتكلم"
+],
+[
+"noi",
+"-iamo",
+"parliamo",
+"بنكلم"
+],
+[
+"voi",
+"-ate",
+"parlate",
+"بتتكلموا"
+],
+[
+"loro",
+"-ano",
+"parlano",
+"بيكلموا"
+]
+]
+],
+[
+"p",
+"القاعدة: شيل -are من الفعل وحط النهاية. parlare → parl + o = parlo."
+],
+[
+"ex",
+[
+[
+"Parlo italiano.",
+"بتكلم إيطالي."
+],
+[
+"Mangiamo la pasta.",
+"بناكل المكرونة."
+],
+[
+"Loro lavorano qui.",
+"هم بيشتغلوا هنا."
+],
+[
+"Dove abitate?",
+"إنتو ساكنين فين؟"
+]
+]
+]
+],
+"ex": [
+{
+"q": "Io ___ italiano. (parlare)",
+"opts": [
+"parlo",
+"parla",
+"parli",
+"parlate"
+],
+"a": 0,
+"why": "مع io النهاية -o: parlo."
+},
+{
+"q": "Noi ___ la pasta. (mangiare)",
+"opts": [
+"mangiamo",
+"mangiate",
+"mangiano",
+"mangia"
+],
+"a": 0,
+"why": "مع noi النهاية -iamo: mangiamo."
+},
+{
+"q": "Loro ___ in ufficio. (lavorare)",
+"opts": [
+"lavorano",
+"lavora",
+"lavorate",
+"lavoro"
+],
+"a": 0,
+"why": "مع loro النهاية -ano: lavorano."
+},
+{
+"q": "Tu dove ___? (abitare)",
+"opts": [
+"abiti",
+"abito",
+"abita",
+"abitate"
+],
+"a": 0,
+"why": "مع tu النهاية -i: abiti."
+}
+]
+},
+{
+"id": "it-gram-presente-ere-ire",
+"lv": "A1",
+"title": "المضارع لأفعال -ere و -ire",
+"summary": "بعد أفعال -are، باقي الأفعال بتخلص بـ -ere زي prendere، أو -ire زي dormire. النهايات مختلفة شوية، وفي نوع تالت من -ire بيزود -isc.",
+"blocks": [
+[
+"h",
+"أفعال -ere: prendere (ياخد)"
+],
+[
+"t",
+[
+[
+"الضمير",
+"الفعل",
+"المعنى"
+],
+[
+"io",
+"prendo",
+"باخد"
+],
+[
+"tu",
+"prendi",
+"بتاخد"
+],
+[
+"lui / lei",
+"prende",
+"بياخد"
+],
+[
+"noi",
+"prendiamo",
+"بناخد"
+],
+[
+"voi",
+"prendete",
+"بتاخدوا"
+],
+[
+"loro",
+"prendono",
+"بياخدوا"
+]
+]
+],
+[
+"h",
+"أفعال -ire: dormire (ينام)"
+],
+[
+"t",
+[
+[
+"الضمير",
+"الفعل",
+"المعنى"
+],
+[
+"io",
+"dormo",
+"بنام"
+],
+[
+"tu",
+"dormi",
+"بتنام"
+],
+[
+"lui / lei",
+"dorme",
+"بينام"
+],
+[
+"noi",
+"dormiamo",
+"بننام"
+],
+[
+"voi",
+"dormite",
+"بتناموا"
+],
+[
+"loro",
+"dormono",
+"بيناموا"
+]
+]
+],
+[
+"h",
+"أفعال -isc"
+],
+[
+"p",
+"فيه أفعال -ire بتزود -isc في io و tu و lui/lei و loro، زي capire → capisco, capisci, capisce, capiscono. لكن noi و voi بياخدوا الشكل العادي: capiamo, capite."
+],
+[
+"ex",
+[
+[
+"Prendo un caffè.",
+"هاخد قهوة."
+],
+[
+"Dormiamo otto ore.",
+"بنام تمان ساعات."
+],
+[
+"Capisco l'italiano.",
+"بفهم الإيطالي."
+],
+[
+"Loro partono domani.",
+"هم مسافرين بكرة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Io ___ un tè. (prendere)",
+"opts": [
+"prendo",
+"prende",
+"prendi",
+"prendiamo"
+],
+"a": 0,
+"why": "مع io النهاية -o: prendo."
+},
+{
+"q": "Noi ___ a casa. (partire)",
+"opts": [
+"partiamo",
+"partite",
+"partono",
+"parto"
+],
+"a": 0,
+"why": "مع noi النهاية -iamo: partiamo."
+},
+{
+"q": "Loro ___ bene. (dormire)",
+"opts": [
+"dormono",
+"dorme",
+"dormite",
+"dormo"
+],
+"a": 0,
+"why": "مع loro النهاية -ono: dormono."
+},
+{
+"q": "Io non ___ la domanda. (capire)",
+"opts": [
+"capisco",
+"capisce",
+"capisci",
+"capite"
+],
+"a": 0,
+"why": "capire من أفعال -isc، ومع io بتزيد: capisco."
+}
+]
+},
+{
+"id": "it-gram-negazione",
+"lv": "A1",
+"title": "النفي بـ non",
+"summary": "النفي في الإيطالي سهل جدًا: حط «non» قبل الفعل. مفيش do ولا don't زي الإنجليزي.",
+"blocks": [
+[
+"h",
+"القاعدة"
+],
+[
+"p",
+"non + الفعل. مثال: parlo (بتكلم) → non parlo (مش بتكلم)."
+],
+[
+"ex",
+[
+[
+"Non parlo inglese.",
+"مش بتكلم إنجليزي."
+],
+[
+"Non ho tempo.",
+"معنديش وقت."
+],
+[
+"Non capisco.",
+"مش فاهم."
+],
+[
+"Non mangio carne.",
+"مش بأكل لحمة."
+]
+]
+],
+[
+"h",
+"كلمات النفي اللي بتستخدمها معاه"
+],
+[
+"t",
+[
+[
+"الكلمة",
+"المعنى",
+"مثال"
+],
+[
+"niente",
+"ولا حاجة",
+"Non ho niente."
+],
+[
+"nessuno",
+"ولا حد",
+"Non c'è nessuno."
+],
+[
+"mai",
+"أبدًا",
+"Non bevo mai caffè."
+],
+[
+"più",
+"تاني",
+"Non lavoro più qui."
+]
+]
+],
+[
+"p",
+"لاحظ إن niente و nessuno بييجوا بعد الفعل، مش قبله."
+]
+],
+"ex": [
+{
+"q": "___ parlo inglese.",
+"opts": [
+"Non",
+"No",
+"Niente",
+"Mai"
+],
+"a": 0,
+"why": "النفي بـ non قبل الفعل."
+},
+{
+"q": "Non ho ___.",
+"opts": [
+"niente",
+"non",
+"mai",
+"nessuno"
+],
+"a": 0,
+"why": "«معنديش حاجة» = Non ho niente."
+},
+{
+"q": "Non bevo ___ vino.",
+"opts": [
+"mai",
+"niente",
+"non",
+"nessuno"
+],
+"a": 0,
+"why": "«مش بشرب نبيت أبدًا» = Non bevo mai vino."
+}
+]
+},
+{
+"id": "it-gram-domande",
+"lv": "A1",
+"title": "السؤال (chi, che, dove, quando, come, perché)",
+"summary": "السؤال في الإيطالي مش محتاج فعل مساعد. بتغيّر نغمة الصوت، أو بتحط كلمة سؤال في الأول.",
+"blocks": [
+[
+"h",
+"كلمات السؤال"
+],
+[
+"t",
+[
+[
+"الكلمة",
+"المعنى",
+"مثال"
+],
+[
+"chi",
+"مين",
+"Chi sei?"
+],
+[
+"che cosa / cosa",
+"إيه",
+"Che cosa fai?"
+],
+[
+"dove",
+"فين",
+"Dove abiti?"
+],
+[
+"quando",
+"امتى",
+"Quando parti?"
+],
+[
+"come",
+"إزاي",
+"Come stai?"
+],
+[
+"perché",
+"ليه",
+"Perché studi italiano?"
+],
+[
+"quanto",
+"قد إيه",
+"Quanto costa?"
+]
+]
+],
+[
+"p",
+"في السؤال العادي (بإجابة أيوة/لأ) بتستخدم نفس ترتيب الجملة، والفرق في النغمة بس: «Parli italiano?» يعني بتتكلم إيطالي؟"
+],
+[
+"ex",
+[
+[
+"Dove abiti?",
+"إنت ساكن فين؟"
+],
+[
+"Come stai?",
+"إزيك؟"
+],
+[
+"Perché non vieni?",
+"ليه مش جاي؟"
+],
+[
+"Quanto costa questo?",
+"ده بكام؟"
+]
+]
+]
+],
+"ex": [
+{
+"q": "___ abiti? — «إنت ساكن فين؟»",
+"opts": [
+"Dove",
+"Come",
+"Chi",
+"Quando"
+],
+"a": 0,
+"why": "dove = فين."
+},
+{
+"q": "___ costa? — «بكام؟»",
+"opts": [
+"Quanto",
+"Chi",
+"Perché",
+"Come"
+],
+"a": 0,
+"why": "quanto = قد إيه / بكام."
+},
+{
+"q": "___ studi italiano? — «ليه بتدرس إيطالي؟»",
+"opts": [
+"Perché",
+"Dove",
+"Quando",
+"Chi"
+],
+"a": 0,
+"why": "perché = ليه."
+}
+]
+},
+{
+"id": "it-gram-aggettivi",
+"lv": "A1",
+"title": "الصفات والمطابقة",
+"summary": "الصفة في الإيطالي بتمشي ورا الاسم، وبتطابقه في النوع (مذكر/مؤنث) والعدد (مفرد/جمع).",
+"blocks": [
+[
+"h",
+"أربع حالات"
+],
+[
+"t",
+[
+[
+"الحالة",
+"مثال",
+"المعنى"
+],
+[
+"مذكر مفرد",
+"un libro nuovo",
+"كتاب جديد"
+],
+[
+"مؤنث مفرد",
+"una casa nuova",
+"بيت جديد"
+],
+[
+"مذكر جمع",
+"due libri nuovi",
+"كتابين جداد"
+],
+[
+"مؤنث جمع",
+"due case nuove",
+"بيتين جداد"
+]
+]
+],
+[
+"p",
+"الصفة اللي بتخلص بـ -o بتتغير لـ -a و -i و -e. واللي بتخلص بـ -e بتفضل -e في المفرد و -i في الجمع."
+],
+[
+"h",
+"مكان الصفة"
+],
+[
+"p",
+"الغالب الصفة بتيجي بعد الاسم: «una macchina rossa» (عربية حمرا). بس فيه صفات شائعة بتيجي قبله زي bello و buono و grande."
+],
+[
+"ex",
+[
+[
+"Ho una macchina rossa.",
+"عندي عربية حمرا."
+],
+[
+"Sono due ragazze simpatiche.",
+"دول بنتين لطيفين."
+],
+[
+"È un libro interessante.",
+"ده كتاب مشوّق."
+]
+]
+]
+],
+"ex": [
+{
+"q": "una casa ___",
+"opts": [
+"nuova",
+"nuovo",
+"nuovi",
+"nuove"
+],
+"a": 0,
+"why": "casa مؤنث مفرد، فالصفة nuova."
+},
+{
+"q": "due libri ___",
+"opts": [
+"nuovi",
+"nuove",
+"nuova",
+"nuovo"
+],
+"a": 0,
+"why": "libri مذكر جمع، فالصفة nuovi."
+},
+{
+"q": "due case ___",
+"opts": [
+"nuove",
+"nuovi",
+"nuova",
+"nuovo"
+],
+"a": 0,
+"why": "case مؤنث جمع، فالصفة nuove."
+}
+]
+},
+{
+"id": "it-gram-preposizioni",
+"lv": "A1",
+"title": "حروف الجر والاندماج (a, in, di, da)",
+"summary": "حروف الجر في الإيطالي بتندمج مع أداة التعريف وتكوّن كلمة واحدة: a + il = al، in + la = nella.",
+"blocks": [
+[
+"h",
+"الاندماج مع أداة التعريف"
+],
+[
+"t",
+[
+[
+"الحرف",
+"+ il",
+"+ la",
+"+ i",
+"+ le"
+],
+[
+"a",
+"al",
+"alla",
+"ai",
+"alle"
+],
+[
+"di",
+"del",
+"della",
+"dei",
+"delle"
+],
+[
+"da",
+"dal",
+"dalla",
+"dai",
+"dalle"
+],
+[
+"in",
+"nel",
+"nella",
+"nei",
+"nelle"
+],
+[
+"su",
+"sul",
+"sulla",
+"sui",
+"sulle"
+]
+]
+],
+[
+"h",
+"إمتى in وإمتى a"
+],
+[
+"p",
+"استخدم «in» مع البلدان والمدن والغرف: in Italia، in centro، in cucina. واستخدم «a» مع المدن كمان في بعض التعبيرات والمواعيد: a Roma، alle otto."
+],
+[
+"ex",
+[
+[
+"Vado al lavoro.",
+"بروح الشغل."
+],
+[
+"Sono nella cucina.",
+"أنا في المطبخ."
+],
+[
+"Parlo dei miei amici.",
+"بتكلم عن أصحابي."
+],
+[
+"Vengo dalla scuola.",
+"جاي من المدرسة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Vado ___ lavoro. (a + il)",
+"opts": [
+"al",
+"a il",
+"allo",
+"alla"
+],
+"a": 0,
+"why": "a + il = al."
+},
+{
+"q": "Sono ___ cucina. (in + la)",
+"opts": [
+"nella",
+"in la",
+"nel",
+"nelle"
+],
+"a": 0,
+"why": "in + la = nella."
+},
+{
+"q": "Vengo ___ scuola. (da + la)",
+"opts": [
+"dalla",
+"da la",
+"dal",
+"dalle"
+],
+"a": 0,
+"why": "da + la = dalla."
+},
+{
+"q": "Parlo ___ miei amici. (di + i)",
+"opts": [
+"dei",
+"di i",
+"del",
+"delle"
+],
+"a": 0,
+"why": "di + i = dei."
+}
+]
+},
+{
+"id": "it-gram-passato-prossimo",
+"lv": "A1",
+"title": "الماضي القريب (passato prossimo)",
+"summary": "أكثر صيغة ماضي استخدامًا في الكلام اليومي. بتتكوّن من فعل مساعد (avere أو essere) + التصريف التالت للفعل (participio passato).",
+"blocks": [
+[
+"h",
+"التكوين"
+],
+[
+"t",
+[
+[
+"الفعل",
+"فعل مساعد",
+"participio",
+"المعنى"
+],
+[
+"mangiare",
+"avere",
+"mangiato",
+"أكلت"
+],
+[
+"vedere",
+"avere",
+"visto",
+"شفت"
+],
+[
+"andare",
+"essere",
+"andato",
+"رحت"
+],
+[
+"arrivare",
+"essere",
+"arrivato",
+"وصلت"
+],
+[
+"partire",
+"essere",
+"partito",
+"سافرت"
+]
+]
+],
+[
+"p",
+"مع avere التصريف التالت ثابت: ho mangiato، hai mangiato، abbiamo mangiato."
+],
+[
+"p",
+"مع essere التصريف التالت بيتطابق مع الفاعل: sono andato (لو أنا ولد)، sono andata (لو أنا بنت)، siamo andati، sono partite."
+],
+[
+"h",
+"إمتى essere وإمتى avere"
+],
+[
+"p",
+"أفعال الحركة والتغيير (andare, venire, arrivare, partire, entrare, uscire, nascere, morire) بتاخد essere. باقي الأفعال بتاخد avere."
+],
+[
+"ex",
+[
+[
+"Ho mangiato la pizza.",
+"أكلت البيتزا."
+],
+[
+"Siamo andati al mare.",
+"رُحنا البحر."
+],
+[
+"È partita stamattina.",
+"هي سافرت الصبح."
+],
+[
+"Non ho capito.",
+"مفهمتش."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Ieri ___ mangiato la pasta.",
+"opts": [
+"ho",
+"sono",
+"hai",
+"è"
+],
+"a": 0,
+"why": "mangiare بتاخد avere، ومع io: ho."
+},
+{
+"q": "Siamo ___ al cinema. (andare)",
+"opts": [
+"andati",
+"andato",
+"andata",
+"andare"
+],
+"a": 0,
+"why": "andare بتاخد essere، ومع noi: andati."
+},
+{
+"q": "Lei è ___ tardi. (arrivare)",
+"opts": [
+"arrivata",
+"arrivato",
+"arrivati",
+"arrivare"
+],
+"a": 0,
+"why": "arrivare بتاخد essere، والفاعل مؤنث مفرد: arrivata."
+},
+{
+"q": "Non ___ capito niente.",
+"opts": [
+"ho",
+"sono",
+"ha",
+"sei"
+],
+"a": 0,
+"why": "capire بتاخد avere، ومع io: ho."
+}
+]
+},
+{
+"id": "it-gram-futuro",
+"lv": "A1",
+"title": "المستقبل البسيط (futuro semplice)",
+"summary": "لما تتكلم عن حاجة هتحصل بعدين. بيتكوّن بإضافة نهايات على جذر الفعل، والجذر بيتغير شوية في أفعال -are.",
+"blocks": [
+[
+"h",
+"أفعال -are: parlare → parler-"
+],
+[
+"t",
+[
+[
+"الضمير",
+"الفعل",
+"المعنى"
+],
+[
+"io",
+"parlerò",
+"هتكلم"
+],
+[
+"tu",
+"parlerai",
+"هتتكلم"
+],
+[
+"lui / lei",
+"parlerà",
+"هيتكلم"
+],
+[
+"noi",
+"parleremo",
+"هنكلم"
+],
+[
+"voi",
+"parlerete",
+"هتتكلموا"
+],
+[
+"loro",
+"parleranno",
+"هيتكلموا"
+]
+]
+],
+[
+"p",
+"أفعال -ere و -ire بتحافظ على حرف e/i في الجذر: prendere → prenderò، dormire → dormirò."
+],
+[
+"h",
+"أفعال شاذة شائعة"
+],
+[
+"t",
+[
+[
+"الفعل",
+"io",
+"المعنى"
+],
+[
+"essere",
+"sarò",
+"هكون"
+],
+[
+"avere",
+"avrò",
+"هيكون عندي"
+],
+[
+"andare",
+"andrò",
+"هروح"
+],
+[
+"fare",
+"farò",
+"هعمل"
+],
+[
+"potere",
+"potrò",
+"هقدر"
+],
+[
+"volere",
+"vorrò",
+"هعوز"
+]
+]
+],
+[
+"ex",
+[
+[
+"Domani andrò a Roma.",
+"بكرة هروح روما."
+],
+[
+"Sarà difficile.",
+"هيبقى صعب."
+],
+[
+"Mangeremo alle otto.",
+"هناكل الساعة تمانية."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Domani io ___ a casa. (restare)",
+"opts": [
+"resterò",
+"resto",
+"resterai",
+"resterà"
+],
+"a": 0,
+"why": "المستقبل مع io: resterò."
+},
+{
+"q": "Noi ___ alle otto. (mangiare)",
+"opts": [
+"mangeremo",
+"mangiamo",
+"mangerete",
+"mangeranno"
+],
+"a": 0,
+"why": "المستقبل مع noi: mangeremo."
+},
+{
+"q": "Loro ___ in Italia. (andare)",
+"opts": [
+"andranno",
+"andiamo",
+"andrò",
+"andrà"
+],
+"a": 0,
+"why": "andare شاذ في المستقبل: andranno مع loro."
+}
+]
+},
+{
+"id": "it-gram-possessivi",
+"lv": "A1",
+"title": "ضمائر الملكية (mio, tuo, suo…)",
+"summary": "زي my/your/his في الإنجليزي، بس في الإيطالي بتاخد أداة التعريف قبلها في أغلب الحالات: il mio libro.",
+"blocks": [
+[
+"h",
+"الضمائر"
+],
+[
+"t",
+[
+[
+"الضمير",
+"مذكر مفرد",
+"مؤنث مفرد",
+"جمع"
+],
+[
+"أنا",
+"mio",
+"mia",
+"miei / mie"
+],
+[
+"إنت",
+"tuo",
+"tua",
+"tuoi / tue"
+],
+[
+"هو / هي",
+"suo",
+"sua",
+"suoi / sue"
+],
+[
+"إحنا",
+"nostro",
+"nostra",
+"nostri / nostre"
+],
+[
+"إنتو",
+"vostro",
+"vostra",
+"vostri / vostre"
+],
+[
+"هم",
+"loro",
+"loro",
+"loro"
+]
+]
+],
+[
+"p",
+"لازم تطابق الاسم اللي بعدها، مش الشخص اللي بيملك: «mia madre» (أمي) و«mio padre» (أبويا)."
+],
+[
+"h",
+"استثناء مهم"
+],
+[
+"p",
+"مع أفراد العيلة المفرد (madre, padre, fratello, sorella) بنشيل الأداة: «mia sorella» مش «la mia sorella». لكن مع loro بنرجعها: «la loro sorella»."
+],
+[
+"ex",
+[
+[
+"Il mio libro è qui.",
+"كتابي هنا."
+],
+[
+"Mia sorella studia.",
+"أختي بتدرس."
+],
+[
+"I nostri amici arrivano.",
+"أصحابنا بيوصلوا."
+],
+[
+"La loro casa è grande.",
+"بيتهم كبير."
+]
+]
+]
+],
+"ex": [
+{
+"q": "___ libro è nuovo. (أنا)",
+"opts": [
+"Il mio",
+"Mio",
+"La mia",
+"Il mia"
+],
+"a": 0,
+"why": "libro مذكر، والأداة بترجع مع الضمير: il mio."
+},
+{
+"q": "___ sorella è qui. (أنا)",
+"opts": [
+"Mia",
+"La mia",
+"Il mio",
+"Mio"
+],
+"a": 0,
+"why": "مع أفراد العيلة المفرد بنشيل الأداة: mia sorella."
+},
+{
+"q": "___ casa è grande. (هم)",
+"opts": [
+"La loro",
+"Loro",
+"Il loro",
+"Le loro"
+],
+"a": 0,
+"why": "casa مؤنث مفرد، والأداة بترجع مع loro: la loro."
+}
+]
+},
+{
+"id": "it-gram-numeri",
+"lv": "A1",
+"title": "الأرقام فوق المية والتواريخ",
+"summary": "بعد المية الأرقام بتتكتب كلمة واحدة: cento + الرقم. والألف (mille) مش بتاخد جمع.",
+"blocks": [
+[
+"h",
+"الأرقام"
+],
+[
+"t",
+[
+[
+"الرقم",
+"بالإيطالي",
+"ملاحظة"
+],
+[
+"100",
+"cento",
+""
+],
+[
+"101",
+"centouno",
+"cento + uno"
+],
+[
+"200",
+"duecento",
+"الرقم + cento"
+],
+[
+"1.000",
+"mille",
+"مش آلاف في المفرد"
+],
+[
+"2.000",
+"duemila",
+"mille → mila في الجمع"
+],
+[
+"1.000.000",
+"un milione",
+"بياخد di قبل الاسم"
+]
+]
+],
+[
+"h",
+"التواريخ"
+],
+[
+"p",
+"التاريخ بيستخدم الأرقام ماعدا الأول: «il primo gennaio» (١ يناير)، وبعدها «il due marzo» (٢ مارس) من غير primo."
+],
+[
+"ex",
+[
+[
+"Ci sono duecento persone.",
+"فيه ميتين شخص."
+],
+[
+"Costa mille euro.",
+"بيكلف ألف يورو."
+],
+[
+"Oggi è il primo dicembre.",
+"النهاردة ١ ديسمبر."
+]
+]
+]
+],
+"ex": [
+{
+"q": "150 = ___",
+"opts": [
+"centocinquanta",
+"centocinquando",
+"cento cinquanta"
+],
+"a": 0,
+"why": "cento + cinquanta = centocinquanta كلمة واحدة."
+},
+{
+"q": "2.000 = ___",
+"opts": [
+"duemila",
+"duemille",
+"due mila"
+],
+"a": 0,
+"why": "mille بيبقى mila في الجمع: duemila."
+},
+{
+"q": "1 يناير = il ___ gennaio",
+"opts": [
+"primo",
+"uno",
+"un"
+],
+"a": 0,
+"why": "أول يوم في الشهر بياخد primo."
+}
+]
+}
+]

@@ -1,0 +1,166 @@
+[
+{
+"id": "it-l-a2-stazione",
+"title": "في محطة القطار",
+"intro": "حوار في المحطة: تذكرة، تأخير، ورصيف. اسمعه مرة عادي ومرة بطيء، وبعدين جاوب.",
+"lv": "A2",
+"full": "it-l-a2-stazione-full",
+"lines": [
+{
+"es": "Buongiorno, vorrei un biglietto per Firenze.",
+"ar": "صباح الخير، عايز تذكرة لفيرينزي.",
+"a": "it-l-a2-stazione-1",
+"s": "it-l-a2-stazione-1-slow"
+},
+{
+"es": "Solo andata o andata e ritorno?",
+"ar": "اتجاه واحد ولا رايح جاي؟",
+"a": "it-l-a2-stazione-2",
+"s": "it-l-a2-stazione-2-slow"
+},
+{
+"es": "Solo andata. A che ora parte il prossimo treno?",
+"ar": "اتجاه واحد. القطر الجاي بيقوم الساعة كام؟",
+"a": "it-l-a2-stazione-3",
+"s": "it-l-a2-stazione-3-slow"
+},
+{
+"es": "Parte alle dieci e venti, ma oggi c è un ritardo di venti minuti.",
+"ar": "بيقوم الساعة عشرة وتلت، بس النهاردة فيه تأخير عشرين دقيقة.",
+"a": "it-l-a2-stazione-4",
+"s": "it-l-a2-stazione-4-slow"
+},
+{
+"es": "Da quale binario parte?",
+"ar": "بيقوم من رصيف كام؟",
+"a": "it-l-a2-stazione-5",
+"s": "it-l-a2-stazione-5-slow"
+},
+{
+"es": "Dal binario quattro. Sono ventidue euro.",
+"ar": "من الرصيف أربعة. الحساب اتنين وعشرين يورو.",
+"a": "it-l-a2-stazione-6",
+"s": "it-l-a2-stazione-6-slow"
+}
+],
+"qs": [
+{
+"q": "العميل عايز تذكرة لفين؟",
+"opts": [
+"فيرينزي",
+"روما",
+"ميلانو"
+],
+"a": 0,
+"why": "بيقول «un biglietto per Firenze»."
+},
+{
+"q": "التذكرة اتجاه واحد ولا رايح جاي؟",
+"opts": [
+"اتجاه واحد",
+"رايح جاي",
+"مش واضح"
+],
+"a": 0,
+"why": "بيقول «Solo andata» يعني اتجاه واحد."
+},
+{
+"q": "فيه إيه النهاردة في القطر؟",
+"opts": [
+"تأخير عشرين دقيقة",
+"إلغاء",
+"تغيير رصيف"
+],
+"a": 0,
+"why": "«c è un ritardo di venti minuti»."
+},
+{
+"q": "الحساب كام؟",
+"opts": [
+"اتنين وعشرين يورو",
+"عشرين يورو",
+"تلاتين يورو"
+],
+"a": 0,
+"why": "«Sono ventidue euro»."
+}
+]
+},
+{
+"id": "it-l-a2-medico",
+"title": "مكالمة للدكتور",
+"intro": "مكالمة قصيرة مع الاستقبال في عيادة. لاحظ الأفعال في الماضي والمواعيد.",
+"lv": "A2",
+"full": "it-l-a2-medico-full",
+"lines": [
+{
+"es": "Studio medico, buongiorno.",
+"ar": "عيادة الدكتور، صباح الخير.",
+"a": "it-l-a2-medico-1",
+"s": "it-l-a2-medico-1-slow"
+},
+{
+"es": "Buongiorno, vorrei prendere un appuntamento.",
+"ar": "صباح الخير، عايز آخد ميعاد.",
+"a": "it-l-a2-medico-2",
+"s": "it-l-a2-medico-2-slow"
+},
+{
+"es": "Certo. Ha già la ricetta del medico?",
+"ar": "أكيد. معاك روشتة الدكتور خلاص؟",
+"a": "it-l-a2-medico-3",
+"s": "it-l-a2-medico-3-slow"
+},
+{
+"es": "Sì, l ho presa ieri.",
+"ar": "أيوه، خدتها إمبارح.",
+"a": "it-l-a2-medico-4",
+"s": "it-l-a2-medico-4-slow"
+},
+{
+"es": "Perfetto. Le va bene giovedì alle cinque?",
+"ar": "تمام. يناسبك الخميس الساعة خمسة؟",
+"a": "it-l-a2-medico-5",
+"s": "it-l-a2-medico-5-slow"
+},
+{
+"es": "Sì, va bene. Grazie mille.",
+"ar": "أيوه، مناسب. شكرًا جزيلًا.",
+"a": "it-l-a2-medico-6",
+"s": "it-l-a2-medico-6-slow"
+}
+],
+"qs": [
+{
+"q": "المتكلم عايز إيه؟",
+"opts": [
+"ميعاد",
+"دوا",
+"تحليل"
+],
+"a": 0,
+"why": "«vorrei prendere un appuntamento» يعني عايز ميعاد."
+},
+{
+"q": "خد الروشتة إمتى؟",
+"opts": [
+"إمبارح",
+"النهاردة",
+"الأسبوع اللي فات"
+],
+"a": 0,
+"why": "«l ho presa ieri» يعني خدتها إمبارح."
+},
+{
+"q": "الميعاد يوم إيه؟",
+"opts": [
+"الخميس الساعة خمسة",
+"الجمعة الساعة ستة",
+"الخميس الساعة تمانية"
+],
+"a": 0,
+"why": "«giovedì alle cinque»."
+}
+]
+}
+]

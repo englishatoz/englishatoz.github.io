@@ -1,0 +1,38 @@
+[
+{
+"id": "it-w-a2-email",
+"title": "اكتب إيميل قصير لصاحبك",
+"intro": "اكتب ٥ أو ٦ جمل لصاحبك عن رحلة عملتها: رحت فين، مع مين، عملت إيه، ورأيك في الرحلة. استخدم الماضي.",
+"lv": "A2",
+"model": [
+[
+"Ciao Ahmed, come stai? Il mese scorso sono andato ad Alessandria con mia sorella. Abbiamo preso il treno la mattina e siamo arrivati in due ore. Abbiamo visitato il museo e abbiamo mangiato pesce vicino al mare. Il tempo era bello ma faceva caldo. È stata una bella giornata e vorrei tornare. A presto, Karim.",
+"أهلاً أحمد، عامل إيه؟ الشهر اللي فات رحت إسكندرية مع أختي. خدنا القطار الصبح ووصلنا في ساعتين. زرنا المتحف وأكلنا سمك قريب من البحر. الجو كان حلو بس كان حر. كانت يوم حلو وأتمنى أرجع. قريب، كريم."
+]
+],
+"checks": [
+"فيه تحية في الأول وسلام في الآخر",
+"استخدمت الماضي (passato prossimo) للأحداث",
+"قولت رحت فين ومع مين",
+"فيه جملة رأي في الآخر"
+]
+},
+{
+"id": "it-w-a2-reclamo",
+"title": "اكتب شكوى قصيرة",
+"intro": "طلبت حاجة أونلاين ووصلت متأخرة وبها عيب. اكتب ٥ جمل: تعرّف نفسك، تقول المشكلة، وتطلب حل.",
+"lv": "A2",
+"model": [
+[
+"Buongiorno, mi chiamo Karim Mostafa e ho ordinato una lampada il 3 maggio, numero d ordine 4821. Il pacco è arrivato con una settimana di ritardo e la lampada è rotta. Ho allegato una foto. Vorrei un rimborso o una sostituzione. Resto in attesa di una risposta. Cordiali saluti, Karim Mostafa.",
+"صباح الخير، اسمي كريم مصطفى وطلبت لمبة يوم ٣ مايو، رقم الأوردر ٤٨٢١. الباكو وصل متأخر أسبوع واللمبة مكسورة. رفقت صورة. عايز استرداد فلوس أو بديل. مستني رد. تحياتي، كريم مصطفى."
+]
+],
+"checks": [
+"فيه اسمك ورقم الأوردر",
+"شرحت المشكلة بحياد من غير تعصب",
+"طلبت حل واضح (استرداد أو بديل)",
+"قفلت بتحية رسمية"
+]
+}
+]

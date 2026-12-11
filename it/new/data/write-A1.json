@@ -1,0 +1,38 @@
+[
+{
+"id": "it-w-a1-presentati",
+"title": "اكتب ٥ جمل عن نفسك",
+"intro": "اكتب اسمك، بلدك، شغلك، حاجة بتحبها، وحاجة بتعملها كل يوم. استخدم الأفعال اللي اتعلمتها: mi chiamo, sono, vivo, lavoro, mi piace.",
+"lv": "A1",
+"model": [
+[
+"Mi chiamo Karim. Sono egiziano e vivo al Cairo. Lavoro in un ufficio. Mi piace molto la musica. Ogni giorno studio italiano un'ora.",
+"اسمي كريم. أنا مصري وساكن في القاهرة. بشتغل في مكتب. بحب المزيكا جدًا. كل يوم بذاكر إيطالي ساعة."
+]
+],
+"checks": [
+"كل جملة فيها فعل",
+"استخدمت mi chiamo و vivo صح",
+"فيه جملة عن حاجة بتحبها",
+"فيه جملة عن حاجة بتعملها كل يوم"
+]
+},
+{
+"id": "it-w-a1-giornata",
+"title": "اكتب عن يومك",
+"intro": "اكتب ٦ جمل عن يوم عادي عندك: بتصحى امتى، بتفطر إيه، بتروح فين، بتاكل امتى، وبتعمل إيه بالليل.",
+"lv": "A1",
+"model": [
+[
+"Mi sveglio alle sei e mezzo. Faccio colazione con latte e pane. Vado al lavoro in autobus. Mangio alle due. La sera torno a casa e guardo un film. Dormo alle undici.",
+"بصحى الساعة ستة ونص. بفطر لبن وعيش. بروح الشغل بالأتوبيس. بأكل الساعة اتنين. بالليل برجع البيت وبتفرج على فيلم. بنام الساعة حداشر."
+]
+],
+"checks": [
+"استخدمت أفعال -are و -ere و -ire",
+"فيه أوقات (alle sei…)",
+"الترتيب منطقي من الصبح للّيل",
+"مفيش خلط بين essere و avere"
+]
+}
+]

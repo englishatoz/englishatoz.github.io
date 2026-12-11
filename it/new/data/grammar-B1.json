@@ -1,0 +1,2021 @@
+[
+{
+"id": "it-b1-congiuntivo-presente",
+"lv": "B1",
+"title": "صيغة الشرط/الرغبة (congiuntivo presente)",
+"summary": "مش زمن، ده «مزاج» الفعل. بنستخدمه بعد أفعال الرأي والرغبة والشك: penso che…, spero che…, è importante che…",
+"blocks": [
+[
+"h",
+"التصريف: parlare (إنه يتكلم)"
+],
+[
+"t",
+[
+[
+"الضمير",
+"parlare",
+"prendere",
+"dormire"
+],
+[
+"che io",
+"parli",
+"prenda",
+"dorma"
+],
+[
+"che tu",
+"parli",
+"prenda",
+"dorma"
+],
+[
+"che lui / lei",
+"parli",
+"prenda",
+"dorma"
+],
+[
+"che noi",
+"parliamo",
+"prendiamo",
+"dormiamo"
+],
+[
+"che voi",
+"parliate",
+"prendiate",
+"dormiate"
+],
+[
+"che loro",
+"parlino",
+"prendano",
+"dormano"
+]
+]
+],
+[
+"p",
+"لاحظ: نفس الشكل لـ io و tu و lui في معظم الأفعال، وده اللي بيخليه سهل."
+],
+[
+"h",
+"أفعال شاذة مهمة"
+],
+[
+"t",
+[
+[
+"الفعل",
+"che io",
+"المعنى"
+],
+[
+"essere",
+"sia",
+"أكون"
+],
+[
+"avere",
+"abbia",
+"يكون عندي"
+],
+[
+"andare",
+"vada",
+"أروح"
+],
+[
+"fare",
+"faccia",
+"أعمل"
+],
+[
+"venire",
+"venga",
+"أجي"
+],
+[
+"potere",
+"possa",
+"أقدر"
+],
+[
+"dovere",
+"debba",
+"لازم"
+],
+[
+"sapere",
+"sappia",
+"أعرف"
+],
+[
+"stare",
+"stia",
+"أكون / أفضل"
+]
+]
+],
+[
+"h",
+"إمتى نستخدمه"
+],
+[
+"p",
+"بعد أفعال الرأي: «Penso che sia giusto» (أظن إنه صح). وبعد الرغبة: «Spero che venga» (أتمنى إنه ييجي). وبعد التعبيرات: «È importante che tu studi» (مهم إنك تذاكر). وبعد بعض الروابط: «benché», «affinché»."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Penso che il corso sia utile.",
+"أظن إن الكورس مفيد."
+],
+[
+"Spero che tu stia bene.",
+"أتمنى إنك تكون كويس."
+],
+[
+"È meglio che andiamo adesso.",
+"الأحسن إننا نمشي دلوقتي."
+],
+[
+"Non credo che abbiano ragione.",
+"مش أظن إنهم معاهم حق."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Penso che lui ___ ragione. (avere)",
+"opts": [
+"abbia",
+"ha",
+"avrebbe"
+],
+"a": 0,
+"why": "بعد penso che بنستخدم congiuntivo: abbia."
+},
+{
+"q": "Spero che tu ___ venire. (potere)",
+"opts": [
+"possa",
+"puoi",
+"potresti"
+],
+"a": 0,
+"why": "potere في congiuntivo مع tu: possa."
+},
+{
+"q": "È importante che voi ___ attenti. (essere)",
+"opts": [
+"siate",
+"siete",
+"sareste"
+],
+"a": 0,
+"why": "essere في congiuntivo مع voi: siate."
+},
+{
+"q": "Non credo che loro ___ a casa. (essere)",
+"opts": [
+"siano",
+"sono",
+"saranno"
+],
+"a": 0,
+"why": "مع loro: siano."
+},
+{
+"q": "Voglio che tu ___ la verità. (dire)",
+"opts": [
+"dica",
+"dici",
+"dirai"
+],
+"a": 0,
+"why": "dire في congiuntivo: dica."
+}
+]
+},
+{
+"id": "it-b1-congiuntivo-passato",
+"lv": "B1",
+"title": "congiuntivo passato (إنه كان…)",
+"summary": "لما الكلام عن حاجة خلصت، congiuntivo بياخد الشكل المركب: abbia parlato / sia andato.",
+"blocks": [
+[
+"h",
+"الشكل"
+],
+[
+"p",
+"avere أو essere في congiuntivo + اسم المفعول: «che io abbia parlato» (إني اتكلمت)، «che lei sia partita» (إنها سافرت)."
+],
+[
+"h",
+"أمثلة للمقارنة"
+],
+[
+"t",
+[
+[
+"المضارع",
+"الماضي",
+"المعنى"
+],
+[
+"Penso che sia a casa.",
+"Penso che sia stato a casa.",
+"أظن إنه كان في البيت."
+],
+[
+"Spero che venga.",
+"Spero che sia venuto.",
+"أتمنى إنه كان جه."
+],
+[
+"Credo che lavori.",
+"Credo che abbia lavorato.",
+"أعتقد إنه كان اشتغل."
+]
+]
+],
+[
+"h",
+"إمتى نستخدمه"
+],
+[
+"p",
+"لما الفعل اللي بعد «che» بيحصل قبل الكلام: «Penso che abbia perso il treno» (أظن إنه كان فاته القطر). لو الفعل بعد أو معاصر بنستخدم congiuntivo presente."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Credo che siano già partiti.",
+"أعتقد إنهم سافروا خلاص."
+],
+[
+"Spero che abbiate capito.",
+"أتمنى إنكم فهمتوا."
+],
+[
+"Penso che non abbia sentito.",
+"أظن إنه مسمعش."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Penso che lei ___ già. (partire)",
+"opts": [
+"sia partita",
+"è partita",
+"parta"
+],
+"a": 0,
+"why": "ماضي مع essere و مؤنث: sia partita."
+},
+{
+"q": "Credo che loro ___ tutto. (capire)",
+"opts": [
+"abbiano capito",
+"hanno capito",
+"capiscano"
+],
+"a": 0,
+"why": "ماضي مع avere: abbiano capito."
+},
+{
+"q": "Spero che tu ___ bene. (dormire)",
+"opts": [
+"abbia dormito",
+"hai dormito",
+"dorma"
+],
+"a": 0,
+"why": "ماضي: abbia dormito."
+},
+{
+"q": "Penso che lui non ___ il messaggio. (vedere)",
+"opts": [
+"abbia visto",
+"ha visto",
+"veda"
+],
+"a": 0,
+"why": "abbia visto."
+},
+{
+"q": "È possibile che ___ un errore. (essere)",
+"opts": [
+"sia stato",
+"è stato",
+"sia"
+],
+"a": 0,
+"why": "ماضي: sia stato."
+}
+]
+},
+{
+"id": "it-b1-ipotetico-2",
+"lv": "B1",
+"title": "الشرط من النوع التاني والتالت",
+"summary": "النوع التاني: خيال في الحاضر (se + congiuntivo imperfetto + condizionale). النوع التالت: خيال في الماضي (se + congiuntivo trapassato + condizionale passato).",
+"blocks": [
+[
+"h",
+"المقارنة"
+],
+[
+"t",
+[
+[
+"النوع",
+"الشرط",
+"الجواب",
+"المعنى"
+],
+[
+"1 (ممكن)",
+"Se ho tempo",
+"vengo",
+"لو عندي وقت، هاجي"
+],
+[
+"2 (خيال حاضر)",
+"Se avessi tempo",
+"verrei",
+"لو كان عندي وقت، كنت جيت"
+],
+[
+"3 (خيال ماضي)",
+"Se avessi avuto tempo",
+"sarei venuto",
+"لو كان عندي وقت، كنت جيت (ساعتها)"
+]
+]
+],
+[
+"h",
+"تصريف congiuntivo imperfetto"
+],
+[
+"t",
+[
+[
+"الضمير",
+"parlare",
+"essere",
+"avere"
+],
+[
+"che io",
+"parlassi",
+"fossi",
+"avessi"
+],
+[
+"che tu",
+"parlassi",
+"fossi",
+"avessi"
+],
+[
+"che lui / lei",
+"parlasse",
+"fosse",
+"avesse"
+],
+[
+"che noi",
+"parlassimo",
+"fossimo",
+"avessimo"
+],
+[
+"che voi",
+"parlaste",
+"foste",
+"aveste"
+],
+[
+"che loro",
+"parlassero",
+"fossero",
+"avessero"
+]
+]
+],
+[
+"h",
+"خد بالك"
+],
+[
+"p",
+"في النوع التالت الجواب بياخد condizionale passato: «sarei venuto» أو «avrei parlato». ومينفعش تخلط: «Se avrei tempo» غلط."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Se fossi ricco, comprerei una casa.",
+"لو كنت غني، كنت اشتريت بيت."
+],
+[
+"Se avessi studiato, avrei superato l esame.",
+"لو كنت ذاكرت، كنت عدّيت الامتحان."
+],
+[
+"Se potessi, partirei domani.",
+"لو أقدر، كنت سافرت بكرة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Se ___ ricco, viaggerei. (essere)",
+"opts": [
+"fossi",
+"sono",
+"ero"
+],
+"a": 0,
+"why": "النوع التاني: congiuntivo imperfetto: fossi."
+},
+{
+"q": "Se avessi studiato, ___ l esame. (superare)",
+"opts": [
+"avrei superato",
+"superavo",
+"supererei"
+],
+"a": 0,
+"why": "النوع التالت: condizionale passato."
+},
+{
+"q": "Se ___ tempo, verrei. (avere)",
+"opts": [
+"avessi",
+"ho",
+"avrei"
+],
+"a": 0,
+"why": "avessi + verrei."
+},
+{
+"q": "Se fosse partito prima, ___ in tempo. (arrivare)",
+"opts": [
+"sarebbe arrivato",
+"arrivava",
+"arriverebbe"
+],
+"a": 0,
+"why": "ماضي: sarebbe arrivato."
+},
+{
+"q": "Se potessi scegliere, ___ qui. (restare)",
+"opts": [
+"resterei",
+"restavo",
+"sarei restato"
+],
+"a": 0,
+"why": "النوع التاني: condizionale presente."
+}
+]
+},
+{
+"id": "it-b1-trapassato",
+"lv": "B1",
+"title": "الماضي الأسبق (trapassato prossimo)",
+"summary": "لما تحكي عن حاجة حصلت قبل حاجة تانية في الماضي: «avevo già mangiato quando è arrivato».",
+"blocks": [
+[
+"h",
+"الشكل"
+],
+[
+"p",
+"imperfetto من avere/essere + اسم المفعول: «avevo parlato» (كنت اتكلمت)، «ero andato» (كنت رحت)."
+],
+[
+"h",
+"إمتى نستخدمه"
+],
+[
+"p",
+"لحدث أقدم من حدث ماضي تاني: «Quando sono arrivato, lui era già uscito» (لما وصلت، كان خرج خلاص). وللحكايات: «Non avevo mai visto il mare prima di allora»."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Avevo già mangiato.",
+"كنت أكلت خلاص."
+],
+[
+"Era già partita quando ho chiamato.",
+"كانت سافرت لما كلمت."
+],
+[
+"Non avevamo mai visto Roma.",
+"عمّرنا ما شوفنا روما قبل كده."
+],
+[
+"Dopo che ebbe finito, uscì. (رسمي)",
+"بعد ما خلص، خرج."
+]
+]
+],
+[
+"h",
+"خد بالك"
+],
+[
+"p",
+"في الكلام اليومي الإيطالي كتير بيستبدلوه بـ passato prossimo: «Quando sono arrivato, lui era già uscito» أو «…lui è già uscito». الاتنين مفهومين."
+]
+],
+"ex": [
+{
+"q": "Quando sono arrivato, lui ___ già ___. (uscire)",
+"opts": [
+"era uscito",
+"è uscito",
+"usciva"
+],
+"a": 0,
+"why": "حدث أقدم = trapassato: era uscito."
+},
+{
+"q": "Non ___ mai visto un film così. (avere)",
+"opts": [
+"avevo",
+"ho",
+"avrei"
+],
+"a": 0,
+"why": "avevo visto = كنت شفت."
+},
+{
+"q": "Era stanco perché ___ molto. (lavorare)",
+"opts": [
+"aveva lavorato",
+"ha lavorato",
+"lavorava"
+],
+"a": 0,
+"why": "سبب أقدم: aveva lavorato."
+},
+{
+"q": "Quando ho chiamato, lei ___ già ___. (partire)",
+"opts": [
+"era partita",
+"è partita",
+"partiva"
+],
+"a": 0,
+"why": "era partita."
+},
+{
+"q": "___ già finito il lavoro prima delle sei. (avere)",
+"opts": [
+"Avevo",
+"Ho",
+"Avrò"
+],
+"a": 0,
+"why": "Avevo finito."
+}
+]
+},
+{
+"id": "it-b1-passivo",
+"lv": "B1",
+"title": "المبني للمجهول (passivo)",
+"summary": "«الكتاب اتكتب» بدل «الكاتب كتب الكتاب». بنستخدم essere + اسم المفعول، والفاعل بيبقى بـ da.",
+"blocks": [
+[
+"h",
+"الشكل"
+],
+[
+"t",
+[
+[
+"المبني للمعلوم",
+"المبني للمجهول",
+"المعنى"
+],
+[
+"Marco scrive il libro.",
+"Il libro è scritto da Marco.",
+"الكتاب مكتوب من ماركو."
+],
+[
+"Hanno costruito la casa.",
+"La casa è stata costruita.",
+"البيت اتبنى."
+],
+[
+"Vendono la macchina.",
+"La macchina è venduta.",
+"العربية بتتباع."
+]
+]
+],
+[
+"p",
+"الفعل essere بيتصرف حسب الزمن، واسم المفعول بيتطابق مع المبتدأ: «Le porte sono chiuse» (الأبواب مقفولة)، «Le lettere sono state spedite» (الجوابات اتبعتت)."
+],
+[
+"h",
+"بديل شائع: si passivante"
+],
+[
+"p",
+"في الكلام اليومي كتير بنستخدم «si»: «Qui si parla italiano» (هنا بيتكلموا إيطالي)، «Si vendono biglietti» (بيتبيع تذاكر)."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Il museo è stato aperto nel 1990.",
+"المتحف اتفتح سنة ١٩٩٠."
+],
+[
+"La cena è preparata da mia madre.",
+"العشا معمول من أمي."
+],
+[
+"Qui si parla inglese.",
+"هنا بيتكلموا إنجليزي."
+],
+[
+"I risultati saranno pubblicati domani.",
+"النتايج هتتنشر بكرة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "La lettera ___ da Marco. (scrivere)",
+"opts": [
+"è scritta",
+"ha scritto",
+"scrive"
+],
+"a": 0,
+"why": "passivo: è scritta."
+},
+{
+"q": "Il ponte ___ nel 2005. (costruire)",
+"opts": [
+"è stato costruito",
+"ha costruito",
+"costruiva"
+],
+"a": 0,
+"why": "ماضي مجهول: è stato costruito."
+},
+{
+"q": "Qui ___ biglietti. (vendere, si)",
+"opts": [
+"si vendono",
+"si vende",
+"vende"
+],
+"a": 0,
+"why": "si passivante مع جمع: si vendono."
+},
+{
+"q": "I documenti ___ domani. (spedire, futuro)",
+"opts": [
+"saranno spediti",
+"spediranno",
+"sono spediti"
+],
+"a": 0,
+"why": "مستقبل مجهول: saranno spediti."
+},
+{
+"q": "La porta ___ alle otto. (chiudere)",
+"opts": [
+"viene chiusa",
+"chiude",
+"ha chiuso"
+],
+"a": 0,
+"why": "viene chiusa = بتتقفل."
+}
+]
+},
+{
+"id": "it-b1-impersonale",
+"lv": "B1",
+"title": "si impersonale (الواحد / الناس)",
+"summary": "لما مش عايز تحدد مين: «In Italia si mangia bene» (في إيطاليا الواحد بياكل كويس).",
+"blocks": [
+[
+"h",
+"الشكل"
+],
+[
+"p",
+"si + الفعل في الغالب بالشكل المفرد: «si dice» (بيتقال)، «si può» (ممكن)، «si deve» (لازم). ولو الفعل بعده اسم جمع، الفعل بيبقى جمع: «Qui si vendono libri»."
+],
+[
+"h",
+"si impersonale مع الصفات"
+],
+[
+"p",
+"لو بتوصف نفسك بشكل عام، الصفة بتاخد الجمع المذكر: «Quando si è giovani, si è curiosi» (لما الواحد يبقى صغير، بيكون فضولي)."
+],
+[
+"h",
+"الفرق عن si passivante"
+],
+[
+"t",
+[
+[
+"الجملة",
+"النوع",
+"المعنى"
+],
+[
+"Si mangia alle otto.",
+"impersonale",
+"بيتاكل الساعة تمانية."
+],
+[
+"Si vendono biglietti.",
+"passivante",
+"بيتبيع تذاكر."
+],
+[
+"Non si può fumare.",
+"impersonale",
+"ممنوع التدخين."
+],
+[
+"Si cercano camerieri.",
+"passivante",
+"مطلوب جرسونية."
+]
+]
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"In questo bar si paga alla cassa.",
+"في البار ده الدفع على الكاشير."
+],
+[
+"Non si sa mai.",
+"الواحد ما يعرفش أبدًا."
+],
+[
+"Si dice che sia ricco.",
+"بيتقول إنه غني."
+]
+]
+]
+],
+"ex": [
+{
+"q": "In Italia ___ mangia bene.",
+"opts": [
+"si",
+"ci",
+"mi"
+],
+"a": 0,
+"why": "si impersonale: si mangia."
+},
+{
+"q": "Qui ___ biglietti. (vendere)",
+"opts": [
+"si vendono",
+"si vende",
+"vendono"
+],
+"a": 0,
+"why": "مع جمع: si vendono."
+},
+{
+"q": "Non ___ fumare qui.",
+"opts": [
+"si può",
+"si possono",
+"può"
+],
+"a": 0,
+"why": "si impersonale: si può."
+},
+{
+"q": "___ dice che vincerà lui.",
+"opts": [
+"Si",
+"Ci",
+"Lo"
+],
+"a": 0,
+"why": "Si dice che = بيتقال إن."
+},
+{
+"q": "Quando ___ è giovani, si sbaglia.",
+"opts": [
+"si",
+"ci",
+"loro"
+],
+"a": 0,
+"why": "si è giovani = لما الواحد يبقى صغير."
+}
+]
+},
+{
+"id": "it-b1-gerundio",
+"lv": "B1",
+"title": "gerundio (وهو بيعمل / من خلال)",
+"summary": "«mentre» مختصرة: gerundio بيوصف حاجة بتحصل في نفس الوقت، أو وسيلة لتحقيق حاجة.",
+"blocks": [
+[
+"h",
+"الشكل"
+],
+[
+"t",
+[
+[
+"الفعل",
+"gerundio",
+"المعنى"
+],
+[
+"parlare",
+"parlando",
+"وهو بيتكلم"
+],
+[
+"prendere",
+"prendendo",
+"وهو بياخد"
+],
+[
+"dormire",
+"dormendo",
+"وهو بينام"
+],
+[
+"fare",
+"facendo",
+"وهو بيعمل"
+],
+[
+"essere",
+"essendo",
+"وهو كائن / بما إنه"
+],
+[
+"avere",
+"avendo",
+"وهو عنده / بما إنه"
+]
+]
+],
+[
+"h",
+"الاستخدامات"
+],
+[
+"p",
+"1) التزامن: «Studio ascoltando la musica» (بذاكر وأنا بسمع مزيكا). 2) السبب: «Essendo stanco, sono andato a letto» (بما إني تعبان، نمت). 3) الوسيلة: «Si impara parlando» (الواحد بيتعلم بالكلام). 4) الاستمرار: «Sto lavorando» (أنا بشتغل دلوقتي)."
+],
+[
+"h",
+"خد بالك"
+],
+[
+"p",
+"gerundio بيتكلم عن نفس الفاعل: «Ho visto Marco uscendo» معناها إن أنا اللي خرجت، مش ماركو. لو الفاعل مختلف استخدم جملة تانية."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Sto studiando italiano.",
+"بذاكر إيطالي دلوقتي."
+],
+[
+"Ho imparato guardando film.",
+"اتعلمت وأنا بتفرج على أفلام."
+],
+[
+"Essendo tardi, sono tornato.",
+"بما إن الوقت اتأخر، رجعت."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Sto ___ un libro. (leggere)",
+"opts": [
+"leggendo",
+"leggo",
+"letto"
+],
+"a": 0,
+"why": "sto + gerundio: leggendo."
+},
+{
+"q": "___ stanco, sono rimasto a casa. (essere)",
+"opts": [
+"Essendo",
+"Sendo",
+"Ero"
+],
+"a": 0,
+"why": "gerundio di essere: essendo."
+},
+{
+"q": "Imparo l italiano ___ con gli amici. (parlare)",
+"opts": [
+"parlando",
+"parlo",
+"parlato"
+],
+"a": 0,
+"why": "الوسيلة: parlando."
+},
+{
+"q": "___ il caffè, ho letto il giornale. (bere)",
+"opts": [
+"Bevendo",
+"Bevo",
+"Bevuto"
+],
+"a": 0,
+"why": "تزامن: bevendo."
+},
+{
+"q": "Stanno ___ alla TV. (guardare)",
+"opts": [
+"guardando",
+"guardano",
+"guardato"
+],
+"a": 0,
+"why": "stanno + guardando."
+}
+]
+},
+{
+"id": "it-b1-relativi-composti",
+"lv": "B1",
+"title": "ضمائر الوصل المركبة (il quale, del quale)",
+"summary": "شكل رسمي وأدق من che: بيتطابق مع الاسم اللي بيرجع عليه، وبيبقى مفيد بعد حروف الجر.",
+"blocks": [
+[
+"h",
+"الأشكال"
+],
+[
+"t",
+[
+[
+"المفرد مذكر",
+"المفرد مؤنث",
+"الجمع مذكر",
+"الجمع مؤنث"
+],
+[
+"il quale",
+"la quale",
+"i quali",
+"le quali"
+]
+]
+],
+[
+"p",
+"مع حروف الجر: «del quale» (اللي عنه)، «al quale» (اللي ليه)، «con la quale» (اللي معاها)، «per i quali» (اللي عشانهم)."
+],
+[
+"h",
+"الفرق عن che و cui"
+],
+[
+"p",
+"«che» ثابتة وبتستخدم للفاعل والمفعول. «cui» بعد حروف الجر. «il quale» أدق وبيبان أكتر في الكتابة، ومهم لما تحتاج توضح مين المقصود: «Ho parlato con la madre di Luca, la quale lavora qui» (كلمت أم لوكا، اللي بتشتغل هنا)."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"L uomo al quale ho parlato era gentile.",
+"الراجل اللي كلمته كان لطيف."
+],
+[
+"Le ragazze con le quali studio sono simpatiche.",
+"البنات اللي بذاكر معاهم لطيفين."
+],
+[
+"Il motivo per il quale sono qui è semplice.",
+"السبب اللي أنا هنا عشانه بسيط."
+]
+]
+]
+],
+"ex": [
+{
+"q": "La persona con ___ ho parlato è Marco.",
+"opts": [
+"la quale",
+"che",
+"chi"
+],
+"a": 0,
+"why": "بعد con ومع مفرد مؤنث: la quale."
+},
+{
+"q": "Gli amici per ___ ho lavorato sono partiti.",
+"opts": [
+"i quali",
+"che",
+"cui quali"
+],
+"a": 0,
+"why": "بعد per مع جمع مذكر: i quali."
+},
+{
+"q": "Il libro del ___ ti parlavo è qui.",
+"opts": [
+"quale",
+"che",
+"chi"
+],
+"a": 0,
+"why": "del quale."
+},
+{
+"q": "Le ragazze alle ___ ho scritto non hanno risposto.",
+"opts": [
+"quali",
+"che",
+"cui"
+],
+"a": 0,
+"why": "alle quali."
+},
+{
+"q": "L uomo ___ parla è mio padre.",
+"opts": [
+"che",
+"il quale stato",
+"cui"
+],
+"a": 0,
+"why": "فاعل من غير حرف جر: che."
+}
+]
+},
+{
+"id": "it-b1-congiunzioni",
+"lv": "B1",
+"title": "روابط بتطلب congiuntivo",
+"summary": "روابط زي benché، affinché، purché، a meno che، prima che — كلها بتفتح congiuntivo.",
+"blocks": [
+[
+"h",
+"الروابط"
+],
+[
+"t",
+[
+[
+"الرابط",
+"المعنى",
+"مثال"
+],
+[
+"benché / sebbene",
+"رغم إن",
+"Benché sia tardi, resto."
+],
+[
+"affinché / perché",
+"عشان",
+"Te lo dico affinché tu sappia."
+],
+[
+"purché",
+"بشرط إن",
+"Vengo purché tu ci sia."
+],
+[
+"a meno che",
+"إلا لو",
+"Non esco a meno che smetta di piovere."
+],
+[
+"prima che",
+"قبل ما",
+"Parto prima che arrivi lui."
+],
+[
+"nel caso in cui",
+"في حالة إن",
+"Nel caso in cui piova, resta."
+],
+[
+"senza che",
+"من غير ما",
+"È entrato senza che lo vedessi."
+]
+]
+],
+[
+"p",
+"كل الروابط دي بتطلب congiuntivo، لأنها بتتكلم عن حاجة مش مؤكدة أو متوقعة."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Benché sia stanco, continuo.",
+"رغم إني تعبان، بكمّل."
+],
+[
+"Parlo piano affinché capisca.",
+"بتكلم بالراحة عشان يفهم."
+],
+[
+"Esco a meno che non piova.",
+"هخرج إلا لو بتشتي."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Benché ___ tardi, resto. (essere)",
+"opts": [
+"sia",
+"è",
+"sarà"
+],
+"a": 0,
+"why": "benché + congiuntivo: sia."
+},
+{
+"q": "Parlo piano affinché tu ___ capire. (potere)",
+"opts": [
+"possa",
+"puoi",
+"potrai"
+],
+"a": 0,
+"why": "affinché + possa."
+},
+{
+"q": "Vengo purché tu ___ lì. (essere)",
+"opts": [
+"sia",
+"sei",
+"sarai"
+],
+"a": 0,
+"why": "purché + sia."
+},
+{
+"q": "Parto prima che lui ___ . (arrivare)",
+"opts": [
+"arrivi",
+"arriva",
+"arriverà"
+],
+"a": 0,
+"why": "prima che + congiuntivo: arrivi."
+},
+{
+"q": "Esco a meno che non ___ . (piovere)",
+"opts": [
+"piova",
+"piove",
+"pioverà"
+],
+"a": 0,
+"why": "a meno che + piova."
+}
+]
+},
+{
+"id": "it-b1-futuro-anteriore",
+"lv": "B1",
+"title": "futuro anteriore (هيكون خلّص)",
+"summary": "مستقبل مركب: للتعبير عن حاجة هتكون خلصت قبل حاجة تانية في المستقبل، أو تخمين عن الماضي.",
+"blocks": [
+[
+"h",
+"الشكل"
+],
+[
+"p",
+"futuro من avere/essere + اسم المفعول: «avrò finito» (هكون خلصت)، «sarò partito» (هكون سافرت)."
+],
+[
+"h",
+"الاستخدامات"
+],
+[
+"p",
+"1) قبل حاجة مستقبلية: «Quando arriverai, avrò già finito» (لما توصل، هكون خلصت خلاص). 2) تخمين عن الماضي: «Sarà andato via» (غالبًا هو مشي)."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Quando torni, avrò già mangiato.",
+"لما ترجع، هكون أكلت خلاص."
+],
+[
+"Saranno partiti alle sei.",
+"غالبًا سافروا الساعة ستة."
+],
+[
+"Dopo che avrò letto il libro, te lo presto.",
+"بعد ما أخلص الكتاب، هسلّفك إياه."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Quando arriverai, io ___ già ___. (finire)",
+"opts": [
+"avrò finito",
+"ho finito",
+"finirò"
+],
+"a": 0,
+"why": "futuro anteriore: avrò finito."
+},
+{
+"q": "Loro ___ già ___. (partire)",
+"opts": [
+"saranno partiti",
+"sono partiti",
+"partiranno"
+],
+"a": 0,
+"why": "saranno partiti."
+},
+{
+"q": "Dopo che ___ il lavoro, uscirò. (finire)",
+"opts": [
+"avrò finito",
+"finisco",
+"finirò"
+],
+"a": 0,
+"why": "dopo che + futuro anteriore."
+},
+{
+"q": "___ dimenticato le chiavi, probabilmente. (avere)",
+"opts": [
+"Avrà",
+"Ha",
+"Avrebbe"
+],
+"a": 0,
+"why": "تخمين: Avrà dimenticato."
+},
+{
+"q": "Entro domani ___ tutto. (leggere)",
+"opts": [
+"avrò letto",
+"leggo",
+"leggerò"
+],
+"a": 0,
+"why": "avrò letto = هكون قريت."
+}
+]
+},
+{
+"id": "it-b1-condizionale-passato",
+"lv": "B1",
+"title": "الشرطي الماضي (avrei fatto)",
+"summary": "«كنت هعمل» أو «كان المفروض أعمل». بيتكلم عن حاجة مكانتش حصلت.",
+"blocks": [
+[
+"h",
+"الشكل"
+],
+[
+"p",
+"condizionale من avere/essere + اسم المفعول: «avrei parlato» (كنت هتكلم)، «sarei andato» (كنت هروح)."
+],
+[
+"h",
+"الاستخدامات"
+],
+[
+"t",
+[
+[
+"الجملة",
+"المعنى"
+],
+[
+"Avrei voluto venire.",
+"كنت عايز أجي (ومجيتش)."
+],
+[
+"Sarei partito prima.",
+"كنت هسافر بدري."
+],
+[
+"Avresti dovuto dirmelo.",
+"كان المفروض تقولي."
+],
+[
+"Non l avrei mai detto.",
+"عمري ما كنت هقول كده."
+]
+]
+],
+[
+"h",
+"في الجمل الشرطية"
+],
+[
+"p",
+"مع se + congiuntivo trapassato: «Se avessi saputo, sarei venuto» (لو كنت عرفت، كنت جيت)."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Avrei preferito restare.",
+"كنت فضّلت أستنى."
+],
+[
+"Saremmo arrivati prima, ma c era traffico.",
+"كنا هنوصل بدري، بس كان فيه زحمة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "___ voluto venire, ma ero malato.",
+"opts": [
+"Avrei",
+"Ho",
+"Avrò"
+],
+"a": 0,
+"why": "condizionale passato: Avrei voluto."
+},
+{
+"q": "Se avessi tempo, ___ con te. (venire)",
+"opts": [
+"sarei venuto",
+"venivo",
+"verrò"
+],
+"a": 0,
+"why": "سابقة خيالية: sarei venuto."
+},
+{
+"q": "___ dovuto chiamare prima. (tu)",
+"opts": [
+"Avresti",
+"Hai",
+"Avrai"
+],
+"a": 0,
+"why": "Avresti dovuto = كان المفروض."
+},
+{
+"q": "Noi ___ partiti ieri, ma abbiamo perso il treno.",
+"opts": [
+"saremmo",
+"siamo",
+"saremo"
+],
+"a": 0,
+"why": "saremmo partiti."
+},
+{
+"q": "Non ___ mai immaginato una cosa simile.",
+"opts": [
+"avrei",
+"ho",
+"avrò"
+],
+"a": 0,
+"why": "Non avrei mai immaginato."
+}
+]
+},
+{
+"id": "it-b1-infinito-passato",
+"lv": "B1",
+"title": "المصدر الماضي (dopo aver fatto)",
+"summary": "«بعد ما عملت…» و«قبل ما أعمل…». شكل مختصر وبيوصل معنى واضح.",
+"blocks": [
+[
+"h",
+"الأشكال"
+],
+[
+"t",
+[
+[
+"الشكل",
+"المعنى",
+"مثال"
+],
+[
+"dopo aver fatto",
+"بعد ما عملت",
+"Dopo aver mangiato, sono uscito."
+],
+[
+"dopo essere andato",
+"بعد ما رحت",
+"Dopo essere arrivata, ha chiamato."
+],
+[
+"prima di fare",
+"قبل ما أعمل",
+"Prima di uscire, chiudi la porta."
+],
+[
+"senza aver fatto",
+"من غير ما أعمل",
+"È uscito senza aver pagato."
+],
+[
+"invece di fare",
+"بدل ما أعمل",
+"Invece di studiare, guarda la TV."
+]
+]
+],
+[
+"p",
+"لاحظ إن المصدر الماضي بيستخدم avere أو essere حسب الفعل، واسم المفعول بيتطابق مع الفاعل مع essere."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Dopo aver letto il libro, l ho prestato.",
+"بعد ما قريت الكتاب، سلّفته."
+],
+[
+"Prima di partire, controlla il biglietto.",
+"قبل ما تمشي، راجع التذكرة."
+],
+[
+"È entrato senza aver bussato.",
+"دخل من غير ما يخبط."
+]
+]
+]
+],
+"ex": [
+{
+"q": "___ aver mangiato, sono uscito.",
+"opts": [
+"Dopo",
+"Prima",
+"Senza"
+],
+"a": 0,
+"why": "Dopo aver mangiato = بعد ما أكلت."
+},
+{
+"q": "Prima di ___ , controlla tutto. (partire)",
+"opts": [
+"partire",
+"partito",
+"partendo"
+],
+"a": 0,
+"why": "prima di + المصدر."
+},
+{
+"q": "È uscita senza ___ salutato.",
+"opts": [
+"aver",
+"essere",
+"avere"
+],
+"a": 0,
+"why": "senza aver salutato."
+},
+{
+"q": "Invece di ___ , lavora. (studiare)",
+"opts": [
+"studiare",
+"studiato",
+"studia"
+],
+"a": 0,
+"why": "invece di + المصدر."
+},
+{
+"q": "Dopo ___ arrivata, ha chiamato.",
+"opts": [
+"essere",
+"aver",
+"avere"
+],
+"a": 0,
+"why": "مع فعل حركة: dopo essere arrivata."
+}
+]
+},
+{
+"id": "it-b1-causativi",
+"lv": "B1",
+"title": "fare / lasciare + مصدر (يخلّي حد يعمل)",
+"summary": "«Ho fatto riparare la macchina» = خليت حد يصلّح العربية. «Mi ha lasciato parlare» = سابني أتكلم.",
+"blocks": [
+[
+"h",
+"fare + مصدر"
+],
+[
+"t",
+[
+[
+"الجملة",
+"المعنى"
+],
+[
+"Faccio riparare la macchina.",
+"بخلّي حد يصلّح العربية."
+],
+[
+"Ho fatto pulire la casa.",
+"خلّيت البيت يتنضف."
+],
+[
+"Mi ha fatto aspettare.",
+"خلاني أستنى."
+],
+[
+"Ti faccio vedere le foto.",
+"هوريك الصور."
+]
+]
+],
+[
+"p",
+"الفاعل اللي بيعمل الفعل بيبقى مفعول مباشر أو بـ «da»: «Ho fatto riparare la macchina a Marco / da Marco» (خليت ماركو يصلّح العربية)."
+],
+[
+"h",
+"lasciare + مصدر"
+],
+[
+"p",
+"بمعنى «يسيب / يسمح»: «Lasciami parlare» (سيبني أتكلم)، «Non mi lasciano entrare» (مش بيسيبوني أدخل)."
+],
+[
+"h",
+"خد بالك"
+],
+[
+"p",
+"الضمائر بتقعد قبل fare: «Me lo fai vedere?» (توريني إياه؟) و«Gliel ho fatto capire» (خلّيته يفهم)."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Mi sono fatto tagliare i capelli.",
+"قصّيت شعري (عند حد)."
+],
+[
+"Lascia parlare lui.",
+"سيبه هو يتكلم."
+],
+[
+"Ci hanno fatto aspettare un ora.",
+"خلّونا نستنى ساعة."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Ho ___ riparare la macchina. (fare)",
+"opts": [
+"fatto",
+"faccio",
+"facendo"
+],
+"a": 0,
+"why": "Ho fatto riparare = خليت حد يصلح."
+},
+{
+"q": "___ parlare, per favore. (lasciare, tu)",
+"opts": [
+"Lasciami",
+"Mi lascio",
+"Lascio mi"
+],
+"a": 0,
+"why": "Lasciami parlare = سيبني أتكلم."
+},
+{
+"q": "Mi ha ___ aspettare due ore.",
+"opts": [
+"fatto",
+"facendo",
+"fa"
+],
+"a": 0,
+"why": "Mi ha fatto aspettare."
+},
+{
+"q": "___ vedere le foto? (a me, le foto)",
+"opts": [
+"Me le fai",
+"Mi le fai",
+"Me le fai vedere a"
+],
+"a": 0,
+"why": "Me le fai vedere."
+},
+{
+"q": "Non mi ___ entrare. (loro)",
+"opts": [
+"lasciano",
+"lascio",
+"lasciate"
+],
+"a": 0,
+"why": "Non mi lasciano entrare."
+}
+]
+},
+{
+"id": "it-b1-avverbi-mente",
+"lv": "B1",
+"title": "الظروف المنتهية بـ -mente",
+"summary": "من الصفة تعمل ظرف: lento ← lentamente. بيوصف الفعل مش الاسم.",
+"blocks": [
+[
+"h",
+"القاعدة"
+],
+[
+"t",
+[
+[
+"الصفة",
+"الظرف",
+"المعنى"
+],
+[
+"lento",
+"lentamente",
+"ببطء"
+],
+[
+"veloce",
+"velocemente",
+"بسرعة"
+],
+[
+"facile",
+"facilmente",
+"بسهولة"
+],
+[
+"difficile",
+"difficilmente",
+"بصعوبة"
+],
+[
+"tranquillo",
+"tranquillamente",
+"بهدوء"
+],
+[
+"vero",
+"veramente",
+"بجد"
+],
+[
+"totale",
+"totalmente",
+"بالكامل"
+]
+]
+],
+[
+"p",
+"الصفة اللي بتنتهي بـ -le أو -re بتاخد -mente على الشكل الكامل: facile ← facilmente، regolare ← regolarmente. والصفة اللي بتنتهي بـ -o بتاخد -a قبلها: lento ← lentamente."
+],
+[
+"h",
+"أشكال شاذة مهمة"
+],
+[
+"p",
+"bene (كويس)، male (وحش)، molto (كتير)، poco (قليل)، presto (بدرّي)، tardi (متأخر) — دي ظروف من غير -mente."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Parla lentamente, per favore.",
+"اتكلم ببطء، لو سمحت."
+],
+[
+"Ha risposto facilmente.",
+"رد بسهولة."
+],
+[
+"Veramente non lo sapevo.",
+"بجد ما كنتش أعرف."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Parla ___ , per favore. (lento)",
+"opts": [
+"lentamente",
+"lento",
+"lenti"
+],
+"a": 0,
+"why": "الظرف من lento: lentamente."
+},
+{
+"q": "Si capisce ___ . (facile)",
+"opts": [
+"facilmente",
+"facile",
+"facili"
+],
+"a": 0,
+"why": "facile ← facilmente."
+},
+{
+"q": "Ha risposto ___ . (tranquillo)",
+"opts": [
+"tranquillamente",
+"tranquillo",
+"tranquilla"
+],
+"a": 0,
+"why": "tranquillamente."
+},
+{
+"q": "___ non ci credo. (vero)",
+"opts": [
+"Veramente",
+"Vero",
+"Veri"
+],
+"a": 0,
+"why": "veramente = بجد."
+},
+{
+"q": "Lavora ___ . (veloce)",
+"opts": [
+"velocemente",
+"veloce",
+"veloci"
+],
+"a": 0,
+"why": "velocemente."
+}
+]
+},
+{
+"id": "it-b1-discorso-indiretto-2",
+"lv": "B1",
+"title": "الكلام غير المباشر: الأسئلة والأوامر",
+"summary": "إزاي تحكي سؤال حد أو أمره من غير ما تنقل كلامه حرفيًا.",
+"blocks": [
+[
+"h",
+"الأسئلة"
+],
+[
+"t",
+[
+[
+"مباشر",
+"غير مباشر",
+"المعنى"
+],
+[
+"«Dove abiti?»",
+"Mi ha chiesto dove abitavo.",
+"سألني ساكن فين."
+],
+[
+"«Vieni?»",
+"Mi ha chiesto se venivo.",
+"سألني لو هاجي."
+],
+[
+"«Che cosa vuoi?»",
+"Mi ha chiesto che cosa volevo.",
+"سألني عايز إيه."
+]
+]
+],
+[
+"p",
+"السؤال اللي جوابه أيوه/لأ بياخد «se». وأداة السؤال (dove, quando, come, perché) بتفضل زي ما هي، والفعل بيتحول للماضي."
+],
+[
+"h",
+"الأوامر"
+],
+[
+"t",
+[
+[
+"مباشر",
+"غير مباشر",
+"المعنى"
+],
+[
+"«Vieni!»",
+"Mi ha detto di venire.",
+"قالي أجي."
+],
+[
+"«Non andare!»",
+"Mi ha detto di non andare.",
+"قالي مروحش."
+],
+[
+"«Aspetta!»",
+"Mi ha chiesto di aspettare.",
+"طلب مني أستنى."
+]
+]
+],
+[
+"p",
+"الأمر بيتحول لـ «di + المصدر»، والنفي «di non + المصدر»."
+],
+[
+"h",
+"أمثلة"
+],
+[
+"ex",
+[
+[
+"Mi ha chiesto di chiudere la porta.",
+"طلب مني أقفل الباب."
+],
+[
+"Gli ho detto di non preoccuparsi.",
+"قولتله ما يقلقش."
+]
+]
+]
+],
+"ex": [
+{
+"q": "Mi ha chiesto ___ venivo.",
+"opts": [
+"se",
+"che",
+"di"
+],
+"a": 0,
+"why": "سؤال أيوه/لأ = se."
+},
+{
+"q": "Mi ha detto ___ aspettare.",
+"opts": [
+"di",
+"che",
+"se"
+],
+"a": 0,
+"why": "أمر = di + مصدر."
+},
+{
+"q": "Mi ha chiesto dove ___ . (abitare)",
+"opts": [
+"abitavo",
+"abito",
+"abiterò"
+],
+"a": 0,
+"why": "تحويل للماضي: abitavo."
+},
+{
+"q": "Gli ho detto ___ non partire.",
+"opts": [
+"di",
+"che",
+"se"
+],
+"a": 0,
+"why": "نفي الأمر = di non."
+},
+{
+"q": "Mi ha chiesto che cosa ___ . (volere)",
+"opts": [
+"volevo",
+"voglio",
+"vorrò"
+],
+"a": 0,
+"why": "volevo."
+}
+]
+}
+]

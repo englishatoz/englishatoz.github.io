@@ -1,0 +1,156 @@
+[
+{
+"id": "it-r-a2-viaggio",
+"title": "رحلة السنة اللي فاتت",
+"intro": "نص عن رحلة بالإيطالي الماضي (passato prossimo). اقراه مرة بسرعة، ومرة تانية وأنت بتدور على تفاصيل الأسئلة.",
+"lv": "A2",
+"a": "it-r-a2-viaggio",
+"s": "it-r-a2-viaggio-slow",
+"text": "L anno scorso sono andato in Sicilia con due amici. Abbiamo preso un treno notturno e siamo arrivati a Palermo la mattina presto. Il primo giorno abbiamo camminato molto e abbiamo mangiato un ottimo pesce vicino al porto. Il tempo era caldo ma c era vento. Il terzo giorno abbiamo noleggiato una macchina e siamo andati verso la costa. Purtroppo ha piovuto per due ore e siamo rimasti in macchina. Nonostante questo, è stata una bella vacanza e vorrei tornare il prossimo anno.",
+"gloss": [
+[
+"l anno scorso",
+"السنة اللي فاتت"
+],
+[
+"notturno",
+"بالليل"
+],
+[
+"abbiamo camminato",
+"مشينا"
+],
+[
+"noleggiato",
+"أجرنا"
+],
+[
+"purtroppo",
+"للأسف"
+],
+[
+"siamo rimasti",
+"قعدنا / فضلنا"
+]
+],
+"qs": [
+{
+"q": "راح فين؟",
+"opts": [
+"صقلية",
+"توسكانا",
+"سردينيا"
+],
+"a": 0,
+"why": "«sono andato in Sicilia»."
+},
+{
+"q": "راح مع مين؟",
+"opts": [
+"مع صاحبين",
+"لوحده",
+"مع أهله"
+],
+"a": 0,
+"why": "«con due amici» يعني مع صاحبين."
+},
+{
+"q": "أكلوا إيه أول يوم؟",
+"opts": [
+"سمك",
+"بيتزا",
+"مكرونة"
+],
+"a": 0,
+"why": "«abbiamo mangiato un ottimo pesce»."
+},
+{
+"q": "حصل إيه تالت يوم؟",
+"opts": [
+"شتّت ساعتين",
+"ضاعوا",
+"اتأخروا"
+],
+"a": 0,
+"why": "«ha piovuto per due ore» يعني شتّت ساعتين."
+}
+]
+},
+{
+"id": "it-r-a2-trasloco",
+"title": "رسالة عن شقة جديدة",
+"intro": "رسالة من صاحبك بيحكي عن انتقاله لشقة جديدة. لاحظ كلمات البيت والإيجار.",
+"lv": "A2",
+"a": "it-r-a2-trasloco",
+"s": "it-r-a2-trasloco-slow",
+"text": "Ciao Karim, come stai? Ti scrivo dalla mia nuova casa. Mi sono trasferito il mese scorso in un quartiere tranquillo, lontano dal centro. L appartamento è piccolo ma luminoso: c è una camera da letto, un soggiorno e un balcone con le piante. L affitto non è alto, però le spese del condominio sono care. Il problema più grande è l ascensore: è rotto da due settimane e abito al quinto piano. Se passi da Milano, vieni a trovarmi!",
+"gloss": [
+[
+"mi sono trasferito",
+"انتقلت"
+],
+[
+"luminoso",
+"منوّر"
+],
+[
+"però",
+"بس / لكن"
+],
+[
+"care",
+"غالية"
+],
+[
+"da due settimane",
+"من أسبوعين"
+],
+[
+"vieni a trovarmi",
+"تعالى زورني"
+]
+],
+"qs": [
+{
+"q": "انتقل إمتى؟",
+"opts": [
+"الشهر اللي فات",
+"السنة اللي فاتت",
+"الأسبوع اللي فات"
+],
+"a": 0,
+"why": "«il mese scorso» يعني الشهر اللي فات."
+},
+{
+"q": "الشقة عاملة إزاي؟",
+"opts": [
+"صغيرة بس منوّرة",
+"كبيرة وغالية",
+"قديمة وضلمة"
+],
+"a": 0,
+"why": "«piccolo ma luminoso»."
+},
+{
+"q": "أكبر مشكلة إيه؟",
+"opts": [
+"الأسانسير باظ",
+"الإيجار عالي",
+"مفيش بلكونة"
+],
+"a": 0,
+"why": "«l ascensore è rotto da due settimane»."
+},
+{
+"q": "ساكن في الدور الكام؟",
+"opts": [
+"الخامس",
+"التاني",
+"الأول"
+],
+"a": 0,
+"why": "«abito al quinto piano»."
+}
+]
+}
+]

@@ -1,0 +1,8675 @@
+{
+"lang": "it",
+"langName": "Italiano",
+"lv": "A2",
+"topics": [
+{
+"id": "it-a2-worklife",
+"title": "شغل وحياة A2 · 1",
+"desc": "كلمات الشغل والفلوس الرسمية.",
+"words": [
+{
+"es": "carriera",
+"pron": "كارّييرا",
+"pos": "اسم",
+"ar": "مسار مهني",
+"ex": "Voglio fare carriera.",
+"exar": "عايز أعمل مسار مهني.",
+"a": "carriera",
+"s": "voglio-fare-carriera"
+},
+{
+"es": "tirocinio",
+"pron": "تيروتشينيو",
+"pos": "اسم",
+"ar": "تدريب عملي",
+"ex": "Faccio un tirocinio in azienda.",
+"exar": "بعمل تدريب في شركة.",
+"a": "tirocinio",
+"s": "faccio-un-tirocinio-in-azienda"
+},
+{
+"es": "licenziarsi",
+"pron": "ليتشنزيارسي",
+"pos": "فعل",
+"ar": "يستقيل",
+"ex": "Si è licenziato ieri.",
+"exar": "استقال امبارح.",
+"a": "licenziarsi",
+"s": "si-e-licenziato-ieri"
+},
+{
+"es": "assumere",
+"pron": "أسّوميريه",
+"pos": "فعل",
+"ar": "يوظّف",
+"ex": "L azienda assume due persone.",
+"exar": "الشركة بتوظّف شخصين.",
+"a": "assumere",
+"s": "l-azienda-assume-due-persone"
+},
+{
+"es": "sindacato",
+"pron": "سينداكاتو",
+"pos": "اسم",
+"ar": "نقابة",
+"ex": "Il sindacato protesta.",
+"exar": "النقابة بتحتج.",
+"a": "sindacato",
+"s": "il-sindacato-protesta"
+},
+{
+"es": "tassa",
+"pron": "تاسّا",
+"pos": "اسم",
+"ar": "ضريبة",
+"ex": "Devo pagare le tasse.",
+"exar": "لازم أدفع الضرايب.",
+"a": "tassa",
+"s": "devo-pagare-le-tasse"
+},
+{
+"es": "fattura",
+"pron": "فاتّورا",
+"pos": "اسم",
+"ar": "فاتورة",
+"ex": "Mando la fattura via email.",
+"exar": "ببعت الفاتورة بالإيميل.",
+"a": "fattura",
+"s": "mando-la-fattura-via-email"
+},
+{
+"es": "scontrino",
+"pron": "سكونترينو",
+"pos": "اسم",
+"ar": "إيصال",
+"ex": "Vuole lo scontrino?",
+"exar": "عايز الإيصال؟",
+"a": "scontrino",
+"s": "vuole-lo-scontrino"
+},
+{
+"es": "budget",
+"pron": "بادجيت",
+"pos": "اسم",
+"ar": "ميزانية",
+"ex": "Il budget è limitato.",
+"exar": "الميزانية محدودة.",
+"a": "budget",
+"s": "il-budget-e-limitato"
+},
+{
+"es": "risparmio",
+"pron": "ريسپارميو",
+"pos": "اسم",
+"ar": "توفير",
+"ex": "Ho un po di risparmi.",
+"exar": "عندي شوية توفير.",
+"a": "risparmio",
+"s": "ho-un-po-di-risparmi"
+},
+{
+"es": "prestito",
+"pron": "بريستيتو",
+"pos": "اسم",
+"ar": "قرض",
+"ex": "Chiedo un prestito in banca.",
+"exar": "بطلب قرض من البنك.",
+"a": "prestito",
+"s": "chiedo-un-prestito-in-banca"
+},
+{
+"es": "mutuo",
+"pron": "موتوو",
+"pos": "اسم",
+"ar": "قرض عقاري",
+"ex": "Paghiamo il mutuo ogni mese.",
+"exar": "بندفع القرض العقاري كل شهر.",
+"a": "mutuo",
+"s": "paghiamo-il-mutuo-ogni-mese"
+},
+{
+"es": "assicurazione",
+"pron": "أسّيكوراتسيونِه",
+"pos": "اسم",
+"ar": "تأمين",
+"ex": "Ho l assicurazione della macchina.",
+"exar": "عندي تأمين العربية.",
+"a": "assicurazione",
+"s": "ho-l-assicurazione-della-macchina"
+},
+{
+"es": "disoccupato",
+"pron": "ديزوكّوباتو",
+"pos": "صفة",
+"ar": "عاطل",
+"ex": "È disoccupato da un anno.",
+"exar": "عاطل من سنة.",
+"a": "disoccupato",
+"s": "e-disoccupato-da-un-anno"
+}
+]
+},
+{
+"id": "it-a2-health",
+"title": "صحة A2 · 1",
+"desc": "كلمات المرض والدكتور.",
+"words": [
+{
+"es": "sintomo",
+"pron": "سينتومو",
+"pos": "اسم",
+"ar": "عَرَض",
+"ex": "La febbre è un sintomo.",
+"exar": "السخونية عَرَض.",
+"a": "sintomo",
+"s": "la-febbre-e-un-sintomo"
+},
+{
+"es": "tosse",
+"pron": "توسّيه",
+"pos": "اسم",
+"ar": "كحة",
+"ex": "Ho la tosse da tre giorni.",
+"exar": "عندي كحة من تلات أيام.",
+"a": "tosse",
+"s": "ho-la-tosse-da-tre-giorni"
+},
+{
+"es": "raffreddore",
+"pron": "رافريدّوريه",
+"pos": "اسم",
+"ar": "زكام",
+"ex": "Ho il raffreddore.",
+"exar": "عندي زكام.",
+"a": "raffreddore",
+"s": "ho-il-raffreddore"
+},
+{
+"es": "influenza",
+"pron": "إنفلوينزا",
+"pos": "اسم",
+"ar": "أنفلونزا",
+"ex": "Ho l influenza.",
+"exar": "عندي أنفلونزا.",
+"a": "influenza",
+"s": "ho-l-influenza"
+},
+{
+"es": "allergia",
+"pron": "ألّيرجيا",
+"pos": "اسم",
+"ar": "حساسية",
+"ex": "Ho un allergia ai gatti.",
+"exar": "عندي حساسية من القطط.",
+"a": "allergia",
+"s": "ho-un-allergia-ai-gatti"
+},
+{
+"es": "vaccino",
+"pron": "ڤاتشّينو",
+"pos": "اسم",
+"ar": "تطعيم",
+"ex": "Faccio il vaccino.",
+"exar": "باخد التطعيم.",
+"a": "vaccino",
+"s": "faccio-il-vaccino"
+},
+{
+"es": "ricetta",
+"pron": "ريتشتّا",
+"pos": "اسم",
+"ar": "روشتة",
+"ex": "Il medico scrive la ricetta.",
+"exar": "الدكتور بيكتب الروشتة.",
+"a": "ricetta",
+"s": "il-medico-scrive-la-ricetta"
+},
+{
+"es": "pillola",
+"pron": "بيلّولا",
+"pos": "اسم",
+"ar": "قرص",
+"ex": "Prendo una pillola al giorno.",
+"exar": "باخد قرص في اليوم.",
+"a": "pillola",
+"s": "prendo-una-pillola-al-giorno"
+},
+{
+"es": "analisi",
+"pron": "أناليزي",
+"pos": "اسم",
+"ar": "تحاليل",
+"ex": "Faccio le analisi del sangue.",
+"exar": "بعمل تحاليل دم.",
+"a": "analisi",
+"s": "faccio-le-analisi-del-sangue"
+},
+{
+"es": "visita",
+"pron": "ڤيزيتا",
+"pos": "اسم",
+"ar": "كشف / زيارة",
+"ex": "Ho una visita alle cinque.",
+"exar": "عندي كشف الساعة خمسة.",
+"a": "visita",
+"s": "ho-una-visita-alle-cinque"
+},
+{
+"es": "infermiere",
+"pron": "إنفيرمييرِه",
+"pos": "اسم",
+"ar": "ممرض",
+"ex": "L infermiere è gentile.",
+"exar": "الممرض لطيف.",
+"a": "infermiere",
+"s": "l-infermiere-e-gentile"
+},
+{
+"es": "pronto soccorso",
+"pron": "برونتو سوكّورسو",
+"pos": "تعبير",
+"ar": "طوارئ",
+"ex": "Andiamo al pronto soccorso.",
+"exar": "هنروح الطوارئ.",
+"a": "pronto-soccorso",
+"s": "andiamo-al-pronto-soccorso"
+},
+{
+"es": "guarire",
+"pron": "جواريريه",
+"pos": "فعل",
+"ar": "يشفى",
+"ex": "Spero di guarire presto.",
+"exar": "بتمنى أشفى بسرعة.",
+"a": "guarire",
+"s": "spero-di-guarire-presto"
+},
+{
+"es": "ammalarsi",
+"pron": "أمّالارسي",
+"pos": "فعل",
+"ar": "يمرض",
+"ex": "Mi ammalo spesso in inverno.",
+"exar": "بمرض كتير في الشتا.",
+"a": "ammalarsi",
+"s": "mi-ammalo-spesso-in-inverno"
+}
+]
+},
+{
+"id": "it-a2-travel2",
+"title": "سفر A2 · 1",
+"desc": "المطار والقطار.",
+"words": [
+{
+"es": "volo",
+"pron": "ڤولو",
+"pos": "اسم",
+"ar": "رحلة جوية",
+"ex": "Il volo è in ritardo.",
+"exar": "الرحلة متأخرة.",
+"a": "volo",
+"s": "il-volo-e-in-ritardo"
+},
+{
+"es": "bagaglio",
+"pron": "باجاليو",
+"pos": "اسم",
+"ar": "شنطة سفر",
+"ex": "Il bagaglio è pesante.",
+"exar": "الشنطة تقيلة.",
+"a": "bagaglio",
+"s": "il-bagaglio-e-pesante"
+},
+{
+"es": "imbarco",
+"pron": "إمباركو",
+"pos": "اسم",
+"ar": "صعود الطيارة",
+"ex": "L imbarco è alle sei.",
+"exar": "الصعود الساعة ستة.",
+"a": "imbarco",
+"s": "l-imbarco-e-alle-sei"
+},
+{
+"es": "coincidenza",
+"pron": "كوينتشيدينزا",
+"pos": "اسم",
+"ar": "رحلة تالية / توصيل",
+"ex": "Ho perso la coincidenza.",
+"exar": "فاتتني الرحلة التالية.",
+"a": "coincidenza",
+"s": "ho-perso-la-coincidenza"
+},
+{
+"es": "dogana",
+"pron": "دوغانا",
+"pos": "اسم",
+"ar": "جمارك",
+"ex": "Passiamo la dogana.",
+"exar": "بنعدّي الجمارك.",
+"a": "dogana",
+"s": "passiamo-la-dogana"
+},
+{
+"es": "frontiera",
+"pron": "فرونتييرا",
+"pos": "اسم",
+"ar": "حدود",
+"ex": "La frontiera è chiusa.",
+"exar": "الحدود مقفولة.",
+"a": "frontiera",
+"s": "la-frontiera-e-chiusa"
+},
+{
+"es": "visto",
+"pron": "ڤيستو",
+"pos": "اسم",
+"ar": "تأشيرة",
+"ex": "Ho bisogno del visto.",
+"exar": "محتاج تأشيرة.",
+"a": "visto",
+"s": "ho-bisogno-del-visto"
+},
+{
+"es": "noleggio",
+"pron": "نوليجّو",
+"pos": "اسم",
+"ar": "تأجير",
+"ex": "Prendo una macchina a noleggio.",
+"exar": "بأجر عربية.",
+"a": "noleggio",
+"s": "prendo-una-macchina-a-noleggio"
+},
+{
+"es": "traghetto",
+"pron": "تراجيتّو",
+"pos": "اسم",
+"ar": "معدية",
+"ex": "Il traghetto parte alle otto.",
+"exar": "المعدية بتقوم الساعة تمانية.",
+"a": "traghetto",
+"s": "il-traghetto-parte-alle-otto"
+},
+{
+"es": "binario",
+"pron": "بيناريو",
+"pos": "اسم",
+"ar": "رصيف",
+"ex": "Il treno è al binario tre.",
+"exar": "القطار على رصيف تلاتة.",
+"a": "binario",
+"s": "il-treno-e-al-binario-tre"
+},
+{
+"es": "meta",
+"pron": "ميتا",
+"pos": "اسم",
+"ar": "مقصد",
+"ex": "La meta del viaggio è Napoli.",
+"exar": "مقصد السفرة نابولي.",
+"a": "meta",
+"s": "la-meta-del-viaggio-e-napoli"
+},
+{
+"es": "escursione",
+"pron": "إسكورسيونِه",
+"pos": "اسم",
+"ar": "رحلة قصيرة",
+"ex": "Faccio un escursione in montagna.",
+"exar": "بعمل رحلة في الجبل.",
+"a": "escursione",
+"s": "faccio-un-escursione-in-montagna"
+},
+{
+"es": "bagaglio a mano",
+"pron": "باجاليو أ مانو",
+"pos": "تعبير",
+"ar": "شنطة يد",
+"ex": "Porto solo il bagaglio a mano.",
+"exar": "باخد شنطة يد بس.",
+"a": "bagaglio-a-mano",
+"s": "porto-solo-il-bagaglio-a-mano"
+},
+{
+"es": "perdere il treno",
+"pron": "بيرديريه إل ترينو",
+"pos": "تعبير",
+"ar": "تفوته القطر",
+"ex": "Ho perso il treno.",
+"exar": "فاتني القطر.",
+"a": "perdere-il-treno",
+"s": "ho-perso-il-treno"
+}
+]
+},
+{
+"id": "it-a2-media",
+"title": "إعلام A2 · 1",
+"desc": "أخبار وتليفزيون ومزيكا.",
+"words": [
+{
+"es": "notizia",
+"pron": "نوتيتسيا",
+"pos": "اسم",
+"ar": "خبر",
+"ex": "Ho letto una notizia importante.",
+"exar": "قريت خبر مهم.",
+"a": "notizia",
+"s": "ho-letto-una-notizia-importante"
+},
+{
+"es": "giornale",
+"pron": "جورنالِه",
+"pos": "اسم",
+"ar": "جرنال",
+"ex": "Leggo il giornale la mattina.",
+"exar": "بقرا الجرنال الصبح.",
+"a": "giornale",
+"s": "leggo-il-giornale-la-mattina"
+},
+{
+"es": "rivista",
+"pron": "ريڤيستا",
+"pos": "اسم",
+"ar": "مجلة",
+"ex": "Compro una rivista.",
+"exar": "بشتري مجلة.",
+"a": "rivista",
+"s": "compro-una-rivista"
+},
+{
+"es": "pubblicità",
+"pron": "بوبّليتشيتا",
+"pos": "اسم",
+"ar": "إعلان",
+"ex": "C è troppa pubblicità.",
+"exar": "فيه إعلانات كتير أوي.",
+"a": "pubblicita",
+"s": "c-e-troppa-pubblicita"
+},
+{
+"es": "canale",
+"pron": "كانالِه",
+"pos": "اسم",
+"ar": "قناة",
+"ex": "Cambio canale.",
+"exar": "بغيّر القناة.",
+"a": "canale",
+"s": "cambio-canale"
+},
+{
+"es": "programma",
+"pron": "بروجرامّا",
+"pos": "اسم",
+"ar": "برنامج",
+"ex": "Il programma comincia alle nove.",
+"exar": "البرنامج بيبدأ الساعة تسعة.",
+"a": "programma",
+"s": "il-programma-comincia-alle-nove"
+},
+{
+"es": "serie",
+"pron": "سيريِه",
+"pos": "اسم",
+"ar": "مسلسل",
+"ex": "Guardo una serie nuova.",
+"exar": "بتفرج على مسلسل جديد.",
+"a": "serie",
+"s": "guardo-una-serie-nuova"
+},
+{
+"es": "attore",
+"pron": "أتّوريه",
+"pos": "اسم",
+"ar": "ممثل",
+"ex": "È un attore famoso.",
+"exar": "ده ممثل مشهور.",
+"a": "attore",
+"s": "e-un-attore-famoso-2"
+},
+{
+"es": "regista",
+"pron": "ريجيسّتا",
+"pos": "اسم",
+"ar": "مخرج",
+"ex": "Il regista è italiano.",
+"exar": "المخرج إيطالي.",
+"a": "regista",
+"s": "il-regista-e-italiano"
+},
+{
+"es": "concerto",
+"pron": "كونتشيرتو",
+"pos": "اسم",
+"ar": "حفلة مزيكا",
+"ex": "Andiamo al concerto.",
+"exar": "هنروح الحفلة.",
+"a": "concerto",
+"s": "andiamo-al-concerto"
+},
+{
+"es": "palco",
+"pron": "بالكو",
+"pos": "اسم",
+"ar": "خشبة المسرح",
+"ex": "Sono sul palco.",
+"exar": "أنا على المسرح.",
+"a": "palco",
+"s": "sono-sul-palco"
+},
+{
+"es": "spettacolo",
+"pron": "سبيتّاكولو",
+"pos": "اسم",
+"ar": "عرض",
+"ex": "Lo spettacolo è bello.",
+"exar": "العرض حلو.",
+"a": "spettacolo",
+"s": "lo-spettacolo-e-bello"
+},
+{
+"es": "abbonamento",
+"pron": "أبّونامنتو",
+"pos": "اسم",
+"ar": "اشتراك",
+"ex": "Ho un abbonamento mensile.",
+"exar": "عندي اشتراك شهري.",
+"a": "abbonamento",
+"s": "ho-un-abbonamento-mensile"
+},
+{
+"es": "intervista",
+"pron": "إنترڤيستا",
+"pos": "اسم",
+"ar": "مقابلة صحفية",
+"ex": "Ho visto l intervista.",
+"exar": "شفت المقابلة.",
+"a": "intervista",
+"s": "ho-visto-l-intervista"
+}
+]
+},
+{
+"id": "it-a2-relations",
+"title": "علاقات A2 · 1",
+"desc": "كلمات العلاقات بين الناس.",
+"words": [
+{
+"es": "relazione",
+"pron": "ريلازيونِه",
+"pos": "اسم",
+"ar": "علاقة",
+"ex": "Abbiamo una bella relazione.",
+"exar": "بينا علاقة حلوة.",
+"a": "relazione",
+"s": "abbiamo-una-bella-relazione"
+},
+{
+"es": "litigare",
+"pron": "ليتيغاريه",
+"pos": "فعل",
+"ar": "يتخانق",
+"ex": "Litigo con mio fratello.",
+"exar": "بتخانق مع أخويا.",
+"a": "litigare",
+"s": "litigo-con-mio-fratello"
+},
+{
+"es": "lasciarsi",
+"pron": "لاشّارسي",
+"pos": "فعل",
+"ar": "يفترقوا",
+"ex": "Si sono lasciati.",
+"exar": "هم افترقوا.",
+"a": "lasciarsi",
+"s": "si-sono-lasciati"
+},
+{
+"es": "innamorarsi",
+"pron": "إنّامورارسي",
+"pos": "فعل",
+"ar": "يقع في الحب",
+"ex": "Mi sono innamorato.",
+"exar": "وقعت في الحب.",
+"a": "innamorarsi",
+"s": "mi-sono-innamorato"
+},
+{
+"es": "tradire",
+"pron": "تراديريه",
+"pos": "فعل",
+"ar": "يخون",
+"ex": "Non mi tradire.",
+"exar": "متخونش.",
+"a": "tradire",
+"s": "non-mi-tradire"
+},
+{
+"es": "perdonare",
+"pron": "بيردوناريه",
+"pos": "فعل",
+"ar": "يسامح",
+"ex": "Ti perdono.",
+"exar": "بسامحك.",
+"a": "perdonare",
+"s": "ti-perdono"
+},
+{
+"es": "discutere",
+"pron": "ديسكوتيريه",
+"pos": "فعل",
+"ar": "يتناقش",
+"ex": "Discutiamo del problema.",
+"exar": "بنتناقش في المشكلة.",
+"a": "discutere",
+"s": "discutiamo-del-problema"
+},
+{
+"es": "accordo",
+"pron": "أكّوردو",
+"pos": "اسم",
+"ar": "اتفاق",
+"ex": "Siamo d accordo.",
+"exar": "إحنا متفقين.",
+"a": "accordo",
+"s": "siamo-d-accordo"
+},
+{
+"es": "rispetto",
+"pron": "ريسپيتّو",
+"pos": "اسم",
+"ar": "احترام",
+"ex": "Ho rispetto per lui.",
+"exar": "عندي احترام ليه.",
+"a": "rispetto",
+"s": "ho-rispetto-per-lui"
+},
+{
+"es": "gelosia",
+"pron": "جيلوزيا",
+"pos": "اسم",
+"ar": "غيرة",
+"ex": "La gelosia è un problema.",
+"exar": "الغيرة مشكلة.",
+"a": "gelosia",
+"s": "la-gelosia-e-un-problema"
+},
+{
+"es": "matrimonio",
+"pron": "ماتريمونيو",
+"pos": "اسم",
+"ar": "جواز",
+"ex": "Il matrimonio è a giugno.",
+"exar": "الجواز في يونيو.",
+"a": "matrimonio",
+"s": "il-matrimonio-e-a-giugno"
+},
+{
+"es": "divorzio",
+"pron": "ديڤورتسيو",
+"pos": "اسم",
+"ar": "طلاق",
+"ex": "Hanno chiesto il divorzio.",
+"exar": "طلبوا الطلاق.",
+"a": "divorzio",
+"s": "hanno-chiesto-il-divorzio"
+},
+{
+"es": "convivere",
+"pron": "كونڤيڤيريه",
+"pos": "فعل",
+"ar": "يعيشوا مع بعض",
+"ex": "Conviviamo da due anni.",
+"exar": "عايشين مع بعض من سنتين.",
+"a": "convivere",
+"s": "conviviamo-da-due-anni"
+},
+{
+"es": "fedeltà",
+"pron": "فيديلتا",
+"pos": "اسم",
+"ar": "وفاء",
+"ex": "La fedeltà è importante.",
+"exar": "الوفاء مهم.",
+"a": "fedelta",
+"s": "la-fedelta-e-importante"
+}
+]
+},
+{
+"id": "it-a2-society",
+"title": "مجتمع A2 · 1",
+"desc": "كلمات القانون والدولة.",
+"words": [
+{
+"es": "governo",
+"pron": "جوڤيرنو",
+"pos": "اسم",
+"ar": "حكومة",
+"ex": "Il governo ha deciso.",
+"exar": "الحكومة قررت.",
+"a": "governo",
+"s": "il-governo-ha-deciso"
+},
+{
+"es": "legge",
+"pron": "ليجّيه",
+"pos": "اسم",
+"ar": "قانون",
+"ex": "La legge è chiara.",
+"exar": "القانون واضح.",
+"a": "legge",
+"s": "la-legge-e-chiara"
+},
+{
+"es": "elezioni",
+"pron": "إيليتسيوني",
+"pos": "اسم",
+"ar": "انتخابات",
+"ex": "Le elezioni sono a marzo.",
+"exar": "الانتخابات في مارس.",
+"a": "elezioni",
+"s": "le-elezioni-sono-a-marzo"
+},
+{
+"es": "cittadino",
+"pron": "تشيتّادينو",
+"pos": "اسم",
+"ar": "مواطن",
+"ex": "Sono cittadino italiano.",
+"exar": "أنا مواطن إيطالي.",
+"a": "cittadino",
+"s": "sono-cittadino-italiano"
+},
+{
+"es": "permesso",
+"pron": "بيرميسّو",
+"pos": "اسم",
+"ar": "تصريح",
+"ex": "Ho il permesso di soggiorno.",
+"exar": "عندي تصريح إقامة.",
+"a": "permesso",
+"s": "ho-il-permesso-di-soggiorno"
+},
+{
+"es": "documento",
+"pron": "دوكومنتو",
+"pos": "اسم",
+"ar": "مستند",
+"ex": "Serve un documento.",
+"exar": "محتاج مستند.",
+"a": "documento",
+"s": "serve-un-documento"
+},
+{
+"es": "multa",
+"pron": "مولتا",
+"pos": "اسم",
+"ar": "مخالفة",
+"ex": "Ho preso una multa.",
+"exar": "خدت مخالفة.",
+"a": "multa",
+"s": "ho-preso-una-multa"
+},
+{
+"es": "polizia",
+"pron": "بوليتسيا",
+"pos": "اسم",
+"ar": "شرطة",
+"ex": "Chiamo la polizia.",
+"exar": "هكلم الشرطة.",
+"a": "polizia",
+"s": "chiamo-la-polizia"
+},
+{
+"es": "avvocato",
+"pron": "أڤّوكاتو",
+"pos": "اسم",
+"ar": "محامي",
+"ex": "Mio cugino è avvocato.",
+"exar": "ابن عمي محامي.",
+"a": "avvocato",
+"s": "mio-cugino-e-avvocato"
+},
+{
+"es": "giudice",
+"pron": "جوديتشِه",
+"pos": "اسم",
+"ar": "قاضي",
+"ex": "Il giudice decide.",
+"exar": "القاضي بيقرر.",
+"a": "giudice",
+"s": "il-giudice-decide"
+},
+{
+"es": "tribunale",
+"pron": "تريبونالِه",
+"pos": "اسم",
+"ar": "محكمة",
+"ex": "Vado al tribunale.",
+"exar": "بروح المحكمة.",
+"a": "tribunale",
+"s": "vado-al-tribunale"
+},
+{
+"es": "diritto",
+"pron": "ديريتّو",
+"pos": "اسم",
+"ar": "حق",
+"ex": "Hai il diritto di parlare.",
+"exar": "عندك حق تتكلم.",
+"a": "diritto",
+"s": "hai-il-diritto-di-parlare"
+},
+{
+"es": "sicurezza",
+"pron": "سيكورتسّا",
+"pos": "اسم",
+"ar": "أمان",
+"ex": "La sicurezza è importante.",
+"exar": "الأمان مهم.",
+"a": "sicurezza",
+"s": "la-sicurezza-e-importante"
+}
+]
+},
+{
+"id": "it-a2-environment",
+"title": "بيئة A2 · 1",
+"desc": "كلمات البيئة والتلوث.",
+"words": [
+{
+"es": "ambiente",
+"pron": "أمبيينتِه",
+"pos": "اسم",
+"ar": "بيئة",
+"ex": "Dobbiamo proteggere l ambiente.",
+"exar": "لازم نحمي البيئة.",
+"a": "ambiente",
+"s": "dobbiamo-proteggere-l-ambiente"
+},
+{
+"es": "inquinamento",
+"pron": "إنكوينامنتو",
+"pos": "اسم",
+"ar": "تلوث",
+"ex": "L inquinamento è un problema.",
+"exar": "التلوث مشكلة.",
+"a": "inquinamento",
+"s": "l-inquinamento-e-un-problema"
+},
+{
+"es": "rifiuti",
+"pron": "ريفّيوتي",
+"pos": "اسم",
+"ar": "زبالة",
+"ex": "Butto i rifiuti.",
+"exar": "برمي الزبالة.",
+"a": "rifiuti",
+"s": "butto-i-rifiuti"
+},
+{
+"es": "riciclare",
+"pron": "ريتشيكلاريه",
+"pos": "فعل",
+"ar": "يعيد التدوير",
+"ex": "Riciclo la plastica.",
+"exar": "بعيد تدوير البلاستيك.",
+"a": "riciclare",
+"s": "riciclo-la-plastica"
+},
+{
+"es": "energia",
+"pron": "إنيرجيا",
+"pos": "اسم",
+"ar": "طاقة",
+"ex": "L energia costa molto.",
+"exar": "الطاقة بتكلف كتير.",
+"a": "energia",
+"s": "l-energia-costa-molto"
+},
+{
+"es": "elettricità",
+"pron": "إليتّريتشيتا",
+"pos": "اسم",
+"ar": "كهربا",
+"ex": "Manca l elettricità.",
+"exar": "الكهربا قطعت.",
+"a": "elettricita",
+"s": "manca-l-elettricita"
+},
+{
+"es": "riscaldamento",
+"pron": "ريسكالدالمنتو",
+"pos": "اسم",
+"ar": "تدفئة",
+"ex": "Accendo il riscaldamento.",
+"exar": "بولّع التدفئة.",
+"a": "riscaldamento",
+"s": "accendo-il-riscaldamento"
+},
+{
+"es": "natura",
+"pron": "ناتورا",
+"pos": "اسم",
+"ar": "طبيعة",
+"ex": "Amo la natura.",
+"exar": "بحب الطبيعة.",
+"a": "natura",
+"s": "amo-la-natura"
+},
+{
+"es": "foresta",
+"pron": "فوريسّتا",
+"pos": "اسم",
+"ar": "غابة كبيرة",
+"ex": "La foresta è grande.",
+"exar": "الغابة كبيرة.",
+"a": "foresta",
+"s": "la-foresta-e-grande"
+},
+{
+"es": "deserto",
+"pron": "ديزيرتو",
+"pos": "اسم",
+"ar": "صحرا",
+"ex": "Nel deserto fa caldo.",
+"exar": "في الصحرا بيبقى حر.",
+"a": "deserto",
+"s": "nel-deserto-fa-caldo"
+},
+{
+"es": "oceano",
+"pron": "أوتشيانو",
+"pos": "اسم",
+"ar": "محيط",
+"ex": "L oceano è profondo.",
+"exar": "المحيط عميق.",
+"a": "oceano",
+"s": "l-oceano-e-profondo"
+},
+{
+"es": "specie",
+"pron": "سبيتشِه",
+"pos": "اسم",
+"ar": "نوع / فصيلة",
+"ex": "Questa specie è rara.",
+"exar": "النوع ده نادر.",
+"a": "specie",
+"s": "questa-specie-e-rara"
+},
+{
+"es": "proteggere",
+"pron": "بروتيدجيريه",
+"pos": "فعل",
+"ar": "يحمي",
+"ex": "Proteggo gli animali.",
+"exar": "بحمي الحيوانات.",
+"a": "proteggere",
+"s": "proteggo-gli-animali"
+},
+{
+"es": "clima",
+"pron": "كليما",
+"pos": "اسم",
+"ar": "مناخ",
+"ex": "Il clima sta cambiando.",
+"exar": "المناخ بيتغير.",
+"a": "clima",
+"s": "il-clima-sta-cambiando"
+}
+]
+},
+{
+"id": "it-a2-education",
+"title": "تعليم A2 · 1",
+"desc": "كلمات الجامعة والدراسة.",
+"words": [
+{
+"es": "università",
+"pron": "أونيڤيرسيتا",
+"pos": "اسم",
+"ar": "جامعة",
+"ex": "Studio all università.",
+"exar": "بدرس في الجامعة.",
+"a": "universita",
+"s": "studio-all-universita"
+},
+{
+"es": "laurea",
+"pron": "لاوريا",
+"pos": "اسم",
+"ar": "شهادة جامعية",
+"ex": "Ho una laurea in lingue.",
+"exar": "عندي شهادة في اللغات.",
+"a": "laurea",
+"s": "ho-una-laurea-in-lingue"
+},
+{
+"es": "ricerca",
+"pron": "ريتشركا",
+"pos": "اسم",
+"ar": "بحث",
+"ex": "Faccio una ricerca.",
+"exar": "بعمل بحث.",
+"a": "ricerca",
+"s": "faccio-una-ricerca"
+},
+{
+"es": "borsa di studio",
+"pron": "بورسا دي ستوديو",
+"pos": "تعبير",
+"ar": "منحة دراسية",
+"ex": "Ho una borsa di studio.",
+"exar": "عندي منحة دراسية.",
+"a": "borsa-di-studio",
+"s": "ho-una-borsa-di-studio"
+},
+{
+"es": "professore",
+"pron": "بروفيسّوريه",
+"pos": "اسم",
+"ar": "أستاذ",
+"ex": "Il professore spiega bene.",
+"exar": "الأستاذ بيشرح كويس.",
+"a": "professore",
+"s": "il-professore-spiega-bene-2"
+},
+{
+"es": "aula",
+"pron": "أولا",
+"pos": "اسم",
+"ar": "قاعة",
+"ex": "L aula è al piano terra.",
+"exar": "القاعة في الدور الأرضي.",
+"a": "aula",
+"s": "l-aula-e-al-piano-terra"
+},
+{
+"es": "appunti",
+"pron": "أبّونتي",
+"pos": "اسم",
+"ar": "ملاحظات",
+"ex": "Prendo appunti.",
+"exar": "باخد ملاحظات.",
+"a": "appunti",
+"s": "prendo-appunti"
+},
+{
+"es": "diploma",
+"pron": "ديبلوما",
+"pos": "اسم",
+"ar": "دبلومة",
+"ex": "Ho il diploma.",
+"exar": "معايا الدبلومة.",
+"a": "diploma",
+"s": "ho-il-diploma"
+},
+{
+"es": "corso",
+"pron": "كورسو",
+"pos": "اسم",
+"ar": "كورس",
+"ex": "Frequento un corso serale.",
+"exar": "بحضر كورس بالليل.",
+"a": "corso",
+"s": "frequento-un-corso-serale"
+},
+{
+"es": "livello",
+"pron": "ليڤيلّو",
+"pos": "اسم",
+"ar": "مستوى",
+"ex": "Il mio livello è A2.",
+"exar": "مستواي A2.",
+"a": "livello",
+"s": "il-mio-livello-e-a2"
+},
+{
+"es": "superare",
+"pron": "سوبيراريه",
+"pos": "فعل",
+"ar": "يعدّي / ينجح",
+"ex": "Ho superato l esame.",
+"exar": "عدّيت الامتحان.",
+"a": "superare",
+"s": "ho-superato-l-esame"
+},
+{
+"es": "fallire",
+"pron": "فالّيريه",
+"pos": "فعل",
+"ar": "يفشل",
+"ex": "Non voglio fallire.",
+"exar": "مش عايز أفشل.",
+"a": "fallire",
+"s": "non-voglio-fallire"
+},
+{
+"es": "ripassare",
+"pron": "ريباسّاريه",
+"pos": "فعل",
+"ar": "يراجع",
+"ex": "Ripasso la lezione.",
+"exar": "براجع الدرس.",
+"a": "ripassare",
+"s": "ripasso-la-lezione"
+},
+{
+"es": "concentrarsi",
+"pron": "كونتشتينترارسي",
+"pos": "فعل",
+"ar": "يركّز",
+"ex": "Non riesco a concentrarmi.",
+"exar": "مش قادر أركّز.",
+"a": "concentrarsi",
+"s": "non-riesco-a-concentrarmi"
+}
+]
+},
+{
+"id": "it-a2-technology",
+"title": "تكنولوجيا A2 · 1",
+"desc": "كلمات الكمبيوتر والنت.",
+"words": [
+{
+"es": "rete",
+"pron": "ريتِه",
+"pos": "اسم",
+"ar": "شبكة",
+"ex": "La rete è lenta.",
+"exar": "الشبكة بطيئة.",
+"a": "rete",
+"s": "la-rete-e-lenta"
+},
+{
+"es": "collegamento",
+"pron": "كولّيغامنتو",
+"pos": "اسم",
+"ar": "اتصال",
+"ex": "Il collegamento non funziona.",
+"exar": "الاتصال مش شغال.",
+"a": "collegamento",
+"s": "il-collegamento-non-funziona"
+},
+{
+"es": "utente",
+"pron": "أوتينتِه",
+"pos": "اسم",
+"ar": "مستخدم",
+"ex": "Sei un utente nuovo.",
+"exar": "إنت مستخدم جديد.",
+"a": "utente",
+"s": "sei-un-utente-nuovo"
+},
+{
+"es": "account",
+"pron": "أكّاونت",
+"pos": "اسم",
+"ar": "حساب",
+"ex": "Creo un account.",
+"exar": "بعمل حساب.",
+"a": "account",
+"s": "creo-un-account"
+},
+{
+"es": "file",
+"pron": "فايل",
+"pos": "اسم",
+"ar": "ملف",
+"ex": "Mando il file.",
+"exar": "ببعت الملف.",
+"a": "file",
+"s": "mando-il-file"
+},
+{
+"es": "allegato",
+"pron": "ألّيغاتو",
+"pos": "اسم",
+"ar": "مرفق",
+"ex": "Apro l allegato.",
+"exar": "بفتح المرفق.",
+"a": "allegato",
+"s": "apro-l-allegato"
+},
+{
+"es": "salvare",
+"pron": "سالڤاريه",
+"pos": "فعل",
+"ar": "يحفظ",
+"ex": "Salvo il documento.",
+"exar": "بحفظ المستند.",
+"a": "salvare",
+"s": "salvo-il-documento"
+},
+{
+"es": "cancellare",
+"pron": "كانتشيلّاريه",
+"pos": "فعل",
+"ar": "يمسح",
+"ex": "Cancello il messaggio.",
+"exar": "بمسح الرسالة.",
+"a": "cancellare",
+"s": "cancello-il-messaggio"
+},
+{
+"es": "aggiornare",
+"pron": "أجّورناريه",
+"pos": "فعل",
+"ar": "يحدّث",
+"ex": "Aggiorno la app.",
+"exar": "بحدّث التطبيق.",
+"a": "aggiornare",
+"s": "aggiorno-la-app"
+},
+{
+"es": "installare",
+"pron": "إنستالّاريه",
+"pos": "فعل",
+"ar": "يثبّت",
+"ex": "Installo il programma.",
+"exar": "بثبّت البرنامج.",
+"a": "installare",
+"s": "installo-il-programma"
+},
+{
+"es": "digitare",
+"pron": "ديجيتاريه",
+"pos": "فعل",
+"ar": "يكتب على الكيبورد",
+"ex": "Digita la password.",
+"exar": "اكتب الباسوورد.",
+"a": "digitare",
+"s": "digita-la-password"
+},
+{
+"es": "connettersi",
+"pron": "كونّيتّيرسي",
+"pos": "فعل",
+"ar": "يتصل",
+"ex": "Mi connetto al wifi.",
+"exar": "بتصل بالواي فاي.",
+"a": "connettersi",
+"s": "mi-connetto-al-wifi"
+},
+{
+"es": "batteria",
+"pron": "باتّيريا",
+"pos": "اسم",
+"ar": "بطارية",
+"ex": "La batteria è scarica.",
+"exar": "البطارية فاضية.",
+"a": "batteria",
+"s": "la-batteria-e-scarica"
+},
+{
+"es": "caricabatterie",
+"pron": "كاريكاباتّيريِه",
+"pos": "اسم",
+"ar": "شاحن",
+"ex": "Ho dimenticato il caricabatterie.",
+"exar": "نسيت الشاحن.",
+"a": "caricabatterie",
+"s": "ho-dimenticato-il-caricabatterie"
+}
+]
+},
+{
+"id": "it-a2-feelings",
+"title": "إحساس A2 · 4",
+"desc": "مشاعر أعمق.",
+"words": [
+{
+"es": "nostalgia",
+"pron": "نوستالجيا",
+"pos": "اسم",
+"ar": "حنين",
+"ex": "Ho nostalgia di casa.",
+"exar": "عندي حنين للبيت.",
+"a": "nostalgia",
+"s": "ho-nostalgia-di-casa"
+},
+{
+"es": "entusiasmo",
+"pron": "إنتوزيازمو",
+"pos": "اسم",
+"ar": "حماس",
+"ex": "Parlo con entusiasmo.",
+"exar": "بتكلم بحماس.",
+"a": "entusiasmo",
+"s": "parlo-con-entusiasmo"
+},
+{
+"es": "delusione",
+"pron": "ديلوزيونِه",
+"pos": "اسم",
+"ar": "خيبة أمل",
+"ex": "Che delusione!",
+"exar": "إيه خيبة الأمل دي!",
+"a": "delusione",
+"s": "che-delusione"
+},
+{
+"es": "gratitudine",
+"pron": "جراتيتودينِه",
+"pos": "اسم",
+"ar": "امتنان",
+"ex": "Provo gratitudine.",
+"exar": "حاسس بامتنان.",
+"a": "gratitudine",
+"s": "provo-gratitudine"
+},
+{
+"es": "imbarazzo",
+"pron": "إمباراتسّو",
+"pos": "اسم",
+"ar": "إحراج",
+"ex": "Che imbarazzo!",
+"exar": "إيه الإحراج ده!",
+"a": "imbarazzo",
+"s": "che-imbarazzo"
+},
+{
+"es": "sollievo",
+"pron": "سولّييڤو",
+"pos": "اسم",
+"ar": "ارتياح",
+"ex": "Che sollievo!",
+"exar": "إيه الارتياح ده!",
+"a": "sollievo",
+"s": "che-sollievo"
+},
+{
+"es": "ansia",
+"pron": "أنزيا",
+"pos": "اسم",
+"ar": "قلق",
+"ex": "Ho ansia per l esame.",
+"exar": "قلقان من الامتحان.",
+"a": "ansia",
+"s": "ho-ansia-per-l-esame"
+},
+{
+"es": "stress",
+"pron": "ستريس",
+"pos": "اسم",
+"ar": "ضغط نفسي",
+"ex": "Ho molto stress.",
+"exar": "عندي ضغط كتير.",
+"a": "stress",
+"s": "ho-molto-stress"
+},
+{
+"es": "ottimista",
+"pron": "أوتّيميستا",
+"pos": "صفة",
+"ar": "متفائل",
+"ex": "Sono ottimista.",
+"exar": "أنا متفائل.",
+"a": "ottimista",
+"s": "sono-ottimista"
+},
+{
+"es": "pessimista",
+"pron": "بيسّيميستا",
+"pos": "صفة",
+"ar": "متشائم",
+"ex": "Non essere pessimista.",
+"exar": "متبقاش متشائم.",
+"a": "pessimista",
+"s": "non-essere-pessimista"
+},
+{
+"es": "preoccuparsi",
+"pron": "بريوكّوبارسي",
+"pos": "فعل",
+"ar": "يقلق",
+"ex": "Non preoccuparti.",
+"exar": "متقلقش.",
+"a": "preoccuparsi",
+"s": "non-preoccuparti"
+},
+{
+"es": "arrabbiarsi",
+"pron": "أرّابّيارسي",
+"pos": "فعل",
+"ar": "يتعصب",
+"ex": "Mi arrabbio facilmente.",
+"exar": "بتعصب بسرعة.",
+"a": "arrabbiarsi",
+"s": "mi-arrabbio-facilmente"
+},
+{
+"es": "calmarsi",
+"pron": "كالمارسي",
+"pos": "فعل",
+"ar": "يهدى",
+"ex": "Calmati, per favore.",
+"exar": "اهدى، لو سمحت.",
+"a": "calmarsi",
+"s": "calmati-per-favore"
+},
+{
+"es": "emozionarsi",
+"pron": "إيموتسيونارسي",
+"pos": "فعل",
+"ar": "يتأثر",
+"ex": "Mi emoziono sempre.",
+"exar": "بتأثر دايمًا.",
+"a": "emozionarsi",
+"s": "mi-emoziono-sempre"
+}
+]
+},
+{
+"id": "it-a2-citylife",
+"title": "حياة المدينة A2 · 1",
+"desc": "مواصلات وزحمة وشوارع.",
+"words": [
+{
+"es": "quartiere",
+"pron": "كوَرتييرِه",
+"pos": "اسم",
+"ar": "حي",
+"ex": "Abito in un quartiere tranquillo.",
+"exar": "ساكن في حي هادي.",
+"a": "quartiere",
+"s": "abito-in-un-quartiere-tranquillo"
+},
+{
+"es": "traffico",
+"pron": "ترافيكو",
+"pos": "اسم",
+"ar": "زحمة",
+"ex": "C è molto traffico oggi.",
+"exar": "فيه زحمة كتير النهاردة.",
+"a": "traffico",
+"s": "c-e-molto-traffico-oggi"
+},
+{
+"es": "parcheggio",
+"pron": "باركيجّو",
+"pos": "اسم",
+"ar": "باركينج",
+"ex": "Non trovo parcheggio.",
+"exar": "مش لاقي باركينج.",
+"a": "parcheggio",
+"s": "non-trovo-parcheggio"
+},
+{
+"es": "benzina",
+"pron": "بيندزينا",
+"pos": "اسم",
+"ar": "بنزين",
+"ex": "La benzina è aumentata.",
+"exar": "البنزين غلي.",
+"a": "benzina",
+"s": "la-benzina-e-aumentata"
+},
+{
+"es": "patente",
+"pron": "باتينتِه",
+"pos": "اسم",
+"ar": "رخصة سواقة",
+"ex": "Ho la patente da due anni.",
+"exar": "معايا الرخصة من سنتين.",
+"a": "patente",
+"s": "ho-la-patente-da-due-anni"
+},
+{
+"es": "incidente",
+"pron": "إنتشيدينتِه",
+"pos": "اسم",
+"ar": "حادثة",
+"ex": "C è stato un incidente.",
+"exar": "حصلت حادثة.",
+"a": "incidente",
+"s": "c-e-stato-un-incidente"
+},
+{
+"es": "autostrada",
+"pron": "أوتوسترادا",
+"pos": "اسم",
+"ar": "طريق سريع",
+"ex": "Prendo l autostrada.",
+"exar": "باخد الطريق السريع.",
+"a": "autostrada",
+"s": "prendo-l-autostrada"
+},
+{
+"es": "marciapiede",
+"pron": "مارتشابييدِه",
+"pos": "اسم",
+"ar": "رصيف",
+"ex": "Cammino sul marciapiede.",
+"exar": "بمشي على الرصيف.",
+"a": "marciapiede",
+"s": "cammino-sul-marciapiede"
+},
+{
+"es": "angolo",
+"pron": "أنجولو",
+"pos": "اسم",
+"ar": "ناصية",
+"ex": "Ci vediamo all angolo.",
+"exar": "هنتقابل عند الناصية.",
+"a": "angolo",
+"s": "ci-vediamo-all-angolo"
+},
+{
+"es": "incrocio",
+"pron": "إنكروتشو",
+"pos": "اسم",
+"ar": "تقاطع",
+"ex": "Gira al prossimo incrocio.",
+"exar": "لف عند التقاطع اللي جاي.",
+"a": "incrocio",
+"s": "gira-al-prossimo-incrocio"
+},
+{
+"es": "periferia",
+"pron": "بيريفيريا",
+"pos": "اسم",
+"ar": "ضواحي",
+"ex": "Abito in periferia.",
+"exar": "ساكن في الضواحي.",
+"a": "periferia",
+"s": "abito-in-periferia"
+},
+{
+"es": "centro commerciale",
+"pron": "تشينترو كومّيرتشالِه",
+"pos": "تعبير",
+"ar": "مول",
+"ex": "Vado al centro commerciale.",
+"exar": "بروح المول.",
+"a": "centro-commerciale",
+"s": "vado-al-centro-commerciale"
+},
+{
+"es": "affollato",
+"pron": "أفّولّاتو",
+"pos": "صفة",
+"ar": "مزدحم",
+"ex": "Il centro è affollato.",
+"exar": "الوسط مزدحم.",
+"a": "affollato",
+"s": "il-centro-e-affollato"
+},
+{
+"es": "rumoroso",
+"pron": "روموروزو",
+"pos": "صفة",
+"ar": "دوشة",
+"ex": "Questa strada è rumorosa.",
+"exar": "الشارع ده دوشة.",
+"a": "rumoroso",
+"s": "questa-strada-e-rumorosa"
+}
+]
+},
+{
+"id": "it-a2-housework",
+"title": "شغل البيت A2 · 1",
+"desc": "أفعال التنظيف والترتيب.",
+"words": [
+{
+"es": "stirare",
+"pron": "ستيراريه",
+"pos": "فعل",
+"ar": "يكوي",
+"ex": "Stiro le camicie.",
+"exar": "بكوي القمصان.",
+"a": "stirare",
+"s": "stiro-le-camicie"
+},
+{
+"es": "spazzare",
+"pron": "سباتسّاريه",
+"pos": "فعل",
+"ar": "يكنس",
+"ex": "Spazzo il pavimento.",
+"exar": "بكنس الأرض.",
+"a": "spazzare",
+"s": "spazzo-il-pavimento"
+},
+{
+"es": "lavare i piatti",
+"pron": "لاڤاريه إي بياتّي",
+"pos": "تعبير",
+"ar": "يغسل المواعين",
+"ex": "Lavo i piatti dopo cena.",
+"exar": "بغسل المواعين بعد العشا.",
+"a": "lavare-i-piatti",
+"s": "lavo-i-piatti-dopo-cena"
+},
+{
+"es": "apparecchiare",
+"pron": "أبّاريكّياريه",
+"pos": "فعل",
+"ar": "يفرش السفرة",
+"ex": "Apparecchio la tavola.",
+"exar": "بفرش السفرة.",
+"a": "apparecchiare",
+"s": "apparecchio-la-tavola"
+},
+{
+"es": "riordinare",
+"pron": "ريورديناريه",
+"pos": "فعل",
+"ar": "يرتّب",
+"ex": "Riordino la stanza.",
+"exar": "برتّب الأوضة.",
+"a": "riordinare",
+"s": "riordino-la-stanza"
+},
+{
+"es": "buttare",
+"pron": "بوتّاريه",
+"pos": "فعل",
+"ar": "يرمي",
+"ex": "Butto la spazzatura.",
+"exar": "برمي الزبالة.",
+"a": "buttare",
+"s": "butto-la-spazzatura"
+},
+{
+"es": "riparare",
+"pron": "ريبـاراريه",
+"pos": "فعل",
+"ar": "يصلّح",
+"ex": "Riparo la sedia.",
+"exar": "بصلّح الكرسي.",
+"a": "riparare",
+"s": "riparo-la-sedia"
+},
+{
+"es": "rompere",
+"pron": "رومبيريه",
+"pos": "فعل",
+"ar": "يكسر",
+"ex": "Ho rotto il bicchiere.",
+"exar": "كسرت الكوباية.",
+"a": "rompere",
+"s": "ho-rotto-il-bicchiere"
+},
+{
+"es": "sporcare",
+"pron": "سبوركاريه",
+"pos": "فعل",
+"ar": "يوسّخ",
+"ex": "Non sporcare il divano.",
+"exar": "متوسّخش الكنبة.",
+"a": "sporcare",
+"s": "non-sporcare-il-divano"
+},
+{
+"es": "spostare",
+"pron": "سبوستاريه",
+"pos": "فعل",
+"ar": "يحرّك",
+"ex": "Sposto il tavolo.",
+"exar": "بحرّك الترابيزة.",
+"a": "spostare",
+"s": "sposto-il-tavolo"
+},
+{
+"es": "appendere",
+"pron": "أبّينديريه",
+"pos": "فعل",
+"ar": "يعلّق",
+"ex": "Appendo il quadro.",
+"exar": "بعلّق اللوحة.",
+"a": "appendere",
+"s": "appendo-il-quadro"
+},
+{
+"es": "piegare",
+"pron": "بييغاريه",
+"pos": "فعل",
+"ar": "يطبّق",
+"ex": "Piego i vestiti.",
+"exar": "بطبّق الهدوم.",
+"a": "piegare",
+"s": "piego-i-vestiti"
+},
+{
+"es": "annaffiare",
+"pron": "أنّافّياريه",
+"pos": "فعل",
+"ar": "يسقي",
+"ex": "Annaffio le piante.",
+"exar": "بسقي الزرع.",
+"a": "annaffiare",
+"s": "annaffio-le-piante"
+},
+{
+"es": "pavimento",
+"pron": "باڤيمنتو",
+"pos": "اسم",
+"ar": "أرضية",
+"ex": "Il pavimento è pulito.",
+"exar": "الأرضية نضيفة.",
+"a": "pavimento",
+"s": "il-pavimento-e-pulito"
+}
+]
+},
+{
+"id": "it-a2-cooking",
+"title": "طبخ A2 · 1",
+"desc": "كلمات المطبخ والوصفات.",
+"words": [
+{
+"es": "ingrediente",
+"pron": "إنجريدينتِه",
+"pos": "اسم",
+"ar": "مكوّن",
+"ex": "Mi manca un ingrediente.",
+"exar": "ناقصني مكوّن.",
+"a": "ingrediente",
+"s": "mi-manca-un-ingrediente"
+},
+{
+"es": "cuocere",
+"pron": "كووتشيريه",
+"pos": "فعل",
+"ar": "يطبخ / يستوي",
+"ex": "Cuocio la pasta dieci minuti.",
+"exar": "بسلق المكرونة عشر دقايق.",
+"a": "cuocere",
+"s": "cuocio-la-pasta-dieci-minuti"
+},
+{
+"es": "friggere",
+"pron": "فريجّيريه",
+"pos": "فعل",
+"ar": "يقلي",
+"ex": "Friggo le uova.",
+"exar": "بقلي البيض.",
+"a": "friggere",
+"s": "friggo-le-uova"
+},
+{
+"es": "bollire",
+"pron": "بولّيريه",
+"pos": "فعل",
+"ar": "يغلي",
+"ex": "L acqua bolle.",
+"exar": "المية بتغلي.",
+"a": "bollire",
+"s": "l-acqua-bolle"
+},
+{
+"es": "arrostire",
+"pron": "أرّوستيريه",
+"pos": "فعل",
+"ar": "يشوي",
+"ex": "Arrostisco il pollo.",
+"exar": "بشوي الفراخ.",
+"a": "arrostire",
+"s": "arrostisco-il-pollo"
+},
+{
+"es": "assaggiare",
+"pron": "أسّاجّاريه",
+"pos": "فعل",
+"ar": "يدوق",
+"ex": "Assaggio la minestra.",
+"exar": "بدوق الشوربة.",
+"a": "assaggiare",
+"s": "assaggio-la-minestra"
+},
+{
+"es": "condire",
+"pron": "كونديريه",
+"pos": "فعل",
+"ar": "يتبّل",
+"ex": "Condisco l insalata.",
+"exar": "بتبّل السلطة.",
+"a": "condire",
+"s": "condisco-l-insalata"
+},
+{
+"es": "servire",
+"pron": "سيرڤيريه",
+"pos": "فعل",
+"ar": "يقدّم",
+"ex": "Servo la cena alle otto.",
+"exar": "بقدّم العشا الساعة تمانية.",
+"a": "servire",
+"s": "servo-la-cena-alle-otto"
+},
+{
+"es": "porzione",
+"pron": "بورتسيونِه",
+"pos": "اسم",
+"ar": "حصة",
+"ex": "Una porzione grande.",
+"exar": "حصة كبيرة.",
+"a": "porzione",
+"s": "una-porzione-grande"
+},
+{
+"es": "ordinare",
+"pron": "أورديناريه",
+"pos": "فعل",
+"ar": "يطلب",
+"ex": "Ordino una pizza.",
+"exar": "بطلب بيتزا.",
+"a": "ordinare",
+"s": "ordino-una-pizza"
+},
+{
+"es": "mancia",
+"pron": "مانتشا",
+"pos": "اسم",
+"ar": "بقشيش",
+"ex": "Lascio la mancia.",
+"exar": "بسيب بقشيش.",
+"a": "mancia",
+"s": "lascio-la-mancia"
+},
+{
+"es": "piatto tipico",
+"pron": "بياتّو تيبيكو",
+"pos": "تعبير",
+"ar": "أكلة بلدية",
+"ex": "Provo un piatto tipico.",
+"exar": "بجرب أكلة بلدية.",
+"a": "piatto-tipico",
+"s": "provo-un-piatto-tipico"
+},
+{
+"es": "ricetta della nonna",
+"pron": "ريتشتّا ديلّا نونّا",
+"pos": "تعبير",
+"ar": "وصفة الجدة",
+"ex": "Questa è la ricetta della nonna.",
+"exar": "دي وصفة جدتي.",
+"a": "ricetta-della-nonna",
+"s": "questa-e-la-ricetta-della-nonna"
+},
+{
+"es": "saporito",
+"pron": "سابوريتو",
+"pos": "صفة",
+"ar": "لذيذ / بطعم",
+"ex": "Il sugo è saporito.",
+"exar": "الصوص لذيذ.",
+"a": "saporito",
+"s": "il-sugo-e-saporito"
+}
+]
+},
+{
+"id": "it-a2-shopping2",
+"title": "شرا A2 · 1",
+"desc": "كلمات المحلات والشرا.",
+"words": [
+{
+"es": "vetrina",
+"pron": "ڤيترينا",
+"pos": "اسم",
+"ar": "فاترينة",
+"ex": "Guardo la vetrina.",
+"exar": "ببص على الفاترينة.",
+"a": "vetrina",
+"s": "guardo-la-vetrina"
+},
+{
+"es": "cassa",
+"pron": "كاسّا",
+"pos": "اسم",
+"ar": "كاشير",
+"ex": "Pago alla cassa.",
+"exar": "بدفع عند الكاشير.",
+"a": "cassa",
+"s": "pago-alla-cassa"
+},
+{
+"es": "commesso",
+"pron": "كومّيسّو",
+"pos": "اسم",
+"ar": "بائع",
+"ex": "Il commesso è gentile.",
+"exar": "البائع لطيف.",
+"a": "commesso",
+"s": "il-commesso-e-gentile"
+},
+{
+"es": "camerino",
+"pron": "كاميرينو",
+"pos": "اسم",
+"ar": "غرفة القياس",
+"ex": "Dov è il camerino?",
+"exar": "فين غرفة القياس؟",
+"a": "camerino",
+"s": "dov-e-il-camerino"
+},
+{
+"es": "restituire",
+"pron": "ريستيتويريه",
+"pos": "فعل",
+"ar": "يرجّع",
+"ex": "Voglio restituire questo.",
+"exar": "عايز أرجّع ده.",
+"a": "restituire",
+"s": "voglio-restituire-questo"
+},
+{
+"es": "garanzia",
+"pron": "جارانتسيا",
+"pos": "اسم",
+"ar": "ضمان",
+"ex": "Ha due anni di garanzia.",
+"exar": "ليه ضمان سنتين.",
+"a": "garanzia",
+"s": "ha-due-anni-di-garanzia"
+},
+{
+"es": "offerta",
+"pron": "أوفّيرتا",
+"pos": "اسم",
+"ar": "عرض",
+"ex": "C è un offerta speciale.",
+"exar": "فيه عرض خاص.",
+"a": "offerta",
+"s": "c-e-un-offerta-speciale"
+},
+{
+"es": "saldo",
+"pron": "سالدو",
+"pos": "اسم",
+"ar": "تخفيضات",
+"ex": "Compro durante i saldi.",
+"exar": "بشتري في التخفيضات.",
+"a": "saldo",
+"s": "compro-durante-i-saldi"
+},
+{
+"es": "spedizione",
+"pron": "سبيديتسيونِه",
+"pos": "اسم",
+"ar": "شحن",
+"ex": "La spedizione è gratis.",
+"exar": "الشحن ببلاش.",
+"a": "spedizione",
+"s": "la-spedizione-e-gratis"
+},
+{
+"es": "consegna",
+"pron": "كونسينيا",
+"pos": "اسم",
+"ar": "توصيل",
+"ex": "La consegna è domani.",
+"exar": "التوصيل بكرة.",
+"a": "consegna",
+"s": "la-consegna-e-domani"
+},
+{
+"es": "prodotto",
+"pron": "برودوتّو",
+"pos": "اسم",
+"ar": "منتج",
+"ex": "Questo prodotto è buono.",
+"exar": "المنتج ده كويس.",
+"a": "prodotto",
+"s": "questo-prodotto-e-buono"
+},
+{
+"es": "marca",
+"pron": "ماركا",
+"pos": "اسم",
+"ar": "ماركة",
+"ex": "Preferisco questa marca.",
+"exar": "بفضّل الماركة دي.",
+"a": "marca",
+"s": "preferisco-questa-marca"
+},
+{
+"es": "qualità",
+"pron": "كوالتيا",
+"pos": "اسم",
+"ar": "جودة",
+"ex": "La qualità è alta.",
+"exar": "الجودة عالية.",
+"a": "qualita",
+"s": "la-qualita-e-alta"
+},
+{
+"es": "difetto",
+"pron": "ديفيتّو",
+"pos": "اسم",
+"ar": "عيب",
+"ex": "Questo vestito ha un difetto.",
+"exar": "الفستان ده فيه عيب.",
+"a": "difetto",
+"s": "questo-vestito-ha-un-difetto"
+}
+]
+},
+{
+"id": "it-a2-language",
+"title": "لغة A2 · 1",
+"desc": "كلمات الكلام والتعلم.",
+"words": [
+{
+"es": "conversazione",
+"pron": "كونڤيرسازيونِه",
+"pos": "اسم",
+"ar": "محادثة",
+"ex": "Facciamo una conversazione.",
+"exar": "خلينا نعمل محادثة.",
+"a": "conversazione",
+"s": "facciamo-una-conversazione"
+},
+{
+"es": "discussione",
+"pron": "ديسكوسّيونِه",
+"pos": "اسم",
+"ar": "مناقشة",
+"ex": "La discussione è lunga.",
+"exar": "المناقشة طويلة.",
+"a": "discussione",
+"s": "la-discussione-e-lunga"
+},
+{
+"es": "argomento",
+"pron": "أرغومنتو",
+"pos": "اسم",
+"ar": "موضوع",
+"ex": "Parliamo di un altro argomento.",
+"exar": "نتكلم في موضوع تاني.",
+"a": "argomento",
+"s": "parliamo-di-un-altro-argomento"
+},
+{
+"es": "opinione",
+"pron": "أوبينيونِه",
+"pos": "اسم",
+"ar": "رأي",
+"ex": "Qual è la tua opinione?",
+"exar": "إيه رأيك؟",
+"a": "opinione",
+"s": "qual-e-la-tua-opinione"
+},
+{
+"es": "consiglio",
+"pron": "كونسيليو",
+"pos": "اسم",
+"ar": "نصيحة",
+"ex": "Grazie del consiglio.",
+"exar": "شكرًا على النصيحة.",
+"a": "consiglio",
+"s": "grazie-del-consiglio"
+},
+{
+"es": "esempio",
+"pron": "إيزيمبيو",
+"pos": "اسم",
+"ar": "مثال",
+"ex": "Fammi un esempio.",
+"exar": "اديني مثال.",
+"a": "esempio",
+"s": "fammi-un-esempio"
+},
+{
+"es": "spiegazione",
+"pron": "سبيغاتسيونِه",
+"pos": "اسم",
+"ar": "شرح",
+"ex": "La spiegazione è chiara.",
+"exar": "الشرح واضح.",
+"a": "spiegazione",
+"s": "la-spiegazione-e-chiara"
+},
+{
+"es": "significato",
+"pron": "سينيفيكاتو",
+"pos": "اسم",
+"ar": "معنى",
+"ex": "Qual è il significato?",
+"exar": "إيه المعنى؟",
+"a": "significato",
+"s": "qual-e-il-significato"
+},
+{
+"es": "traduzione",
+"pron": "ترادوتسيونِه",
+"pos": "اسم",
+"ar": "ترجمة",
+"ex": "Mi serve una traduzione.",
+"exar": "محتاج ترجمة.",
+"a": "traduzione",
+"s": "mi-serve-una-traduzione"
+},
+{
+"es": "pronuncia",
+"pron": "برونونتشا",
+"pos": "اسم",
+"ar": "نطق",
+"ex": "La mia pronuncia migliora.",
+"exar": "نطقي بيتحسن.",
+"a": "pronuncia",
+"s": "la-mia-pronuncia-migliora"
+},
+{
+"es": "accento",
+"pron": "أتّشينتو",
+"pos": "اسم",
+"ar": "لكنة",
+"ex": "Ha un accento strano.",
+"exar": "عنده لكنة غريبة.",
+"a": "accento",
+"s": "ha-un-accento-strano"
+},
+{
+"es": "silenzio",
+"pron": "سيلينتسيو",
+"pos": "اسم",
+"ar": "سكوت",
+"ex": "C è silenzio.",
+"exar": "فيه سكوت.",
+"a": "silenzio",
+"s": "c-e-silenzio"
+},
+{
+"es": "rumore",
+"pron": "روموريه",
+"pos": "اسم",
+"ar": "صوت / دوشة",
+"ex": "Sento un rumore.",
+"exar": "بسمع صوت.",
+"a": "rumore",
+"s": "sento-un-rumore-2"
+},
+{
+"es": "significare",
+"pron": "سينيفيكاريه",
+"pos": "فعل",
+"ar": "يعني",
+"ex": "Cosa significa questa parola?",
+"exar": "الكلمة دي معناها إيه؟",
+"a": "significare",
+"s": "cosa-significa-questa-parola"
+}
+]
+},
+{
+"id": "it-a2-personality",
+"title": "شخصية A2 · 1",
+"desc": "صفات بتوصف شخصية الناس.",
+"words": [
+{
+"es": "ambizioso",
+"pron": "أمبيتسيوزو",
+"pos": "صفة",
+"ar": "طموح",
+"ex": "È una ragazza ambiziosa.",
+"exar": "دي بنت طموحة.",
+"a": "ambizioso",
+"s": "e-una-ragazza-ambiziosa"
+},
+{
+"es": "modesto",
+"pron": "موديستو",
+"pos": "صفة",
+"ar": "متواضع",
+"ex": "È una persona modesta.",
+"exar": "ده شخص متواضع.",
+"a": "modesto",
+"s": "e-una-persona-modesta"
+},
+{
+"es": "orgoglioso",
+"pron": "أورغوليوزو",
+"pos": "صفة",
+"ar": "متفاخر / فخور",
+"ex": "Sono orgoglioso di te.",
+"exar": "أنا فخور بيك.",
+"a": "orgoglioso",
+"s": "sono-orgoglioso-di-te"
+},
+{
+"es": "insicuro",
+"pron": "إنسيكورو",
+"pos": "صفة",
+"ar": "مش واثق",
+"ex": "Sono un po insicuro.",
+"exar": "أنا مش واثق شوية.",
+"a": "insicuro",
+"s": "sono-un-po-insicuro"
+},
+{
+"es": "creativo",
+"pron": "كرياتيڤو",
+"pos": "صفة",
+"ar": "مبدع",
+"ex": "È un lavoro creativo.",
+"exar": "ده شغل إبداعي.",
+"a": "creativo",
+"s": "e-un-lavoro-creativo"
+},
+{
+"es": "pratico",
+"pron": "براتيكو",
+"pos": "صفة",
+"ar": "عملي",
+"ex": "Sei una persona pratica.",
+"exar": "إنت شخص عملي.",
+"a": "pratico",
+"s": "sei-una-persona-pratica"
+},
+{
+"es": "preciso",
+"pron": "بريتشيزو",
+"pos": "صفة",
+"ar": "دقيق",
+"ex": "È molto preciso.",
+"exar": "هو دقيق جدًا.",
+"a": "preciso",
+"s": "e-molto-preciso"
+},
+{
+"es": "disordinato",
+"pron": "ديزورديناتو",
+"pos": "صفة",
+"ar": "مكركب",
+"ex": "La mia stanza è disordinata.",
+"exar": "أوضتي مكركبة.",
+"a": "disordinato",
+"s": "la-mia-stanza-e-disordinata"
+},
+{
+"es": "ordinato",
+"pron": "أورديناتو",
+"pos": "صفة",
+"ar": "مرتّب",
+"ex": "Lui è sempre ordinato.",
+"exar": "هو دايمًا مرتّب.",
+"a": "ordinato",
+"s": "lui-e-sempre-ordinato"
+},
+{
+"es": "testardo",
+"pron": "تيستاردو",
+"pos": "صفة",
+"ar": "عنيد",
+"ex": "Sei troppo testardo.",
+"exar": "إنت عنيد أوي.",
+"a": "testardo",
+"s": "sei-troppo-testardo"
+},
+{
+"es": "flessibile",
+"pron": "فليسّيبيلِه",
+"pos": "صفة",
+"ar": "مرن",
+"ex": "Ho un orario flessibile.",
+"exar": "عندي مواعيد مرنة.",
+"a": "flessibile",
+"s": "ho-un-orario-flessibile"
+},
+{
+"es": "affidabile",
+"pron": "أفّيدابيلِه",
+"pos": "صفة",
+"ar": "يُعتمد عليه",
+"ex": "È una persona affidabile.",
+"exar": "ده شخص يُعتمد عليه.",
+"a": "affidabile",
+"s": "e-una-persona-affidabile"
+},
+{
+"es": "sincero",
+"pron": "سينتشيرو",
+"pos": "صفة",
+"ar": "صريح",
+"ex": "Sono sincero con te.",
+"exar": "أنا صريح معاك.",
+"a": "sincero",
+"s": "sono-sincero-con-te"
+},
+{
+"es": "riservato",
+"pron": "ريسيرڤاتو",
+"pos": "صفة",
+"ar": "متحفظ",
+"ex": "È un ragazzo riservato.",
+"exar": "ده ولد متحفظ.",
+"a": "riservato",
+"s": "e-un-ragazzo-riservato"
+}
+]
+},
+{
+"id": "it-a2-nature2",
+"title": "طبيعة A2 · 2",
+"desc": "كلمات الأرض والمناظر.",
+"words": [
+{
+"es": "collina",
+"pron": "كولّينا",
+"pos": "اسم",
+"ar": "تلة",
+"ex": "Abitiamo su una collina.",
+"exar": "ساكنين على تلة.",
+"a": "collina",
+"s": "abitiamo-su-una-collina"
+},
+{
+"es": "valle",
+"pron": "ڤالّيه",
+"pos": "اسم",
+"ar": "وادي",
+"ex": "La valle è verde.",
+"exar": "الوادي أخضر.",
+"a": "valle",
+"s": "la-valle-e-verde"
+},
+{
+"es": "spiaggia",
+"pron": "سبياجّا",
+"pos": "اسم",
+"ar": "شاطئ",
+"ex": "Andiamo in spiaggia.",
+"exar": "بنروح الشاطئ.",
+"a": "spiaggia",
+"s": "andiamo-in-spiaggia"
+},
+{
+"es": "scogliera",
+"pron": "سكوغلييرا",
+"pos": "اسم",
+"ar": "صخور البحر",
+"ex": "La scogliera è alta.",
+"exar": "صخور البحر عالية.",
+"a": "scogliera",
+"s": "la-scogliera-e-alta"
+},
+{
+"es": "penisola",
+"pron": "بينيزولا",
+"pos": "اسم",
+"ar": "شبه جزيرة",
+"ex": "L Italia è una penisola.",
+"exar": "إيطاليا شبه جزيرة.",
+"a": "penisola",
+"s": "l-italia-e-una-penisola"
+},
+{
+"es": "ruscello",
+"pron": "روشيلّو",
+"pos": "اسم",
+"ar": "جدول مية",
+"ex": "Il ruscello è freddo.",
+"exar": "الجدول ساقع.",
+"a": "ruscello",
+"s": "il-ruscello-e-freddo"
+},
+{
+"es": "prato",
+"pron": "براتو",
+"pos": "اسم",
+"ar": "مرج",
+"ex": "I bambini giocano sul prato.",
+"exar": "الأطفال بيلعبوا في المرج.",
+"a": "prato",
+"s": "i-bambini-giocano-sul-prato"
+},
+{
+"es": "campo",
+"pron": "كامبو",
+"pos": "اسم",
+"ar": "حقل",
+"ex": "Il campo è pieno di fiori.",
+"exar": "الحقل مليان ورد.",
+"a": "campo",
+"s": "il-campo-e-pieno-di-fiori"
+},
+{
+"es": "seme",
+"pron": "سيمِه",
+"pos": "اسم",
+"ar": "بذرة",
+"ex": "Pianto un seme.",
+"exar": "بزرع بذرة.",
+"a": "seme",
+"s": "pianto-un-seme"
+},
+{
+"es": "radice",
+"pron": "راديتشِه",
+"pos": "اسم",
+"ar": "جذر",
+"ex": "La radice è profonda.",
+"exar": "الجذر عميق.",
+"a": "radice",
+"s": "la-radice-e-profonda"
+},
+{
+"es": "ramo",
+"pron": "رامو",
+"pos": "اسم",
+"ar": "فرع",
+"ex": "Il ramo è rotto.",
+"exar": "الفرع مكسور.",
+"a": "ramo",
+"s": "il-ramo-e-rotto"
+},
+{
+"es": "sabbia",
+"pron": "سابّيا",
+"pos": "اسم",
+"ar": "رمل",
+"ex": "La sabbia è calda.",
+"exar": "الرمل سخن.",
+"a": "sabbia",
+"s": "la-sabbia-e-calda"
+},
+{
+"es": "roccia",
+"pron": "روتشّا",
+"pos": "اسم",
+"ar": "صخرة",
+"ex": "La roccia è dura.",
+"exar": "الصخرة صلبة.",
+"a": "roccia",
+"s": "la-roccia-e-dura"
+},
+{
+"es": "paesaggio",
+"pron": "بايزاجّو",
+"pos": "اسم",
+"ar": "منظر طبيعي",
+"ex": "Che bel paesaggio!",
+"exar": "إيه المنظر الحلو ده!",
+"a": "paesaggio",
+"s": "che-bel-paesaggio"
+}
+]
+},
+{
+"id": "it-a2-animals2",
+"title": "حيوانات A2 · 1",
+"desc": "حيوانات برية وبحرية.",
+"words": [
+{
+"es": "leone",
+"pron": "ليونِه",
+"pos": "اسم",
+"ar": "أسد",
+"ex": "Il leone è forte.",
+"exar": "الأسد قوي.",
+"a": "leone",
+"s": "il-leone-e-forte"
+},
+{
+"es": "tigre",
+"pron": "تيجرِه",
+"pos": "اسم",
+"ar": "نمر",
+"ex": "La tigre è pericolosa.",
+"exar": "النمر خطير.",
+"a": "tigre",
+"s": "la-tigre-e-pericolosa"
+},
+{
+"es": "elefante",
+"pron": "إليفانتِه",
+"pos": "اسم",
+"ar": "فيل",
+"ex": "L elefante è grande.",
+"exar": "الفيل كبير.",
+"a": "elefante",
+"s": "l-elefante-e-grande"
+},
+{
+"es": "scimmia",
+"pron": "شيمّيا",
+"pos": "اسم",
+"ar": "قرد",
+"ex": "La scimmia sale sull albero.",
+"exar": "القرد بيطلع الشجرة.",
+"a": "scimmia",
+"s": "la-scimmia-sale-sull-albero"
+},
+{
+"es": "orso",
+"pron": "أورسو",
+"pos": "اسم",
+"ar": "دب",
+"ex": "L orso dorme in inverno.",
+"exar": "الدب بينام في الشتا.",
+"a": "orso",
+"s": "l-orso-dorme-in-inverno"
+},
+{
+"es": "lupo",
+"pron": "لوپو",
+"pos": "اسم",
+"ar": "ذيب",
+"ex": "Il lupo vive nel bosco.",
+"exar": "الذيب بيعيش في الغابة.",
+"a": "lupo",
+"s": "il-lupo-vive-nel-bosco"
+},
+{
+"es": "volpe",
+"pron": "ڤولبِه",
+"pos": "اسم",
+"ar": "تعلب",
+"ex": "La volpe è furba.",
+"exar": "التعلب شاطر.",
+"a": "volpe",
+"s": "la-volpe-e-furba"
+},
+{
+"es": "coniglio",
+"pron": "كونيليو",
+"pos": "اسم",
+"ar": "أرنب",
+"ex": "Il coniglio mangia la carota.",
+"exar": "الأرنب بياكل الجزرة.",
+"a": "coniglio",
+"s": "il-coniglio-mangia-la-carota"
+},
+{
+"es": "topo",
+"pron": "توپو",
+"pos": "اسم",
+"ar": "فار",
+"ex": "C è un topo in cucina.",
+"exar": "فيه فار في المطبخ.",
+"a": "topo",
+"s": "c-e-un-topo-in-cucina"
+},
+{
+"es": "serpente",
+"pron": "سيربينتِه",
+"pos": "اسم",
+"ar": "تعبان",
+"ex": "Il serpente è lungo.",
+"exar": "التعبان طويل.",
+"a": "serpente",
+"s": "il-serpente-e-lungo"
+},
+{
+"es": "farfalla",
+"pron": "فارفالّا",
+"pos": "اسم",
+"ar": "فراشة",
+"ex": "La farfalla è colorata.",
+"exar": "الفراشة ملوّنة.",
+"a": "farfalla",
+"s": "la-farfalla-e-colorata"
+},
+{
+"es": "ape",
+"pron": "آبِه",
+"pos": "اسم",
+"ar": "نحلة",
+"ex": "L ape fa il miele.",
+"exar": "النحلة بتعمل العسل.",
+"a": "ape",
+"s": "l-ape-fa-il-miele"
+},
+{
+"es": "squalo",
+"pron": "سكوالو",
+"pos": "اسم",
+"ar": "قرش",
+"ex": "Lo squalo è pericoloso.",
+"exar": "القرش خطير.",
+"a": "squalo",
+"s": "lo-squalo-e-pericoloso"
+},
+{
+"es": "delfino",
+"pron": "ديلفينو",
+"pos": "اسم",
+"ar": "دلفين",
+"ex": "Il delfino nuota veloce.",
+"exar": "الدلفين بيعوم بسرعة.",
+"a": "delfino",
+"s": "il-delfino-nuota-veloce"
+}
+]
+},
+{
+"id": "it-a2-time3",
+"title": "وقت A2 · 3",
+"desc": "كلمات الزمن والمواعيد.",
+"words": [
+{
+"es": "secolo",
+"pron": "سيتشولو",
+"pos": "اسم",
+"ar": "قرن",
+"ex": "Nel ventesimo secolo.",
+"exar": "في القرن العشرين.",
+"a": "secolo",
+"s": "nel-ventesimo-secolo"
+},
+{
+"es": "epoca",
+"pron": "إيبوكا",
+"pos": "اسم",
+"ar": "عصر",
+"ex": "In un altra epoca.",
+"exar": "في عصر تاني.",
+"a": "epoca",
+"s": "in-un-altra-epoca"
+},
+{
+"es": "periodo",
+"pron": "بيريودو",
+"pos": "اسم",
+"ar": "فترة",
+"ex": "È un periodo difficile.",
+"exar": "دي فترة صعبة.",
+"a": "periodo",
+"s": "e-un-periodo-difficile"
+},
+{
+"es": "scadenza",
+"pron": "سكادينزا",
+"pos": "اسم",
+"ar": "موعد نهائي",
+"ex": "La scadenza è venerdì.",
+"exar": "الموعد النهائي الجمعة.",
+"a": "scadenza",
+"s": "la-scadenza-e-venerdi"
+},
+{
+"es": "appuntamento",
+"pron": "أبّونتامنتو",
+"pos": "اسم",
+"ar": "ميعاد",
+"ex": "Ho un appuntamento alle cinque.",
+"exar": "عندي ميعاد الساعة خمسة.",
+"a": "appuntamento",
+"s": "ho-un-appuntamento-alle-cinque"
+},
+{
+"es": "calendario",
+"pron": "كالينداريو",
+"pos": "اسم",
+"ar": "تقويم",
+"ex": "Segno sul calendario.",
+"exar": "بعمل علامة على التقويم.",
+"a": "calendario",
+"s": "segno-sul-calendario"
+},
+{
+"es": "compleanno",
+"pron": "كومبليانّو",
+"pos": "اسم",
+"ar": "عيد ميلاد",
+"ex": "Oggi è il mio compleanno.",
+"exar": "النهاردة عيد ميلادي.",
+"a": "compleanno",
+"s": "oggi-e-il-mio-compleanno"
+},
+{
+"es": "anniversario",
+"pron": "أنّيڤيرساريو",
+"pos": "اسم",
+"ar": "ذكرى سنوية",
+"ex": "È il nostro anniversario.",
+"exar": "دي ذكرانا السنوية.",
+"a": "anniversario",
+"s": "e-il-nostro-anniversario"
+},
+{
+"es": "festivo",
+"pron": "فيستيڤو",
+"pos": "اسم",
+"ar": "يوم عطلة",
+"ex": "Domani è festivo.",
+"exar": "بكرة عطلة.",
+"a": "festivo",
+"s": "domani-e-festivo"
+},
+{
+"es": "feriale",
+"pron": "فيريالِه",
+"pos": "صفة",
+"ar": "يوم عمل",
+"ex": "Oggi è un giorno feriale.",
+"exar": "النهاردة يوم عمل.",
+"a": "feriale",
+"s": "oggi-e-un-giorno-feriale"
+},
+{
+"es": "turno",
+"pron": "تورنو",
+"pos": "اسم",
+"ar": "وردية",
+"ex": "Lavoro a turni.",
+"exar": "بشتغل ورديات.",
+"a": "turno",
+"s": "lavoro-a-turni"
+},
+{
+"es": "in orario",
+"pron": "إن أوراريو",
+"pos": "تعبير",
+"ar": "في الميعاد",
+"ex": "Sono arrivato in orario.",
+"exar": "وصلت في الميعاد.",
+"a": "in-orario",
+"s": "sono-arrivato-in-orario"
+},
+{
+"es": "in anticipo",
+"pron": "إن أنتيتشيبو",
+"pos": "تعبير",
+"ar": "قبل الميعاد",
+"ex": "Arrivo in anticipo.",
+"exar": "بوصل قبل الميعاد.",
+"a": "in-anticipo",
+"s": "arrivo-in-anticipo"
+},
+{
+"es": "puntualità",
+"pron": "بونتواليتا",
+"pos": "اسم",
+"ar": "الالتزام بالوقت",
+"ex": "La puntualità è importante.",
+"exar": "الالتزام بالوقت مهم.",
+"a": "puntualita",
+"s": "la-puntualita-e-importante"
+}
+]
+},
+{
+"id": "it-a2-money2",
+"title": "بنك وفلوس A2 · 1",
+"desc": "كلمات البنك والدفع.",
+"words": [
+{
+"es": "bancomat",
+"pron": "بانكومـات",
+"pos": "اسم",
+"ar": "كارت بنك / ماكينة",
+"ex": "Prelevo al bancomat.",
+"exar": "بسحب من الماكينة.",
+"a": "bancomat",
+"s": "prelevo-al-bancomat"
+},
+{
+"es": "bonifico",
+"pron": "بونيفيكو",
+"pos": "اسم",
+"ar": "تحويل بنكي",
+"ex": "Faccio un bonifico.",
+"exar": "بعمل تحويل.",
+"a": "bonifico",
+"s": "faccio-un-bonifico"
+},
+{
+"es": "conto corrente",
+"pron": "كونتو كورّينتِه",
+"pos": "تعبير",
+"ar": "حساب جاري",
+"ex": "Ho un conto corrente.",
+"exar": "عندي حساب جاري.",
+"a": "conto-corrente",
+"s": "ho-un-conto-corrente"
+},
+{
+"es": "interessi",
+"pron": "إنترسّي",
+"pos": "اسم",
+"ar": "فوائد",
+"ex": "Gli interessi sono alti.",
+"exar": "الفوائد عالية.",
+"a": "interessi",
+"s": "gli-interessi-sono-alti"
+},
+{
+"es": "debito",
+"pron": "ديبيتو",
+"pos": "اسم",
+"ar": "دين",
+"ex": "Ho un debito con lui.",
+"exar": "عليّا دين ليه.",
+"a": "debito",
+"s": "ho-un-debito-con-lui"
+},
+{
+"es": "credito",
+"pron": "كريديتو",
+"pos": "اسم",
+"ar": "رصيد / ائتمان",
+"ex": "Non ho credito.",
+"exar": "معنديش رصيد.",
+"a": "credito",
+"s": "non-ho-credito"
+},
+{
+"es": "investire",
+"pron": "إنڤيستيريه",
+"pos": "فعل",
+"ar": "يستثمر",
+"ex": "Investo i risparmi.",
+"exar": "بستثمر التوفير.",
+"a": "investire",
+"s": "investo-i-risparmi"
+},
+{
+"es": "risparmiare",
+"pron": "ريسپارمياريه",
+"pos": "فعل",
+"ar": "يوفّر",
+"ex": "Risparmio ogni mese.",
+"exar": "بوفر كل شهر.",
+"a": "risparmiare",
+"s": "risparmio-ogni-mese"
+},
+{
+"es": "spendere",
+"pron": "سبينديريه",
+"pos": "فعل",
+"ar": "يصرف",
+"ex": "Spendo troppo.",
+"exar": "بصرف كتير أوي.",
+"a": "spendere",
+"s": "spendo-troppo"
+},
+{
+"es": "costare",
+"pron": "كوستاريه",
+"pos": "فعل",
+"ar": "يكلف",
+"ex": "Quanto costa?",
+"exar": "بكام؟",
+"a": "costare",
+"s": "quanto-costa-2"
+},
+{
+"es": "valere",
+"pron": "ڤاليريه",
+"pos": "فعل",
+"ar": "يسوى",
+"ex": "Vale cento euro.",
+"exar": "بيسوى مية يورو.",
+"a": "valere",
+"s": "vale-cento-euro"
+},
+{
+"es": "cambio",
+"pron": "كامبيو",
+"pos": "اسم",
+"ar": "سعر الصرف",
+"ex": "Qual è il cambio oggi?",
+"exar": "سعر الصرف النهاردة كام؟",
+"a": "cambio",
+"s": "qual-e-il-cambio-oggi"
+},
+{
+"es": "valuta",
+"pron": "ڤالوتا",
+"pos": "اسم",
+"ar": "عملة",
+"ex": "Che valuta usate?",
+"exar": "بتستخدموا إيه عملة؟",
+"a": "valuta",
+"s": "che-valuta-usate"
+},
+{
+"es": "gratuito",
+"pron": "جراتويتو",
+"pos": "صفة",
+"ar": "مجاني",
+"ex": "Il servizio è gratuito.",
+"exar": "الخدمة مجانية.",
+"a": "gratuito",
+"s": "il-servizio-e-gratuito"
+}
+]
+},
+{
+"id": "it-a2-body2",
+"title": "جسم A2 · 1",
+"desc": "أعضاء الجسم بالتفصيل.",
+"words": [
+{
+"es": "gomito",
+"pron": "غوميتو",
+"pos": "اسم",
+"ar": "كوع",
+"ex": "Mi sono fatto male al gomito.",
+"exar": "اتعورت في كوعي.",
+"a": "gomito",
+"s": "mi-sono-fatto-male-al-gomito"
+},
+{
+"es": "polso",
+"pron": "پولسو",
+"pos": "اسم",
+"ar": "رسغ",
+"ex": "Ho il polso gonfio.",
+"exar": "رسغي وارم.",
+"a": "polso",
+"s": "ho-il-polso-gonfio"
+},
+{
+"es": "caviglia",
+"pron": "كاڤيغليا",
+"pos": "اسم",
+"ar": "كاحل",
+"ex": "Ho la caviglia gonfia.",
+"exar": "كاحلي وارم.",
+"a": "caviglia",
+"s": "ho-la-caviglia-gonfia"
+},
+{
+"es": "petto",
+"pron": "پيتّو",
+"pos": "اسم",
+"ar": "صدر",
+"ex": "Ho dolore al petto.",
+"exar": "عندي وجع في صدري.",
+"a": "petto",
+"s": "ho-dolore-al-petto"
+},
+{
+"es": "osso",
+"pron": "أوسّو",
+"pos": "اسم",
+"ar": "عظمة",
+"ex": "Mi sono rotto un osso.",
+"exar": "كسرت عظمة.",
+"a": "osso",
+"s": "mi-sono-rotto-un-osso"
+},
+{
+"es": "respiro",
+"pron": "ريسپيرو",
+"pos": "اسم",
+"ar": "نفس",
+"ex": "Faccio un respiro profondo.",
+"exar": "باخد نفس عميق.",
+"a": "respiro",
+"s": "faccio-un-respiro-profondo"
+}
+]
+},
+{
+"id": "it-a2-clothes2",
+"title": "هدوم A2 · 1",
+"desc": "قطع هدوم وملحقاتها.",
+"words": [
+{
+"es": "cappotto",
+"pron": "كاپّوتّو",
+"pos": "اسم",
+"ar": "بالطو",
+"ex": "Fa freddo, prendi il cappotto.",
+"exar": "الجو ساقع، خد البالطو.",
+"a": "cappotto",
+"s": "fa-freddo-prendi-il-cappotto"
+},
+{
+"es": "maglione",
+"pron": "ماغليونِه",
+"pos": "اسم",
+"ar": "بلوفر",
+"ex": "Mi piace questo maglione.",
+"exar": "عاجبني البلوفر ده.",
+"a": "maglione",
+"s": "mi-piace-questo-maglione"
+},
+{
+"es": "cravatta",
+"pron": "كراڤاتّا",
+"pos": "اسم",
+"ar": "كرافة",
+"ex": "Porto la cravatta al lavoro.",
+"exar": "بلبس الكرافة في الشغل.",
+"a": "cravatta",
+"s": "porto-la-cravatta-al-lavoro"
+},
+{
+"es": "berretto",
+"pron": "بيرّيتّو",
+"pos": "اسم",
+"ar": "طاقية",
+"ex": "Porto un berretto di lana.",
+"exar": "بلبس طاقية صوف.",
+"a": "berretto",
+"s": "porto-un-berretto-di-lana"
+},
+{
+"es": "sandali",
+"pron": "ساندالي",
+"pos": "اسم",
+"ar": "صندل",
+"ex": "D estate porto i sandali.",
+"exar": "في الصيف بلبس الصندل.",
+"a": "sandali",
+"s": "d-estate-porto-i-sandali"
+},
+{
+"es": "costume da bagno",
+"pron": "كوستومِه دا بانّيو",
+"pos": "تعبير",
+"ar": "مايوه",
+"ex": "Ho dimenticato il costume da bagno.",
+"exar": "نسيت المايوه.",
+"a": "costume-da-bagno",
+"s": "ho-dimenticato-il-costume-da-bagno"
+}
+]
+},
+{
+"id": "it-a2-house3",
+"title": "بيت A2 · 2",
+"desc": "أجزاء البيت والأجهزة.",
+"words": [
+{
+"es": "soffitto",
+"pron": "سوفّيتّو",
+"pos": "اسم",
+"ar": "سقف",
+"ex": "Il soffitto è alto.",
+"exar": "السقف عالي.",
+"a": "soffitto",
+"s": "il-soffitto-e-alto"
+},
+{
+"es": "parete",
+"pron": "باريتِه",
+"pos": "اسم",
+"ar": "حيطة",
+"ex": "Appendo un quadro alla parete.",
+"exar": "بعلّق لوحة على الحيطة.",
+"a": "parete",
+"s": "appendo-un-quadro-alla-parete"
+},
+{
+"es": "cantina",
+"pron": "كانتينا",
+"pos": "اسم",
+"ar": "قبو",
+"ex": "Le bottiglie sono in cantina.",
+"exar": "الأزايز في القبو.",
+"a": "cantina",
+"s": "le-bottiglie-sono-in-cantina"
+},
+{
+"es": "soffitta",
+"pron": "سوفّيتّا",
+"pos": "اسم",
+"ar": "سطح / علّية",
+"ex": "La soffitta è piena di cose.",
+"exar": "العلّية مليانة حاجات.",
+"a": "soffitta",
+"s": "la-soffitta-e-piena-di-cose"
+},
+{
+"es": "cancello",
+"pron": "كانتشيلّو",
+"pos": "اسم",
+"ar": "بوابة",
+"ex": "Chiudi il cancello.",
+"exar": "اقفل البوابة.",
+"a": "cancello",
+"s": "chiudi-il-cancello"
+},
+{
+"es": "garage",
+"pron": "غاراج",
+"pos": "اسم",
+"ar": "جراج",
+"ex": "La macchina è in garage.",
+"exar": "العربية في الجراج.",
+"a": "garage",
+"s": "la-macchina-e-in-garage"
+},
+{
+"es": "rubinetto",
+"pron": "روبينيتّو",
+"pos": "اسم",
+"ar": "حنفية",
+"ex": "Il rubinetto perde.",
+"exar": "الحنفية بتنقط.",
+"a": "rubinetto",
+"s": "il-rubinetto-perde"
+},
+{
+"es": "congelatore",
+"pron": "كونجيلاتورِه",
+"pos": "اسم",
+"ar": "فريزر",
+"ex": "La carne è nel congelatore.",
+"exar": "اللحمة في الفريزر.",
+"a": "congelatore",
+"s": "la-carne-e-nel-congelatore"
+}
+]
+},
+{
+"id": "it-a2-transport2",
+"title": "مواصلات A2 · 1",
+"desc": "وسايل المواصلات والتنقل.",
+"words": [
+{
+"es": "tram",
+"pron": "ترام",
+"pos": "اسم",
+"ar": "ترام",
+"ex": "Prendo il tram ogni giorno.",
+"exar": "بركب الترام كل يوم.",
+"a": "tram",
+"s": "prendo-il-tram-ogni-giorno"
+},
+{
+"es": "metropolitana",
+"pron": "ميتروبوليتانا",
+"pos": "اسم",
+"ar": "مترو",
+"ex": "La metropolitana è veloce.",
+"exar": "المترو سريع.",
+"a": "metropolitana",
+"s": "la-metropolitana-e-veloce"
+},
+{
+"es": "nave",
+"pron": "ناڤِه",
+"pos": "اسم",
+"ar": "سفينة",
+"ex": "La nave parte stasera.",
+"exar": "السفينة بتمشي النهاردة بالليل.",
+"a": "nave",
+"s": "la-nave-parte-stasera"
+},
+{
+"es": "moto",
+"pron": "موتو",
+"pos": "اسم",
+"ar": "موتوسيكل",
+"ex": "Vado in moto.",
+"exar": "بروح بالموتوسيكل.",
+"a": "moto",
+"s": "vado-in-moto"
+},
+{
+"es": "camion",
+"pron": "كاميون",
+"pos": "اسم",
+"ar": "عربية نقل",
+"ex": "Il camion blocca la strada.",
+"exar": "عربية النقل سادة الطريق.",
+"a": "camion",
+"s": "il-camion-blocca-la-strada"
+},
+{
+"es": "furgone",
+"pron": "فورغونِه",
+"pos": "اسم",
+"ar": "فان",
+"ex": "Noleggio un furgone.",
+"exar": "بأجر فان.",
+"a": "furgone",
+"s": "noleggio-un-furgone"
+},
+{
+"es": "biglietteria",
+"pron": "بيغليتّيريا",
+"pos": "اسم",
+"ar": "شباك التذاكر",
+"ex": "La biglietteria è chiusa.",
+"exar": "شباك التذاكر مقفول.",
+"a": "biglietteria",
+"s": "la-biglietteria-e-chiusa"
+}
+]
+},
+{
+"id": "it-a2-feelings2",
+"title": "مشاعر A2 · 1",
+"desc": "أسماء المشاعر.",
+"words": [
+{
+"es": "felicità",
+"pron": "فيليتشيتا",
+"pos": "اسم",
+"ar": "سعادة",
+"ex": "La felicità è importante.",
+"exar": "السعادة مهمة.",
+"a": "felicita",
+"s": "la-felicita-e-importante"
+},
+{
+"es": "orgoglio",
+"pron": "أورغوليو",
+"pos": "اسم",
+"ar": "فخر",
+"ex": "Provo orgoglio per lui.",
+"exar": "بحس بفخر بيه.",
+"a": "orgoglio",
+"s": "provo-orgoglio-per-lui"
+},
+{
+"es": "invidia",
+"pron": "إنڤيديا",
+"pos": "اسم",
+"ar": "حسد",
+"ex": "Non provo invidia.",
+"exar": "مش بحسد.",
+"a": "invidia",
+"s": "non-provo-invidia"
+},
+{
+"es": "calma",
+"pron": "كالمـا",
+"pos": "اسم",
+"ar": "هدوء",
+"ex": "Mi serve calma.",
+"exar": "محتاج هدوء.",
+"a": "calma",
+"s": "mi-serve-calma"
+}
+]
+},
+{
+"id": "it-a2-verbs6",
+"title": "أفعال A2 · 1",
+"desc": "أفعال بتتكرر كتير في الكلام اليومي.",
+"words": [
+{
+"es": "riuscire",
+"pron": "ريوشيريه",
+"pos": "فعل",
+"ar": "يقدر / ينجح",
+"ex": "Non riesco a dormire.",
+"exar": "مش قادر أنام.",
+"a": "riuscire",
+"s": "non-riesco-a-dormire"
+},
+{
+"es": "permettere",
+"pron": "پيرميتّيريه",
+"pos": "فعل",
+"ar": "يسمح",
+"ex": "Mi permetti di entrare?",
+"exar": "تسمحلي أدخل؟",
+"a": "permettere",
+"s": "mi-permetti-di-entrare"
+},
+{
+"es": "evitare",
+"pron": "إڤيتاريه",
+"pos": "فعل",
+"ar": "يتجنب",
+"ex": "Evito il traffico.",
+"exar": "بتجنب الزحمة.",
+"a": "evitare",
+"s": "evito-il-traffico"
+},
+{
+"es": "decidere",
+"pron": "ديتشيديريه",
+"pos": "فعل",
+"ar": "يقرر",
+"ex": "Ho deciso di restare.",
+"exar": "قررت أستنى.",
+"a": "decidere",
+"s": "ho-deciso-di-restare"
+},
+{
+"es": "scegliere",
+"pron": "شيلّييريه",
+"pos": "فعل",
+"ar": "يختار",
+"ex": "Scegli tu il ristorante.",
+"exar": "إنت اختار المطعم.",
+"a": "scegliere",
+"s": "scegli-tu-il-ristorante"
+},
+{
+"es": "migliorare",
+"pron": "ميغليوراريه",
+"pos": "فعل",
+"ar": "يتحسن",
+"ex": "Il mio italiano migliora.",
+"exar": "إيطاليتي بتتحسن.",
+"a": "migliorare",
+"s": "il-mio-italiano-migliora"
+},
+{
+"es": "aumentare",
+"pron": "أومنتاريه",
+"pos": "فعل",
+"ar": "يزيد",
+"ex": "I prezzi aumentano.",
+"exar": "الأسعار بتزيد.",
+"a": "aumentare",
+"s": "i-prezzi-aumentano"
+},
+{
+"es": "diminuire",
+"pron": "ديمينويريه",
+"pos": "فعل",
+"ar": "يقل",
+"ex": "Le ore diminuiscono.",
+"exar": "الساعات بتقل.",
+"a": "diminuire",
+"s": "le-ore-diminuiscono"
+},
+{
+"es": "succedere",
+"pron": "سوتشيديريه",
+"pos": "فعل",
+"ar": "يحصل",
+"ex": "Cosa è successo?",
+"exar": "إيه اللي حصل؟",
+"a": "succedere",
+"s": "cosa-e-successo"
+}
+]
+},
+{
+"id": "it-a2-verbs7",
+"title": "أفعال A2 · 2",
+"desc": "أفعال العلاقات والكلام.",
+"words": [
+{
+"es": "scusarsi",
+"pron": "سكوزارسي",
+"pos": "فعل",
+"ar": "يعتذر",
+"ex": "Mi scuso per il ritardo.",
+"exar": "بعتذر عن التأخير.",
+"a": "scusarsi",
+"s": "mi-scuso-per-il-ritardo"
+},
+{
+"es": "ringraziare",
+"pron": "رينغراتسياريه",
+"pos": "فعل",
+"ar": "يشكر",
+"ex": "Ti ringrazio tanto.",
+"exar": "بشكرك جدًا.",
+"a": "ringraziare",
+"s": "ti-ringrazio-tanto"
+},
+{
+"es": "invitare",
+"pron": "إنڤيتاريه",
+"pos": "فعل",
+"ar": "يعزم",
+"ex": "Ti invito a cena.",
+"exar": "بعزمك على عشا.",
+"a": "invitare",
+"s": "ti-invito-a-cena"
+},
+{
+"es": "accettare",
+"pron": "أتّيتّاريه",
+"pos": "فعل",
+"ar": "يقبل",
+"ex": "Accetto volentieri.",
+"exar": "باقبل بكل سرور.",
+"a": "accettare",
+"s": "accetto-volentieri"
+},
+{
+"es": "rifiutare",
+"pron": "ريفّيوتاريه",
+"pos": "فعل",
+"ar": "يرفض",
+"ex": "Ho rifiutato l offerta.",
+"exar": "رفضت العرض.",
+"a": "rifiutare",
+"s": "ho-rifiutato-l-offerta"
+},
+{
+"es": "promettere",
+"pron": "پروميتّيريه",
+"pos": "فعل",
+"ar": "يوعد",
+"ex": "Ti prometto che arrivo.",
+"exar": "بوعدك إني هاجي.",
+"a": "promettere",
+"s": "ti-prometto-che-arrivo"
+},
+{
+"es": "dipendere",
+"pron": "ديبينديريه",
+"pos": "فعل",
+"ar": "يعتمد على",
+"ex": "Dipende dal tempo.",
+"exar": "بيعتمد على الجو.",
+"a": "dipendere",
+"s": "dipende-dal-tempo"
+},
+{
+"es": "appartenere",
+"pron": "أپّارتينيريه",
+"pos": "فعل",
+"ar": "يخص / ينتمي",
+"ex": "Questo libro appartiene a lei.",
+"exar": "الكتاب ده بتاعها.",
+"a": "appartenere",
+"s": "questo-libro-appartiene-a-lei"
+},
+{
+"es": "somigliare",
+"pron": "سوميغلياريه",
+"pos": "فعل",
+"ar": "يشبه",
+"ex": "Somigli a tua madre.",
+"exar": "إنت شبه أمك.",
+"a": "somigliare",
+"s": "somigli-a-tua-madre"
+},
+{
+"es": "lamentarsi",
+"pron": "لامنتارسي",
+"pos": "فعل",
+"ar": "يتشكى",
+"ex": "Si lamenta sempre.",
+"exar": "بيتشكى دايمًا.",
+"a": "lamentarsi",
+"s": "si-lamenta-sempre"
+},
+{
+"es": "abituarsi",
+"pron": "أبيتوارسي",
+"pos": "فعل",
+"ar": "يتعوّد",
+"ex": "Mi abituo piano piano.",
+"exar": "بتعوّد بالراحة.",
+"a": "abituarsi",
+"s": "mi-abituo-piano-piano"
+}
+]
+},
+{
+"id": "it-a2-verbs8",
+"title": "أفعال A2 · 3",
+"desc": "أفعال الحركة والتغيير.",
+"words": [
+{
+"es": "spingere",
+"pron": "سپينجيريه",
+"pos": "فعل",
+"ar": "يزق",
+"ex": "Spingi la porta.",
+"exar": "ازق الباب.",
+"a": "spingere",
+"s": "spingi-la-porta"
+},
+{
+"es": "tirare",
+"pron": "تيراريه",
+"pos": "فعل",
+"ar": "يشد",
+"ex": "Tira la maniglia.",
+"exar": "اشد الأكرة.",
+"a": "tirare",
+"s": "tira-la-maniglia"
+},
+{
+"es": "aggiustare",
+"pron": "أجّوستاريه",
+"pos": "فعل",
+"ar": "يصلّح",
+"ex": "Aggiusto la bici.",
+"exar": "بصلّح العجلة.",
+"a": "aggiustare",
+"s": "aggiusto-la-bici"
+},
+{
+"es": "costruire",
+"pron": "كوسترويريه",
+"pos": "فعل",
+"ar": "يبني",
+"ex": "Costruiscono una casa.",
+"exar": "بيبنوا بيت.",
+"a": "costruire",
+"s": "costruiscono-una-casa"
+},
+{
+"es": "distruggere",
+"pron": "ديستروجّيريه",
+"pos": "فعل",
+"ar": "يهد",
+"ex": "Il fuoco distrugge tutto.",
+"exar": "النار بتهد كل حاجة.",
+"a": "distruggere",
+"s": "il-fuoco-distrugge-tutto"
+},
+{
+"es": "riempire",
+"pron": "رييمپيريه",
+"pos": "فعل",
+"ar": "يملا",
+"ex": "Riempio la bottiglia.",
+"exar": "بملا الأزازة.",
+"a": "riempire",
+"s": "riempio-la-bottiglia"
+},
+{
+"es": "svuotare",
+"pron": "سڤووتاريه",
+"pos": "فعل",
+"ar": "يفضي",
+"ex": "Svuoto la valigia.",
+"exar": "بفضي الشنطة.",
+"a": "svuotare",
+"s": "svuoto-la-valigia"
+},
+{
+"es": "coprire",
+"pron": "كوپريريه",
+"pos": "فعل",
+"ar": "يغطي",
+"ex": "Mi copro con la giacca.",
+"exar": "بتغطى بالجاكت.",
+"a": "coprire",
+"s": "mi-copro-con-la-giacca"
+},
+{
+"es": "nascondere",
+"pron": "ناسكونديريه",
+"pos": "فعل",
+"ar": "يخبي",
+"ex": "Nascondo il regalo.",
+"exar": "بخبي الهدية.",
+"a": "nascondere",
+"s": "nascondo-il-regalo"
+},
+{
+"es": "indicare",
+"pron": "إنديكاريه",
+"pos": "فعل",
+"ar": "يشاور على",
+"ex": "Indica la strada.",
+"exar": "بيشاور على الطريق.",
+"a": "indicare",
+"s": "indica-la-strada"
+},
+{
+"es": "prestare",
+"pron": "پريستاريه",
+"pos": "فعل",
+"ar": "يسلّف",
+"ex": "Mi presti la penna?",
+"exar": "تسلّفني القلم؟",
+"a": "prestare",
+"s": "mi-presti-la-penna"
+}
+]
+},
+{
+"id": "it-a2-adverbs2",
+"title": "ظروف A2 · 1",
+"desc": "ظروف بتربط الكلام.",
+"words": [
+{
+"es": "comunque",
+"pron": "كومونكويه",
+"pos": "ظرف",
+"ar": "على أي حال",
+"ex": "Comunque vengo.",
+"exar": "على أي حال هاجي.",
+"a": "comunque",
+"s": "comunque-vengo"
+},
+{
+"es": "quindi",
+"pron": "كويندي",
+"pos": "ظرف",
+"ar": "يعني / فبالتالي",
+"ex": "Piove, quindi resto a casa.",
+"exar": "بتشتي، يعني هستنى في البيت.",
+"a": "quindi",
+"s": "piove-quindi-resto-a-casa"
+},
+{
+"es": "invece",
+"pron": "إنڤيتشِه",
+"pos": "ظرف",
+"ar": "بالعكس / بدل ما",
+"ex": "Io invece preferisco il tè.",
+"exar": "أنا بالعكس بفضّل الشاي.",
+"a": "invece",
+"s": "io-invece-preferisco-il-te"
+},
+{
+"es": "inoltre",
+"pron": "إنولترِه",
+"pos": "ظرف",
+"ar": "كمان / بالإضافة",
+"ex": "Inoltre costa poco.",
+"exar": "وكمان رخيص.",
+"a": "inoltre",
+"s": "inoltre-costa-poco"
+},
+{
+"es": "circa",
+"pron": "تشيركا",
+"pos": "ظرف",
+"ar": "حوالي",
+"ex": "Costa circa dieci euro.",
+"exar": "بيكلف حوالي عشرة يورو.",
+"a": "circa",
+"s": "costa-circa-dieci-euro"
+},
+{
+"es": "proprio",
+"pron": "پروپريو",
+"pos": "ظرف",
+"ar": "بالظبط",
+"ex": "È proprio quello che volevo.",
+"exar": "ده بالظبط اللي كنت عايزه.",
+"a": "proprio",
+"s": "e-proprio-quello-che-volevo"
+},
+{
+"es": "soprattutto",
+"pron": "سوپراتّوتّو",
+"pos": "ظرف",
+"ar": "بالذات",
+"ex": "Mi piace, soprattutto la mattina.",
+"exar": "بيعجبني، بالذات الصبح.",
+"a": "soprattutto",
+"s": "mi-piace-soprattutto-la-mattina"
+},
+{
+"es": "improvvisamente",
+"pron": "إمپروڤيزامنتِه",
+"pos": "ظرف",
+"ar": "فجأة",
+"ex": "Improvvisamente ha piovuto.",
+"exar": "فجأة شتّت.",
+"a": "improvvisamente",
+"s": "improvvisamente-ha-piovuto"
+}
+]
+},
+{
+"id": "it-a2-jobs2",
+"title": "مهن A2 · 1",
+"desc": "أسماء المهن.",
+"words": [
+{
+"es": "ingegnere",
+"pron": "إنجينيرِه",
+"pos": "اسم",
+"ar": "مهندس",
+"ex": "Lavora come ingegnere.",
+"exar": "بيشتغل مهندس.",
+"a": "ingegnere",
+"s": "lavora-come-ingegnere"
+},
+{
+"es": "architetto",
+"pron": "أركيتيتّو",
+"pos": "اسم",
+"ar": "مهندس معماري",
+"ex": "L architetto ha fatto il progetto.",
+"exar": "المهندس المعماري عمل التصميم.",
+"a": "architetto",
+"s": "l-architetto-ha-fatto-il-progetto"
+},
+{
+"es": "farmacista",
+"pron": "فارماتشيستا",
+"pos": "اسم",
+"ar": "صيدلي",
+"ex": "Chiedo al farmacista.",
+"exar": "بسأل الصيدلي.",
+"a": "farmacista",
+"s": "chiedo-al-farmacista"
+},
+{
+"es": "dentista",
+"pron": "دينتيستا",
+"pos": "اسم",
+"ar": "دكتور أسنان",
+"ex": "Vado dal dentista.",
+"exar": "بروح عند دكتور الأسنان.",
+"a": "dentista",
+"s": "vado-dal-dentista"
+},
+{
+"es": "idraulico",
+"pron": "إدراوليكو",
+"pos": "اسم",
+"ar": "سباك",
+"ex": "Chiamo l idraulico.",
+"exar": "بكلم السباك.",
+"a": "idraulico",
+"s": "chiamo-l-idraulico"
+},
+{
+"es": "elettricista",
+"pron": "إليتريتشيستا",
+"pos": "اسم",
+"ar": "كهربائي",
+"ex": "Serve un elettricista.",
+"exar": "محتاجين كهربائي.",
+"a": "elettricista",
+"s": "serve-un-elettricista"
+},
+{
+"es": "falegname",
+"pron": "فاليغنامِه",
+"pos": "اسم",
+"ar": "نجار",
+"ex": "Il falegname fa il tavolo.",
+"exar": "النجار بيعمل الترابيزة.",
+"a": "falegname",
+"s": "il-falegname-fa-il-tavolo"
+},
+{
+"es": "contadino",
+"pron": "كونتادينو",
+"pos": "اسم",
+"ar": "فلاح",
+"ex": "Il contadino lavora nei campi.",
+"exar": "الفلاح بيشتغل في الحقول.",
+"a": "contadino",
+"s": "il-contadino-lavora-nei-campi"
+},
+{
+"es": "pescatore",
+"pron": "پيسكاتورِه",
+"pos": "اسم",
+"ar": "صياد",
+"ex": "Il pescatore esce la mattina.",
+"exar": "الصياد بيخرج الصبح.",
+"a": "pescatore",
+"s": "il-pescatore-esce-la-mattina"
+},
+{
+"es": "cuoco",
+"pron": "كووكو",
+"pos": "اسم",
+"ar": "طباخ",
+"ex": "Il cuoco prepara la cena.",
+"exar": "الطباخ بيحضّر العشا.",
+"a": "cuoco",
+"s": "il-cuoco-prepara-la-cena"
+}
+]
+},
+{
+"id": "it-a2-abstract",
+"title": "أسماء معاني A2 · 1",
+"desc": "كلمات مجردة بنستخدمها في الكلام الجدي.",
+"words": [
+{
+"es": "verità",
+"pron": "ڤيريتا",
+"pos": "اسم",
+"ar": "حقيقة",
+"ex": "Dimmi la verità.",
+"exar": "قولي الحقيقة.",
+"a": "verita",
+"s": "dimmi-la-verita"
+},
+{
+"es": "bugia",
+"pron": "بوجيا",
+"pos": "اسم",
+"ar": "كدبة",
+"ex": "Non dire bugie.",
+"exar": "متقولش كدب.",
+"a": "bugia",
+"s": "non-dire-bugie"
+},
+{
+"es": "idea",
+"pron": "إيديـا",
+"pos": "اسم",
+"ar": "فكرة",
+"ex": "Ho un idea.",
+"exar": "عندي فكرة.",
+"a": "idea",
+"s": "ho-un-idea"
+},
+{
+"es": "problema",
+"pron": "پروبلـيما",
+"pos": "اسم",
+"ar": "مشكلة",
+"ex": "Questo è un problema.",
+"exar": "دي مشكلة.",
+"a": "problema",
+"s": "questo-e-un-problema"
+},
+{
+"es": "soluzione",
+"pron": "سولوتسيونِه",
+"pos": "اسم",
+"ar": "حل",
+"ex": "Cerco una soluzione.",
+"exar": "بدور على حل.",
+"a": "soluzione",
+"s": "cerco-una-soluzione"
+},
+{
+"es": "motivo",
+"pron": "موتيڤو",
+"pos": "اسم",
+"ar": "سبب",
+"ex": "Non c è motivo.",
+"exar": "مفيش سبب.",
+"a": "motivo",
+"s": "non-c-e-motivo"
+},
+{
+"es": "scelta",
+"pron": "شيلتا",
+"pos": "اسم",
+"ar": "اختيار",
+"ex": "È una scelta difficile.",
+"exar": "ده اختيار صعب.",
+"a": "scelta",
+"s": "e-una-scelta-difficile"
+},
+{
+"es": "decisione",
+"pron": "ديتشيزيونِه",
+"pos": "اسم",
+"ar": "قرار",
+"ex": "Ho preso una decisione.",
+"exar": "خدت قرار.",
+"a": "decisione",
+"s": "ho-preso-una-decisione"
+},
+{
+"es": "possibilità",
+"pron": "پوسّيبيلّيتا",
+"pos": "اسم",
+"ar": "احتمال / فرصة",
+"ex": "C è la possibilità di vincere.",
+"exar": "فيه فرصة نكسب.",
+"a": "possibilita",
+"s": "c-e-la-possibilita-di-vincere"
+},
+{
+"es": "esperienza",
+"pron": "إسپيريينزا",
+"pos": "اسم",
+"ar": "خبرة / تجربة",
+"ex": "Ho molta esperienza.",
+"exar": "عندي خبرة كبيرة.",
+"a": "esperienza",
+"s": "ho-molta-esperienza"
+},
+{
+"es": "rischio",
+"pron": "ريسكيو",
+"pos": "اسم",
+"ar": "خطر / مجازفة",
+"ex": "È un rischio.",
+"exar": "دي مجازفة.",
+"a": "rischio",
+"s": "e-un-rischio"
+},
+{
+"es": "differenza",
+"pron": "ديفّيرنزا",
+"pos": "اسم",
+"ar": "فرق",
+"ex": "C è una differenza.",
+"exar": "فيه فرق.",
+"a": "differenza",
+"s": "c-e-una-differenza"
+},
+{
+"es": "causa",
+"pron": "كاوزا",
+"pos": "اسم",
+"ar": "سبب",
+"ex": "La causa è il freddo.",
+"exar": "السبب هو البرد.",
+"a": "causa",
+"s": "la-causa-e-il-freddo"
+},
+{
+"es": "risultato",
+"pron": "ريسولتاتو",
+"pos": "اسم",
+"ar": "نتيجة",
+"ex": "Il risultato è buono.",
+"exar": "النتيجة كويسة.",
+"a": "risultato",
+"s": "il-risultato-e-buono"
+}
+]
+},
+{
+"id": "it-a2-connectors",
+"title": "أدوات ربط A2 · 1",
+"desc": "كلمات بتربط الجمل ببعضها.",
+"words": [
+{
+"es": "perché",
+"pron": "پيركيه",
+"pos": "حرف ربط",
+"ar": "لأن / ليه",
+"ex": "Non vengo perché sono stanco.",
+"exar": "مش هاجي لأني تعبان.",
+"a": "perche",
+"s": "non-vengo-perche-sono-stanco"
+},
+{
+"es": "anche se",
+"pron": "أنكِه سيه",
+"pos": "تعبير",
+"ar": "حتى لو",
+"ex": "Vengo anche se piove.",
+"exar": "هاجي حتى لو بتشتي.",
+"a": "anche-se",
+"s": "vengo-anche-se-piove"
+},
+{
+"es": "mentre",
+"pron": "منترِه",
+"pos": "حرف ربط",
+"ar": "بينما",
+"ex": "Leggo mentre aspetto.",
+"exar": "بقرا وأنا مستني.",
+"a": "mentre",
+"s": "leggo-mentre-aspetto"
+},
+{
+"es": "siccome",
+"pron": "سيكّومِه",
+"pos": "حرف ربط",
+"ar": "بما إن",
+"ex": "Siccome piove, resto.",
+"exar": "بما إنها بتشتي، هستنى.",
+"a": "siccome",
+"s": "siccome-piove-resto"
+},
+{
+"es": "dato che",
+"pron": "داتو كِه",
+"pos": "تعبير",
+"ar": "بما إن",
+"ex": "Dato che sei qui, aiuta.",
+"exar": "بما إنك هنا، ساعد.",
+"a": "dato-che",
+"s": "dato-che-sei-qui-aiuta"
+},
+{
+"es": "nonostante",
+"pron": "نونوستانتِه",
+"pos": "حرف ربط",
+"ar": "رغم",
+"ex": "Nonostante la pioggia, esco.",
+"exar": "رغم المطرة، هخرج.",
+"a": "nonostante",
+"s": "nonostante-la-pioggia-esco"
+},
+{
+"es": "affinché",
+"pron": "أفّينكيه",
+"pos": "حرف ربط",
+"ar": "عشان",
+"ex": "Te lo dico affinché tu capisca.",
+"exar": "بقولك عشان تفهم.",
+"a": "affinche",
+"s": "te-lo-dico-affinche-tu-capisca"
+},
+{
+"es": "purché",
+"pron": "پوركيه",
+"pos": "حرف ربط",
+"ar": "بشرط إن",
+"ex": "Vengo, purché sia presto.",
+"exar": "هاجي، بشرط إنه يكون بدرّي.",
+"a": "purche",
+"s": "vengo-purche-sia-presto"
+},
+{
+"es": "tuttavia",
+"pron": "توتّـاڤـيا",
+"pos": "ظرف",
+"ar": "مع ذلك",
+"ex": "Tuttavia non sono d accordo.",
+"exar": "مع ذلك مش موافق.",
+"a": "tuttavia",
+"s": "tuttavia-non-sono-d-accordo"
+},
+{
+"es": "dunque",
+"pron": "دونكويه",
+"pos": "ظرف",
+"ar": "إذن",
+"ex": "Dunque, partiamo domani.",
+"exar": "إذن، بنمشي بكرة.",
+"a": "dunque",
+"s": "dunque-partiamo-domani"
+},
+{
+"es": "cioè",
+"pron": "تشوئيه",
+"pos": "ظرف",
+"ar": "يعني",
+"ex": "Cioè, non capisco.",
+"exar": "يعني، مش فاهم.",
+"a": "cioe",
+"s": "cioe-non-capisco"
+},
+{
+"es": "infatti",
+"pron": "إنفـاتّي",
+"pos": "ظرف",
+"ar": "فعلًا / في الحقيقة",
+"ex": "Infatti avevo ragione.",
+"exar": "فعلًا كنت معايا حق.",
+"a": "infatti",
+"s": "infatti-avevo-ragione"
+},
+{
+"es": "in modo che",
+"pron": "إن مودو كِه",
+"pos": "تعبير",
+"ar": "بحيث إن",
+"ex": "Parlo piano in modo che capisca.",
+"exar": "بتكلم بالراحة بحيث إنه يفهم.",
+"a": "in-modo-che",
+"s": "parlo-piano-in-modo-che-capisca"
+},
+{
+"es": "prima di",
+"pron": "بريما دي",
+"pos": "تعبير",
+"ar": "قبل ما",
+"ex": "Prima di uscire, mangio.",
+"exar": "قبل ما أخرج، باكل.",
+"a": "prima-di",
+"s": "prima-di-uscire-mangio"
+}
+]
+},
+{
+"id": "it-a2-cooking2",
+"title": "طبخ A2 · 1",
+"desc": "أفعال المطبخ خطوة خطوة.",
+"words": [
+{
+"es": "tagliare",
+"pron": "تاغلياريه",
+"pos": "فعل",
+"ar": "يقطّع",
+"ex": "Taglio la cipolla.",
+"exar": "بقطّع البصل.",
+"a": "tagliare",
+"s": "taglio-la-cipolla"
+},
+{
+"es": "mescolare",
+"pron": "ميسكولاريه",
+"pos": "فعل",
+"ar": "يقلّب",
+"ex": "Mescolo la pasta.",
+"exar": "بقلّب المكرونة.",
+"a": "mescolare",
+"s": "mescolo-la-pasta"
+},
+{
+"es": "aggiungere",
+"pron": "أجّونجيريه",
+"pos": "فعل",
+"ar": "يضيف",
+"ex": "Aggiungo il sale.",
+"exar": "بضيف الملح.",
+"a": "aggiungere",
+"s": "aggiungo-il-sale"
+},
+{
+"es": "togliere",
+"pron": "توغلييريه",
+"pos": "فعل",
+"ar": "يشيل",
+"ex": "Tolgo la pentola dal fuoco.",
+"exar": "بشيل الحلة من على النار.",
+"a": "togliere",
+"s": "tolgo-la-pentola-dal-fuoco"
+},
+{
+"es": "sbucciare",
+"pron": "سبوتّشاريه",
+"pos": "فعل",
+"ar": "يقشّر",
+"ex": "Sbuccio le patate.",
+"exar": "بقشّر البطاطس.",
+"a": "sbucciare",
+"s": "sbuccio-le-patate"
+},
+{
+"es": "impastare",
+"pron": "إمپاستاريه",
+"pos": "فعل",
+"ar": "يعجن",
+"ex": "Impasto la farina.",
+"exar": "باعجن الدقيق.",
+"a": "impastare",
+"s": "impasto-la-farina"
+}
+]
+},
+{
+"id": "it-a2-language2",
+"title": "لغة A2 · 1",
+"desc": "كلمات بتتكلم عن التعلم واللغة نفسها.",
+"words": [
+{
+"es": "frase",
+"pron": "فرازِه",
+"pos": "اسم",
+"ar": "جملة",
+"ex": "Ripeti la frase.",
+"exar": "كرّر الجملة.",
+"a": "frase",
+"s": "ripeti-la-frase"
+},
+{
+"es": "regola",
+"pron": "ريغولا",
+"pos": "اسم",
+"ar": "قاعدة",
+"ex": "Questa regola è facile.",
+"exar": "القاعدة دي سهلة.",
+"a": "regola",
+"s": "questa-regola-e-facile"
+},
+{
+"es": "esercizio",
+"pron": "إزيرتسيتسيو",
+"pos": "اسم",
+"ar": "تمرين",
+"ex": "Faccio gli esercizi.",
+"exar": "بعمل التمارين.",
+"a": "esercizio",
+"s": "faccio-gli-esercizi"
+},
+{
+"es": "vocabolario",
+"pron": "ڤوكابولاريو",
+"pos": "اسم",
+"ar": "مفردات",
+"ex": "Studio il vocabolario.",
+"exar": "بذاكر المفردات.",
+"a": "vocabolario",
+"s": "studio-il-vocabolario"
+},
+{
+"es": "madrelingua",
+"pron": "مادريلينغوا",
+"pos": "اسم",
+"ar": "اللغة الأم",
+"ex": "La mia madrelingua è l arabo.",
+"exar": "لغتي الأم العربي.",
+"a": "madrelingua",
+"s": "la-mia-madrelingua-e-l-arabo"
+},
+{
+"es": "fluente",
+"pron": "فلوينتِه",
+"pos": "صفة",
+"ar": "بطلاقة",
+"ex": "Parlo italiano fluente.",
+"exar": "بتكلم إيطالي بطلاقة.",
+"a": "fluente",
+"s": "parlo-italiano-fluente"
+}
+]
+},
+{
+"id": "it-a2-travel3",
+"title": "سفر A2 · 2",
+"desc": "كلمات المطار والحجز.",
+"words": [
+{
+"es": "prenotazione",
+"pron": "پرينوتاتسيونِه",
+"pos": "اسم",
+"ar": "حجز",
+"ex": "Ho una prenotazione.",
+"exar": "عندي حجز.",
+"a": "prenotazione",
+"s": "ho-una-prenotazione"
+},
+{
+"es": "itinerario",
+"pron": "إتينيراريو",
+"pos": "اسم",
+"ar": "خط السير",
+"ex": "L itinerario è pronto.",
+"exar": "خط السير جاهز.",
+"a": "itinerario",
+"s": "l-itinerario-e-pronto"
+},
+{
+"es": "scalo",
+"pron": "سكالو",
+"pos": "اسم",
+"ar": "ترانزيت",
+"ex": "Ho uno scalo a Roma.",
+"exar": "عندي ترانزيت في روما.",
+"a": "scalo",
+"s": "ho-uno-scalo-a-roma"
+},
+{
+"es": "ritiro bagagli",
+"pron": "ريتيرو باغالي",
+"pos": "تعبير",
+"ar": "استلام العفش",
+"ex": "Dov è il ritiro bagagli?",
+"exar": "استلام العفش فين؟",
+"a": "ritiro-bagagli",
+"s": "dov-e-il-ritiro-bagagli"
+},
+{
+"es": "carta d imbarco",
+"pron": "كاراتا د إمباركو",
+"pos": "تعبير",
+"ar": "بطاقة الصعود",
+"ex": "Mostro la carta d imbarco.",
+"exar": "بوّرّي بطاقة الصعود.",
+"a": "carta-d-imbarco",
+"s": "mostro-la-carta-d-imbarco"
+}
+]
+},
+{
+"id": "it-a2-tech2",
+"title": "تكنولوجيا A2 · 2",
+"desc": "أجهزة وبرامج واستخدامها.",
+"words": [
+{
+"es": "cuffie",
+"pron": "كوفّيِه",
+"pos": "اسم",
+"ar": "سماعة",
+"ex": "Uso le cuffie in metro.",
+"exar": "بستخدم السماعة في المترو.",
+"a": "cuffie",
+"s": "uso-le-cuffie-in-metro"
+},
+{
+"es": "stampante",
+"pron": "ستامپانتِه",
+"pos": "اسم",
+"ar": "طابعة",
+"ex": "La stampante è scarica.",
+"exar": "الطابعة خلص حبرها.",
+"a": "stampante",
+"s": "la-stampante-e-scarica"
+},
+{
+"es": "archivio",
+"pron": "أركيڤيو",
+"pos": "اسم",
+"ar": "ملف / أرشيف",
+"ex": "Salvo l archivio sul computer.",
+"exar": "بحفظ الملف على الكمبيوتر.",
+"a": "archivio",
+"s": "salvo-l-archivio-sul-computer"
+},
+{
+"es": "connessione",
+"pron": "كونّيسّيونِه",
+"pos": "اسم",
+"ar": "اتصال",
+"ex": "La connessione è lenta.",
+"exar": "النت بطيء.",
+"a": "connessione",
+"s": "la-connessione-e-lenta"
+}
+]
+},
+{
+"id": "it-a2-health2",
+"title": "صحة A2 · 2",
+"desc": "دوا وكلام الدكاترة.",
+"words": [
+{
+"es": "farmaco",
+"pron": "فارماكو",
+"pos": "اسم",
+"ar": "دوا",
+"ex": "Prendo un farmaco al giorno.",
+"exar": "باخد دوا كل يوم.",
+"a": "farmaco",
+"s": "prendo-un-farmaco-al-giorno"
+},
+{
+"es": "puntura",
+"pron": "بونتورا",
+"pos": "اسم",
+"ar": "حقنة",
+"ex": "Mi hanno fatto una puntura.",
+"exar": "خدت حقنة.",
+"a": "puntura",
+"s": "mi-hanno-fatto-una-puntura"
+},
+{
+"es": "cerotto",
+"pron": "تشيروتّو",
+"pos": "اسم",
+"ar": "بلاستر",
+"ex": "Metto un cerotto sul dito.",
+"exar": "بحط بلاستر على صباعي.",
+"a": "cerotto",
+"s": "metto-un-cerotto-sul-dito"
+}
+]
+},
+{
+"id": "it-a2-environment2",
+"title": "بيئة A2 · 2",
+"desc": "كلام عن البيئة والتلوث.",
+"words": [
+{
+"es": "riciclo",
+"pron": "ريتشيكلو",
+"pos": "اسم",
+"ar": "إعادة تدوير",
+"ex": "Faccio il riciclo a casa.",
+"exar": "بعمل إعادة تدوير في البيت.",
+"a": "riciclo",
+"s": "faccio-il-riciclo-a-casa"
+},
+{
+"es": "siccità",
+"pron": "سيكّيتا",
+"pos": "اسم",
+"ar": "جفاف",
+"ex": "C è siccità quest anno.",
+"exar": "فيه جفاف السنة دي.",
+"a": "siccita",
+"s": "c-e-siccita-quest-anno"
+},
+{
+"es": "alluvione",
+"pron": "ألّوڤيونِه",
+"pos": "اسم",
+"ar": "سيول",
+"ex": "L alluvione ha chiuso la strada.",
+"exar": "السيول قفلت الطريق.",
+"a": "alluvione",
+"s": "l-alluvione-ha-chiuso-la-strada"
+},
+{
+"es": "risparmio energetico",
+"pron": "ريسپارميو إنيرجيتيكو",
+"pos": "تعبير",
+"ar": "توفير الطاقة",
+"ex": "Faccio risparmio energetico.",
+"exar": "بوفر في الطاقة.",
+"a": "risparmio-energetico",
+"s": "faccio-risparmio-energetico"
+},
+{
+"es": "plastica",
+"pron": "بلاستيكا",
+"pos": "اسم",
+"ar": "بلاستيك",
+"ex": "Uso meno plastica.",
+"exar": "بستخدم بلاستيك أقل.",
+"a": "plastica",
+"s": "uso-meno-plastica"
+},
+{
+"es": "naturale",
+"pron": "ناتورالِه",
+"pos": "صفة",
+"ar": "طبيعي",
+"ex": "È un prodotto naturale.",
+"exar": "ده منتج طبيعي.",
+"a": "naturale",
+"s": "e-un-prodotto-naturale"
+},
+{
+"es": "sprecare",
+"pron": "سپريكاريه",
+"pos": "فعل",
+"ar": "يهدر",
+"ex": "Non sprecare l acqua.",
+"exar": "متهدرش المية.",
+"a": "sprecare",
+"s": "non-sprecare-l-acqua"
+}
+]
+},
+{
+"id": "it-a2-society2",
+"title": "مجتمع A2 · 2",
+"desc": "كلام عن الحكومة والقانون.",
+"words": [
+{
+"es": "elezione",
+"pron": "إليزيونِه",
+"pos": "اسم",
+"ar": "انتخابات",
+"ex": "Le elezioni sono a maggio.",
+"exar": "الانتخابات في مايو.",
+"a": "elezione",
+"s": "le-elezioni-sono-a-maggio"
+},
+{
+"es": "sindaco",
+"pron": "سينداكو",
+"pos": "اسم",
+"ar": "عمدة",
+"ex": "Il sindaco parla oggi.",
+"exar": "العمدة بيتكلم النهاردة.",
+"a": "sindaco",
+"s": "il-sindaco-parla-oggi"
+},
+{
+"es": "cittadinanza",
+"pron": "تشيتّادينانزا",
+"pos": "اسم",
+"ar": "جنسية",
+"ex": "Ha la cittadinanza italiana.",
+"exar": "عنده الجنسية الإيطالية.",
+"a": "cittadinanza",
+"s": "ha-la-cittadinanza-italiana"
+},
+{
+"es": "sciopero",
+"pron": "شوپيرو",
+"pos": "اسم",
+"ar": "إضراب",
+"ex": "Domani c è sciopero.",
+"exar": "بكرة فيه إضراب.",
+"a": "sciopero",
+"s": "domani-c-e-sciopero"
+}
+]
+},
+{
+"id": "it-a2-education2",
+"title": "تعليم A2 · 2",
+"desc": "كلام الجامعة والدراسة.",
+"words": [
+{
+"es": "tesi",
+"pron": "تيزي",
+"pos": "اسم",
+"ar": "رسالة تخرج",
+"ex": "Scrivo la tesi.",
+"exar": "بكتب رسالة التخرج.",
+"a": "tesi",
+"s": "scrivo-la-tesi"
+},
+{
+"es": "frequenza",
+"pron": "فريكوينزا",
+"pos": "اسم",
+"ar": "حضور",
+"ex": "La frequenza è obbligatoria.",
+"exar": "الحضور إجباري.",
+"a": "frequenza",
+"s": "la-frequenza-e-obbligatoria"
+}
+]
+},
+{
+"id": "it-a2-sport",
+"title": "رياضة A2 · 1",
+"desc": "كلمات الملاعب والتمارين.",
+"words": [
+{
+"es": "allenarsi",
+"pron": "ألّينارسي",
+"pos": "فعل",
+"ar": "يتمرن",
+"ex": "Mi alleno tre volte a settimana.",
+"exar": "بتدرب تلات مرات في الأسبوع.",
+"a": "allenarsi",
+"s": "mi-alleno-tre-volte-a-settimana"
+},
+{
+"es": "partita",
+"pron": "بارتيتا",
+"pos": "اسم",
+"ar": "ماتش",
+"ex": "La partita è alle nove.",
+"exar": "الماتش الساعة تسعة.",
+"a": "partita",
+"s": "la-partita-e-alle-nove"
+},
+{
+"es": "squadra",
+"pron": "سكوادرا",
+"pos": "اسم",
+"ar": "فريق",
+"ex": "La nostra squadra vince.",
+"exar": "فريقنا بيكسب.",
+"a": "squadra",
+"s": "la-nostra-squadra-vince"
+},
+{
+"es": "campionato",
+"pron": "كامبيوناتو",
+"pos": "اسم",
+"ar": "دوري",
+"ex": "Il campionato inizia a settembre.",
+"exar": "الدوري بيبدأ في سبتمبر.",
+"a": "campionato",
+"s": "il-campionato-inizia-a-settembre"
+},
+{
+"es": "arbitro",
+"pron": "أربيتـرو",
+"pos": "اسم",
+"ar": "حكم",
+"ex": "L arbitro ha fischiato.",
+"exar": "الحكم صفّر.",
+"a": "arbitro",
+"s": "l-arbitro-ha-fischiato"
+},
+{
+"es": "pareggio",
+"pron": "باريدجّو",
+"pos": "اسم",
+"ar": "تعادل",
+"ex": "La partita è finita in pareggio.",
+"exar": "الماتش خلص بالتعادل.",
+"a": "pareggio",
+"s": "la-partita-e-finita-in-pareggio"
+},
+{
+"es": "tifoso",
+"pron": "تيفوزو",
+"pos": "اسم",
+"ar": "مشجع",
+"ex": "Sono un tifoso della Roma.",
+"exar": "أنا مشجع روما.",
+"a": "tifoso",
+"s": "sono-un-tifoso-della-roma"
+},
+{
+"es": "pallavolo",
+"pron": "بالّاڤولو",
+"pos": "اسم",
+"ar": "كرة طايرة",
+"ex": "Gioco a pallavolo.",
+"exar": "بلعب كرة طايرة.",
+"a": "pallavolo",
+"s": "gioco-a-pallavolo"
+},
+{
+"es": "pallacanestro",
+"pron": "بالّاكانسترو",
+"pos": "اسم",
+"ar": "كرة سلة",
+"ex": "La pallacanestro è veloce.",
+"exar": "كرة السلة سريعة.",
+"a": "pallacanestro",
+"s": "la-pallacanestro-e-veloce"
+},
+{
+"es": "sciare",
+"pron": "شياريه",
+"pos": "فعل",
+"ar": "يتزحلق على التلج",
+"ex": "Vado a sciare in inverno.",
+"exar": "بروح أتزحلق في الشتا.",
+"a": "sciare",
+"s": "vado-a-sciare-in-inverno"
+},
+{
+"es": "medaglia",
+"pron": "ميدالّيا",
+"pos": "اسم",
+"ar": "ميدالية",
+"ex": "Ha vinto una medaglia.",
+"exar": "كسب ميدالية.",
+"a": "medaglia",
+"s": "ha-vinto-una-medaglia"
+},
+{
+"es": "gara",
+"pron": "غارا",
+"pos": "اسم",
+"ar": "سباق",
+"ex": "La gara è domani.",
+"exar": "السباق بكرة.",
+"a": "gara",
+"s": "la-gara-e-domani"
+}
+]
+},
+{
+"id": "it-a2-arts",
+"title": "فنون A2 · 1",
+"desc": "كلمات الفن والقراية.",
+"words": [
+{
+"es": "quadro",
+"pron": "كوادرو",
+"pos": "اسم",
+"ar": "لوحة",
+"ex": "Questo quadro mi piace.",
+"exar": "اللوحة دي عاجباني.",
+"a": "quadro",
+"s": "questo-quadro-mi-piace"
+},
+{
+"es": "scultura",
+"pron": "سكولتورا",
+"pos": "اسم",
+"ar": "نحت",
+"ex": "La scultura è di marmo.",
+"exar": "النحت ده رخام.",
+"a": "scultura",
+"s": "la-scultura-e-di-marmo"
+},
+{
+"es": "mostra",
+"pron": "موسترا",
+"pos": "اسم",
+"ar": "معرض",
+"ex": "Andiamo alla mostra.",
+"exar": "بنروح المعرض.",
+"a": "mostra",
+"s": "andiamo-alla-mostra"
+},
+{
+"es": "opera",
+"pron": "أوپيرا",
+"pos": "اسم",
+"ar": "عمل فني / أوبرا",
+"ex": "L opera è famosa.",
+"exar": "العمل ده مشهور.",
+"a": "opera",
+"s": "l-opera-e-famosa"
+},
+{
+"es": "romanzo",
+"pron": "رومانزو",
+"pos": "اسم",
+"ar": "رواية",
+"ex": "Leggo un romanzo.",
+"exar": "بقرا رواية.",
+"a": "romanzo",
+"s": "leggo-un-romanzo"
+},
+{
+"es": "poesia",
+"pron": "بويزيا",
+"pos": "اسم",
+"ar": "شعر",
+"ex": "Scrive poesie.",
+"exar": "بيكتب شعر.",
+"a": "poesia",
+"s": "scrive-poesie"
+},
+{
+"es": "autore",
+"pron": "أوتورِه",
+"pos": "اسم",
+"ar": "مؤلف",
+"ex": "Chi è l autore?",
+"exar": "مين المؤلف؟",
+"a": "autore",
+"s": "chi-e-l-autore"
+},
+{
+"es": "personaggio",
+"pron": "پيرسوناجّو",
+"pos": "اسم",
+"ar": "شخصية",
+"ex": "Il personaggio principale è giovane.",
+"exar": "الشخصية الرئيسية صغيرة.",
+"a": "personaggio",
+"s": "il-personaggio-principale-e-giovane"
+},
+{
+"es": "trama",
+"pron": "ترامـا",
+"pos": "اسم",
+"ar": "قصة العمل",
+"ex": "La trama è interessante.",
+"exar": "القصة مشوقة.",
+"a": "trama",
+"s": "la-trama-e-interessante"
+},
+{
+"es": "capolavoro",
+"pron": "كاپولاتشوكو",
+"pos": "اسم",
+"ar": "تحفة فنية",
+"ex": "È un capolavoro.",
+"exar": "دي تحفة.",
+"a": "capolavoro",
+"s": "e-un-capolavoro"
+},
+{
+"es": "artigianato",
+"pron": "أرتيجانـاتو",
+"pos": "اسم",
+"ar": "صناعة يدوية",
+"ex": "L artigianato locale è bello.",
+"exar": "الصناعة اليدوية المحلية حلوة.",
+"a": "artigianato",
+"s": "l-artigianato-locale-e-bello"
+},
+{
+"es": "dipinto",
+"pron": "ديپينتو",
+"pos": "اسم",
+"ar": "رسمة",
+"ex": "Il dipinto è antico.",
+"exar": "الرسمة قديمة.",
+"a": "dipinto",
+"s": "il-dipinto-e-antico"
+}
+]
+},
+{
+"id": "it-a2-weather3",
+"title": "جو A2 · 1",
+"desc": "كلام الطقس بالتفصيل.",
+"words": [
+{
+"es": "nuvoloso",
+"pron": "نوڤولوزو",
+"pos": "صفة",
+"ar": "مغيّم",
+"ex": "Oggi è nuvoloso.",
+"exar": "النهاردة مغيّم.",
+"a": "nuvoloso",
+"s": "oggi-e-nuvoloso"
+},
+{
+"es": "nebbia",
+"pron": "نيبّيا",
+"pos": "اسم",
+"ar": "شبورة",
+"ex": "C è molta nebbia.",
+"exar": "فيه شبورة كتير.",
+"a": "nebbia",
+"s": "c-e-molta-nebbia"
+},
+{
+"es": "fulmine",
+"pron": "فولمينِه",
+"pos": "اسم",
+"ar": "برق",
+"ex": "Ho visto un fulmine.",
+"exar": "شفت برق.",
+"a": "fulmine",
+"s": "ho-visto-un-fulmine"
+},
+{
+"es": "grandine",
+"pron": "غراندينِه",
+"pos": "اسم",
+"ar": "برَد",
+"ex": "È caduta la grandine.",
+"exar": "نزل البرَد.",
+"a": "grandine",
+"s": "e-caduta-la-grandine"
+},
+{
+"es": "umidità",
+"pron": "أوميديتا",
+"pos": "اسم",
+"ar": "رطوبة",
+"ex": "C è molta umidità.",
+"exar": "فيه رطوبة عالية.",
+"a": "umidita",
+"s": "c-e-molta-umidita"
+},
+{
+"es": "gelo",
+"pron": "جيلو",
+"pos": "اسم",
+"ar": "صقيع",
+"ex": "C è gelo la notte.",
+"exar": "فيه صقيع بالليل.",
+"a": "gelo",
+"s": "c-e-gelo-la-notte"
+},
+{
+"es": "previsioni",
+"pron": "پريڤيزيوني",
+"pos": "اسم",
+"ar": "توقعات الجو",
+"ex": "Guardo le previsioni.",
+"exar": "بشوف توقعات الجو.",
+"a": "previsioni",
+"s": "guardo-le-previsioni"
+},
+{
+"es": "allerta",
+"pron": "ألّيرتا",
+"pos": "اسم",
+"ar": "إنذار",
+"ex": "C è un allerta meteo.",
+"exar": "فيه إنذار جوي.",
+"a": "allerta",
+"s": "c-e-un-allerta-meteo"
+}
+]
+},
+{
+"id": "it-a2-measures",
+"title": "مقاييس A2 · 1",
+"desc": "وحدات وأرقام بنستخدمها.",
+"words": [
+{
+"es": "metro",
+"pron": "ميترو",
+"pos": "اسم",
+"ar": "متر",
+"ex": "La stanza è lunga quattro metri.",
+"exar": "الأوضة طولها أربع متر.",
+"a": "metro",
+"s": "la-stanza-e-lunga-quattro-metri"
+},
+{
+"es": "chilometro",
+"pron": "كيلوميترو",
+"pos": "اسم",
+"ar": "كيلومتر",
+"ex": "Sono cinque chilometri.",
+"exar": "المسافة خمسة كيلومتر.",
+"a": "chilometro",
+"s": "sono-cinque-chilometri"
+},
+{
+"es": "litro",
+"pron": "ليترو",
+"pos": "اسم",
+"ar": "لتر",
+"ex": "Compro due litri di latte.",
+"exar": "بشتري اتنين لتر لبن.",
+"a": "litro",
+"s": "compro-due-litri-di-latte"
+},
+{
+"es": "chilo",
+"pron": "كيلو",
+"pos": "اسم",
+"ar": "كيلو",
+"ex": "Un chilo di pane.",
+"exar": "كيلو عيش.",
+"a": "chilo",
+"s": "un-chilo-di-pane"
+},
+{
+"es": "grammo",
+"pron": "غرامّو",
+"pos": "اسم",
+"ar": "جرام",
+"ex": "Cento grammi di formaggio.",
+"exar": "مية جرام جبنة.",
+"a": "grammo",
+"s": "cento-grammi-di-formaggio"
+},
+{
+"es": "metà",
+"pron": "ميتا",
+"pos": "اسم",
+"ar": "نص",
+"ex": "Ne voglio metà.",
+"exar": "عايز نص.",
+"a": "meta",
+"s": "ne-voglio-meta"
+},
+{
+"es": "percentuale",
+"pron": "پيرتشتوالِه",
+"pos": "اسم",
+"ar": "نسبة مئوية",
+"ex": "La percentuale è bassa.",
+"exar": "النسبة قليلة.",
+"a": "percentuale",
+"s": "la-percentuale-e-bassa"
+},
+{
+"es": "media",
+"pron": "ميديا",
+"pos": "اسم",
+"ar": "متوسط",
+"ex": "La media è alta.",
+"exar": "المتوسط عالي.",
+"a": "media",
+"s": "la-media-e-alta"
+},
+{
+"es": "totale",
+"pron": "توتالِه",
+"pos": "اسم",
+"ar": "الإجمالي",
+"ex": "Il totale è venti euro.",
+"exar": "الإجمالي عشرين يورو.",
+"a": "totale",
+"s": "il-totale-e-venti-euro"
+},
+{
+"es": "misura",
+"pron": "ميزورا",
+"pos": "اسم",
+"ar": "مقاس / قياس",
+"ex": "Ho preso le misure.",
+"exar": "أخدت المقاسات.",
+"a": "misura",
+"s": "ho-preso-le-misure"
+},
+{
+"es": "altezza",
+"pron": "ألتيتسّا",
+"pos": "اسم",
+"ar": "طول",
+"ex": "Qual è la tua altezza?",
+"exar": "طولك كام؟",
+"a": "altezza",
+"s": "qual-e-la-tua-altezza"
+},
+{
+"es": "peso",
+"pron": "پيزو",
+"pos": "اسم",
+"ar": "وزن",
+"ex": "Il peso è giusto.",
+"exar": "الوزن مناسب.",
+"a": "peso",
+"s": "il-peso-e-giusto"
+},
+{
+"es": "dozzina",
+"pron": "دوتسّينا",
+"pos": "اسم",
+"ar": "دستة",
+"ex": "Una dozzina di uova.",
+"exar": "دستة بيض.",
+"a": "dozzina",
+"s": "una-dozzina-di-uova"
+},
+{
+"es": "abbastanza grande",
+"pron": "أبّاستانزا غراندِه",
+"pos": "تعبير",
+"ar": "كبير لكفاية",
+"ex": "La casa è abbastanza grande.",
+"exar": "البيت كبير لكفاية.",
+"a": "abbastanza-grande",
+"s": "la-casa-e-abbastanza-grande"
+}
+]
+},
+{
+"id": "it-a2-food6",
+"title": "أكل A2 · 1",
+"desc": "مكوّنات المطبخ.",
+"words": [
+{
+"es": "farina",
+"pron": "فارينا",
+"pos": "اسم",
+"ar": "دقيق",
+"ex": "Compro un chilo di farina.",
+"exar": "بشتري كيلو دقيق.",
+"a": "farina",
+"s": "compro-un-chilo-di-farina"
+},
+{
+"es": "lievito",
+"pron": "لييڤيتو",
+"pos": "اسم",
+"ar": "خميرة",
+"ex": "Serve il lievito per il pane.",
+"exar": "لازم خميرة للعيش.",
+"a": "lievito",
+"s": "serve-il-lievito-per-il-pane"
+}
+]
+},
+{
+"id": "it-a2-relations3",
+"title": "علاقات A2 · 2",
+"desc": "أسماء القرايب والناس القريبة.",
+"words": [
+{
+"es": "coppia",
+"pron": "كوپّيا",
+"pos": "اسم",
+"ar": "جوزين / ثنائي",
+"ex": "Sono una bella coppia.",
+"exar": "دول جوزين حلوين.",
+"a": "coppia",
+"s": "sono-una-bella-coppia"
+},
+{
+"es": "cognato",
+"pron": "كونياتو",
+"pos": "اسم",
+"ar": "نسيب",
+"ex": "Mio cognato abita vicino.",
+"exar": "نسيبي ساكن قريب.",
+"a": "cognato",
+"s": "mio-cognato-abita-vicino"
+},
+{
+"es": "gemelli",
+"pron": "جيميلّي",
+"pos": "اسم",
+"ar": "توأم",
+"ex": "Sono gemelli.",
+"exar": "دول توأم.",
+"a": "gemelli",
+"s": "sono-gemelli"
+},
+{
+"es": "vicino di casa",
+"pron": "ڤيتشينو دي كازا",
+"pos": "تعبير",
+"ar": "جار",
+"ex": "Il vicino di casa è gentile.",
+"exar": "الجار لطيف.",
+"a": "vicino-di-casa",
+"s": "il-vicino-di-casa-e-gentile"
+},
+{
+"es": "coinquilino",
+"pron": "كوينكويلينو",
+"pos": "اسم",
+"ar": "شريك في الشقة",
+"ex": "Il mio coinquilino paga l affitto.",
+"exar": "شريكي في الشقة بيدفع الإيجار.",
+"a": "coinquilino",
+"s": "il-mio-coinquilino-paga-l-affitto"
+},
+{
+"es": "socio",
+"pron": "سوتشو",
+"pos": "اسم",
+"ar": "شريك",
+"ex": "È il mio socio.",
+"exar": "ده شريكي.",
+"a": "socio",
+"s": "e-il-mio-socio"
+},
+{
+"es": "conoscere",
+"pron": "كونوشّيريه",
+"pos": "فعل",
+"ar": "يتعرّف على",
+"ex": "Ho conosciuto sua moglie.",
+"exar": "اتعرفت على مراته.",
+"a": "conoscere",
+"s": "ho-conosciuto-sua-moglie"
+},
+{
+"es": "presentare",
+"pron": "پريزنتاريه",
+"pos": "فعل",
+"ar": "يعرّف بـ",
+"ex": "Ti presento mio fratello.",
+"exar": "أعرّفك على أخويا.",
+"a": "presentare",
+"s": "ti-presento-mio-fratello"
+}
+]
+},
+{
+"id": "it-a2-shopping3",
+"title": "تسوّق A2 · 2",
+"desc": "كلام المحل والفلوس الكاش.",
+"words": [
+{
+"es": "contanti",
+"pron": "كونتانتـي",
+"pos": "اسم",
+"ar": "كاش",
+"ex": "Pago in contanti.",
+"exar": "بدفع كاش.",
+"a": "contanti",
+"s": "pago-in-contanti"
+},
+{
+"es": "moneta",
+"pron": "مونيتا",
+"pos": "اسم",
+"ar": "عملة معدنية",
+"ex": "Ho solo monete.",
+"exar": "معايا عملات معدنية بس.",
+"a": "moneta",
+"s": "ho-solo-monete"
+},
+{
+"es": "banconota",
+"pron": "بانكونوتا",
+"pos": "اسم",
+"ar": "ورقة فلوس",
+"ex": "Non ho banconote piccole.",
+"exar": "معنديش ورق صغير.",
+"a": "banconota",
+"s": "non-ho-banconote-piccole"
+},
+{
+"es": "carrello",
+"pron": "كارّيلّو",
+"pos": "اسم",
+"ar": "ترولي",
+"ex": "Prendo un carrello.",
+"exar": "باخد ترولي.",
+"a": "carrello",
+"s": "prendo-un-carrello"
+},
+{
+"es": "coda",
+"pron": "كودا",
+"pos": "اسم",
+"ar": "طابور",
+"ex": "C è una lunga coda.",
+"exar": "فيه طابور طويل.",
+"a": "coda",
+"s": "c-e-una-lunga-coda"
+},
+{
+"es": "cassiere",
+"pron": "كاسّيرِه",
+"pos": "اسم",
+"ar": "الكاشير",
+"ex": "Il cassiere è gentile.",
+"exar": "الكاشير لطيف.",
+"a": "cassiere",
+"s": "il-cassiere-e-gentile"
+},
+{
+"es": "costoso",
+"pron": "كوستوزو",
+"pos": "صفة",
+"ar": "غالي",
+"ex": "È troppo costoso.",
+"exar": "ده غالي أوي.",
+"a": "costoso",
+"s": "e-troppo-costoso"
+},
+{
+"es": "confezione",
+"pron": "كونفيتسيونِه",
+"pos": "اسم",
+"ar": "علبة / باكو",
+"ex": "Prendo una confezione grande.",
+"exar": "باخد باكو كبير.",
+"a": "confezione",
+"s": "prendo-una-confezione-grande"
+}
+]
+},
+{
+"id": "it-a2-office",
+"title": "شغل مكتبي A2 · 1",
+"desc": "أفعال الورق والإجراءات.",
+"words": [
+{
+"es": "compilare",
+"pron": "كومپيلاريه",
+"pos": "فعل",
+"ar": "يملا استمارة",
+"ex": "Compilo il modulo.",
+"exar": "بملا الاستمارة.",
+"a": "compilare",
+"s": "compilo-il-modulo"
+},
+{
+"es": "firmare",
+"pron": "فيرماريه",
+"pos": "فعل",
+"ar": "يمضي",
+"ex": "Firmo il contratto.",
+"exar": "بمضي العقد.",
+"a": "firmare",
+"s": "firmo-il-contratto"
+},
+{
+"es": "consegnare",
+"pron": "كونسينياريه",
+"pos": "فعل",
+"ar": "يسلّم",
+"ex": "Consegno i documenti.",
+"exar": "بسلّم الورق.",
+"a": "consegnare",
+"s": "consegno-i-documenti"
+},
+{
+"es": "ritirare",
+"pron": "ريتيراريه",
+"pos": "فعل",
+"ar": "يستلم",
+"ex": "Ritiro il pacco.",
+"exar": "بستلم الباكو.",
+"a": "ritirare",
+"s": "ritiro-il-pacco"
+},
+{
+"es": "disdire",
+"pron": "ديزديريه",
+"pos": "فعل",
+"ar": "يلغي",
+"ex": "Devo disdire la prenotazione.",
+"exar": "لازم ألغي الحجز.",
+"a": "disdire",
+"s": "devo-disdire-la-prenotazione"
+},
+{
+"es": "controllare",
+"pron": "كونترولّاريه",
+"pos": "فعل",
+"ar": "يتأكد / يراجع",
+"ex": "Controllo la lista.",
+"exar": "براجع الليستة.",
+"a": "controllare",
+"s": "controllo-la-lista"
+},
+{
+"es": "organizzare",
+"pron": "أورغانيتسّاريه",
+"pos": "فعل",
+"ar": "ينظّم",
+"ex": "Organizzo la riunione.",
+"exar": "بنظّم الاجتماع.",
+"a": "organizzare",
+"s": "organizzo-la-riunione"
+},
+{
+"es": "partecipare",
+"pron": "پارتيتشيپاريه",
+"pos": "فعل",
+"ar": "يشارك",
+"ex": "Partecipo alla riunione.",
+"exar": "بشارك في الاجتماع.",
+"a": "partecipare",
+"s": "partecipo-alla-riunione"
+},
+{
+"es": "comunicare",
+"pron": "كومونيكاريه",
+"pos": "فعل",
+"ar": "يبلّغ",
+"ex": "Ti comunico la data.",
+"exar": "هبلّغك التاريخ.",
+"a": "comunicare",
+"s": "ti-comunico-la-data"
+},
+{
+"es": "scadere",
+"pron": "سكاديريه",
+"pos": "فعل",
+"ar": "ينتهي أجله",
+"ex": "Il contratto scade a giugno.",
+"exar": "العقد بينتهي في يونيو.",
+"a": "scadere",
+"s": "il-contratto-scade-a-giugno"
+},
+{
+"es": "allegare",
+"pron": "ألّيغاريه",
+"pos": "فعل",
+"ar": "يرفق",
+"ex": "Allego il documento.",
+"exar": "برفق الملف.",
+"a": "allegare",
+"s": "allego-il-documento"
+},
+{
+"es": "modulo",
+"pron": "مودولو",
+"pos": "اسم",
+"ar": "استمارة",
+"ex": "Questo modulo è sbagliato.",
+"exar": "الاستمارة دي غلط.",
+"a": "modulo",
+"s": "questo-modulo-e-sbagliato"
+}
+]
+},
+{
+"id": "it-a2-objects",
+"title": "حاجات البيت A2 · 1",
+"desc": "مفروشات وأدوات.",
+"words": [
+{
+"es": "tenda",
+"pron": "تيندا",
+"pos": "اسم",
+"ar": "ستارة",
+"ex": "Chiudo la tenda.",
+"exar": "بقفل الستارة.",
+"a": "tenda",
+"s": "chiudo-la-tenda"
+},
+{
+"es": "cassetto",
+"pron": "كاسّيتّو",
+"pos": "اسم",
+"ar": "درج",
+"ex": "Le chiavi sono nel cassetto.",
+"exar": "المفاتيح في الدرج.",
+"a": "cassetto",
+"s": "le-chiavi-sono-nel-cassetto"
+},
+{
+"es": "mensola",
+"pron": "مينسولا",
+"pos": "اسم",
+"ar": "رف",
+"ex": "Metto i libri sulla mensola.",
+"exar": "بحط الكتب على الرف.",
+"a": "mensola",
+"s": "metto-i-libri-sulla-mensola"
+},
+{
+"es": "presa",
+"pron": "پريزا",
+"pos": "اسم",
+"ar": "فيشة الكهربا",
+"ex": "Mi serve una presa.",
+"exar": "محتاج فيشة كهربا.",
+"a": "presa",
+"s": "mi-serve-una-presa"
+},
+{
+"es": "scatola",
+"pron": "سكاتولا",
+"pos": "اسم",
+"ar": "علبة كرتون",
+"ex": "Metto tutto nella scatola.",
+"exar": "بحط كله في العلبة.",
+"a": "scatola",
+"s": "metto-tutto-nella-scatola"
+}
+]
+},
+{
+"id": "it-a2-directions",
+"title": "اتجاهات A2 · 1",
+"desc": "كلام الطريق والإرشادات.",
+"words": [
+{
+"es": "dritto",
+"pron": "دريتّو",
+"pos": "ظرف",
+"ar": "على طول",
+"ex": "Vai dritto per cento metri.",
+"exar": "امشي على طول مية متر.",
+"a": "dritto",
+"s": "vai-dritto-per-cento-metri"
+},
+{
+"es": "svoltare",
+"pron": "سڤولتاريه",
+"pos": "فعل",
+"ar": "يلف",
+"ex": "Svolta a destra.",
+"exar": "الف يمين.",
+"a": "svoltare",
+"s": "svolta-a-destra"
+},
+{
+"es": "attraversare",
+"pron": "أتّراڤيرساريه",
+"pos": "فعل",
+"ar": "يعدّي",
+"ex": "Attraversa la strada.",
+"exar": "عدّي الشارع.",
+"a": "attraversare",
+"s": "attraversa-la-strada"
+},
+{
+"es": "uscita",
+"pron": "أوشيتا",
+"pos": "اسم",
+"ar": "مخرج",
+"ex": "L uscita è a sinistra.",
+"exar": "المخرج على الشمال.",
+"a": "uscita",
+"s": "l-uscita-e-a-sinistra"
+},
+{
+"es": "entrata",
+"pron": "إنتراتا",
+"pos": "اسم",
+"ar": "مدخل",
+"ex": "L entrata è dietro.",
+"exar": "المدخل ورا.",
+"a": "entrata",
+"s": "l-entrata-e-dietro"
+},
+{
+"es": "destinazione",
+"pron": "ديستيناتسيونِه",
+"pos": "اسم",
+"ar": "المكان المقصود",
+"ex": "Siamo arrivati a destinazione.",
+"exar": "وصلنا المكان.",
+"a": "destinazione",
+"s": "siamo-arrivati-a-destinazione"
+},
+{
+"es": "indicazioni",
+"pron": "إنديكاتسيوني",
+"pos": "اسم",
+"ar": "إرشادات",
+"ex": "Mi dai le indicazioni?",
+"exar": "تديني الإرشادات؟",
+"a": "indicazioni",
+"s": "mi-dai-le-indicazioni"
+},
+{
+"es": "di fronte",
+"pron": "دي فرونتِه",
+"pos": "تعبير",
+"ar": "قصاد",
+"ex": "La banca è di fronte.",
+"exar": "البنك قصاد.",
+"a": "di-fronte",
+"s": "la-banca-e-di-fronte"
+},
+{
+"es": "accanto",
+"pron": "أكّانتو",
+"pos": "ظرف",
+"ar": "جنب",
+"ex": "Il bar è accanto.",
+"exar": "البار جنب.",
+"a": "accanto",
+"s": "il-bar-e-accanto"
+}
+]
+},
+{
+"id": "it-a2-verbs9",
+"title": "أفعال A2 · 4",
+"desc": "أفعال الكلام والمواقف.",
+"words": [
+{
+"es": "accorgersi",
+"pron": "أكّورجيرسي",
+"pos": "فعل",
+"ar": "ياخد باله",
+"ex": "Mi sono accorto del errore.",
+"exar": "خدت بالي من الغلطة.",
+"a": "accorgersi",
+"s": "mi-sono-accorto-del-errore"
+},
+{
+"es": "fidarsi",
+"pron": "فيدارسي",
+"pos": "فعل",
+"ar": "يثق",
+"ex": "Mi fido di te.",
+"exar": "بثق فيك.",
+"a": "fidarsi",
+"s": "mi-fido-di-te"
+},
+{
+"es": "divertirsi",
+"pron": "ديڤيرتيرسي",
+"pos": "فعل",
+"ar": "يتسلّى",
+"ex": "Ci siamo divertiti molto.",
+"exar": "اتسلّينا كتير.",
+"a": "divertirsi",
+"s": "ci-siamo-divertiti-molto"
+},
+{
+"es": "annoiarsi",
+"pron": "أنّويارسي",
+"pos": "فعل",
+"ar": "يزهق",
+"ex": "Mi annoio a casa.",
+"exar": "بزهق في البيت.",
+"a": "annoiarsi",
+"s": "mi-annoio-a-casa"
+},
+{
+"es": "rilassarsi",
+"pron": "ريلاسّارسي",
+"pos": "فعل",
+"ar": "يرتاح / يسترخي",
+"ex": "Mi rilasso con la musica.",
+"exar": "بسترخي بالمزيكا.",
+"a": "rilassarsi",
+"s": "mi-rilasso-con-la-musica"
+},
+{
+"es": "insistere",
+"pron": "إنسيستيريه",
+"pos": "فعل",
+"ar": "يلحّ",
+"ex": "Insiste sempre.",
+"exar": "بيلحّ دايمًا.",
+"a": "insistere",
+"s": "insiste-sempre"
+},
+{
+"es": "ammettere",
+"pron": "أمّيتّيريه",
+"pos": "فعل",
+"ar": "يعترف",
+"ex": "Ammetto di aver sbagliato.",
+"exar": "بعترف إني غلطت.",
+"a": "ammettere",
+"s": "ammetto-di-aver-sbagliato"
+},
+{
+"es": "negare",
+"pron": "نيغاريه",
+"pos": "فعل",
+"ar": "ينكر",
+"ex": "Nega tutto.",
+"exar": "بينكر كل حاجة.",
+"a": "negare",
+"s": "nega-tutto"
+},
+{
+"es": "scherzare",
+"pron": "سكيرتساريه",
+"pos": "فعل",
+"ar": "يهزر",
+"ex": "Sto scherzando.",
+"exar": "أنا بهزر.",
+"a": "scherzare",
+"s": "sto-scherzando"
+}
+]
+},
+{
+"id": "it-a2-adjectives5",
+"title": "صفات A2 · 5",
+"desc": "صفات الناس في التعامل.",
+"words": [
+{
+"es": "diligente",
+"pron": "ديليجينتِه",
+"pos": "صفة",
+"ar": "مجتهد",
+"ex": "È una studentessa diligente.",
+"exar": "دي طالبة مجتهدة.",
+"a": "diligente",
+"s": "e-una-studentessa-diligente"
+},
+{
+"es": "socievole",
+"pron": "سوتشيڤولِه",
+"pos": "صفة",
+"ar": "اجتماعي",
+"ex": "Mio fratello è socievole.",
+"exar": "أخويا اجتماعي.",
+"a": "socievole",
+"s": "mio-fratello-e-socievole"
+},
+{
+"es": "silenzioso",
+"pron": "سيلينتسيوزو",
+"pos": "صفة",
+"ar": "هادي",
+"ex": "È un posto silenzioso.",
+"exar": "ده مكان هادي.",
+"a": "silenzioso",
+"s": "e-un-posto-silenzioso"
+},
+{
+"es": "paziente",
+"pron": "پاتسينتِه",
+"pos": "صفة",
+"ar": "صبور",
+"ex": "Devi essere paziente.",
+"exar": "لازم تكون صبور.",
+"a": "paziente",
+"s": "devi-essere-paziente"
+}
+]
+},
+{
+"id": "it-a2-time4",
+"title": "وقت A2 · 4",
+"desc": "أوقات اليوم وتكرار الحاجات.",
+"words": [
+{
+"es": "alba",
+"pron": "ألبا",
+"pos": "اسم",
+"ar": "الفجر",
+"ex": "Mi alzo all alba.",
+"exar": "بصحى الفجر.",
+"a": "alba",
+"s": "mi-alzo-all-alba"
+},
+{
+"es": "tramonto",
+"pron": "ترامونتو",
+"pos": "اسم",
+"ar": "الغروب",
+"ex": "Il tramonto è bellissimo.",
+"exar": "الغروب تحفة.",
+"a": "tramonto",
+"s": "il-tramonto-e-bellissimo"
+},
+{
+"es": "durata",
+"pron": "دوراتا",
+"pos": "اسم",
+"ar": "مدة",
+"ex": "La durata è due ore.",
+"exar": "المدة ساعتين.",
+"a": "durata",
+"s": "la-durata-e-due-ore"
+},
+{
+"es": "tardi",
+"pron": "تاردي",
+"pos": "ظرف",
+"ar": "متأخر",
+"ex": "È troppo tardi.",
+"exar": "الوقت متأخر أوي.",
+"a": "tardi",
+"s": "e-troppo-tardi"
+},
+{
+"es": "frequente",
+"pron": "فريكوينتِه",
+"pos": "صفة",
+"ar": "متكرر",
+"ex": "È un errore frequente.",
+"exar": "ده غلط متكرر.",
+"a": "frequente",
+"s": "e-un-errore-frequente"
+},
+{
+"es": "raramente",
+"pron": "رارامنتِه",
+"pos": "ظرف",
+"ar": "نادرًا",
+"ex": "Raramente esco la sera.",
+"exar": "نادرًا بخروج بالليل.",
+"a": "raramente",
+"s": "raramente-esco-la-sera"
+},
+{
+"es": "per sempre",
+"pron": "پير سيمپريه",
+"pos": "تعبير",
+"ar": "للأبد",
+"ex": "Resto qui per sempre.",
+"exar": "هستنى هنا للأبد.",
+"a": "per-sempre",
+"s": "resto-qui-per-sempre"
+}
+]
+},
+{
+"id": "it-a2-health3",
+"title": "جسم وصحة A2 · 3",
+"desc": "أعضاء داخلية وحواس.",
+"words": [
+{
+"es": "cervello",
+"pron": "تشيرڤيلّو",
+"pos": "اسم",
+"ar": "مخ",
+"ex": "Il cervello ha bisogno di riposo.",
+"exar": "المخ محتاج راحة.",
+"a": "cervello",
+"s": "il-cervello-ha-bisogno-di-riposo"
+},
+{
+"es": "polmone",
+"pron": "پولمونِه",
+"pos": "اسم",
+"ar": "رئة",
+"ex": "Il fumo fa male ai polmoni.",
+"exar": "التدخين بيضر الرئة.",
+"a": "polmone",
+"s": "il-fumo-fa-male-ai-polmoni"
+},
+{
+"es": "fegato",
+"pron": "فيغاتو",
+"pos": "اسم",
+"ar": "كبد",
+"ex": "Il fegato è importante.",
+"exar": "الكبد مهم.",
+"a": "fegato",
+"s": "il-fegato-e-importante"
+},
+{
+"es": "muscolo",
+"pron": "موسكولو",
+"pos": "اسم",
+"ar": "عضلة",
+"ex": "Mi fa male il muscolo.",
+"exar": "عضلتي بتوجعني.",
+"a": "muscolo",
+"s": "mi-fa-male-il-muscolo"
+},
+{
+"es": "vista",
+"pron": "ڤيستا",
+"pos": "اسم",
+"ar": "نظر",
+"ex": "Ho una buona vista.",
+"exar": "نظري كويس.",
+"a": "vista",
+"s": "ho-una-buona-vista"
+},
+{
+"es": "udito",
+"pron": "أوديتو",
+"pos": "اسم",
+"ar": "سمع",
+"ex": "Ha un ottimo udito.",
+"exar": "سمعه ممتاز.",
+"a": "udito",
+"s": "ha-un-ottimo-udito"
+},
+{
+"es": "olfatto",
+"pron": "أولفاتّو",
+"pos": "اسم",
+"ar": "شم",
+"ex": "L olfatto del cane è forte.",
+"exar": "شم الكلب قوي.",
+"a": "olfatto",
+"s": "l-olfatto-del-cane-e-forte"
+},
+{
+"es": "pelle secca",
+"pron": "پيلّيه سيكّا",
+"pos": "تعبير",
+"ar": "جلد ناشف",
+"ex": "In inverno ho la pelle secca.",
+"exar": "في الشتا جلدي ناشف.",
+"a": "pelle-secca",
+"s": "in-inverno-ho-la-pelle-secca"
+},
+{
+"es": "disturbo",
+"pron": "ديستوربو",
+"pos": "اسم",
+"ar": "اضطراب / عَرَض",
+"ex": "È un disturbo del sonno.",
+"exar": "ده اضطراب في النوم.",
+"a": "disturbo",
+"s": "e-un-disturbo-del-sonno"
+},
+{
+"es": "cura",
+"pron": "كورا",
+"pos": "اسم",
+"ar": "علاج",
+"ex": "La cura dura un mese.",
+"exar": "العلاج مدته شهر.",
+"a": "cura",
+"s": "la-cura-dura-un-mese"
+},
+{
+"es": "prevenire",
+"pron": "پريڤينيريه",
+"pos": "فعل",
+"ar": "يقي من",
+"ex": "Meglio prevenire.",
+"exar": "الأحسن نقي من الأول.",
+"a": "prevenire",
+"s": "meglio-prevenire"
+},
+{
+"es": "dieta",
+"pron": "دييتا",
+"pos": "اسم",
+"ar": "نظام أكل",
+"ex": "Seguo una dieta sana.",
+"exar": "بعمل نظام أكل صحي.",
+"a": "dieta",
+"s": "seguo-una-dieta-sana"
+},
+{
+"es": "sano",
+"pron": "سانو",
+"pos": "صفة",
+"ar": "صحي",
+"ex": "È uno stile di vita sano.",
+"exar": "ده أسلوب حياة صحي.",
+"a": "sano",
+"s": "e-uno-stile-di-vita-sano"
+}
+]
+},
+{
+"id": "it-a2-media2",
+"title": "إعلام A2 · 2",
+"desc": "كلام الصحافة والسوشيال.",
+"words": [
+{
+"es": "giornalista",
+"pron": "جورناليستا",
+"pos": "اسم",
+"ar": "صحفي",
+"ex": "Il giornalista scrive l articolo.",
+"exar": "الصحفي بيكتب المقال.",
+"a": "giornalista",
+"s": "il-giornalista-scrive-l-articolo"
+},
+{
+"es": "titolo",
+"pron": "تيتولو",
+"pos": "اسم",
+"ar": "عنوان",
+"ex": "Il titolo è strano.",
+"exar": "العنوان غريب.",
+"a": "titolo",
+"s": "il-titolo-e-strano"
+},
+{
+"es": "articolo",
+"pron": "أرتيكولو",
+"pos": "اسم",
+"ar": "مقال",
+"ex": "Ho letto l articolo.",
+"exar": "قريت المقال.",
+"a": "articolo",
+"s": "ho-letto-l-articolo"
+},
+{
+"es": "cronaca",
+"pron": "كروناكا",
+"pos": "اسم",
+"ar": "أخبار الحوادث",
+"ex": "La cronaca locale è interessante.",
+"exar": "أخبار الحوادث المحلية مشوقة.",
+"a": "cronaca",
+"s": "la-cronaca-locale-e-interessante"
+},
+{
+"es": "dibattito",
+"pron": "ديباتّيتو",
+"pos": "اسم",
+"ar": "مناظرة / نقاش",
+"ex": "C è un dibattito in tv.",
+"exar": "فيه مناظرة على التلفزيون.",
+"a": "dibattito",
+"s": "c-e-un-dibattito-in-tv"
+},
+{
+"es": "pubblico",
+"pron": "پوبّليكو",
+"pos": "اسم",
+"ar": "جمهور",
+"ex": "Il pubblico applaude.",
+"exar": "الجمهور بيصفّق.",
+"a": "pubblico",
+"s": "il-pubblico-applaude"
+},
+{
+"es": "commento",
+"pron": "كومّينتو",
+"pos": "اسم",
+"ar": "تعليق",
+"ex": "Scrivo un commento.",
+"exar": "بكتب تعليق.",
+"a": "commento",
+"s": "scrivo-un-commento"
+},
+{
+"es": "notifica",
+"pron": "نوتيفيكا",
+"pos": "اسم",
+"ar": "إشعار",
+"ex": "Ho troppe notifiche.",
+"exar": "عندي إشعارات كتير أوي.",
+"a": "notifica",
+"s": "ho-troppe-notifiche"
+},
+{
+"es": "condividere",
+"pron": "كونديڤيديريه",
+"pos": "فعل",
+"ar": "يشارك",
+"ex": "Condivido il post.",
+"exar": "بشارك البوست.",
+"a": "condividere",
+"s": "condivido-il-post"
+},
+{
+"es": "pubblicare",
+"pron": "پوبّليكاريه",
+"pos": "فعل",
+"ar": "ينشر",
+"ex": "Pubblico una foto.",
+"exar": "بنشر صورة.",
+"a": "pubblicare",
+"s": "pubblico-una-foto"
+},
+{
+"es": "verificare",
+"pron": "ڤيريفيكاريه",
+"pos": "فعل",
+"ar": "يتحقق",
+"ex": "Verifico la fonte.",
+"exar": "بتأكد من المصدر.",
+"a": "verificare",
+"s": "verifico-la-fonte"
+},
+{
+"es": "fonte",
+"pron": "فونتِه",
+"pos": "اسم",
+"ar": "مصدر",
+"ex": "La fonte non è chiara.",
+"exar": "المصدر مش واضح.",
+"a": "fonte",
+"s": "la-fonte-non-e-chiara"
+}
+]
+},
+{
+"id": "it-a2-work4",
+"title": "شغل A2 · 4",
+"desc": "كلام الشركة والتعامل مع العملاء.",
+"words": [
+{
+"es": "fornitore",
+"pron": "فورنيتورِه",
+"pos": "اسم",
+"ar": "مورّد",
+"ex": "Il fornitore arriva lunedì.",
+"exar": "المورّد بييجي الاتنين.",
+"a": "fornitore",
+"s": "il-fornitore-arriva-lunedi"
+},
+{
+"es": "preventivo",
+"pron": "پريڤينتيڤو",
+"pos": "اسم",
+"ar": "عرض سعر",
+"ex": "Mando il preventivo.",
+"exar": "هبعت عرض السعر.",
+"a": "preventivo",
+"s": "mando-il-preventivo"
+},
+{
+"es": "ordine",
+"pron": "أوردينِه",
+"pos": "اسم",
+"ar": "طلب / أوردر",
+"ex": "L ordine è pronto.",
+"exar": "الأوردر جاهز.",
+"a": "ordine",
+"s": "l-ordine-e-pronto"
+},
+{
+"es": "magazzino",
+"pron": "ماغاتسينو",
+"pos": "اسم",
+"ar": "مخزن",
+"ex": "Il magazzino è pieno.",
+"exar": "المخزن مليان.",
+"a": "magazzino",
+"s": "il-magazzino-e-pieno"
+},
+{
+"es": "dipendente",
+"pron": "ديپيندينتِه",
+"pos": "اسم",
+"ar": "موظف",
+"ex": "Abbiamo dieci dipendenti.",
+"exar": "عندنا عشرة موظفين.",
+"a": "dipendente",
+"s": "abbiamo-dieci-dipendenti"
+},
+{
+"es": "titolare",
+"pron": "تيتولارِه",
+"pos": "اسم",
+"ar": "صاحب العمل",
+"ex": "Il titolare è in ufficio.",
+"exar": "صاحب العمل في المكتب.",
+"a": "titolare",
+"s": "il-titolare-e-in-ufficio"
+},
+{
+"es": "straordinario",
+"pron": "ستراورتيناريو",
+"pos": "اسم",
+"ar": "عمل إضافي",
+"ex": "Faccio gli straordinari.",
+"exar": "بعمل ساعات إضافية.",
+"a": "straordinario",
+"s": "faccio-gli-straordinari"
+},
+{
+"es": "obiettivo",
+"pron": "أوبييتّيڤو",
+"pos": "اسم",
+"ar": "هدف",
+"ex": "L obiettivo è chiaro.",
+"exar": "الهدف واضح.",
+"a": "obiettivo",
+"s": "l-obiettivo-e-chiaro"
+},
+{
+"es": "mansione",
+"pron": "مانسيونِه",
+"pos": "اسم",
+"ar": "مهام الوظيفة",
+"ex": "Le mie mansioni sono cambiate.",
+"exar": "مهام شغلي اتغيرت.",
+"a": "mansione",
+"s": "le-mie-mansioni-sono-cambiate"
+},
+{
+"es": "orario di lavoro",
+"pron": "أوراريو دي لاڤورو",
+"pos": "تعبير",
+"ar": "مواعيد الشغل",
+"ex": "L orario di lavoro è flessibile.",
+"exar": "مواعيد الشغل مرنة.",
+"a": "orario-di-lavoro",
+"s": "l-orario-di-lavoro-e-flessibile"
+},
+{
+"es": "assenza",
+"pron": "أسّينزا",
+"pos": "اسم",
+"ar": "غياب",
+"ex": "Giustifico l assenza.",
+"exar": "ببرّر الغياب.",
+"a": "assenza",
+"s": "giustifico-l-assenza"
+}
+]
+},
+{
+"id": "it-a2-feelings3",
+"title": "مشاعر A2 · 3",
+"desc": "أحاسيس وصفات جواك.",
+"words": [
+{
+"es": "sfiducia",
+"pron": "سفيدوتشا",
+"pos": "اسم",
+"ar": "انعدام ثقة",
+"ex": "C è sfiducia nel governo.",
+"exar": "فيه انعدام ثقة في الحكومة.",
+"a": "sfiducia",
+"s": "c-e-sfiducia-nel-governo"
+},
+{
+"es": "generosità",
+"pron": "جينيروزيتا",
+"pos": "اسم",
+"ar": "كرم",
+"ex": "La sua generosità è grande.",
+"exar": "كرمه كبير.",
+"a": "generosita",
+"s": "la-sua-generosita-e-grande"
+},
+{
+"es": "sincerità",
+"pron": "سينتيريتا",
+"pos": "اسم",
+"ar": "صراحة",
+"ex": "Apprezzo la sincerità.",
+"exar": "بقدر الصراحة.",
+"a": "sincerita",
+"s": "apprezzo-la-sincerita"
+},
+{
+"es": "gentilezza",
+"pron": "جينتيلّيتسّا",
+"pos": "اسم",
+"ar": "لطف",
+"ex": "Grazie per la gentilezza.",
+"exar": "شكرًا على اللطف.",
+"a": "gentilezza",
+"s": "grazie-per-la-gentilezza"
+},
+{
+"es": "tenerezza",
+"pron": "تينيريتسّا",
+"pos": "اسم",
+"ar": "حنان",
+"ex": "Mi fa tenerezza.",
+"exar": "بيحسّسني حنان.",
+"a": "tenerezza",
+"s": "mi-fa-tenerezza"
+},
+{
+"es": "rancore",
+"pron": "رانكورِه",
+"pos": "اسم",
+"ar": "ضغينة",
+"ex": "Non ho rancore.",
+"exar": "مفيش ضغينة جوايا.",
+"a": "rancore",
+"s": "non-ho-rancore"
+},
+{
+"es": "desiderio",
+"pron": "ديزيديريو",
+"pos": "اسم",
+"ar": "رغبة",
+"ex": "Ho un desiderio.",
+"exar": "عندي رغبة.",
+"a": "desiderio",
+"s": "ho-un-desiderio"
+},
+{
+"es": "bisogno",
+"pron": "بيزونيو",
+"pos": "اسم",
+"ar": "احتياج",
+"ex": "Ho bisogno di aiuto.",
+"exar": "محتاج مساعدة.",
+"a": "bisogno",
+"s": "ho-bisogno-di-aiuto"
+},
+{
+"es": "curiosità",
+"pron": "كوريوزيتا",
+"pos": "اسم",
+"ar": "فضول",
+"ex": "Per curiosità, chiedo.",
+"exar": "من باب الفضول، بسأل.",
+"a": "curiosita",
+"s": "per-curiosita-chiedo"
+},
+{
+"es": "emozionato",
+"pron": "إيموتسيوناتو",
+"pos": "صفة",
+"ar": "متحمس / منفعل",
+"ex": "Sono emozionato per il viaggio.",
+"exar": "أنا متحمس للسفر.",
+"a": "emozionato",
+"s": "sono-emozionato-per-il-viaggio"
+}
+]
+},
+{
+"id": "it-a2-nature3",
+"title": "طبيعة A2 · 3",
+"desc": "مناظر وتضاريس.",
+"words": [
+{
+"es": "isola",
+"pron": "إيزولا",
+"pos": "اسم",
+"ar": "جزيرة",
+"ex": "L isola è piccola.",
+"exar": "الجزيرة صغيرة.",
+"a": "isola",
+"s": "l-isola-e-piccola"
+},
+{
+"es": "vulcano",
+"pron": "ڤولكانو",
+"pos": "اسم",
+"ar": "بركان",
+"ex": "Il vulcano è spento.",
+"exar": "البركان خامد.",
+"a": "vulcano",
+"s": "il-vulcano-e-spento"
+},
+{
+"es": "ghiacciaio",
+"pron": "غياجّارو",
+"pos": "اسم",
+"ar": "مثلجة",
+"ex": "Il ghiacciaio si scioglie.",
+"exar": "المثلجة بتدوب.",
+"a": "ghiacciaio",
+"s": "il-ghiacciaio-si-scioglie"
+},
+{
+"es": "cascata",
+"pron": "كاسكاتا",
+"pos": "اسم",
+"ar": "شلال",
+"ex": "La cascata è alta.",
+"exar": "الشلال عالي.",
+"a": "cascata",
+"s": "la-cascata-e-alta"
+},
+{
+"es": "caverna",
+"pron": "كاڤيرنا",
+"pos": "اسم",
+"ar": "كهف",
+"ex": "Entriamo nella caverna.",
+"exar": "بندخل الكهف.",
+"a": "caverna",
+"s": "entriamo-nella-caverna"
+},
+{
+"es": "pianura",
+"pron": "بيانورا",
+"pos": "اسم",
+"ar": "سهل",
+"ex": "La pianura è fertile.",
+"exar": "السهل خصب.",
+"a": "pianura",
+"s": "la-pianura-e-fertile"
+},
+{
+"es": "palude",
+"pron": "پالودِه",
+"pos": "اسم",
+"ar": "مستنقع",
+"ex": "La palude è pericolosa.",
+"exar": "المستنقع خطير.",
+"a": "palude",
+"s": "la-palude-e-pericolosa"
+},
+{
+"es": "giungla",
+"pron": "جونغلا",
+"pos": "اسم",
+"ar": "أدغال",
+"ex": "La giungla è umida.",
+"exar": "الأدغال رطبة.",
+"a": "giungla",
+"s": "la-giungla-e-umida"
+},
+{
+"es": "onda",
+"pron": "أوندا",
+"pos": "اسم",
+"ar": "موجة",
+"ex": "L onda è alta.",
+"exar": "الموجة عالية.",
+"a": "onda",
+"s": "l-onda-e-alta"
+},
+{
+"es": "sorgente",
+"pron": "سورجينتِه",
+"pos": "اسم",
+"ar": "عين مية",
+"ex": "Bevo dalla sorgente.",
+"exar": "بشرب من العين.",
+"a": "sorgente",
+"s": "bevo-dalla-sorgente"
+},
+{
+"es": "tramonto sul mare",
+"pron": "ترامونتو سول مارِه",
+"pos": "تعبير",
+"ar": "غروب على البحر",
+"ex": "Che bel tramonto sul mare!",
+"exar": "إيه الغروب الحلو على البحر ده!",
+"a": "tramonto-sul-mare",
+"s": "che-bel-tramonto-sul-mare"
+}
+]
+},
+{
+"id": "it-a2-taste",
+"title": "طعم وريحة A2 · 1",
+"desc": "وصف الأكل بالطعم.",
+"words": [
+{
+"es": "salato",
+"pron": "سالـاتو",
+"pos": "صفة",
+"ar": "مالح",
+"ex": "Il brodo è troppo salato.",
+"exar": "الشوربة مالحة أوي.",
+"a": "salato",
+"s": "il-brodo-e-troppo-salato"
+},
+{
+"es": "piccante",
+"pron": "پيكّانتِه",
+"pos": "صفة",
+"ar": "حرّاق",
+"ex": "Questo cibo è piccante.",
+"exar": "الأكل ده حرّاق.",
+"a": "piccante",
+"s": "questo-cibo-e-piccante"
+},
+{
+"es": "amaro",
+"pron": "أمارو",
+"pos": "صفة",
+"ar": "مر",
+"ex": "Il caffè è amaro.",
+"exar": "القهوة مرة.",
+"a": "amaro",
+"s": "il-caffe-e-amaro"
+},
+{
+"es": "acido",
+"pron": "أتّشيدو",
+"pos": "صفة",
+"ar": "حامض",
+"ex": "Il limone è acido.",
+"exar": "الليمون حامض.",
+"a": "acido",
+"s": "il-limone-e-acido"
+},
+{
+"es": "sapore",
+"pron": "ساپورِه",
+"pos": "اسم",
+"ar": "طعم",
+"ex": "Ha un sapore strano.",
+"exar": "طعمه غريب.",
+"a": "sapore",
+"s": "ha-un-sapore-strano"
+},
+{
+"es": "odore",
+"pron": "أودورِه",
+"pos": "اسم",
+"ar": "ريحة",
+"ex": "C è un odore forte.",
+"exar": "فيه ريحة قوية.",
+"a": "odore",
+"s": "c-e-un-odore-forte"
+},
+{
+"es": "insipido",
+"pron": "إنسيبيدو",
+"pos": "صفة",
+"ar": "مش ولاهي طعم",
+"ex": "La zuppa è insipida.",
+"exar": "الشوربة ملهاش طعم.",
+"a": "insipido",
+"s": "la-zuppa-e-insipida"
+},
+{
+"es": "croccante",
+"pron": "كروكّانتِه",
+"pos": "صفة",
+"ar": "مقرمش",
+"ex": "Il pane è croccante.",
+"exar": "العيش مقرمش.",
+"a": "croccante",
+"s": "il-pane-e-croccante"
+},
+{
+"es": "morbido",
+"pron": "موربيدو",
+"pos": "صفة",
+"ar": "طري",
+"ex": "La carne è morbida.",
+"exar": "اللحمة طرية.",
+"a": "morbido",
+"s": "la-carne-e-morbida"
+},
+{
+"es": "cotto",
+"pron": "كوتّو",
+"pos": "صفة",
+"ar": "مستوي",
+"ex": "È ben cotto.",
+"exar": "ده مستوي كويس.",
+"a": "cotto",
+"s": "e-ben-cotto"
+},
+{
+"es": "crudo",
+"pron": "كرودو",
+"pos": "صفة",
+"ar": "نيء",
+"ex": "Non mangio pesce crudo.",
+"exar": "مش باكل سمك نيء.",
+"a": "crudo",
+"s": "non-mangio-pesce-crudo"
+},
+{
+"es": "gusto",
+"pron": "غوستو",
+"pos": "اسم",
+"ar": "ذوق / نكهة",
+"ex": "Quale gusto preferisci?",
+"exar": "بتفضّل أنهي نكهة؟",
+"a": "gusto",
+"s": "quale-gusto-preferisci"
+},
+{
+"es": "delizioso",
+"pron": "ديليزيوزو",
+"pos": "صفة",
+"ar": "لذيذ جدًا",
+"ex": "È delizioso!",
+"exar": "ده لذيذ جدًا!",
+"a": "delizioso",
+"s": "e-delizioso"
+}
+]
+},
+{
+"id": "it-a2-travel4",
+"title": "سفر A2 · 4",
+"desc": "أنواع الإقامة والتنزه.",
+"words": [
+{
+"es": "campeggio",
+"pron": "كامپيدجّو",
+"pos": "اسم",
+"ar": "كامب / تخييم",
+"ex": "Dormiamo in campeggio.",
+"exar": "بننام في الكامب.",
+"a": "campeggio",
+"s": "dormiamo-in-campeggio"
+},
+{
+"es": "pensione",
+"pron": "پينسيونِه",
+"pos": "اسم",
+"ar": "بنسيون",
+"ex": "La pensione è vicino al mare.",
+"exar": "البنسيون قريب من البحر.",
+"a": "pensione",
+"s": "la-pensione-e-vicino-al-mare"
+},
+{
+"es": "reception",
+"pron": "ريسيپشِن",
+"pos": "اسم",
+"ar": "الاستقبال",
+"ex": "Chiedo alla reception.",
+"exar": "باسأل في الاستقبال.",
+"a": "reception",
+"s": "chiedo-alla-reception"
+},
+{
+"es": "mezza pensione",
+"pron": "ميدزا پينسيونِه",
+"pos": "تعبير",
+"ar": "نص إقامة",
+"ex": "Prendiamo mezza pensione.",
+"exar": "بناخد نص إقامة.",
+"a": "mezza-pensione",
+"s": "prendiamo-mezza-pensione"
+},
+{
+"es": "guida turistica",
+"pron": "غويدا توريستيكا",
+"pos": "تعبير",
+"ar": "مرشد سياحي",
+"ex": "La guida turistica parla inglese.",
+"exar": "المرشد السياحي بيتكلم إنجليزي.",
+"a": "guida-turistica",
+"s": "la-guida-turistica-parla-inglese"
+},
+{
+"es": "souvenir",
+"pron": "سوڤينير",
+"pos": "اسم",
+"ar": "تذكار",
+"ex": "Compro un souvenir.",
+"exar": "بشتري تذكار.",
+"a": "souvenir",
+"s": "compro-un-souvenir"
+},
+{
+"es": "cartolina",
+"pron": "كارتولينا",
+"pos": "اسم",
+"ar": "كارت بوستال",
+"ex": "Ti mando una cartolina.",
+"exar": "هبعتلك كارت بوستال.",
+"a": "cartolina",
+"s": "ti-mando-una-cartolina"
+},
+{
+"es": "crociera",
+"pron": "كروتشيرا",
+"pos": "اسم",
+"ar": "رحلة بحرية",
+"ex": "Facciamo una crociera.",
+"exar": "بنعمل رحلة بحرية.",
+"a": "crociera",
+"s": "facciamo-una-crociera"
+},
+{
+"es": "villaggio turistico",
+"pron": "ڤيلّاجّو توريستيكو",
+"pos": "تعبير",
+"ar": "قرية سياحية",
+"ex": "Il villaggio turistico è grande.",
+"exar": "القرية السياحية كبيرة.",
+"a": "villaggio-turistico",
+"s": "il-villaggio-turistico-e-grande"
+},
+{
+"es": "spiaggia libera",
+"pron": "سبياجّا ليبيرا",
+"pos": "تعبير",
+"ar": "شاطئ عام",
+"ex": "Andiamo alla spiaggia libera.",
+"exar": "بنروح الشاطئ العام.",
+"a": "spiaggia-libera",
+"s": "andiamo-alla-spiaggia-libera"
+},
+{
+"es": "prenotare in anticipo",
+"pron": "پرينوتاريه إن أنتيتشيبو",
+"pos": "تعبير",
+"ar": "يحجز بدري",
+"ex": "Meglio prenotare in anticipo.",
+"exar": "الأحسن تحجز بدري.",
+"a": "prenotare-in-anticipo",
+"s": "meglio-prenotare-in-anticipo"
+}
+]
+},
+{
+"id": "it-a2-verbs10",
+"title": "أفعال A2 · 5",
+"desc": "أفعال الحركة اليومية.",
+"words": [
+{
+"es": "spogliarsi",
+"pron": "سپوغليارسي",
+"pos": "فعل",
+"ar": "يقلع هدومه",
+"ex": "Mi spoglio e faccio la doccia.",
+"exar": "بقلع هدومي وبستحم.",
+"a": "spogliarsi",
+"s": "mi-spoglio-e-faccio-la-doccia"
+},
+{
+"es": "pettinarsi",
+"pron": "پيتّينارسي",
+"pos": "فعل",
+"ar": "يمشط شعره",
+"ex": "Mi pettino davanti allo specchio.",
+"exar": "بمشط شعري قصاد المراية.",
+"a": "pettinarsi",
+"s": "mi-pettino-davanti-allo-specchio"
+},
+{
+"es": "addormentarsi",
+"pron": "أدّورمنتارسي",
+"pos": "فعل",
+"ar": "ينام",
+"ex": "Mi addormento subito.",
+"exar": "بنام على طول.",
+"a": "addormentarsi",
+"s": "mi-addormento-subito"
+},
+{
+"es": "sedersi",
+"pron": "سيديرسي",
+"pos": "فعل",
+"ar": "يقعد",
+"ex": "Mi siedo qui.",
+"exar": "هقعد هنا.",
+"a": "sedersi",
+"s": "mi-siedo-qui"
+},
+{
+"es": "saltare",
+"pron": "سالتاريه",
+"pos": "فعل",
+"ar": "ينط",
+"ex": "Il gatto salta sul tavolo.",
+"exar": "القط بينط على الترابيزة.",
+"a": "saltare",
+"s": "il-gatto-salta-sul-tavolo"
+},
+{
+"es": "cadere",
+"pron": "كاديريه",
+"pos": "فعل",
+"ar": "يقع",
+"ex": "Attento, puoi cadere.",
+"exar": "خد بالك، ممكن تقع.",
+"a": "cadere",
+"s": "attento-puoi-cadere"
+},
+{
+"es": "scivolare",
+"pron": "شيڤولاريه",
+"pos": "فعل",
+"ar": "يتزحلق",
+"ex": "Scivolo sul ghiaccio.",
+"exar": "بتزحلق على التلج.",
+"a": "scivolare",
+"s": "scivolo-sul-ghiaccio"
+},
+{
+"es": "arrampicarsi",
+"pron": "أرّامپيكارسي",
+"pos": "فعل",
+"ar": "يتسلق",
+"ex": "Mi arrampico sulla roccia.",
+"exar": "بتسلق الصخرة.",
+"a": "arrampicarsi",
+"s": "mi-arrampico-sulla-roccia"
+},
+{
+"es": "piegarsi",
+"pron": "بييغارسي",
+"pos": "فعل",
+"ar": "ينحني",
+"ex": "Mi piego per raccogliere.",
+"exar": "بنحني عشان ألمّ.",
+"a": "piegarsi",
+"s": "mi-piego-per-raccogliere"
+},
+{
+"es": "respirare",
+"pron": "ريسپيراريه",
+"pos": "فعل",
+"ar": "يتنفس",
+"ex": "Respira profondamente.",
+"exar": "اتنفس بعمق.",
+"a": "respirare",
+"s": "respira-profondamente"
+},
+{
+"es": "sudare",
+"pron": "سوداريه",
+"pos": "فعل",
+"ar": "يعرق",
+"ex": "Sudo molto in estate.",
+"exar": "بعرق كتير في الصيف.",
+"a": "sudare",
+"s": "sudo-molto-in-estate"
+},
+{
+"es": "riposarsi",
+"pron": "ريپوزارسي",
+"pos": "فعل",
+"ar": "يرتاح",
+"ex": "Mi riposo dieci minuti.",
+"exar": "برتاح عشر دقايق.",
+"a": "riposarsi",
+"s": "mi-riposo-dieci-minuti"
+}
+]
+},
+{
+"id": "it-a2-adjectives6",
+"title": "صفات A2 · 6",
+"desc": "وصف الحاجات والأماكن.",
+"words": [
+{
+"es": "usato",
+"pron": "أوزاتو",
+"pos": "صفة",
+"ar": "مستعمل",
+"ex": "Compro una macchina usata.",
+"exar": "بشتري عربية مستعملة.",
+"a": "usato",
+"s": "compro-una-macchina-usata"
+},
+{
+"es": "rotto",
+"pron": "روتّو",
+"pos": "صفة",
+"ar": "مكسور / باظ",
+"ex": "Il telefono è rotto.",
+"exar": "التليفون باظ.",
+"a": "rotto",
+"s": "il-telefono-e-rotto"
+},
+{
+"es": "comodo",
+"pron": "كومودو",
+"pos": "صفة",
+"ar": "مريح",
+"ex": "Il divano è comodo.",
+"exar": "الكنبة مريحة.",
+"a": "comodo",
+"s": "il-divano-e-comodo"
+},
+{
+"es": "scomodo",
+"pron": "سكومودو",
+"pos": "صفة",
+"ar": "مش مريح",
+"ex": "La sedia è scomoda.",
+"exar": "الكرسي مش مريح.",
+"a": "scomodo",
+"s": "la-sedia-e-scomoda"
+}
+]
+},
+{
+"id": "it-a2-house4",
+"title": "بيت A2 · 3",
+"desc": "أوض البيت والسكن.",
+"words": [
+{
+"es": "soggiorno",
+"pron": "سوجّورنو",
+"pos": "اسم",
+"ar": "صالة",
+"ex": "Guardo la tv in soggiorno.",
+"exar": "بتفرج على التلفزيون في الصالة.",
+"a": "soggiorno",
+"s": "guardo-la-tv-in-soggiorno"
+},
+{
+"es": "camera da letto",
+"pron": "كاميرا دا ليتّو",
+"pos": "تعبير",
+"ar": "أوضة نوم",
+"ex": "La camera da letto è grande.",
+"exar": "أوضة النوم كبيرة.",
+"a": "camera-da-letto",
+"s": "la-camera-da-letto-e-grande"
+},
+{
+"es": "corridoio",
+"pron": "كورّيدويو",
+"pos": "اسم",
+"ar": "طرقة",
+"ex": "Il bagno è in fondo al corridoio.",
+"exar": "الحمام في آخر الطرقة.",
+"a": "corridoio",
+"s": "il-bagno-e-in-fondo-al-corridoio"
+},
+{
+"es": "ingresso",
+"pron": "إنغريسّو",
+"pos": "اسم",
+"ar": "مدخل الشقة",
+"ex": "Ti aspetto all ingresso.",
+"exar": "مستنيك عند المدخل.",
+"a": "ingresso",
+"s": "ti-aspetto-all-ingresso"
+},
+{
+"es": "terrazzo",
+"pron": "تيرّاتسو",
+"pos": "اسم",
+"ar": "تراس",
+"ex": "Ceno sul terrazzo.",
+"exar": "بتعشى على التراس.",
+"a": "terrazzo",
+"s": "ceno-sul-terrazzo"
+},
+{
+"es": "cortile",
+"pron": "كورتيلِه",
+"pos": "اسم",
+"ar": "حوش",
+"ex": "Il cortile è piccolo.",
+"exar": "الحوش صغير.",
+"a": "cortile",
+"s": "il-cortile-e-piccolo"
+},
+{
+"es": "ascensore",
+"pron": "أشينسورِه",
+"pos": "اسم",
+"ar": "أسانسير",
+"ex": "L ascensore è fuori servizio.",
+"exar": "الأسانسير مش شغال.",
+"a": "ascensore",
+"s": "l-ascensore-e-fuori-servizio"
+},
+{
+"es": "portineria",
+"pron": "پورتينيريا",
+"pos": "اسم",
+"ar": "غرفة البواب",
+"ex": "Lascio le chiavi in portineria.",
+"exar": "بسيب المفاتيح عند البواب.",
+"a": "portineria",
+"s": "lascio-le-chiavi-in-portineria"
+},
+{
+"es": "condominio",
+"pron": "كوندومينيـو",
+"pos": "اسم",
+"ar": "عمارة مشتركة",
+"ex": "Il condominio ha dieci piani.",
+"exar": "العمارة عشر أدوار.",
+"a": "condominio",
+"s": "il-condominio-ha-dieci-piani"
+},
+{
+"es": "affitto",
+"pron": "أفّيتّو",
+"pos": "اسم",
+"ar": "إيجار",
+"ex": "Pago l affitto ogni mese.",
+"exar": "بدفع الإيجار كل شهر.",
+"a": "affitto",
+"s": "pago-l-affitto-ogni-mese"
+},
+{
+"es": "spese",
+"pron": "سپيزِه",
+"pos": "اسم",
+"ar": "مصاريف العمارة",
+"ex": "Le spese sono alte.",
+"exar": "مصاريف العمارة عالية.",
+"a": "spese",
+"s": "le-spese-sono-alte"
+},
+{
+"es": "arredato",
+"pron": "أرّيداتو",
+"pos": "صفة",
+"ar": "مفروش",
+"ex": "L appartamento è arredato.",
+"exar": "الشقة مفروشة.",
+"a": "arredato",
+"s": "l-appartamento-e-arredato"
+},
+{
+"es": "traslocare",
+"pron": "تراسلوكاريه",
+"pos": "فعل",
+"ar": "ينقل سكنه",
+"ex": "Trasloco a marzo.",
+"exar": "هنقل في مارس.",
+"a": "traslocare",
+"s": "trasloco-a-marzo"
+}
+]
+},
+{
+"id": "it-a2-school3",
+"title": "مدرسة A2 · 3",
+"desc": "كلام الفصل والدرجات.",
+"words": [
+{
+"es": "preside",
+"pron": "پريسيدِه",
+"pos": "اسم",
+"ar": "ناظر المدرسة",
+"ex": "Il preside parla agli studenti.",
+"exar": "الناظر بيتكلم مع الطلبة.",
+"a": "preside",
+"s": "il-preside-parla-agli-studenti"
+},
+{
+"es": "interrogazione",
+"pron": "إنترّوغاتسيونِه",
+"pos": "اسم",
+"ar": "سؤال شفوي",
+"ex": "Ho un interrogazione domani.",
+"exar": "عندي سؤال شفوي بكرة.",
+"a": "interrogazione",
+"s": "ho-un-interrogazione-domani"
+},
+{
+"es": "pagella",
+"pron": "پاجيلّا",
+"pos": "اسم",
+"ar": "شهادة الدرجات",
+"ex": "La pagella è buona.",
+"exar": "شهادة الدرجات كويسة.",
+"a": "pagella",
+"s": "la-pagella-e-buona"
+},
+{
+"es": "vacanze",
+"pron": "ڤاكانزِه",
+"pos": "اسم",
+"ar": "أجازة",
+"ex": "Le vacanze iniziano a giugno.",
+"exar": "الأجازة بتبدأ في يونيو.",
+"a": "vacanze",
+"s": "le-vacanze-iniziano-a-giugno"
+},
+{
+"es": "semestre",
+"pron": "سيميستري",
+"pos": "اسم",
+"ar": "ترم",
+"ex": "Il semestre finisce a gennaio.",
+"exar": "الترم بيخلص في يناير.",
+"a": "semestre",
+"s": "il-semestre-finisce-a-gennaio"
+},
+{
+"es": "iscrizione",
+"pron": "إسكريتسيونِه",
+"pos": "اسم",
+"ar": "تسجيل",
+"ex": "Faccio l iscrizione al corso.",
+"exar": "بعمل تسجيل في الكورس.",
+"a": "iscrizione",
+"s": "faccio-l-iscrizione-al-corso"
+},
+{
+"es": "retta",
+"pron": "ريتّا",
+"pos": "اسم",
+"ar": "مصاريف الدراسة",
+"ex": "La retta è alta.",
+"exar": "مصاريف الدراسة عالية.",
+"a": "retta",
+"s": "la-retta-e-alta"
+},
+{
+"es": "uniforme",
+"pron": "أونيفورمِه",
+"pos": "اسم",
+"ar": "يونيفورم",
+"ex": "Porto l uniforme.",
+"exar": "بلبس اليونيفورم.",
+"a": "uniforme",
+"s": "porto-l-uniforme"
+},
+{
+"es": "bidello",
+"pron": "بيديلّو",
+"pos": "اسم",
+"ar": "عامل المدرسة",
+"ex": "Il bidello apre la porta.",
+"exar": "عامل المدرسة بيفتح الباب.",
+"a": "bidello",
+"s": "il-bidello-apre-la-porta"
+},
+{
+"es": "interrogare",
+"pron": "إنترّوغاريه",
+"pos": "فعل",
+"ar": "يسأل الطالب",
+"ex": "Il professore interroga oggi.",
+"exar": "الأستاذ بيسأل النهاردة.",
+"a": "interrogare",
+"s": "il-professore-interroga-oggi"
+}
+]
+},
+{
+"id": "it-a2-food7",
+"title": "أكل A2 · 2",
+"desc": "أسماء أطباق وطلبات.",
+"words": [
+{
+"es": "secondo",
+"pron": "سيكوندو",
+"pos": "اسم",
+"ar": "الطبق الرئيسي",
+"ex": "Come secondo prendo la carne.",
+"exar": "كطبق رئيسي باخد اللحمة.",
+"a": "secondo",
+"s": "come-secondo-prendo-la-carne"
+},
+{
+"es": "contorno",
+"pron": "كونتورنو",
+"pos": "اسم",
+"ar": "طبق جانبي",
+"ex": "Il contorno è insalata.",
+"exar": "الطبق الجانبي سلطة.",
+"a": "contorno",
+"s": "il-contorno-e-insalata"
+},
+{
+"es": "dessert",
+"pron": "ديسير",
+"pos": "اسم",
+"ar": "حلو",
+"ex": "Prendiamo il dessert?",
+"exar": "بناخد حلو؟",
+"a": "dessert",
+"s": "prendiamo-il-dessert"
+},
+{
+"es": "bevanda",
+"pron": "بيڤاندا",
+"pos": "اسم",
+"ar": "مشروب",
+"ex": "Che bevanda vuoi?",
+"exar": "عايز أنهي مشروب؟",
+"a": "bevanda",
+"s": "che-bevanda-vuoi"
+},
+{
+"es": "acqua frizzante",
+"pron": "أكوا فريتسّانتِه",
+"pos": "تعبير",
+"ar": "مية غازية",
+"ex": "Vorrei acqua frizzante.",
+"exar": "عايز مية غازية.",
+"a": "acqua-frizzante",
+"s": "vorrei-acqua-frizzante"
+},
+{
+"es": "cornetto",
+"pron": "كورنيتّو",
+"pos": "اسم",
+"ar": "كرواسون",
+"ex": "Prendo un cornetto al bar.",
+"exar": "باخد كرواسون من البار.",
+"a": "cornetto",
+"s": "prendo-un-cornetto-al-bar"
+},
+{
+"es": "tovagliolo",
+"pron": "توڤاغليولو",
+"pos": "اسم",
+"ar": "منديل سفرة",
+"ex": "Passami un tovagliolo.",
+"exar": "عدّيلي منديل.",
+"a": "tovagliolo",
+"s": "passami-un-tovagliolo"
+}
+]
+},
+{
+"id": "it-a2-money3",
+"title": "فلوس A2 · 2",
+"desc": "دفع وأقساط وكلام البنك.",
+"words": [
+{
+"es": "rata",
+"pron": "راتا",
+"pos": "اسم",
+"ar": "قسط",
+"ex": "Pago a rate.",
+"exar": "بدفع أقساط.",
+"a": "rata",
+"s": "pago-a-rate"
+},
+{
+"es": "acconto",
+"pron": "أكّونتو",
+"pos": "اسم",
+"ar": "مقدم",
+"ex": "Ho pagato un acconto.",
+"exar": "دفعت مقدم.",
+"a": "acconto",
+"s": "ho-pagato-un-acconto"
+},
+{
+"es": "ricevuta",
+"pron": "ريتشيڤوتا",
+"pos": "اسم",
+"ar": "إيصال",
+"ex": "Mi dà la ricevuta?",
+"exar": "تديني الإيصال؟",
+"a": "ricevuta",
+"s": "mi-da-la-ricevuta"
+},
+{
+"es": "IVA",
+"pron": "إيڤا",
+"pos": "اسم",
+"ar": "ضريبة القيمة المضافة",
+"ex": "Il prezzo include l IVA.",
+"exar": "السعر شامل الضريبة.",
+"a": "iva",
+"s": "il-prezzo-include-l-iva"
+},
+{
+"es": "imposta",
+"pron": "إمپوستا",
+"pos": "اسم",
+"ar": "ضريبة",
+"ex": "L imposta è alta.",
+"exar": "الضريبة عالية.",
+"a": "imposta",
+"s": "l-imposta-e-alta"
+},
+{
+"es": "eredità",
+"pron": "إريديتا",
+"pos": "اسم",
+"ar": "ميراث",
+"ex": "Ha ricevuto un eredità.",
+"exar": "خد ميراث.",
+"a": "eredita",
+"s": "ha-ricevuto-un-eredita"
+},
+{
+"es": "dono",
+"pron": "دونو",
+"pos": "اسم",
+"ar": "هدية / عطية",
+"ex": "È un dono per te.",
+"exar": "دي هدية ليك.",
+"a": "dono",
+"s": "e-un-dono-per-te"
+},
+{
+"es": "assegno",
+"pron": "أسّينيـو",
+"pos": "اسم",
+"ar": "شيك",
+"ex": "Pago con assegno.",
+"exar": "بدفع بشيك.",
+"a": "assegno",
+"s": "pago-con-assegno"
+},
+{
+"es": "spiccioli",
+"pron": "سپيكّولي",
+"pos": "اسم",
+"ar": "فكة",
+"ex": "Non ho spiccioli.",
+"exar": "معنديش فكة.",
+"a": "spiccioli",
+"s": "non-ho-spiccioli"
+},
+{
+"es": "rimborso",
+"pron": "ريمبورسو",
+"pos": "اسم",
+"ar": "استرداد فلوس",
+"ex": "Chiedo il rimborso.",
+"exar": "بطلب استرداد الفلوس.",
+"a": "rimborso",
+"s": "chiedo-il-rimborso"
+},
+{
+"es": "prelevare",
+"pron": "بريليڤاريه",
+"pos": "فعل",
+"ar": "يسحب فلوس",
+"ex": "Prelevo cento euro.",
+"exar": "بسحب مية يورو.",
+"a": "prelevare",
+"s": "prelevo-cento-euro"
+},
+{
+"es": "versare",
+"pron": "ڤيرساريه",
+"pos": "فعل",
+"ar": "يودع",
+"ex": "Verso i soldi in banca.",
+"exar": "بودع الفلوس في البنك.",
+"a": "versare",
+"s": "verso-i-soldi-in-banca"
+}
+]
+},
+{
+"id": "it-a2-city4",
+"title": "مدينة A2 · 3",
+"desc": "معالم ومباني المدينة.",
+"words": [
+{
+"es": "grattacielo",
+"pron": "غراتّاتشييلو",
+"pos": "اسم",
+"ar": "ناطحة سحاب",
+"ex": "Il grattacielo è altissimo.",
+"exar": "ناطحة السحاب عالية جدًا.",
+"a": "grattacielo",
+"s": "il-grattacielo-e-altissimo"
+},
+{
+"es": "tunnel",
+"pron": "تونيل",
+"pos": "اسم",
+"ar": "نفق",
+"ex": "Il tunnel è lungo.",
+"exar": "النفق طويل.",
+"a": "tunnel",
+"s": "il-tunnel-e-lungo"
+},
+{
+"es": "porto",
+"pron": "پورتو",
+"pos": "اسم",
+"ar": "مينا",
+"ex": "Il porto è pieno di navi.",
+"exar": "المينا مليان سفن.",
+"a": "porto",
+"s": "il-porto-e-pieno-di-navi"
+},
+{
+"es": "moschea",
+"pron": "موسكيـا",
+"pos": "اسم",
+"ar": "جامع",
+"ex": "La moschea è grande.",
+"exar": "الجامع كبير.",
+"a": "moschea",
+"s": "la-moschea-e-grande"
+},
+{
+"es": "fontana",
+"pron": "فونتانا",
+"pos": "اسم",
+"ar": "نافورة",
+"ex": "Ci incontriamo alla fontana.",
+"exar": "هنتقابل عند النافورة.",
+"a": "fontana",
+"s": "ci-incontriamo-alla-fontana"
+},
+{
+"es": "monumento",
+"pron": "مونومنتو",
+"pos": "اسم",
+"ar": "أثر / نصب تذكاري",
+"ex": "Il monumento è famoso.",
+"exar": "الأثر ده مشهور.",
+"a": "monumento",
+"s": "il-monumento-e-famoso"
+},
+{
+"es": "municipio",
+"pron": "مونيتشيپيو",
+"pos": "اسم",
+"ar": "مبنى البلدية",
+"ex": "Il municipio è in piazza.",
+"exar": "البلدية في الميدان.",
+"a": "municipio",
+"s": "il-municipio-e-in-piazza"
+},
+{
+"es": "zona pedonale",
+"pron": "تسونا بيدونالِه",
+"pos": "تعبير",
+"ar": "منطقة للمشاة",
+"ex": "Camminiamo nella zona pedonale.",
+"exar": "بنمشي في منطقة المشاة.",
+"a": "zona-pedonale",
+"s": "camminiamo-nella-zona-pedonale"
+}
+]
+},
+{
+"id": "it-a2-media3",
+"title": "ترفيه A2 · 3",
+"desc": "مزيكا وحفلات وتذاكر.",
+"words": [
+{
+"es": "radio",
+"pron": "راديو",
+"pos": "اسم",
+"ar": "راديو",
+"ex": "Ascolto la radio in macchina.",
+"exar": "بسمع الراديو في العربية.",
+"a": "radio",
+"s": "ascolto-la-radio-in-macchina"
+},
+{
+"es": "televisione",
+"pron": "تيليڤيزيونِه",
+"pos": "اسم",
+"ar": "تلفزيون",
+"ex": "Guardo la televisione la sera.",
+"exar": "بتفرج على التلفزيون بالليل.",
+"a": "televisione",
+"s": "guardo-la-televisione-la-sera"
+},
+{
+"es": "canzone",
+"pron": "كانتسونِه",
+"pos": "اسم",
+"ar": "أغنية",
+"ex": "Questa canzone mi piace.",
+"exar": "الأغنية دي عاجباني.",
+"a": "canzone",
+"s": "questa-canzone-mi-piace"
+},
+{
+"es": "album",
+"pron": "ألبوم",
+"pos": "اسم",
+"ar": "ألبوم",
+"ex": "L album è nuovo.",
+"exar": "الألبوم جديد.",
+"a": "album",
+"s": "l-album-e-nuovo"
+},
+{
+"es": "tour",
+"pron": "تور",
+"pos": "اسم",
+"ar": "جولة",
+"ex": "Fanno un tour in Italia.",
+"exar": "بيعملوا جولة في إيطاليا.",
+"a": "tour",
+"s": "fanno-un-tour-in-italia"
+},
+{
+"es": "fila",
+"pron": "فيلا",
+"pos": "اسم",
+"ar": "صف",
+"ex": "Siamo in prima fila.",
+"exar": "احنا في الصف الأول.",
+"a": "fila",
+"s": "siamo-in-prima-fila"
+},
+{
+"es": "posto",
+"pron": "پوستو",
+"pos": "اسم",
+"ar": "مكان / كرسي",
+"ex": "Il posto è occupato.",
+"exar": "المكان مشغول.",
+"a": "posto",
+"s": "il-posto-e-occupato"
+},
+{
+"es": "palcoscenico",
+"pron": "پالكوشينيكو",
+"pos": "اسم",
+"ar": "خشبة المسرح",
+"ex": "Sono sul palcoscenico.",
+"exar": "أنا على الخشبة.",
+"a": "palcoscenico",
+"s": "sono-sul-palcoscenico"
+},
+{
+"es": "applauso",
+"pron": "أبّلاوزو",
+"pos": "اسم",
+"ar": "تصفيق",
+"ex": "Un grande applauso!",
+"exar": "تصفيق جامد!",
+"a": "applauso",
+"s": "un-grande-applauso"
+},
+{
+"es": "spettatore",
+"pron": "سپيتّاتورِه",
+"pos": "اسم",
+"ar": "متفرج",
+"ex": "Gli spettatori sono tanti.",
+"exar": "المتفرجين كتير.",
+"a": "spettatore",
+"s": "gli-spettatori-sono-tanti"
+},
+{
+"es": "cantante",
+"pron": "كانتانتِه",
+"pos": "اسم",
+"ar": "مطرب",
+"ex": "Il cantante è bravo.",
+"exar": "المطرب شاطر.",
+"a": "cantante",
+"s": "il-cantante-e-bravo"
+},
+{
+"es": "esibirsi",
+"pron": "إزيبيرسي",
+"pos": "فعل",
+"ar": "يقدّم عرض",
+"ex": "Si esibisce stasera.",
+"exar": "بيقدّم عرض النهاردة بالليل.",
+"a": "esibirsi",
+"s": "si-esibisce-stasera"
+},
+{
+"es": "registrare",
+"pron": "ريجيستراريه",
+"pos": "فعل",
+"ar": "يسجّل",
+"ex": "Registro la lezione.",
+"exar": "بسجّل الدرس.",
+"a": "registrare",
+"s": "registro-la-lezione"
+}
+]
+},
+{
+"id": "it-a2-body4",
+"title": "جسم A2 · 2",
+"desc": "أجزاء الوش والتفاصيل.",
+"words": [
+{
+"es": "labbro",
+"pron": "لابّرو",
+"pos": "اسم",
+"ar": "شفة",
+"ex": "Ho il labbro secco.",
+"exar": "شفتي ناشفة.",
+"a": "labbro",
+"s": "ho-il-labbro-secco"
+},
+{
+"es": "guancia",
+"pron": "غوانتشا",
+"pos": "اسم",
+"ar": "خد",
+"ex": "Ha le guance rosse.",
+"exar": "خدودها حمرا.",
+"a": "guancia",
+"s": "ha-le-guance-rosse"
+},
+{
+"es": "fronte",
+"pron": "فرونتِه",
+"pos": "اسم",
+"ar": "جبهة",
+"ex": "Mi fa male la fronte.",
+"exar": "جبيني بيوجعني.",
+"a": "fronte",
+"s": "mi-fa-male-la-fronte"
+},
+{
+"es": "ciglia",
+"pron": "تشيغليا",
+"pos": "اسم",
+"ar": "رموش",
+"ex": "Ha le ciglia lunghe.",
+"exar": "عنده رموش طويلة.",
+"a": "ciglia",
+"s": "ha-le-ciglia-lunghe"
+},
+{
+"es": "sopracciglio",
+"pron": "سوپراتّشيكّيو",
+"pos": "اسم",
+"ar": "حاجب",
+"ex": "Alza un sopracciglio.",
+"exar": "بيرفع حاجبه.",
+"a": "sopracciglio",
+"s": "alza-un-sopracciglio"
+},
+{
+"es": "unghia",
+"pron": "أونغيا",
+"pos": "اسم",
+"ar": "ضفر",
+"ex": "Mi taglio le unghie.",
+"exar": "بقص ضافري.",
+"a": "unghia",
+"s": "mi-taglio-le-unghie"
+},
+{
+"es": "tallone",
+"pron": "تالّونِه",
+"pos": "اسم",
+"ar": "كعب",
+"ex": "Mi fa male il tallone.",
+"exar": "كعبي بيوجعني.",
+"a": "tallone",
+"s": "mi-fa-male-il-tallone"
+},
+{
+"es": "barba",
+"pron": "باربا",
+"pos": "اسم",
+"ar": "دقن",
+"ex": "Mi faccio la barba.",
+"exar": "بحلق دقني.",
+"a": "barba",
+"s": "mi-faccio-la-barba"
+},
+{
+"es": "baffi",
+"pron": "بافّي",
+"pos": "اسم",
+"ar": "شنب",
+"ex": "Ha i baffi lunghi.",
+"exar": "عنده شنب طويل.",
+"a": "baffi",
+"s": "ha-i-baffi-lunghi"
+},
+{
+"es": "mento",
+"pron": "مينتو",
+"pos": "اسم",
+"ar": "دقن (الجزء)",
+"ex": "Si è tagliato il mento.",
+"exar": "جرح دقنه.",
+"a": "mento",
+"s": "si-e-tagliato-il-mento"
+},
+{
+"es": "sorriso",
+"pron": "سورّيسو",
+"pos": "اسم",
+"ar": "ابتسامة",
+"ex": "Ha un bel sorriso.",
+"exar": "عنده ابتسامة حلوة.",
+"a": "sorriso",
+"s": "ha-un-bel-sorriso"
+},
+{
+"es": "sguardo",
+"pron": "سغواردو",
+"pos": "اسم",
+"ar": "نظرة",
+"ex": "Mi ha dato uno sguardo.",
+"exar": "رماني بنظرة.",
+"a": "sguardo",
+"s": "mi-ha-dato-uno-sguardo"
+}
+]
+},
+{
+"id": "it-a2-work5",
+"title": "مكتب A2 · 5",
+"desc": "حاجات المكتب والإجازات.",
+"words": [
+{
+"es": "scrivania",
+"pron": "سكريڤانيا",
+"pos": "اسم",
+"ar": "مكتب (ترابيزة)",
+"ex": "La scrivania è piena di carte.",
+"exar": "المكتب مليان ورق.",
+"a": "scrivania",
+"s": "la-scrivania-e-piena-di-carte"
+},
+{
+"es": "badge",
+"pron": "بادج",
+"pos": "اسم",
+"ar": "كارت الدخول",
+"ex": "Ho dimenticato il badge.",
+"exar": "نسيت كارت الدخول.",
+"a": "badge",
+"s": "ho-dimenticato-il-badge"
+},
+{
+"es": "timbratura",
+"pron": "تيمبراتورا",
+"pos": "اسم",
+"ar": "تسجيل الحضور",
+"ex": "Faccio la timbratura.",
+"exar": "بسجّل حضوري.",
+"a": "timbratura",
+"s": "faccio-la-timbratura"
+},
+{
+"es": "aumento",
+"pron": "أومنتو",
+"pos": "اسم",
+"ar": "زيادة",
+"ex": "Ho chiesto un aumento.",
+"exar": "طلبت زيادة.",
+"a": "aumento",
+"s": "ho-chiesto-un-aumento"
+},
+{
+"es": "promozione",
+"pron": "پروموتسيونِه",
+"pos": "اسم",
+"ar": "ترقية",
+"ex": "Ha avuto una promozione.",
+"exar": "خد ترقية.",
+"a": "promozione",
+"s": "ha-avuto-una-promozione"
+},
+{
+"es": "licenziamento",
+"pron": "ليتشتسيامنتو",
+"pos": "اسم",
+"ar": "فصل من الشغل",
+"ex": "Il licenziamento è arrivato ieri.",
+"exar": "الفصل وصل إمبارح.",
+"a": "licenziamento",
+"s": "il-licenziamento-e-arrivato-ieri"
+},
+{
+"es": "assunzione",
+"pron": "أسّونتسيونِه",
+"pos": "اسم",
+"ar": "تعيين",
+"ex": "L assunzione parte a maggio.",
+"exar": "التعيين بيبدأ في مايو.",
+"a": "assunzione",
+"s": "l-assunzione-parte-a-maggio"
+},
+{
+"es": "tirocinante",
+"pron": "تيروتشينانتِه",
+"pos": "اسم",
+"ar": "متدرب",
+"ex": "Il tirocinante impara veloce.",
+"exar": "المتدرب بيتعلم بسرعة.",
+"a": "tirocinante",
+"s": "il-tirocinante-impara-veloce"
+},
+{
+"es": "scadenza del contratto",
+"pron": "سكادنزا ديل كونتراتّو",
+"pos": "تعبير",
+"ar": "انتهاء العقد",
+"ex": "La scadenza del contratto è vicina.",
+"exar": "انتهاء العقد قريب.",
+"a": "scadenza-del-contratto",
+"s": "la-scadenza-del-contratto-e-vicina"
+}
+]
+},
+{
+"id": "it-a2-animals3",
+"title": "حيوانات A2 · 2",
+"desc": "حيوانات المزرعة والحشرات.",
+"words": [
+{
+"es": "capra",
+"pron": "كاپرا",
+"pos": "اسم",
+"ar": "معزة",
+"ex": "La capra salta.",
+"exar": "المعزة بتنط.",
+"a": "capra",
+"s": "la-capra-salta"
+},
+{
+"es": "maiale",
+"pron": "مايالِه",
+"pos": "اسم",
+"ar": "خنزير",
+"ex": "Il maiale è nella stalla.",
+"exar": "الخنزير في الزريبة.",
+"a": "maiale",
+"s": "il-maiale-e-nella-stalla"
+},
+{
+"es": "gallina",
+"pron": "غالّينا",
+"pos": "اسم",
+"ar": "فرخة",
+"ex": "La gallina fa le uova.",
+"exar": "الفرخة بتبيض.",
+"a": "gallina",
+"s": "la-gallina-fa-le-uova"
+},
+{
+"es": "gallo",
+"pron": "غالّو",
+"pos": "اسم",
+"ar": "ديك",
+"ex": "Il gallo canta la mattina.",
+"exar": "الديك بيصيح الصبح.",
+"a": "gallo",
+"s": "il-gallo-canta-la-mattina"
+},
+{
+"es": "asino",
+"pron": "أزينو",
+"pos": "اسم",
+"ar": "حمار",
+"ex": "L asino porta il peso.",
+"exar": "الحمار بيشيل الحمل.",
+"a": "asino",
+"s": "l-asino-porta-il-peso"
+},
+{
+"es": "cammello",
+"pron": "كامّيلّو",
+"pos": "اسم",
+"ar": "جمل",
+"ex": "Il cammello vive nel deserto.",
+"exar": "الجمل بيعيش في الصحرا.",
+"a": "cammello",
+"s": "il-cammello-vive-nel-deserto"
+},
+{
+"es": "zanzara",
+"pron": "تساندزارا",
+"pos": "اسم",
+"ar": "ناموسة",
+"ex": "C è una zanzara in camera.",
+"exar": "فيه ناموسة في الأوضة.",
+"a": "zanzara",
+"s": "c-e-una-zanzara-in-camera"
+},
+{
+"es": "mosca",
+"pron": "موسكا",
+"pos": "اسم",
+"ar": "ذبابة",
+"ex": "C è una mosca nel piatto.",
+"exar": "فيه ذبابة في الطبق.",
+"a": "mosca",
+"s": "c-e-una-mosca-nel-piatto"
+},
+{
+"es": "formica",
+"pron": "فورميكا",
+"pos": "اسم",
+"ar": "نملة",
+"ex": "La formica è piccola.",
+"exar": "النملة صغيرة.",
+"a": "formica",
+"s": "la-formica-e-piccola"
+},
+{
+"es": "ragno",
+"pron": "رانيو",
+"pos": "اسم",
+"ar": "عنكبوت",
+"ex": "Il ragno fa la tela.",
+"exar": "العنكبوت بيعمل بيت.",
+"a": "ragno",
+"s": "il-ragno-fa-la-tela"
+}
+]
+},
+{
+"id": "it-a2-sport2",
+"title": "رياضة A2 · 2",
+"desc": "كورة وملاعب.",
+"words": [
+{
+"es": "palla",
+"pron": "بالّا",
+"pos": "اسم",
+"ar": "كورة",
+"ex": "Passami la palla.",
+"exar": "عدّيلي الكورة.",
+"a": "palla",
+"s": "passami-la-palla"
+},
+{
+"es": "allenatore",
+"pron": "ألّيناتورِه",
+"pos": "اسم",
+"ar": "مدرب",
+"ex": "L allenatore è nuovo.",
+"exar": "المدرب جديد.",
+"a": "allenatore",
+"s": "l-allenatore-e-nuovo"
+},
+{
+"es": "portiere",
+"pron": "پورتييرِه",
+"pos": "اسم",
+"ar": "حارس مرمى",
+"ex": "Il portiere para tutto.",
+"exar": "الحارس بيصد كل حاجة.",
+"a": "portiere",
+"s": "il-portiere-para-tutto"
+},
+{
+"es": "goal",
+"pron": "غول",
+"pos": "اسم",
+"ar": "هدف",
+"ex": "Che bel goal!",
+"exar": "إيه الجول الحلو ده!",
+"a": "goal",
+"s": "che-bel-goal"
+},
+{
+"es": "rigore",
+"pron": "ريغورِه",
+"pos": "اسم",
+"ar": "ضربة جزاء",
+"ex": "Hanno dato un rigore.",
+"exar": "أدوا ضربة جزاء.",
+"a": "rigore",
+"s": "hanno-dato-un-rigore"
+},
+{
+"es": "fallo",
+"pron": "فالّو",
+"pos": "اسم",
+"ar": "خطأ / عرقلة",
+"ex": "È stato un fallo chiaro.",
+"exar": "كانت عرقلة واضحة.",
+"a": "fallo",
+"s": "e-stato-un-fallo-chiaro"
+},
+{
+"es": "derby",
+"pron": "ديربي",
+"pos": "اسم",
+"ar": "ديربي",
+"ex": "Il derby è domenica.",
+"exar": "الديربي يوم الحد.",
+"a": "derby",
+"s": "il-derby-e-domenica"
+},
+{
+"es": "atletica",
+"pron": "أتليتيكا",
+"pos": "اسم",
+"ar": "ألعاب قوى",
+"ex": "Fa atletica da anni.",
+"exar": "بيعمل ألعاب قوى من سنين.",
+"a": "atletica",
+"s": "fa-atletica-da-anni"
+},
+{
+"es": "maratona",
+"pron": "ماراتونا",
+"pos": "اسم",
+"ar": "ماراثون",
+"ex": "Corro la maratona.",
+"exar": "بجري الماراثون.",
+"a": "maratona",
+"s": "corro-la-maratona"
+},
+{
+"es": "tifo",
+"pron": "تيفو",
+"pos": "اسم",
+"ar": "تشجيع",
+"ex": "Il tifo è rumoroso.",
+"exar": "التشجيع عالي.",
+"a": "tifo",
+"s": "il-tifo-e-rumoroso"
+},
+{
+"es": "corsa",
+"pron": "كورسا",
+"pos": "اسم",
+"ar": "جري",
+"ex": "Faccio una corsa la mattina.",
+"exar": "بجري الصبح.",
+"a": "corsa",
+"s": "faccio-una-corsa-la-mattina"
+}
+]
+},
+{
+"id": "it-a2-feelings4",
+"title": "مشاعر A2 · 4",
+"desc": "أفعال الأحاسيس.",
+"words": [
+{
+"es": "spaventarsi",
+"pron": "سپاڤينتارسي",
+"pos": "فعل",
+"ar": "يخاف",
+"ex": "Mi spavento facilmente.",
+"exar": "بخاف بسهولة.",
+"a": "spaventarsi",
+"s": "mi-spavento-facilmente"
+},
+{
+"es": "sorprendersi",
+"pron": "سورپرينديرسي",
+"pos": "فعل",
+"ar": "يتفاجئ",
+"ex": "Mi sono sorpreso.",
+"exar": "اتفاجئت.",
+"a": "sorprendersi",
+"s": "mi-sono-sorpreso"
+},
+{
+"es": "vergognarsi",
+"pron": "ڤيرغونيارسي",
+"pos": "فعل",
+"ar": "يكسف",
+"ex": "Mi vergogno a parlare.",
+"exar": "بكسف أتكلم.",
+"a": "vergognarsi",
+"s": "mi-vergogno-a-parlare"
+},
+{
+"es": "commuoversi",
+"pron": "كومّووڤيرسي",
+"pos": "فعل",
+"ar": "يتأثر",
+"ex": "Mi commuovo facilmente.",
+"exar": "بتأثر بسرعة.",
+"a": "commuoversi",
+"s": "mi-commuovo-facilmente"
+},
+{
+"es": "innervosirsi",
+"pron": "إنّيرڤوزيرسي",
+"pos": "فعل",
+"ar": "يتوتر",
+"ex": "Mi innervosisco nel traffico.",
+"exar": "بتوتر في الزحمة.",
+"a": "innervosirsi",
+"s": "mi-innervosisco-nel-traffico"
+},
+{
+"es": "offendersi",
+"pron": "أوفّينديرسي",
+"pos": "فعل",
+"ar": "يزعل",
+"ex": "Non offenderti.",
+"exar": "ماتزعلش.",
+"a": "offendersi",
+"s": "non-offenderti"
+},
+{
+"es": "pentirsi",
+"pron": "پينتيرسي",
+"pos": "فعل",
+"ar": "يندم",
+"ex": "Me ne pento.",
+"exar": "أنا ندمت.",
+"a": "pentirsi",
+"s": "me-ne-pento"
+},
+{
+"es": "temere",
+"pron": "تيميريه",
+"pos": "فعل",
+"ar": "يخاف من / يخشى",
+"ex": "Temo di no.",
+"exar": "بخاف تكون لأ.",
+"a": "temere",
+"s": "temo-di-no"
+},
+{
+"es": "godersi",
+"pron": "غوديرسي",
+"pos": "فعل",
+"ar": "يستمتع",
+"ex": "Mi godo la vacanza.",
+"exar": "بستمتع بالأجازة.",
+"a": "godersi",
+"s": "mi-godo-la-vacanza"
+},
+{
+"es": "rallegrarsi",
+"pron": "رالّيغرارسي",
+"pos": "فعل",
+"ar": "يفرح",
+"ex": "Mi rallegro per te.",
+"exar": "أنا فرحان عشانك.",
+"a": "rallegrarsi",
+"s": "mi-rallegro-per-te"
+},
+{
+"es": "dispiacersi",
+"pron": "ديسپياتشيرسي",
+"pos": "فعل",
+"ar": "يتأسف",
+"ex": "Mi dispiace molto.",
+"exar": "أنا متأسف جدًا.",
+"a": "dispiacersi",
+"s": "mi-dispiace-molto"
+},
+{
+"es": "abbracciare",
+"pron": "أبّراتّشاريه",
+"pos": "فعل",
+"ar": "يحضن",
+"ex": "Ti abbraccio forte.",
+"exar": "بحضنك جامد.",
+"a": "abbracciare",
+"s": "ti-abbraccio-forte"
+},
+{
+"es": "baciare",
+"pron": "باتشاريه",
+"pos": "فعل",
+"ar": "يبوس",
+"ex": "La bacia sulla guancia.",
+"exar": "بيبوسها على خدها.",
+"a": "baciare",
+"s": "la-bacia-sulla-guancia"
+}
+]
+},
+{
+"id": "it-a2-connectors2",
+"title": "أدوات ربط A2 · 2",
+"desc": "تعبيرات بتربط الأفكار.",
+"words": [
+{
+"es": "invece di",
+"pron": "إنڤيتشِه دي",
+"pos": "تعبير",
+"ar": "بدل ما",
+"ex": "Bevo acqua invece di caffè.",
+"exar": "بشرب مية بدل القهوة.",
+"a": "invece-di",
+"s": "bevo-acqua-invece-di-caffe"
+},
+{
+"es": "oltre a",
+"pron": "أولترِه أ",
+"pos": "تعبير",
+"ar": "غير / بالإضافة",
+"ex": "Oltre a te, viene anche lui.",
+"exar": "غيرك، هو كمان جاي.",
+"a": "oltre-a",
+"s": "oltre-a-te-viene-anche-lui"
+},
+{
+"es": "a causa di",
+"pron": "أ كاوزا دي",
+"pos": "تعبير",
+"ar": "بسبب",
+"ex": "Sono in ritardo a causa del traffico.",
+"exar": "اتأخرت بسبب الزحمة.",
+"a": "a-causa-di",
+"s": "sono-in-ritardo-a-causa-del-traffico"
+},
+{
+"es": "grazie a",
+"pron": "غراتسيِه أ",
+"pos": "تعبير",
+"ar": "بفضل",
+"ex": "Ho trovato grazie a te.",
+"exar": "لقيت بفضلك.",
+"a": "grazie-a",
+"s": "ho-trovato-grazie-a-te"
+},
+{
+"es": "persino",
+"pron": "پيرسينو",
+"pos": "ظرف",
+"ar": "حتى",
+"ex": "Persino lui è venuto.",
+"exar": "حتى هو جه.",
+"a": "persino",
+"s": "persino-lui-e-venuto"
+},
+{
+"es": "apposta",
+"pron": "أبّوستا",
+"pos": "ظرف",
+"ar": "عن قصد",
+"ex": "L ho fatto apposta.",
+"exar": "عملتها عن قصد.",
+"a": "apposta",
+"s": "l-ho-fatto-apposta"
+},
+{
+"es": "in effetti",
+"pron": "إن إفّيتّي",
+"pos": "تعبير",
+"ar": "فعلًا",
+"ex": "In effetti hai ragione.",
+"exar": "فعلًا معاك حق.",
+"a": "in-effetti",
+"s": "in-effetti-hai-ragione"
+},
+{
+"es": "d altra parte",
+"pron": "د ألترا بارتِه",
+"pos": "تعبير",
+"ar": "من ناحية تانية",
+"ex": "D altra parte è vero.",
+"exar": "من ناحية تانية ده صح.",
+"a": "d-altra-parte",
+"s": "d-altra-parte-e-vero"
+},
+{
+"es": "per esempio",
+"pron": "پير إزيمپيو",
+"pos": "تعبير",
+"ar": "مثلًا",
+"ex": "Per esempio, il caffè.",
+"exar": "مثلًا، القهوة.",
+"a": "per-esempio",
+"s": "per-esempio-il-caffe"
+},
+{
+"es": "in particolare",
+"pron": "إن بارتيكولارِه",
+"pos": "تعبير",
+"ar": "بالذات",
+"ex": "Mi piace in particolare questo.",
+"exar": "بيعجبني بالذات ده.",
+"a": "in-particolare",
+"s": "mi-piace-in-particolare-questo"
+},
+{
+"es": "in generale",
+"pron": "إن جينيرالِه",
+"pos": "تعبير",
+"ar": "عمومًا",
+"ex": "In generale va bene.",
+"exar": "عمومًا كويس.",
+"a": "in-generale",
+"s": "in-generale-va-bene"
+},
+{
+"es": "da quando",
+"pron": "دا كواندو",
+"pos": "تعبير",
+"ar": "من ساعة ما",
+"ex": "Da quando lavoro, mi alzo presto.",
+"exar": "من ساعة ما بشتغل، بصحى بدرّي.",
+"a": "da-quando",
+"s": "da-quando-lavoro-mi-alzo-presto"
+},
+{
+"es": "finché",
+"pron": "فينكيه",
+"pos": "حرف ربط",
+"ar": "طول ما",
+"ex": "Aspetto finché arrivi.",
+"exar": "هستنى طول ما إنت جاي.",
+"a": "finche",
+"s": "aspetto-finche-arrivi"
+},
+{
+"es": "ogni volta che",
+"pron": "أوني ڤولتا كِه",
+"pos": "تعبير",
+"ar": "كل مرة",
+"ex": "Ogni volta che passo, lo saluto.",
+"exar": "كل مرة أعدّي، بسلّم عليه.",
+"a": "ogni-volta-che",
+"s": "ogni-volta-che-passo-lo-saluto"
+}
+]
+},
+{
+"id": "it-a2-objects2",
+"title": "حاجات شخصية A2 · 2",
+"desc": "حاجات في الشنطة وعلى الجسم.",
+"words": [
+{
+"es": "zaino",
+"pron": "دزاينو",
+"pos": "اسم",
+"ar": "شنطة ظهر",
+"ex": "Porto lo zaino.",
+"exar": "بلبس شنطة الظهر.",
+"a": "zaino",
+"s": "porto-lo-zaino"
+},
+{
+"es": "portachiavi",
+"pron": "پورتاكياڤي",
+"pos": "اسم",
+"ar": "ميدالية مفاتيح",
+"ex": "Ho perso il portachiavi.",
+"exar": "ضعت ميدالية المفاتيح.",
+"a": "portachiavi",
+"s": "ho-perso-il-portachiavi"
+},
+{
+"es": "torcia",
+"pron": "تورتشا",
+"pos": "اسم",
+"ar": "كشاف",
+"ex": "Uso la torcia del telefono.",
+"exar": "بستخدم كشاف التليفون.",
+"a": "torcia",
+"s": "uso-la-torcia-del-telefono"
+},
+{
+"es": "cavo",
+"pron": "كاڤو",
+"pos": "اسم",
+"ar": "سلك",
+"ex": "Il cavo è rotto.",
+"exar": "السلك مكسور.",
+"a": "cavo",
+"s": "il-cavo-e-rotto"
+},
+{
+"es": "fazzoletto",
+"pron": "فاتسوليتّو",
+"pos": "اسم",
+"ar": "مناديل",
+"ex": "Mi serve un fazzoletto.",
+"exar": "محتاج منديل.",
+"a": "fazzoletto",
+"s": "mi-serve-un-fazzoletto"
+},
+{
+"es": "portafoglio pieno",
+"pron": "پورتافوغليو پيينو",
+"pos": "تعبير",
+"ar": "محفظة مليانة",
+"ex": "Ho il portafoglio pieno.",
+"exar": "محفظتي مليانة.",
+"a": "portafoglio-pieno",
+"s": "ho-il-portafoglio-pieno"
+},
+{
+"es": "chiavi di casa",
+"pron": "كياڤي دي كازا",
+"pos": "تعبير",
+"ar": "مفاتيح البيت",
+"ex": "Ho dimenticato le chiavi di casa.",
+"exar": "نسيت مفاتيح البيت.",
+"a": "chiavi-di-casa",
+"s": "ho-dimenticato-le-chiavi-di-casa"
+}
+]
+},
+{
+"id": "it-a2-food8",
+"title": "حلويات وفطار A2 · 1",
+"desc": "حاجات الفطار والحلو.",
+"words": [
+{
+"es": "yogurt",
+"pron": "يوغورت",
+"pos": "اسم",
+"ar": "زبادي",
+"ex": "Mangio uno yogurt la mattina.",
+"exar": "باكل زبادي الصبح.",
+"a": "yogurt",
+"s": "mangio-uno-yogurt-la-mattina"
+},
+{
+"es": "cereali",
+"pron": "تشيريالي",
+"pos": "اسم",
+"ar": "كورن فليكس",
+"ex": "I cereali sono dolci.",
+"exar": "الكورن فليكس حلو.",
+"a": "cereali",
+"s": "i-cereali-sono-dolci"
+},
+{
+"es": "noce",
+"pron": "نوتشِه",
+"pos": "اسم",
+"ar": "عين جمل",
+"ex": "La noce è dura.",
+"exar": "عين الجمل ناشفة.",
+"a": "noce",
+"s": "la-noce-e-dura"
+},
+{
+"es": "mandorla",
+"pron": "ماندورلا",
+"pos": "اسم",
+"ar": "لوز",
+"ex": "Mi piacciono le mandorle.",
+"exar": "بيعجبني اللوز.",
+"a": "mandorla",
+"s": "mi-piacciono-le-mandorle"
+},
+{
+"es": "arachidi",
+"pron": "أراكيدي",
+"pos": "اسم",
+"ar": "فول سوداني",
+"ex": "Le arachidi sono salate.",
+"exar": "الفول السوداني مالح.",
+"a": "arachidi",
+"s": "le-arachidi-sono-salate"
+},
+{
+"es": "caramella",
+"pron": "كاراميلّا",
+"pos": "اسم",
+"ar": "بونبون",
+"ex": "Do una caramella al bambino.",
+"exar": "بدّي بونبون للطفل.",
+"a": "caramella",
+"s": "do-una-caramella-al-bambino"
+},
+{
+"es": "budino",
+"pron": "بودينو",
+"pos": "اسم",
+"ar": "مهلبية",
+"ex": "Il budino è freddo.",
+"exar": "المهلبية ساقعة.",
+"a": "budino",
+"s": "il-budino-e-freddo"
+},
+{
+"es": "frutta secca",
+"pron": "فروتّا سيكّا",
+"pos": "تعبير",
+"ar": "مكسرات",
+"ex": "Mangio frutta secca.",
+"exar": "باكل مكسرات.",
+"a": "frutta-secca",
+"s": "mangio-frutta-secca"
+}
+]
+},
+{
+"id": "it-a2-clothes3",
+"title": "هدوم A2 · 2",
+"desc": "قطع تانية وملابس داخلية.",
+"words": [
+{
+"es": "abito",
+"pron": "أبيتو",
+"pos": "اسم",
+"ar": "فستان / طقم",
+"ex": "L abito è elegante.",
+"exar": "الفستان شيك.",
+"a": "abito",
+"s": "l-abito-e-elegante"
+},
+{
+"es": "tuta",
+"pron": "توتا",
+"pos": "اسم",
+"ar": "تريننج",
+"ex": "Metto la tuta per correre.",
+"exar": "بلبس التريننج للجري.",
+"a": "tuta",
+"s": "metto-la-tuta-per-correre"
+},
+{
+"es": "scarpe da ginnastica",
+"pron": "سكارپِه دا جينّاستيكا",
+"pos": "تعبير",
+"ar": "كوتشي رياضي",
+"ex": "Compro scarpe da ginnastica.",
+"exar": "بشتري كوتشي رياضي.",
+"a": "scarpe-da-ginnastica",
+"s": "compro-scarpe-da-ginnastica"
+},
+{
+"es": "infradito",
+"pron": "إنفراديتو",
+"pos": "اسم",
+"ar": "شبشب",
+"ex": "Al mare uso gli infradito.",
+"exar": "على البحر بلبس الشبشب.",
+"a": "infradito",
+"s": "al-mare-uso-gli-infradito"
+},
+{
+"es": "maglietta",
+"pron": "ماغليتّا",
+"pos": "اسم",
+"ar": "تي شيرت",
+"ex": "La maglietta è sporca.",
+"exar": "التي شيرت وسخ.",
+"a": "maglietta",
+"s": "la-maglietta-e-sporca"
+},
+{
+"es": "giacca a vento",
+"pron": "جاكّا أ ڤينتو",
+"pos": "تعبير",
+"ar": "جاكت ضد المطرة",
+"ex": "Prendo la giacca a vento.",
+"exar": "هاخد الجاكت ضد المطرة.",
+"a": "giacca-a-vento",
+"s": "prendo-la-giacca-a-vento"
+},
+{
+"es": "abbigliamento",
+"pron": "أبّيغليامنتو",
+"pos": "اسم",
+"ar": "ملابس",
+"ex": "L abbigliamento è sportivo.",
+"exar": "الملابس رياضية.",
+"a": "abbigliamento",
+"s": "l-abbigliamento-e-sportivo"
+},
+{
+"es": "provare un vestito",
+"pron": "پروڤاريه أون ڤيستيتو",
+"pos": "تعبير",
+"ar": "يقيس هدوم",
+"ex": "Posso provare un vestito?",
+"exar": "أقدر أقيس هدوم؟",
+"a": "provare-un-vestito",
+"s": "posso-provare-un-vestito"
+}
+]
+},
+{
+"id": "it-a2-verbs11",
+"title": "أفعال A2 · 6",
+"desc": "أفعال الدراسة والكلام.",
+"words": [
+{
+"es": "smettere",
+"pron": "زميتّيريه",
+"pos": "فعل",
+"ar": "يبطّل",
+"ex": "Ho smesso di fumare.",
+"exar": "بطّلت التدخين.",
+"a": "smettere",
+"s": "ho-smesso-di-fumare"
+},
+{
+"es": "tentare",
+"pron": "تينتاريه",
+"pos": "فعل",
+"ar": "يحاول",
+"ex": "Tento di nuovo.",
+"exar": "بحاول تاني.",
+"a": "tentare",
+"s": "tento-di-nuovo"
+},
+{
+"es": "accompagnare",
+"pron": "أكّومپانياريه",
+"pos": "فعل",
+"ar": "يوصّل",
+"ex": "Ti accompagno a casa.",
+"exar": "هوّصلك البيت.",
+"a": "accompagnare",
+"s": "ti-accompagno-a-casa"
+},
+{
+"es": "visitare",
+"pron": "ڤيزيتاريه",
+"pos": "فعل",
+"ar": "يزور",
+"ex": "Visitiamo il museo.",
+"exar": "بنزور المتحف.",
+"a": "visitare",
+"s": "visitiamo-il-museo"
+},
+{
+"es": "descrivere",
+"pron": "ديسكريڤيريه",
+"pos": "فعل",
+"ar": "يوصف",
+"ex": "Descrivi la casa.",
+"exar": "اوصف البيت.",
+"a": "descrivere",
+"s": "descrivi-la-casa"
+},
+{
+"es": "chiacchierare",
+"pron": "كياكّيراريه",
+"pos": "فعل",
+"ar": "يتكلم / يدردش",
+"ex": "Chiacchieriamo al telefono.",
+"exar": "بندردش في التليفون.",
+"a": "chiacchierare",
+"s": "chiacchieriamo-al-telefono"
+},
+{
+"es": "tradurre",
+"pron": "ترادورّيه",
+"pos": "فعل",
+"ar": "يترجم",
+"ex": "Traduco la frase.",
+"exar": "بترجم الجملة.",
+"a": "tradurre",
+"s": "traduco-la-frase"
+},
+{
+"es": "correggere",
+"pron": "كورّيجّيريه",
+"pos": "فعل",
+"ar": "يصحّح",
+"ex": "Correggo gli errori.",
+"exar": "بصحّح الغلطات.",
+"a": "correggere",
+"s": "correggo-gli-errori"
+},
+{
+"es": "copiare",
+"pron": "كوپياريه",
+"pos": "فعل",
+"ar": "ينقل / ينسخ",
+"ex": "Copio la frase.",
+"exar": "بنقل الجملة.",
+"a": "copiare",
+"s": "copio-la-frase"
+},
+{
+"es": "segnare",
+"pron": "سينياريه",
+"pos": "فعل",
+"ar": "يسجّل / يعلّم",
+"ex": "Segno la data.",
+"exar": "بعلّم التاريخ.",
+"a": "segnare",
+"s": "segno-la-data"
+},
+{
+"es": "sottolineare",
+"pron": "سوتّولينيـاريه",
+"pos": "فعل",
+"ar": "يخطّط تحت",
+"ex": "Sottolineo la parola.",
+"exar": "بخطّط تحت الكلمة.",
+"a": "sottolineare",
+"s": "sottolineo-la-parola"
+},
+{
+"es": "incollare",
+"pron": "إنكولّاريه",
+"pos": "فعل",
+"ar": "يلزق",
+"ex": "Incollare il foglio.",
+"exar": "يلزق الورقة.",
+"a": "incollare",
+"s": "incollare-il-foglio"
+}
+]
+},
+{
+"id": "it-a2-verbs12",
+"title": "أفعال A2 · 7",
+"desc": "أفعال النتيجة والمحاولة.",
+"words": [
+{
+"es": "esagerare",
+"pron": "إزاجّاريه",
+"pos": "فعل",
+"ar": "يبالغ",
+"ex": "Stai esagerando.",
+"exar": "إنت بتبالغ.",
+"a": "esagerare",
+"s": "stai-esagerando"
+},
+{
+"es": "approfittare",
+"pron": "أبّروفيتّاريه",
+"pos": "فعل",
+"ar": "يستغل الفرصة",
+"ex": "Approfitto del tempo libero.",
+"exar": "بستغل الوقت الفاضي.",
+"a": "approfittare",
+"s": "approfitto-del-tempo-libero"
+},
+{
+"es": "rimandare",
+"pron": "ريمانداريه",
+"pos": "فعل",
+"ar": "يأجّل",
+"ex": "Rimando la riunione.",
+"exar": "بأجّل الاجتماع.",
+"a": "rimandare",
+"s": "rimando-la-riunione"
+},
+{
+"es": "recuperare",
+"pron": "ريكوپيراريه",
+"pos": "فعل",
+"ar": "يستدرك / يستعيد",
+"ex": "Recupero le ore perse.",
+"exar": "بستدرك الساعات اللي ضاعت.",
+"a": "recuperare",
+"s": "recupero-le-ore-perse"
+},
+{
+"es": "rischiare",
+"pron": "ريسكياريه",
+"pos": "فعل",
+"ar": "يجازف",
+"ex": "Non rischiare troppo.",
+"exar": "ماتجازفش أوي.",
+"a": "rischiare",
+"s": "non-rischiare-troppo"
+},
+{
+"es": "perdere",
+"pron": "پيرديريه",
+"pos": "فعل",
+"ar": "يخسر",
+"ex": "Ho perso il treno.",
+"exar": "فاتني القطر.",
+"a": "perdere",
+"s": "ho-perso-il-treno"
+},
+{
+"es": "vincere",
+"pron": "ڤينتشيريه",
+"pos": "فعل",
+"ar": "يكسب",
+"ex": "Abbiamo vinto la partita.",
+"exar": "كسبنا الماتش.",
+"a": "vincere",
+"s": "abbiamo-vinto-la-partita"
+},
+{
+"es": "scommettere",
+"pron": "سكوميتّيريه",
+"pos": "فعل",
+"ar": "يراهن",
+"ex": "Non scommetto mai.",
+"exar": "بعمري ما براهن.",
+"a": "scommettere",
+"s": "non-scommetto-mai"
+},
+{
+"es": "meritare",
+"pron": "ميريتاريه",
+"pos": "فعل",
+"ar": "يستاهل",
+"ex": "Ti meriti una pausa.",
+"exar": "إنت تستاهل استراحة.",
+"a": "meritare",
+"s": "ti-meriti-una-pausa"
+},
+{
+"es": "convincere",
+"pron": "كونڤينتشيريه",
+"pos": "فعل",
+"ar": "يقنع",
+"ex": "Mi hai convinto.",
+"exar": "إنت قنعتني.",
+"a": "convincere",
+"s": "mi-hai-convinto"
+},
+{
+"es": "dubitare",
+"pron": "دوبيتاريه",
+"pos": "فعل",
+"ar": "يشك",
+"ex": "Dubito che venga.",
+"exar": "بشك إنه ييجي.",
+"a": "dubitare",
+"s": "dubito-che-venga"
+}
+]
+}
+],
+"source": {
+"name": "بناء يدوي لمفردات A2 الإيطالية",
+"url": "https://englishatoz.github.io/it/new/",
+"officialItems": 809,
+"note": "مستوى A2: 809 كلمة مكتوبة بالإيد في 79 موضوع، وده فوق الحد الأدنى (800). كل كلمة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم. القواعد ٩ دروس، وأقسام A2 السبعة مبنية."
+},
+"log": [
+"A2 batch 1: 70 words",
+"A2 batch 2: +69 words",
+"A2 batch 3: +70 words",
+"A2 batch 4: +70 words",
+"A2 batch 5: +31 words",
+"A2 batch 6: +49 words",
+"A2 batch 7: +45 words",
+"A2 batch 8: +20 words",
+"A2 batch 9: +48 words",
+"A2 batch 10: +42 words",
+"A2 batch 11: +45 words",
+"A2 batch 12: +56 words",
+"A2 batch 13: +46 words",
+"A2 batch 14: +54 words",
+"A2 batch 15: +71 words",
+"A2 batch 16: +12 words",
+"A2 batch 17: +11 words"
+]
+}

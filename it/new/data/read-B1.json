@@ -1,0 +1,156 @@
+[
+{
+"id": "it-r-b1-smartworking",
+"title": "الشغل من البيت",
+"intro": "مقال قصير عن الشغل عن بعد: مزاياه وعيوبه. اقراه مرة بسرعة ومرة بتركيز.",
+"lv": "B1",
+"a": "it-r-b1-smartworking",
+"s": "it-r-b1-smartworking-slow",
+"text": "Negli ultimi anni molte aziende italiane hanno cominciato a usare lo smart working, cioè il lavoro da casa o da un altro luogo scelto dal dipendente. I vantaggi sono evidenti: si risparmia tempo nel traffico, si hanno orari più flessibili e spesso si è più concentrati. Secondo alcune ricerche, la produttività non diminuisce, anzi in certi casi aumenta. Ci sono però anche degli svantaggi. Chi lavora da casa rischia di isolarsi, perché manca il contatto quotidiano con i colleghi. Inoltre non tutti hanno una stanza tranquilla dove lavorare, e la linea internet non è sempre veloce. Per questo molte aziende hanno scelto un modello misto: due o tre giorni in ufficio e il resto da casa. Secondo me è la soluzione più equilibrata, perché unisce la libertà del lavoro da casa ai vantaggi del lavoro in presenza.",
+"gloss": [
+[
+"smart working",
+"شغل عن بعد"
+],
+[
+"dipendente",
+"موظف"
+],
+[
+"evidenti",
+"واضحة"
+],
+[
+"produttività",
+"إنتاجية"
+],
+[
+"isolarsi",
+"يعزل نفسه"
+],
+[
+"modello misto",
+"نموذج مختلط"
+]
+],
+"qs": [
+{
+"q": "الشركات الإيطالية بدأت تعمل إيه؟",
+"opts": [
+"شغل عن بعد",
+"تقليل الرواتب",
+"تسريح موظفين"
+],
+"a": 0,
+"why": "«hanno cominciato a usare lo smart working»."
+},
+{
+"q": "الإنتاجية بتحصل لها إيه؟",
+"opts": [
+"مش بتقل ويمكن تزيد",
+"بتقل دايمًا",
+"بتختفي"
+],
+"a": 0,
+"why": "«la produttività non diminuisce, anzi in certi casi aumenta»."
+},
+{
+"q": "خطر الشغل من البيت إيه؟",
+"opts": [
+"العزلة",
+"الزحمة",
+"غلاء المواصلات"
+],
+"a": 0,
+"why": "«rischia di isolarsi»."
+},
+{
+"q": "الكاتب شايف إيه أحسن حل؟",
+"opts": [
+"نموذج مختلط",
+"شغل من البيت دايmًا",
+"شغل من المكتب دايمًا"
+],
+"a": 0,
+"why": "«Secondo me è la soluzione più equilibrata» للنموذج المختلط."
+}
+]
+},
+{
+"id": "it-r-b1-trasferta",
+"title": "رسالة من صاحب في الخارج",
+"intro": "رسالة من صاحبك اللي انتقل للعمل في إيطاليا. لاحظ الأفعال والمشاعر.",
+"lv": "B1",
+"a": "it-r-b1-trasferta",
+"s": "it-r-b1-trasferta-slow",
+"text": "Ciao Karim, come va? Sono tre mesi che vivo a Bologna e finalmente comincio ad abituarmi. All inizio è stato difficile: non capivo bene l italiano parlato e mi sentivo solo. Adesso ho qualche amico e il sabato andiamo insieme a mangiare fuori. Il lavoro mi piace, anche se le giornate sono lunghe: comincio alle otto e mezza e spesso finisco alle sette. Il problema più grande resta la burocrazia: per avere la residenza ho dovuto fare tre file diverse e tornare con documenti che nessuno mi aveva chiesto. Se tutto va bene, il mese prossimo mi trasferisco in un appartamento più grande, perché quello di adesso è davvero piccolo. Spero che tu possa venire a trovarmi in primavera.",
+"gloss": [
+[
+"comincio ad abituarmi",
+"بدأت أتعود"
+],
+[
+"mi sentivo solo",
+"كنت حاسس بوحدة"
+],
+[
+"anche se",
+"رغم إن"
+],
+[
+"file",
+"طوابير"
+],
+[
+"nessuno mi aveva chiesto",
+"محدش كان طلبهم"
+],
+[
+"in primavera",
+"في الربيع"
+]
+],
+"qs": [
+{
+"q": "بقاله قد إيه في بولونيا؟",
+"opts": [
+"تلات شهور",
+"سنة",
+"أسبوعين"
+],
+"a": 0,
+"why": "«Sono tre mesi che vivo a Bologna»."
+},
+{
+"q": "أصعب حاجة عنده إيه؟",
+"opts": [
+"البيروقراطية",
+"الجو",
+"الأكل"
+],
+"a": 0,
+"why": "«Il problema più grande resta la burocrazia»."
+},
+{
+"q": "هينقل ليه لشقة أكبر؟",
+"opts": [
+"اللي فيها دلوقتي صغيرة",
+"عشان الإيجار أرخص",
+"عشان الجيران"
+],
+"a": 0,
+"why": "«perché quello di adesso è davvero piccolo»."
+},
+{
+"q": "بيتمنى إيه؟",
+"opts": [
+"إن كريم يزوره في الربيع",
+"إنه يرجع مصر",
+"إنه يغيّر شغله"
+],
+"a": 0,
+"why": "«Spero che tu possa venire a trovarmi in primavera»."
+}
+]
+}
+]

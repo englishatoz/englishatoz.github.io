@@ -1,0 +1,128 @@
+[
+{
+"id": "it-s-a2-finesettimana",
+"title": "احكي عن آخر ويكند",
+"intro": "موقف كتير بيتكرر: حد بيسألك عملت إيه في الويكند. اتكلم في ٤ جمل بالماضي.",
+"lv": "A2",
+"phrases": [
+{
+"es": "Sabato sono andato al cinema con un amico.",
+"ar": "السبت رحت السينما مع صاحب.",
+"tip": "«sono andato» فعل الحركة بياخد essere في الماضي، و andato بيتطابق مع المذكر.",
+"a": "it-s-a2-we-1",
+"s": "it-s-a2-we-1-slow"
+},
+{
+"es": "Abbiamo visto un film italiano.",
+"ar": "شوفنا فيلم إيطالي.",
+"tip": "«abbiamo visto» من vedere في الماضي مع noi.",
+"a": "it-s-a2-we-2",
+"s": "it-s-a2-we-2-slow"
+},
+{
+"es": "Domenica sono rimasto a casa perché pioveva.",
+"ar": "الحد قعدت في البيت لأنها كانت بتشتي.",
+"tip": "«pioveva» imperfetto، لأنها كانت مستمرة مش حدث مرة واحدة.",
+"a": "it-s-a2-we-3",
+"s": "it-s-a2-we-3-slow"
+},
+{
+"es": "La sera ho cucinato la pasta.",
+"ar": "بالليل طبخت مكرونة.",
+"tip": "«ho cucinato» من cucinare في الماضي مع io.",
+"a": "it-s-a2-we-4",
+"s": "it-s-a2-we-4-slow"
+}
+],
+"tips": [
+"استخدم passato prossimo للأحداث اللي خلصت، و imperfetto للوصف والخلفية.",
+"قول المكان والوقت: sabato، domenica، la sera.",
+"اقفل بجملة رأي: è stata una bella giornata."
+],
+"qs": [
+{
+"q": "الجملة الصح للماضي مع io من andare:",
+"opts": [
+"sono andato",
+"ho andato",
+"ero andato"
+],
+"a": 0,
+"why": "andare بياخد essere: sono andato."
+},
+{
+"q": "«pioveva» معناها:",
+"opts": [
+"كانت بتشتي",
+"شتّت مرة",
+"هتشتي"
+],
+"a": 0,
+"why": "imperfetto = كان بيحصل."
+}
+]
+},
+{
+"id": "it-s-a2-opinione",
+"title": "قول رأيك",
+"intro": "لما حد يسألك «إيه رأيك؟» محتاج جمل تبدأ بيها وتعرف تختلف بأدب.",
+"lv": "A2",
+"phrases": [
+{
+"es": "Secondo me è una buona idea.",
+"ar": "من رأيي دي فكرة كويسة.",
+"tip": "«secondo me» = من رأيي، وبيتقال لوحدها من غير حرف جر.",
+"a": "it-s-a2-op-1",
+"s": "it-s-a2-op-1-slow"
+},
+{
+"es": "Non sono d accordo, perché costa troppo.",
+"ar": "مش موافق، لأنها غالية أوي.",
+"tip": "«non sono d accordo» = مش موافق، و«perché» بيديك السبب.",
+"a": "it-s-a2-op-2",
+"s": "it-s-a2-op-2-slow"
+},
+{
+"es": "Da una parte hai ragione, dall altra è rischioso.",
+"ar": "من ناحية معاك حق، ومن ناحية تانية فيه مجازفة.",
+"tip": "الشكل ده بيوريك بتشوف الناحيتين.",
+"a": "it-s-a2-op-3",
+"s": "it-s-a2-op-3-slow"
+},
+{
+"es": "Per me va bene, facciamo così.",
+"ar": "بالنسبة لي تمام، نعمل كده.",
+"tip": "«facciamo così» = نعمل كده، وبتقفل الاتفاق.",
+"a": "it-s-a2-op-4",
+"s": "it-s-a2-op-4-slow"
+}
+],
+"tips": [
+"ابدأ بـ secondo me أو per me عشان توضّح إن ده رأيك.",
+"لو مش موافق، قول السبب بـ perché.",
+"اقفل باتفاق أو اقتراح: facciamo così."
+],
+"qs": [
+{
+"q": "إزاي تقول «من رأيي»؟",
+"opts": [
+"secondo me",
+"perché me",
+"con me"
+],
+"a": 0,
+"why": "«secondo me» هي التعبير الصح."
+},
+{
+"q": "«Non sono d accordo» معناها:",
+"opts": [
+"مش موافق",
+"مش فاهم",
+"مش عايز"
+],
+"a": 0,
+"why": "d accordo = متفق."
+}
+]
+}
+]

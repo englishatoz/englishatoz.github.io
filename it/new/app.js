@@ -85,7 +85,7 @@ function paintAccent(){
   var uk=accent()==='uk';
   b.textContent=uk?'UK':'US';
   b.setAttribute('aria-pressed',uk?'true':'false');
-  b.setAttribute('aria-label',uk?'الصوت بريطاني، اضغط للتبديل لأمريكي':'الصوت أمريكي، اضغط للتبديل لبريطاني');
+  b.setAttribute('aria-label','اضغط لتسمع النطق الإيطالي');
   b.classList.toggle('on',uk);
 }
 function rateVal(){var s=load();return s.rate===0.75?0.75:1}
@@ -274,9 +274,9 @@ pages.level=function(code){
 };
 /* ---------- 1. letters ---------- */
 pages.abc=function(){
-  var s=st(),h=crumb('الحروف والنطق')+'<h1>الحروف والنطق</h1><p class="lead">٢٦ حرف إيطالي: كل حرف له اسم وصوته اللي جوه الكلمة، وكلمتين بمعناهم وجملة بصوتها، وفيديو درس للحروف اللي ليها فيديو. الإيطالي مش زي الإسباني: الحرف الواحد بيتنطق بأكتر من صوت، وده اللي بنشرحه حرف حرف.</p><div class="grid ltr">';
+  var s=st(),h=crumb('الحروف والنطق')+'<h1>الحروف والنطق</h1><p class="lead">٢٦ حرف إيطالي: كل حرف له اسم وصوته اللي جوه الكلمة، وكلمتين بمعناهم وجملة بصوتها، وفيديو درس للحروف اللي ليها فيديو. الإيطالي بيتنطق زي ما هو مكتوب تقريبًا: كل حرف متحرك له صوت واحد ثابت، والحروف اللي بتتغير هي c و g و sc و gn و gli. الحاجات دي بنشرحها حرف حرف تحت.</p><div class="grid ltr">';
   (DB.letters||[]).forEach(function(l){h+=tile('#abc/'+l.id,l.l,l.name+(l.words.length?' · '+l.words.length+' كلمات':''),s.done['abc:'+l.id]!=null)});
-  return h+'</div><h2>أهم ٥ حاجات في النطق الإيطالي</h2><div class="card"><ol class="steps"><li>الحرف المتحرك له أكتر من صوت: a في cat قريبة من «آ»، وفي cake بتنطق «إيه».</li><li>e في آخر الكلمة غالبًا صامتة: make بتنطق «ميك».</li><li>th صوت مش موجود في العربي: think بتنطق واللسان بين سنانك.</li><li>sh = «ش»: ship = «شيب».</li><li>ch = «تش»: chair = «تشير».</li></ol></div>';
+  return h+'</div><h2>أهم ٦ حاجات في النطق الإيطالي</h2><div class="card"><ol class="steps"><li><b>c</b> قبل e و i بتنطق «تش»: cielo = «تشيلو». وقبل a و o و u بتنطق «ك»: casa = «كازا».</li><li><b>g</b> قبل e و i بتنطق «ج»: gelato = «جيلاتو». وقبل a و o و u بتنطق «غ»: gatto = «غاتّو».</li><li><b>ch</b> و <b>gh</b> بيرجّعوا الصوت القوي: chi = «كي»، spaghetti = «سباغيتّي».</li><li><b>sc</b> قبل e و i بتنطق «ش»: scienza = «شينزا». و<b>gn</b> بتنطق «ني» مضغوطة: gnocchi = «نيوكّي».</li><li><b>gli</b> صوت مخصوص قريب من «لي» مضغوطة: famiglia = «فاميليا»، luglio = «لوليو».</li><li>الحرف المضاعف بيتنطق مشدد وبيفرق المعنى: fatto (اتعمل) غير fato (قدر).</li></ol></div>';
 };
 pages.letter=function(id){
   var k=(DB.letters||[]).map(function(l){return l.id}).indexOf(id);
@@ -732,7 +732,7 @@ function route(){
   else if(a==='listen')r=b?pages.listenItem(b):pages.listen();
   else if(a==='speak')r=b?pages.speakItem(b):pages.speak();
   else if(a==='read')r=b?pages.readItem(b):pages.read();
-  else if(a==='write')r=pages.writeItem(b);
+  else if(a==='write')r=b?pages.writeItem(b):pages.read();
   else if(a==='quiz')r=b?pages.levelTest(b):pages.quiz();
   else if(a==='lquiz')r=pages.levelQuiz(b,parts[2]);
   else if(a==='saved')r=pages.saved();

@@ -1,0 +1,225 @@
+{
+"lv": "A2",
+"qs": [
+{
+"t": "g",
+"q": "Ieri io ___ al cinema. — «إمبارح رحت السينما»",
+"opts": [
+"sono andato",
+"ho andato",
+"andavo"
+],
+"a": 0,
+"why": "andare في الماضي بياخد essere: sono andato."
+},
+{
+"t": "g",
+"q": "Da bambino ___ sempre al parco. — «وأنا صغير كنت بلعب في الجنينة دايمًا»",
+"opts": [
+"giocavo",
+"ho giocato",
+"giocherò"
+],
+"a": 0,
+"why": "عادة في الماضي = imperfetto: giocavo."
+},
+{
+"t": "g",
+"q": "___ scrivo una lettera. (لـ مريم)",
+"opts": [
+"Le",
+"Gli",
+"La"
+],
+"a": 0,
+"why": "لـ مريم مفرد مؤنث = le."
+},
+{
+"t": "g",
+"q": "Quanti caffè bevi? ___ bevo due.",
+"opts": [
+"Ne",
+"Ci",
+"Li"
+],
+"a": 0,
+"why": "كمية = ne."
+},
+{
+"t": "g",
+"q": "Domani noi ___ a Roma. (partire)",
+"opts": [
+"partiremo",
+"partiamo stati",
+"partivamo"
+],
+"a": 0,
+"why": "المستقبل مع noi = partiremo."
+},
+{
+"t": "g",
+"q": "La casa in ___ vivo è piccola.",
+"opts": [
+"cui",
+"che",
+"chi"
+],
+"a": 0,
+"why": "بعد حرف جر = cui."
+},
+{
+"t": "g",
+"q": "Marco è più alto ___ Luca.",
+"opts": [
+"di",
+"che",
+"come"
+],
+"a": 0,
+"why": "المقارنة بين شخصين = più ... di."
+},
+{
+"t": "g",
+"q": "___ la porta, per favore. (chiudere, tu)",
+"opts": [
+"Chiudi",
+"Chiuda",
+"Chiudevi"
+],
+"a": 0,
+"why": "أمر مع tu = chiudi."
+},
+{
+"t": "g",
+"q": "Se avessi tempo, ___ in palestra. — «لو كان عندي وقت، كنت رحت الجيم»",
+"opts": [
+"andrei",
+"vado",
+"andrò"
+],
+"a": 0,
+"why": "periodo ipotetico: se + congiuntivo، والجواب بالـ condizionale."
+},
+{
+"t": "g",
+"q": "___ ho mandato un messaggio. (لـ هم)",
+"opts": [
+"Gli",
+"Le",
+"Li"
+],
+"a": 0,
+"why": "لـ هم = gli."
+},
+{
+"t": "v",
+"q": "«scontrino» معناها:",
+"opts": [
+"إيصال / فاتورة صغيرة",
+"شنطة",
+"مفتاح"
+],
+"a": 0,
+"why": "scontrino = الإيصال اللي بتاخده من الكاشير."
+},
+{
+"t": "v",
+"q": "«affitto» معناها:",
+"opts": [
+"إيجار",
+"أثاث",
+"جار"
+],
+"a": 0,
+"why": "affitto = إيجار البيت."
+},
+{
+"t": "v",
+"q": "«ritardo» معناها:",
+"opts": [
+"تأخير",
+"رصيف",
+"تذكرة"
+],
+"a": 0,
+"why": "ritardo = تأخير."
+},
+{
+"t": "v",
+"q": "«guarire» معناها:",
+"opts": [
+"يشفى",
+"يمرض",
+"يوجع"
+],
+"a": 0,
+"why": "guarire = يشفى من المرض."
+},
+{
+"t": "v",
+"q": "«consiglio» معناها:",
+"opts": [
+"نصيحة",
+"سؤال",
+"شكوى"
+],
+"a": 0,
+"why": "consiglio = نصيحة."
+},
+{
+"t": "l",
+"q": "اسمع: «Il treno parte alle dieci e venti.» — القطر بيقوم الساعة كام؟",
+"opts": [
+"عشرة وتلت",
+"تسعة",
+"حداشر"
+],
+"a": 0,
+"why": "«alle dieci e venti» = عشرة وتلت."
+},
+{
+"t": "l",
+"q": "اسمع: «Ho preso la ricetta ieri.» — خد الروشتة إمتى؟",
+"opts": [
+"إمبارح",
+"النهاردة",
+"بكرة"
+],
+"a": 0,
+"why": "«ieri» = إمبارح."
+},
+{
+"t": "l",
+"q": "اسمع: «C è un ritardo di venti minuti.» — التأخير قد إيه؟",
+"opts": [
+"عشرين دقيقة",
+"عشر دقايق",
+"نص ساعة"
+],
+"a": 0,
+"why": "«venti minuti» = عشرين دقيقة."
+},
+{
+"t": "r",
+"q": "«Nonostante la pioggia, siamo usciti.» — معناها:",
+"opts": [
+"رغم المطرة، خرجنا",
+"بسبب المطرة، قعدنا",
+"بعد المطرة، خرجنا"
+],
+"a": 0,
+"why": "nonostante = رغم."
+},
+{
+"t": "r",
+"q": "«Mi sono trasferito il mese scorso.» — معناها:",
+"opts": [
+"انتقلت الشهر اللي فات",
+"هنتقل الشهر الجاي",
+"ساكن من سنة"
+],
+"a": 0,
+"why": "trasferirsi في الماضي = انتقلت."
+}
+]
+}

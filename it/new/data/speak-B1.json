@@ -1,0 +1,128 @@
+[
+{
+"id": "it-s-b1-opinione",
+"title": "شارك في نقاش",
+"intro": "موقف في اجتماع أو نقاش: لازم تقول رأيك، تدعمه بسبب، وتختلف بأدب.",
+"lv": "B1",
+"phrases": [
+{
+"es": "Secondo me dovremmo aspettare ancora un mese.",
+"ar": "من رأيي نستنى شهر كمان.",
+"tip": "«secondo me» + رأي واضح، وبعدها السبب بـ perché.",
+"a": "it-s-b1-op-1",
+"s": "it-s-b1-op-1-slow"
+},
+{
+"es": "Sono d accordo, ma aggiungerei una cosa.",
+"ar": "أنا موافق، بس هضيف حاجة.",
+"tip": "«ma aggiungerei» شكل مؤدب إنك تضيف بدون ما تقاطع.",
+"a": "it-s-b1-op-2",
+"s": "it-s-b1-op-2-slow"
+},
+{
+"es": "Non sono del tutto convinto, perché i costi sono alti.",
+"ar": "مش مقتنع تمامًا، لأن التكاليف عالية.",
+"tip": "«non sono del tutto convinto» أهدى من «non sono d accordo».",
+"a": "it-s-b1-op-3",
+"s": "it-s-b1-op-3-slow"
+},
+{
+"es": "Possiamo trovare un compromesso?",
+"ar": "ينفع نلاقي حل وسط؟",
+"tip": "«compromesso» = حل وسط، وبيسيب الباب مفتوح.",
+"a": "it-s-b1-op-4",
+"s": "it-s-b1-op-4-slow"
+}
+],
+"tips": [
+"قول رأيك في جملة واحدة قصيرة الأول، وبعدها السبب.",
+"لو بتختلف، ابدأ بـ «capisco» أو «hai ragione, però…».",
+"اقفل بسؤال أو اقتراح عشان النقاش يكمّل."
+],
+"qs": [
+{
+"q": "إزاي تقول رأيك بأدب؟",
+"opts": [
+"Secondo me…",
+"Io voglio…",
+"Tu devi…"
+],
+"a": 0,
+"why": "«secondo me» هي الصيغة المحايدة."
+},
+{
+"q": "«Non sono del tutto convinto» معناها:",
+"opts": [
+"مش مقتنع تمامًا",
+"مش فاهم",
+"مش عايز"
+],
+"a": 0,
+"why": "convinto = مقتنع."
+}
+]
+},
+{
+"id": "it-s-b1-riunione",
+"title": "اتكلم في اجتماع",
+"intro": "جمل أساسية في اجتماع عمل: تطلب توضيح، تقترح، وتلخّص.",
+"lv": "B1",
+"phrases": [
+{
+"es": "Scusa, puoi ripetere l ultimo punto?",
+"ar": "معلش، تقدر تكرر آخر نقطة؟",
+"tip": "طلب توضيح مهذب في أي اجتماع.",
+"a": "it-s-b1-meet-1",
+"s": "it-s-b1-meet-1-slow"
+},
+{
+"es": "Propongo di rimandare la decisione a lunedì.",
+"ar": "باقترح نأجل القرار للاتنين.",
+"tip": "«propongo di + مصدر» = باقترح.",
+"a": "it-s-b1-meet-2",
+"s": "it-s-b1-meet-2-slow"
+},
+{
+"es": "Riassumendo, ci sono tre problemi principali.",
+"ar": "بلخّص، فيه تلات مشاكل أساسية.",
+"tip": "«riassumendo» = وبلخّص، وبعدها الأرقام والنقط.",
+"a": "it-s-b1-meet-3",
+"s": "it-s-b1-meet-3-slow"
+},
+{
+"es": "Chi si occupa di questo?",
+"ar": "مين هيتولى ده؟",
+"tip": "«occuparsi di» = يتولى حاجة.",
+"a": "it-s-b1-meet-4",
+"s": "it-s-b1-meet-4-slow"
+}
+],
+"tips": [
+"استخدم «scusa» أو «mi scusi» قبل ما تقاطع.",
+"لو مش فاهم، قول «non ho capito bene il punto».",
+"اقفل الاجتماع بـ «riassumo io» عشان توضح المهام."
+],
+"qs": [
+{
+"q": "إزاي تطلب توضيح؟",
+"opts": [
+"Puoi ripetere?",
+"Ripeto io?",
+"Non parlo."
+],
+"a": 0,
+"why": "Puoi ripetere? = تقدر تكرر؟"
+},
+{
+"q": "«Chi si occupa di questo?» معناها:",
+"opts": [
+"مين هيتولى ده؟",
+"إمتى نخلص؟",
+"فين الاجتماع؟"
+],
+"a": 0,
+"why": "occuparsi di = يتولى."
+}
+]
+}
+]

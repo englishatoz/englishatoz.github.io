@@ -1,0 +1,128 @@
+[
+{
+"id": "it-r-a1-giornata",
+"title": "يومي",
+"intro": "نص قصير عن يوم عادي. اقراه مرة بسرعة، ومرة تانية وأنت بتدور على تفاصيل الأسئلة.",
+"lv": "A1",
+"a": "it-r-giornata",
+"s": "it-r-giornata-slow",
+"text": "Mi chiamo Sara e vivo a Bologna. Lavoro in un negozio piccolo, vicino a casa mia. Mi alzo alle sette e faccio colazione con caffè e pane. Alle otto vado al lavoro a piedi. Mangio alle due con i miei colleghi e nel pomeriggio studio italiano due ore. Il sabato non lavoro: vado al parco con mia sorella.",
+"gloss": [
+[
+"mi alzo",
+"بصحى"
+],
+[
+"faccio colazione",
+"بفطر"
+],
+[
+"a piedi",
+"مشي"
+],
+[
+"colleghi",
+"زمايلي"
+],
+[
+"nel pomeriggio",
+"بعد الضهر"
+]
+],
+"qs": [
+{
+"q": "سارة ساكنة فين؟",
+"opts": [
+"بولونيا",
+"روما",
+"ميلانو"
+],
+"a": 0,
+"why": "النص بيقول «vivo a Bologna»."
+},
+{
+"q": "بتروح الشغل إزاي؟",
+"opts": [
+"مشي",
+"بالأتوبيس",
+"بالعجلة"
+],
+"a": 0,
+"why": "«vado al lavoro a piedi» يعني مشي."
+},
+{
+"q": "بتعمل إيه يوم السبت؟",
+"opts": [
+"بتروح الجنينة مع أختها",
+"بتشتغل",
+"بتسافر"
+],
+"a": 0,
+"why": "«Il sabato non lavoro: vado al parco con mia sorella»."
+}
+]
+},
+{
+"id": "it-r-a1-casa",
+"title": "بيتنا",
+"intro": "وصف قصير لبيت. ركّز على عدد الأوض والأثاث.",
+"lv": "A1",
+"a": "it-r-casa",
+"s": "it-r-casa-slow",
+"text": "Abito in un appartamento al terzo piano. Ci sono tre stanze: una cucina grande, una camera da letto e un bagno piccolo. In cucina c'è un tavolo con quattro sedie. In camera c'è un letto e una finestra grande. Il balcone è piccolo, ma c'è il sole la mattina.",
+"gloss": [
+[
+"appartamento",
+"شقة"
+],
+[
+"piano",
+"دور"
+],
+[
+"ci sono",
+"فيه"
+],
+[
+"camera da letto",
+"أوضة نوم"
+],
+[
+"balcone",
+"بلكونة"
+]
+],
+"qs": [
+{
+"q": "الشقة في الدور الكام؟",
+"opts": [
+"التالت",
+"الأول",
+"التاني"
+],
+"a": 0,
+"why": "«al terzo piano» يعني الدور التالت."
+},
+{
+"q": "فيه كام أوضة؟",
+"opts": [
+"تلاتة",
+"اتنين",
+"أربعة"
+],
+"a": 0,
+"why": "«Ci sono tre stanze»."
+},
+{
+"q": "في المطبخ فيه إيه؟",
+"opts": [
+"ترابيزة وأربع كراسي",
+"سرير وشباك",
+"كنبة وتليفزيون"
+],
+"a": 0,
+"why": "«In cucina c'è un tavolo con quattro sedie»."
+}
+]
+}
+]
