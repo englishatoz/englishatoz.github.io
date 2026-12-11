@@ -29,7 +29,8 @@
 "batch 17b (PCIC B2 remaining collocations): 2 topics, 12 words. total 1984",
 "batch 18 (PCIC B2 remaining collocations): 10 topics, 107 words. total 2091",
 "batch 19 (PCIC B2: sociedad, ciencia, trabajo, medios, caracter, tiempo, expresiones, creencias, cosmetica): 9 topics, 117 words. total 2208",
-"batch 20 (PCIC B2 last items: verbos, adjetivos, nombres, expresiones, lugares, transporte, prefijos): 7 topics, 76 words. total 2284"
+"batch 20 (PCIC B2 last items: verbos, adjetivos, nombres, expresiones, lugares, transporte, prefijos): 7 topics, 76 words. total 2284",
+"batch 21 (PCIC B2 last collocations: verbos con preposicion, expresiones, nombres, acciones): 4 topics, 36 words. total 2320"
 ],
 "topics": [
 {
@@ -26601,6 +26602,430 @@
 "exar": "كلمة الوزير السابق فيها بادئة إكس.",
 "a": "w-el-prefijo-ex",
 "s": "s-la-palabra-exministro-lleva-el-prefijo-ex",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-verbos-70",
+"title": "أفعال 70",
+"intro": "فعل مع حرف جر: يقيم في، يتقدم لـ، ويتهم بـ.",
+"words": [
+{
+"es": "alojarse en",
+"pron": "ألوخارسي إن",
+"pos": "تعبير",
+"ar": "يقيم في مكان",
+"ex": "Nos alojamos en un hotel del centro.",
+"exar": "أقمنا في فندق في الوسط.",
+"a": "w-alojarse-en",
+"s": "s-nos-alojamos-en-un-hotel-del-centro",
+"src": "pcic"
+},
+{
+"es": "presentarse a",
+"pron": "بريسنترسي أ",
+"pos": "تعبير",
+"ar": "يتقدم لامتحان أو وظيفة",
+"ex": "Se presentó al examen sin estudiar.",
+"exar": "اتقدم للامتحان من غير ما يدرس.",
+"a": "w-presentarse-a",
+"s": "s-se-presento-al-examen-sin-estudiar",
+"src": "pcic"
+},
+{
+"es": "estar acusado de",
+"pron": "إستار أكوسادو دي",
+"pos": "تعبير",
+"ar": "يكون متهما بـ",
+"ex": "Está acusado de robo.",
+"exar": "هو متهم بالسرقة.",
+"a": "w-estar-acusado-de",
+"s": "s-esta-acusado-de-robo",
+"src": "pcic"
+},
+{
+"es": "luchar contra",
+"pron": "لوتشار كونترا",
+"pos": "تعبير",
+"ar": "يحارب ضد",
+"ex": "Luchan contra la corrupción.",
+"exar": "بيحاربوا الفساد.",
+"a": "w-luchar-contra",
+"s": "s-luchan-contra-la-corrupcion",
+"src": "pcic"
+},
+{
+"es": "entrar en",
+"pron": "إنترار إن",
+"pos": "تعبير",
+"ar": "يدخل في",
+"ex": "Entró en la sala sin llamar.",
+"exar": "دخل القاعة من غير ما يستأذن.",
+"a": "w-entrar-en",
+"s": "s-entro-en-la-sala-sin-llamar",
+"src": "pcic"
+},
+{
+"es": "pinchar en",
+"pron": "بينتشار إن",
+"pos": "تعبير",
+"ar": "يدوس على لينك",
+"ex": "Pincha en el enlace para verlo.",
+"exar": "دوس على اللينك عشان تشوفه.",
+"a": "w-pinchar-en",
+"s": "s-pincha-en-el-enlace-para-verlo",
+"src": "pcic"
+},
+{
+"es": "superar el límite",
+"pron": "سوبيرار إل ليميتي",
+"pos": "تعبير",
+"ar": "يتعدى الحد",
+"ex": "La velocidad superó el límite.",
+"exar": "السرعة عدّت الحد.",
+"a": "w-superar-el-limite",
+"s": "s-la-velocidad-supero-el-limite",
+"src": "pcic"
+},
+{
+"es": "perder valor",
+"pron": "بيردير بالور",
+"pos": "تعبير",
+"ar": "تقل قيمته",
+"ex": "El coche pierde valor cada año.",
+"exar": "العربية قيمتها بتقل كل سنة.",
+"a": "w-perder-valor",
+"s": "s-el-coche-pierde-valor-cada-ano",
+"src": "pcic"
+},
+{
+"es": "asistir a",
+"pron": "أسستير أ",
+"pos": "تعبير",
+"ar": "يحضر",
+"ex": "Asistió a la reunión de padres.",
+"exar": "حضر اجتماع الأهل.",
+"a": "w-asistir-a",
+"s": "s-asistio-a-la-reunion-de-padres",
+"src": "pcic"
+},
+{
+"es": "padecer",
+"pron": "باديثير",
+"pos": "فعل",
+"ar": "يعاني من",
+"ex": "Padece dolores de espalda.",
+"exar": "بيعاني من وجع في ضهره.",
+"a": "w-padecer",
+"s": "s-padece-dolores-de-espalda",
+"src": "pcic"
+},
+{
+"es": "avanzar con",
+"pron": "أبانثار كون",
+"pos": "تعبير",
+"ar": "يتقدم في",
+"ex": "Avanzamos con el proyecto.",
+"exar": "اتقدمنا في المشروع.",
+"a": "w-avanzar-con",
+"s": "s-avanzamos-con-el-proyecto",
+"src": "pcic"
+},
+{
+"es": "salirle bien algo",
+"pron": "ساليرلي بيين ألغو",
+"pos": "تعبير",
+"ar": "تطلع الحاجة كويسة له",
+"ex": "Le salió bien el examen.",
+"exar": "الامتحان طلع كويس له.",
+"a": "w-salirle-bien-algo",
+"s": "s-le-salio-bien-el-examen",
+"src": "pcic"
+},
+{
+"es": "irle bien algo",
+"pron": "إيرلي بيين ألغو",
+"pos": "تعبير",
+"ar": "تمشي حاجته كويس",
+"ex": "Le va bien el negocio.",
+"exar": "الشغل ماشي كويس معاه.",
+"a": "w-irle-bien-algo",
+"s": "s-le-va-bien-el-negocio",
+"src": "pcic"
+},
+{
+"es": "secuestrar a",
+"pron": "سيكويسترار أ",
+"pos": "فعل",
+"ar": "يخطف",
+"ex": "Secuestraron al hijo del empresario.",
+"exar": "خطفوا ابن رجل الأعمال.",
+"a": "w-secuestrar-a",
+"s": "s-secuestraron-al-hijo-del-empresario",
+"src": "pcic"
+},
+{
+"es": "asesinar a",
+"pron": "أسسينار أ",
+"pos": "فعل",
+"ar": "يقتل غدرا",
+"ex": "Asesinaron al periodista.",
+"exar": "قتلوا الصحفي غدراً.",
+"a": "w-asesinar-a",
+"s": "s-asesinaron-al-periodista",
+"src": "pcic"
+},
+{
+"es": "atentar contra",
+"pron": "أتنتار كونترا",
+"pos": "تعبير",
+"ar": "يعتدي على",
+"ex": "Atentaron contra el edificio.",
+"exar": "اعتدوا على المبنى.",
+"a": "w-atentar-contra",
+"s": "s-atentaron-contra-el-edificio",
+"src": "pcic"
+},
+{
+"es": "trabajar en",
+"pron": "تراباخار إن",
+"pos": "تعبير",
+"ar": "يشتغل في",
+"ex": "Trabaja en un banco.",
+"exar": "بيشتغل في بنك.",
+"a": "w-trabajar-en",
+"s": "s-trabaja-en-un-banco",
+"src": "pcic"
+},
+{
+"es": "detenerse por",
+"pron": "ديتينيرسي بور",
+"pos": "تعبير",
+"ar": "يتوقف بسبب",
+"ex": "El tren se detuvo por la nieve.",
+"exar": "القطر وقف بسبب التلج.",
+"a": "w-detenerse-por",
+"s": "s-el-tren-se-detuvo-por-la-nieve",
+"src": "pcic"
+},
+{
+"es": "compuesto por",
+"pron": "كومبوستو بور",
+"pos": "تعبير",
+"ar": "مكوّن من",
+"ex": "El equipo está compuesto por cinco personas.",
+"exar": "الفريق مكوّن من خمسة أشخاص.",
+"a": "w-compuesto-por",
+"s": "s-el-equipo-esta-compuesto-por-cinco-personas",
+"src": "pcic"
+},
+{
+"es": "formado por",
+"pron": "فورمادو بور",
+"pos": "تعبير",
+"ar": "متشكل من",
+"ex": "El jurado está formado por tres jueces.",
+"exar": "لجنة التحكيم متشكلة من تلات قضاة.",
+"a": "w-formado-por",
+"s": "s-el-jurado-esta-formado-por-tres-jueces",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-expresiones-18",
+"title": "تعبيرات 4",
+"intro": "تعبيرات الترتيب والضمير: بضمير المتكلم، ولآخر مرة.",
+"words": [
+{
+"es": "en primera persona",
+"pron": "إن بريميرا بيرسونا",
+"pos": "تعبير",
+"ar": "بضمير المتكلم",
+"ex": "Escribe la historia en primera persona.",
+"exar": "بيكتب الحكاية بضمير المتكلم.",
+"a": "w-en-primera-persona",
+"s": "s-escribe-la-historia-en-primera-persona",
+"src": "pcic"
+},
+{
+"es": "en segunda persona",
+"pron": "إن سيغوندا بيرسونا",
+"pos": "تعبير",
+"ar": "بضمير المخاطب",
+"ex": "El anuncio habla en segunda persona.",
+"exar": "الإعلان بيتكلم بضمير المخاطب.",
+"a": "w-en-segunda-persona",
+"s": "s-el-anuncio-habla-en-segunda-persona",
+"src": "pcic"
+},
+{
+"es": "por última vez",
+"pron": "بور أولتيما بيز",
+"pos": "تعبير",
+"ar": "لآخر مرة",
+"ex": "Te lo digo por última vez.",
+"exar": "بقولك لآخر مرة.",
+"a": "w-por-ultima-vez",
+"s": "s-te-lo-digo-por-ultima-vez",
+"src": "pcic"
+},
+{
+"es": "por segunda vez",
+"pron": "بور سيغوندا بيز",
+"pos": "تعبير",
+"ar": "لتاني مرة",
+"ex": "Ganó por segunda vez.",
+"exar": "كسب لتاني مرة.",
+"a": "w-por-segunda-vez",
+"s": "s-gano-por-segunda-vez",
+"src": "pcic"
+},
+{
+"es": "por tercera vez",
+"pron": "بور تيرثيرا بيز",
+"pos": "تعبير",
+"ar": "لتالت مرة",
+"ex": "Lo intentó por tercera vez.",
+"exar": "حاول لتالت مرة.",
+"a": "w-por-tercera-vez",
+"s": "s-lo-intento-por-tercera-vez",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-nombres-16",
+"title": "أسماء 16",
+"intro": "أسماء: ابن بالتبني، إكليل زينة، والساحل.",
+"words": [
+{
+"es": "el hijo adoptivo",
+"pron": "إل إيخو أدوبتيبو",
+"pos": "تعبير",
+"ar": "الابن بالتبني",
+"ex": "Tienen un hijo adoptivo.",
+"exar": "عندهم ابن بالتبني.",
+"a": "w-el-hijo-adoptivo",
+"s": "s-tienen-un-hijo-adoptivo",
+"src": "pcic"
+},
+{
+"es": "las pechugas",
+"pron": "لاس بيتشوغاس",
+"pos": "اسم",
+"ar": "صدور الفراخ",
+"ex": "Asó unas pechugas de pollo.",
+"exar": "شوى صدور فراخ.",
+"a": "w-las-pechugas",
+"s": "s-aso-unas-pechugas-de-pollo",
+"src": "pcic"
+},
+{
+"es": "la guirnalda",
+"pron": "لا غيرنالدا",
+"pos": "اسم",
+"ar": "إكليل الزينة",
+"ex": "Colgaron una guirnalda en la puerta.",
+"exar": "علقوا إكليل زينة على الباب.",
+"a": "w-la-guirnalda",
+"s": "s-colgaron-una-guirnalda-en-la-puerta",
+"src": "pcic"
+},
+{
+"es": "el litoral",
+"pron": "إل ليتورال",
+"pos": "اسم",
+"ar": "الساحل",
+"ex": "El litoral está muy construido.",
+"exar": "الساحل مبني كتير.",
+"a": "w-el-litoral",
+"s": "s-el-litoral-esta-muy-construido",
+"src": "pcic"
+},
+{
+"es": "la suite",
+"pron": "لا سويتي",
+"pos": "اسم",
+"ar": "جناح فندقي",
+"ex": "Reservaron la suite del hotel.",
+"exar": "حجزوا سويت الفندق.",
+"a": "w-la-suite",
+"s": "s-reservaron-la-suite-del-hotel",
+"src": "pcic"
+}
+]
+},
+{
+"id": "b2-acciones-2",
+"title": "أفعال ومناسبات",
+"intro": "كلام المسرح والمطبخ: يخرج مسرحية، يعمّل بقسماط، وممنوع الوقوف.",
+"words": [
+{
+"es": "escenificar",
+"pron": "إسثينيفيكار",
+"pos": "فعل",
+"ar": "يحوّل إلى مسرحية",
+"ex": "Escenificaron la novela.",
+"exar": "حوّلوا الرواية لمسرحية.",
+"a": "w-escenificar",
+"s": "s-escenificaron-la-novela",
+"src": "pcic"
+},
+{
+"es": "poner en escena",
+"pron": "بونير إن إسثينا",
+"pos": "تعبير",
+"ar": "يخرج مسرحية",
+"ex": "Pusieron en escena una obra nueva.",
+"exar": "خرجوا مسرحية جديدة.",
+"a": "w-poner-en-escena",
+"s": "s-pusieron-en-escena-una-obra-nueva",
+"src": "pcic"
+},
+{
+"es": "empanar",
+"pron": "إمبانار",
+"pos": "فعل",
+"ar": "يعمّل بقسماط",
+"ex": "Empana el pescado antes de freírlo.",
+"exar": "عمّل السمك بقسماط قبل ما تحمره.",
+"a": "w-empanar",
+"s": "s-empana-el-pescado-antes-de-freirlo",
+"src": "pcic"
+},
+{
+"es": "prohibido aparcar",
+"pron": "بروهيبيدو أباركار",
+"pos": "تعبير",
+"ar": "ممنوع الوقوف",
+"ex": "Hay un cartel de prohibido aparcar.",
+"exar": "في لافتة ممنوع الوقوف.",
+"a": "w-prohibido-aparcar",
+"s": "s-hay-un-cartel-de-prohibido-aparcar",
+"src": "pcic"
+},
+{
+"es": "la catástrofe",
+"pron": "لا كاتاستروفي",
+"pos": "اسم",
+"ar": "الكارثة",
+"ex": "La inundación fue una catástrofe.",
+"exar": "الغرقانة كانت كارثة.",
+"a": "w-la-catastrofe",
+"s": "s-la-inundacion-fue-una-catastrofe",
+"src": "pcic"
+},
+{
+"es": "íntimo",
+"pron": "إنتيمو",
+"pos": "صفة",
+"ar": "حميم وشخصي",
+"ex": "Es un amigo íntimo.",
+"exar": "ده صديق حميم.",
+"a": "w-intimo",
+"s": "s-es-un-amigo-intimo",
 "src": "pcic"
 }
 ]
