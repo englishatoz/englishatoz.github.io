@@ -177,7 +177,7 @@ window.V3=(function(){
       '<div class="lv-grid">'+
         (cfg.levels||[]).map(function(l){
           return '<a class="lv-chip'+(l.on?'':' off')+'" href="#lv/'+esc(l.code)+'"><b>'+esc(l.code)+'</b><span>'+
-            (l.words?ar(l.words)+' كلمة':'لسه')+'</span></a>';
+            (l.words?ar(l.words)+' كلمة':'لسه')+'</span>'+(l.partial?'<em class="lv-tag">كلمات بس</em>':'')+'</a>';
         }).join('')+
       '</div>'+
 
