@@ -14,7 +14,8 @@
 "batch 3 (C1 PCIC: nombres, verbos, adjetivos, expresiones con estar): 8 topics, 110 words. total 319",
 "batch 4 (C1 PCIC: adjetivos, expresiones con hacer, poner y por): 8 topics, 109 words. total 428",
 "batch 5 (C1 PCIC: nombres, verbos, adjetivos, expresiones): 10 topics, 111 words. total 539",
-"batch 6 (C1 PCIC: nombres, verbos, adjetivos, expresiones): 8 topics, 111 words. total 650"
+"batch 6 (C1 PCIC: nombres, verbos, adjetivos, expresiones): 8 topics, 111 words. total 650",
+"batch 7 (C1 PCIC: nombres, verbos, adjetivos, expresiones): 8 topics, 110 words. total 760"
 ],
 "topics": [
 {
@@ -7513,6 +7514,1272 @@
 "exar": "البار مليان لآخره يوم الجمعة.",
 "a": "w-estar-a-tope",
 "s": "s-el-bar-esta-a-tope-los-viernes",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-nombres-18",
+"title": "أسماء C1 18",
+"desc": "أسماء: معيار، تدهور، وسيطرة.",
+"words": [
+{
+"es": "el coste",
+"pron": "إل كوستي",
+"pos": "اسم",
+"ar": "تكلفة",
+"ex": "El coste de la obra subió.",
+"exar": "تكلفة الشغل زادت.",
+"a": "w-el-coste",
+"s": "s-el-coste-de-la-obra-subio",
+"src": "pcic"
+},
+{
+"es": "el criterio",
+"pron": "إل كريتيريو",
+"pos": "اسم",
+"ar": "معيار",
+"ex": "Usa un criterio claro.",
+"exar": "استخدم معيار واضح.",
+"a": "w-el-criterio",
+"s": "s-usa-un-criterio-claro",
+"src": "pcic"
+},
+{
+"es": "la cuota",
+"pron": "لا كوتا",
+"pos": "اسم",
+"ar": "حصة واشتراك",
+"ex": "Paga la cuota cada mes.",
+"exar": "بيدفع الاشتراك كل شهر.",
+"a": "w-la-cuota",
+"s": "s-paga-la-cuota-cada-mes",
+"src": "pcic"
+},
+{
+"es": "el defecto",
+"pron": "إل ديفيكتو",
+"pos": "اسم",
+"ar": "عيب",
+"ex": "El defecto está en la pantalla.",
+"exar": "العيب في الشاشة.",
+"a": "w-el-defecto",
+"s": "s-el-defecto-esta-en-la-pantalla",
+"src": "pcic"
+},
+{
+"es": "el descenso",
+"pron": "إل ديسثينسو",
+"pos": "اسم",
+"ar": "هبوط وانخفاض",
+"ex": "El descenso fue muy rápido.",
+"exar": "الهبوط كان سريع جداً.",
+"a": "w-el-descenso",
+"s": "s-el-descenso-fue-muy-rapido",
+"src": "pcic"
+},
+{
+"es": "el deterioro",
+"pron": "إل ديتيريورو",
+"pos": "اسم",
+"ar": "تدهور",
+"ex": "El deterioro del edificio es visible.",
+"exar": "تدهور المبنى واضح.",
+"a": "w-el-deterioro",
+"s": "s-el-deterioro-del-edificio-es-visible",
+"src": "pcic"
+},
+{
+"es": "la dimensión",
+"pron": "لا ديمينسيون",
+"pos": "اسم",
+"ar": "بُعد وحجم",
+"ex": "La dimensión del problema es grande.",
+"exar": "حجم المشكلة كبير.",
+"a": "w-la-dimension",
+"s": "s-la-dimension-del-problema-es-grande",
+"src": "pcic"
+},
+{
+"es": "la disciplina",
+"pron": "لا ديسثيبلينا",
+"pos": "اسم",
+"ar": "انضباط",
+"ex": "La disciplina del equipo mejoró.",
+"exar": "انضباط الفريق اتحسن.",
+"a": "w-la-disciplina",
+"s": "s-la-disciplina-del-equipo-mejoro",
+"src": "pcic"
+},
+{
+"es": "el dominio",
+"pron": "إل دومينيو",
+"pos": "اسم",
+"ar": "سيطرة وإتقان",
+"ex": "Tiene dominio del tema.",
+"exar": "عنده إتقان للموضوع.",
+"a": "w-el-dominio",
+"s": "s-tiene-dominio-del-tema",
+"src": "pcic"
+},
+{
+"es": "la eficacia",
+"pron": "لا إفيكاثيا",
+"pos": "اسم",
+"ar": "فعالية",
+"ex": "La eficacia del remedio es alta.",
+"exar": "فعالية الدوا عالية.",
+"a": "w-la-eficacia",
+"s": "s-la-eficacia-del-remedio-es-alta",
+"src": "pcic"
+},
+{
+"es": "el encuentro",
+"pron": "إل إنكوينترو",
+"pos": "اسم",
+"ar": "لقاء",
+"ex": "El encuentro fue breve.",
+"exar": "اللقاء كان قصير.",
+"a": "w-el-encuentro",
+"s": "s-el-encuentro-fue-breve",
+"src": "pcic"
+},
+{
+"es": "el ensayo",
+"pron": "إل إنساييو",
+"pos": "اسم",
+"ar": "بروفة ومقال",
+"ex": "El ensayo general es mañana.",
+"exar": "البروفة العامة بكرة.",
+"a": "w-el-ensayo",
+"s": "s-el-ensayo-general-es-manana",
+"src": "pcic"
+},
+{
+"es": "el entierro",
+"pron": "إل إنتييرو",
+"pos": "اسم",
+"ar": "جنازة",
+"ex": "El entierro fue al mediodía.",
+"exar": "الجنازة كانت وقت الضهر.",
+"a": "w-el-entierro",
+"s": "s-el-entierro-fue-al-mediodia",
+"src": "pcic"
+},
+{
+"es": "el esbozo",
+"pron": "إل إسبوثو",
+"pos": "اسم",
+"ar": "رسم أولي",
+"ex": "Hizo un esbozo del plano.",
+"exar": "عمل رسم أولي للمخطط.",
+"a": "w-el-esbozo",
+"s": "s-hizo-un-esbozo-del-plano",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-nombres-19",
+"title": "أسماء C1 19",
+"desc": "أسماء: عميد، مجرم، وغراب.",
+"words": [
+{
+"es": "el cuarentón",
+"pron": "إل كوارينتون",
+"pos": "اسم",
+"ar": "رجل في الأربعين",
+"ex": "Es un cuarentón muy activo.",
+"exar": "ده راجل في الأربعين نشيط جداً.",
+"a": "w-el-cuarenton",
+"s": "s-es-un-cuarenton-muy-activo",
+"src": "pcic"
+},
+{
+"es": "el decano",
+"pron": "إل ديكانو",
+"pos": "اسم",
+"ar": "عميد",
+"ex": "El decano abrió el curso.",
+"exar": "العميد افتتح العام الدراسي.",
+"a": "w-el-decano",
+"s": "s-el-decano-abrio-el-curso",
+"src": "pcic"
+},
+{
+"es": "el declarante",
+"pron": "إل ديكلارانتي",
+"pos": "اسم",
+"ar": "الشاهد المُقرّ",
+"ex": "El declarante firmó su testimonio.",
+"exar": "الشاهد وقّع شهادته.",
+"a": "w-el-declarante",
+"s": "s-el-declarante-firmo-su-testimonio",
+"src": "pcic"
+},
+{
+"es": "el defensor",
+"pron": "إل ديفينسور",
+"pos": "اسم",
+"ar": "مدافع",
+"ex": "El defensor habló al final.",
+"exar": "المدافع اتكلم في الآخر.",
+"a": "w-el-defensor",
+"s": "s-el-defensor-hablo-al-final",
+"src": "pcic"
+},
+{
+"es": "el delincuente",
+"pron": "إل ديلينكوينتي",
+"pos": "اسم",
+"ar": "مجرم",
+"ex": "El delincuente confesó todo.",
+"exar": "المجرم اعترف بكل حاجة.",
+"a": "w-el-delincuente",
+"s": "s-el-delincuente-confeso-todo",
+"src": "pcic"
+},
+{
+"es": "el descendiente",
+"pron": "إل ديسثينديينتي",
+"pos": "اسم",
+"ar": "سليل",
+"ex": "Es descendiente de marineros.",
+"exar": "هو سليل بحّارة.",
+"a": "w-el-descendiente",
+"s": "s-es-descendiente-de-marineros",
+"src": "pcic"
+},
+{
+"es": "el docente",
+"pron": "إل دوسينتي",
+"pos": "اسم",
+"ar": "معلّم",
+"ex": "El docente corrigió los exámenes.",
+"exar": "المعلم صحّح الامتحانات.",
+"a": "w-el-docente",
+"s": "s-el-docente-corrigio-los-examenes",
+"src": "pcic"
+},
+{
+"es": "el educador",
+"pron": "إل إدوكادور",
+"pos": "اسم",
+"ar": "مربّي",
+"ex": "El educador trabaja con niños.",
+"exar": "المربي بيشتغل مع أطفال.",
+"a": "w-el-educador",
+"s": "s-el-educador-trabaja-con-ninos",
+"src": "pcic"
+},
+{
+"es": "el discípulo",
+"pron": "إل ديسثيبولو",
+"pos": "اسم",
+"ar": "تلميذ ومريد",
+"ex": "Su discípulo siguió su método.",
+"exar": "تلميذه مشي على طريقته.",
+"a": "w-el-discipulo",
+"s": "s-su-discipulo-siguio-su-metodo",
+"src": "pcic"
+},
+{
+"es": "el edil",
+"pron": "إل إديل",
+"pos": "اسم",
+"ar": "عضو مجلس بلدي",
+"ex": "El edil votó en contra.",
+"exar": "عضو المجلس صوّت ضد.",
+"a": "w-el-edil",
+"s": "s-el-edil-voto-en-contra",
+"src": "pcic"
+},
+{
+"es": "la dama",
+"pron": "لا داما",
+"pos": "اسم",
+"ar": "سيدة",
+"ex": "La dama esperaba en el salón.",
+"exar": "السيدة كانت مستنية في الصالة.",
+"a": "w-la-dama",
+"s": "s-la-dama-esperaba-en-el-salon",
+"src": "pcic"
+},
+{
+"es": "el cruzado",
+"pron": "إل كروثادو",
+"pos": "اسم",
+"ar": "صليبي",
+"ex": "El cruzado volvió a Europa.",
+"exar": "الصليبي رجع لأوروبا.",
+"a": "w-el-cruzado",
+"s": "s-el-cruzado-volvio-a-europa",
+"src": "pcic"
+},
+{
+"es": "el cuervo",
+"pron": "إل كويربو",
+"pos": "اسم",
+"ar": "غراب",
+"ex": "Un cuervo se posó en el tejado.",
+"exar": "غراب وقف على السطح.",
+"a": "w-el-cuervo",
+"s": "s-un-cuervo-se-poso-en-el-tejado",
+"src": "pcic"
+},
+{
+"es": "el diamante",
+"pron": "إل ديامانتي",
+"pos": "اسم",
+"ar": "ألماسة",
+"ex": "El diamante pesa dos quilates.",
+"exar": "الألماسة وزنها قيراطين.",
+"a": "w-el-diamante",
+"s": "s-el-diamante-pesa-dos-quilates",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-nombres-20",
+"title": "أسماء C1 20",
+"desc": "أسماء: معتقد، إهمال، واستقالة.",
+"words": [
+{
+"es": "la creencia",
+"pron": "لا كريينثيا",
+"pos": "اسم",
+"ar": "معتقد",
+"ex": "Es una creencia muy antigua.",
+"exar": "ده معتقد قديم جداً.",
+"a": "w-la-creencia",
+"s": "s-es-una-creencia-muy-antigua",
+"src": "pcic"
+},
+{
+"es": "la desconfianza",
+"pron": "لا ديسكونفيانثا",
+"pos": "اسم",
+"ar": "عدم ثقة",
+"ex": "Su desconfianza era evidente.",
+"exar": "عدم ثقته كانت واضحة.",
+"a": "w-la-desconfianza",
+"s": "s-su-desconfianza-era-evidente",
+"src": "pcic"
+},
+{
+"es": "el desconocimiento",
+"pron": "إل ديسكونوثيميينتو",
+"pos": "اسم",
+"ar": "جهل بالأمر",
+"ex": "El desconocimiento del idioma le frenó.",
+"exar": "جهله باللغة عطّله.",
+"a": "w-el-desconocimiento",
+"s": "s-el-desconocimiento-del-idioma-le-freno",
+"src": "pcic"
+},
+{
+"es": "la descortesía",
+"pron": "لا ديسكورتيسيا",
+"pos": "اسم",
+"ar": "قلة أدب",
+"ex": "Fue una descortesía innecesaria.",
+"exar": "كانت قلة أدب مش لازمة.",
+"a": "w-la-descortesia",
+"s": "s-fue-una-descortesia-innecesaria",
+"src": "pcic"
+},
+{
+"es": "el descuido",
+"pron": "إل ديسكويدو",
+"pos": "اسم",
+"ar": "إهمال",
+"ex": "Perdió el móvil por descuido.",
+"exar": "ضيّع الموبايل بإهمال.",
+"a": "w-el-descuido",
+"s": "s-perdio-el-movil-por-descuido",
+"src": "pcic"
+},
+{
+"es": "la detención",
+"pron": "لا ديتينثيون",
+"pos": "اسم",
+"ar": "توقيف",
+"ex": "La detención duró seis horas.",
+"exar": "التوقيف استمر ست ساعات.",
+"a": "w-la-detencion",
+"s": "s-la-detencion-duro-seis-horas",
+"src": "pcic"
+},
+{
+"es": "la devaluación",
+"pron": "لا ديبالواثيون",
+"pos": "اسم",
+"ar": "تخفيض قيمة العملة",
+"ex": "La devaluación encareció las importaciones.",
+"exar": "تخفيض العملة غلّى الواردات.",
+"a": "w-la-devaluacion",
+"s": "s-la-devaluacion-encarecio-las-importaciones",
+"src": "pcic"
+},
+{
+"es": "la difusión",
+"pron": "لا ديفوسيون",
+"pos": "اسم",
+"ar": "نشر وانتشار",
+"ex": "La difusión del estudio fue rápida.",
+"exar": "انتشار الدراسة كان سريع.",
+"a": "w-la-difusion",
+"s": "s-la-difusion-del-estudio-fue-rapida",
+"src": "pcic"
+},
+{
+"es": "la diligencia",
+"pron": "لا ديليخينثيا",
+"pos": "اسم",
+"ar": "مثابرة وإجراء",
+"ex": "Actuó con diligencia.",
+"exar": "تصرف بمثابرة.",
+"a": "w-la-diligencia",
+"s": "s-actuo-con-diligencia",
+"src": "pcic"
+},
+{
+"es": "la dimisión",
+"pron": "لا ديميسيون",
+"pos": "اسم",
+"ar": "استقالة",
+"ex": "La dimisión sorprendió a todos.",
+"exar": "الاستقالة فاجأت الكل.",
+"a": "w-la-dimision",
+"s": "s-la-dimision-sorprendio-a-todos",
+"src": "pcic"
+},
+{
+"es": "la dinastía",
+"pron": "لا ديناستيا",
+"pos": "اسم",
+"ar": "سلالة حاكمة",
+"ex": "La dinastía duró tres siglos.",
+"exar": "السلالة استمرت تلات قرون.",
+"a": "w-la-dinastia",
+"s": "s-la-dinastia-duro-tres-siglos",
+"src": "pcic"
+},
+{
+"es": "la discreción",
+"pron": "لا ديسكريثيون",
+"pos": "اسم",
+"ar": "كتمان وتحفظ",
+"ex": "Pidió discreción absoluta.",
+"exar": "طلب كتمان تام.",
+"a": "w-la-discrecion",
+"s": "s-pidio-discrecion-absoluta",
+"src": "pcic"
+},
+{
+"es": "la distracción",
+"pron": "لا ديستراكثيون",
+"pos": "اسم",
+"ar": "تشتت وانصراف الذهن",
+"ex": "La distracción le costó el examen.",
+"exar": "التشتت ضيّعله الامتحان.",
+"a": "w-la-distraccion",
+"s": "s-la-distraccion-le-costo-el-examen",
+"src": "pcic"
+},
+{
+"es": "la divulgación",
+"pron": "لا ديبولغاثيون",
+"pos": "اسم",
+"ar": "نشر للعامة",
+"ex": "Trabaja en divulgación científica.",
+"exar": "بيشتغل في نشر العلم للعامة.",
+"a": "w-la-divulgacion",
+"s": "s-trabaja-en-divulgacion-cientifica",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-verbos-13",
+"title": "أفعال C1 13",
+"desc": "أفعال: يتوه، يتلاشى، ويحسد.",
+"words": [
+{
+"es": "desempeñar",
+"pron": "ديسيمبينييار",
+"pos": "فعل",
+"ar": "يمارس دوراً",
+"ex": "Desempeña un papel clave.",
+"exar": "بيمارس دور مهم.",
+"a": "w-desempenar",
+"s": "s-desempena-un-papel-clave",
+"src": "pcic"
+},
+{
+"es": "despistarse",
+"pron": "ديسبيستارسي",
+"pos": "فعل",
+"ar": "يتوه وينسى",
+"ex": "Me despisté y perdí la salida.",
+"exar": "توهت وضيّعت المخرج.",
+"a": "w-despistarse",
+"s": "s-me-despiste-y-perdi-la-salida",
+"src": "pcic"
+},
+{
+"es": "desvanecerse",
+"pron": "ديسفانيثيرسي",
+"pos": "فعل",
+"ar": "يتلاشى",
+"ex": "La niebla se desvaneció al alba.",
+"exar": "الشبورة اتلاشت وقت الفجر.",
+"a": "w-desvanecerse",
+"s": "s-la-niebla-se-desvanecio-al-alba",
+"src": "pcic"
+},
+{
+"es": "descomponerse",
+"pron": "ديسكومبونيرسي",
+"pos": "فعل",
+"ar": "يتلف ويتحلل",
+"ex": "La fruta se descompuso pronto.",
+"exar": "الفاكهة اتلفت بسرعة.",
+"a": "w-descomponerse",
+"s": "s-la-fruta-se-descompuso-pronto",
+"src": "pcic"
+},
+{
+"es": "entregarse",
+"pron": "إنترىغارسي",
+"pos": "فعل",
+"ar": "يستسلم ويتفانى",
+"ex": "Se entregó a la policía.",
+"exar": "سلّم نفسه للشرطة.",
+"a": "w-entregarse",
+"s": "s-se-entrego-a-la-policia",
+"src": "pcic"
+},
+{
+"es": "entristecerse",
+"pron": "إنترستيثيرسي",
+"pos": "فعل",
+"ar": "يحزن",
+"ex": "Se entristeció con la noticia.",
+"exar": "حزن على الخبر.",
+"a": "w-entristecerse",
+"s": "s-se-entristecio-con-la-noticia",
+"src": "pcic"
+},
+{
+"es": "envidiar",
+"pron": "إنبيديار",
+"pos": "فعل",
+"ar": "يحسد",
+"ex": "No envidio su suerte.",
+"exar": "مش بحسد حظه.",
+"a": "w-envidiar",
+"s": "s-no-envidio-su-suerte",
+"src": "pcic"
+},
+{
+"es": "enviudar",
+"pron": "إنبيودار",
+"pos": "فعل",
+"ar": "يترمّل",
+"ex": "Enviudó muy joven.",
+"exar": "اترمّل وهو صغير.",
+"a": "w-enviudar",
+"s": "s-enviudo-muy-joven",
+"src": "pcic"
+},
+{
+"es": "equilibrar",
+"pron": "إكيليبرار",
+"pos": "فعل",
+"ar": "يوازن",
+"ex": "Hay que equilibrar la dieta.",
+"exar": "لازم نوازن الأكل.",
+"a": "w-equilibrar",
+"s": "s-hay-que-equilibrar-la-dieta",
+"src": "pcic"
+},
+{
+"es": "escasear",
+"pron": "إسكاسيار",
+"pos": "فعل",
+"ar": "يقل ويشح",
+"ex": "Escasea el agua en verano.",
+"exar": "المية بتقل في الصيف.",
+"a": "w-escasear",
+"s": "s-escasea-el-agua-en-verano",
+"src": "pcic"
+},
+{
+"es": "escocer",
+"pron": "إسكوثير",
+"pos": "فعل",
+"ar": "يحرق ويلسع",
+"ex": "La herida escuece al tocarla.",
+"exar": "الجرح بيلسع لما تلمسه.",
+"a": "w-escocer",
+"s": "s-la-herida-escuece-al-tocarla",
+"src": "pcic"
+},
+{
+"es": "enumerar",
+"pron": "إنوميرار",
+"pos": "فعل",
+"ar": "يعدّد",
+"ex": "Enumeró las razones una por una.",
+"exar": "عدّد الأسباب واحدة واحدة.",
+"a": "w-enumerar",
+"s": "s-enumero-las-razones-una-por-una",
+"src": "pcic"
+},
+{
+"es": "depilarse",
+"pron": "ديبيلارسي",
+"pos": "فعل",
+"ar": "يزيل الشعر",
+"ex": "Se depila las piernas en verano.",
+"exar": "بتزيلي شعر رجليها في الصيف.",
+"a": "w-depilarse",
+"s": "s-se-depila-las-piernas-en-verano",
+"src": "pcic"
+},
+{
+"es": "desplazarse",
+"pron": "ديسبلازارسي",
+"pos": "فعل",
+"ar": "ينتقل",
+"ex": "Se desplaza en bicicleta al trabajo.",
+"exar": "بينتقل بالعجلة للشغل.",
+"a": "w-desplazarse",
+"s": "s-se-desplaza-en-bicicleta-al-trabajo",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-adjetivos-9",
+"title": "صفات C1 9",
+"desc": "صفات: مزمن، خادع، ومنصف.",
+"words": [
+{
+"es": "crónico",
+"pron": "كرونيكو",
+"pos": "صفة",
+"ar": "مزمن",
+"ex": "Tiene una enfermedad crónica.",
+"exar": "عنده مرض مزمن.",
+"a": "w-cronico",
+"s": "s-tiene-una-enfermedad-cronica",
+"src": "pcic"
+},
+{
+"es": "cronológico",
+"pron": "كرونولوخيكو",
+"pos": "صفة",
+"ar": "زمني ومرتّب بالتاريخ",
+"ex": "Sigue un orden cronológico.",
+"exar": "ماشي بترتيب زمني.",
+"a": "w-cronologico",
+"s": "s-sigue-un-orden-cronologico",
+"src": "pcic"
+},
+{
+"es": "defectuoso",
+"pron": "ديفيكتوسو",
+"pos": "صفة",
+"ar": "معيب",
+"ex": "El aparato llegó defectuoso.",
+"exar": "الجهاز وصل معيب.",
+"a": "w-defectuoso",
+"s": "s-el-aparato-llego-defectuoso",
+"src": "pcic"
+},
+{
+"es": "desértico",
+"pron": "ديسيرتيكو",
+"pos": "صفة",
+"ar": "صحراوي",
+"ex": "El paisaje es desértico.",
+"exar": "المنظر صحراوي.",
+"a": "w-desertico",
+"s": "s-el-paisaje-es-desertico",
+"src": "pcic"
+},
+{
+"es": "dietético",
+"pron": "ديتيتيكو",
+"pos": "صفة",
+"ar": "غذائي وخفيف",
+"ex": "Compra productos dietéticos.",
+"exar": "بيشتري منتجات خفيفة.",
+"a": "w-dietetico",
+"s": "s-compra-productos-dieteticos",
+"src": "pcic"
+},
+{
+"es": "divino",
+"pron": "ديبينو",
+"pos": "صفة",
+"ar": "إلهي ورائع",
+"ex": "El paisaje era divino.",
+"exar": "المنظر كان رائع.",
+"a": "w-divino",
+"s": "s-el-paisaje-era-divino",
+"src": "pcic"
+},
+{
+"es": "dulzón",
+"pron": "دولثون",
+"pos": "صفة",
+"ar": "حلو زيادة",
+"ex": "El zumo está dulzón.",
+"exar": "العصير حلو زيادة.",
+"a": "w-dulzon",
+"s": "s-el-zumo-esta-dulzon",
+"src": "pcic"
+},
+{
+"es": "empalagoso",
+"pron": "إمبالاغوسو",
+"pos": "صفة",
+"ar": "ثقيل الحلاوة",
+"ex": "El pastel es empalagoso.",
+"exar": "التورتة ثقيلة الحلاوة.",
+"a": "w-empalagoso",
+"s": "s-el-pastel-es-empalagoso",
+"src": "pcic"
+},
+{
+"es": "engañoso",
+"pron": "إنغانيوسو",
+"pos": "صفة",
+"ar": "خادع",
+"ex": "El anuncio es engañoso.",
+"exar": "الإعلان خادع.",
+"a": "w-enganoso",
+"s": "s-el-anuncio-es-enganoso",
+"src": "pcic"
+},
+{
+"es": "entrenado",
+"pron": "إنترينادو",
+"pos": "صفة",
+"ar": "مدرّب",
+"ex": "El equipo está bien entrenado.",
+"exar": "الفريق مدرّب كويس.",
+"a": "w-entrenado",
+"s": "s-el-equipo-esta-bien-entrenado",
+"src": "pcic"
+},
+{
+"es": "equitativo",
+"pron": "إكيتاتيبو",
+"pos": "صفة",
+"ar": "منصف",
+"ex": "El reparto fue equitativo.",
+"exar": "التوزيع كان منصف.",
+"a": "w-equitativo",
+"s": "s-el-reparto-fue-equitativo",
+"src": "pcic"
+},
+{
+"es": "escotado",
+"pron": "إسكوتادو",
+"pos": "صفة",
+"ar": "مفتوح من الصدر",
+"ex": "Llevaba un vestido escotado.",
+"exar": "كانت لابسة فستان مفتوح.",
+"a": "w-escotado",
+"s": "s-llevaba-un-vestido-escotado",
+"src": "pcic"
+},
+{
+"es": "distanciado",
+"pron": "ديستانثيادو",
+"pos": "صفة",
+"ar": "متباعد",
+"ex": "Están distanciados desde el verano.",
+"exar": "بقوا متباعدين من الصيف.",
+"a": "w-distanciado",
+"s": "s-estan-distanciados-desde-el-verano",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-14",
+"title": "تعبيرات C1 14",
+"desc": "تعبيرات: حتى تاريخه، كقاعدة عامة، وفي انتظار.",
+"words": [
+{
+"es": "no cabe la menor duda",
+"pron": "نو كابي لا مينور دودا",
+"pos": "تعبير",
+"ar": "مافيش أي شك",
+"ex": "No cabe la menor duda de que vendrá.",
+"exar": "مافيش أي شك إنه هييجي.",
+"a": "w-no-cabe-la-menor-duda",
+"s": "s-no-cabe-la-menor-duda-de-que-vendra",
+"src": "pcic"
+},
+{
+"es": "hasta la fecha",
+"pron": "أستا لا فيتشا",
+"pos": "تعبير",
+"ar": "حتى تاريخه",
+"ex": "Hasta la fecha no hay quejas.",
+"exar": "حتى تاريخه مافيش شكاوى.",
+"a": "w-hasta-la-fecha",
+"s": "s-hasta-la-fecha-no-hay-quejas",
+"src": "pcic"
+},
+{
+"es": "hasta el momento",
+"pron": "أستا إل مومينتو",
+"pos": "تعبير",
+"ar": "حتى اللحظة",
+"ex": "Hasta el momento todo va bien.",
+"exar": "حتى اللحظة كل حاجة تمام.",
+"a": "w-hasta-el-momento",
+"s": "s-hasta-el-momento-todo-va-bien",
+"src": "pcic"
+},
+{
+"es": "más allá",
+"pron": "ماس أييا",
+"pos": "تعبير",
+"ar": "أبعد من كده",
+"ex": "No voy más allá en la discusión.",
+"exar": "مش بروح أبعد من كده في النقاش.",
+"a": "w-mas-alla",
+"s": "s-no-voy-mas-alla-en-la-discusion",
+"src": "pcic"
+},
+{
+"es": "para variar",
+"pron": "بارا باريار",
+"pos": "تعبير",
+"ar": "على غير العادة",
+"ex": "Llegó tarde, para variar.",
+"exar": "وصل متأخر، على غير العادة.",
+"a": "w-para-variar",
+"s": "s-llego-tarde-para-variar",
+"src": "pcic"
+},
+{
+"es": "por regla general",
+"pron": "بور ريغلا خينيرال",
+"pos": "تعبير",
+"ar": "كقاعدة عامة",
+"ex": "Por regla general ceno temprano.",
+"exar": "كقاعدة عامة بتعشى بدري.",
+"a": "w-por-regla-general",
+"s": "s-por-regla-general-ceno-temprano",
+"src": "pcic"
+},
+{
+"es": "por necesidad",
+"pron": "بور نيثيسيداد",
+"pos": "تعبير",
+"ar": "بدافع الحاجة",
+"ex": "Lo vendió por necesidad.",
+"exar": "باعه بدافع الحاجة.",
+"a": "w-por-necesidad",
+"s": "s-lo-vendio-por-necesidad",
+"src": "pcic"
+},
+{
+"es": "por orden de",
+"pron": "بور أوردن دي",
+"pos": "تعبير",
+"ar": "بأمر من",
+"ex": "Entraron por orden del juez.",
+"exar": "دخلوا بأمر القاضي.",
+"a": "w-por-orden-de",
+"s": "s-entraron-por-orden-del-juez",
+"src": "pcic"
+},
+{
+"es": "propio de",
+"pron": "بروبيو دي",
+"pos": "تعبير",
+"ar": "خاص بـ ومناسب لـ",
+"ex": "Es un gesto propio de él.",
+"exar": "دي حركة خاصة بيه.",
+"a": "w-propio-de",
+"s": "s-es-un-gesto-propio-de-el",
+"src": "pcic"
+},
+{
+"es": "pendiente de",
+"pron": "بينديينتي دي",
+"pos": "تعبير",
+"ar": "في انتظار",
+"ex": "Estamos pendientes de la respuesta.",
+"exar": "احنا في انتظار الرد.",
+"a": "w-pendiente-de",
+"s": "s-estamos-pendientes-de-la-respuesta",
+"src": "pcic"
+},
+{
+"es": "partir de",
+"pron": "بارتير دي",
+"pos": "تعبير",
+"ar": "انطلاقاً من",
+"ex": "Partimos de un dato simple.",
+"exar": "بننطلق من معلومة بسيطة.",
+"a": "w-partir-de",
+"s": "s-partimos-de-un-dato-simple",
+"src": "pcic"
+},
+{
+"es": "pasar por",
+"pron": "باسار بور",
+"pos": "تعبير",
+"ar": "يمر بـ",
+"ex": "Pasó por el centro a comprar.",
+"exar": "عدّى على النص يشتري.",
+"a": "w-pasar-por",
+"s": "s-paso-por-el-centro-a-comprar",
+"src": "pcic"
+},
+{
+"es": "perder de vista",
+"pron": "بيردير دي بيستا",
+"pos": "تعبير",
+"ar": "يغيب عن نظره",
+"ex": "No pierdas de vista el equipaje.",
+"exar": "متغيبش الشنطة عن نظرك.",
+"a": "w-perder-de-vista",
+"s": "s-no-pierdas-de-vista-el-equipaje",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-15",
+"title": "تعبيرات C1 15",
+"desc": "تعبيرات: يتغاضى، يعارض، ويفقد أعصابه.",
+"words": [
+{
+"es": "mirar para otro lado",
+"pron": "ميرار بارا أوترو لادو",
+"pos": "تعبير",
+"ar": "يتغاضى",
+"ex": "La empresa miró para otro lado.",
+"exar": "الشركة تغاضت.",
+"a": "w-mirar-para-otro-lado",
+"s": "s-la-empresa-miro-para-otro-lado",
+"src": "pcic"
+},
+{
+"es": "mirar al futuro",
+"pron": "ميرار آل فوتورو",
+"pos": "تعبير",
+"ar": "ينظر للمستقبل",
+"ex": "Hay que mirar al futuro.",
+"exar": "لازم ننظر للمستقبل.",
+"a": "w-mirar-al-futuro",
+"s": "s-hay-que-mirar-al-futuro",
+"src": "pcic"
+},
+{
+"es": "montar una fiesta",
+"pron": "مونتار أونا فييستا",
+"pos": "تعبير",
+"ar": "يعمل حفلة",
+"ex": "Montaron una fiesta en el jardín.",
+"exar": "عملوا حفلة في الجنينة.",
+"a": "w-montar-una-fiesta",
+"s": "s-montaron-una-fiesta-en-el-jardin",
+"src": "pcic"
+},
+{
+"es": "morirse de aburrimiento",
+"pron": "موريرسي دي أبوريميينتو",
+"pos": "تعبير",
+"ar": "يموت من الملل",
+"ex": "Me muero de aburrimiento.",
+"exar": "بموت من الملل.",
+"a": "w-morirse-de-aburrimiento",
+"s": "s-me-muero-de-aburrimiento",
+"src": "pcic"
+},
+{
+"es": "negociar un precio",
+"pron": "نيغوثيار أون بريثيو",
+"pos": "تعبير",
+"ar": "يتفاوض على سعر",
+"ex": "Negociaron un precio razonable.",
+"exar": "تفاوضوا على سعر معقول.",
+"a": "w-negociar-un-precio",
+"s": "s-negociaron-un-precio-razonable",
+"src": "pcic"
+},
+{
+"es": "oponerse a",
+"pron": "أوبونيرسي أ",
+"pos": "تعبير",
+"ar": "يعارض",
+"ex": "Se opusieron al plan.",
+"exar": "عارضوا الخطة.",
+"a": "w-oponerse-a",
+"s": "s-se-opusieron-al-plan",
+"src": "pcic"
+},
+{
+"es": "pagar una fianza",
+"pron": "باغار أونا فيانثا",
+"pos": "تعبير",
+"ar": "يدفع كفالة",
+"ex": "Pagó una fianza de mil euros.",
+"exar": "دفع كفالة ألف يورو.",
+"a": "w-pagar-una-fianza",
+"s": "s-pago-una-fianza-de-mil-euros",
+"src": "pcic"
+},
+{
+"es": "pedir un extracto de cuenta",
+"pron": "بيدير أون إكستراكتو دي كوينتا",
+"pos": "تعبير",
+"ar": "يطلب كشف حساب",
+"ex": "Pidió un extracto de cuenta al banco.",
+"exar": "طلب كشف حساب من البنك.",
+"a": "w-pedir-un-extracto-de-cuenta",
+"s": "s-pidio-un-extracto-de-cuenta-al-banco",
+"src": "pcic"
+},
+{
+"es": "perder los nervios",
+"pron": "بيردير لوس نيربيوس",
+"pos": "تعبير",
+"ar": "يفقد أعصابه",
+"ex": "Perdió los nervios en la reunión.",
+"exar": "فقد أعصابه في الاجتماع.",
+"a": "w-perder-los-nervios",
+"s": "s-perdio-los-nervios-en-la-reunion",
+"src": "pcic"
+},
+{
+"es": "plantear una hipótesis",
+"pron": "بلانتيار أونا إيبوتيسيس",
+"pos": "تعبير",
+"ar": "يطرح فرضية",
+"ex": "Plantearon una hipótesis distinta.",
+"exar": "طرحوا فرضية تانية.",
+"a": "w-plantear-una-hipotesis",
+"s": "s-plantearon-una-hipotesis-distinta",
+"src": "pcic"
+},
+{
+"es": "ponerse como una sopa",
+"pron": "بونيرسي كومو أونا سوبا",
+"pos": "تعبير",
+"ar": "يتشرّب مية",
+"ex": "Nos pusimos como una sopa con la lluvia.",
+"exar": "اتشرّبنا مية من المطر.",
+"a": "w-ponerse-como-una-sopa",
+"s": "s-nos-pusimos-como-una-sopa-con-la-lluvia",
+"src": "pcic"
+},
+{
+"es": "poner a disposición",
+"pron": "بونير أ ديسبوسيسيون",
+"pos": "تعبير",
+"ar": "يضع تحت التصرف",
+"ex": "Puso el coche a disposición del equipo.",
+"exar": "حط العربية تحت تصرف الفريق.",
+"a": "w-poner-a-disposicion",
+"s": "s-puso-el-coche-a-disposicion-del-equipo",
+"src": "pcic"
+},
+{
+"es": "presentarse en",
+"pron": "بريسينتارسي إن",
+"pos": "تعبير",
+"ar": "يحضر إلى",
+"ex": "Se presentó en comisaría.",
+"exar": "حضر في القسم.",
+"a": "w-presentarse-en",
+"s": "s-se-presento-en-comisaria",
+"src": "pcic"
+},
+{
+"es": "proveer mercancías",
+"pron": "بروبيير ميركانثياس",
+"pos": "تعبير",
+"ar": "يورّد بضائع",
+"ex": "La empresa provee mercancías a tiendas.",
+"exar": "الشركة بتورّد بضائع لمحلات.",
+"a": "w-proveer-mercancias",
+"s": "s-la-empresa-provee-mercancias-a-tiendas",
+"src": "pcic"
+}
+]
+},
+{
+"id": "c1-expresiones-16",
+"title": "تعبيرات C1 16",
+"desc": "تعبيرات: صفقة ممتازة، يرفع قضية، ويتبادل مراسلة.",
+"words": [
+{
+"es": "hacer un negocio redondo",
+"pron": "أثير أون نيغوثيو ريدوندو",
+"pos": "تعبير",
+"ar": "يعمل صفقة ممتازة",
+"ex": "Hizo un negocio redondo con la casa.",
+"exar": "عمل صفقة ممتازة في البيت.",
+"a": "w-hacer-un-negocio-redondo",
+"s": "s-hizo-un-negocio-redondo-con-la-casa",
+"src": "pcic"
+},
+{
+"es": "hacerse un corte",
+"pron": "أثيرسي أون كورتيه",
+"pos": "تعبير",
+"ar": "يجرح نفسه",
+"ex": "Se hizo un corte cocinando.",
+"exar": "جرح نفسه وهو بيطبخ.",
+"a": "w-hacerse-un-corte",
+"s": "s-se-hizo-un-corte-cocinando",
+"src": "pcic"
+},
+{
+"es": "limpiar de arriba abajo",
+"pron": "ليمبيار دي أريبا أباخو",
+"pos": "تعبير",
+"ar": "ينضف من فوق لتحت",
+"ex": "Limpiaron la casa de arriba abajo.",
+"exar": "نضفوا البيت من فوق لتحت.",
+"a": "w-limpiar-de-arriba-abajo",
+"s": "s-limpiaron-la-casa-de-arriba-abajo",
+"src": "pcic"
+},
+{
+"es": "llevar a juicio",
+"pron": "ليبّار أ خويسيو",
+"pos": "تعبير",
+"ar": "يرفع قضية",
+"ex": "Lo llevaron a juicio por el impago.",
+"exar": "رفعوا عليه قضية عشان مادفعش.",
+"a": "w-llevar-a-juicio",
+"s": "s-lo-llevaron-a-juicio-por-el-impago",
+"src": "pcic"
+},
+{
+"es": "llevar el timón",
+"pron": "ليبّار إل تيمون",
+"pos": "تعبير",
+"ar": "يمسك الدفة",
+"ex": "Él lleva el timón de la empresa.",
+"exar": "هو ماسك دفة الشركة.",
+"a": "w-llevar-el-timon",
+"s": "s-el-lleva-el-timon-de-la-empresa",
+"src": "pcic"
+},
+{
+"es": "llevar puesto el cinturón de seguridad",
+"pron": "ليبّار بوستو إل ثينتورون دي سيغوريداد",
+"pos": "تعبير",
+"ar": "يربط حزام الأمان",
+"ex": "Lleva puesto el cinturón de seguridad.",
+"exar": "اربط حزام الأمان.",
+"a": "w-llevar-puesto-el-cinturon-de-seguridad",
+"s": "s-lleva-puesto-el-cinturon-de-seguridad",
+"src": "pcic"
+},
+{
+"es": "mantener correspondencia",
+"pron": "مانتينير كوريسپوندينثيا",
+"pos": "تعبير",
+"ar": "يتبادل المراسلة",
+"ex": "Mantienen correspondencia desde años.",
+"exar": "بيتبادلوا المراسلة من سنين.",
+"a": "w-mantener-correspondencia",
+"s": "s-mantienen-correspondencia-desde-anos",
+"src": "pcic"
+},
+{
+"es": "matricular un vehículo",
+"pron": "ماتريكولار أون بييكولو",
+"pos": "تعبير",
+"ar": "يرخّص عربية",
+"ex": "Matriculó el vehículo en abril.",
+"exar": "رخّص العربية في أبريل.",
+"a": "w-matricular-un-vehiculo",
+"s": "s-matriculo-el-vehiculo-en-abril",
+"src": "pcic"
+},
+{
+"es": "mayor de edad",
+"pron": "مايور دي إيداد",
+"pos": "تعبير",
+"ar": "بالغ سن الرشد",
+"ex": "Ya es mayor de edad.",
+"exar": "بقى بالغ خلاص.",
+"a": "w-mayor-de-edad",
+"s": "s-ya-es-mayor-de-edad",
+"src": "pcic"
+},
+{
+"es": "medir a escala",
+"pron": "ميدير أ إسكالا",
+"pos": "تعبير",
+"ar": "يقيس بمقياس",
+"ex": "Midieron el plano a escala.",
+"exar": "قاسوا المخطط بمقياس.",
+"a": "w-medir-a-escala",
+"s": "s-midieron-el-plano-a-escala",
+"src": "pcic"
+},
+{
+"es": "no dar ni golpe",
+"pron": "نو دار ني غولبي",
+"pos": "تعبير",
+"ar": "مايعملش حاجة",
+"ex": "Hoy no he dado ni golpe.",
+"exar": "النهاردة ماعملتش حاجة.",
+"a": "w-no-dar-ni-golpe",
+"s": "s-hoy-no-he-dado-ni-golpe",
+"src": "pcic"
+},
+{
+"es": "ocurrírsele una idea",
+"pron": "أوكوريرسيلي أونا إيديا",
+"pos": "تعبير",
+"ar": "تيجي في باله فكرة",
+"ex": "Se le ocurrió una idea brillante.",
+"exar": "جات في باله فكرة عبقرية.",
+"a": "w-ocurrirsele-una-idea",
+"s": "s-se-le-ocurrio-una-idea-brillante",
+"src": "pcic"
+},
+{
+"es": "operar en bolsa",
+"pron": "أوبيرار إن بولسا",
+"pos": "تعبير",
+"ar": "يتداول في البورصة",
+"ex": "Opera en bolsa desde joven.",
+"exar": "بيتداول في البورصة من صغره.",
+"a": "w-operar-en-bolsa",
+"s": "s-opera-en-bolsa-desde-joven",
+"src": "pcic"
+},
+{
+"es": "pasarse la vida",
+"pron": "باسارسي لا بيدا",
+"pos": "تعبير",
+"ar": "يقضي عمره",
+"ex": "Se pasa la vida quejándose.",
+"exar": "بيقضي عمره بيشتكي.",
+"a": "w-pasarse-la-vida",
+"s": "s-se-pasa-la-vida-quejandose",
 "src": "pcic"
 }
 ]
