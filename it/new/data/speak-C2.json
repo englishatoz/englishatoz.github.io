@@ -1,0 +1,34 @@
+[
+{"id":"it-s-c2-conferenza","title":"قدّم ورقة في مؤتمر","lv":"C2","intro":"عرض أكاديمي: تحديد المشكلة، المنهج، النتايج، والحدود. لغة دقيقة بلا مبالغة.","phrases":[
+{"es":"La questione che intendo affrontare riguarda i limiti del modello dominante.","ar":"القضية اللي هتناولها بتخص حدود النموذج السائد.","tip":"«intendo affrontare» صيغة أكاديمية للنية.","a":"it-s-c2-conf-1","s":"it-s-c2-conf-1-slow"},
+{"es":"Il mio intervento si articola in tre parti.","ar":"مداخلتي بتتقسّم لتلات أجزاء.","tip":"«si articola in» بدل «ha».","a":"it-s-c2-conf-2","s":"it-s-c2-conf-2-slow"},
+{"es":"I dati a disposizione, per quanto parziali, consentono alcune considerazioni.","ar":"البيانات المتاحة، مع إنها جزئية، بتسمح ببعض الملاحظات.","tip":"«per quanto parziali» تحفّظ داخل الجملة.","a":"it-s-c2-conf-3","s":"it-s-c2-conf-3-slow"},
+{"es":"Non intendo sostenere che la spiegazione sia definitiva.","ar":"مش بقصد أقول إن التفسير نهائي.","tip":"نفي مسبق للادعاء الزائد.","a":"it-s-c2-conf-4","s":"it-s-c2-conf-4-slow"},
+{"es":"Resta aperta la questione di come misurare l effetto nel lungo periodo.","ar":"بيفضل مفتوح سؤال إزاي نقيس الأثر على المدى الطويل.","tip":"«resta aperta la questione» لتحديد الحدود.","a":"it-s-c2-conf-5","s":"it-s-c2-conf-5-slow"},
+{"es":"Concludo con una domanda più che con una risposta.","ar":"بختم بسؤال أكتر من إجابة.","tip":"ختام راقٍ بيفتح نقاش.","a":"it-s-c2-conf-6","s":"it-s-c2-conf-6-slow"}],
+"qs":[{"q":"إزاي تعترف بحدود البيانات بأسلوب راقٍ؟","opts":["per quanto parziali, consentono…","i dati sono pochi","non ho dati"],"a":0,"why":"تحفّظ داخل الجملة: per quanto parziali."}]},
+{"id":"it-s-c2-mediazione-politica","title":"وساطة في نزاع مؤسسي","lv":"C2","intro":"نزاع بين إدارة ونقابة. اتعلم تفصل المواقف، تصوغ أرضية مشتركة، وتوثّق الالتزامات.","phrases":[
+{"es":"Mi pare che le posizioni, a ben vedere, non siano incompatibili.","ar":"باين إن المواقف، لو دققنا، مش متعارضة تمامًا.","tip":"«a ben vedere» بتفتح إعادة نظر.","a":"it-s-c2-med-1","s":"it-s-c2-med-1-slow"},
+{"es":"Propongo di distinguere i problemi di principio da quelli pratici.","ar":"باقترح نفصل مشاكل المبدأ عن المشاكل العملية.","tip":"تقسيم بيحوّل الصراع لمشاكل قابلة للحل.","a":"it-s-c2-med-2","s":"it-s-c2-med-2-slow"},
+{"es":"Su questo punto nessuna delle parti ha interesse a irrigidirsi.","ar":"في النقطة دي مفيش طرف ليه مصلحة يتصلّب.","tip":"«nessuna delle parti» بتوزّع المسؤولية بعدل.","a":"it-s-c2-med-3","s":"it-s-c2-med-3-slow"},
+{"es":"Se accettate questa formulazione, la metto nero su bianco.","ar":"لو قبلتوا الصياغة دي، هكتبها بالسواد على الأبيض.","tip":"«mettere nero su bianco» = توثيق صريح.","a":"it-s-c2-med-4","s":"it-s-c2-med-4-slow"},
+{"es":"Vorrei che restasse chiaro che nessuno rinuncia ai propri diritti.","ar":"عايز يفضل واضح إن محدش بيتنازل عن حقوقه.","tip":"حماية المبدأ أثناء التنازل العملي.","a":"it-s-c2-med-5","s":"it-s-c2-med-5-slow"},
+{"es":"Ci rivediamo tra dieci giorni per verificare i passi compiuti.","ar":"نتقابل تاني بعد عشرة أيام للتحقق من الخطوات اللي اتعملت.","tip":"موعد متابعة بيقفل الوساطة.","a":"it-s-c2-med-6","s":"it-s-c2-med-6-slow"}],
+"qs":[{"q":"إزاي تعبّر عن توثيق صريح؟","opts":["lo metto nero su bianco","lo dico a voce","lo scrivo forse"],"a":0,"why":"mettere nero su bianco = توثيق صريح."}]},
+{"id":"it-s-c2-intervista","title":"جاوب في مقابلة صعبة","lv":"C2","intro":"مقابلة تلفزيونية فيها أسئلة ضاغطة. اتعلم تتحفّظ، تصحّح السؤال، وترفض الإجابة بلا عدوانية.","phrases":[
+{"es":"La domanda presuppone un fatto che non è stato accertato.","ar":"السؤال بيفترض واقعة ماتأكدتش.","tip":"«presuppone» بتفكّك السؤال بدل الرد عليه.","a":"it-s-c2-int-1","s":"it-s-c2-int-1-slow"},
+{"es":"Preferisco non commentare voci di cui non conosco la fonte.","ar":"أفضّل ماأعلّقش على أقاويل مش عارف مصدرها.","tip":"رفض مؤدب مربوط بالمصدر.","a":"it-s-c2-int-2","s":"it-s-c2-int-2-slow"},
+{"es":"Se mi consente, vorrei precisare un passaggio della sua domanda.","ar":"لو تسمح، عايز أوضّح جزء من سؤالك.","tip":"«se mi consente» بتاخد الكلمة بأدب.","a":"it-s-c2-int-3","s":"it-s-c2-int-3-slow"},
+{"es":"Non ho elementi per rispondere, e preferisco dirlo invece di improvvisare.","ar":"معنديش معطيات أجاوب بيها، وبفضّل أقول كده بدل أرتجل.","tip":"الاعتراف بعدم المعرفة بيرفع المصداقية.","a":"it-s-c2-int-4","s":"it-s-c2-int-4-slow"},
+{"es":"Su questo mi riservo di rispondere dopo aver consultato i documenti.","ar":"في دي بحفظ حقي للرد بعد مراجعة المستندات.","tip":"«mi riservo di» تأجيل محترم.","a":"it-s-c2-int-5","s":"it-s-c2-int-5-slow"},
+{"es":"Capisco la sua esigenza di una risposta netta, ma una risposta netta sarebbe falsa.","ar":"فاهم احتياجك لإجابة قاطعة، بس الإجابة القاطعة هتبقى غلط.","tip":"اعتراف بالمطلب + رفض المضمون.","a":"it-s-c2-int-6","s":"it-s-c2-int-6-slow"}],
+"qs":[{"q":"إزاي ترفض التعليق بلا عدوانية؟","opts":["Preferisco non commentare voci di cui non conosco la fonte","No comment","Non rispondo"],"a":0,"why":"رفض مربوط بسبب موضوعي."}]},
+{"id":"it-s-c2-negoziazione-complessa","title":"تفاوض على اتفاق متعدد الأطراف","lv":"C2","intro":"مفاوضة بين ٣ أطراف بمصالح متعارضة. اللغة هنا فيها صياغة بدائل وربط الملفات.","phrases":[
+{"es":"Se colleghiamo i due dossier, rischiamo di bloccare entrambi.","ar":"لو ربطنا الملفين، بنخاطر بتعطيل الاتنين.","tip":"«collegare i dossier» مصطلح تفاوضي.","a":"it-s-c2-neg-1","s":"it-s-c2-neg-1-slow"},
+{"es":"Propongo un pacchetto: concessioni su un punto, garanzie sull altro.","ar":"باقترح حزمة: تنازلات في نقطة وضمانات في التانية.","tip":"«pacchetto» = تبادل متوازن.","a":"it-s-c2-neg-2","s":"it-s-c2-neg-2-slow"},
+{"es":"Nessuno firmerà nulla senza una clausola di verifica.","ar":"محدش هيمضي حاجة من غير بند تحقق.","tip":"تحديد شرط غير قابل للتنازل.","a":"it-s-c2-neg-3","s":"it-s-c2-neg-3-slow"},
+{"es":"Siamo disposti a un compromesso, purché sia simmetrico.","ar":"إحنا مستعدين لحل وسط، بشرط يكون متوازن.","tip":"«simmetrico» بتمنع التنازل الأحادي.","a":"it-s-c2-neg-4","s":"it-s-c2-neg-4-slow"},
+{"es":"Se le condizioni non cambiano, non vedo margini di trattativa.","ar":"لو الشروط ماتغيرتش، مش شايف مجال للتفاوض.","tip":"إعلان نهاية المسار بلا تهديد.","a":"it-s-c2-neg-5","s":"it-s-c2-neg-5-slow"},
+{"es":"Direi che conviene sospendere e riprendere con i dati alla mano.","ar":"أقول الأفضل نوقف ونرجع بالبيانات في الإيد.","tip":"«con i dati alla mano» تبرير التوقف.","a":"it-s-c2-neg-6","s":"it-s-c2-neg-6-slow"}],
+"qs":[{"q":"إزاي تعرض تبادل متوازن؟","opts":["Propongo un pacchetto: concessioni su un punto, garanzie sull altro","Prendere o lasciare","Voglio tutto"],"a":0,"why":"حزمة متوازنة = لغة تفاوض راقية."}]}
+]

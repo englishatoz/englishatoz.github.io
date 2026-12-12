@@ -1,0 +1,22 @@
+{"lv":"C2","qs":[
+{"t":"g","q":"___ fosse vero quello che racconta!","opts":["Magari","Anche","Purché"],"a":0,"why":"تمنٍّ بـ magari + congiuntivo."},
+{"t":"g","q":"___ come vada, il lavoro va finito.","opts":["Vada","Va","Andrà"],"a":0,"why":"صيغة ثابتة: vada come vada."},
+{"t":"g","q":"Non solo ha accettato, ___ ha proposto un piano.","opts":["ma ha anche","ma anche","e anche"],"a":0,"why":"non solo… ma anche."},
+{"t":"g","q":"Il tema ___ si discute è delicato.","opts":["di cui","che","cui"],"a":0,"why":"discutere di → di cui."},
+{"t":"g","q":"___ avendo poco tempo, ha accettato.","opts":["Pur","Anche","Non"],"a":0,"why":"pur + gerundio = تنازل."},
+{"t":"g","q":"___ aver letto il testo, ha cambiato idea.","opts":["Dopo","Prima","Durante"],"a":0,"why":"dopo + infinito passato."},
+{"t":"g","q":"Bisogna ___ atto che i tempi sono cambiati.","opts":["prendere","fare","dare"],"a":0,"why":"collocazione: prendere atto."},
+{"t":"g","q":"Hanno posto ___ alle trattative.","opts":["fine","termine a","chiaro"],"a":0,"why":"porre fine a."},
+{"t":"g","q":"___ alle prime ricostruzioni, l errore è umano.","opts":["Stando","Secondo a","In base di"],"a":0,"why":"لغة تقريرية: stando alle prime ricostruzioni."},
+{"t":"g","q":"Mai ___ immaginato una reazione simile.","opts":["avrei","avevo","avrò"],"a":0,"why":"قلب أدبي: mai avrei immaginato."},
+{"t":"g","q":"Il candidato non è ___ al ruolo.","opts":["idoneo","efficiente","efficace"],"a":0,"why":"idoneo = لائق مؤهل."},
+{"t":"g","q":"Un sistema che usa poche risorse è ___.","opts":["efficiente","efficace","effettivo"],"a":0,"why":"efficiente = كفاءة الموارد."},
+{"t":"g","q":"___ sia chiaro una volta per tutte.","opts":["Che","Se","Quindi"],"a":0,"why":"che + congiuntivo للرغبة/التنبيه."},
+{"t":"g","q":"Fossi ___ te, accetterei.","opts":["in","a","da"],"a":0,"why":"التعبير الثابت: fossi in te."},
+{"t":"t","q":"La proposta, ___, non convince nessuno.","opts":["a ben vedere","a vedere bene di","ben visto"],"a":0,"why":"عبارة: a ben vedere."},
+{"t":"t","q":"Se accettate, lo metto ___.","opts":["nero su bianco","bianco su nero","nero e bianco"],"a":0,"why":"mettere nero su bianco = توثيق."},
+{"t":"t","q":"Il costo ___ è più alto del previsto.","opts":["effettivo","attuale","adeguato"],"a":0,"why":"التكلفة الفعلية: costo effettivo."},
+{"t":"t","q":"Una soluzione ___ non basta: serve un processo.","opts":["efficace","efficiente","idonea"],"a":0,"why":"الفعّال بيحقق الهدف، لكن السياق بيطلب عملية."},
+{"t":"t","q":"Il provvedimento è entrato in ___ a luglio.","opts":["vigore","vigoroso","vigoria"],"a":0,"why":"entrare in vigore."},
+{"t":"t","q":"Ha ___ di non essere stato informato.","opts":["asserito","detto forte","affermato su"],"a":0,"why":"asserire = يؤكد بحزم."}
+]}

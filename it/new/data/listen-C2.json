@@ -1,0 +1,48 @@
+[
+{"id":"it-l-c2-filosofia","title":"حوار: معنى المسؤولية","lv":"C2","intro":"حوار فلسفي في برنامج ثقافي: مسؤولية الفرد مقابل مسؤولية الجماعة. لغة مجردة وسريعة، ركّز على بنية الحجة.","lines":[
+{"es":"Lei sostiene che la responsabilità individuale è un invenzione recente.","ar":"حضرتك بتقول إن المسؤولية الفردية اختراع حديث.","a":"it-l-c2-fil-1","s":"it-l-c2-fil-1-slow"},
+{"es":"Non un invenzione, ma una costruzione storica: prima contava il gruppo, non la coscienza.","ar":"مش اختراع، لكن بناء تاريخي: قبل كده كان بيفرق الجماعة، مش الضمير.","a":"it-l-c2-fil-2","s":"it-l-c2-fil-2-slow"},
+{"es":"E questo la rende meno reale?","ar":"وده بيخليها أقل واقعية؟","a":"it-l-c2-fil-3","s":"it-l-c2-fil-3-slow"},
+{"es":"Al contrario: la rende più fragile, perché dipende dalle istituzioni che la riconoscono.","ar":"بالعكس: بيخليها أهش، لأنها بتعتمد على المؤسسات اللي بتعترف بيها.","a":"it-l-c2-fil-4","s":"it-l-c2-fil-4-slow"},
+{"es":"Mi consenta un obiezione: senza responsabilità individuale non esiste nessuna colpa.","ar":"اسمح لي باعتراض: من غير مسؤولية فردية مفيش ذنب أصلًا.","a":"it-l-c2-fil-5","s":"it-l-c2-fil-5-slow"},
+{"es":"La colpa è una categoria giuridica; la responsabilità è una pratica quotidiana.","ar":"الذنب فئة قانونية؛ المسؤولية ممارسة يومية.","a":"it-l-c2-fil-6","s":"it-l-c2-fil-6-slow"},
+{"es":"Però se tutti rispondono a qualcun altro, alla fine non risponde nessuno.","ar":"بس لو الكل بيرد على حد تاني، في الآخر محدش بيرد.","a":"it-l-c2-fil-7","s":"it-l-c2-fil-7-slow"},
+{"es":"Su questo concordo: è il rischio delle strutture troppo complesse.","ar":"في دي متفق: ده خطر الهياكل المعقدة أوي.","a":"it-l-c2-fil-8","s":"it-l-c2-fil-8-slow"},
+{"es":"Allora la domanda diventa: chi ha il potere di decidere, e chi paga le conseguenze?","ar":"يبقى السؤال بيبقى: مين عنده سلطة القرار، ومين بيدفع التمن؟","a":"it-l-c2-fil-9","s":"it-l-c2-fil-9-slow"},
+{"es":"Esatto, e finché le due figure non coincidono, la responsabilità resta un problema aperto.","ar":"بالظبط، وطول ما الشخصين مش واحد، المسؤولية بتفضل مشكلة مفتوحة.","a":"it-l-c2-fil-10","s":"it-l-c2-fil-10-slow"}],
+"full":{"a":"it-l-c2-fil-full","s":"it-l-c2-fil-full-slow"},
+"qs":[
+{"q":"المتحدث بيعتبر المسؤولية الفردية إيه؟","opts":["بناء تاريخي","اختراع وهمي","حقيقة طبيعية"],"a":0,"why":"«una costruzione storica»."},
+{"q":"الفرق اللي عمله بين الذنب والمسؤولية؟","opts":["الذنب قانوني والمسؤولية ممارسة يومية","العكس","مفيش فرق"],"a":0,"why":"«La colpa è una categoria giuridica; la responsabilità è una pratica quotidiana»."},
+{"q":"إيه الخطر اللي اتفقوا عليه؟","opts":["الهياكل المعقدة بتضيّع المسؤول","الفلسفة مالهاش لازمة","القانون بطيء"],"a":0,"why":"«è il rischio delle strutture troppo complesse»."}]},
+{"id":"it-l-c2-museo","title":"مناقشة: إعادة القطع الأثرية","lv":"C2","intro":"نقاش في برنامج ثقافي عن إعادة الآثار لبلادها. لغة قانونية ودقيقة، وفيها اعتراضات متبادلة.","lines":[
+{"es":"La restituzione dei reperti è ormai una questione diplomatica, non solo museale.","ar":"إعادة القطع بقت قضية دبلوماسية، مش متحفية بس.","a":"it-l-c2-mus-1","s":"it-l-c2-mus-1-slow"},
+{"es":"Diplomatica o morale? Perché le due cose spesso si confondono.","ar":"دبلوماسية ولا أخلاقية؟ لأن الاتنين بيتلخبطوا كتير.","a":"it-l-c2-mus-2","s":"it-l-c2-mus-2-slow"},
+{"es":"Direi morale nella premessa, diplomatica nella soluzione.","ar":"أقول أخلاقية في المبدأ، دبلوماسية في الحل.","a":"it-l-c2-mus-3","s":"it-l-c2-mus-3-slow"},
+{"es":"Il problema pratico è la conservazione: non tutti i paesi hanno musei attrezzati.","ar":"المشكلة العملية هي الحفظ: مش كل البلاد عندها متاحف مجهزة.","a":"it-l-c2-mus-4","s":"it-l-c2-mus-4-slow"},
+{"es":"Argomento debole: si può collaborare tecnicamente senza trattenere le opere per sempre.","ar":"حجة ضعيفة: ممكن نتعاون تقنيًا من غير نحتفظ بالقطع للأبد.","a":"it-l-c2-mus-5","s":"it-l-c2-mus-5-slow"},
+{"es":"Però va detto che molti visitatori le hanno viste proprio grazie a quei musei.","ar":"بس لازم نقول إن زوار كتير شافوها بفضل المتاحف دي.","a":"it-l-c2-mus-6","s":"it-l-c2-mus-6-slow"},
+{"es":"Accessibilità e proprietà sono due piani distinti: si possono prestiti a lungo termine.","ar":"الإتاحة والملكية مستويين مختلفين: ممكن إعارات طويلة الأمد.","a":"it-l-c2-mus-7","s":"it-l-c2-mus-7-slow"},
+{"es":"Sarebbe una soluzione ragionevole, purché le condizioni siano scritte e verificabili.","ar":"هيكون حل معقول، بشرط الشروط تكون مكتوبة وقابلة للتحقق.","a":"it-l-c2-mus-8","s":"it-l-c2-mus-8-slow"},
+{"es":"E purché non diventino un modo per rinviare la decisione di decenni.","ar":"وبشرط ماتبقاش طريقة لتأجيل القرار لعقود.","a":"it-l-c2-mus-9","s":"it-l-c2-mus-9-slow"}],
+"full":{"a":"it-l-c2-mus-full","s":"it-l-c2-mus-full-slow"},
+"qs":[
+{"q":"المشكلة العملية اللي طرحها الطرف التاني؟","opts":["الحفظ في متاحف مجهزة","السعر","التأمين"],"a":0,"why":"«non tutti i paesi hanno musei attrezzati»."},
+{"q":"الرد على الحجة دي إيه؟","opts":["تعاون تقني بدون احتفاظ دائم","منع الإعارة","بيع القطع"],"a":0,"why":"«si può collaborare tecnicamente senza trattenere le opere per sempre»."},
+{"q":"الشرط الأخير المطروح؟","opts":["الإعارة ماتبقاش تأجيل لعقود","موافقة اليونسكو","دفع تعويض"],"a":0,"why":"«purché non diventino un modo per rinviare la decisione di decenni»."}]},
+{"id":"it-l-c2-economia","title":"مقابلة: اقتصاد بلا نمو","lv":"C2","intro":"مقابلة مع اقتصادية عن فكرة «ما بعد النمو». مصطلحات اقتصادية دقيقة وجدل نظري.","lines":[
+{"es":"Quando parla di decrescita, non intende recessione.","ar":"لما بتتكلم عن «تراجع النمو»، مش المقصود كساد.","a":"it-l-c2-eco-1","s":"it-l-c2-eco-1-slow"},
+{"es":"Esatto: la recessione è subita, la decrescita è scelta.","ar":"بالظبط: الكساد بيتفرض عليك، أما تقليل النمو فاختيار.","a":"it-l-c2-eco-2","s":"it-l-c2-eco-2-slow"},
+{"es":"Ma senza crescita come si finanzia il welfare?","ar":"بس من غير نمو، الرعاية الاجتماعية بتتمول إزاي؟","a":"it-l-c2-eco-3","s":"it-l-c2-eco-3-slow"},
+{"es":"Redistribuendo meglio e riducendo i consumi superflui, non i servizi.","ar":"بإعادة توزيع أحسن وتقليل الاستهلاك الزايد، مش الخدمات.","a":"it-l-c2-eco-4","s":"it-l-c2-eco-4-slow"},
+{"es":"Sembra una posizione moralistica più che economica.","ar":"باين إنه موقف أخلاقي أكتر منه اقتصادي.","a":"it-l-c2-eco-5","s":"it-l-c2-eco-5-slow"},
+{"es":"È un obiezione seria, e in parte la accetto: i numeri da soli non bastano.","ar":"ده اعتراض جدي، وبقبله جزئيًا: الأرقام لوحدها مش كفاية.","a":"it-l-c2-eco-6","s":"it-l-c2-eco-6-slow"},
+{"es":"Però i numeri servono per dimostrare che è sostenibile.","ar":"بس الأرقام لازمة عشان تثبت إنه ممكن يستمر.","a":"it-l-c2-eco-7","s":"it-l-c2-eco-7-slow"},
+{"es":"Su questo c è un programma di ricerca, non ancora una prova.","ar":"في النقطة دي فيه برنامج بحث، مش دليل لسه.","a":"it-l-c2-eco-8","s":"it-l-c2-eco-8-slow"},
+{"es":"Allora conviene presentarla come ipotesi, non come modello.","ar":"يبقى الأفضل نقدمها كفرضية، مش كنموذج.","a":"it-l-c2-eco-9","s":"it-l-c2-eco-9-slow"}],
+"full":{"a":"it-l-c2-eco-full","s":"it-l-c2-eco-full-slow"},
+"qs":[
+{"q":"الفرق بين الكساد وتقليل النمو؟","opts":["الأول مفروض والتاني اختياري","الاتنين واحد","التاني أسرع"],"a":0,"why":"«la recessione è subita, la decrescita è scelta»."},
+{"q":"التمويل بيجي إزاي حسب كلامها؟","opts":["إعادة توزيع وتقليل استهلاك زايد","زيادة الضرائب","قروض خارجية"],"a":0,"why":"«Redistribuendo meglio e riducendo i consumi superflui»."},
+{"q":"اعترفت بإيه في الآخر؟","opts":["إنها فرضية مش نموذج مثبت","إن الفكرة فاشلة","إن الأرقام مش مهمة"],"a":0,"why":"«un programma di ricerca, non ancora una prova»."}]}
+]
