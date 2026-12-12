@@ -350,7 +350,7 @@ function startTest(){
 }
 /* ===== sections: listening, speaking, reading, writing, level tests ===== */
 var SECM={ready:{},loaded:false};
-function secLoad(cb){if(SECM.loaded)return cb();fetch('/en/data/sections.json').then(function(r){return r.json()}).then(function(j){SECM.ready=j||{};SECM.loaded=true;cb()}).catch(function(){SECM.loaded=true;cb()})}
+function secLoad(cb){if(SECM.loaded)return cb();fetch('/en/data/sections.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){SECM.ready=j||{};SECM.loaded=true;cb()}).catch(function(){SECM.loaded=true;cb()})}
 function secInfo(s){return (SECM.ready&&SECM.ready[s])||{}}
 function secReady(s){return !!(secInfo(s).levels&&secInfo(s).levels.length)}
 var SD={};
@@ -361,7 +361,7 @@ function loadSec(s,cb){
   lv.forEach(function(c){
     var k=s+'-'+c;
     if(SD[k]){res[c]=SD[k];return done()}
-    fetch('/en/data/'+k+'.json').then(function(r){return r.json()}).then(function(j){SD[k]=j;res[c]=j}).catch(function(){res[c]=[]}).then(done);
+    fetch('/en/data/'+k+'.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){SD[k]=j;res[c]=j}).catch(function(){res[c]=[]}).then(done);
   });
 }
 function soon(name){return '<h1>'+esc(name)+'</h1><p class="lead">القسم ده لسه بيتعمل، وهيتفتح أول ما يخلص. اللي مبني دلوقتي مفتوح كله.</p><p><a class="btn ghost" href="#map">شوف كل الدروس</a> <a class="btn ghost" href="#home">الرئيسية</a></p>'}
