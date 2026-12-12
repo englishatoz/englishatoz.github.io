@@ -104,7 +104,7 @@ window.V3=(function(){
     el.innerHTML='<div class="v3"><div class="v3bar"><a class="v3brand" href="/"><span class="mark">أ–ي</span><span>من الألف للياء</span></a>'+
       '<span class="grow"></span>'+themeBtn()+'</div>'+
       '<h1 class="v3h1">اختار لغتك</h1>'+
-      '<p class="v3sub">كل لغة قسم كامل لوحده: كلمات بصوت، قواعد، استماع، محادثة، واختبارات. كله مفتوح من أول زيارة ومن غير تسجيل.</p>'+
+      '<p class="v3sub">كل لغة قسم لوحده. اللي مبني فيها مفتوح من أول زيارة ومن غير تسجيل، واللي لسه مش مبني مكتوب إنه مش مبني.</p>'+
       '<figure class="v3hero"><img src="/assets/img/v3/hero.webp" alt="" width="1109" height="509"></figure>'+
       '<div id="v3body"><p class="v3sub" style="margin-top:20px">بيحمّل…</p></div></div>';
     fetch('/assets/data/v3-counts.json',{cache:'no-cache'}).then(function(r){return r.json()})
@@ -204,7 +204,7 @@ window.V3=(function(){
           '<span class="sc">'+(off?'لسه':ar(n)+' '+s.unit)+'</span></li>';
       }).join('')+'</ol>'+
 
-      '<div class="tip"><b>مش لازم تبدأ من الأول.</b> كل الأقسام مفتوحة، والترتيب ده بس أسرع طريق.</div>'+
+      '<div class="tip"><b>مش لازم تبدأ من الأول.</b> كل قسم مبني مفتوح، والترتيب ده بس أسرع طريق.</div>'+
     '</div>';
     return {html:html,after:function(){bindAudio(D.getElementById('app')||D.body)}};
   }

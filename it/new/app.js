@@ -234,7 +234,7 @@ pages.level=function(code){
   var wm=DB.wordsMeta&&DB.wordsMeta[code];
   if(DB.wordCount&&DB.wordCount[code]){
     h+='<div class="card"><b>كلمات المستوى: '+DB.wordCount[code]+' كلمة</b> <span class="note">(الرقم بيتحسب من ملف الكلمات نفسه، مش مكتوب بإيد)</span>';
-    if(wm&&wm.source)h+='<p class="note">المصدر: '+esc(wm.source.name)+(wm.source.officialItems?' · القائمة الرسمية فيها '+wm.source.officialItems+' مدخل':'')+' — <a href="'+esc(wm.source.url)+'" target="_blank" rel="noopener">الرابط الرسمي</a></p>';
+    if(wm&&wm.source)h+='<p class="note">المصدر: '+esc(wm.source.name)+(wm.source.officialItems?' · القائمة المرجعية فيها '+wm.source.officialItems+' مدخل':'')+' — <a href="'+esc(wm.source.url)+'" target="_blank" rel="noopener">المرجع</a></p>';
     var sp=DB.wordsSplit&&DB.wordsSplit[code];
     if(sp&&sp.freq&&wm&&wm.source&&wm.source.split){
       h+='<p class="note">منهم <b>'+sp.pcic+'</b> كلمة مطابقة لمخزون PCIC الرسمي، و<b>'+sp.freq+'</b> كلمة إضافية من برّه القائمة الرسمية، مرتبة بالأكثر استخداماً. العددين بيتحسبوا من الملف نفسه.</p>';
