@@ -13124,6 +13124,447 @@
      "exar": "هي بتغني كويس جدًا."
     }
    ]
+  },
+  {
+   "id": "b1-y-61",
+   "title": "كلمات B1 إضافية · 61",
+   "desc": "20 كلمة من مستوى B1 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "apron",
+     "pos": "اسم",
+     "ar": "مرَيَلة",
+     "ex": "He wears an apron when he cooks.",
+     "a": "apron",
+     "s": "he-wears-an-apron-when-he-cooks",
+     "pron": "إيبرون",
+     "exar": "هو بيلبس مرَيَلة وهو بيطبخ."
+    },
+    {
+     "es": "attic",
+     "pos": "اسم",
+     "ar": "سطح البيت",
+     "ex": "We keep old boxes in the attic.",
+     "a": "attic",
+     "s": "we-keep-old-boxes-in-the-attic",
+     "pron": "أتك",
+     "exar": "إحنا بنحط الكراتين القديمة في سطح البيت."
+    },
+    {
+     "es": "carton",
+     "pos": "اسم",
+     "ar": "علبة كرتون",
+     "ex": "We bought a carton of milk.",
+     "a": "carton",
+     "s": "we-bought-a-carton-of-milk",
+     "pron": "كارتون",
+     "exar": "إحنا اشترينا علبة كرتون لبن."
+    },
+    {
+     "es": "cork",
+     "pos": "اسم",
+     "ar": "فلين",
+     "ex": "He pulled the cork out of the bottle.",
+     "a": "cork",
+     "s": "he-pulled-the-cork-out-of-the-bottle",
+     "pron": "كورك",
+     "exar": "هو شد الفلينة من الزجاجة."
+    },
+    {
+     "es": "cradle",
+     "pos": "اسم",
+     "ar": "مهد",
+     "ex": "The baby slept in the cradle.",
+     "a": "cradle",
+     "s": "the-baby-slept-in-the-cradle",
+     "pron": "كريدل",
+     "exar": "البيبي نام في المهد."
+    },
+    {
+     "es": "eyelash",
+     "pos": "اسم",
+     "ar": "رمش",
+     "ex": "An eyelash fell on her cheek.",
+     "a": "eyelash",
+     "s": "an-eyelash-fell-on-her-cheek",
+     "pron": "آيلاش",
+     "exar": "رمش وقع على خدها."
+    },
+    {
+     "es": "flashlight",
+     "pos": "اسم",
+     "ar": "كشّاف",
+     "ex": "Take a flashlight; it's dark outside.",
+     "a": "flashlight",
+     "s": "take-a-flashlight-it-s-dark-outside",
+     "pron": "فلاش لايت",
+     "exar": "خد كشّاف، بره ضلمة."
+    },
+    {
+     "es": "foam",
+     "pos": "اسم",
+     "ar": "رغوة",
+     "ex": "The soap made a lot of foam.",
+     "a": "foam",
+     "s": "the-soap-made-a-lot-of-foam",
+     "pron": "فوم",
+     "exar": "الصابون عمل رغوة كتير."
+    },
+    {
+     "es": "germ",
+     "pos": "اسم",
+     "ar": "جرثومة",
+     "ex": "Wash your hands to kill germs.",
+     "a": "germ",
+     "s": "wash-your-hands-to-kill-germs",
+     "pron": "جِرم",
+     "exar": "اغسل إيديك عشان تقتل الجراثيم."
+    },
+    {
+     "es": "gravel",
+     "pos": "اسم",
+     "ar": "حصى",
+     "ex": "The path is covered with gravel.",
+     "a": "gravel",
+     "s": "the-path-is-covered-with-gravel",
+     "pron": "جرافل",
+     "exar": "الممشى مغطّى بالحصى."
+    },
+    {
+     "es": "gravy",
+     "pos": "اسم",
+     "ar": "صوص لحم",
+     "ex": "She poured gravy over the meat.",
+     "a": "gravy",
+     "s": "she-poured-gravy-over-the-meat",
+     "pron": "جريفي",
+     "exar": "هي حطت صوص اللحم على اللحمة."
+    },
+    {
+     "es": "jelly",
+     "pos": "اسم",
+     "ar": "جيلي",
+     "ex": "The children ate jelly for dessert.",
+     "a": "jelly",
+     "s": "the-children-ate-jelly-for-dessert",
+     "pron": "جيلي",
+     "exar": "الأطفال أكلوا جيلي كتحلية."
+    },
+    {
+     "es": "knot",
+     "pos": "اسم",
+     "ar": "عقدة",
+     "ex": "He tied the rope in a tight knot.",
+     "a": "knot",
+     "s": "he-tied-the-rope-in-a-tight-knot",
+     "pron": "نوت",
+     "exar": "هو ربط الحبل بعقدة محكمة."
+    },
+    {
+     "es": "lantern",
+     "pos": "اسم",
+     "ar": "فانوس",
+     "ex": "The lantern lit the whole tent.",
+     "a": "lantern",
+     "s": "the-lantern-lit-the-whole-tent",
+     "pron": "لانتِرن",
+     "exar": "الفانوس نوّر الخيمة كلها."
+    },
+    {
+     "es": "linen",
+     "pos": "اسم",
+     "ar": "كتان",
+     "ex": "The bed has clean linen.",
+     "a": "linen",
+     "s": "the-bed-has-clean-linen",
+     "pron": "لينِن",
+     "exar": "السرير فيه كتان نضيف."
+    },
+    {
+     "es": "lobster",
+     "pos": "اسم",
+     "ar": "استاكوزا",
+     "ex": "They ordered lobster at the beach.",
+     "a": "lobster",
+     "s": "they-ordered-lobster-at-the-beach",
+     "pron": "لوبستر",
+     "exar": "هم طلبوا استاكوزا على البحر."
+    },
+    {
+     "es": "magnet",
+     "pos": "اسم",
+     "ar": "مغناطيس",
+     "ex": "The magnet stuck to the fridge.",
+     "a": "magnet",
+     "s": "the-magnet-stuck-to-the-fridge",
+     "pron": "ماجنِت",
+     "exar": "المغناطيس لزق في التلاجة."
+    },
+    {
+     "es": "meadow",
+     "pos": "اسم",
+     "ar": "مرج",
+     "ex": "The cows walked across the meadow.",
+     "a": "meadow",
+     "s": "the-cows-walked-across-the-meadow",
+     "pron": "ميدو",
+     "exar": "البقر مشي في المرج."
+    },
+    {
+     "es": "moss",
+     "pos": "اسم",
+     "ar": "طحلب",
+     "ex": "Moss grows on the north side.",
+     "a": "moss",
+     "s": "moss-grows-on-the-north-side",
+     "pron": "موس",
+     "exar": "الطحلب بينمو في الجهة الشمالية."
+    },
+    {
+     "es": "muffin",
+     "pos": "اسم",
+     "ar": "كيك صغير",
+     "ex": "She baked blueberry muffins.",
+     "a": "muffin",
+     "s": "she-baked-blueberry-muffins",
+     "pron": "مفن",
+     "exar": "هي عملت كيك صغير بالبلوبيري."
+    }
+   ]
+  },
+  {
+   "id": "b1-y-62",
+   "title": "كلمات B1 إضافية · 62",
+   "desc": "20 كلمة من مستوى B1 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "oatmeal",
+     "pos": "اسم",
+     "ar": "شوفان",
+     "ex": "He eats oatmeal with honey.",
+     "a": "oatmeal",
+     "s": "he-eats-oatmeal-with-honey",
+     "pron": "أوتميل",
+     "exar": "هو بياكل شوفان بالعسل."
+    },
+    {
+     "es": "pickle",
+     "pos": "اسم",
+     "ar": "مخلل",
+     "ex": "They serve pickles with lunch.",
+     "a": "pickle",
+     "s": "they-serve-pickles-with-lunch",
+     "pron": "بيكل",
+     "exar": "هم بيقدّموا مخلل مع الغدا."
+    },
+    {
+     "es": "pier",
+     "pos": "اسم",
+     "ar": "رصيف بحري",
+     "ex": "We walked to the end of the pier.",
+     "a": "pier",
+     "s": "we-walked-to-the-end-of-the-pier",
+     "pron": "بير",
+     "exar": "إحنا مشينا لآخر الرصيف البحري."
+    },
+    {
+     "es": "plank",
+     "pos": "اسم",
+     "ar": "لوح خشب",
+     "ex": "He fixed a plank to the wall.",
+     "a": "plank",
+     "s": "he-fixed-a-plank-to-the-wall",
+     "pron": "بلانك",
+     "exar": "هو ثبّت لوح خشب على الحيطة."
+    },
+    {
+     "es": "plaster",
+     "pos": "اسم",
+     "ar": "جبس",
+     "ex": "The doctor put plaster on his leg.",
+     "a": "plaster",
+     "s": "the-doctor-put-plaster-on-his-leg",
+     "pron": "بلاستر",
+     "exar": "الدكتور حط جبس على رجله."
+    },
+    {
+     "es": "plum",
+     "pos": "اسم",
+     "ar": "برقوق",
+     "ex": "The plums are ripe now.",
+     "a": "plum",
+     "s": "the-plums-are-ripe-now",
+     "pron": "بلم",
+     "exar": "البرقوق مستوي دلوقتي."
+    },
+    {
+     "es": "pony",
+     "pos": "اسم",
+     "ar": "مهر صغير",
+     "ex": "The children rode a pony.",
+     "a": "pony",
+     "s": "the-children-rode-a-pony",
+     "pron": "بوني",
+     "exar": "الأطفال ركبوا مهر صغير."
+    },
+    {
+     "es": "porch",
+     "pos": "اسم",
+     "ar": "شرفة أمامية",
+     "ex": "They sat on the porch at night.",
+     "a": "porch",
+     "s": "they-sat-on-the-porch-at-night",
+     "pron": "بورتش",
+     "exar": "هم قعدوا في الشرفة الأمامية بالليل."
+    },
+    {
+     "es": "pouch",
+     "pos": "اسم",
+     "ar": "كيس صغير",
+     "ex": "He keeps his coins in a pouch.",
+     "a": "pouch",
+     "s": "he-keeps-his-coins-in-a-pouch",
+     "pron": "باوتش",
+     "exar": "هو بيحط فلوسه المعدنية في كيس صغير."
+    },
+    {
+     "es": "pumpkin",
+     "pos": "اسم",
+     "ar": "قرع عسلي",
+     "ex": "She made soup from pumpkin.",
+     "a": "pumpkin",
+     "s": "she-made-soup-from-pumpkin",
+     "pron": "بمبكن",
+     "exar": "هي عملت شوربة من القرع العسلي."
+    },
+    {
+     "es": "puppet",
+     "pos": "اسم",
+     "ar": "عرقلة",
+     "ex": "He moved the puppet with strings.",
+     "a": "puppet",
+     "s": "he-moved-the-puppet-with-strings",
+     "pron": "ببِت",
+     "exar": "هو حرّك العرقلة بخيوط."
+    },
+    {
+     "es": "quilt",
+     "pos": "اسم",
+     "ar": "لحاف",
+     "ex": "The quilt kept us warm.",
+     "a": "quilt",
+     "s": "the-quilt-kept-us-warm",
+     "pron": "كوِلت",
+     "exar": "اللحاف دفّانا."
+    },
+    {
+     "es": "rack",
+     "pos": "اسم",
+     "ar": "رف",
+     "ex": "Hang your coat on the rack.",
+     "a": "rack",
+     "s": "hang-your-coat-on-the-rack",
+     "pron": "راك",
+     "exar": "علّق بالطو على الرف."
+    },
+    {
+     "es": "rag",
+     "pos": "اسم",
+     "ar": "خرقة",
+     "ex": "He cleaned the car with an old rag.",
+     "a": "rag",
+     "s": "he-cleaned-the-car-with-an-old-rag",
+     "pron": "راج",
+     "exar": "هو نضّف العربية بخرقة قديمة."
+    },
+    {
+     "es": "ramp",
+     "pos": "اسم",
+     "ar": "منحدر",
+     "ex": "The ramp leads to the entrance.",
+     "a": "ramp",
+     "s": "the-ramp-leads-to-the-entrance",
+     "pron": "رامب",
+     "exar": "المنحدر بيوصّل للمدخل."
+    },
+    {
+     "es": "rat",
+     "pos": "اسم",
+     "ar": "فأر كبير",
+     "ex": "A rat ran across the street.",
+     "a": "rat",
+     "s": "a-rat-ran-across-the-street",
+     "pron": "رات",
+     "exar": "فأر كبير جري في الشارع."
+    },
+    {
+     "es": "ridge",
+     "pos": "اسم",
+     "ar": "حافة جبلية",
+     "ex": "We climbed along the ridge.",
+     "a": "ridge",
+     "s": "we-climbed-along-the-ridge",
+     "pron": "ريج",
+     "exar": "إحنا طلعنا على طول الحافة الجبلية."
+    },
+    {
+     "es": "robe",
+     "pos": "اسم",
+     "ar": "روب",
+     "ex": "He wore a robe after the shower.",
+     "a": "robe",
+     "s": "he-wore-a-robe-after-the-shower",
+     "pron": "روب",
+     "exar": "هو لبس روب بعد الدش."
+    },
+    {
+     "es": "rooster",
+     "pos": "اسم",
+     "ar": "ديك",
+     "ex": "The rooster wakes us at dawn.",
+     "a": "rooster",
+     "s": "the-rooster-wakes-us-at-dawn",
+     "pron": "روستر",
+     "exar": "الديك بيصحّينا الفجر."
+    },
+    {
+     "es": "saddle",
+     "pos": "اسم",
+     "ar": "سرج",
+     "ex": "He fixed the saddle on the horse.",
+     "a": "saddle",
+     "s": "he-fixed-the-saddle-on-the-horse",
+     "pron": "سادل",
+     "exar": "هو ثبّت السرج على الحصان."
+    }
+   ]
+  },
+  {
+   "id": "b1-y-63",
+   "title": "كلمات B1 إضافية · 63",
+   "desc": "2 كلمة من مستوى B1 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "seaweed",
+     "pos": "اسم",
+     "ar": "طحالب بحرية",
+     "ex": "Seaweed lay on the sand.",
+     "a": "seaweed",
+     "s": "seaweed-lay-on-the-sand",
+     "pron": "سيويد",
+     "exar": "طحالب بحرية كانت على الرمل."
+    },
+    {
+     "es": "shrimp",
+     "pos": "اسم",
+     "ar": "جمبري",
+     "ex": "The shrimp was fresh and sweet.",
+     "a": "shrimp",
+     "s": "the-shrimp-was-fresh-and-sweet",
+     "pron": "شريمب",
+     "exar": "الجمبري كان طازة وحلو."
+    }
+   ]
   }
  ]
 }
