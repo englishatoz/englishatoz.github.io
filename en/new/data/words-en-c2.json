@@ -16,7 +16,8 @@
      "ex": "The report shows a clear bias.",
      "a": "bias",
      "s": "the-report-shows-a-clear-bias",
-     "pron": "بايَس"
+     "pron": "بايَس",
+     "exar": "التقرير بيّن تحيّز واضح."
     },
     {
      "es": "blend",
@@ -25,7 +26,8 @@
      "ex": "This tea is a blend of three kinds.",
      "a": "blend",
      "s": "this-tea-is-a-blend-of-three-kinds",
-     "pron": "بلِند"
+     "pron": "بلِند",
+     "exar": "الشاي ده مزيج من تلات أنواع."
     },
     {
      "es": "combat",
@@ -34,7 +36,8 @@
      "ex": "He was injured in combat.",
      "a": "combat",
      "s": "he-was-injured-in-combat",
-     "pron": "كَمبات"
+     "pron": "كَمبات",
+     "exar": "اتصاب في القتال."
     },
     {
      "es": "core",
@@ -43,7 +46,8 @@
      "ex": "Reading is at the core of the course.",
      "a": "core",
      "s": "reading-is-at-the-core-of-the-course",
-     "pron": "كور"
+     "pron": "كور",
+     "exar": "القراية في قلب الكورس."
     },
     {
      "es": "dispute",
@@ -52,7 +56,8 @@
      "ex": "They had a dispute over the land.",
      "a": "dispute",
      "s": "they-had-a-dispute-over-the-land",
-     "pron": "دِسپيوت"
+     "pron": "دِسپيوت",
+     "exar": "كان بينهم خلاف على الأرض."
     },
     {
      "es": "drought",
@@ -61,7 +66,8 @@
      "ex": "The drought lasted three years.",
      "a": "drought",
      "s": "the-drought-lasted-three-years",
-     "pron": "دراوت"
+     "pron": "دراوت",
+     "exar": "الجفاف استمر تلات سنين."
     },
     {
      "es": "essence",
@@ -70,7 +76,8 @@
      "ex": "Trust is the essence of friendship.",
      "a": "essence",
      "s": "trust-is-the-essence-of-friendship",
-     "pron": "إسِنس"
+     "pron": "إسِنس",
+     "exar": "الثقة جوهر الصداقة."
     },
     {
      "es": "globe",
@@ -79,7 +86,8 @@
      "ex": "People around the globe watched the match.",
      "a": "globe",
      "s": "people-around-the-globe-watched-the-match",
-     "pron": "جلوب"
+     "pron": "جلوب",
+     "exar": "ناس حوالين الكرة الأرضية اتفرجوا على الماتش."
     },
     {
      "es": "heritage",
@@ -88,7 +96,8 @@
      "ex": "The old town is part of our heritage.",
      "a": "heritage",
      "s": "the-old-town-is-part-of-our-heritage",
-     "pron": "هِرِتِج"
+     "pron": "هِرِتِج",
+     "exar": "البلدة القديمة جزء من تراثنا."
     },
     {
      "es": "horizon",
@@ -97,7 +106,8 @@
      "ex": "The sun sank below the horizon.",
      "a": "horizon",
      "s": "the-sun-sank-below-the-horizon",
-     "pron": "هورايزِن"
+     "pron": "هورايزِن",
+     "exar": "الشمس غربت تحت الأفق."
     },
     {
      "es": "hypothesis",
@@ -106,7 +116,8 @@
      "ex": "The test supports our hypothesis.",
      "a": "hypothesis",
      "s": "the-test-supports-our-hypothesis",
-     "pron": "هايپوثِسِس"
+     "pron": "هايپوثِسِس",
+     "exar": "الاختبار بيدعم فرضيتنا."
     },
     {
      "es": "image",
@@ -114,7 +125,8 @@
      "ar": "صورة (سمعة)",
      "ex": "The company's image improved.",
      "a": "image",
-     "pron": "إمِج"
+     "pron": "إمِج",
+     "exar": "سمعة الشركة اتحسنت."
     },
     {
      "es": "impact",
@@ -123,7 +135,8 @@
      "ex": "The film had a big impact on me.",
      "a": "impact",
      "s": "the-film-had-a-big-impact-on-me",
-     "pron": "إمپاكت"
+     "pron": "إمپاكت",
+     "exar": "الفيلم كان ليه تأثير كبير عليّا."
     },
     {
      "es": "legislation",
@@ -132,7 +145,8 @@
      "ex": "New legislation protects tenants.",
      "a": "legislation",
      "s": "new-legislation-protects-tenants",
-     "pron": "لِجِسلِيشِن"
+     "pron": "لِجِسلِيشِن",
+     "exar": "تشريع جديد بيحمي المستأجرين."
     },
     {
      "es": "margin",
@@ -141,7 +155,8 @@
      "ex": "He won by a narrow margin.",
      "a": "margin",
      "s": "he-won-by-a-narrow-margin",
-     "pron": "مارجِن"
+     "pron": "مارجِن",
+     "exar": "كسب بفارق صغير."
     },
     {
      "es": "mission",
@@ -150,7 +165,8 @@
      "ex": "Their mission is to help poor families.",
      "a": "mission",
      "s": "their-mission-is-to-help-poor-families",
-     "pron": "مِشِن"
+     "pron": "مِشِن",
+     "exar": "مهمتهم إنهم يساعدوا العيلات الفقيرة."
     },
     {
      "es": "outline",
@@ -159,7 +175,8 @@
      "ex": "Write an outline before the essay.",
      "a": "outline",
      "s": "write-an-outline-before-the-essay",
-     "pron": "آوتلاين"
+     "pron": "آوتلاين",
+     "exar": "اكتب مخطط قبل المقال."
     },
     {
      "es": "output",
@@ -167,7 +184,8 @@
      "ar": "إنتاج",
      "ex": "The factory's output doubled.",
      "a": "output",
-     "pron": "أوتپوت"
+     "pron": "أوتپوت",
+     "exar": "إنتاج المصنع اتضاعف."
     },
     {
      "es": "pioneer",
@@ -176,7 +194,8 @@
      "ex": "She was a pioneer in this field.",
      "a": "pioneer",
      "s": "she-was-a-pioneer-in-this-field",
-     "pron": "پايَنير"
+     "pron": "پايَنير",
+     "exar": "كانت رائدة في المجال ده."
     },
     {
      "es": "pressure",
@@ -185,7 +204,8 @@
      "ex": "He works well under pressure.",
      "a": "pressure",
      "s": "he-works-well-under-pressure",
-     "pron": "پرِشَر"
+     "pron": "پرِشَر",
+     "exar": "بيشتغل كويس تحت ضغط."
     },
     {
      "es": "ritual",
@@ -194,7 +214,8 @@
      "ex": "Morning coffee is his ritual.",
      "a": "ritual",
      "s": "morning-coffee-is-his-ritual",
-     "pron": "رِتشُوَل"
+     "pron": "رِتشُوَل",
+     "exar": "قهوة الصبح طقس عنده."
     },
     {
      "es": "scenario",
@@ -203,7 +224,8 @@
      "ex": "Imagine a worst-case scenario.",
      "a": "scenario",
      "s": "imagine-a-worst-case-scenario",
-     "pron": "سِناريو"
+     "pron": "سِناريو",
+     "exar": "تخيل أسوأ سيناريو."
     }
    ]
   },
@@ -219,7 +241,8 @@
      "ex": "The accounts came under scrutiny.",
      "a": "scrutiny",
      "s": "the-accounts-came-under-scrutiny",
-     "pron": "سكروتِني"
+     "pron": "سكروتِني",
+     "exar": "الحسابات اتعرضت لتدقيق."
     },
     {
      "es": "sequence",
@@ -228,7 +251,8 @@
      "ex": "Put the pictures in the right sequence.",
      "a": "sequence",
      "s": "put-the-pictures-in-the-right-sequence",
-     "pron": "سيكوِنس"
+     "pron": "سيكوِنس",
+     "exar": "رتّب الصور بالتسلسل الصح."
     },
     {
      "es": "spectrum",
@@ -237,7 +261,8 @@
      "ex": "The party covers a wide spectrum of opinion.",
      "a": "spectrum",
      "s": "the-party-covers-a-wide-spectrum-of-opinion",
-     "pron": "سپِكترَم"
+     "pron": "سپِكترَم",
+     "exar": "الحزب بيغطي طيف واسع من الآراء."
     },
     {
      "es": "trait",
@@ -246,7 +271,8 @@
      "ex": "Patience is a useful trait.",
      "a": "trait",
      "s": "patience-is-a-useful-trait",
-     "pron": "تريت"
+     "pron": "تريت",
+     "exar": "الصبر سمة مفيدة."
     },
     {
      "es": "transition",
@@ -255,7 +281,8 @@
      "ex": "The transition to the new system was smooth.",
      "a": "transition",
      "s": "the-transition-to-the-new-system-was-smooth",
-     "pron": "ترانزِشِن"
+     "pron": "ترانزِشِن",
+     "exar": "الانتقال للنظام الجديد كان سلس."
     },
     {
      "es": "urge",
@@ -264,7 +291,8 @@
      "ex": "He felt an urge to call her.",
      "a": "urge",
      "s": "he-felt-an-urge-to-call-her",
-     "pron": "أرج"
+     "pron": "أرج",
+     "exar": "حس برغبة ملحّة إنه يتصل بيها."
     },
     {
      "es": "venture",
@@ -273,7 +301,8 @@
      "ex": "The new venture failed in a year.",
      "a": "venture",
      "s": "the-new-venture-failed-in-a-year",
-     "pron": "ڤِنتشَر"
+     "pron": "ڤِنتشَر",
+     "exar": "المشروع الجديد فشل في سنة."
     },
     {
      "es": "virtue",
@@ -282,7 +311,8 @@
      "ex": "Patience is a virtue.",
      "a": "virtue",
      "s": "patience-is-a-virtue",
-     "pron": "ڤِرتشو"
+     "pron": "ڤِرتشو",
+     "exar": "الصبر فضيلة."
     },
     {
      "es": "welfare",
@@ -291,7 +321,8 @@
      "ex": "The state looks after child welfare.",
      "a": "welfare",
      "s": "the-state-looks-after-child-welfare",
-     "pron": "وِلفير"
+     "pron": "وِلفير",
+     "exar": "الدولة بتراعي رعاية الطفل."
     },
     {
      "es": "workforce",
@@ -300,7 +331,8 @@
      "ex": "Half the workforce is under thirty.",
      "a": "workforce",
      "s": "half-the-workforce-is-under-thirty",
-     "pron": "ووركفورس"
+     "pron": "ووركفورس",
+     "exar": "نص العمالة تحت التلاتين."
     }
    ]
   },
@@ -316,7 +348,8 @@
      "ex": "The car accelerated on the highway.",
      "a": "accelerate",
      "s": "the-car-accelerated-on-the-highway",
-     "pron": "أَكْسِلَريت"
+     "pron": "أَكْسِلَريت",
+     "exar": "العربية سرّعت على الطريق السريع."
     },
     {
      "es": "accumulate",
@@ -325,7 +358,8 @@
      "ex": "Dust accumulates on the shelves.",
      "a": "accumulate",
      "s": "dust-accumulates-on-the-shelves",
-     "pron": "أَكيوميوليت"
+     "pron": "أَكيوميوليت",
+     "exar": "التراب بيتراكم على الرفوف."
     },
     {
      "es": "advocate",
@@ -334,7 +368,8 @@
      "ex": "She advocates free education.",
      "a": "advocate",
      "s": "she-advocates-free-education",
-     "pron": "أَدڤُكيت"
+     "pron": "أَدڤُكيت",
+     "exar": "هي بتطالب بتعليم مجاني."
     },
     {
      "es": "amend",
@@ -343,7 +378,8 @@
      "ex": "They amended the law last year.",
      "a": "amend",
      "s": "they-amended-the-law-last-year",
-     "pron": "أَمِند"
+     "pron": "أَمِند",
+     "exar": "عدّلوا القانون السنة اللي فاتت."
     },
     {
      "es": "assemble",
@@ -352,7 +388,8 @@
      "ex": "We assembled the table in an hour.",
      "a": "assemble",
      "s": "we-assembled-the-table-in-an-hour",
-     "pron": "أَسِمبِل"
+     "pron": "أَسِمبِل",
+     "exar": "جمّعنا الترابيزة في ساعة."
     },
     {
      "es": "bind",
@@ -361,7 +398,8 @@
      "ex": "The contract binds both sides.",
      "a": "bind",
      "s": "the-contract-binds-both-sides",
-     "pron": "بايند"
+     "pron": "بايند",
+     "exar": "العقد بيلزم الطرفين."
     },
     {
      "es": "commence",
@@ -370,7 +408,8 @@
      "ex": "The ceremony will commence at eight.",
      "a": "commence",
      "s": "the-ceremony-will-commence-at-eight",
-     "pron": "كَمِنس"
+     "pron": "كَمِنس",
+     "exar": "الحفل هيبدأ الساعة تمانية."
     },
     {
      "es": "confront",
@@ -379,7 +418,8 @@
      "ex": "She confronted him about the lie.",
      "a": "confront",
      "s": "she-confronted-him-about-the-lie",
-     "pron": "كَنفرَنت"
+     "pron": "كَنفرَنت",
+     "exar": "واجهته بالكذبة."
     },
     {
      "es": "diagnose",
@@ -388,7 +428,8 @@
      "ex": "The doctor diagnosed a chest infection.",
      "a": "diagnose",
      "s": "the-doctor-diagnosed-a-chest-infection",
-     "pron": "دايجنوز"
+     "pron": "دايجنوز",
+     "exar": "الدكتور شخّص التهاب في الصدر."
     },
     {
      "es": "disclose",
@@ -397,7 +438,8 @@
      "ex": "He refused to disclose his salary.",
      "a": "disclose",
      "s": "he-refused-to-disclose-his-salary",
-     "pron": "دِسكلوز"
+     "pron": "دِسكلوز",
+     "exar": "رفض يفصح عن مرتبه."
     },
     {
      "es": "embrace",
@@ -406,7 +448,8 @@
      "ex": "The school embraced the new method.",
      "a": "embrace",
      "s": "the-school-embraced-the-new-method",
-     "pron": "إمبريس"
+     "pron": "إمبريس",
+     "exar": "المدرسة تبنت الطريقة الجديدة."
     },
     {
      "es": "execute",
@@ -415,7 +458,8 @@
      "ex": "They executed the plan perfectly.",
      "a": "execute",
      "s": "they-executed-the-plan-perfectly",
-     "pron": "إكسِكيوت"
+     "pron": "إكسِكيوت",
+     "exar": "نفّذوا الخطة بشكل مثالي."
     },
     {
      "es": "imply",
@@ -424,7 +468,8 @@
      "ex": "Are you implying that I lied?",
      "a": "imply",
      "s": "are-you-implying-that-i-lied",
-     "pron": "إمپلاي"
+     "pron": "إمپلاي",
+     "exar": "بتوحي إن أنا كدبت؟"
     },
     {
      "es": "incorporate",
@@ -433,7 +478,8 @@
      "ex": "The design incorporates two screens.",
      "a": "incorporate",
      "s": "the-design-incorporates-two-screens",
-     "pron": "إنكورپَريت"
+     "pron": "إنكورپَريت",
+     "exar": "التصميم بيدمج شاشتين."
     },
     {
      "es": "inherit",
@@ -442,7 +488,8 @@
      "ex": "She inherited the house from her uncle.",
      "a": "inherit",
      "s": "she-inherited-the-house-from-her-uncle",
-     "pron": "إنهِرت"
+     "pron": "إنهِرت",
+     "exar": "ورث البيت من عمه."
     },
     {
      "es": "merge",
@@ -451,7 +498,8 @@
      "ex": "The two banks merged last year.",
      "a": "merge",
      "s": "the-two-banks-merged-last-year",
-     "pron": "مِرج"
+     "pron": "مِرج",
+     "exar": "البنكين اندمجوا السنة اللي فاتت."
     },
     {
      "es": "prompt",
@@ -460,7 +508,8 @@
      "ex": "The news prompted him to call.",
      "a": "prompt",
      "s": "the-news-prompted-him-to-call",
-     "pron": "پرُومپت"
+     "pron": "پرُومپت",
+     "exar": "الخبر دفعه إنه يتصل."
     },
     {
      "es": "reform",
@@ -469,7 +518,8 @@
      "ex": "The government promised to reform the system.",
      "a": "reform",
      "s": "the-government-promised-to-reform-the-system",
-     "pron": "رِفورم"
+     "pron": "رِفورم",
+     "exar": "الحكومة وعدت تصلح النظام."
     },
     {
      "es": "reinforce",
@@ -478,7 +528,8 @@
      "ex": "The results reinforce my idea.",
      "a": "reinforce",
      "s": "the-results-reinforce-my-idea",
-     "pron": "رِينفورس"
+     "pron": "رِينفورس",
+     "exar": "النتايج بتعزز فكرتي."
     },
     {
      "es": "relate",
@@ -487,7 +538,8 @@
      "ex": "The illness relates to his diet.",
      "a": "relate",
      "s": "the-illness-relates-to-his-diet",
-     "pron": "رِليت"
+     "pron": "رِليت",
+     "exar": "المرض مرتبط بأكله."
     },
     {
      "es": "render",
@@ -496,7 +548,8 @@
      "ex": "The accident rendered him unable to walk.",
      "a": "render",
      "s": "the-accident-rendered-him-unable-to-walk",
-     "pron": "رِندَر"
+     "pron": "رِندَر",
+     "exar": "الحادثة خلّته مش قادر يمشي."
     },
     {
      "es": "represent",
@@ -505,7 +558,8 @@
      "ex": "She represents our school in the competition.",
      "a": "represent",
      "s": "she-represents-our-school-in-the-competition",
-     "pron": "رِپرِزِنت"
+     "pron": "رِپرِزِنت",
+     "exar": "هي بتمثل مدرستنا في المسابقة."
     }
    ]
   },
@@ -521,7 +575,8 @@
      "ex": "The town retains its old charm.",
      "a": "retain",
      "s": "the-town-retains-its-old-charm",
-     "pron": "رِتين"
+     "pron": "رِتين",
+     "exar": "البلدة محتفظة بسحرها القديم."
     },
     {
      "es": "speculate",
@@ -530,7 +585,8 @@
      "ex": "People speculated about the reason.",
      "a": "speculate",
      "s": "people-speculated-about-the-reason",
-     "pron": "سپِكيوليت"
+     "pron": "سپِكيوليت",
+     "exar": "الناس اتكهنوا بالسبب."
     },
     {
      "es": "sustain",
@@ -539,7 +595,8 @@
      "ex": "The economy cannot sustain this growth.",
      "a": "sustain",
      "s": "the-economy-cannot-sustain-this-growth",
-     "pron": "سِستين"
+     "pron": "سِستين",
+     "exar": "الاقتصاد مش قادر يستحمل النمو ده."
     },
     {
      "es": "utter",
@@ -547,7 +604,8 @@
      "ar": "ينطق",
      "ex": "He didn't utter a word.",
      "a": "utter",
-     "pron": "أتَر"
+     "pron": "أتَر",
+     "exar": "مانطقش ولا كلمة."
     },
     {
      "es": "yield",
@@ -556,7 +614,8 @@
      "ex": "The farm yields two crops a year.",
      "a": "yield",
      "s": "the-farm-yields-two-crops-a-year",
-     "pron": "ييلد"
+     "pron": "ييلد",
+     "exar": "المزرعة بتدي محصولين في السنة."
     }
    ]
   },
@@ -572,7 +631,8 @@
      "ex": "Managers are accountable for the results.",
      "a": "accountable",
      "s": "managers-are-accountable-for-the-results",
-     "pron": "أَكاونتَبِل"
+     "pron": "أَكاونتَبِل",
+     "exar": "المديرين مسؤولين ومحاسَبين عن النتايج."
     },
     {
      "es": "ambiguous",
@@ -581,7 +641,8 @@
      "ex": "The instructions were ambiguous.",
      "a": "ambiguous",
      "s": "the-instructions-were-ambiguous",
-     "pron": "أمبِجيُوَس"
+     "pron": "أمبِجيُوَس",
+     "exar": "التعليمات كانت ملتبسة."
     },
     {
      "es": "desperate",
@@ -590,7 +651,8 @@
      "ex": "He was desperate for money.",
      "a": "desperate",
      "s": "he-was-desperate-for-money",
-     "pron": "دِسپَرِت"
+     "pron": "دِسپَرِت",
+     "exar": "كان محتاج فلوس بيأس."
     },
     {
      "es": "elaborate",
@@ -599,7 +661,8 @@
      "ex": "He gave an elaborate explanation.",
      "a": "elaborate",
      "s": "he-gave-an-elaborate-explanation",
-     "pron": "إلابَرِت"
+     "pron": "إلابَرِت",
+     "exar": "إدا شرح مفصل."
     },
     {
      "es": "ethical",
@@ -608,7 +671,8 @@
      "ex": "It is not ethical to share that data.",
      "a": "ethical",
      "s": "it-is-not-ethical-to-share-that-data",
-     "pron": "إثِكَل"
+     "pron": "إثِكَل",
+     "exar": "مش أخلاقي تشارك البيانات دي."
     },
     {
      "es": "fragile",
@@ -617,7 +681,8 @@
      "ex": "The glass is fragile.",
      "a": "fragile",
      "s": "the-glass-is-fragile",
-     "pron": "فراجايل"
+     "pron": "فراجايل",
+     "exar": "الكوباية رقيقة وقابلة للكسر."
     },
     {
      "es": "fundamental",
@@ -626,7 +691,8 @@
      "ex": "Water is a fundamental need.",
      "a": "fundamental",
      "s": "water-is-a-fundamental-need",
-     "pron": "فَندَمِنتَل"
+     "pron": "فَندَمِنتَل",
+     "exar": "المية حاجة أساسية."
     },
     {
      "es": "hollow",
@@ -635,7 +701,8 @@
      "ex": "The tree is hollow inside.",
      "a": "hollow",
      "s": "the-tree-is-hollow-inside",
-     "pron": "هولَو"
+     "pron": "هولَو",
+     "exar": "الشجرة مجوفة من جوه."
     },
     {
      "es": "humble",
@@ -644,7 +711,8 @@
      "ex": "He stayed humble after his success.",
      "a": "humble",
      "s": "he-stayed-humble-after-his-success",
-     "pron": "هَمبِل"
+     "pron": "هَمبِل",
+     "exar": "فضل متواضع بعد نجاحه."
     },
     {
      "es": "intimate",
@@ -653,7 +721,8 @@
      "ex": "They are intimate friends.",
      "a": "intimate",
      "s": "they-are-intimate-friends",
-     "pron": "إنتِمِت"
+     "pron": "إنتِمِت",
+     "exar": "هما أصحاب مقربين."
     },
     {
      "es": "parallel",
@@ -662,7 +731,8 @@
      "ex": "The two roads run parallel.",
      "a": "parallel",
      "s": "the-two-roads-run-parallel",
-     "pron": "پارَلِل"
+     "pron": "پارَلِل",
+     "exar": "الطريقين متوازيين."
     },
     {
      "es": "radical",
@@ -671,7 +741,8 @@
      "ex": "They made radical changes.",
      "a": "radical",
      "s": "they-made-radical-changes",
-     "pron": "رادِكَل"
+     "pron": "رادِكَل",
+     "exar": "عملوا تغييرات جذرية."
     },
     {
      "es": "subtle",
@@ -680,7 +751,8 @@
      "ex": "There is a subtle difference between them.",
      "a": "subtle",
      "s": "there-is-a-subtle-difference-between-them",
-     "pron": "سَتِل"
+     "pron": "سَتِل",
+     "exar": "فيه فرق خفي بينهم."
     },
     {
      "es": "underlying",
@@ -689,7 +761,8 @@
      "ex": "The underlying problem is money.",
      "a": "underlying",
      "s": "the-underlying-problem-is-money",
-     "pron": "أندَرلايينغ"
+     "pron": "أندَرلايينغ",
+     "exar": "المشكلة الكامنة هي الفلوس."
     },
     {
      "es": "vulnerable",
@@ -698,7 +771,8 @@
      "ex": "Old people are vulnerable to the heat.",
      "a": "vulnerable",
      "s": "old-people-are-vulnerable-to-the-heat",
-     "pron": "ڤَلنَرَبِل"
+     "pron": "ڤَلنَرَبِل",
+     "exar": "كبار السن معرضين للخطر من الحر."
     }
    ]
   },
@@ -714,7 +788,8 @@
      "ex": "He works hard, and his brother likewise.",
      "a": "likewise",
      "s": "he-works-hard-and-his-brother-likewise",
-     "pron": "لايكوايز"
+     "pron": "لايكوايز",
+     "exar": "هو بيشتغل بجد، وأخوه كذلك."
     }
    ]
   },
@@ -730,7 +805,8 @@
      "ex": "The accumulation of dust made the machine overheat.",
      "a": "accumulation",
      "s": "the-accumulation-of-dust-made-the-machine-overheat",
-     "pron": "أَكيوميوليشِن"
+     "pron": "أَكيوميوليشِن",
+     "exar": "تراكم التراب خلّى الماكينة تسخن."
     },
     {
      "es": "acre",
@@ -739,7 +815,8 @@
      "ex": "They grow olives on twenty acres of land.",
      "a": "acre",
      "s": "they-grow-olives-on-twenty-acres-of-land",
-     "pron": "إيكَر"
+     "pron": "إيكَر",
+     "exar": "بيزرعوا زيتون في عشرين فدان."
     },
     {
      "es": "adjacent",
@@ -748,7 +825,8 @@
      "ex": "Our office is in the building adjacent to the bank.",
      "a": "adjacent",
      "s": "our-office-is-in-the-building-adjacent-to-the-bank",
-     "pron": "أَجيسِنت"
+     "pron": "أَجيسِنت",
+     "exar": "مكتبنا في المبنى الملاصق للبنك."
     },
     {
      "es": "adolescent",
@@ -757,7 +835,8 @@
      "ex": "The clinic has a special service for adolescents.",
      "a": "adolescent",
      "s": "the-clinic-has-a-special-service-for-adolescents",
-     "pron": "أَدُولِسِنت"
+     "pron": "أَدُولِسِنت",
+     "exar": "العيادة فيها خدمة خاصة للمراهقين."
     },
     {
      "es": "adverse",
@@ -766,7 +845,8 @@
      "ex": "The drug can have adverse effects on the liver.",
      "a": "adverse",
      "s": "the-drug-can-have-adverse-effects-on-the-liver",
-     "pron": "أَدڤِرس"
+     "pron": "أَدڤِرس",
+     "exar": "الدوا ممكن يكون ليه تأثيرات سلبية على الكبد."
     },
     {
      "es": "albeit",
@@ -775,7 +855,8 @@
      "ex": "He agreed to help, albeit with little enthusiasm.",
      "a": "albeit",
      "s": "he-agreed-to-help-albeit-with-little-enthusiasm",
-     "pron": "أولبيت"
+     "pron": "أولبيت",
+     "exar": "وافق يساعد، مع إن حماسه كان قليل."
     },
     {
      "es": "allege",
@@ -784,7 +865,8 @@
      "ex": "The report alleges that money was paid to officials.",
      "a": "allege",
      "s": "the-report-alleges-that-money-was-paid-to-officials",
-     "pron": "أَلِج"
+     "pron": "أَلِج",
+     "exar": "التقرير بيزعم إن فلوس اتدفعت لمسؤولين."
     },
     {
      "es": "allegedly",
@@ -793,7 +875,8 @@
      "ex": "He allegedly left the country in June.",
      "a": "allegedly",
      "s": "he-allegedly-left-the-country-in-june",
-     "pron": "أَلِجِدلي"
+     "pron": "أَلِجِدلي",
+     "exar": "بيقال إنه ساب البلد في يونيو."
     },
     {
      "es": "alliance",
@@ -802,7 +885,8 @@
      "ex": "The two parties formed an alliance before the election.",
      "a": "alliance",
      "s": "the-two-parties-formed-an-alliance-before-the-election",
-     "pron": "أَلايَنس"
+     "pron": "أَلايَنس",
+     "exar": "الحزبين عملوا تحالف قبل الانتخابات."
     },
     {
      "es": "allied",
@@ -811,7 +895,8 @@
      "ex": "The allied forces met in Cairo.",
      "a": "allied",
      "s": "the-allied-forces-met-in-cairo",
-     "pron": "أَلايد"
+     "pron": "أَلايد",
+     "exar": "قوات الحلفاء اتقابلت في القاهرة."
     },
     {
      "es": "allocation",
@@ -820,7 +905,8 @@
      "ex": "The allocation of funds will be decided next week.",
      "a": "allocation",
      "s": "the-allocation-of-funds-will-be-decided-next-week",
-     "pron": "أَلُوكيشِن"
+     "pron": "أَلُوكيشِن",
+     "exar": "تخصيص الفلوس هيتقرر الأسبوع الجاي."
     },
     {
      "es": "ally",
@@ -829,7 +915,8 @@
      "ex": "Britain was a close ally of France in the war.",
      "a": "ally",
      "s": "britain-was-a-close-ally-of-france-in-the-war",
-     "pron": "أَلاي"
+     "pron": "أَلاي",
+     "exar": "بريطانيا كانت حليف قريب لفرنسا في الحرب."
     },
     {
      "es": "amendment",
@@ -838,7 +925,8 @@
      "ex": "Parliament passed an amendment to the tax law.",
      "a": "amendment",
      "s": "parliament-passed-an-amendment-to-the-tax-law",
-     "pron": "أَمِندمِنت"
+     "pron": "أَمِندمِنت",
+     "exar": "البرلمان عدّى تعديل على قانون الضرايب."
     },
     {
      "es": "analogy",
@@ -847,7 +935,8 @@
      "ex": "He explained the idea with an analogy about traffic.",
      "a": "analogy",
      "s": "he-explained-the-idea-with-an-analogy-about-traffic",
-     "pron": "أَنَلَجي"
+     "pron": "أَنَلَجي",
+     "exar": "شرح الفكرة بتشبيه عن المرور."
     },
     {
      "es": "anchor",
@@ -856,7 +945,8 @@
      "ex": "The boat dragged its anchor during the storm.",
      "a": "anchor",
      "s": "the-boat-dragged-its-anchor-during-the-storm",
-     "pron": "أنكَر"
+     "pron": "أنكَر",
+     "exar": "المركب جرف مرساته في العاصفة."
     },
     {
      "es": "animated",
@@ -865,7 +955,8 @@
      "ex": "The children watched an animated film.",
      "a": "animated",
      "s": "the-children-watched-an-animated-film",
-     "pron": "أنِميتِد"
+     "pron": "أنِميتِد",
+     "exar": "العيال اتفرجوا على فيلم رسوم متحركة."
     },
     {
      "es": "anonymous",
@@ -874,7 +965,8 @@
      "ex": "The gift came from an anonymous donor.",
      "a": "anonymous",
      "s": "the-gift-came-from-an-anonymous-donor",
-     "pron": "أنونِمَس"
+     "pron": "أنونِمَس",
+     "exar": "الهدية جت من متبرع مجهول."
     },
     {
      "es": "arbitrary",
@@ -883,7 +975,8 @@
      "ex": "The choice of date seemed arbitrary.",
      "a": "arbitrary",
      "s": "the-choice-of-date-seemed-arbitrary",
-     "pron": "أربِترَري"
+     "pron": "أربِترَري",
+     "exar": "اختيار التاريخ بان تعسفي."
     },
     {
      "es": "arch",
@@ -892,7 +985,8 @@
      "ex": "The bridge has three stone arches.",
      "a": "arch",
      "s": "the-bridge-has-three-stone-arches",
-     "pron": "آرتش"
+     "pron": "آرتش",
+     "exar": "الكوبري فيه تلات أقواس حجرية."
     },
     {
      "es": "aspiration",
@@ -901,7 +995,8 @@
      "ex": "Her aspiration is to study medicine abroad.",
      "a": "aspiration",
      "s": "her-aspiration-is-to-study-medicine-abroad",
-     "pron": "أَسپِريشِن"
+     "pron": "أَسپِريشِن",
+     "exar": "طموحها إنها تدرس طب برّه."
     },
     {
      "es": "assault",
@@ -910,7 +1005,8 @@
      "ex": "He was charged with assault after the fight.",
      "a": "assault",
      "s": "he-was-charged-with-assault-after-the-fight",
-     "pron": "أسولت"
+     "pron": "أسولت",
+     "exar": "اتهم بالاعتداء بعد الخناقة."
     },
     {
      "es": "assembly",
@@ -919,7 +1015,8 @@
      "ex": "The parts arrive for assembly on Monday.",
      "a": "assembly",
      "s": "the-parts-arrive-for-assembly-on-monday",
-     "pron": "أسِمبلي"
+     "pron": "أسِمبلي",
+     "exar": "القطع بتوصل للتجميع يوم الاتنين."
     }
    ]
   },
@@ -935,7 +1032,8 @@
      "ex": "She asserted that the figures were correct.",
      "a": "assert",
      "s": "she-asserted-that-the-figures-were-correct",
-     "pron": "أَسِرت"
+     "pron": "أَسِرت",
+     "exar": "أكدت إن الأرقام صح."
     },
     {
      "es": "astronomy",
@@ -944,7 +1042,8 @@
      "ex": "He studied astronomy at university.",
      "a": "astronomy",
      "s": "he-studied-astronomy-at-university",
-     "pron": "أَسترونومي"
+     "pron": "أَسترونومي",
+     "exar": "درس علم الفلك في الجامعة."
     },
     {
      "es": "attribute",
@@ -953,7 +1052,8 @@
      "ex": "Patience is an attribute every teacher needs.",
      "a": "attribute",
      "s": "patience-is-an-attribute-every-teacher-needs",
-     "pron": "أَترِبيوت"
+     "pron": "أَترِبيوت",
+     "exar": "الصبر سمة كل مدرس محتاجها."
     },
     {
      "es": "backing",
@@ -962,7 +1062,8 @@
      "ex": "The project has the backing of the city council.",
      "a": "backing",
      "s": "the-project-has-the-backing-of-the-city-council",
-     "pron": "باكينغ"
+     "pron": "باكينغ",
+     "exar": "المشروع ليه دعم من مجلس المدينة."
     },
     {
      "es": "barn",
@@ -971,7 +1072,8 @@
      "ex": "The hay is kept in the barn.",
      "a": "barn",
      "s": "the-hay-is-kept-in-the-barn",
-     "pron": "بارن"
+     "pron": "بارن",
+     "exar": "القش محفوظ في المخزن."
     },
     {
      "es": "bid",
@@ -979,7 +1081,8 @@
      "ar": "يحاول (يسعى)",
      "ex": "He bid to become the party's leader.",
      "a": "bid",
-     "pron": "بِد"
+     "pron": "بِد",
+     "exar": "سعى يبقى زعيم الحزب."
     },
     {
      "es": "bloody",
@@ -988,7 +1091,8 @@
      "ex": "The film has several bloody scenes.",
      "a": "bloody",
      "s": "the-film-has-several-bloody-scenes",
-     "pron": "بلَدي"
+     "pron": "بلَدي",
+     "exar": "الفيلم فيه مشاهد دموية كتير."
     },
     {
      "es": "bronze",
@@ -997,7 +1101,8 @@
      "ex": "She won bronze in the final.",
      "a": "bronze",
      "s": "she-won-bronze-in-the-final",
-     "pron": "برونز"
+     "pron": "برونز",
+     "exar": "كسبت برونز في النهائي."
     },
     {
      "es": "bundle",
@@ -1006,7 +1111,8 @@
      "ex": "He carried a bundle of newspapers.",
      "a": "bundle",
      "s": "he-carried-a-bundle-of-newspapers",
-     "pron": "بَندَل"
+     "pron": "بَندَل",
+     "exar": "شال ربطة جرانين."
     },
     {
      "es": "burial",
@@ -1015,7 +1121,8 @@
      "ex": "The burial took place in the village cemetery.",
      "a": "burial",
      "s": "the-burial-took-place-in-the-village-cemetery",
-     "pron": "بِريَل"
+     "pron": "بِريَل",
+     "exar": "الدفن كان في مقابر القرية."
     },
     {
      "es": "buzz",
@@ -1024,7 +1131,8 @@
      "ex": "The bees buzzed around the open window.",
      "a": "buzz",
      "s": "the-bees-buzzed-around-the-open-window",
-     "pron": "بَز"
+     "pron": "بَز",
+     "exar": "النحل كان بيزن حوالين الشباك المفتوح."
     },
     {
      "es": "calculated",
@@ -1033,7 +1141,8 @@
      "ex": "The move was a calculated risk.",
      "a": "calculated",
      "s": "the-move-was-a-calculated-risk",
-     "pron": "كالكيوليتِد"
+     "pron": "كالكيوليتِد",
+     "exar": "الخطوة كانت مجازفة محسوبة."
     },
     {
      "es": "capitalism",
@@ -1042,7 +1151,8 @@
      "ex": "The book compares capitalism with other systems.",
      "a": "capitalism",
      "s": "the-book-compares-capitalism-with-other-systems",
-     "pron": "كاپِتَلِزَم"
+     "pron": "كاپِتَلِزَم",
+     "exar": "الكتاب بيقارن الرأسمالية بأنظمة تانية."
     },
     {
      "es": "capitalist",
@@ -1051,7 +1161,8 @@
      "ex": "The country opened its markets to capitalist investors.",
      "a": "capitalist",
      "s": "the-country-opened-its-markets-to-capitalist-investors",
-     "pron": "كاپِتَلِست"
+     "pron": "كاپِتَلِست",
+     "exar": "البلد فتح أسواقه لمستثمرين رأسماليين."
     },
     {
      "es": "cargo",
@@ -1060,7 +1171,8 @@
      "ex": "The ship carries cargo between the two ports.",
      "a": "cargo",
      "s": "the-ship-carries-cargo-between-the-two-ports",
-     "pron": "كارجو"
+     "pron": "كارجو",
+     "exar": "المركب بيشيل حمولة بين الميناءين."
     },
     {
      "es": "carriage",
@@ -1069,7 +1181,8 @@
      "ex": "We sat in the last carriage of the train.",
      "a": "carriage",
      "s": "we-sat-in-the-last-carriage-of-the-train",
-     "pron": "كارِج"
+     "pron": "كارِج",
+     "exar": "قعدنا في آخر عربية في القطر."
     },
     {
      "es": "carve",
@@ -1078,7 +1191,8 @@
      "ex": "He carved a small bird out of wood.",
      "a": "carve",
      "s": "he-carved-a-small-bird-out-of-wood",
-     "pron": "كارڤ"
+     "pron": "كارڤ",
+     "exar": "نحت عصفورة صغيرة من الخشب."
     },
     {
      "es": "casualty",
@@ -1087,7 +1201,8 @@
      "ex": "The accident caused one casualty and several injuries.",
      "a": "casualty",
      "s": "the-accident-caused-one-casualty-and-several-injuries",
-     "pron": "كاجُوَلي"
+     "pron": "كاجُوَلي",
+     "exar": "الحادثة خلّفت ضحية واحدة وإصابات كتير."
     },
     {
      "es": "chancellor",
@@ -1096,7 +1211,8 @@
      "ex": "The chancellor opened the new building.",
      "a": "chancellor",
      "s": "the-chancellor-opened-the-new-building",
-     "pron": "تشانسِلَر"
+     "pron": "تشانسِلَر",
+     "exar": "المستشار افتتح المبنى الجديد."
     },
     {
      "es": "chapel",
@@ -1105,7 +1221,8 @@
      "ex": "They were married in a small chapel.",
      "a": "chapel",
      "s": "they-were-married-in-a-small-chapel",
-     "pron": "تشاپِل"
+     "pron": "تشاپِل",
+     "exar": "اتجوزوا في كنيسة صغيرة."
     },
     {
      "es": "chill",
@@ -1114,7 +1231,8 @@
      "ex": "Chill the soup in the fridge for an hour.",
      "a": "chill",
      "s": "chill-the-soup-in-the-fridge-for-an-hour",
-     "pron": "تشِل"
+     "pron": "تشِل",
+     "exar": "برّد الشوربة في التلاجة ساعة."
     },
     {
      "es": "chronic",
@@ -1123,7 +1241,8 @@
      "ex": "He suffers from chronic back pain.",
      "a": "chronic",
      "s": "he-suffers-from-chronic-back-pain",
-     "pron": "كرونِك"
+     "pron": "كرونِك",
+     "exar": "بيعاني من وجع مزمن في ضهره."
     }
    ]
   },
@@ -1139,7 +1258,8 @@
      "ex": "A loose wire broke the circuit.",
      "a": "circuit",
      "s": "a-loose-wire-broke-the-circuit",
-     "pron": "سِركِت"
+     "pron": "سِركِت",
+     "exar": "سلك مفكوك قطع الدائرة الكهربائية."
     },
     {
      "es": "circulation",
@@ -1148,7 +1268,8 @@
      "ex": "Exercise improves your blood circulation.",
      "a": "circulation",
      "s": "exercise-improves-your-blood-circulation",
-     "pron": "سِركيُوليشِن"
+     "pron": "سِركيُوليشِن",
+     "exar": "التمرين بيحسن الدورة الدموية."
     },
     {
      "es": "civilian",
@@ -1157,7 +1278,8 @@
      "ex": "The attack killed several civilians.",
      "a": "civilian",
      "s": "the-attack-killed-several-civilians",
-     "pron": "سِڤِليَن"
+     "pron": "سِڤِليَن",
+     "exar": "الهجوم قتل مدنيين كتير."
     },
     {
      "es": "clarity",
@@ -1166,7 +1288,8 @@
      "ex": "She explained the plan with great clarity.",
      "a": "clarity",
      "s": "she-explained-the-plan-with-great-clarity",
-     "pron": "كلارِتي"
+     "pron": "كلارِتي",
+     "exar": "شرحت الخطة بوضوح كبير."
     },
     {
      "es": "clash",
@@ -1175,7 +1298,8 @@
      "ex": "The two meetings clash, so I cannot attend both.",
      "a": "clash",
      "s": "the-two-meetings-clash-so-i-cannot-attend-both",
-     "pron": "كلاش"
+     "pron": "كلاش",
+     "exar": "الاجتماعين بيتعارضوا، فمش أقدر أحضر الاتنين."
     },
     {
      "es": "classification",
@@ -1184,7 +1308,8 @@
      "ex": "The classification of these plants took years.",
      "a": "classification",
      "s": "the-classification-of-these-plants-took-years",
-     "pron": "كلاسِفِكيشِن"
+     "pron": "كلاسِفِكيشِن",
+     "exar": "تصنيف النباتات دي خد سنين."
     },
     {
      "es": "cling",
@@ -1192,7 +1317,8 @@
      "ar": "يتشبث",
      "ex": "The child clung to her mother's hand.",
      "a": "cling",
-     "pron": "كلِنغ"
+     "pron": "كلِنغ",
+     "exar": "الطفل اتشبث بإيد أمه."
     },
     {
      "es": "closure",
@@ -1201,7 +1327,8 @@
      "ex": "The closure of the factory left many without work.",
      "a": "closure",
      "s": "the-closure-of-the-factory-left-many-without-work",
-     "pron": "كلوژَر"
+     "pron": "كلوژَر",
+     "exar": "إغلاق المصنع ساب ناس كتير من غير شغل."
     },
     {
      "es": "coincide",
@@ -1210,7 +1337,8 @@
      "ex": "The festival coincides with the school holidays.",
      "a": "coincide",
      "s": "the-festival-coincides-with-the-school-holidays",
-     "pron": "كوإنسايد"
+     "pron": "كوإنسايد",
+     "exar": "المهرجان بيتزامن مع أجازة المدرسة."
     },
     {
      "es": "commander",
@@ -1219,7 +1347,8 @@
      "ex": "The commander ordered the soldiers to withdraw.",
      "a": "commander",
      "s": "the-commander-ordered-the-soldiers-to-withdraw",
-     "pron": "كَماندَر"
+     "pron": "كَماندَر",
+     "exar": "القائد أمر العساكر ينسحبوا."
     },
     {
      "es": "committed",
@@ -1228,7 +1357,8 @@
      "ex": "The staff are committed to the project.",
      "a": "committed",
      "s": "the-staff-are-committed-to-the-project",
-     "pron": "كَمِتِد"
+     "pron": "كَمِتِد",
+     "exar": "الموظفين ملتزمين بالمشروع."
     },
     {
      "es": "complexity",
@@ -1237,7 +1367,8 @@
      "ex": "The complexity of the rules confuses new staff.",
      "a": "complexity",
      "s": "the-complexity-of-the-rules-confuses-new-staff",
-     "pron": "كَمپلِكسِتي"
+     "pron": "كَمپلِكسِتي",
+     "exar": "تعقيد القواعد بيلخبط الموظفين الجدد."
     },
     {
      "es": "complimentary",
@@ -1246,7 +1377,8 @@
      "ex": "The hotel offers a complimentary breakfast.",
      "a": "complimentary",
      "s": "the-hotel-offers-a-complimentary-breakfast",
-     "pron": "كومپلِمِنتَري"
+     "pron": "كومپلِمِنتَري",
+     "exar": "الفندق بيقدم فطار مجاني."
     },
     {
      "es": "conceal",
@@ -1255,7 +1387,8 @@
      "ex": "He concealed the letter under a pile of books.",
      "a": "conceal",
      "s": "he-concealed-the-letter-under-a-pile-of-books",
-     "pron": "كَنسيل"
+     "pron": "كَنسيل",
+     "exar": "خبّى الجواب تحت كومة كتب."
     },
     {
      "es": "concede",
@@ -1264,7 +1397,8 @@
      "ex": "She conceded that she had made a mistake.",
      "a": "concede",
      "s": "she-conceded-that-she-had-made-a-mistake",
-     "pron": "كَنسيد"
+     "pron": "كَنسيد",
+     "exar": "اعترفت إنها عملت غلطة."
     },
     {
      "es": "conceive",
@@ -1273,7 +1407,8 @@
      "ex": "I cannot conceive of a reason for his refusal.",
      "a": "conceive",
      "s": "i-cannot-conceive-of-a-reason-for-his-refusal",
-     "pron": "كَنسيڤ"
+     "pron": "كَنسيڤ",
+     "exar": "مش قادر أتخيل سبب لرفضه."
     },
     {
      "es": "concession",
@@ -1282,7 +1417,8 @@
      "ex": "Both sides made concessions to reach a deal.",
      "a": "concession",
      "s": "both-sides-made-concessions-to-reach-a-deal",
-     "pron": "كُنسِشِن"
+     "pron": "كُنسِشِن",
+     "exar": "الطرفين عملوا تنازلات عشان يوصلوا لاتفاق."
     },
     {
      "es": "condemn",
@@ -1291,7 +1427,8 @@
      "ex": "World leaders condemned the attack.",
      "a": "condemn",
      "s": "world-leaders-condemned-the-attack",
-     "pron": "كَندِم"
+     "pron": "كَندِم",
+     "exar": "قادة العالم أدانوا الهجوم."
     },
     {
      "es": "confine",
@@ -1300,7 +1437,8 @@
      "ex": "Please confine your comments to the main question.",
      "a": "confine",
      "s": "please-confine-your-comments-to-the-main-question",
-     "pron": "كَنفاين"
+     "pron": "كَنفاين",
+     "exar": "خلي تعليقاتك على السؤال الأساسي."
     },
     {
      "es": "confrontation",
@@ -1309,7 +1447,8 @@
      "ex": "A confrontation between the two groups was avoided.",
      "a": "confrontation",
      "s": "a-confrontation-between-the-two-groups-was-avoided",
-     "pron": "كَنفرَنتِيشِن"
+     "pron": "كَنفرَنتِيشِن",
+     "exar": "مواجهة بين المجموعتين اتمنعت."
     },
     {
      "es": "conscience",
@@ -1318,7 +1457,8 @@
      "ex": "He could not sleep because of his conscience.",
      "a": "conscience",
      "s": "he-could-not-sleep-because-of-his-conscience",
-     "pron": "كَنشِنس"
+     "pron": "كَنشِنس",
+     "exar": "مقدرش ينام بسبب ضميره."
     },
     {
      "es": "consecutive",
@@ -1327,7 +1467,8 @@
      "ex": "It rained for five consecutive days.",
      "a": "consecutive",
      "s": "it-rained-for-five-consecutive-days",
-     "pron": "كَنسِكيوتِڤ"
+     "pron": "كَنسِكيوتِڤ",
+     "exar": "المطر نزل خمس أيام متتالية."
     }
    ]
   },
@@ -1343,7 +1484,8 @@
      "ex": "The committee reached a consensus on the budget.",
      "a": "consensus",
      "s": "the-committee-reached-a-consensus-on-the-budget",
-     "pron": "كُنسِنسَس"
+     "pron": "كُنسِنسَس",
+     "exar": "اللجنة وصلت لتوافق على الميزانية."
     },
     {
      "es": "consistent",
@@ -1352,7 +1494,8 @@
      "ex": "His results have been consistent all year.",
      "a": "consistent",
      "s": "his-results-have-been-consistent-all-year",
-     "pron": "كَنسِستِنت"
+     "pron": "كَنسِستِنت",
+     "exar": "نتايجه ثابتة طول السنة."
     },
     {
      "es": "consistently",
@@ -1361,7 +1504,8 @@
      "ex": "She has consistently supported the project.",
      "a": "consistently",
      "s": "she-has-consistently-supported-the-project",
-     "pron": "كَنسِستِنتلي"
+     "pron": "كَنسِستِنتلي",
+     "exar": "هي دعمت المشروع بثبات."
     },
     {
      "es": "constitutional",
@@ -1370,7 +1514,8 @@
      "ex": "The court said the law was not constitutional.",
      "a": "constitutional",
      "s": "the-court-said-the-law-was-not-constitutional",
-     "pron": "كَنستِتيوشِنَل"
+     "pron": "كَنستِتيوشِنَل",
+     "exar": "المحكمة قالت إن القانون غير دستوري."
     },
     {
      "es": "constraint",
@@ -1379,7 +1524,8 @@
      "ex": "Time is the main constraint on this plan.",
      "a": "constraint",
      "s": "time-is-the-main-constraint-on-this-plan",
-     "pron": "كونسترينت"
+     "pron": "كونسترينت",
+     "exar": "الوقت هو القيد الأساسي في الخطة دي."
     },
     {
      "es": "consultation",
@@ -1388,7 +1534,8 @@
      "ex": "The plan was approved after public consultation.",
      "a": "consultation",
      "s": "the-plan-was-approved-after-public-consultation",
-     "pron": "كَنسَلتيشِن"
+     "pron": "كَنسَلتيشِن",
+     "exar": "الخطة اتوافقت عليها بعد تشاور عام."
     },
     {
      "es": "contemplate",
@@ -1397,7 +1544,8 @@
      "ex": "He is contemplating a move to another city.",
      "a": "contemplate",
      "s": "he-is-contemplating-a-move-to-another-city",
-     "pron": "كَنتِمپليت"
+     "pron": "كَنتِمپليت",
+     "exar": "بيفكر ينتقل لمدينة تانية."
     },
     {
      "es": "contempt",
@@ -1406,7 +1554,8 @@
      "ex": "She looked at the offer with contempt.",
      "a": "contempt",
      "s": "she-looked-at-the-offer-with-contempt",
-     "pron": "كَنتِمپت"
+     "pron": "كَنتِمپت",
+     "exar": "بصت للعرض باحتقار."
     },
     {
      "es": "continental",
@@ -1415,7 +1564,8 @@
      "ex": "The country has a continental climate.",
      "a": "continental",
      "s": "the-country-has-a-continental-climate",
-     "pron": "كَنتِنِنتَل"
+     "pron": "كَنتِنِنتَل",
+     "exar": "البلد جوّه قاري."
     },
     {
      "es": "continuity",
@@ -1424,7 +1574,8 @@
      "ex": "The plan gives continuity to the work.",
      "a": "continuity",
      "s": "the-plan-gives-continuity-to-the-work",
-     "pron": "كَنتِنيوِتي"
+     "pron": "كَنتِنيوِتي",
+     "exar": "الخطة بتدي استمرارية للشغل."
     },
     {
      "es": "conversion",
@@ -1433,7 +1584,8 @@
      "ex": "The conversion of the barn into a house took a year.",
      "a": "conversion",
      "s": "the-conversion-of-the-barn-into-a-house-took-a-year",
-     "pron": "كَنڤَرژِن"
+     "pron": "كَنڤَرژِن",
+     "exar": "تحويل المخزن لبيت خد سنة."
     },
     {
      "es": "convict",
@@ -1442,7 +1594,8 @@
      "ex": "He was convicted of fraud last year.",
      "a": "convict",
      "s": "he-was-convicted-of-fraud-last-year",
-     "pron": "كَنڤِكت"
+     "pron": "كَنڤِكت",
+     "exar": "اتأدان بالاحتيال السنة اللي فاتت."
     },
     {
      "es": "conviction",
@@ -1451,7 +1604,8 @@
      "ex": "She spoke with real conviction about the reform.",
      "a": "conviction",
      "s": "she-spoke-with-real-conviction-about-the-reform",
-     "pron": "كَنڤِكشِن"
+     "pron": "كَنڤِكشِن",
+     "exar": "اتكلمت بقناعة حقيقية عن الإصلاح."
     },
     {
      "es": "coral",
@@ -1460,7 +1614,8 @@
      "ex": "The reef is full of coral.",
      "a": "coral",
      "s": "the-reef-is-full-of-coral",
-     "pron": "كورَل"
+     "pron": "كورَل",
+     "exar": "الشعاب مليانة مرجان."
     },
     {
      "es": "corresponding",
@@ -1469,7 +1624,8 @@
      "ex": "Sales rose and the corresponding costs rose too.",
      "a": "corresponding",
      "s": "sales-rose-and-the-corresponding-costs-rose-too",
-     "pron": "كَرِسپُندينغ"
+     "pron": "كَرِسپُندينغ",
+     "exar": "المبيعات زادت والتكاليف المقابلة زادت كمان."
     },
     {
      "es": "counsel",
@@ -1478,7 +1634,8 @@
      "ex": "She counselled him to wait a month.",
      "a": "counsel",
      "s": "she-counselled-him-to-wait-a-month",
-     "pron": "كاونسِل"
+     "pron": "كاونسِل",
+     "exar": "نصحه يستنى شهر."
     },
     {
      "es": "counseling",
@@ -1487,7 +1644,8 @@
      "ex": "The clinic offers counseling for families.",
      "a": "counseling",
      "s": "the-clinic-offers-counseling-for-families",
-     "pron": "كاونسِلينغ"
+     "pron": "كاونسِلينغ",
+     "exar": "العيادة بتقدم إرشاد للعيلات."
     },
     {
      "es": "counselling",
@@ -1496,7 +1654,8 @@
      "ex": "The school offers counselling to students under stress.",
      "a": "counselling",
      "s": "the-school-offers-counselling-to-students-under-stress",
-     "pron": "كاونسِلينغ"
+     "pron": "كاونسِلينغ",
+     "exar": "المدرسة بتقدم دعم نفسي للطلبة اللي تحت ضغط."
     },
     {
      "es": "counsellor",
@@ -1505,7 +1664,8 @@
      "ex": "He sees a counsellor once a week.",
      "a": "counsellor",
      "s": "he-sees-a-counsellor-once-a-week",
-     "pron": "كاونسِلَر"
+     "pron": "كاونسِلَر",
+     "exar": "بيروح لأخصائي مرة في الأسبوع."
     },
     {
      "es": "coup",
@@ -1514,7 +1674,8 @@
      "ex": "The government fell after a military coup.",
      "a": "coup",
      "s": "the-government-fell-after-a-military-coup",
-     "pron": "كو"
+     "pron": "كو",
+     "exar": "الحكومة وقعت بعد انقلاب عسكري."
     },
     {
      "es": "credibility",
@@ -1522,7 +1683,8 @@
      "ar": "مصداقية",
      "ex": "The scandal damaged the newspaper's credibility.",
      "a": "credibility",
-     "pron": "كرِدَبِلِتي"
+     "pron": "كرِدَبِلِتي",
+     "exar": "الفضيحة ضرّت مصداقية الجريدة."
     },
     {
      "es": "creep",
@@ -1531,7 +1693,8 @@
      "ex": "A cat crept along the top of the wall.",
      "a": "creep",
      "s": "a-cat-crept-along-the-top-of-the-wall",
-     "pron": "كريپ"
+     "pron": "كريپ",
+     "exar": "قطة اتسللت على قمة الحيطة."
     }
    ]
   },
@@ -1547,7 +1710,8 @@
      "ex": "The price of crude oil fell sharply.",
      "a": "crude",
      "s": "the-price-of-crude-oil-fell-sharply",
-     "pron": "كرود"
+     "pron": "كرود",
+     "exar": "سعر البترول الخام نزل بشدة."
     },
     {
      "es": "crush",
@@ -1556,7 +1720,8 @@
      "ex": "The machine crushes the stones into powder.",
      "a": "crush",
      "s": "the-machine-crushes-the-stones-into-powder",
-     "pron": "كرَش"
+     "pron": "كرَش",
+     "exar": "الماكينة بتسحق الحجارة لبودرة."
     },
     {
      "es": "crystal",
@@ -1565,7 +1730,8 @@
      "ex": "The glass is cut like crystal.",
      "a": "crystal",
      "s": "the-glass-is-cut-like-crystal",
-     "pron": "كرِستَل"
+     "pron": "كرِستَل",
+     "exar": "الكوباية مقطوعة زي الكريستال."
     },
     {
      "es": "custody",
@@ -1574,7 +1740,8 @@
      "ex": "The mother was given custody of the children.",
      "a": "custody",
      "s": "the-mother-was-given-custody-of-the-children",
-     "pron": "كستودي"
+     "pron": "كستودي",
+     "exar": "الأم خدت حضانة العيال."
     },
     {
      "es": "deem",
@@ -1583,7 +1750,8 @@
      "ex": "The request was deemed unnecessary.",
      "a": "deem",
      "s": "the-request-was-deemed-unnecessary",
-     "pron": "ديم"
+     "pron": "ديم",
+     "exar": "الطلب اعتبروه غير ضروري."
     },
     {
      "es": "defensive",
@@ -1592,7 +1760,8 @@
      "ex": "He became defensive when I asked about the money.",
      "a": "defensive",
      "s": "he-became-defensive-when-i-asked-about-the-money",
-     "pron": "دِفِنسِڤ"
+     "pron": "دِفِنسِڤ",
+     "exar": "بقى دفاعي لما سألته عن الفلوس."
     },
     {
      "es": "defy",
@@ -1601,7 +1770,8 @@
      "ex": "The workers defied the order and stayed at home.",
      "a": "defy",
      "s": "the-workers-defied-the-order-and-stayed-at-home",
-     "pron": "دِفاي"
+     "pron": "دِفاي",
+     "exar": "العمال تحدوا الأمر وفضلوا في بيوتهم."
     },
     {
      "es": "delegation",
@@ -1610,7 +1780,8 @@
      "ex": "A trade delegation arrived from Japan.",
      "a": "delegation",
      "s": "a-trade-delegation-arrived-from-japan",
-     "pron": "دِلِجِيشِن"
+     "pron": "دِلِجِيشِن",
+     "exar": "وصل وفد تجاري من اليابان."
     },
     {
      "es": "denial",
@@ -1619,7 +1790,8 @@
      "ex": "His denial of the charges did not convince anyone.",
      "a": "denial",
      "s": "his-denial-of-the-charges-did-not-convince-anyone",
-     "pron": "دِنايَل"
+     "pron": "دِنايَل",
+     "exar": "نكره للتهم مقنعش حد."
     },
     {
      "es": "dependence",
@@ -1627,7 +1799,8 @@
      "ar": "اعتماد (تبعية)",
      "ex": "The country's dependence on oil is a risk.",
      "a": "dependence",
-     "pron": "دِپِندِنس"
+     "pron": "دِپِندِنس",
+     "exar": "اعتماد البلد على البترول خطر."
     },
     {
      "es": "depict",
@@ -1636,7 +1809,8 @@
      "ex": "The painting depicts a busy harbour at dawn.",
      "a": "depict",
      "s": "the-painting-depicts-a-busy-harbour-at-dawn",
-     "pron": "دِپِكت"
+     "pron": "دِپِكت",
+     "exar": "اللوحة بتصور ميناء مزدحم وقت الفجر."
     },
     {
      "es": "devastating",
@@ -1645,7 +1819,8 @@
      "ex": "The flood had a devastating effect on the village.",
      "a": "devastating",
      "s": "the-flood-had-a-devastating-effect-on-the-village",
-     "pron": "دِڤَستيتينغ"
+     "pron": "دِڤَستيتينغ",
+     "exar": "الفيضان كان ليه تأثير مدمر على القرية."
     },
     {
      "es": "devise",
@@ -1654,7 +1829,8 @@
      "ex": "They devised a simple system to track the money.",
      "a": "devise",
      "s": "they-devised-a-simple-system-to-track-the-money",
-     "pron": "دِڤايز"
+     "pron": "دِڤايز",
+     "exar": "ابتكروا نظام بسيط لمتابعة الفلوس."
     },
     {
      "es": "diagnosis",
@@ -1663,7 +1839,8 @@
      "ex": "The diagnosis took several weeks.",
      "a": "diagnosis",
      "s": "the-diagnosis-took-several-weeks",
-     "pron": "دايَغنوسِس"
+     "pron": "دايَغنوسِس",
+     "exar": "التشخيص خد كام أسبوع."
     },
     {
      "es": "dice",
@@ -1672,7 +1849,8 @@
      "ex": "Roll the dice to start the game.",
      "a": "dice",
      "s": "roll-the-dice-to-start-the-game",
-     "pron": "دايس"
+     "pron": "دايس",
+     "exar": "ارمي الزهر عشان تبدأ اللعبة."
     },
     {
      "es": "dignity",
@@ -1681,7 +1859,8 @@
      "ex": "He faced his illness with dignity.",
      "a": "dignity",
      "s": "he-faced-his-illness-with-dignity",
-     "pron": "ديجنِتي"
+     "pron": "ديجنِتي",
+     "exar": "واجه مرضه بكرامة."
     },
     {
      "es": "dim",
@@ -1690,7 +1869,8 @@
      "ex": "The room was dim and quiet.",
      "a": "dim",
      "s": "the-room-was-dim-and-quiet",
-     "pron": "دِم"
+     "pron": "دِم",
+     "exar": "الأوضة كانت خافتة وهادية."
     },
     {
      "es": "discretion",
@@ -1699,7 +1879,8 @@
      "ex": "Use your discretion about how much to tell them.",
      "a": "discretion",
      "s": "use-your-discretion-about-how-much-to-tell-them",
-     "pron": "دِسكرِشِن"
+     "pron": "دِسكرِشِن",
+     "exar": "استخدم تقديرك في قد إيه تقولهم."
     },
     {
      "es": "disorder",
@@ -1708,7 +1889,8 @@
      "ex": "He has a sleep disorder.",
      "a": "disorder",
      "s": "he-has-a-sleep-disorder",
-     "pron": "دِسوردَر"
+     "pron": "دِسوردَر",
+     "exar": "عنده اضطراب في النوم."
     },
     {
      "es": "disposition",
@@ -1717,7 +1899,8 @@
      "ex": "He has a calm disposition.",
      "a": "disposition",
      "s": "he-has-a-calm-disposition",
-     "pron": "دِسپُزِشِن"
+     "pron": "دِسپُزِشِن",
+     "exar": "عنده مزاج هادي."
     },
     {
      "es": "dissolve",
@@ -1726,7 +1909,8 @@
      "ex": "Stir the sugar until it dissolves.",
      "a": "dissolve",
      "s": "stir-the-sugar-until-it-dissolves",
-     "pron": "دِزولڤ"
+     "pron": "دِزولڤ",
+     "exar": "حرّك السكر لحد ما يذوب."
     },
     {
      "es": "disturbing",
@@ -1735,7 +1919,8 @@
      "ex": "The report contains disturbing details.",
      "a": "disturbing",
      "s": "the-report-contains-disturbing-details",
-     "pron": "دِستَربينغ"
+     "pron": "دِستَربينغ",
+     "exar": "التقرير فيه تفاصيل مقلقة."
     }
    ]
   },
@@ -1751,7 +1936,8 @@
      "ex": "Traffic was diverted through the side streets.",
      "a": "divert",
      "s": "traffic-was-diverted-through-the-side-streets",
-     "pron": "دِڤِرت"
+     "pron": "دِڤِرت",
+     "exar": "المرور اتحوّل في الشوارع الجانبية."
     },
     {
      "es": "dna",
@@ -1760,7 +1946,8 @@
      "ex": "The DNA test proved the relationship.",
      "a": "dna",
      "s": "the-dna-test-proved-the-relationship",
-     "pron": "دي إن إيه"
+     "pron": "دي إن إيه",
+     "exar": "تحليل DNA أثبت القرابة."
     },
     {
      "es": "dominance",
@@ -1768,7 +1955,8 @@
      "ar": "سيطرة",
      "ex": "The team's dominance in the league lasted a decade.",
      "a": "dominance",
-     "pron": "دُمِنَنس"
+     "pron": "دُمِنَنس",
+     "exar": "سيطرة الفريق على الدوري استمرت عشر سنين."
     },
     {
      "es": "donor",
@@ -1777,7 +1965,8 @@
      "ex": "The hospital needs more blood donors.",
      "a": "donor",
      "s": "the-hospital-needs-more-blood-donors",
-     "pron": "دونَر"
+     "pron": "دونَر",
+     "exar": "المستشفى محتاج متبرعين بالدم أكتر."
     },
     {
      "es": "doom",
@@ -1786,7 +1975,8 @@
      "ex": "The film is about the doom of the city.",
      "a": "doom",
      "s": "the-film-is-about-the-doom-of-the-city",
-     "pron": "دوم"
+     "pron": "دوم",
+     "exar": "الفيلم عن هلاك المدينة."
     },
     {
      "es": "drain",
@@ -1795,7 +1985,8 @@
      "ex": "Drain the rice and leave it to cool.",
      "a": "drain",
      "s": "drain-the-rice-and-leave-it-to-cool",
-     "pron": "درين"
+     "pron": "درين",
+     "exar": "صفّي الرز وسيبه يبرد."
     },
     {
      "es": "drift",
@@ -1804,7 +1995,8 @@
      "ex": "The boat drifted away from the shore.",
      "a": "drift",
      "s": "the-boat-drifted-away-from-the-shore",
-     "pron": "درِفت"
+     "pron": "درِفت",
+     "exar": "المركب انجرفت بعيد عن الشط."
     },
     {
      "es": "dump",
@@ -1813,7 +2005,8 @@
      "ex": "They dumped the rubbish by the side of the road.",
      "a": "dump",
      "s": "they-dumped-the-rubbish-by-the-side-of-the-road",
-     "pron": "دَمپ"
+     "pron": "دَمپ",
+     "exar": "رموا الزبالة على جنب الطريق."
     },
     {
      "es": "echo",
@@ -1822,7 +2015,8 @@
      "ex": "The echo of his voice filled the hall.",
      "a": "echo",
      "s": "the-echo-of-his-voice-filled-the-hall",
-     "pron": "إكو"
+     "pron": "إكو",
+     "exar": "صدى صوته ملا القاعة."
     },
     {
      "es": "elimination",
@@ -1831,7 +2025,8 @@
      "ex": "The team faces elimination tonight.",
      "a": "elimination",
      "s": "the-team-faces-elimination-tonight",
-     "pron": "إلِمِنِيشِن"
+     "pron": "إلِمِنِيشِن",
+     "exar": "الفريق مهدد بالإقصاء الليلة."
     },
     {
      "es": "embody",
@@ -1840,7 +2035,8 @@
      "ex": "The building embodies the spirit of the old city.",
      "a": "embody",
      "s": "the-building-embodies-the-spirit-of-the-old-city",
-     "pron": "إمبُدي"
+     "pron": "إمبُدي",
+     "exar": "المبنى بيجسد روح المدينة القديمة."
     },
     {
      "es": "empirical",
@@ -1849,7 +2045,8 @@
      "ex": "The claim needs empirical support.",
      "a": "empirical",
      "s": "the-claim-needs-empirical-support",
-     "pron": "إمپِرِكَل"
+     "pron": "إمپِرِكَل",
+     "exar": "الادعاء محتاج دعم تجريبي."
     },
     {
      "es": "endorse",
@@ -1858,7 +2055,8 @@
      "ex": "Two doctors endorsed the new treatment.",
      "a": "endorse",
      "s": "two-doctors-endorsed-the-new-treatment",
-     "pron": "إندورس"
+     "pron": "إندورس",
+     "exar": "دكتورين أيّدوا العلاج الجديد."
     },
     {
      "es": "entity",
@@ -1867,7 +2065,8 @@
      "ex": "The two companies remain separate legal entities.",
      "a": "entity",
      "s": "the-two-companies-remain-separate-legal-entities",
-     "pron": "إنتِتي"
+     "pron": "إنتِتي",
+     "exar": "الشركتين لسه كيانات قانونية منفصلة."
     },
     {
      "es": "erupt",
@@ -1876,7 +2075,8 @@
      "ex": "The volcano erupted after months of warning.",
      "a": "erupt",
      "s": "the-volcano-erupted-after-months-of-warning",
-     "pron": "إرَپت"
+     "pron": "إرَپت",
+     "exar": "البركان ثار بعد شهور من الإنذار."
     },
     {
      "es": "ethic",
@@ -1885,7 +2085,8 @@
      "ex": "A strong work ethic runs in that family.",
      "a": "ethic",
      "s": "a-strong-work-ethic-runs-in-that-family",
-     "pron": "إثِك"
+     "pron": "إثِك",
+     "exar": "أخلاق عمل قوية موروثة في العيلة دي."
     },
     {
      "es": "excel",
@@ -1894,7 +2095,8 @@
      "ex": "She excels at mathematics.",
      "a": "excel",
      "s": "she-excels-at-mathematics",
-     "pron": "إكسِل"
+     "pron": "إكسِل",
+     "exar": "هي بتتفوق في الرياضة."
     },
     {
      "es": "exile",
@@ -1903,7 +2105,8 @@
      "ex": "He spent ten years in exile in Paris.",
      "a": "exile",
      "s": "he-spent-ten-years-in-exile-in-paris",
-     "pron": "إجزايل"
+     "pron": "إجزايل",
+     "exar": "قضى عشر سنين في منفى في باريس."
     },
     {
      "es": "expenditure",
@@ -1912,7 +2115,8 @@
      "ex": "Public expenditure on health has increased.",
      "a": "expenditure",
      "s": "public-expenditure-on-health-has-increased",
-     "pron": "إكسپِندِتشَر"
+     "pron": "إكسپِندِتشَر",
+     "exar": "الإنفاق العام على الصحة زاد."
     },
     {
      "es": "experimental",
@@ -1921,7 +2125,8 @@
      "ex": "The treatment is still at an experimental stage.",
      "a": "experimental",
      "s": "the-treatment-is-still-at-an-experimental-stage",
-     "pron": "إكسپِرِمِنتَل"
+     "pron": "إكسپِرِمِنتَل",
+     "exar": "العلاج لسه في مرحلة تجريبية."
     },
     {
      "es": "expire",
@@ -1930,7 +2135,8 @@
      "ex": "Your passport expires next March.",
      "a": "expire",
      "s": "your-passport-expires-next-march",
-     "pron": "إكسپاير"
+     "pron": "إكسپاير",
+     "exar": "جواز سفرك بينتهي في مارس الجاي."
     },
     {
      "es": "explicit",
@@ -1939,7 +2145,8 @@
      "ex": "She gave explicit instructions about what to buy.",
      "a": "explicit",
      "s": "she-gave-explicit-instructions-about-what-to-buy",
-     "pron": "إكسپلِسِت"
+     "pron": "إكسپلِسِت",
+     "exar": "إدت تعليمات صريحة عن اللي تشتريه."
     }
    ]
   },
@@ -1955,7 +2162,8 @@
      "ex": "The gas is highly explosive.",
      "a": "explosive",
      "s": "the-gas-is-highly-explosive",
-     "pron": "إكسپلوسِڤ"
+     "pron": "إكسپلوسِڤ",
+     "exar": "الغاز ده شديد الانفجار."
     },
     {
      "es": "extremist",
@@ -1964,7 +2172,8 @@
      "ex": "The group was banned as an extremist organisation.",
      "a": "extremist",
      "s": "the-group-was-banned-as-an-extremist-organisation",
-     "pron": "إكستريمِست"
+     "pron": "إكستريمِست",
+     "exar": "الجماعة اتحظرت كمنظمة متطرفة."
     },
     {
      "es": "facial",
@@ -1973,7 +2182,8 @@
      "ex": "The cream is for facial use only.",
      "a": "facial",
      "s": "the-cream-is-for-facial-use-only",
-     "pron": "فيشَل"
+     "pron": "فيشَل",
+     "exar": "الكريم للاستخدام على الوش بس."
     },
     {
      "es": "fake",
@@ -1982,7 +2192,8 @@
      "ex": "The watch was a cheap fake.",
      "a": "fake",
      "s": "the-watch-was-a-cheap-fake",
-     "pron": "فيك"
+     "pron": "فيك",
+     "exar": "الساعة كانت تقليد رخيص."
     },
     {
      "es": "feat",
@@ -1991,7 +2202,8 @@
      "ex": "Climbing the wall was a real feat.",
      "a": "feat",
      "s": "climbing-the-wall-was-a-real-feat",
-     "pron": "فيت"
+     "pron": "فيت",
+     "exar": "طلوع الحيطة كان إنجاز حقيقي."
     },
     {
      "es": "filter",
@@ -2000,7 +2212,8 @@
      "ex": "Change the water filter every six months.",
      "a": "filter",
      "s": "change-the-water-filter-every-six-months",
-     "pron": "فِلتَر"
+     "pron": "فِلتَر",
+     "exar": "غيّر فلتر الماية كل ست شهور."
     },
     {
      "es": "finite",
@@ -2009,7 +2222,8 @@
      "ex": "We have a finite amount of time.",
      "a": "finite",
      "s": "we-have-a-finite-amount-of-time",
-     "pron": "فاينايت"
+     "pron": "فاينايت",
+     "exar": "عندنا وقت محدود."
     },
     {
      "es": "fireplace",
@@ -2018,7 +2232,8 @@
      "ex": "They sat by the fireplace.",
      "a": "fireplace",
      "s": "they-sat-by-the-fireplace",
-     "pron": "فايَرپليس"
+     "pron": "فايَرپليس",
+     "exar": "قعدوا جنب المدفأة."
     },
     {
      "es": "fist",
@@ -2027,7 +2242,8 @@
      "ex": "He hit the table with his fist.",
      "a": "fist",
      "s": "he-hit-the-table-with-his-fist",
-     "pron": "فِست"
+     "pron": "فِست",
+     "exar": "خبط الترابيزة بقبضته."
     },
     {
      "es": "flawed",
@@ -2036,7 +2252,8 @@
      "ex": "The study is flawed because the sample was too small.",
      "a": "flawed",
      "s": "the-study-is-flawed-because-the-sample-was-too-small",
-     "pron": "فلود"
+     "pron": "فلود",
+     "exar": "الدراسة فيها عيب لأن العينة كانت صغيرة."
     },
     {
      "es": "flesh",
@@ -2045,7 +2262,8 @@
      "ex": "The knife cut through the flesh of the fruit.",
      "a": "flesh",
      "s": "the-knife-cut-through-the-flesh-of-the-fruit",
-     "pron": "فلِش"
+     "pron": "فلِش",
+     "exar": "السكينة قطعت لب الفاكهة."
     },
     {
      "es": "floppy",
@@ -2054,7 +2272,8 @@
      "ex": "The dog has long floppy ears.",
      "a": "floppy",
      "s": "the-dog-has-long-floppy-ears",
-     "pron": "فلُپي"
+     "pron": "فلُپي",
+     "exar": "الكلب ودانه طويلة ومسترخية."
     },
     {
      "es": "flourish",
@@ -2063,7 +2282,8 @@
      "ex": "Small shops flourished after the road opened.",
      "a": "flourish",
      "s": "small-shops-flourished-after-the-road-opened",
-     "pron": "فلَرِش"
+     "pron": "فلَرِش",
+     "exar": "المحلات الصغيرة ازدهرت بعد ما الطريق اتفتح."
     },
     {
      "es": "fluid",
@@ -2072,7 +2292,8 @@
      "ex": "The patient needs plenty of fluids.",
      "a": "fluid",
      "s": "the-patient-needs-plenty-of-fluids",
-     "pron": "فلوِد"
+     "pron": "فلوِد",
+     "exar": "المريض محتاج سوائل كتير."
     },
     {
      "es": "follower",
@@ -2081,7 +2302,8 @@
      "ex": "The account has a million followers.",
      "a": "follower",
      "s": "the-account-has-a-million-followers",
-     "pron": "فولُوَر"
+     "pron": "فولُوَر",
+     "exar": "الحساب عنده مليون متابع."
     },
     {
      "es": "formation",
@@ -2090,7 +2312,8 @@
      "ex": "The formation of the new party took months.",
      "a": "formation",
      "s": "the-formation-of-the-new-party-took-months",
-     "pron": "فورمِيشِن"
+     "pron": "فورمِيشِن",
+     "exar": "تكوين الحزب الجديد خد شهور."
     },
     {
      "es": "formulate",
@@ -2099,7 +2322,8 @@
      "ex": "They formulated a plan in one afternoon.",
      "a": "formulate",
      "s": "they-formulated-a-plan-in-one-afternoon",
-     "pron": "فورميوليت"
+     "pron": "فورميوليت",
+     "exar": "صاغوا خطة في نص يوم."
     },
     {
      "es": "founder",
@@ -2108,7 +2332,8 @@
      "ex": "The founder opened the first shop in 1980.",
      "a": "founder",
      "s": "the-founder-opened-the-first-shop-in-1980",
-     "pron": "فاوندَر"
+     "pron": "فاوندَر",
+     "exar": "المؤسس فتح أول محل سنة 1980."
     },
     {
      "es": "fraction",
@@ -2117,7 +2342,8 @@
      "ex": "Only a fraction of the money was spent.",
      "a": "fraction",
      "s": "only-a-fraction-of-the-money-was-spent",
-     "pron": "فراكشِن"
+     "pron": "فراكشِن",
+     "exar": "جزء صغير بس من الفلوس اتصرف."
     },
     {
      "es": "fragrance",
@@ -2126,7 +2352,8 @@
      "ex": "The garden was full of fragrance.",
      "a": "fragrance",
      "s": "the-garden-was-full-of-fragrance",
-     "pron": "فريجرَنس"
+     "pron": "فريجرَنس",
+     "exar": "الجنينة كانت مليانة عطر."
     },
     {
      "es": "framework",
@@ -2135,7 +2362,8 @@
      "ex": "The report sets out a framework for reform.",
      "a": "framework",
      "s": "the-report-sets-out-a-framework-for-reform",
-     "pron": "فريم‌وورك"
+     "pron": "فريم‌وورك",
+     "exar": "التقرير بيضع إطار للإصلاح."
     },
     {
      "es": "fraud",
@@ -2144,7 +2372,8 @@
      "ex": "He was charged with bank fraud.",
      "a": "fraud",
      "s": "he-was-charged-with-bank-fraud",
-     "pron": "فرود"
+     "pron": "فرود",
+     "exar": "اتهم باحتيال بنكي."
     }
    ]
   },
@@ -2160,7 +2389,8 @@
      "ex": "The town grew on the old frontier.",
      "a": "frontier",
      "s": "the-town-grew-on-the-old-frontier",
-     "pron": "فرَنتير"
+     "pron": "فرَنتير",
+     "exar": "البلدة كبرت على الحدود القديمة."
     },
     {
      "es": "glow",
@@ -2169,7 +2399,8 @@
      "ex": "The lamp glowed in the corner.",
      "a": "glow",
      "s": "the-lamp-glowed-in-the-corner",
-     "pron": "جلو"
+     "pron": "جلو",
+     "exar": "اللمبة كانت بتوهج في الركن."
     },
     {
      "es": "goodness",
@@ -2178,7 +2409,8 @@
      "ex": "She believes in the goodness of people.",
      "a": "goodness",
      "s": "she-believes-in-the-goodness-of-people",
-     "pron": "جودنِس"
+     "pron": "جودنِس",
+     "exar": "هي مؤمنة بطيبة الناس."
     },
     {
      "es": "grain",
@@ -2187,7 +2419,8 @@
      "ex": "Rice is the main grain here.",
      "a": "grain",
      "s": "rice-is-the-main-grain-here",
-     "pron": "جرين"
+     "pron": "جرين",
+     "exar": "الرز هو الحبة الأساسية هنا."
     },
     {
      "es": "gut",
@@ -2196,7 +2429,8 @@
      "ex": "The illness affects the gut.",
      "a": "gut",
      "s": "the-illness-affects-the-gut",
-     "pron": "جَت"
+     "pron": "جَت",
+     "exar": "المرض بيأثر على الأمعاء."
     },
     {
      "es": "hail",
@@ -2205,7 +2439,8 @@
      "ex": "Hail damaged the roofs last night.",
      "a": "hail",
      "s": "hail-damaged-the-roofs-last-night",
-     "pron": "هيل"
+     "pron": "هيل",
+     "exar": "البرد ضرّ الأسطح امبارح."
     },
     {
      "es": "handy",
@@ -2214,7 +2449,8 @@
      "ex": "Keep a torch handy in the car.",
      "a": "handy",
      "s": "keep-a-torch-handy-in-the-car",
-     "pron": "هاندي"
+     "pron": "هاندي",
+     "exar": "خلي كشاف في العربية يكون في المتناول."
     },
     {
      "es": "harmony",
@@ -2223,7 +2459,8 @@
      "ex": "The two voices sang in harmony.",
      "a": "harmony",
      "s": "the-two-voices-sang-in-harmony",
-     "pron": "هارمُني"
+     "pron": "هارمُني",
+     "exar": "الصوتين غنوا بانسناس."
     },
     {
      "es": "hazardous",
@@ -2232,7 +2469,8 @@
      "ex": "Hazardous waste must be stored safely.",
      "a": "hazardous",
      "s": "hazardous-waste-must-be-stored-safely",
-     "pron": "هازَردَس"
+     "pron": "هازَردَس",
+     "exar": "المخلفات الخطرة لازم تتخزن بأمان."
     },
     {
      "es": "hierarchy",
@@ -2241,7 +2479,8 @@
      "ex": "The company has a flat hierarchy.",
      "a": "hierarchy",
      "s": "the-company-has-a-flat-hierarchy",
-     "pron": "هايراركي"
+     "pron": "هايراركي",
+     "exar": "الشركة هيكلها مسطح."
     },
     {
      "es": "high-profile",
@@ -2250,7 +2489,8 @@
      "ex": "She took on a high-profile case.",
      "a": "high-profile",
      "s": "she-took-on-a-high-profile-case",
-     "pron": "هاي پرُفايل"
+     "pron": "هاي پرُفايل",
+     "exar": "خدت قضية بارزة تحت الأضواء."
     },
     {
      "es": "hostage",
@@ -2259,7 +2499,8 @@
      "ex": "The hostage was released after two days.",
      "a": "hostage",
      "s": "the-hostage-was-released-after-two-days",
-     "pron": "هُستِج"
+     "pron": "هُستِج",
+     "exar": "الرهينة اتحرر بعد يومين."
     },
     {
      "es": "humanitarian",
@@ -2268,7 +2509,8 @@
      "ex": "Humanitarian aid reached the camp on Sunday.",
      "a": "humanitarian",
      "s": "humanitarian-aid-reached-the-camp-on-sunday",
-     "pron": "هيومانِتيريَن"
+     "pron": "هيومانِتيريَن",
+     "exar": "المساعدات الإنسانية وصلت المخيم يوم الحد."
     },
     {
      "es": "ignorance",
@@ -2277,7 +2519,8 @@
      "ex": "The mistake came from ignorance, not bad intent.",
      "a": "ignorance",
      "s": "the-mistake-came-from-ignorance-not-bad-intent",
-     "pron": "إجنَرَنس"
+     "pron": "إجنَرَنس",
+     "exar": "الغلطة جت من الجهل مش من نية وحشة."
     },
     {
      "es": "illusion",
@@ -2286,7 +2529,8 @@
      "ex": "The mirror creates an illusion of space.",
      "a": "illusion",
      "s": "the-mirror-creates-an-illusion-of-space",
-     "pron": "إلوشِن"
+     "pron": "إلوشِن",
+     "exar": "المرايا بتعمل وهم بالمساحة."
     },
     {
      "es": "imminent",
@@ -2295,7 +2539,8 @@
      "ex": "A change of policy looks imminent.",
      "a": "imminent",
      "s": "a-change-of-policy-looks-imminent",
-     "pron": "إمِنِنت"
+     "pron": "إمِنِنت",
+     "exar": "تغيير السياسة باين إنه وشيك."
     },
     {
      "es": "immune",
@@ -2304,7 +2549,8 @@
      "ex": "Most adults are immune to this virus.",
      "a": "immune",
      "s": "most-adults-are-immune-to-this-virus",
-     "pron": "إميون"
+     "pron": "إميون",
+     "exar": "أغلب الكبار عندهم مناعة من الفيروس ده."
     },
     {
      "es": "implementation",
@@ -2313,7 +2559,8 @@
      "ex": "The implementation of the plan starts in May.",
      "a": "implementation",
      "s": "the-implementation-of-the-plan-starts-in-may",
-     "pron": "إمپلِمِنتِيشِن"
+     "pron": "إمپلِمِنتِيشِن",
+     "exar": "تنفيذ الخطة بيبدأ في مايو."
     },
     {
      "es": "implication",
@@ -2322,7 +2569,8 @@
      "ex": "The decision has serious implications for staff.",
      "a": "implication",
      "s": "the-decision-has-serious-implications-for-staff",
-     "pron": "إمپلِكيشِن"
+     "pron": "إمپلِكيشِن",
+     "exar": "القرار ليه تبعات خطيرة على الموظفين."
     },
     {
      "es": "imprisonment",
@@ -2331,7 +2579,8 @@
      "ex": "He faces up to five years' imprisonment.",
      "a": "imprisonment",
      "s": "he-faces-up-to-five-years-imprisonment",
-     "pron": "إمپرِزِنمِنت"
+     "pron": "إمپرِزِنمِنت",
+     "exar": "بيواجه لحد خمس سنين سجن."
     },
     {
      "es": "incentive",
@@ -2340,7 +2589,8 @@
      "ex": "Tax cuts are an incentive to invest.",
      "a": "incentive",
      "s": "tax-cuts-are-an-incentive-to-invest",
-     "pron": "إنسِنتِڤ"
+     "pron": "إنسِنتِڤ",
+     "exar": "تخفيض الضرايب حافز للاستثمار."
     },
     {
      "es": "inclined",
@@ -2349,7 +2599,8 @@
      "ex": "I am inclined to agree with her.",
      "a": "inclined",
      "s": "i-am-inclined-to-agree-with-her",
-     "pron": "إنكلايند"
+     "pron": "إنكلايند",
+     "exar": "أنا مايل أوافقها."
     }
    ]
   },
@@ -2365,7 +2616,8 @@
      "ex": "The company incurred heavy losses.",
      "a": "incur",
      "s": "the-company-incurred-heavy-losses",
-     "pron": "إنكَر"
+     "pron": "إنكَر",
+     "exar": "الشركة تكبدت خساير كبيرة."
     },
     {
      "es": "indicator",
@@ -2374,7 +2626,8 @@
      "ex": "Unemployment is a key indicator.",
      "a": "indicator",
      "s": "unemployment-is-a-key-indicator",
-     "pron": "إندِكيتَر"
+     "pron": "إندِكيتَر",
+     "exar": "البطالة مؤشر أساسي."
     },
     {
      "es": "indirect",
@@ -2383,7 +2636,8 @@
      "ex": "The comment was an indirect criticism.",
      "a": "indirect",
      "s": "the-comment-was-an-indirect-criticism",
-     "pron": "إندِرِكت"
+     "pron": "إندِرِكت",
+     "exar": "التعليق كان نقد غير مباشر."
     },
     {
      "es": "indulge",
@@ -2392,7 +2646,8 @@
      "ex": "Once a week he indulges in a big dessert.",
      "a": "indulge",
      "s": "once-a-week-he-indulges-in-a-big-dessert",
-     "pron": "إندَلج"
+     "pron": "إندَلج",
+     "exar": "مرة في الأسبوع بيدلل نفسه بحلو كتير."
     },
     {
      "es": "inequality",
@@ -2401,7 +2656,8 @@
      "ex": "The report looks at inequality in pay.",
      "a": "inequality",
      "s": "the-report-looks-at-inequality-in-pay",
-     "pron": "إينيكوولِتي"
+     "pron": "إينيكوولِتي",
+     "exar": "التقرير بيبحث في عدم المساواة في الأجور."
     },
     {
      "es": "infant",
@@ -2410,7 +2666,8 @@
      "ex": "The clinic weighs every infant.",
      "a": "infant",
      "s": "the-clinic-weighs-every-infant",
-     "pron": "إنفَنت"
+     "pron": "إنفَنت",
+     "exar": "العيادة بتوزن كل رضيع."
     },
     {
      "es": "infectious",
@@ -2419,7 +2676,8 @@
      "ex": "The illness is highly infectious.",
      "a": "infectious",
      "s": "the-illness-is-highly-infectious",
-     "pron": "إنفِكشِس"
+     "pron": "إنفِكشِس",
+     "exar": "المرض معدٍ جدًا."
     },
     {
      "es": "infer",
@@ -2428,7 +2686,8 @@
      "ex": "We can infer from the letter that he knew.",
      "a": "infer",
      "s": "we-can-infer-from-the-letter-that-he-knew",
-     "pron": "إنفَر"
+     "pron": "إنفَر",
+     "exar": "نقدر نستنتج من الجواب إنه كان عارف."
     },
     {
      "es": "infinite",
@@ -2437,7 +2696,8 @@
      "ex": "The desert seems infinite.",
      "a": "infinite",
      "s": "the-desert-seems-infinite",
-     "pron": "إنفِنِت"
+     "pron": "إنفِنِت",
+     "exar": "الصحرا بتبان لا نهائية."
     },
     {
      "es": "inherent",
@@ -2446,7 +2706,8 @@
      "ex": "There is an inherent risk in any surgery.",
      "a": "inherent",
      "s": "there-is-an-inherent-risk-in-any-surgery",
-     "pron": "إنهيرِنت"
+     "pron": "إنهيرِنت",
+     "exar": "فيه خطر متأصل في أي عملية جراحية."
     },
     {
      "es": "initiate",
@@ -2455,7 +2716,8 @@
      "ex": "They initiated talks last month.",
      "a": "initiate",
      "s": "they-initiated-talks-last-month",
-     "pron": "إنِشِيت"
+     "pron": "إنِشِيت",
+     "exar": "بدأوا محادثات الشهر اللي فات."
     },
     {
      "es": "injection",
@@ -2464,7 +2726,8 @@
      "ex": "The nurse gave him an injection.",
      "a": "injection",
      "s": "the-nurse-gave-him-an-injection",
-     "pron": "إنجِكشِن"
+     "pron": "إنجِكشِن",
+     "exar": "الممرضة إدته حقنة."
     },
     {
      "es": "instinct",
@@ -2473,7 +2736,8 @@
      "ex": "Her first instinct was to run.",
      "a": "instinct",
      "s": "her-first-instinct-was-to-run",
-     "pron": "إنستِنكت"
+     "pron": "إنستِنكت",
+     "exar": "أول غريزة عندها كانت تجري."
     },
     {
      "es": "instruction",
@@ -2482,7 +2746,8 @@
      "ex": "Read the instructions before you start.",
      "a": "instruction",
      "s": "read-the-instructions-before-you-start",
-     "pron": "إنسترَكشِن"
+     "pron": "إنسترَكشِن",
+     "exar": "اقرأ التعليمات قبل ما تبدأ."
     },
     {
      "es": "intact",
@@ -2491,7 +2756,8 @@
      "ex": "The old walls are still intact.",
      "a": "intact",
      "s": "the-old-walls-are-still-intact",
-     "pron": "إنتاكت"
+     "pron": "إنتاكت",
+     "exar": "الحيطان القديمة لسه سليمة."
     },
     {
      "es": "integrity",
@@ -2500,7 +2766,8 @@
      "ex": "He is known for his integrity.",
      "a": "integrity",
      "s": "he-is-known-for-his-integrity",
-     "pron": "إنتِجرِتي"
+     "pron": "إنتِجرِتي",
+     "exar": "معروف بنزاهته."
     },
     {
      "es": "intensify",
@@ -2509,7 +2776,8 @@
      "ex": "The rain intensified in the afternoon.",
      "a": "intensify",
      "s": "the-rain-intensified-in-the-afternoon",
-     "pron": "إنتِنسِفاي"
+     "pron": "إنتِنسِفاي",
+     "exar": "المطر اشتد بعد الضهر."
     },
     {
      "es": "intensity",
@@ -2518,7 +2786,8 @@
      "ex": "The intensity of the heat surprised us.",
      "a": "intensity",
      "s": "the-intensity-of-the-heat-surprised-us",
-     "pron": "إنتِنسِتي"
+     "pron": "إنتِنسِتي",
+     "exar": "شدة الحر فاجأتنا."
     },
     {
      "es": "intent",
@@ -2527,7 +2796,8 @@
      "ex": "She is intent on finishing tonight.",
      "a": "intent",
      "s": "she-is-intent-on-finishing-tonight",
-     "pron": "إنتِنت"
+     "pron": "إنتِنت",
+     "exar": "هي عازمة تخلص الليلة."
     },
     {
      "es": "interim",
@@ -2536,7 +2806,8 @@
      "ex": "An interim manager runs the office.",
      "a": "interim",
      "s": "an-interim-manager-runs-the-office",
-     "pron": "إنتِرِم"
+     "pron": "إنتِرِم",
+     "exar": "مدير مؤقت بيدير المكتب."
     },
     {
      "es": "interpretation",
@@ -2545,7 +2816,8 @@
      "ex": "The two readings give different interpretations.",
      "a": "interpretation",
      "s": "the-two-readings-give-different-interpretations",
-     "pron": "إنتِرپرِتيشِن"
+     "pron": "إنتِرپرِتيشِن",
+     "exar": "القراءتين بيدوا تفسيرين مختلفين."
     },
     {
      "es": "intervene",
@@ -2554,7 +2826,8 @@
      "ex": "The teacher intervened before the fight started.",
      "a": "intervene",
      "s": "the-teacher-intervened-before-the-fight-started",
-     "pron": "إنتَرڤين"
+     "pron": "إنتَرڤين",
+     "exar": "المدرس تدخل قبل ما الخناقة تبدأ."
     }
    ]
   },
@@ -2570,7 +2843,8 @@
      "ex": "Early intervention helps children read.",
      "a": "intervention",
      "s": "early-intervention-helps-children-read",
-     "pron": "إنتَرڤِنشِن"
+     "pron": "إنتَرڤِنشِن",
+     "exar": "التدخل المبكر بيساعد العيال يقرأوا."
     },
     {
      "es": "intriguing",
@@ -2579,7 +2853,8 @@
      "ex": "The results were intriguing.",
      "a": "intriguing",
      "s": "the-results-were-intriguing",
-     "pron": "إنترِيغينغ"
+     "pron": "إنترِيغينغ",
+     "exar": "النتايج كانت مثيرة للاهتمام."
     },
     {
      "es": "ironically",
@@ -2588,7 +2863,8 @@
      "ex": "Ironically, the fire started in the fire station.",
      "a": "ironically",
      "s": "ironically-the-fire-started-in-the-fire-station",
-     "pron": "آيرونِكلي"
+     "pron": "آيرونِكلي",
+     "exar": "من المفارقات إن الحريقة بدأت في مطافي."
     },
     {
      "es": "irony",
@@ -2597,7 +2873,8 @@
      "ex": "The irony is that the doctor smokes.",
      "a": "irony",
      "s": "the-irony-is-that-the-doctor-smokes",
-     "pron": "آيروني"
+     "pron": "آيروني",
+     "exar": "المفارقة إن الدكتور بيدخن."
     },
     {
      "es": "judgment",
@@ -2606,7 +2883,8 @@
      "ex": "I trust his judgment on this.",
      "a": "judgment",
      "s": "i-trust-his-judgment-on-this",
-     "pron": "جَدجمِنت"
+     "pron": "جَدجمِنت",
+     "exar": "أنا واثق في حكمه على الحكاية دي."
     },
     {
      "es": "junior",
@@ -2615,7 +2893,8 @@
      "ex": "The juniors train on Fridays.",
      "a": "junior",
      "s": "the-juniors-train-on-fridays",
-     "pron": "جونيَر"
+     "pron": "جونيَر",
+     "exar": "الصغيرين بيتدربوا يوم الجمعة."
     },
     {
      "es": "justification",
@@ -2624,7 +2903,8 @@
      "ex": "There is no justification for that cost.",
      "a": "justification",
      "s": "there-is-no-justification-for-that-cost",
-     "pron": "جَستِفِكيشِن"
+     "pron": "جَستِفِكيشِن",
+     "exar": "مفيش تبرير للتكلفة دي."
     },
     {
      "es": "kidney",
@@ -2633,7 +2913,8 @@
      "ex": "He is waiting for a kidney transplant.",
      "a": "kidney",
      "s": "he-is-waiting-for-a-kidney-transplant",
-     "pron": "كيدني"
+     "pron": "كيدني",
+     "exar": "مستني زرع كلية."
     },
     {
      "es": "lawsuit",
@@ -2642,7 +2923,8 @@
      "ex": "The company faces a lawsuit over the design.",
      "a": "lawsuit",
      "s": "the-company-faces-a-lawsuit-over-the-design",
-     "pron": "لوسوت"
+     "pron": "لوسوت",
+     "exar": "الشركة بتواجه قضية بسبب التصميم."
     },
     {
      "es": "leap",
@@ -2651,7 +2933,8 @@
      "ex": "He leapt over the fence.",
      "a": "leap",
      "s": "he-leapt-over-the-fence",
-     "pron": "ليپ"
+     "pron": "ليپ",
+     "exar": "نط فوق السور."
     },
     {
      "es": "legacy",
@@ -2660,7 +2943,8 @@
      "ex": "The library is part of his legacy.",
      "a": "legacy",
      "s": "the-library-is-part-of-his-legacy",
-     "pron": "لِجَسي"
+     "pron": "لِجَسي",
+     "exar": "المكتبة جزء من إرثه."
     },
     {
      "es": "legitimate",
@@ -2669,7 +2953,8 @@
      "ex": "That is a legitimate question.",
      "a": "legitimate",
      "s": "that-is-a-legitimate-question",
-     "pron": "لِجِتِمِت"
+     "pron": "لِجِتِمِت",
+     "exar": "ده سؤال شرعي ومشروع."
     },
     {
      "es": "lethal",
@@ -2678,7 +2963,8 @@
      "ex": "The dose can be lethal to small animals.",
      "a": "lethal",
      "s": "the-dose-can-be-lethal-to-small-animals",
-     "pron": "ليثَل"
+     "pron": "ليثَل",
+     "exar": "الجرعة ممكن تبقى قاتلة للحيوانات الصغيرة."
     },
     {
      "es": "lifelong",
@@ -2687,7 +2973,8 @@
      "ex": "She is a lifelong learner.",
      "a": "lifelong",
      "s": "she-is-a-lifelong-learner",
-     "pron": "لايفلونغ"
+     "pron": "لايفلونغ",
+     "exar": "هي متعلمة طول حياتها."
     },
     {
      "es": "likelihood",
@@ -2696,7 +2983,8 @@
      "ex": "The likelihood of rain is low.",
      "a": "likelihood",
      "s": "the-likelihood-of-rain-is-low",
-     "pron": "لايكليهود"
+     "pron": "لايكليهود",
+     "exar": "احتمالية المطر قليلة."
     },
     {
      "es": "linger",
@@ -2705,7 +2993,8 @@
      "ex": "A smell of smoke lingered in the room.",
      "a": "linger",
      "s": "a-smell-of-smoke-lingered-in-the-room",
-     "pron": "لِنغَر"
+     "pron": "لِنغَر",
+     "exar": "ريحة دخانه فضلت في الأوضة."
     },
     {
      "es": "lobby",
@@ -2714,7 +3003,8 @@
      "ex": "The group lobbies for cleaner air.",
      "a": "lobby",
      "s": "the-group-lobbies-for-cleaner-air",
-     "pron": "لوبي"
+     "pron": "لوبي",
+     "exar": "المجموعة بتضغط عشان هوا أنضف."
     },
     {
      "es": "loom",
@@ -2723,7 +3013,8 @@
      "ex": "A deadline looms next week.",
      "a": "loom",
      "s": "a-deadline-looms-next-week",
-     "pron": "لوم"
+     "pron": "لوم",
+     "exar": "ميعاد نهائي بيتهدد الأسبوع الجاي."
     },
     {
      "es": "mainstream",
@@ -2732,7 +3023,8 @@
      "ex": "The idea is now mainstream.",
      "a": "mainstream",
      "s": "the-idea-is-now-mainstream",
-     "pron": "مينستريم"
+     "pron": "مينستريم",
+     "exar": "الفكرة بقت سايدة دلوقتي."
     },
     {
      "es": "marginal",
@@ -2741,7 +3033,8 @@
      "ex": "The difference is marginal.",
      "a": "marginal",
      "s": "the-difference-is-marginal",
-     "pron": "مارجِنَل"
+     "pron": "مارجِنَل",
+     "exar": "الفرق هامشي."
     },
     {
      "es": "massacre",
@@ -2750,7 +3043,8 @@
      "ex": "The massacre is remembered every year.",
      "a": "massacre",
      "s": "the-massacre-is-remembered-every-year",
-     "pron": "ماسَكَر"
+     "pron": "ماسَكَر",
+     "exar": "المذبحة بتتذكر كل سنة."
     },
     {
      "es": "maximize",
@@ -2759,7 +3053,8 @@
      "ex": "We want to maximize the use of the space.",
      "a": "maximize",
      "s": "we-want-to-maximize-the-use-of-the-space",
-     "pron": "ماكسِمايز"
+     "pron": "ماكسِمايز",
+     "exar": "عايزين نعظم استخدام المساحة."
     }
    ]
   },
@@ -2775,7 +3070,8 @@
      "ex": "Take the measurement twice.",
      "a": "measurement",
      "s": "take-the-measurement-twice",
-     "pron": "مِژَرمِنت"
+     "pron": "مِژَرمِنت",
+     "exar": "خد القياس مرتين."
     },
     {
      "es": "medication",
@@ -2784,7 +3080,8 @@
      "ex": "He takes medication for his heart.",
      "a": "medication",
      "s": "he-takes-medication-for-his-heart",
-     "pron": "مِدِكيشِن"
+     "pron": "مِدِكيشِن",
+     "exar": "بياخد دوا لقلبه."
     },
     {
      "es": "melody",
@@ -2793,7 +3090,8 @@
      "ex": "The melody stayed in my head all day.",
      "a": "melody",
      "s": "the-melody-stayed-in-my-head-all-day",
-     "pron": "مِلَدي"
+     "pron": "مِلَدي",
+     "exar": "اللحن فضل في دماغي طول اليوم."
     },
     {
      "es": "memorial",
@@ -2802,7 +3100,8 @@
      "ex": "A memorial stands where the school was.",
      "a": "memorial",
      "s": "a-memorial-stands-where-the-school-was",
-     "pron": "مِموريَل"
+     "pron": "مِموريَل",
+     "exar": "فيه نصب تذكاري مكان المدرسة."
     },
     {
      "es": "mercy",
@@ -2811,7 +3110,8 @@
      "ex": "The court showed mercy because of his age.",
      "a": "mercy",
      "s": "the-court-showed-mercy-because-of-his-age",
-     "pron": "مِرسي"
+     "pron": "مِرسي",
+     "exar": "المحكمة أرحمت بسبب سنه."
     },
     {
      "es": "merger",
@@ -2820,7 +3120,8 @@
      "ex": "The merger created the largest bank in the country.",
      "a": "merger",
      "s": "the-merger-created-the-largest-bank-in-the-country",
-     "pron": "مِرجَر"
+     "pron": "مِرجَر",
+     "exar": "الاندماج عمل أكبر بنك في البلد."
     },
     {
      "es": "metaphor",
@@ -2829,7 +3130,8 @@
      "ex": "The poem uses the sea as a metaphor for grief.",
      "a": "metaphor",
      "s": "the-poem-uses-the-sea-as-a-metaphor-for-grief",
-     "pron": "مِتَفور"
+     "pron": "مِتَفور",
+     "exar": "القصيدة بتستخدم البحر استعارة للحزن."
     },
     {
      "es": "mighty",
@@ -2838,7 +3140,8 @@
      "ex": "A mighty river runs through the city.",
      "a": "mighty",
      "s": "a-mighty-river-runs-through-the-city",
-     "pron": "مايتي"
+     "pron": "مايتي",
+     "exar": "نهر جبار بيعدي في المدينة."
     },
     {
      "es": "millennium",
@@ -2847,7 +3150,8 @@
      "ex": "The city has stood for two millennia.",
      "a": "millennium",
      "s": "the-city-has-stood-for-two-millennia",
-     "pron": "مِلِنيَم"
+     "pron": "مِلِنيَم",
+     "exar": "المدينة قايمة من ألفيتين."
     },
     {
      "es": "miniature",
@@ -2856,7 +3160,8 @@
      "ex": "He builds miniature trains.",
      "a": "miniature",
      "s": "he-builds-miniature-trains",
-     "pron": "مِينِتشَر"
+     "pron": "مِينِتشَر",
+     "exar": "بيبني قطرات مصغرة."
     },
     {
      "es": "missile",
@@ -2865,7 +3170,8 @@
      "ex": "The missile was intercepted.",
      "a": "missile",
      "s": "the-missile-was-intercepted",
-     "pron": "مِسايل"
+     "pron": "مِسايل",
+     "exar": "الصاروخ اتعترض."
     },
     {
      "es": "momentum",
@@ -2874,7 +3180,8 @@
      "ex": "The campaign is gaining momentum.",
      "a": "momentum",
      "s": "the-campaign-is-gaining-momentum",
-     "pron": "مُومِنتَم"
+     "pron": "مُومِنتَم",
+     "exar": "الحملة بتاخد زخم."
     },
     {
      "es": "monetary",
@@ -2883,7 +3190,8 @@
      "ex": "The bank controls monetary policy.",
      "a": "monetary",
      "s": "the-bank-controls-monetary-policy",
-     "pron": "مَنِتَري"
+     "pron": "مَنِتَري",
+     "exar": "البنك بيتحكم في السياسة النقدية."
     },
     {
      "es": "monopoly",
@@ -2892,7 +3200,8 @@
      "ex": "The law limits monopoly in the market.",
      "a": "monopoly",
      "s": "the-law-limits-monopoly-in-the-market",
-     "pron": "مُنوپولي"
+     "pron": "مُنوپولي",
+     "exar": "القانون بيحد من الاحتكار في السوق."
     },
     {
      "es": "mortality",
@@ -2901,7 +3210,8 @@
      "ex": "Infant mortality has fallen.",
      "a": "mortality",
      "s": "infant-mortality-has-fallen",
-     "pron": "مورتالِتي"
+     "pron": "مورتالِتي",
+     "exar": "وفيات الأطفال قلت."
     },
     {
      "es": "motion",
@@ -2910,7 +3220,8 @@
      "ex": "The motion passed by two votes.",
      "a": "motion",
      "s": "the-motion-passed-by-two-votes",
-     "pron": "موشِن"
+     "pron": "موشِن",
+     "exar": "الاقتراح عدّى بفارق صوتين."
     },
     {
      "es": "mount",
@@ -2919,7 +3230,8 @@
      "ex": "Pressure mounted on the government.",
      "a": "mount",
      "s": "pressure-mounted-on-the-government",
-     "pron": "ماونت"
+     "pron": "ماونت",
+     "exar": "الضغط زاد على الحكومة."
     },
     {
      "es": "narrative",
@@ -2928,7 +3240,8 @@
      "ex": "The film tells its narrative through letters.",
      "a": "narrative",
      "s": "the-film-tells-its-narrative-through-letters",
-     "pron": "نارَتِڤ"
+     "pron": "نارَتِڤ",
+     "exar": "الفيلم بيحكي سرده من خلال جوابات."
     },
     {
      "es": "naval",
@@ -2937,7 +3250,8 @@
      "ex": "The country has a strong naval base.",
      "a": "naval",
      "s": "the-country-has-a-strong-naval-base",
-     "pron": "نيڤَل"
+     "pron": "نيڤَل",
+     "exar": "البلد عنده قاعدة بحرية قوية."
     },
     {
      "es": "nerve",
@@ -2946,7 +3260,8 @@
      "ex": "The injury damaged a nerve in his hand.",
      "a": "nerve",
      "s": "the-injury-damaged-a-nerve-in-his-hand",
-     "pron": "نِرف"
+     "pron": "نِرف",
+     "exar": "الإصابة ضرّت عصب في إيده."
     },
     {
      "es": "novelty",
@@ -2955,7 +3270,8 @@
      "ex": "The novelty of the job wore off.",
      "a": "novelty",
      "s": "the-novelty-of-the-job-wore-off",
-     "pron": "نُڤِلتِي"
+     "pron": "نُڤِلتِي",
+     "exar": "جدة الشغل خفت."
     },
     {
      "es": "observer",
@@ -2964,7 +3280,8 @@
      "ex": "Observers said the vote was fair.",
      "a": "observer",
      "s": "observers-said-the-vote-was-fair",
-     "pron": "أُبزَرڤَر"
+     "pron": "أُبزَرڤَر",
+     "exar": "المراقبين قالوا التصويت كان نزيه."
     }
    ]
   },
@@ -2980,7 +3297,8 @@
      "ex": "We are waiting for an official answer.",
      "a": "official",
      "s": "we-are-waiting-for-an-official-answer",
-     "pron": "أُفِشَل"
+     "pron": "أُفِشَل",
+     "exar": "مستنيين إجابة رسمية."
     },
     {
      "es": "offset",
@@ -2989,7 +3307,8 @@
      "ex": "Higher sales offset the rise in costs.",
      "a": "offset",
      "s": "higher-sales-offset-the-rise-in-costs",
-     "pron": "أُفسِت"
+     "pron": "أُفسِت",
+     "exar": "المبيعات الأعلى عوّضت زيادة التكاليف."
     },
     {
      "es": "ongoing",
@@ -2998,7 +3317,8 @@
      "ex": "There is an ongoing investigation.",
      "a": "ongoing",
      "s": "there-is-an-ongoing-investigation",
-     "pron": "أُونجوينغ"
+     "pron": "أُونجوينغ",
+     "exar": "فيه تحقيق مستمر."
     },
     {
      "es": "optimism",
@@ -3007,7 +3327,8 @@
      "ex": "There is cautious optimism about the talks.",
      "a": "optimism",
      "s": "there-is-cautious-optimism-about-the-talks",
-     "pron": "أُپتِمِزَم"
+     "pron": "أُپتِمِزَم",
+     "exar": "فيه تفاؤل حذر بخصوص المحادثات."
     },
     {
      "es": "orientation",
@@ -3016,7 +3337,8 @@
      "ex": "New students attend an orientation week.",
      "a": "orientation",
      "s": "new-students-attend-an-orientation-week",
-     "pron": "أوريِنتِيشِن"
+     "pron": "أوريِنتِيشِن",
+     "exar": "الطلبة الجدد بيحضروا أسبوع توجيه."
     },
     {
      "es": "originate",
@@ -3025,7 +3347,8 @@
      "ex": "The custom originated in the north.",
      "a": "originate",
      "s": "the-custom-originated-in-the-north",
-     "pron": "أُرِجِنيت"
+     "pron": "أُرِجِنيت",
+     "exar": "العادة نشأت في الشمال."
     },
     {
      "es": "outbreak",
@@ -3034,7 +3357,8 @@
      "ex": "An outbreak of flu closed the school.",
      "a": "outbreak",
      "s": "an-outbreak-of-flu-closed-the-school",
-     "pron": "أوتبريك"
+     "pron": "أوتبريك",
+     "exar": "تفشي الأنفلونزا قفل المدرسة."
     },
     {
      "es": "outlet",
@@ -3043,7 +3367,8 @@
      "ex": "Sport is an outlet for stress.",
      "a": "outlet",
      "s": "sport-is-an-outlet-for-stress",
-     "pron": "آوتلِت"
+     "pron": "آوتلِت",
+     "exar": "الرياضة منفذ للتوتر."
     },
     {
      "es": "outrage",
@@ -3052,7 +3377,8 @@
      "ex": "The decision caused outrage.",
      "a": "outrage",
      "s": "the-decision-caused-outrage",
-     "pron": "آوترةيج"
+     "pron": "آوترةيج",
+     "exar": "القرار سبب غضب عارم."
     },
     {
      "es": "palm",
@@ -3061,7 +3387,8 @@
      "ex": "She held the stone in her palm.",
      "a": "palm",
      "s": "she-held-the-stone-in-her-palm",
-     "pron": "پام"
+     "pron": "پام",
+     "exar": "مسكت الحجر في كفها."
     },
     {
      "es": "particle",
@@ -3070,7 +3397,8 @@
      "ex": "Dust particles filled the air.",
      "a": "particle",
      "s": "dust-particles-filled-the-air",
-     "pron": "پارتِكِل"
+     "pron": "پارتِكِل",
+     "exar": "جزيئات تراب ملات الهوا."
     },
     {
      "es": "pat",
@@ -3079,7 +3407,8 @@
      "ex": "She patted the dog on the head.",
      "a": "pat",
      "s": "she-patted-the-dog-on-the-head",
-     "pron": "پات"
+     "pron": "پات",
+     "exar": "ربتت الكلب على راسه."
     },
     {
      "es": "patch",
@@ -3088,7 +3417,8 @@
      "ex": "He wore a patch over one eye.",
      "a": "patch",
      "s": "he-wore-a-patch-over-one-eye",
-     "pron": "پاتش"
+     "pron": "پاتش",
+     "exar": "لبس رقعة على عين واحدة."
     },
     {
      "es": "peer",
@@ -3097,7 +3427,8 @@
      "ex": "She peered at the small print.",
      "a": "peer",
      "s": "she-peered-at-the-small-print",
-     "pron": "پير"
+     "pron": "پير",
+     "exar": "حدّقت في الخط الصغير."
     },
     {
      "es": "perception",
@@ -3106,7 +3437,8 @@
      "ex": "Public perception of the police has changed.",
      "a": "perception",
      "s": "public-perception-of-the-police-has-changed",
-     "pron": "پِرسِپشِن"
+     "pron": "پِرسِپشِن",
+     "exar": "انطباع الناس عن الشرطة اتغير."
     },
     {
      "es": "persist",
@@ -3115,7 +3447,8 @@
      "ex": "The problem persists despite repairs.",
      "a": "persist",
      "s": "the-problem-persists-despite-repairs",
-     "pron": "پَرسِست"
+     "pron": "پَرسِست",
+     "exar": "المشكلة مستمرة رغم الإصلاحات."
     },
     {
      "es": "persistent",
@@ -3124,7 +3457,8 @@
      "ex": "He has a persistent cough.",
      "a": "persistent",
      "s": "he-has-a-persistent-cough",
-     "pron": "پَرسِستِنت"
+     "pron": "پَرسِستِنت",
+     "exar": "عنده كحة مستمرة."
     },
     {
      "es": "pit",
@@ -3133,7 +3467,8 @@
      "ex": "The workers dug a pit for the pipes.",
      "a": "pit",
      "s": "the-workers-dug-a-pit-for-the-pipes",
-     "pron": "پِت"
+     "pron": "پِت",
+     "exar": "العمال حفروا حفرة للمواسير."
     },
     {
      "es": "plea",
@@ -3142,7 +3477,8 @@
      "ex": "The family made a plea for information.",
      "a": "plea",
      "s": "the-family-made-a-plea-for-information",
-     "pron": "پلي"
+     "pron": "پلي",
+     "exar": "العيلة عملت نداء طلبًا للمعلومات."
     },
     {
      "es": "plead",
@@ -3151,7 +3487,8 @@
      "ex": "He pleaded with her to stay.",
      "a": "plead",
      "s": "he-pleaded-with-her-to-stay",
-     "pron": "پليد"
+     "pron": "پليد",
+     "exar": "ترجاها تفضل."
     },
     {
      "es": "plunge",
@@ -3160,7 +3497,8 @@
      "ex": "Prices plunged after the news.",
      "a": "plunge",
      "s": "prices-plunged-after-the-news",
-     "pron": "پلَنج"
+     "pron": "پلَنج",
+     "exar": "الأسعار هوت بعد الخبر."
     },
     {
      "es": "pole",
@@ -3169,7 +3507,8 @@
      "ex": "The flag hangs from a tall pole.",
      "a": "pole",
      "s": "the-flag-hangs-from-a-tall-pole",
-     "pron": "پول"
+     "pron": "پول",
+     "exar": "العلم معلق على عمود طويل."
     }
    ]
   },
@@ -3185,7 +3524,8 @@
      "ex": "The film portrays him as a hero.",
      "a": "portray",
      "s": "the-film-portrays-him-as-a-hero",
-     "pron": "پورترَي"
+     "pron": "پورترَي",
+     "exar": "الفيلم بيصوره كبطل."
     },
     {
      "es": "possession",
@@ -3194,7 +3534,8 @@
      "ex": "The house came into his possession in 2019.",
      "a": "possession",
      "s": "the-house-came-into-his-possession-in-2019",
-     "pron": "پَزِشِن"
+     "pron": "پَزِشِن",
+     "exar": "البيت بقى في ملكيته سنة 2019."
     },
     {
      "es": "practitioner",
@@ -3203,7 +3544,8 @@
      "ex": "She is a practitioner of traditional medicine.",
      "a": "practitioner",
      "s": "she-is-a-practitioner-of-traditional-medicine",
-     "pron": "پراكتِشِنَر"
+     "pron": "پراكتِشِنَر",
+     "exar": "هي ممارسة للطب التقليدي."
     },
     {
      "es": "precede",
@@ -3212,7 +3554,8 @@
      "ex": "A short speech preceded the meal.",
      "a": "precede",
      "s": "a-short-speech-preceded-the-meal",
-     "pron": "پرِسيد"
+     "pron": "پرِسيد",
+     "exar": "كلمة قصيرة سبقت الأكل."
     },
     {
      "es": "precedent",
@@ -3221,7 +3564,8 @@
      "ex": "The ruling sets a precedent.",
      "a": "precedent",
      "s": "the-ruling-sets-a-precedent",
-     "pron": "پرِسِدِنت"
+     "pron": "پرِسِدِنت",
+     "exar": "الحكم عمل سابقة."
     },
     {
      "es": "predecessor",
@@ -3230,7 +3574,8 @@
      "ex": "His predecessor left detailed notes.",
      "a": "predecessor",
      "s": "his-predecessor-left-detailed-notes",
-     "pron": "پرِدِسِسَر"
+     "pron": "پرِدِسِسَر",
+     "exar": "سلفه ساب ملاحظات مفصلة."
     },
     {
      "es": "predominantly",
@@ -3239,7 +3584,8 @@
      "ex": "The area is predominantly farmland.",
      "a": "predominantly",
      "s": "the-area-is-predominantly-farmland",
-     "pron": "پرِدُمِنَنتلي"
+     "pron": "پرِدُمِنَنتلي",
+     "exar": "المنطقة أغلبيتها أرض زراعية."
     },
     {
      "es": "premium",
@@ -3248,7 +3594,8 @@
      "ex": "You pay a premium for the brand.",
      "a": "premium",
      "s": "you-pay-a-premium-for-the-brand",
-     "pron": "پريميَم"
+     "pron": "پريميَم",
+     "exar": "بتدفع سعر أعلى عشان الماركة."
     },
     {
      "es": "prescribe",
@@ -3257,7 +3604,8 @@
      "ex": "The doctor prescribed a cream.",
      "a": "prescribe",
      "s": "the-doctor-prescribed-a-cream",
-     "pron": "پرِسكرايب"
+     "pron": "پرِسكرايب",
+     "exar": "الدكتور وصف كريم."
     },
     {
      "es": "prevail",
@@ -3266,7 +3614,8 @@
      "ex": "Common sense finally prevailed.",
      "a": "prevail",
      "s": "common-sense-finally-prevailed",
-     "pron": "پرِڤيل"
+     "pron": "پرِڤيل",
+     "exar": "في الآخر الحس السليم انتصر."
     },
     {
      "es": "prey",
@@ -3275,7 +3624,8 @@
      "ex": "The bird hunts its prey at night.",
      "a": "prey",
      "s": "the-bird-hunts-its-prey-at-night",
-     "pron": "پري"
+     "pron": "پري",
+     "exar": "الطير بيصطاد فريسته بالليل."
     },
     {
      "es": "prime",
@@ -3284,7 +3634,8 @@
      "ex": "Safety is our prime concern.",
      "a": "prime",
      "s": "safety-is-our-prime-concern",
-     "pron": "پرايم"
+     "pron": "پرايم",
+     "exar": "السلامة هي قلقنا الأول."
     },
     {
      "es": "proceedings",
@@ -3293,7 +3644,8 @@
      "ex": "The proceedings were delayed.",
      "a": "proceedings",
      "s": "the-proceedings-were-delayed",
-     "pron": "پرُسيدينغز"
+     "pron": "پرُسيدينغز",
+     "exar": "الإجراءات اتأخرت."
     },
     {
      "es": "profound",
@@ -3302,7 +3654,8 @@
      "ex": "The book had a profound effect on me.",
      "a": "profound",
      "s": "the-book-had-a-profound-effect-on-me",
-     "pron": "پرُفاوند"
+     "pron": "پرُفاوند",
+     "exar": "الكتاب كان ليه تأثير عميق عليّا."
     },
     {
      "es": "propaganda",
@@ -3311,7 +3664,8 @@
      "ex": "The film was pure propaganda.",
      "a": "propaganda",
      "s": "the-film-was-pure-propaganda",
-     "pron": "پرُپَغاندَ"
+     "pron": "پرُپَغاندَ",
+     "exar": "الفيلم كان دعاية بحتة."
     },
     {
      "es": "prosecute",
@@ -3320,7 +3674,8 @@
      "ex": "The state decided to prosecute.",
      "a": "prosecute",
      "s": "the-state-decided-to-prosecute",
-     "pron": "پرُسِكيوت"
+     "pron": "پرُسِكيوت",
+     "exar": "الدولة قررت تقاضي."
     },
     {
      "es": "prosecution",
@@ -3329,7 +3684,8 @@
      "ex": "The prosecution called two witnesses.",
      "a": "prosecution",
      "s": "the-prosecution-called-two-witnesses",
-     "pron": "پرُسِكيوشِن"
+     "pron": "پرُسِكيوشِن",
+     "exar": "النيابة نادت شاهدين."
     },
     {
      "es": "prosecutor",
@@ -3338,7 +3694,8 @@
      "ex": "The prosecutor asked for a longer sentence.",
      "a": "prosecutor",
      "s": "the-prosecutor-asked-for-a-longer-sentence",
-     "pron": "پراسيكيوتَر"
+     "pron": "پراسيكيوتَر",
+     "exar": "المدعي العام طلب حكم أطول."
     },
     {
      "es": "province",
@@ -3347,7 +3704,8 @@
      "ex": "He grew up in a northern province.",
      "a": "province",
      "s": "he-grew-up-in-a-northern-province",
-     "pron": "پرُڤِنس"
+     "pron": "پرُڤِنس",
+     "exar": "كبر في محافظة شمالية."
     },
     {
      "es": "provincial",
@@ -3356,7 +3714,8 @@
      "ex": "The provincial government funds the road.",
      "a": "provincial",
      "s": "the-provincial-government-funds-the-road",
-     "pron": "پرُڤِنشَل"
+     "pron": "پرُڤِنشَل",
+     "exar": "الحكومة المحلية بتمول الطريق."
     },
     {
      "es": "provoke",
@@ -3365,7 +3724,8 @@
      "ex": "The remark provoked an angry reply.",
      "a": "provoke",
      "s": "the-remark-provoked-an-angry-reply",
-     "pron": "پرُڤوك"
+     "pron": "پرُڤوك",
+     "exar": "التعليق استفز رد غاضب."
     },
     {
      "es": "pursuit",
@@ -3374,7 +3734,8 @@
      "ex": "He gave up the pursuit of wealth.",
      "a": "pursuit",
      "s": "he-gave-up-the-pursuit-of-wealth",
-     "pron": "پَرسيوت"
+     "pron": "پَرسيوت",
+     "exar": "ساب السعي ورا الفلوس."
     }
    ]
   },
@@ -3390,7 +3751,8 @@
      "ex": "The quest for a cure continues.",
      "a": "quest",
      "s": "the-quest-for-a-cure-continues",
-     "pron": "كوِست"
+     "pron": "كوِست",
+     "exar": "البحث عن علاج مستمر."
     },
     {
      "es": "racist",
@@ -3399,7 +3761,8 @@
      "ex": "The club banned the racist for life.",
      "a": "racist",
      "s": "the-club-banned-the-racist-for-life",
-     "pron": "ريسِست"
+     "pron": "ريسِست",
+     "exar": "النادي حظر العنصري مدى الحياة."
     },
     {
      "es": "raid",
@@ -3408,7 +3771,8 @@
      "ex": "Police made a raid on the warehouse.",
      "a": "raid",
      "s": "police-made-a-raid-on-the-warehouse",
-     "pron": "ريد"
+     "pron": "ريد",
+     "exar": "الشرطة عملت مداهمة على المخزن."
     },
     {
      "es": "rally",
@@ -3417,7 +3781,8 @@
      "ex": "Thousands joined the rally.",
      "a": "rally",
      "s": "thousands-joined-the-rally",
-     "pron": "رالي"
+     "pron": "رالي",
+     "exar": "آلاف انضموا للحشد."
     },
     {
      "es": "realm",
@@ -3426,7 +3791,8 @@
      "ex": "That question is in the realm of science.",
      "a": "realm",
      "s": "that-question-is-in-the-realm-of-science",
-     "pron": "رِلم"
+     "pron": "رِلم",
+     "exar": "السؤال ده في مجال العلم."
     },
     {
      "es": "reasoning",
@@ -3435,7 +3801,8 @@
      "ex": "Your reasoning is sound.",
      "a": "reasoning",
      "s": "your-reasoning-is-sound",
-     "pron": "ريزِنينغ"
+     "pron": "ريزِنينغ",
+     "exar": "استدلالك سليم."
     },
     {
      "es": "recognition",
@@ -3444,7 +3811,8 @@
      "ex": "The work finally got recognition.",
      "a": "recognition",
      "s": "the-work-finally-got-recognition",
-     "pron": "رِكُجنِشِن"
+     "pron": "رِكُجنِشِن",
+     "exar": "الشغل أخيرًا خد تقدير."
     },
     {
      "es": "recreational",
@@ -3453,7 +3821,8 @@
      "ex": "The lake is used for recreational fishing.",
      "a": "recreational",
      "s": "the-lake-is-used-for-recreational-fishing",
-     "pron": "رِكريِيشِنَل"
+     "pron": "رِكريِيشِنَل",
+     "exar": "البحيرة بتتستخدم لصيد ترفيهي."
     },
     {
      "es": "referendum",
@@ -3462,7 +3831,8 @@
      "ex": "The change was approved in a referendum.",
      "a": "referendum",
      "s": "the-change-was-approved-in-a-referendum",
-     "pron": "رِفِرِندَم"
+     "pron": "رِفِرِندَم",
+     "exar": "التغيير اتوافق عليه في استفتاء."
     },
     {
      "es": "refine",
@@ -3471,7 +3841,8 @@
      "ex": "They refined the design after testing.",
      "a": "refine",
      "s": "they-refined-the-design-after-testing",
-     "pron": "رِفاين"
+     "pron": "رِفاين",
+     "exar": "نقّوا التصميم بعد الاختبار."
     },
     {
      "es": "refined",
@@ -3480,7 +3851,8 @@
      "ex": "The sugar is refined, not raw.",
      "a": "refined",
      "s": "the-sugar-is-refined-not-raw",
-     "pron": "رِفايند"
+     "pron": "رِفايند",
+     "exar": "السكر مكرر مش خام."
     },
     {
      "es": "refuge",
@@ -3489,7 +3861,8 @@
      "ex": "They took refuge in a church.",
      "a": "refuge",
      "s": "they-took-refuge-in-a-church",
-     "pron": "رِفيوج"
+     "pron": "رِفيوج",
+     "exar": "اتخدوا ملجأ في كنيسة."
     },
     {
      "es": "regime",
@@ -3498,7 +3871,8 @@
      "ex": "The regime fell after protests.",
      "a": "regime",
      "s": "the-regime-fell-after-protests",
-     "pron": "رِجيم"
+     "pron": "رِجيم",
+     "exar": "النظام وقع بعد احتجاجات."
     },
     {
      "es": "reign",
@@ -3507,7 +3881,8 @@
      "ex": "She reigned for thirty years.",
      "a": "reign",
      "s": "she-reigned-for-thirty-years",
-     "pron": "رين"
+     "pron": "رين",
+     "exar": "حكمت تلاتين سنة."
     },
     {
      "es": "rejection",
@@ -3516,7 +3891,8 @@
      "ex": "The rejection letter came in June.",
      "a": "rejection",
      "s": "the-rejection-letter-came-in-june",
-     "pron": "رِجِكشِن"
+     "pron": "رِجِكشِن",
+     "exar": "جواب الرفض وصل في يونيو."
     },
     {
      "es": "reliance",
@@ -3525,7 +3901,8 @@
      "ex": "The reliance on one supplier is risky.",
      "a": "reliance",
      "s": "the-reliance-on-one-supplier-is-risky",
-     "pron": "رِلايَنس"
+     "pron": "رِلايَنس",
+     "exar": "الاعتماد على مورد واحد مجازفة."
     },
     {
      "es": "relieve",
@@ -3534,7 +3911,8 @@
      "ex": "The medicine relieved the pain.",
      "a": "relieve",
      "s": "the-medicine-relieved-the-pain",
-     "pron": "رِليڤ"
+     "pron": "رِليڤ",
+     "exar": "الدوا خفف الوجع."
     },
     {
      "es": "renowned",
@@ -3543,7 +3921,8 @@
      "ex": "He is renowned for his patience.",
      "a": "renowned",
      "s": "he-is-renowned-for-his-patience",
-     "pron": "رِنوند"
+     "pron": "رِنوند",
+     "exar": "معروف بصبره."
     },
     {
      "es": "reportedly",
@@ -3552,7 +3931,8 @@
      "ex": "He has reportedly left the country.",
      "a": "reportedly",
      "s": "he-has-reportedly-left-the-country",
-     "pron": "رِپورتِدلي"
+     "pron": "رِپورتِدلي",
+     "exar": "بيقال إنه ساب البلد."
     },
     {
      "es": "representation",
@@ -3561,7 +3941,8 @@
      "ex": "The union demands better representation.",
      "a": "representation",
      "s": "the-union-demands-better-representation",
-     "pron": "رِپرِزِنتِيشِن"
+     "pron": "رِپرِزِنتِيشِن",
+     "exar": "النقابة بتطالب بتمثيل أحسن."
     },
     {
      "es": "reproduction",
@@ -3570,7 +3951,8 @@
      "ex": "The painting is a reproduction.",
      "a": "reproduction",
      "s": "the-painting-is-a-reproduction",
-     "pron": "ريپرُدَكشِن"
+     "pron": "ريپرُدَكشِن",
+     "exar": "اللوحة دي نسخة."
     },
     {
      "es": "residence",
@@ -3579,7 +3961,8 @@
      "ex": "The family took up residence in Cairo.",
      "a": "residence",
      "s": "the-family-took-up-residence-in-cairo",
-     "pron": "رِزِدِنس"
+     "pron": "رِزِدِنس",
+     "exar": "العيلة اتخذت القاهرة سكن."
     }
    ]
   },
@@ -3595,7 +3978,8 @@
      "ex": "Her resignation surprised the board.",
      "a": "resignation",
      "s": "her-resignation-surprised-the-board",
-     "pron": "رِزيغنِيشِن"
+     "pron": "رِزيغنِيشِن",
+     "exar": "استقالتها فاجأت المجلس."
     },
     {
      "es": "resilience",
@@ -3604,7 +3988,8 @@
      "ex": "The town showed great resilience after the flood.",
      "a": "resilience",
      "s": "the-town-showed-great-resilience-after-the-flood",
-     "pron": "رِزيليِنس"
+     "pron": "رِزيليِنس",
+     "exar": "البلدة ورّت مرونة كبيرة بعد الفيضان."
     },
     {
      "es": "resistance",
@@ -3613,7 +3998,8 @@
      "ex": "The plan met strong resistance.",
      "a": "resistance",
      "s": "the-plan-met-strong-resistance",
-     "pron": "رِزِستَنس"
+     "pron": "رِزِستَنس",
+     "exar": "الخطة قابلت مقاومة قوية."
     },
     {
      "es": "resolution",
@@ -3622,7 +4008,8 @@
      "ex": "The council passed a resolution.",
      "a": "resolution",
      "s": "the-council-passed-a-resolution",
-     "pron": "رِزُلوشِن"
+     "pron": "رِزُلوشِن",
+     "exar": "المجلس عدّى قرار."
     },
     {
      "es": "restriction",
@@ -3631,7 +4018,8 @@
      "ex": "Travel restrictions were lifted.",
      "a": "restriction",
      "s": "travel-restrictions-were-lifted",
-     "pron": "رِسترِكشِن"
+     "pron": "رِسترِكشِن",
+     "exar": "قيود السفر اتشالت."
     },
     {
      "es": "retailer",
@@ -3640,7 +4028,8 @@
      "ex": "The retailer cut its prices.",
      "a": "retailer",
      "s": "the-retailer-cut-its-prices",
-     "pron": "ريتيلَر"
+     "pron": "ريتيلَر",
+     "exar": "تاجر التجزئة خفّض أسعاره."
     },
     {
      "es": "retention",
@@ -3649,7 +4038,8 @@
      "ex": "Staff retention is a problem here.",
      "a": "retention",
      "s": "staff-retention-is-a-problem-here",
-     "pron": "رِتِنشِن"
+     "pron": "رِتِنشِن",
+     "exar": "استبقاء الموظفين مشكلة هنا."
     },
     {
      "es": "retreat",
@@ -3658,7 +4048,8 @@
      "ex": "The army retreated to the hills.",
      "a": "retreat",
      "s": "the-army-retreated-to-the-hills",
-     "pron": "رِتريت"
+     "pron": "رِتريت",
+     "exar": "الجيش انسحب للتلال."
     },
     {
      "es": "retrieve",
@@ -3667,7 +4058,8 @@
      "ex": "He retrieved the file from the bin.",
      "a": "retrieve",
      "s": "he-retrieved-the-file-from-the-bin",
-     "pron": "رِتريڤ"
+     "pron": "رِتريڤ",
+     "exar": "استرجع الملف من الزبالة."
     },
     {
      "es": "reunion",
@@ -3676,7 +4068,8 @@
      "ex": "The family reunion happens every summer.",
      "a": "reunion",
      "s": "the-family-reunion-happens-every-summer",
-     "pron": "رييونيَن"
+     "pron": "رييونيَن",
+     "exar": "لمّ الشمل العائلي بيحصل كل صيف."
     },
     {
      "es": "revelation",
@@ -3685,7 +4078,8 @@
      "ex": "The letters were a revelation to historians.",
      "a": "revelation",
      "s": "the-letters-were-a-revelation-to-historians",
-     "pron": "رِڤِلِيشِن"
+     "pron": "رِڤِلِيشِن",
+     "exar": "الجوابات كانت كشف للمؤرخين."
     },
     {
      "es": "revival",
@@ -3694,7 +4088,8 @@
      "ex": "There is a revival of interest in folk music.",
      "a": "revival",
      "s": "there-is-a-revival-of-interest-in-folk-music",
-     "pron": "رِڤايڤَل"
+     "pron": "رِڤايڤَل",
+     "exar": "فيه إحياء للاهتمام بالموسيقى الشعبية."
     },
     {
      "es": "revive",
@@ -3703,7 +4098,8 @@
      "ex": "The rain revived the plants.",
      "a": "revive",
      "s": "the-rain-revived-the-plants",
-     "pron": "رِڤايڤ"
+     "pron": "رِڤايڤ",
+     "exar": "المطر رجّع الحياة للنباتات."
     },
     {
      "es": "ribbon",
@@ -3712,7 +4108,8 @@
      "ex": "She tied the box with a red ribbon.",
      "a": "ribbon",
      "s": "she-tied-the-box-with-a-red-ribbon",
-     "pron": "رِبَن"
+     "pron": "رِبَن",
+     "exar": "ربطت الكرتونة بشريط أحمر."
     },
     {
      "es": "ruling",
@@ -3721,7 +4118,8 @@
      "ex": "The ruling was welcomed by the families.",
      "a": "ruling",
      "s": "the-ruling-was-welcomed-by-the-families",
-     "pron": "رولينغ"
+     "pron": "رولينغ",
+     "exar": "الحكم رحبوا بيه العيلات."
     },
     {
      "es": "sanction",
@@ -3730,7 +4128,8 @@
      "ex": "The country faces economic sanctions.",
      "a": "sanction",
      "s": "the-country-faces-economic-sanctions",
-     "pron": "سانكشِن"
+     "pron": "سانكشِن",
+     "exar": "البلد بيواجه عقوبات اقتصادية."
     },
     {
      "es": "scan",
@@ -3739,7 +4138,8 @@
      "ex": "Scan the page and send it to me.",
      "a": "scan",
      "s": "scan-the-page-and-send-it-to-me",
-     "pron": "سكان"
+     "pron": "سكان",
+     "exar": "امسح الصفحة وابعتها ليّ."
     },
     {
      "es": "scattered",
@@ -3748,7 +4148,8 @@
      "ex": "Scattered showers are expected.",
      "a": "scattered",
      "s": "scattered-showers-are-expected",
-     "pron": "سكاتَرد"
+     "pron": "سكاتَرد",
+     "exar": "متوقع أمطار متفرقة."
     },
     {
      "es": "sceptical",
@@ -3757,7 +4158,8 @@
      "ex": "I am sceptical about the figures.",
      "a": "sceptical",
      "s": "i-am-sceptical-about-the-figures",
-     "pron": "سكِپتِكَل"
+     "pron": "سكِپتِكَل",
+     "exar": "أنا متشكك في الأرقام."
     },
     {
      "es": "scrap",
@@ -3766,7 +4168,8 @@
      "ex": "They scrapped the plan in June.",
      "a": "scrap",
      "s": "they-scrapped-the-plan-in-june",
-     "pron": "سكراپ"
+     "pron": "سكراپ",
+     "exar": "ألغوا الخطة في يونيو."
     },
     {
      "es": "scroll",
@@ -3775,7 +4178,8 @@
      "ex": "The museum keeps an ancient scroll.",
      "a": "scroll",
      "s": "the-museum-keeps-an-ancient-scroll",
-     "pron": "سكرول"
+     "pron": "سكرول",
+     "exar": "المتحف بيحفظ لفافة قديمة."
     },
     {
      "es": "sentiment",
@@ -3784,7 +4188,8 @@
      "ex": "Public sentiment turned against the war.",
      "a": "sentiment",
      "s": "public-sentiment-turned-against-the-war",
-     "pron": "سِنتِمِنت"
+     "pron": "سِنتِمِنت",
+     "exar": "الرأي العام اتغير ضد الحرب."
     }
    ]
   },
@@ -3800,7 +4205,8 @@
      "ex": "The police carried shields.",
      "a": "shield",
      "s": "the-police-carried-shields",
-     "pron": "شيلد"
+     "pron": "شيلد",
+     "exar": "الشرطة شالت دروع."
     },
     {
      "es": "sibling",
@@ -3809,7 +4215,8 @@
      "ex": "She has three siblings.",
      "a": "sibling",
      "s": "she-has-three-siblings",
-     "pron": "سِب‌لينغ"
+     "pron": "سِب‌لينغ",
+     "exar": "عندها تلات أشقاء."
     },
     {
      "es": "sin",
@@ -3818,7 +4225,8 @@
      "ex": "He confessed his sins.",
      "a": "sin",
      "s": "he-confessed-his-sins",
-     "pron": "سِن"
+     "pron": "سِن",
+     "exar": "اعترف بخطاياه."
     },
     {
      "es": "skull",
@@ -3827,7 +4235,8 @@
      "ex": "The helmet protects the skull.",
      "a": "skull",
      "s": "the-helmet-protects-the-skull",
-     "pron": "سكَل"
+     "pron": "سكَل",
+     "exar": "الخوذة بتحمي الجمجمة."
     },
     {
      "es": "slap",
@@ -3836,7 +4245,8 @@
      "ex": "He felt the slap more than the pain.",
      "a": "slap",
      "s": "he-felt-the-slap-more-than-the-pain",
-     "pron": "سلاپ"
+     "pron": "سلاپ",
+     "exar": "حس بالصفعة أكتر من الوجع."
     },
     {
      "es": "snap",
@@ -3845,7 +4255,8 @@
      "ex": "The branch snapped under his weight.",
      "a": "snap",
      "s": "the-branch-snapped-under-his-weight",
-     "pron": "سناپ"
+     "pron": "سناپ",
+     "exar": "الفرع اتكسر تحت وزنه."
     },
     {
      "es": "soar",
@@ -3854,7 +4265,8 @@
      "ex": "Temperatures soared to forty.",
      "a": "soar",
      "s": "temperatures-soared-to-forty",
-     "pron": "سور"
+     "pron": "سور",
+     "exar": "الحرارة طلعت لأربعين."
     },
     {
      "es": "spark",
@@ -3863,7 +4275,8 @@
      "ex": "A spark from the wire started the fire.",
      "a": "spark",
      "s": "a-spark-from-the-wire-started-the-fire",
-     "pron": "سپارك"
+     "pron": "سپارك",
+     "exar": "شرارة من السلك بدأت الحريقة."
     },
     {
      "es": "specimen",
@@ -3872,7 +4285,8 @@
      "ex": "The specimen was sent to the lab.",
      "a": "specimen",
      "s": "the-specimen-was-sent-to-the-lab",
-     "pron": "سپِسِمِن"
+     "pron": "سپِسِمِن",
+     "exar": "العينة اتبعتت للمعمل."
     },
     {
      "es": "spotlight",
@@ -3881,7 +4295,8 @@
      "ex": "The scandal put him in the spotlight.",
      "a": "spotlight",
      "s": "the-scandal-put-him-in-the-spotlight",
-     "pron": "سپوتلايت"
+     "pron": "سپوتلايت",
+     "exar": "الفضيحة حطته تحت الأضواء."
     },
     {
      "es": "spouse",
@@ -3890,7 +4305,8 @@
      "ex": "Your spouse can attend the course.",
      "a": "spouse",
      "s": "your-spouse-can-attend-the-course",
-     "pron": "سپاوس"
+     "pron": "سپاوس",
+     "exar": "زوجك يقدر يحضر الكورس."
     },
     {
      "es": "squad",
@@ -3899,7 +4315,8 @@
      "ex": "The squad trained twice a day.",
      "a": "squad",
      "s": "the-squad-trained-twice-a-day",
-     "pron": "سكواد"
+     "pron": "سكواد",
+     "exar": "الفريق اتدرب مرتين في اليوم."
     },
     {
      "es": "stance",
@@ -3908,7 +4325,8 @@
      "ex": "The party changed its stance on tax.",
      "a": "stance",
      "s": "the-party-changed-its-stance-on-tax",
-     "pron": "ستانس"
+     "pron": "ستانس",
+     "exar": "الحزب غيّر موقفه من الضريبة."
     },
     {
      "es": "stimulus",
@@ -3917,7 +4335,8 @@
      "ex": "The tax cut acted as a stimulus.",
      "a": "stimulus",
      "s": "the-tax-cut-acted-as-a-stimulus",
-     "pron": "ستِميُلَس"
+     "pron": "ستِميُلَس",
+     "exar": "تخفيض الضريبة عمل حافز."
     },
     {
      "es": "strand",
@@ -3926,7 +4345,8 @@
      "ex": "A strand of hair fell across her face.",
      "a": "strand",
      "s": "a-strand-of-hair-fell-across-her-face",
-     "pron": "ستراند"
+     "pron": "ستراند",
+     "exar": "خيط من شعرها وقع على وشها."
     },
     {
      "es": "strap",
@@ -3935,7 +4355,8 @@
      "ex": "The strap on my bag broke.",
      "a": "strap",
      "s": "the-strap-on-my-bag-broke",
-     "pron": "ستراپ"
+     "pron": "ستراپ",
+     "exar": "حزام شنطتي اتقطع."
     },
     {
      "es": "strive",
@@ -3944,7 +4365,8 @@
      "ex": "We strive to answer within a day.",
      "a": "strive",
      "s": "we-strive-to-answer-within-a-day",
-     "pron": "سترايف"
+     "pron": "سترايف",
+     "exar": "بنسعى نرد في خلال يوم."
     },
     {
      "es": "structural",
@@ -3953,7 +4375,8 @@
      "ex": "The building has structural problems.",
      "a": "structural",
      "s": "the-building-has-structural-problems",
-     "pron": "سترَكتشَرَل"
+     "pron": "سترَكتشَرَل",
+     "exar": "المبنى عنده مشاكل في الهيكل."
     },
     {
      "es": "stumble",
@@ -3962,7 +4385,8 @@
      "ex": "He stumbled on the last step.",
      "a": "stumble",
      "s": "he-stumbled-on-the-last-step",
-     "pron": "ستَمبِل"
+     "pron": "ستَمبِل",
+     "exar": "اتعثر في الدرجة الأخيرة."
     },
     {
      "es": "successive",
@@ -3971,7 +4395,8 @@
      "ex": "Three successive governments failed.",
      "a": "successive",
      "s": "three-successive-governments-failed",
-     "pron": "سَكْسِسِڤ"
+     "pron": "سَكْسِسِڤ",
+     "exar": "تلات حكومات متتالية فشلت."
     },
     {
      "es": "suck",
@@ -3980,7 +4405,8 @@
      "ex": "The baby sucked on her thumb.",
      "a": "suck",
      "s": "the-baby-sucked-on-her-thumb",
-     "pron": "سَك"
+     "pron": "سَك",
+     "exar": "البيبي كان بيمص صباعه."
     },
     {
      "es": "sue",
@@ -3989,7 +4415,8 @@
      "ex": "She is suing the company for damages.",
      "a": "sue",
      "s": "she-is-suing-the-company-for-damages",
-     "pron": "سو"
+     "pron": "سو",
+     "exar": "بترفع قضية على الشركة بتعويض."
     }
    ]
   },
@@ -4005,7 +4432,8 @@
      "ex": "The two leaders met at a summit.",
      "a": "summit",
      "s": "the-two-leaders-met-at-a-summit",
-     "pron": "سَمِت"
+     "pron": "سَمِت",
+     "exar": "القائدين اتقابلوا في قمة."
     },
     {
      "es": "supplement",
@@ -4014,7 +4442,8 @@
      "ex": "He takes an iron supplement.",
      "a": "supplement",
      "s": "he-takes-an-iron-supplement",
-     "pron": "سَپلِمِنت"
+     "pron": "سَپلِمِنت",
+     "exar": "بياخد مكمل حديد."
     },
     {
      "es": "suppress",
@@ -4023,7 +4452,8 @@
      "ex": "The government suppressed the report.",
      "a": "suppress",
      "s": "the-government-suppressed-the-report",
-     "pron": "سَپرِس"
+     "pron": "سَپرِس",
+     "exar": "الحكومة كبتت التقرير."
     },
     {
      "es": "surpass",
@@ -4032,7 +4462,8 @@
      "ex": "Sales surpassed our expectations.",
      "a": "surpass",
      "s": "sales-surpassed-our-expectations",
-     "pron": "سَرپاس"
+     "pron": "سَرپاس",
+     "exar": "المبيعات فاقت توقعاتنا."
     },
     {
      "es": "surplus",
@@ -4041,7 +4472,8 @@
      "ex": "The farm sells its surplus at the market.",
      "a": "surplus",
      "s": "the-farm-sells-its-surplus-at-the-market",
-     "pron": "سِرپلَس"
+     "pron": "سِرپلَس",
+     "exar": "المزرعة بتبيع فايزها في السوق."
     },
     {
      "es": "surrender",
@@ -4050,7 +4482,8 @@
      "ex": "The soldiers surrendered at dawn.",
      "a": "surrender",
      "s": "the-soldiers-surrendered-at-dawn",
-     "pron": "سَرِندَر"
+     "pron": "سَرِندَر",
+     "exar": "العساكر استسلموا مع الفجر."
     },
     {
      "es": "sustainability",
@@ -4059,7 +4492,8 @@
      "ex": "The report looks at the sustainability of farming.",
      "a": "sustainability",
      "s": "the-report-looks-at-the-sustainability-of-farming",
-     "pron": "سَستينَبِلِتي"
+     "pron": "سَستينَبِلِتي",
+     "exar": "التقرير بيبحث في استدامة الزراعة."
     },
     {
      "es": "swift",
@@ -4068,7 +4502,8 @@
      "ex": "The response was swift.",
      "a": "swift",
      "s": "the-response-was-swift",
-     "pron": "سوِفت"
+     "pron": "سوِفت",
+     "exar": "الرد كان سريع."
     },
     {
      "es": "symbolic",
@@ -4077,7 +4512,8 @@
      "ex": "The gift was symbolic, not expensive.",
      "a": "symbolic",
      "s": "the-gift-was-symbolic-not-expensive",
-     "pron": "سِمبُولِك"
+     "pron": "سِمبُولِك",
+     "exar": "الهدية كانت رمزية، مش غالية."
     },
     {
      "es": "systematic",
@@ -4086,7 +4522,8 @@
      "ex": "They made a systematic search of the area.",
      "a": "systematic",
      "s": "they-made-a-systematic-search-of-the-area",
-     "pron": "سِستِماتِك"
+     "pron": "سِستِماتِك",
+     "exar": "عملوا بحث منهجي في المنطقة."
     },
     {
      "es": "tank",
@@ -4095,7 +4532,8 @@
      "ex": "The water tank is on the roof.",
      "a": "tank",
      "s": "the-water-tank-is-on-the-roof",
-     "pron": "تانك"
+     "pron": "تانك",
+     "exar": "خزان الماية على السطح."
     },
     {
      "es": "taxpayer",
@@ -4104,7 +4542,8 @@
      "ex": "Taxpayers pay for the repairs.",
      "a": "taxpayer",
      "s": "taxpayers-pay-for-the-repairs",
-     "pron": "تاكمِيزَر"
+     "pron": "تاكمِيزَر",
+     "exar": "دافعي الضرايب بيدفعوا للإصلاحات."
     },
     {
      "es": "tenant",
@@ -4113,7 +4552,8 @@
      "ex": "The tenant pays rent on the first day.",
      "a": "tenant",
      "s": "the-tenant-pays-rent-on-the-first-day",
-     "pron": "تِنَنت"
+     "pron": "تِنَنت",
+     "exar": "المستأجر بيدفع الإيجار أول يوم."
     },
     {
      "es": "testify",
@@ -4122,7 +4562,8 @@
      "ex": "Two neighbours agreed to testify.",
      "a": "testify",
      "s": "two-neighbours-agreed-to-testify",
-     "pron": "تِستِفاي"
+     "pron": "تِستِفاي",
+     "exar": "جارين وافقوا يشهدوا."
     },
     {
      "es": "theoretical",
@@ -4131,7 +4572,8 @@
      "ex": "The risk is theoretical, not proven.",
      "a": "theoretical",
      "s": "the-risk-is-theoretical-not-proven",
-     "pron": "ثيَرِتِكَل"
+     "pron": "ثيَرِتِكَل",
+     "exar": "الخطر نظري، مش مُثبت."
     },
     {
      "es": "thereafter",
@@ -4140,7 +4582,8 @@
      "ex": "He left in 2010 and was never seen thereafter.",
      "a": "thereafter",
      "s": "he-left-in-2010-and-was-never-seen-thereafter",
-     "pron": "ذيرآفتَر"
+     "pron": "ذيرآفتَر",
+     "exar": "مشي سنة 2010 ومحدش شافه بعدها."
     },
     {
      "es": "thread",
@@ -4149,7 +4592,8 @@
      "ex": "She sewed the button with black thread.",
      "a": "thread",
      "s": "she-sewed-the-button-with-black-thread",
-     "pron": "ثرِد"
+     "pron": "ثرِد",
+     "exar": "خيّطت الزرار بخيط أسود."
     },
     {
      "es": "threshold",
@@ -4158,7 +4602,8 @@
      "ex": "Income above that threshold is taxed.",
      "a": "threshold",
      "s": "income-above-that-threshold-is-taxed",
-     "pron": "ثريشهولد"
+     "pron": "ثريشهولد",
+     "exar": "الدخل فوق الحد ده بيتحط عليه ضريبة."
     },
     {
      "es": "timber",
@@ -4167,7 +4612,8 @@
      "ex": "The roof is made of timber.",
      "a": "timber",
      "s": "the-roof-is-made-of-timber",
-     "pron": "تِمبَر"
+     "pron": "تِمبَر",
+     "exar": "السطح معمول من خشب."
     },
     {
      "es": "tire",
@@ -4176,7 +4622,8 @@
      "ex": "The long walk tired the children.",
      "a": "tire",
      "s": "the-long-walk-tired-the-children",
-     "pron": "تايَر"
+     "pron": "تايَر",
+     "exar": "المشية الطويلة تعّبت العيال."
     },
     {
      "es": "toddler",
@@ -4185,7 +4632,8 @@
      "ex": "The toddler is learning to walk.",
      "a": "toddler",
      "s": "the-toddler-is-learning-to-walk",
-     "pron": "تودلَر"
+     "pron": "تودلَر",
+     "exar": "الطفل الصغير بيتعلم يمشي."
     },
     {
      "es": "tolerance",
@@ -4194,7 +4642,8 @@
      "ex": "The city is known for its tolerance.",
      "a": "tolerance",
      "s": "the-city-is-known-for-its-tolerance",
-     "pron": "تُلَرَنس"
+     "pron": "تُلَرَنس",
+     "exar": "المدينة مشهورة بتسامحها."
     }
    ]
   },
@@ -4210,7 +4659,8 @@
      "ex": "The report describes torture in the prison.",
      "a": "torture",
      "s": "the-report-describes-torture-in-the-prison",
-     "pron": "تورتشَر"
+     "pron": "تورتشَر",
+     "exar": "التقرير بيوصف تعذيب في السجن."
     },
     {
      "es": "toss",
@@ -4219,7 +4669,8 @@
      "ex": "He tossed the keys onto the table.",
      "a": "toss",
      "s": "he-tossed-the-keys-onto-the-table",
-     "pron": "توس"
+     "pron": "توس",
+     "exar": "رمى المفاتيح على الترابيزة."
     },
     {
      "es": "trader",
@@ -4228,7 +4679,8 @@
      "ex": "Traders come from all over the region.",
      "a": "trader",
      "s": "traders-come-from-all-over-the-region",
-     "pron": "تريدَر"
+     "pron": "تريدَر",
+     "exar": "تجار بييجوا من كل المنطقة."
     },
     {
      "es": "transmission",
@@ -4237,7 +4689,8 @@
      "ex": "The transmission of the disease is fast.",
      "a": "transmission",
      "s": "the-transmission-of-the-disease-is-fast",
-     "pron": "ترانزمِشِن"
+     "pron": "ترانزمِشِن",
+     "exar": "انتقال المرض سريع."
     },
     {
      "es": "trash",
@@ -4246,7 +4699,8 @@
      "ex": "Put the trash outside.",
      "a": "trash",
      "s": "put-the-trash-outside",
-     "pron": "تراش"
+     "pron": "تراش",
+     "exar": "حط الزبالة برّه."
     },
     {
      "es": "trauma",
@@ -4255,7 +4709,8 @@
      "ex": "He is still dealing with the trauma.",
      "a": "trauma",
      "s": "he-is-still-dealing-with-the-trauma",
-     "pron": "ترومَ"
+     "pron": "ترومَ",
+     "exar": "لسه بيتعامل مع الصدمة."
     },
     {
      "es": "treaty",
@@ -4264,7 +4719,8 @@
      "ex": "The two countries signed a treaty.",
      "a": "treaty",
      "s": "the-two-countries-signed-a-treaty",
-     "pron": "تريتي"
+     "pron": "تريتي",
+     "exar": "البلدين وقّعوا معاهدة."
     },
     {
      "es": "tribal",
@@ -4273,7 +4729,8 @@
      "ex": "The area is run by tribal leaders.",
      "a": "tribal",
      "s": "the-area-is-run-by-tribal-leaders",
-     "pron": "ترايبَل"
+     "pron": "ترايبَل",
+     "exar": "المنطقة بيديرها زعماء قبائل."
     },
     {
      "es": "tribute",
@@ -4282,7 +4739,8 @@
      "ex": "The concert was a tribute to her work.",
      "a": "tribute",
      "s": "the-concert-was-a-tribute-to-her-work",
-     "pron": "ترِبيوت"
+     "pron": "ترِبيوت",
+     "exar": "الحفلة كانت تكريم لشغلها."
     },
     {
      "es": "trio",
@@ -4291,7 +4749,8 @@
      "ex": "A trio played in the corner.",
      "a": "trio",
      "s": "a-trio-played-in-the-corner",
-     "pron": "تريو"
+     "pron": "تريو",
+     "exar": "تلاتي عزفوا في الركن."
     },
     {
      "es": "troop",
@@ -4300,7 +4759,8 @@
      "ex": "Troops were sent to the border.",
      "a": "troop",
      "s": "troops-were-sent-to-the-border",
-     "pron": "تروپ"
+     "pron": "تروپ",
+     "exar": "قوات اتبعتت للحدود."
     },
     {
      "es": "twist",
@@ -4309,7 +4769,8 @@
      "ex": "Twist the wire around the post.",
      "a": "twist",
      "s": "twist-the-wire-around-the-post",
-     "pron": "توِست"
+     "pron": "توِست",
+     "exar": "لُف السلك حوالين العمود."
     },
     {
      "es": "undermine",
@@ -4318,7 +4779,8 @@
      "ex": "The delay undermined trust in the plan.",
      "a": "undermine",
      "s": "the-delay-undermined-trust-in-the-plan",
-     "pron": "أندَرماين"
+     "pron": "أندَرماين",
+     "exar": "التأخير قوّض الثقة في الخطة."
     },
     {
      "es": "unprecedented",
@@ -4327,7 +4789,8 @@
      "ex": "The heat was unprecedented for April.",
      "a": "unprecedented",
      "s": "the-heat-was-unprecedented-for-april",
-     "pron": "أنپرِسِدِنتِد"
+     "pron": "أنپرِسِدِنتِد",
+     "exar": "الحر كان غير مسبوق في أبريل."
     },
     {
      "es": "uphold",
@@ -4336,7 +4799,8 @@
      "ex": "The court upheld the earlier decision.",
      "a": "uphold",
      "s": "the-court-upheld-the-earlier-decision",
-     "pron": "أَفهولد"
+     "pron": "أَفهولد",
+     "exar": "المحكمة أيدت القرار السابق."
     },
     {
      "es": "vaccinate",
@@ -4345,7 +4809,8 @@
      "ex": "They vaccinate children at six months.",
      "a": "vaccinate",
      "s": "they-vaccinate-children-at-six-months",
-     "pron": "ڤاكسِنيت"
+     "pron": "ڤاكسِنيت",
+     "exar": "بيطعّموا العيال عند ست شهور."
     },
     {
      "es": "vaccination",
@@ -4354,7 +4819,8 @@
      "ex": "Vaccination reduced the number of cases.",
      "a": "vaccination",
      "s": "vaccination-reduced-the-number-of-cases",
-     "pron": "ڤاكسِنِيشِن"
+     "pron": "ڤاكسِنِيشِن",
+     "exar": "التطعيم قلل عدد الحالات."
     },
     {
      "es": "vaccine",
@@ -4363,7 +4829,8 @@
      "ex": "The vaccine is given in two doses.",
      "a": "vaccine",
      "s": "the-vaccine-is-given-in-two-doses",
-     "pron": "ڤاكسين"
+     "pron": "ڤاكسين",
+     "exar": "اللقاح بيتاخد على جرعتين."
     },
     {
      "es": "validity",
@@ -4372,7 +4839,8 @@
      "ex": "The court questioned the validity of the contract.",
      "a": "validity",
      "s": "the-court-questioned-the-validity-of-the-contract",
-     "pron": "ڤالِدِتي"
+     "pron": "ڤالِدِتي",
+     "exar": "المحكمة شككت في صلاحية العقد."
     },
     {
      "es": "velvet",
@@ -4381,7 +4849,8 @@
      "ex": "The curtains are made of velvet.",
      "a": "velvet",
      "s": "the-curtains-are-made-of-velvet",
-     "pron": "ڤِلڤِت"
+     "pron": "ڤِلڤِت",
+     "exar": "الستاير معمولة من مخمل."
     },
     {
      "es": "verbal",
@@ -4390,7 +4859,8 @@
      "ex": "They had a verbal agreement only.",
      "a": "verbal",
      "s": "they-had-a-verbal-agreement-only",
-     "pron": "ڤِربَل"
+     "pron": "ڤِربَل",
+     "exar": "كان بينهم اتفاق لفظي بس."
     },
     {
      "es": "verdict",
@@ -4399,7 +4869,8 @@
      "ex": "The verdict came after three hours.",
      "a": "verdict",
      "s": "the-verdict-came-after-three-hours",
-     "pron": "ڤِردِكت"
+     "pron": "ڤِردِكت",
+     "exar": "الحكم جه بعد تلات ساعات."
     }
    ]
   },
@@ -4415,7 +4886,8 @@
      "ex": "He is a veteran of the local music scene.",
      "a": "veteran",
      "s": "he-is-a-veteran-of-the-local-music-scene",
-     "pron": "ڤِتِرَن"
+     "pron": "ڤِتِرَن",
+     "exar": "هو من قدماء ساحة الموسيقى المحلية."
     },
     {
      "es": "viable",
@@ -4424,7 +4896,8 @@
      "ex": "The plan is not financially viable.",
      "a": "viable",
      "s": "the-plan-is-not-financially-viable",
-     "pron": "ڤايَبِل"
+     "pron": "ڤايَبِل",
+     "exar": "الخطة مش قابلة للتطبيق ماليًا."
     },
     {
      "es": "vice",
@@ -4433,7 +4906,8 @@
      "ex": "He was promoted to vice president.",
      "a": "vice",
      "s": "he-was-promoted-to-vice-president",
-     "pron": "ڤايس"
+     "pron": "ڤايس",
+     "exar": "اترقى لنائب رئيس."
     },
     {
      "es": "vicious",
@@ -4442,7 +4916,8 @@
      "ex": "The dog gave a vicious bark.",
      "a": "vicious",
      "s": "the-dog-gave-a-vicious-bark",
-     "pron": "ڤِشِس"
+     "pron": "ڤِشِس",
+     "exar": "الكلب نبح بشكل شرس."
     },
     {
      "es": "villager",
@@ -4451,7 +4926,8 @@
      "ex": "Villagers gathered at the well.",
      "a": "villager",
      "s": "villagers-gathered-at-the-well",
-     "pron": "ڤِلِجَر"
+     "pron": "ڤِلِجَر",
+     "exar": "القرويين اتجمعوا عند البير."
     },
     {
      "es": "virgin",
@@ -4460,7 +4936,8 @@
      "ex": "The painting shows a virgin with a child.",
      "a": "virgin",
      "s": "the-painting-shows-a-virgin-with-a-child",
-     "pron": "ڤِرجِن"
+     "pron": "ڤِرجِن",
+     "exar": "اللوحة بتصور عذراء مع طفل."
     },
     {
      "es": "vow",
@@ -4469,7 +4946,8 @@
      "ex": "He vowed never to return.",
      "a": "vow",
      "s": "he-vowed-never-to-return",
-     "pron": "ڤاو"
+     "pron": "ڤاو",
+     "exar": "تعهد إنه مش هيرجع أبدًا."
     },
     {
      "es": "warehouse",
@@ -4478,7 +4956,8 @@
      "ex": "The goods are stored in a warehouse.",
      "a": "warehouse",
      "s": "the-goods-are-stored-in-a-warehouse",
-     "pron": "ويرهاوس"
+     "pron": "ويرهاوس",
+     "exar": "البضاعة متخزنة في مخزن."
     },
     {
      "es": "weed",
@@ -4487,7 +4966,8 @@
      "ex": "She pulled the weeds from the garden.",
      "a": "weed",
      "s": "she-pulled-the-weeds-from-the-garden",
-     "pron": "ويد"
+     "pron": "ويد",
+     "exar": "شالت الحشيش الضار من الجنينة."
     },
     {
      "es": "wholly",
@@ -4496,7 +4976,8 @@
      "ex": "I am wholly responsible for the mistake.",
      "a": "wholly",
      "s": "i-am-wholly-responsible-for-the-mistake",
-     "pron": "هولي"
+     "pron": "هولي",
+     "exar": "أنا المسؤول بالكامل عن الغلطة."
     },
     {
      "es": "wicked",
@@ -4505,7 +4986,8 @@
      "ex": "The wicked stepmother appears in the story.",
      "a": "wicked",
      "s": "the-wicked-stepmother-appears-in-the-story",
-     "pron": "وِكِد"
+     "pron": "وِكِد",
+     "exar": "زوجة الأب الشريرة بتبان في الحكاية."
     },
     {
      "es": "wilderness",
@@ -4514,7 +4996,8 @@
      "ex": "They walked for days in the wilderness.",
      "a": "wilderness",
      "s": "they-walked-for-days-in-the-wilderness",
-     "pron": "ويلدِرنِس"
+     "pron": "ويلدِرنِس",
+     "exar": "مشوا أيام في البرية."
     },
     {
      "es": "withdrawal",
@@ -4523,7 +5006,8 @@
      "ex": "The withdrawal of troops began in March.",
      "a": "withdrawal",
      "s": "the-withdrawal-of-troops-began-in-march",
-     "pron": "وِذدروَل"
+     "pron": "وِذدروَل",
+     "exar": "انسحاب القوات بدأ في مارس."
     }
    ]
   },
