@@ -33,7 +33,8 @@
      "ar": "قتال (صراع)",
      "ex": "He was injured in combat.",
      "a": "combat",
-     "s": "he-was-injured-in-combat"
+     "s": "he-was-injured-in-combat",
+     "pron": "كَمبات"
     },
     {
      "es": "core",
@@ -41,7 +42,8 @@
      "ar": "جوهر (قلب)",
      "ex": "Reading is at the core of the course.",
      "a": "core",
-     "s": "reading-is-at-the-core-of-the-course"
+     "s": "reading-is-at-the-core-of-the-course",
+     "pron": "كور"
     },
     {
      "es": "dispute",
@@ -67,7 +69,8 @@
      "ar": "جوهر",
      "ex": "Trust is the essence of friendship.",
      "a": "essence",
-     "s": "trust-is-the-essence-of-friendship"
+     "s": "trust-is-the-essence-of-friendship",
+     "pron": "إسِنس"
     },
     {
      "es": "globe",
@@ -75,7 +78,8 @@
      "ar": "الكرة الأرضية",
      "ex": "People around the globe watched the match.",
      "a": "globe",
-     "s": "people-around-the-globe-watched-the-match"
+     "s": "people-around-the-globe-watched-the-match",
+     "pron": "جلوب"
     },
     {
      "es": "heritage",
@@ -109,7 +113,8 @@
      "pos": "اسم",
      "ar": "صورة (سمعة)",
      "ex": "The company's image improved.",
-     "a": "image"
+     "a": "image",
+     "pron": "إمِج"
     },
     {
      "es": "impact",
@@ -126,7 +131,8 @@
      "ar": "تشريع",
      "ex": "New legislation protects tenants.",
      "a": "legislation",
-     "s": "new-legislation-protects-tenants"
+     "s": "new-legislation-protects-tenants",
+     "pron": "لِجِسلِيشِن"
     },
     {
      "es": "margin",
@@ -143,7 +149,8 @@
      "ar": "مهمة",
      "ex": "Their mission is to help poor families.",
      "a": "mission",
-     "s": "their-mission-is-to-help-poor-families"
+     "s": "their-mission-is-to-help-poor-families",
+     "pron": "مِشِن"
     },
     {
      "es": "outline",
@@ -151,7 +158,8 @@
      "ar": "مخطط (خطوط عريضة)",
      "ex": "Write an outline before the essay.",
      "a": "outline",
-     "s": "write-an-outline-before-the-essay"
+     "s": "write-an-outline-before-the-essay",
+     "pron": "آوتلاين"
     },
     {
      "es": "output",
@@ -167,7 +175,8 @@
      "ar": "رائد",
      "ex": "She was a pioneer in this field.",
      "a": "pioneer",
-     "s": "she-was-a-pioneer-in-this-field"
+     "s": "she-was-a-pioneer-in-this-field",
+     "pron": "پايَنير"
     },
     {
      "es": "pressure",
@@ -193,7 +202,8 @@
      "ar": "احتمال (سيناريو)",
      "ex": "Imagine a worst-case scenario.",
      "a": "scenario",
-     "s": "imagine-a-worst-case-scenario"
+     "s": "imagine-a-worst-case-scenario",
+     "pron": "سِناريو"
     }
    ]
   },
@@ -208,7 +218,8 @@
      "ar": "تدقيق",
      "ex": "The accounts came under scrutiny.",
      "a": "scrutiny",
-     "s": "the-accounts-came-under-scrutiny"
+     "s": "the-accounts-came-under-scrutiny",
+     "pron": "سكروتِني"
     },
     {
      "es": "sequence",
@@ -216,7 +227,8 @@
      "ar": "تسلسل",
      "ex": "Put the pictures in the right sequence.",
      "a": "sequence",
-     "s": "put-the-pictures-in-the-right-sequence"
+     "s": "put-the-pictures-in-the-right-sequence",
+     "pron": "سيكوِنس"
     },
     {
      "es": "spectrum",
@@ -224,7 +236,8 @@
      "ar": "طيف",
      "ex": "The party covers a wide spectrum of opinion.",
      "a": "spectrum",
-     "s": "the-party-covers-a-wide-spectrum-of-opinion"
+     "s": "the-party-covers-a-wide-spectrum-of-opinion",
+     "pron": "سپِكترَم"
     },
     {
      "es": "trait",
@@ -232,7 +245,8 @@
      "ar": "صفة (سمة)",
      "ex": "Patience is a useful trait.",
      "a": "trait",
-     "s": "patience-is-a-useful-trait"
+     "s": "patience-is-a-useful-trait",
+     "pron": "تريت"
     },
     {
      "es": "transition",
@@ -240,7 +254,8 @@
      "ar": "انتقال",
      "ex": "The transition to the new system was smooth.",
      "a": "transition",
-     "s": "the-transition-to-the-new-system-was-smooth"
+     "s": "the-transition-to-the-new-system-was-smooth",
+     "pron": "ترانزِشِن"
     },
     {
      "es": "urge",
@@ -248,7 +263,8 @@
      "ar": "رغبة ملحّة",
      "ex": "He felt an urge to call her.",
      "a": "urge",
-     "s": "he-felt-an-urge-to-call-her"
+     "s": "he-felt-an-urge-to-call-her",
+     "pron": "أرج"
     },
     {
      "es": "venture",
@@ -256,7 +272,8 @@
      "ar": "مشروع (مغامرة)",
      "ex": "The new venture failed in a year.",
      "a": "venture",
-     "s": "the-new-venture-failed-in-a-year"
+     "s": "the-new-venture-failed-in-a-year",
+     "pron": "ڤِنتشَر"
     },
     {
      "es": "virtue",
@@ -264,7 +281,8 @@
      "ar": "فضيلة",
      "ex": "Patience is a virtue.",
      "a": "virtue",
-     "s": "patience-is-a-virtue"
+     "s": "patience-is-a-virtue",
+     "pron": "ڤِرتشو"
     },
     {
      "es": "welfare",
@@ -297,7 +315,8 @@
      "ar": "يسرّع",
      "ex": "The car accelerated on the highway.",
      "a": "accelerate",
-     "s": "the-car-accelerated-on-the-highway"
+     "s": "the-car-accelerated-on-the-highway",
+     "pron": "أَكْسِلَريت"
     },
     {
      "es": "accumulate",
@@ -305,7 +324,8 @@
      "ar": "يتراكم (يجمع)",
      "ex": "Dust accumulates on the shelves.",
      "a": "accumulate",
-     "s": "dust-accumulates-on-the-shelves"
+     "s": "dust-accumulates-on-the-shelves",
+     "pron": "أَكيوميوليت"
     },
     {
      "es": "advocate",
@@ -313,7 +333,8 @@
      "ar": "ينادي بـ (يؤيد)",
      "ex": "She advocates free education.",
      "a": "advocate",
-     "s": "she-advocates-free-education"
+     "s": "she-advocates-free-education",
+     "pron": "أَدڤُكيت"
     },
     {
      "es": "amend",
@@ -321,7 +342,8 @@
      "ar": "يعدّل",
      "ex": "They amended the law last year.",
      "a": "amend",
-     "s": "they-amended-the-law-last-year"
+     "s": "they-amended-the-law-last-year",
+     "pron": "أَمِند"
     },
     {
      "es": "assemble",
@@ -329,7 +351,8 @@
      "ar": "يجمّع (يجتمع)",
      "ex": "We assembled the table in an hour.",
      "a": "assemble",
-     "s": "we-assembled-the-table-in-an-hour"
+     "s": "we-assembled-the-table-in-an-hour",
+     "pron": "أَسِمبِل"
     },
     {
      "es": "bind",
@@ -337,7 +360,8 @@
      "ar": "يربط (يلزم)",
      "ex": "The contract binds both sides.",
      "a": "bind",
-     "s": "the-contract-binds-both-sides"
+     "s": "the-contract-binds-both-sides",
+     "pron": "بايند"
     },
     {
      "es": "commence",
@@ -345,7 +369,8 @@
      "ar": "يبدأ",
      "ex": "The ceremony will commence at eight.",
      "a": "commence",
-     "s": "the-ceremony-will-commence-at-eight"
+     "s": "the-ceremony-will-commence-at-eight",
+     "pron": "كَمِنس"
     },
     {
      "es": "confront",
@@ -353,7 +378,8 @@
      "ar": "يواجه",
      "ex": "She confronted him about the lie.",
      "a": "confront",
-     "s": "she-confronted-him-about-the-lie"
+     "s": "she-confronted-him-about-the-lie",
+     "pron": "كَنفرَنت"
     },
     {
      "es": "diagnose",
@@ -361,7 +387,8 @@
      "ar": "يشخّص",
      "ex": "The doctor diagnosed a chest infection.",
      "a": "diagnose",
-     "s": "the-doctor-diagnosed-a-chest-infection"
+     "s": "the-doctor-diagnosed-a-chest-infection",
+     "pron": "دايجنوز"
     },
     {
      "es": "disclose",
@@ -369,7 +396,8 @@
      "ar": "يكشف (يفصح)",
      "ex": "He refused to disclose his salary.",
      "a": "disclose",
-     "s": "he-refused-to-disclose-his-salary"
+     "s": "he-refused-to-disclose-his-salary",
+     "pron": "دِسكلوز"
     },
     {
      "es": "embrace",
@@ -377,7 +405,8 @@
      "ar": "يحتضن (يتبنّى)",
      "ex": "The school embraced the new method.",
      "a": "embrace",
-     "s": "the-school-embraced-the-new-method"
+     "s": "the-school-embraced-the-new-method",
+     "pron": "إمبريس"
     },
     {
      "es": "execute",
@@ -385,7 +414,8 @@
      "ar": "ينفّذ",
      "ex": "They executed the plan perfectly.",
      "a": "execute",
-     "s": "they-executed-the-plan-perfectly"
+     "s": "they-executed-the-plan-perfectly",
+     "pron": "إكسِكيوت"
     },
     {
      "es": "imply",
@@ -393,7 +423,8 @@
      "ar": "يوحي (يعني ضمنًا)",
      "ex": "Are you implying that I lied?",
      "a": "imply",
-     "s": "are-you-implying-that-i-lied"
+     "s": "are-you-implying-that-i-lied",
+     "pron": "إمپلاي"
     },
     {
      "es": "incorporate",
@@ -401,7 +432,8 @@
      "ar": "يدمج",
      "ex": "The design incorporates two screens.",
      "a": "incorporate",
-     "s": "the-design-incorporates-two-screens"
+     "s": "the-design-incorporates-two-screens",
+     "pron": "إنكورپَريت"
     },
     {
      "es": "inherit",
@@ -418,7 +450,8 @@
      "ar": "يندمج",
      "ex": "The two banks merged last year.",
      "a": "merge",
-     "s": "the-two-banks-merged-last-year"
+     "s": "the-two-banks-merged-last-year",
+     "pron": "مِرج"
     },
     {
      "es": "prompt",
@@ -426,7 +459,8 @@
      "ar": "يدفع (يستدعي)",
      "ex": "The news prompted him to call.",
      "a": "prompt",
-     "s": "the-news-prompted-him-to-call"
+     "s": "the-news-prompted-him-to-call",
+     "pron": "پرُومپت"
     },
     {
      "es": "reform",
@@ -434,7 +468,8 @@
      "ar": "يصلح (يعدّل)",
      "ex": "The government promised to reform the system.",
      "a": "reform",
-     "s": "the-government-promised-to-reform-the-system"
+     "s": "the-government-promised-to-reform-the-system",
+     "pron": "رِفورم"
     },
     {
      "es": "reinforce",
@@ -442,7 +477,8 @@
      "ar": "يعزّز",
      "ex": "The results reinforce my idea.",
      "a": "reinforce",
-     "s": "the-results-reinforce-my-idea"
+     "s": "the-results-reinforce-my-idea",
+     "pron": "رِينفورس"
     },
     {
      "es": "relate",
@@ -450,7 +486,8 @@
      "ar": "يرتبط (يتعلق)",
      "ex": "The illness relates to his diet.",
      "a": "relate",
-     "s": "the-illness-relates-to-his-diet"
+     "s": "the-illness-relates-to-his-diet",
+     "pron": "رِليت"
     },
     {
      "es": "render",
@@ -458,7 +495,8 @@
      "ar": "يجعل (يخلّي)",
      "ex": "The accident rendered him unable to walk.",
      "a": "render",
-     "s": "the-accident-rendered-him-unable-to-walk"
+     "s": "the-accident-rendered-him-unable-to-walk",
+     "pron": "رِندَر"
     },
     {
      "es": "represent",
@@ -466,7 +504,8 @@
      "ar": "يمثّل",
      "ex": "She represents our school in the competition.",
      "a": "represent",
-     "s": "she-represents-our-school-in-the-competition"
+     "s": "she-represents-our-school-in-the-competition",
+     "pron": "رِپرِزِنت"
     }
    ]
   },
@@ -481,7 +520,8 @@
      "ar": "يحتفظ بـ",
      "ex": "The town retains its old charm.",
      "a": "retain",
-     "s": "the-town-retains-its-old-charm"
+     "s": "the-town-retains-its-old-charm",
+     "pron": "رِتين"
     },
     {
      "es": "speculate",
@@ -489,7 +529,8 @@
      "ar": "يتكهّن",
      "ex": "People speculated about the reason.",
      "a": "speculate",
-     "s": "people-speculated-about-the-reason"
+     "s": "people-speculated-about-the-reason",
+     "pron": "سپِكيوليت"
     },
     {
      "es": "sustain",
@@ -497,14 +538,16 @@
      "ar": "يدعم (يستمر في)",
      "ex": "The economy cannot sustain this growth.",
      "a": "sustain",
-     "s": "the-economy-cannot-sustain-this-growth"
+     "s": "the-economy-cannot-sustain-this-growth",
+     "pron": "سِستين"
     },
     {
      "es": "utter",
      "pos": "فعل",
      "ar": "ينطق",
      "ex": "He didn't utter a word.",
-     "a": "utter"
+     "a": "utter",
+     "pron": "أتَر"
     },
     {
      "es": "yield",
@@ -512,7 +555,8 @@
      "ar": "ينتج (يعطي)",
      "ex": "The farm yields two crops a year.",
      "a": "yield",
-     "s": "the-farm-yields-two-crops-a-year"
+     "s": "the-farm-yields-two-crops-a-year",
+     "pron": "ييلد"
     }
    ]
   },
@@ -527,7 +571,8 @@
      "ar": "مسؤول (محاسَب)",
      "ex": "Managers are accountable for the results.",
      "a": "accountable",
-     "s": "managers-are-accountable-for-the-results"
+     "s": "managers-are-accountable-for-the-results",
+     "pron": "أَكاونتَبِل"
     },
     {
      "es": "ambiguous",
@@ -535,7 +580,8 @@
      "ar": "غامض (ملتبس)",
      "ex": "The instructions were ambiguous.",
      "a": "ambiguous",
-     "s": "the-instructions-were-ambiguous"
+     "s": "the-instructions-were-ambiguous",
+     "pron": "أمبِجيُوَس"
     },
     {
      "es": "desperate",
@@ -543,7 +589,8 @@
      "ar": "يائس",
      "ex": "He was desperate for money.",
      "a": "desperate",
-     "s": "he-was-desperate-for-money"
+     "s": "he-was-desperate-for-money",
+     "pron": "دِسپَرِت"
     },
     {
      "es": "elaborate",
@@ -551,7 +598,8 @@
      "ar": "مفصّل",
      "ex": "He gave an elaborate explanation.",
      "a": "elaborate",
-     "s": "he-gave-an-elaborate-explanation"
+     "s": "he-gave-an-elaborate-explanation",
+     "pron": "إلابَرِت"
     },
     {
      "es": "ethical",
@@ -559,7 +607,8 @@
      "ar": "أخلاقي",
      "ex": "It is not ethical to share that data.",
      "a": "ethical",
-     "s": "it-is-not-ethical-to-share-that-data"
+     "s": "it-is-not-ethical-to-share-that-data",
+     "pron": "إثِكَل"
     },
     {
      "es": "fragile",
@@ -576,7 +625,8 @@
      "ar": "أساسي",
      "ex": "Water is a fundamental need.",
      "a": "fundamental",
-     "s": "water-is-a-fundamental-need"
+     "s": "water-is-a-fundamental-need",
+     "pron": "فَندَمِنتَل"
     },
     {
      "es": "hollow",
@@ -584,7 +634,8 @@
      "ar": "أجوف (فاضي)",
      "ex": "The tree is hollow inside.",
      "a": "hollow",
-     "s": "the-tree-is-hollow-inside"
+     "s": "the-tree-is-hollow-inside",
+     "pron": "هولَو"
     },
     {
      "es": "humble",
@@ -592,7 +643,8 @@
      "ar": "متواضع",
      "ex": "He stayed humble after his success.",
      "a": "humble",
-     "s": "he-stayed-humble-after-his-success"
+     "s": "he-stayed-humble-after-his-success",
+     "pron": "هَمبِل"
     },
     {
      "es": "intimate",
@@ -600,7 +652,8 @@
      "ar": "حميم (قريب)",
      "ex": "They are intimate friends.",
      "a": "intimate",
-     "s": "they-are-intimate-friends"
+     "s": "they-are-intimate-friends",
+     "pron": "إنتِمِت"
     },
     {
      "es": "parallel",
@@ -608,7 +661,8 @@
      "ar": "متوازي",
      "ex": "The two roads run parallel.",
      "a": "parallel",
-     "s": "the-two-roads-run-parallel"
+     "s": "the-two-roads-run-parallel",
+     "pron": "پارَلِل"
     },
     {
      "es": "radical",
@@ -616,7 +670,8 @@
      "ar": "جذري",
      "ex": "They made radical changes.",
      "a": "radical",
-     "s": "they-made-radical-changes"
+     "s": "they-made-radical-changes",
+     "pron": "رادِكَل"
     },
     {
      "es": "subtle",
@@ -624,7 +679,8 @@
      "ar": "خفي (دقيق)",
      "ex": "There is a subtle difference between them.",
      "a": "subtle",
-     "s": "there-is-a-subtle-difference-between-them"
+     "s": "there-is-a-subtle-difference-between-them",
+     "pron": "سَتِل"
     },
     {
      "es": "underlying",
@@ -632,7 +688,8 @@
      "ar": "كامن (أساسي)",
      "ex": "The underlying problem is money.",
      "a": "underlying",
-     "s": "the-underlying-problem-is-money"
+     "s": "the-underlying-problem-is-money",
+     "pron": "أندَرلايينغ"
     },
     {
      "es": "vulnerable",
@@ -640,7 +697,8 @@
      "ar": "معرّض للخطر",
      "ex": "Old people are vulnerable to the heat.",
      "a": "vulnerable",
-     "s": "old-people-are-vulnerable-to-the-heat"
+     "s": "old-people-are-vulnerable-to-the-heat",
+     "pron": "ڤَلنَرَبِل"
     }
    ]
   },
@@ -655,7 +713,8 @@
      "ar": "كذلك",
      "ex": "He works hard, and his brother likewise.",
      "a": "likewise",
-     "s": "he-works-hard-and-his-brother-likewise"
+     "s": "he-works-hard-and-his-brother-likewise",
+     "pron": "لايكوايز"
     }
    ]
   },
@@ -666,119 +725,133 @@
    "words": [
     {
      "es": "accumulation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تراكم",
      "ex": "The accumulation of dust made the machine overheat.",
      "a": "accumulation",
-     "s": "the-accumulation-of-dust-made-the-machine-overheat"
+     "s": "the-accumulation-of-dust-made-the-machine-overheat",
+     "pron": "أَكيوميوليشِن"
     },
     {
      "es": "acre",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "فدان (وحدة أرض)",
      "ex": "They grow olives on twenty acres of land.",
      "a": "acre",
-     "s": "they-grow-olives-on-twenty-acres-of-land"
+     "s": "they-grow-olives-on-twenty-acres-of-land",
+     "pron": "إيكَر"
     },
     {
      "es": "adjacent",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مجاور (ملاصق)",
      "ex": "Our office is in the building adjacent to the bank.",
      "a": "adjacent",
-     "s": "our-office-is-in-the-building-adjacent-to-the-bank"
+     "s": "our-office-is-in-the-building-adjacent-to-the-bank",
+     "pron": "أَجيسِنت"
     },
     {
      "es": "adolescent",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مراهق",
      "ex": "The clinic has a special service for adolescents.",
      "a": "adolescent",
-     "s": "the-clinic-has-a-special-service-for-adolescents"
+     "s": "the-clinic-has-a-special-service-for-adolescents",
+     "pron": "أَدُولِسِنت"
     },
     {
      "es": "adverse",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "معاكس (سلبي)",
      "ex": "The drug can have adverse effects on the liver.",
      "a": "adverse",
-     "s": "the-drug-can-have-adverse-effects-on-the-liver"
+     "s": "the-drug-can-have-adverse-effects-on-the-liver",
+     "pron": "أَدڤِرس"
     },
     {
      "es": "albeit",
-     "pos": "تعبير",
+     "pos": "حرف ربط",
      "ar": "مع إن (رغم أن)",
      "ex": "He agreed to help, albeit with little enthusiasm.",
      "a": "albeit",
-     "s": "he-agreed-to-help-albeit-with-little-enthusiasm"
+     "s": "he-agreed-to-help-albeit-with-little-enthusiasm",
+     "pron": "أولبيت"
     },
     {
      "es": "allege",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يزعم (يدعي)",
      "ex": "The report alleges that money was paid to officials.",
      "a": "allege",
-     "s": "the-report-alleges-that-money-was-paid-to-officials"
+     "s": "the-report-alleges-that-money-was-paid-to-officials",
+     "pron": "أَلِج"
     },
     {
      "es": "allegedly",
-     "pos": "تعبير",
+     "pos": "ظرف",
      "ar": "بحسب ما قيل (مزعوم)",
      "ex": "He allegedly left the country in June.",
      "a": "allegedly",
-     "s": "he-allegedly-left-the-country-in-june"
+     "s": "he-allegedly-left-the-country-in-june",
+     "pron": "أَلِجِدلي"
     },
     {
      "es": "alliance",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تحالف",
      "ex": "The two parties formed an alliance before the election.",
      "a": "alliance",
-     "s": "the-two-parties-formed-an-alliance-before-the-election"
+     "s": "the-two-parties-formed-an-alliance-before-the-election",
+     "pron": "أَلايَنس"
     },
     {
      "es": "allied",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "حليف (متحالف)",
      "ex": "The allied forces met in Cairo.",
      "a": "allied",
-     "s": "the-allied-forces-met-in-cairo"
+     "s": "the-allied-forces-met-in-cairo",
+     "pron": "أَلايد"
     },
     {
      "es": "allocation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تخصيص (توزيع)",
      "ex": "The allocation of funds will be decided next week.",
      "a": "allocation",
-     "s": "the-allocation-of-funds-will-be-decided-next-week"
+     "s": "the-allocation-of-funds-will-be-decided-next-week",
+     "pron": "أَلُوكيشِن"
     },
     {
      "es": "ally",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حليف",
      "ex": "Britain was a close ally of France in the war.",
      "a": "ally",
-     "s": "britain-was-a-close-ally-of-france-in-the-war"
+     "s": "britain-was-a-close-ally-of-france-in-the-war",
+     "pron": "أَلاي"
     },
     {
      "es": "amendment",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تعديل (في قانون)",
      "ex": "Parliament passed an amendment to the tax law.",
      "a": "amendment",
-     "s": "parliament-passed-an-amendment-to-the-tax-law"
+     "s": "parliament-passed-an-amendment-to-the-tax-law",
+     "pron": "أَمِندمِنت"
     },
     {
      "es": "analogy",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تشبيه (مقارنة)",
      "ex": "He explained the idea with an analogy about traffic.",
      "a": "analogy",
-     "s": "he-explained-the-idea-with-an-analogy-about-traffic"
+     "s": "he-explained-the-idea-with-an-analogy-about-traffic",
+     "pron": "أَنَلَجي"
     },
     {
      "es": "anchor",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مرساة",
      "ex": "The boat dragged its anchor during the storm.",
      "a": "anchor",
@@ -787,47 +860,52 @@
     },
     {
      "es": "animated",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "متحرك (رسوم متحركة)",
      "ex": "The children watched an animated film.",
      "a": "animated",
-     "s": "the-children-watched-an-animated-film"
+     "s": "the-children-watched-an-animated-film",
+     "pron": "أنِميتِد"
     },
     {
      "es": "anonymous",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مجهول (بدون اسم)",
      "ex": "The gift came from an anonymous donor.",
      "a": "anonymous",
-     "s": "the-gift-came-from-an-anonymous-donor"
+     "s": "the-gift-came-from-an-anonymous-donor",
+     "pron": "أنونِمَس"
     },
     {
      "es": "arbitrary",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "تعسفي (عشوائي)",
      "ex": "The choice of date seemed arbitrary.",
      "a": "arbitrary",
-     "s": "the-choice-of-date-seemed-arbitrary"
+     "s": "the-choice-of-date-seemed-arbitrary",
+     "pron": "أربِترَري"
     },
     {
      "es": "arch",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "قوس",
      "ex": "The bridge has three stone arches.",
      "a": "arch",
-     "s": "the-bridge-has-three-stone-arches"
+     "s": "the-bridge-has-three-stone-arches",
+     "pron": "آرتش"
     },
     {
      "es": "aspiration",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "طموح",
      "ex": "Her aspiration is to study medicine abroad.",
      "a": "aspiration",
-     "s": "her-aspiration-is-to-study-medicine-abroad"
+     "s": "her-aspiration-is-to-study-medicine-abroad",
+     "pron": "أَسپِريشِن"
     },
     {
      "es": "assault",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "اعتداء",
      "ex": "He was charged with assault after the fight.",
      "a": "assault",
@@ -836,7 +914,7 @@
     },
     {
      "es": "assembly",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تجميع (جمعية)",
      "ex": "The parts arrive for assembly on Monday.",
      "a": "assembly",
@@ -852,70 +930,78 @@
    "words": [
     {
      "es": "assert",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يؤكد (يجزم)",
      "ex": "She asserted that the figures were correct.",
      "a": "assert",
-     "s": "she-asserted-that-the-figures-were-correct"
+     "s": "she-asserted-that-the-figures-were-correct",
+     "pron": "أَسِرت"
     },
     {
      "es": "astronomy",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "علم الفلك",
      "ex": "He studied astronomy at university.",
      "a": "astronomy",
-     "s": "he-studied-astronomy-at-university"
+     "s": "he-studied-astronomy-at-university",
+     "pron": "أَسترونومي"
     },
     {
      "es": "attribute",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "صفة (خاصية)",
      "ex": "Patience is an attribute every teacher needs.",
      "a": "attribute",
-     "s": "patience-is-an-attribute-every-teacher-needs"
+     "s": "patience-is-an-attribute-every-teacher-needs",
+     "pron": "أَترِبيوت"
     },
     {
      "es": "backing",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "دعم",
      "ex": "The project has the backing of the city council.",
      "a": "backing",
-     "s": "the-project-has-the-backing-of-the-city-council"
+     "s": "the-project-has-the-backing-of-the-city-council",
+     "pron": "باكينغ"
     },
     {
      "es": "barn",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مخزن (جرن)",
      "ex": "The hay is kept in the barn.",
      "a": "barn",
-     "s": "the-hay-is-kept-in-the-barn"
+     "s": "the-hay-is-kept-in-the-barn",
+     "pron": "بارن"
     },
     {
      "es": "bid",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يحاول (يسعى)",
      "ex": "He bid to become the party's leader.",
-     "a": "bid"
+     "a": "bid",
+     "pron": "بِد"
     },
     {
      "es": "bloody",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "دموي",
      "ex": "The film has several bloody scenes.",
      "a": "bloody",
-     "s": "the-film-has-several-bloody-scenes"
+     "s": "the-film-has-several-bloody-scenes",
+     "pron": "بلَدي"
     },
     {
      "es": "bronze",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "برونز",
      "ex": "She won bronze in the final.",
      "a": "bronze",
-     "s": "she-won-bronze-in-the-final"
+     "s": "she-won-bronze-in-the-final",
+     "pron": "برونز"
     },
     {
      "es": "bundle",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حزمة (ربطة)",
      "ex": "He carried a bundle of newspapers.",
      "a": "bundle",
@@ -924,47 +1010,52 @@
     },
     {
      "es": "burial",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "دفن",
      "ex": "The burial took place in the village cemetery.",
      "a": "burial",
-     "s": "the-burial-took-place-in-the-village-cemetery"
+     "s": "the-burial-took-place-in-the-village-cemetery",
+     "pron": "بِريَل"
     },
     {
      "es": "buzz",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يزن (يدندن)",
      "ex": "The bees buzzed around the open window.",
      "a": "buzz",
-     "s": "the-bees-buzzed-around-the-open-window"
+     "s": "the-bees-buzzed-around-the-open-window",
+     "pron": "بَز"
     },
     {
      "es": "calculated",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "محسوب",
      "ex": "The move was a calculated risk.",
      "a": "calculated",
-     "s": "the-move-was-a-calculated-risk"
+     "s": "the-move-was-a-calculated-risk",
+     "pron": "كالكيوليتِد"
     },
     {
      "es": "capitalism",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "رأسمالية",
      "ex": "The book compares capitalism with other systems.",
      "a": "capitalism",
-     "s": "the-book-compares-capitalism-with-other-systems"
+     "s": "the-book-compares-capitalism-with-other-systems",
+     "pron": "كاپِتَلِزَم"
     },
     {
      "es": "capitalist",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "رأسمالي",
      "ex": "The country opened its markets to capitalist investors.",
      "a": "capitalist",
-     "s": "the-country-opened-its-markets-to-capitalist-investors"
+     "s": "the-country-opened-its-markets-to-capitalist-investors",
+     "pron": "كاپِتَلِست"
     },
     {
      "es": "cargo",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حمولة (بضاعة)",
      "ex": "The ship carries cargo between the two ports.",
      "a": "cargo",
@@ -973,7 +1064,7 @@
     },
     {
      "es": "carriage",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "عربة (قطار)",
      "ex": "We sat in the last carriage of the train.",
      "a": "carriage",
@@ -982,15 +1073,16 @@
     },
     {
      "es": "carve",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "ينحت",
      "ex": "He carved a small bird out of wood.",
      "a": "carve",
-     "s": "he-carved-a-small-bird-out-of-wood"
+     "s": "he-carved-a-small-bird-out-of-wood",
+     "pron": "كارڤ"
     },
     {
      "es": "casualty",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "ضحية (إصابة أو وفاة)",
      "ex": "The accident caused one casualty and several injuries.",
      "a": "casualty",
@@ -999,23 +1091,25 @@
     },
     {
      "es": "chancellor",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مستشار (رئيس جامعة)",
      "ex": "The chancellor opened the new building.",
      "a": "chancellor",
-     "s": "the-chancellor-opened-the-new-building"
+     "s": "the-chancellor-opened-the-new-building",
+     "pron": "تشانسِلَر"
     },
     {
      "es": "chapel",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "كنيسة صغيرة",
      "ex": "They were married in a small chapel.",
      "a": "chapel",
-     "s": "they-were-married-in-a-small-chapel"
+     "s": "they-were-married-in-a-small-chapel",
+     "pron": "تشاپِل"
     },
     {
      "es": "chill",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يبرد",
      "ex": "Chill the soup in the fridge for an hour.",
      "a": "chill",
@@ -1024,7 +1118,7 @@
     },
     {
      "es": "chronic",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مزمن",
      "ex": "He suffers from chronic back pain.",
      "a": "chronic",
@@ -1040,7 +1134,7 @@
    "words": [
     {
      "es": "circuit",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "دائرة (كهربائية)",
      "ex": "A loose wire broke the circuit.",
      "a": "circuit",
@@ -1049,7 +1143,7 @@
     },
     {
      "es": "circulation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "دوران (توزيع)",
      "ex": "Exercise improves your blood circulation.",
      "a": "circulation",
@@ -1058,118 +1152,132 @@
     },
     {
      "es": "civilian",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مدني",
      "ex": "The attack killed several civilians.",
      "a": "civilian",
-     "s": "the-attack-killed-several-civilians"
+     "s": "the-attack-killed-several-civilians",
+     "pron": "سِڤِليَن"
     },
     {
      "es": "clarity",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "وضوح",
      "ex": "She explained the plan with great clarity.",
      "a": "clarity",
-     "s": "she-explained-the-plan-with-great-clarity"
+     "s": "she-explained-the-plan-with-great-clarity",
+     "pron": "كلارِتي"
     },
     {
      "es": "clash",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتصادم (يتعارض)",
      "ex": "The two meetings clash, so I cannot attend both.",
      "a": "clash",
-     "s": "the-two-meetings-clash-so-i-cannot-attend-both"
+     "s": "the-two-meetings-clash-so-i-cannot-attend-both",
+     "pron": "كلاش"
     },
     {
      "es": "classification",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تصنيف",
      "ex": "The classification of these plants took years.",
      "a": "classification",
-     "s": "the-classification-of-these-plants-took-years"
+     "s": "the-classification-of-these-plants-took-years",
+     "pron": "كلاسِفِكيشِن"
     },
     {
      "es": "cling",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتشبث",
      "ex": "The child clung to her mother's hand.",
-     "a": "cling"
+     "a": "cling",
+     "pron": "كلِنغ"
     },
     {
      "es": "closure",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إغلاق",
      "ex": "The closure of the factory left many without work.",
      "a": "closure",
-     "s": "the-closure-of-the-factory-left-many-without-work"
+     "s": "the-closure-of-the-factory-left-many-without-work",
+     "pron": "كلوژَر"
     },
     {
      "es": "coincide",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتزامن (يتصادف)",
      "ex": "The festival coincides with the school holidays.",
      "a": "coincide",
-     "s": "the-festival-coincides-with-the-school-holidays"
+     "s": "the-festival-coincides-with-the-school-holidays",
+     "pron": "كوإنسايد"
     },
     {
      "es": "commander",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "قائد",
      "ex": "The commander ordered the soldiers to withdraw.",
      "a": "commander",
-     "s": "the-commander-ordered-the-soldiers-to-withdraw"
+     "s": "the-commander-ordered-the-soldiers-to-withdraw",
+     "pron": "كَماندَر"
     },
     {
      "es": "committed",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "ملتزم",
      "ex": "The staff are committed to the project.",
      "a": "committed",
-     "s": "the-staff-are-committed-to-the-project"
+     "s": "the-staff-are-committed-to-the-project",
+     "pron": "كَمِتِد"
     },
     {
      "es": "complexity",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تعقيد",
      "ex": "The complexity of the rules confuses new staff.",
      "a": "complexity",
-     "s": "the-complexity-of-the-rules-confuses-new-staff"
+     "s": "the-complexity-of-the-rules-confuses-new-staff",
+     "pron": "كَمپلِكسِتي"
     },
     {
      "es": "complimentary",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مجاني (تكريمي)",
      "ex": "The hotel offers a complimentary breakfast.",
      "a": "complimentary",
-     "s": "the-hotel-offers-a-complimentary-breakfast"
+     "s": "the-hotel-offers-a-complimentary-breakfast",
+     "pron": "كومپلِمِنتَري"
     },
     {
      "es": "conceal",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يخفي",
      "ex": "He concealed the letter under a pile of books.",
      "a": "conceal",
-     "s": "he-concealed-the-letter-under-a-pile-of-books"
+     "s": "he-concealed-the-letter-under-a-pile-of-books",
+     "pron": "كَنسيل"
     },
     {
      "es": "concede",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يعترف (يتنازل)",
      "ex": "She conceded that she had made a mistake.",
      "a": "concede",
-     "s": "she-conceded-that-she-had-made-a-mistake"
+     "s": "she-conceded-that-she-had-made-a-mistake",
+     "pron": "كَنسيد"
     },
     {
      "es": "conceive",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتصور (يفكر في)",
      "ex": "I cannot conceive of a reason for his refusal.",
      "a": "conceive",
-     "s": "i-cannot-conceive-of-a-reason-for-his-refusal"
+     "s": "i-cannot-conceive-of-a-reason-for-his-refusal",
+     "pron": "كَنسيڤ"
     },
     {
      "es": "concession",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تنازل (امتياز)",
      "ex": "Both sides made concessions to reach a deal.",
      "a": "concession",
@@ -1178,43 +1286,48 @@
     },
     {
      "es": "condemn",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يدين (يستنكر)",
      "ex": "World leaders condemned the attack.",
      "a": "condemn",
-     "s": "world-leaders-condemned-the-attack"
+     "s": "world-leaders-condemned-the-attack",
+     "pron": "كَندِم"
     },
     {
      "es": "confine",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يحصر (يحبس)",
      "ex": "Please confine your comments to the main question.",
      "a": "confine",
-     "s": "please-confine-your-comments-to-the-main-question"
+     "s": "please-confine-your-comments-to-the-main-question",
+     "pron": "كَنفاين"
     },
     {
      "es": "confrontation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مواجهة",
      "ex": "A confrontation between the two groups was avoided.",
      "a": "confrontation",
-     "s": "a-confrontation-between-the-two-groups-was-avoided"
+     "s": "a-confrontation-between-the-two-groups-was-avoided",
+     "pron": "كَنفرَنتِيشِن"
     },
     {
      "es": "conscience",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "ضمير",
      "ex": "He could not sleep because of his conscience.",
      "a": "conscience",
-     "s": "he-could-not-sleep-because-of-his-conscience"
+     "s": "he-could-not-sleep-because-of-his-conscience",
+     "pron": "كَنشِنس"
     },
     {
      "es": "consecutive",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "متتالي",
      "ex": "It rained for five consecutive days.",
      "a": "consecutive",
-     "s": "it-rained-for-five-consecutive-days"
+     "s": "it-rained-for-five-consecutive-days",
+     "pron": "كَنسِكيوتِڤ"
     }
    ]
   },
@@ -1225,7 +1338,7 @@
    "words": [
     {
      "es": "consensus",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "توافق (إجماع)",
      "ex": "The committee reached a consensus on the budget.",
      "a": "consensus",
@@ -1234,31 +1347,34 @@
     },
     {
      "es": "consistent",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "ثابت (متسق)",
      "ex": "His results have been consistent all year.",
      "a": "consistent",
-     "s": "his-results-have-been-consistent-all-year"
+     "s": "his-results-have-been-consistent-all-year",
+     "pron": "كَنسِستِنت"
     },
     {
      "es": "consistently",
-     "pos": "تعبير",
+     "pos": "ظرف",
      "ar": "بثبات (بشكل متسق)",
      "ex": "She has consistently supported the project.",
      "a": "consistently",
-     "s": "she-has-consistently-supported-the-project"
+     "s": "she-has-consistently-supported-the-project",
+     "pron": "كَنسِستِنتلي"
     },
     {
      "es": "constitutional",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "دستوري",
      "ex": "The court said the law was not constitutional.",
      "a": "constitutional",
-     "s": "the-court-said-the-law-was-not-constitutional"
+     "s": "the-court-said-the-law-was-not-constitutional",
+     "pron": "كَنستِتيوشِنَل"
     },
     {
      "es": "constraint",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "قيد",
      "ex": "Time is the main constraint on this plan.",
      "a": "constraint",
@@ -1267,138 +1383,155 @@
     },
     {
      "es": "consultation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "استشارة (تشاور)",
      "ex": "The plan was approved after public consultation.",
      "a": "consultation",
-     "s": "the-plan-was-approved-after-public-consultation"
+     "s": "the-plan-was-approved-after-public-consultation",
+     "pron": "كَنسَلتيشِن"
     },
     {
      "es": "contemplate",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتأمل (يفكر في)",
      "ex": "He is contemplating a move to another city.",
      "a": "contemplate",
-     "s": "he-is-contemplating-a-move-to-another-city"
+     "s": "he-is-contemplating-a-move-to-another-city",
+     "pron": "كَنتِمپليت"
     },
     {
      "es": "contempt",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "احتقار",
      "ex": "She looked at the offer with contempt.",
      "a": "contempt",
-     "s": "she-looked-at-the-offer-with-contempt"
+     "s": "she-looked-at-the-offer-with-contempt",
+     "pron": "كَنتِمپت"
     },
     {
      "es": "continental",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "قاري",
      "ex": "The country has a continental climate.",
      "a": "continental",
-     "s": "the-country-has-a-continental-climate"
+     "s": "the-country-has-a-continental-climate",
+     "pron": "كَنتِنِنتَل"
     },
     {
      "es": "continuity",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "استمرارية",
      "ex": "The plan gives continuity to the work.",
      "a": "continuity",
-     "s": "the-plan-gives-continuity-to-the-work"
+     "s": "the-plan-gives-continuity-to-the-work",
+     "pron": "كَنتِنيوِتي"
     },
     {
      "es": "conversion",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تحويل",
      "ex": "The conversion of the barn into a house took a year.",
      "a": "conversion",
-     "s": "the-conversion-of-the-barn-into-a-house-took-a-year"
+     "s": "the-conversion-of-the-barn-into-a-house-took-a-year",
+     "pron": "كَنڤَرژِن"
     },
     {
      "es": "convict",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يدين (يحكم عليه)",
      "ex": "He was convicted of fraud last year.",
      "a": "convict",
-     "s": "he-was-convicted-of-fraud-last-year"
+     "s": "he-was-convicted-of-fraud-last-year",
+     "pron": "كَنڤِكت"
     },
     {
      "es": "conviction",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "قناعة (إدانة)",
      "ex": "She spoke with real conviction about the reform.",
      "a": "conviction",
-     "s": "she-spoke-with-real-conviction-about-the-reform"
+     "s": "she-spoke-with-real-conviction-about-the-reform",
+     "pron": "كَنڤِكشِن"
     },
     {
      "es": "coral",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مرجان",
      "ex": "The reef is full of coral.",
      "a": "coral",
-     "s": "the-reef-is-full-of-coral"
+     "s": "the-reef-is-full-of-coral",
+     "pron": "كورَل"
     },
     {
      "es": "corresponding",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "المناظر (المقابل)",
      "ex": "Sales rose and the corresponding costs rose too.",
      "a": "corresponding",
-     "s": "sales-rose-and-the-corresponding-costs-rose-too"
+     "s": "sales-rose-and-the-corresponding-costs-rose-too",
+     "pron": "كَرِسپُندينغ"
     },
     {
      "es": "counsel",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "ينصح (يقدم مشورة)",
      "ex": "She counselled him to wait a month.",
      "a": "counsel",
-     "s": "she-counselled-him-to-wait-a-month"
+     "s": "she-counselled-him-to-wait-a-month",
+     "pron": "كاونسِل"
     },
     {
      "es": "counseling",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "استشارة (إرشاد)",
      "ex": "The clinic offers counseling for families.",
      "a": "counseling",
-     "s": "the-clinic-offers-counseling-for-families"
+     "s": "the-clinic-offers-counseling-for-families",
+     "pron": "كاونسِلينغ"
     },
     {
      "es": "counselling",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إرشاد (دعم نفسي)",
      "ex": "The school offers counselling to students under stress.",
      "a": "counselling",
-     "s": "the-school-offers-counselling-to-students-under-stress"
+     "s": "the-school-offers-counselling-to-students-under-stress",
+     "pron": "كاونسِلينغ"
     },
     {
      "es": "counsellor",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مرشد (أخصائي)",
      "ex": "He sees a counsellor once a week.",
      "a": "counsellor",
-     "s": "he-sees-a-counsellor-once-a-week"
+     "s": "he-sees-a-counsellor-once-a-week",
+     "pron": "كاونسِلَر"
     },
     {
      "es": "coup",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "انقلاب",
      "ex": "The government fell after a military coup.",
      "a": "coup",
-     "s": "the-government-fell-after-a-military-coup"
+     "s": "the-government-fell-after-a-military-coup",
+     "pron": "كو"
     },
     {
      "es": "credibility",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مصداقية",
      "ex": "The scandal damaged the newspaper's credibility.",
-     "a": "credibility"
+     "a": "credibility",
+     "pron": "كرِدَبِلِتي"
     },
     {
      "es": "creep",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتسلل (يزحف ببطء)",
      "ex": "A cat crept along the top of the wall.",
      "a": "creep",
-     "s": "a-cat-crept-along-the-top-of-the-wall"
+     "s": "a-cat-crept-along-the-top-of-the-wall",
+     "pron": "كريپ"
     }
    ]
   },
@@ -1409,31 +1542,34 @@
    "words": [
     {
      "es": "crude",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "خام (بدائي)",
      "ex": "The price of crude oil fell sharply.",
      "a": "crude",
-     "s": "the-price-of-crude-oil-fell-sharply"
+     "s": "the-price-of-crude-oil-fell-sharply",
+     "pron": "كرود"
     },
     {
      "es": "crush",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يسحق",
      "ex": "The machine crushes the stones into powder.",
      "a": "crush",
-     "s": "the-machine-crushes-the-stones-into-powder"
+     "s": "the-machine-crushes-the-stones-into-powder",
+     "pron": "كرَش"
     },
     {
      "es": "crystal",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "كريستال (بلور)",
      "ex": "The glass is cut like crystal.",
      "a": "crystal",
-     "s": "the-glass-is-cut-like-crystal"
+     "s": "the-glass-is-cut-like-crystal",
+     "pron": "كرِستَل"
     },
     {
      "es": "custody",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حضانة (احتجاز)",
      "ex": "The mother was given custody of the children.",
      "a": "custody",
@@ -1442,31 +1578,34 @@
     },
     {
      "es": "deem",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يعتبر",
      "ex": "The request was deemed unnecessary.",
      "a": "deem",
-     "s": "the-request-was-deemed-unnecessary"
+     "s": "the-request-was-deemed-unnecessary",
+     "pron": "ديم"
     },
     {
      "es": "defensive",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "دفاعي",
      "ex": "He became defensive when I asked about the money.",
      "a": "defensive",
-     "s": "he-became-defensive-when-i-asked-about-the-money"
+     "s": "he-became-defensive-when-i-asked-about-the-money",
+     "pron": "دِفِنسِڤ"
     },
     {
      "es": "defy",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتحدى (يعصي)",
      "ex": "The workers defied the order and stayed at home.",
      "a": "defy",
-     "s": "the-workers-defied-the-order-and-stayed-at-home"
+     "s": "the-workers-defied-the-order-and-stayed-at-home",
+     "pron": "دِفاي"
     },
     {
      "es": "delegation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "وفد",
      "ex": "A trade delegation arrived from Japan.",
      "a": "delegation",
@@ -1475,7 +1614,7 @@
     },
     {
      "es": "denial",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إنكار (رفض)",
      "ex": "His denial of the charges did not convince anyone.",
      "a": "denial",
@@ -1484,38 +1623,42 @@
     },
     {
      "es": "dependence",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "اعتماد (تبعية)",
      "ex": "The country's dependence on oil is a risk.",
-     "a": "dependence"
+     "a": "dependence",
+     "pron": "دِپِندِنس"
     },
     {
      "es": "depict",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يصور (يوصف)",
      "ex": "The painting depicts a busy harbour at dawn.",
      "a": "depict",
-     "s": "the-painting-depicts-a-busy-harbour-at-dawn"
+     "s": "the-painting-depicts-a-busy-harbour-at-dawn",
+     "pron": "دِپِكت"
     },
     {
      "es": "devastating",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مدمر (مؤلم)",
      "ex": "The flood had a devastating effect on the village.",
      "a": "devastating",
-     "s": "the-flood-had-a-devastating-effect-on-the-village"
+     "s": "the-flood-had-a-devastating-effect-on-the-village",
+     "pron": "دِڤَستيتينغ"
     },
     {
      "es": "devise",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يبتكر (يضع خطة)",
      "ex": "They devised a simple system to track the money.",
      "a": "devise",
-     "s": "they-devised-a-simple-system-to-track-the-money"
+     "s": "they-devised-a-simple-system-to-track-the-money",
+     "pron": "دِڤايز"
     },
     {
      "es": "diagnosis",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تشخيص",
      "ex": "The diagnosis took several weeks.",
      "a": "diagnosis",
@@ -1524,7 +1667,7 @@
     },
     {
      "es": "dice",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "زهر (نرد)",
      "ex": "Roll the dice to start the game.",
      "a": "dice",
@@ -1533,7 +1676,7 @@
     },
     {
      "es": "dignity",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "كرامة",
      "ex": "He faced his illness with dignity.",
      "a": "dignity",
@@ -1542,51 +1685,57 @@
     },
     {
      "es": "dim",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "خافت",
      "ex": "The room was dim and quiet.",
      "a": "dim",
-     "s": "the-room-was-dim-and-quiet"
+     "s": "the-room-was-dim-and-quiet",
+     "pron": "دِم"
     },
     {
      "es": "discretion",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تقدير (حرية القرار)",
      "ex": "Use your discretion about how much to tell them.",
      "a": "discretion",
-     "s": "use-your-discretion-about-how-much-to-tell-them"
+     "s": "use-your-discretion-about-how-much-to-tell-them",
+     "pron": "دِسكرِشِن"
     },
     {
      "es": "disorder",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "اضطراب",
      "ex": "He has a sleep disorder.",
      "a": "disorder",
-     "s": "he-has-a-sleep-disorder"
+     "s": "he-has-a-sleep-disorder",
+     "pron": "دِسوردَر"
     },
     {
      "es": "disposition",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مزاج (طبع)",
      "ex": "He has a calm disposition.",
      "a": "disposition",
-     "s": "he-has-a-calm-disposition"
+     "s": "he-has-a-calm-disposition",
+     "pron": "دِسپُزِشِن"
     },
     {
      "es": "dissolve",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يذوب (يحل)",
      "ex": "Stir the sugar until it dissolves.",
      "a": "dissolve",
-     "s": "stir-the-sugar-until-it-dissolves"
+     "s": "stir-the-sugar-until-it-dissolves",
+     "pron": "دِزولڤ"
     },
     {
      "es": "disturbing",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مقلق",
      "ex": "The report contains disturbing details.",
      "a": "disturbing",
-     "s": "the-report-contains-disturbing-details"
+     "s": "the-report-contains-disturbing-details",
+     "pron": "دِستَربينغ"
     }
    ]
   },
@@ -1597,62 +1746,69 @@
    "words": [
     {
      "es": "divert",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يحول (يغير المسار)",
      "ex": "Traffic was diverted through the side streets.",
      "a": "divert",
-     "s": "traffic-was-diverted-through-the-side-streets"
+     "s": "traffic-was-diverted-through-the-side-streets",
+     "pron": "دِڤِرت"
     },
     {
      "es": "dna",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "الحمض النووي",
      "ex": "The DNA test proved the relationship.",
      "a": "dna",
-     "s": "the-dna-test-proved-the-relationship"
+     "s": "the-dna-test-proved-the-relationship",
+     "pron": "دي إن إيه"
     },
     {
      "es": "dominance",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "سيطرة",
      "ex": "The team's dominance in the league lasted a decade.",
-     "a": "dominance"
+     "a": "dominance",
+     "pron": "دُمِنَنس"
     },
     {
      "es": "donor",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "متبرع",
      "ex": "The hospital needs more blood donors.",
      "a": "donor",
-     "s": "the-hospital-needs-more-blood-donors"
+     "s": "the-hospital-needs-more-blood-donors",
+     "pron": "دونَر"
     },
     {
      "es": "doom",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "هلاك (مصير سيئ)",
      "ex": "The film is about the doom of the city.",
      "a": "doom",
-     "s": "the-film-is-about-the-doom-of-the-city"
+     "s": "the-film-is-about-the-doom-of-the-city",
+     "pron": "دوم"
     },
     {
      "es": "drain",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يصرف (يستنزف)",
      "ex": "Drain the rice and leave it to cool.",
      "a": "drain",
-     "s": "drain-the-rice-and-leave-it-to-cool"
+     "s": "drain-the-rice-and-leave-it-to-cool",
+     "pron": "درين"
     },
     {
      "es": "drift",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "ينجرف (يتحرك ببطء)",
      "ex": "The boat drifted away from the shore.",
      "a": "drift",
-     "s": "the-boat-drifted-away-from-the-shore"
+     "s": "the-boat-drifted-away-from-the-shore",
+     "pron": "درِفت"
     },
     {
      "es": "dump",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يرمي (يتخلص من)",
      "ex": "They dumped the rubbish by the side of the road.",
      "a": "dump",
@@ -1661,87 +1817,97 @@
     },
     {
      "es": "echo",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "صدى",
      "ex": "The echo of his voice filled the hall.",
      "a": "echo",
-     "s": "the-echo-of-his-voice-filled-the-hall"
+     "s": "the-echo-of-his-voice-filled-the-hall",
+     "pron": "إكو"
     },
     {
      "es": "elimination",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إقصاء (إزالة)",
      "ex": "The team faces elimination tonight.",
      "a": "elimination",
-     "s": "the-team-faces-elimination-tonight"
+     "s": "the-team-faces-elimination-tonight",
+     "pron": "إلِمِنِيشِن"
     },
     {
      "es": "embody",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يجسد",
      "ex": "The building embodies the spirit of the old city.",
      "a": "embody",
-     "s": "the-building-embodies-the-spirit-of-the-old-city"
+     "s": "the-building-embodies-the-spirit-of-the-old-city",
+     "pron": "إمبُدي"
     },
     {
      "es": "empirical",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "تجريبي (عملي)",
      "ex": "The claim needs empirical support.",
      "a": "empirical",
-     "s": "the-claim-needs-empirical-support"
+     "s": "the-claim-needs-empirical-support",
+     "pron": "إمپِرِكَل"
     },
     {
      "es": "endorse",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يؤيد (يتبنى)",
      "ex": "Two doctors endorsed the new treatment.",
      "a": "endorse",
-     "s": "two-doctors-endorsed-the-new-treatment"
+     "s": "two-doctors-endorsed-the-new-treatment",
+     "pron": "إندورس"
     },
     {
      "es": "entity",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "كيان",
      "ex": "The two companies remain separate legal entities.",
      "a": "entity",
-     "s": "the-two-companies-remain-separate-legal-entities"
+     "s": "the-two-companies-remain-separate-legal-entities",
+     "pron": "إنتِتي"
     },
     {
      "es": "erupt",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يثور (ينفجر)",
      "ex": "The volcano erupted after months of warning.",
      "a": "erupt",
-     "s": "the-volcano-erupted-after-months-of-warning"
+     "s": "the-volcano-erupted-after-months-of-warning",
+     "pron": "إرَپت"
     },
     {
      "es": "ethic",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مبدأ أخلاقي",
      "ex": "A strong work ethic runs in that family.",
      "a": "ethic",
-     "s": "a-strong-work-ethic-runs-in-that-family"
+     "s": "a-strong-work-ethic-runs-in-that-family",
+     "pron": "إثِك"
     },
     {
      "es": "excel",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتفوق",
      "ex": "She excels at mathematics.",
      "a": "excel",
-     "s": "she-excels-at-mathematics"
+     "s": "she-excels-at-mathematics",
+     "pron": "إكسِل"
     },
     {
      "es": "exile",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "منفى",
      "ex": "He spent ten years in exile in Paris.",
      "a": "exile",
-     "s": "he-spent-ten-years-in-exile-in-paris"
+     "s": "he-spent-ten-years-in-exile-in-paris",
+     "pron": "إجزايل"
     },
     {
      "es": "expenditure",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إنفاق",
      "ex": "Public expenditure on health has increased.",
      "a": "expenditure",
@@ -1750,27 +1916,30 @@
     },
     {
      "es": "experimental",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "تجريبي",
      "ex": "The treatment is still at an experimental stage.",
      "a": "experimental",
-     "s": "the-treatment-is-still-at-an-experimental-stage"
+     "s": "the-treatment-is-still-at-an-experimental-stage",
+     "pron": "إكسپِرِمِنتَل"
     },
     {
      "es": "expire",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "تنتهي صلاحيته",
      "ex": "Your passport expires next March.",
      "a": "expire",
-     "s": "your-passport-expires-next-march"
+     "s": "your-passport-expires-next-march",
+     "pron": "إكسپاير"
     },
     {
      "es": "explicit",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "صريح (واضح)",
      "ex": "She gave explicit instructions about what to buy.",
      "a": "explicit",
-     "s": "she-gave-explicit-instructions-about-what-to-buy"
+     "s": "she-gave-explicit-instructions-about-what-to-buy",
+     "pron": "إكسپلِسِت"
     }
    ]
   },
@@ -1781,47 +1950,52 @@
    "words": [
     {
      "es": "explosive",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "متفجر",
      "ex": "The gas is highly explosive.",
      "a": "explosive",
-     "s": "the-gas-is-highly-explosive"
+     "s": "the-gas-is-highly-explosive",
+     "pron": "إكسپلوسِڤ"
     },
     {
      "es": "extremist",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "متطرف",
      "ex": "The group was banned as an extremist organisation.",
      "a": "extremist",
-     "s": "the-group-was-banned-as-an-extremist-organisation"
+     "s": "the-group-was-banned-as-an-extremist-organisation",
+     "pron": "إكستريمِست"
     },
     {
      "es": "facial",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "خاص بالوجه",
      "ex": "The cream is for facial use only.",
      "a": "facial",
-     "s": "the-cream-is-for-facial-use-only"
+     "s": "the-cream-is-for-facial-use-only",
+     "pron": "فيشَل"
     },
     {
      "es": "fake",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مزيف (مقلد)",
      "ex": "The watch was a cheap fake.",
      "a": "fake",
-     "s": "the-watch-was-a-cheap-fake"
+     "s": "the-watch-was-a-cheap-fake",
+     "pron": "فيك"
     },
     {
      "es": "feat",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إنجاز",
      "ex": "Climbing the wall was a real feat.",
      "a": "feat",
-     "s": "climbing-the-wall-was-a-real-feat"
+     "s": "climbing-the-wall-was-a-real-feat",
+     "pron": "فيت"
     },
     {
      "es": "filter",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "فلتر (مرشح)",
      "ex": "Change the water filter every six months.",
      "a": "filter",
@@ -1830,15 +2004,16 @@
     },
     {
      "es": "finite",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "محدود",
      "ex": "We have a finite amount of time.",
      "a": "finite",
-     "s": "we-have-a-finite-amount-of-time"
+     "s": "we-have-a-finite-amount-of-time",
+     "pron": "فاينايت"
     },
     {
      "es": "fireplace",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مدفأة",
      "ex": "They sat by the fireplace.",
      "a": "fireplace",
@@ -1847,55 +2022,61 @@
     },
     {
      "es": "fist",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "قبضة (يد مقفولة)",
      "ex": "He hit the table with his fist.",
      "a": "fist",
-     "s": "he-hit-the-table-with-his-fist"
+     "s": "he-hit-the-table-with-his-fist",
+     "pron": "فِست"
     },
     {
      "es": "flawed",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "معيب",
      "ex": "The study is flawed because the sample was too small.",
      "a": "flawed",
-     "s": "the-study-is-flawed-because-the-sample-was-too-small"
+     "s": "the-study-is-flawed-because-the-sample-was-too-small",
+     "pron": "فلود"
     },
     {
      "es": "flesh",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "لحم (الجسم)",
      "ex": "The knife cut through the flesh of the fruit.",
      "a": "flesh",
-     "s": "the-knife-cut-through-the-flesh-of-the-fruit"
+     "s": "the-knife-cut-through-the-flesh-of-the-fruit",
+     "pron": "فلِش"
     },
     {
      "es": "floppy",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مرن (مسترخي)",
      "ex": "The dog has long floppy ears.",
      "a": "floppy",
-     "s": "the-dog-has-long-floppy-ears"
+     "s": "the-dog-has-long-floppy-ears",
+     "pron": "فلُپي"
     },
     {
      "es": "flourish",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يزدهر",
      "ex": "Small shops flourished after the road opened.",
      "a": "flourish",
-     "s": "small-shops-flourished-after-the-road-opened"
+     "s": "small-shops-flourished-after-the-road-opened",
+     "pron": "فلَرِش"
     },
     {
      "es": "fluid",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "سائل",
      "ex": "The patient needs plenty of fluids.",
      "a": "fluid",
-     "s": "the-patient-needs-plenty-of-fluids"
+     "s": "the-patient-needs-plenty-of-fluids",
+     "pron": "فلوِد"
     },
     {
      "es": "follower",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تابع (متابع)",
      "ex": "The account has a million followers.",
      "a": "follower",
@@ -1904,47 +2085,52 @@
     },
     {
      "es": "formation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تشكيل (تكوين)",
      "ex": "The formation of the new party took months.",
      "a": "formation",
-     "s": "the-formation-of-the-new-party-took-months"
+     "s": "the-formation-of-the-new-party-took-months",
+     "pron": "فورمِيشِن"
     },
     {
      "es": "formulate",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يصيغ",
      "ex": "They formulated a plan in one afternoon.",
      "a": "formulate",
-     "s": "they-formulated-a-plan-in-one-afternoon"
+     "s": "they-formulated-a-plan-in-one-afternoon",
+     "pron": "فورميوليت"
     },
     {
      "es": "founder",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مؤسس",
      "ex": "The founder opened the first shop in 1980.",
      "a": "founder",
-     "s": "the-founder-opened-the-first-shop-in-1980"
+     "s": "the-founder-opened-the-first-shop-in-1980",
+     "pron": "فاوندَر"
     },
     {
      "es": "fraction",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "جزء صغير (كسر)",
      "ex": "Only a fraction of the money was spent.",
      "a": "fraction",
-     "s": "only-a-fraction-of-the-money-was-spent"
+     "s": "only-a-fraction-of-the-money-was-spent",
+     "pron": "فراكشِن"
     },
     {
      "es": "fragrance",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "عطر (رائحة)",
      "ex": "The garden was full of fragrance.",
      "a": "fragrance",
-     "s": "the-garden-was-full-of-fragrance"
+     "s": "the-garden-was-full-of-fragrance",
+     "pron": "فريجرَنس"
     },
     {
      "es": "framework",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إطار (هيكل)",
      "ex": "The report sets out a framework for reform.",
      "a": "framework",
@@ -1953,7 +2139,7 @@
     },
     {
      "es": "fraud",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "احتيال",
      "ex": "He was charged with bank fraud.",
      "a": "fraud",
@@ -1969,47 +2155,52 @@
    "words": [
     {
      "es": "frontier",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حدود (تخوم)",
      "ex": "The town grew on the old frontier.",
      "a": "frontier",
-     "s": "the-town-grew-on-the-old-frontier"
+     "s": "the-town-grew-on-the-old-frontier",
+     "pron": "فرَنتير"
     },
     {
      "es": "glow",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتوهج",
      "ex": "The lamp glowed in the corner.",
      "a": "glow",
-     "s": "the-lamp-glowed-in-the-corner"
+     "s": "the-lamp-glowed-in-the-corner",
+     "pron": "جلو"
     },
     {
      "es": "goodness",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "طيبة",
      "ex": "She believes in the goodness of people.",
      "a": "goodness",
-     "s": "she-believes-in-the-goodness-of-people"
+     "s": "she-believes-in-the-goodness-of-people",
+     "pron": "جودنِس"
     },
     {
      "es": "grain",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حبة (قمح)",
      "ex": "Rice is the main grain here.",
      "a": "grain",
-     "s": "rice-is-the-main-grain-here"
+     "s": "rice-is-the-main-grain-here",
+     "pron": "جرين"
     },
     {
      "es": "gut",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "أمعاء (بطن)",
      "ex": "The illness affects the gut.",
      "a": "gut",
-     "s": "the-illness-affects-the-gut"
+     "s": "the-illness-affects-the-gut",
+     "pron": "جَت"
     },
     {
      "es": "hail",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "بَرَد",
      "ex": "Hail damaged the roofs last night.",
      "a": "hail",
@@ -2018,15 +2209,16 @@
     },
     {
      "es": "handy",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "عملي (في المتناول)",
      "ex": "Keep a torch handy in the car.",
      "a": "handy",
-     "s": "keep-a-torch-handy-in-the-car"
+     "s": "keep-a-torch-handy-in-the-car",
+     "pron": "هاندي"
     },
     {
      "es": "harmony",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "انسجام",
      "ex": "The two voices sang in harmony.",
      "a": "harmony",
@@ -2035,15 +2227,16 @@
     },
     {
      "es": "hazardous",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "خطير",
      "ex": "Hazardous waste must be stored safely.",
      "a": "hazardous",
-     "s": "hazardous-waste-must-be-stored-safely"
+     "s": "hazardous-waste-must-be-stored-safely",
+     "pron": "هازَردَس"
     },
     {
      "es": "hierarchy",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تسلسل هرمي",
      "ex": "The company has a flat hierarchy.",
      "a": "hierarchy",
@@ -2052,71 +2245,79 @@
     },
     {
      "es": "high-profile",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "بارز (تحت الأضواء)",
      "ex": "She took on a high-profile case.",
      "a": "high-profile",
-     "s": "she-took-on-a-high-profile-case"
+     "s": "she-took-on-a-high-profile-case",
+     "pron": "هاي پرُفايل"
     },
     {
      "es": "hostage",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "رهينة",
      "ex": "The hostage was released after two days.",
      "a": "hostage",
-     "s": "the-hostage-was-released-after-two-days"
+     "s": "the-hostage-was-released-after-two-days",
+     "pron": "هُستِج"
     },
     {
      "es": "humanitarian",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "إنساني",
      "ex": "Humanitarian aid reached the camp on Sunday.",
      "a": "humanitarian",
-     "s": "humanitarian-aid-reached-the-camp-on-sunday"
+     "s": "humanitarian-aid-reached-the-camp-on-sunday",
+     "pron": "هيومانِتيريَن"
     },
     {
      "es": "ignorance",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "جهل",
      "ex": "The mistake came from ignorance, not bad intent.",
      "a": "ignorance",
-     "s": "the-mistake-came-from-ignorance-not-bad-intent"
+     "s": "the-mistake-came-from-ignorance-not-bad-intent",
+     "pron": "إجنَرَنس"
     },
     {
      "es": "illusion",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "وهم (خدعة بصرية)",
      "ex": "The mirror creates an illusion of space.",
      "a": "illusion",
-     "s": "the-mirror-creates-an-illusion-of-space"
+     "s": "the-mirror-creates-an-illusion-of-space",
+     "pron": "إلوشِن"
     },
     {
      "es": "imminent",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "وشيك",
      "ex": "A change of policy looks imminent.",
      "a": "imminent",
-     "s": "a-change-of-policy-looks-imminent"
+     "s": "a-change-of-policy-looks-imminent",
+     "pron": "إمِنِنت"
     },
     {
      "es": "immune",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "محصّن (منيع)",
      "ex": "Most adults are immune to this virus.",
      "a": "immune",
-     "s": "most-adults-are-immune-to-this-virus"
+     "s": "most-adults-are-immune-to-this-virus",
+     "pron": "إميون"
     },
     {
      "es": "implementation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تنفيذ",
      "ex": "The implementation of the plan starts in May.",
      "a": "implementation",
-     "s": "the-implementation-of-the-plan-starts-in-may"
+     "s": "the-implementation-of-the-plan-starts-in-may",
+     "pron": "إمپلِمِنتِيشِن"
     },
     {
      "es": "implication",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تبعات (مغزى)",
      "ex": "The decision has serious implications for staff.",
      "a": "implication",
@@ -2125,15 +2326,16 @@
     },
     {
      "es": "imprisonment",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "سجن",
      "ex": "He faces up to five years' imprisonment.",
      "a": "imprisonment",
-     "s": "he-faces-up-to-five-years-imprisonment"
+     "s": "he-faces-up-to-five-years-imprisonment",
+     "pron": "إمپرِزِنمِنت"
     },
     {
      "es": "incentive",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حافز",
      "ex": "Tax cuts are an incentive to invest.",
      "a": "incentive",
@@ -2142,11 +2344,12 @@
     },
     {
      "es": "inclined",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مائل (ميّال)",
      "ex": "I am inclined to agree with her.",
      "a": "inclined",
-     "s": "i-am-inclined-to-agree-with-her"
+     "s": "i-am-inclined-to-agree-with-her",
+     "pron": "إنكلايند"
     }
    ]
   },
@@ -2157,39 +2360,43 @@
    "words": [
     {
      "es": "incur",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتكبد",
      "ex": "The company incurred heavy losses.",
      "a": "incur",
-     "s": "the-company-incurred-heavy-losses"
+     "s": "the-company-incurred-heavy-losses",
+     "pron": "إنكَر"
     },
     {
      "es": "indicator",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مؤشر",
      "ex": "Unemployment is a key indicator.",
      "a": "indicator",
-     "s": "unemployment-is-a-key-indicator"
+     "s": "unemployment-is-a-key-indicator",
+     "pron": "إندِكيتَر"
     },
     {
      "es": "indirect",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "غير مباشر",
      "ex": "The comment was an indirect criticism.",
      "a": "indirect",
-     "s": "the-comment-was-an-indirect-criticism"
+     "s": "the-comment-was-an-indirect-criticism",
+     "pron": "إندِرِكت"
     },
     {
      "es": "indulge",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "ينغمس (يدلل)",
      "ex": "Once a week he indulges in a big dessert.",
      "a": "indulge",
-     "s": "once-a-week-he-indulges-in-a-big-dessert"
+     "s": "once-a-week-he-indulges-in-a-big-dessert",
+     "pron": "إندَلج"
     },
     {
      "es": "inequality",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "عدم المساواة",
      "ex": "The report looks at inequality in pay.",
      "a": "inequality",
@@ -2198,7 +2405,7 @@
     },
     {
      "es": "infant",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "رضيع",
      "ex": "The clinic weighs every infant.",
      "a": "infant",
@@ -2207,47 +2414,52 @@
     },
     {
      "es": "infectious",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "معدٍ",
      "ex": "The illness is highly infectious.",
      "a": "infectious",
-     "s": "the-illness-is-highly-infectious"
+     "s": "the-illness-is-highly-infectious",
+     "pron": "إنفِكشِس"
     },
     {
      "es": "infer",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يستنتج",
      "ex": "We can infer from the letter that he knew.",
      "a": "infer",
-     "s": "we-can-infer-from-the-letter-that-he-knew"
+     "s": "we-can-infer-from-the-letter-that-he-knew",
+     "pron": "إنفَر"
     },
     {
      "es": "infinite",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "لا نهائي",
      "ex": "The desert seems infinite.",
      "a": "infinite",
-     "s": "the-desert-seems-infinite"
+     "s": "the-desert-seems-infinite",
+     "pron": "إنفِنِت"
     },
     {
      "es": "inherent",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "متأصل",
      "ex": "There is an inherent risk in any surgery.",
      "a": "inherent",
-     "s": "there-is-an-inherent-risk-in-any-surgery"
+     "s": "there-is-an-inherent-risk-in-any-surgery",
+     "pron": "إنهيرِنت"
     },
     {
      "es": "initiate",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يبدأ (يطلق)",
      "ex": "They initiated talks last month.",
      "a": "initiate",
-     "s": "they-initiated-talks-last-month"
+     "s": "they-initiated-talks-last-month",
+     "pron": "إنِشِيت"
     },
     {
      "es": "injection",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حقنة",
      "ex": "The nurse gave him an injection.",
      "a": "injection",
@@ -2256,7 +2468,7 @@
     },
     {
      "es": "instinct",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "غريزة",
      "ex": "Her first instinct was to run.",
      "a": "instinct",
@@ -2265,75 +2477,84 @@
     },
     {
      "es": "instruction",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تعليمات",
      "ex": "Read the instructions before you start.",
      "a": "instruction",
-     "s": "read-the-instructions-before-you-start"
+     "s": "read-the-instructions-before-you-start",
+     "pron": "إنسترَكشِن"
     },
     {
      "es": "intact",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "سليم (لم يُمس)",
      "ex": "The old walls are still intact.",
      "a": "intact",
-     "s": "the-old-walls-are-still-intact"
+     "s": "the-old-walls-are-still-intact",
+     "pron": "إنتاكت"
     },
     {
      "es": "integrity",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "نزاهة",
      "ex": "He is known for his integrity.",
      "a": "integrity",
-     "s": "he-is-known-for-his-integrity"
+     "s": "he-is-known-for-his-integrity",
+     "pron": "إنتِجرِتي"
     },
     {
      "es": "intensify",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يشتد",
      "ex": "The rain intensified in the afternoon.",
      "a": "intensify",
-     "s": "the-rain-intensified-in-the-afternoon"
+     "s": "the-rain-intensified-in-the-afternoon",
+     "pron": "إنتِنسِفاي"
     },
     {
      "es": "intensity",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "شدة",
      "ex": "The intensity of the heat surprised us.",
      "a": "intensity",
-     "s": "the-intensity-of-the-heat-surprised-us"
+     "s": "the-intensity-of-the-heat-surprised-us",
+     "pron": "إنتِنسِتي"
     },
     {
      "es": "intent",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "عازم (مصمم)",
      "ex": "She is intent on finishing tonight.",
      "a": "intent",
-     "s": "she-is-intent-on-finishing-tonight"
+     "s": "she-is-intent-on-finishing-tonight",
+     "pron": "إنتِنت"
     },
     {
      "es": "interim",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مؤقت",
      "ex": "An interim manager runs the office.",
      "a": "interim",
-     "s": "an-interim-manager-runs-the-office"
+     "s": "an-interim-manager-runs-the-office",
+     "pron": "إنتِرِم"
     },
     {
      "es": "interpretation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تفسير",
      "ex": "The two readings give different interpretations.",
      "a": "interpretation",
-     "s": "the-two-readings-give-different-interpretations"
+     "s": "the-two-readings-give-different-interpretations",
+     "pron": "إنتِرپرِتيشِن"
     },
     {
      "es": "intervene",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتدخل",
      "ex": "The teacher intervened before the fight started.",
      "a": "intervene",
-     "s": "the-teacher-intervened-before-the-fight-started"
+     "s": "the-teacher-intervened-before-the-fight-started",
+     "pron": "إنتَرڤين"
     }
    ]
   },
@@ -2344,63 +2565,70 @@
    "words": [
     {
      "es": "intervention",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تدخل",
      "ex": "Early intervention helps children read.",
      "a": "intervention",
-     "s": "early-intervention-helps-children-read"
+     "s": "early-intervention-helps-children-read",
+     "pron": "إنتَرڤِنشِن"
     },
     {
      "es": "intriguing",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مثير للاهتمام",
      "ex": "The results were intriguing.",
      "a": "intriguing",
-     "s": "the-results-were-intriguing"
+     "s": "the-results-were-intriguing",
+     "pron": "إنترِيغينغ"
     },
     {
      "es": "ironically",
-     "pos": "تعبير",
+     "pos": "ظرف",
      "ar": "من المفارقات",
      "ex": "Ironically, the fire started in the fire station.",
      "a": "ironically",
-     "s": "ironically-the-fire-started-in-the-fire-station"
+     "s": "ironically-the-fire-started-in-the-fire-station",
+     "pron": "آيرونِكلي"
     },
     {
      "es": "irony",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "سخرية القدر (مفارقة)",
      "ex": "The irony is that the doctor smokes.",
      "a": "irony",
-     "s": "the-irony-is-that-the-doctor-smokes"
+     "s": "the-irony-is-that-the-doctor-smokes",
+     "pron": "آيروني"
     },
     {
      "es": "judgment",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حكم (تقدير)",
      "ex": "I trust his judgment on this.",
      "a": "judgment",
-     "s": "i-trust-his-judgment-on-this"
+     "s": "i-trust-his-judgment-on-this",
+     "pron": "جَدجمِنت"
     },
     {
      "es": "junior",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مبتدئ (أصغر)",
      "ex": "The juniors train on Fridays.",
      "a": "junior",
-     "s": "the-juniors-train-on-fridays"
+     "s": "the-juniors-train-on-fridays",
+     "pron": "جونيَر"
     },
     {
      "es": "justification",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تبرير",
      "ex": "There is no justification for that cost.",
      "a": "justification",
-     "s": "there-is-no-justification-for-that-cost"
+     "s": "there-is-no-justification-for-that-cost",
+     "pron": "جَستِفِكيشِن"
     },
     {
      "es": "kidney",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "كلية",
      "ex": "He is waiting for a kidney transplant.",
      "a": "kidney",
@@ -2409,7 +2637,7 @@
     },
     {
      "es": "lawsuit",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "قضية (دعوى)",
      "ex": "The company faces a lawsuit over the design.",
      "a": "lawsuit",
@@ -2418,63 +2646,70 @@
     },
     {
      "es": "leap",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يقفز",
      "ex": "He leapt over the fence.",
      "a": "leap",
-     "s": "he-leapt-over-the-fence"
+     "s": "he-leapt-over-the-fence",
+     "pron": "ليپ"
     },
     {
      "es": "legacy",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إرث",
      "ex": "The library is part of his legacy.",
      "a": "legacy",
-     "s": "the-library-is-part-of-his-legacy"
+     "s": "the-library-is-part-of-his-legacy",
+     "pron": "لِجَسي"
     },
     {
      "es": "legitimate",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "شرعي (مشروع)",
      "ex": "That is a legitimate question.",
      "a": "legitimate",
-     "s": "that-is-a-legitimate-question"
+     "s": "that-is-a-legitimate-question",
+     "pron": "لِجِتِمِت"
     },
     {
      "es": "lethal",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "قاتل",
      "ex": "The dose can be lethal to small animals.",
      "a": "lethal",
-     "s": "the-dose-can-be-lethal-to-small-animals"
+     "s": "the-dose-can-be-lethal-to-small-animals",
+     "pron": "ليثَل"
     },
     {
      "es": "lifelong",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مدى الحياة",
      "ex": "She is a lifelong learner.",
      "a": "lifelong",
-     "s": "she-is-a-lifelong-learner"
+     "s": "she-is-a-lifelong-learner",
+     "pron": "لايفلونغ"
     },
     {
      "es": "likelihood",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "احتمالية",
      "ex": "The likelihood of rain is low.",
      "a": "likelihood",
-     "s": "the-likelihood-of-rain-is-low"
+     "s": "the-likelihood-of-rain-is-low",
+     "pron": "لايكليهود"
     },
     {
      "es": "linger",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يبقى (يتلكأ)",
      "ex": "A smell of smoke lingered in the room.",
      "a": "linger",
-     "s": "a-smell-of-smoke-lingered-in-the-room"
+     "s": "a-smell-of-smoke-lingered-in-the-room",
+     "pron": "لِنغَر"
     },
     {
      "es": "lobby",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يمارس ضغطًا",
      "ex": "The group lobbies for cleaner air.",
      "a": "lobby",
@@ -2483,43 +2718,48 @@
     },
     {
      "es": "loom",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يبدو قريبًا (يتهدد)",
      "ex": "A deadline looms next week.",
      "a": "loom",
-     "s": "a-deadline-looms-next-week"
+     "s": "a-deadline-looms-next-week",
+     "pron": "لوم"
     },
     {
      "es": "mainstream",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "سائد",
      "ex": "The idea is now mainstream.",
      "a": "mainstream",
-     "s": "the-idea-is-now-mainstream"
+     "s": "the-idea-is-now-mainstream",
+     "pron": "مينستريم"
     },
     {
      "es": "marginal",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "هامشي",
      "ex": "The difference is marginal.",
      "a": "marginal",
-     "s": "the-difference-is-marginal"
+     "s": "the-difference-is-marginal",
+     "pron": "مارجِنَل"
     },
     {
      "es": "massacre",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مذبحة",
      "ex": "The massacre is remembered every year.",
      "a": "massacre",
-     "s": "the-massacre-is-remembered-every-year"
+     "s": "the-massacre-is-remembered-every-year",
+     "pron": "ماسَكَر"
     },
     {
      "es": "maximize",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يعظم",
      "ex": "We want to maximize the use of the space.",
      "a": "maximize",
-     "s": "we-want-to-maximize-the-use-of-the-space"
+     "s": "we-want-to-maximize-the-use-of-the-space",
+     "pron": "ماكسِمايز"
     }
    ]
   },
@@ -2530,7 +2770,7 @@
    "words": [
     {
      "es": "measurement",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "قياس",
      "ex": "Take the measurement twice.",
      "a": "measurement",
@@ -2539,7 +2779,7 @@
     },
     {
      "es": "medication",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "دواء",
      "ex": "He takes medication for his heart.",
      "a": "medication",
@@ -2548,7 +2788,7 @@
     },
     {
      "es": "melody",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "لحن",
      "ex": "The melody stayed in my head all day.",
      "a": "melody",
@@ -2557,23 +2797,25 @@
     },
     {
      "es": "memorial",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "نصب تذكاري",
      "ex": "A memorial stands where the school was.",
      "a": "memorial",
-     "s": "a-memorial-stands-where-the-school-was"
+     "s": "a-memorial-stands-where-the-school-was",
+     "pron": "مِموريَل"
     },
     {
      "es": "mercy",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "رحمة",
      "ex": "The court showed mercy because of his age.",
      "a": "mercy",
-     "s": "the-court-showed-mercy-because-of-his-age"
+     "s": "the-court-showed-mercy-because-of-his-age",
+     "pron": "مِرسي"
     },
     {
      "es": "merger",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "اندماج",
      "ex": "The merger created the largest bank in the country.",
      "a": "merger",
@@ -2582,63 +2824,70 @@
     },
     {
      "es": "metaphor",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "استعارة",
      "ex": "The poem uses the sea as a metaphor for grief.",
      "a": "metaphor",
-     "s": "the-poem-uses-the-sea-as-a-metaphor-for-grief"
+     "s": "the-poem-uses-the-sea-as-a-metaphor-for-grief",
+     "pron": "مِتَفور"
     },
     {
      "es": "mighty",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "جبار (قوي)",
      "ex": "A mighty river runs through the city.",
      "a": "mighty",
-     "s": "a-mighty-river-runs-through-the-city"
+     "s": "a-mighty-river-runs-through-the-city",
+     "pron": "مايتي"
     },
     {
      "es": "millennium",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "ألفية",
      "ex": "The city has stood for two millennia.",
      "a": "millennium",
-     "s": "the-city-has-stood-for-two-millennia"
+     "s": "the-city-has-stood-for-two-millennia",
+     "pron": "مِلِنيَم"
     },
     {
      "es": "miniature",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مصغر",
      "ex": "He builds miniature trains.",
      "a": "miniature",
-     "s": "he-builds-miniature-trains"
+     "s": "he-builds-miniature-trains",
+     "pron": "مِينِتشَر"
     },
     {
      "es": "missile",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "صاروخ",
      "ex": "The missile was intercepted.",
      "a": "missile",
-     "s": "the-missile-was-intercepted"
+     "s": "the-missile-was-intercepted",
+     "pron": "مِسايل"
     },
     {
      "es": "momentum",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "زخم",
      "ex": "The campaign is gaining momentum.",
      "a": "momentum",
-     "s": "the-campaign-is-gaining-momentum"
+     "s": "the-campaign-is-gaining-momentum",
+     "pron": "مُومِنتَم"
     },
     {
      "es": "monetary",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "نقدي",
      "ex": "The bank controls monetary policy.",
      "a": "monetary",
-     "s": "the-bank-controls-monetary-policy"
+     "s": "the-bank-controls-monetary-policy",
+     "pron": "مَنِتَري"
     },
     {
      "es": "monopoly",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "احتكار",
      "ex": "The law limits monopoly in the market.",
      "a": "monopoly",
@@ -2647,31 +2896,34 @@
     },
     {
      "es": "mortality",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "وفيات (معدل الوفاة)",
      "ex": "Infant mortality has fallen.",
      "a": "mortality",
-     "s": "infant-mortality-has-fallen"
+     "s": "infant-mortality-has-fallen",
+     "pron": "مورتالِتي"
     },
     {
      "es": "motion",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حركة (اقتراح)",
      "ex": "The motion passed by two votes.",
      "a": "motion",
-     "s": "the-motion-passed-by-two-votes"
+     "s": "the-motion-passed-by-two-votes",
+     "pron": "موشِن"
     },
     {
      "es": "mount",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتزايد (يركب)",
      "ex": "Pressure mounted on the government.",
      "a": "mount",
-     "s": "pressure-mounted-on-the-government"
+     "s": "pressure-mounted-on-the-government",
+     "pron": "ماونت"
     },
     {
      "es": "narrative",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "سرد (رواية)",
      "ex": "The film tells its narrative through letters.",
      "a": "narrative",
@@ -2680,35 +2932,39 @@
     },
     {
      "es": "naval",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "بحري",
      "ex": "The country has a strong naval base.",
      "a": "naval",
-     "s": "the-country-has-a-strong-naval-base"
+     "s": "the-country-has-a-strong-naval-base",
+     "pron": "نيڤَل"
     },
     {
      "es": "nerve",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "عصب (جرأة)",
      "ex": "The injury damaged a nerve in his hand.",
      "a": "nerve",
-     "s": "the-injury-damaged-a-nerve-in-his-hand"
+     "s": "the-injury-damaged-a-nerve-in-his-hand",
+     "pron": "نِرف"
     },
     {
      "es": "novelty",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "جدة (شيء جديد)",
      "ex": "The novelty of the job wore off.",
      "a": "novelty",
-     "s": "the-novelty-of-the-job-wore-off"
+     "s": "the-novelty-of-the-job-wore-off",
+     "pron": "نُڤِلتِي"
     },
     {
      "es": "observer",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مراقب",
      "ex": "Observers said the vote was fair.",
      "a": "observer",
-     "s": "observers-said-the-vote-was-fair"
+     "s": "observers-said-the-vote-was-fair",
+     "pron": "أُبزَرڤَر"
     }
    ]
   },
@@ -2719,55 +2975,61 @@
    "words": [
     {
      "es": "official",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "رسمي",
      "ex": "We are waiting for an official answer.",
      "a": "official",
-     "s": "we-are-waiting-for-an-official-answer"
+     "s": "we-are-waiting-for-an-official-answer",
+     "pron": "أُفِشَل"
     },
     {
      "es": "offset",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يعوض",
      "ex": "Higher sales offset the rise in costs.",
      "a": "offset",
-     "s": "higher-sales-offset-the-rise-in-costs"
+     "s": "higher-sales-offset-the-rise-in-costs",
+     "pron": "أُفسِت"
     },
     {
      "es": "ongoing",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مستمر",
      "ex": "There is an ongoing investigation.",
      "a": "ongoing",
-     "s": "there-is-an-ongoing-investigation"
+     "s": "there-is-an-ongoing-investigation",
+     "pron": "أُونجوينغ"
     },
     {
      "es": "optimism",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تفاؤل",
      "ex": "There is cautious optimism about the talks.",
      "a": "optimism",
-     "s": "there-is-cautious-optimism-about-the-talks"
+     "s": "there-is-cautious-optimism-about-the-talks",
+     "pron": "أُپتِمِزَم"
     },
     {
      "es": "orientation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "توجيه (اتجاه)",
      "ex": "New students attend an orientation week.",
      "a": "orientation",
-     "s": "new-students-attend-an-orientation-week"
+     "s": "new-students-attend-an-orientation-week",
+     "pron": "أوريِنتِيشِن"
     },
     {
      "es": "originate",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "ينشأ (ينبع)",
      "ex": "The custom originated in the north.",
      "a": "originate",
-     "s": "the-custom-originated-in-the-north"
+     "s": "the-custom-originated-in-the-north",
+     "pron": "أُرِجِنيت"
     },
     {
      "es": "outbreak",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تفشي",
      "ex": "An outbreak of flu closed the school.",
      "a": "outbreak",
@@ -2776,31 +3038,34 @@
     },
     {
      "es": "outlet",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "منفذ (مخرج)",
      "ex": "Sport is an outlet for stress.",
      "a": "outlet",
-     "s": "sport-is-an-outlet-for-stress"
+     "s": "sport-is-an-outlet-for-stress",
+     "pron": "آوتلِت"
     },
     {
      "es": "outrage",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "غضب عارم",
      "ex": "The decision caused outrage.",
      "a": "outrage",
-     "s": "the-decision-caused-outrage"
+     "s": "the-decision-caused-outrage",
+     "pron": "آوترةيج"
     },
     {
      "es": "palm",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "كف اليد (نخلة)",
      "ex": "She held the stone in her palm.",
      "a": "palm",
-     "s": "she-held-the-stone-in-her-palm"
+     "s": "she-held-the-stone-in-her-palm",
+     "pron": "پام"
     },
     {
      "es": "particle",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "جزيء (ذرة صغيرة)",
      "ex": "Dust particles filled the air.",
      "a": "particle",
@@ -2809,15 +3074,16 @@
     },
     {
      "es": "pat",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يربت",
      "ex": "She patted the dog on the head.",
      "a": "pat",
-     "s": "she-patted-the-dog-on-the-head"
+     "s": "she-patted-the-dog-on-the-head",
+     "pron": "پات"
     },
     {
      "es": "patch",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "رقعة (بقعة)",
      "ex": "He wore a patch over one eye.",
      "a": "patch",
@@ -2826,15 +3092,16 @@
     },
     {
      "es": "peer",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يحدق (ينظر بتمعن)",
      "ex": "She peered at the small print.",
      "a": "peer",
-     "s": "she-peered-at-the-small-print"
+     "s": "she-peered-at-the-small-print",
+     "pron": "پير"
     },
     {
      "es": "perception",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إدراك (انطباع)",
      "ex": "Public perception of the police has changed.",
      "a": "perception",
@@ -2843,59 +3110,66 @@
     },
     {
      "es": "persist",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يستمر (يلح)",
      "ex": "The problem persists despite repairs.",
      "a": "persist",
-     "s": "the-problem-persists-despite-repairs"
+     "s": "the-problem-persists-despite-repairs",
+     "pron": "پَرسِست"
     },
     {
      "es": "persistent",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مستمر (ملح)",
      "ex": "He has a persistent cough.",
      "a": "persistent",
-     "s": "he-has-a-persistent-cough"
+     "s": "he-has-a-persistent-cough",
+     "pron": "پَرسِستِنت"
     },
     {
      "es": "pit",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حفرة",
      "ex": "The workers dug a pit for the pipes.",
      "a": "pit",
-     "s": "the-workers-dug-a-pit-for-the-pipes"
+     "s": "the-workers-dug-a-pit-for-the-pipes",
+     "pron": "پِت"
     },
     {
      "es": "plea",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "نداء (دفاع)",
      "ex": "The family made a plea for information.",
      "a": "plea",
-     "s": "the-family-made-a-plea-for-information"
+     "s": "the-family-made-a-plea-for-information",
+     "pron": "پلي"
     },
     {
      "es": "plead",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يترجى (يدفع ببراءة)",
      "ex": "He pleaded with her to stay.",
      "a": "plead",
-     "s": "he-pleaded-with-her-to-stay"
+     "s": "he-pleaded-with-her-to-stay",
+     "pron": "پليد"
     },
     {
      "es": "plunge",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يهبط بشدة",
      "ex": "Prices plunged after the news.",
      "a": "plunge",
-     "s": "prices-plunged-after-the-news"
+     "s": "prices-plunged-after-the-news",
+     "pron": "پلَنج"
     },
     {
      "es": "pole",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "عمود (قطب)",
      "ex": "The flag hangs from a tall pole.",
      "a": "pole",
-     "s": "the-flag-hangs-from-a-tall-pole"
+     "s": "the-flag-hangs-from-a-tall-pole",
+     "pron": "پول"
     }
    ]
   },
@@ -2906,63 +3180,70 @@
    "words": [
     {
      "es": "portray",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يصوّر",
      "ex": "The film portrays him as a hero.",
      "a": "portray",
-     "s": "the-film-portrays-him-as-a-hero"
+     "s": "the-film-portrays-him-as-a-hero",
+     "pron": "پورترَي"
     },
     {
      "es": "possession",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "ملكية (حيازة)",
      "ex": "The house came into his possession in 2019.",
      "a": "possession",
-     "s": "the-house-came-into-his-possession-in-2019"
+     "s": "the-house-came-into-his-possession-in-2019",
+     "pron": "پَزِشِن"
     },
     {
      "es": "practitioner",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "ممارس (متخصص)",
      "ex": "She is a practitioner of traditional medicine.",
      "a": "practitioner",
-     "s": "she-is-a-practitioner-of-traditional-medicine"
+     "s": "she-is-a-practitioner-of-traditional-medicine",
+     "pron": "پراكتِشِنَر"
     },
     {
      "es": "precede",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يسبق",
      "ex": "A short speech preceded the meal.",
      "a": "precede",
-     "s": "a-short-speech-preceded-the-meal"
+     "s": "a-short-speech-preceded-the-meal",
+     "pron": "پرِسيد"
     },
     {
      "es": "precedent",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "سابقة",
      "ex": "The ruling sets a precedent.",
      "a": "precedent",
-     "s": "the-ruling-sets-a-precedent"
+     "s": "the-ruling-sets-a-precedent",
+     "pron": "پرِسِدِنت"
     },
     {
      "es": "predecessor",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "سلف",
      "ex": "His predecessor left detailed notes.",
      "a": "predecessor",
-     "s": "his-predecessor-left-detailed-notes"
+     "s": "his-predecessor-left-detailed-notes",
+     "pron": "پرِدِسِسَر"
     },
     {
      "es": "predominantly",
-     "pos": "تعبير",
+     "pos": "ظرف",
      "ar": "في الأغلب",
      "ex": "The area is predominantly farmland.",
      "a": "predominantly",
-     "s": "the-area-is-predominantly-farmland"
+     "s": "the-area-is-predominantly-farmland",
+     "pron": "پرِدُمِنَنتلي"
     },
     {
      "es": "premium",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "علاوة (سعر أعلى)",
      "ex": "You pay a premium for the brand.",
      "a": "premium",
@@ -2971,23 +3252,25 @@
     },
     {
      "es": "prescribe",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يصف (دواء)",
      "ex": "The doctor prescribed a cream.",
      "a": "prescribe",
-     "s": "the-doctor-prescribed-a-cream"
+     "s": "the-doctor-prescribed-a-cream",
+     "pron": "پرِسكرايب"
     },
     {
      "es": "prevail",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يسود (ينتصر)",
      "ex": "Common sense finally prevailed.",
      "a": "prevail",
-     "s": "common-sense-finally-prevailed"
+     "s": "common-sense-finally-prevailed",
+     "pron": "پرِڤيل"
     },
     {
      "es": "prey",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "فريسة",
      "ex": "The bird hunts its prey at night.",
      "a": "prey",
@@ -2996,31 +3279,34 @@
     },
     {
      "es": "prime",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "أول (رئيسي)",
      "ex": "Safety is our prime concern.",
      "a": "prime",
-     "s": "safety-is-our-prime-concern"
+     "s": "safety-is-our-prime-concern",
+     "pron": "پرايم"
     },
     {
      "es": "proceedings",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إجراءات (محضر)",
      "ex": "The proceedings were delayed.",
      "a": "proceedings",
-     "s": "the-proceedings-were-delayed"
+     "s": "the-proceedings-were-delayed",
+     "pron": "پرُسيدينغز"
     },
     {
      "es": "profound",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "عميق",
      "ex": "The book had a profound effect on me.",
      "a": "profound",
-     "s": "the-book-had-a-profound-effect-on-me"
+     "s": "the-book-had-a-profound-effect-on-me",
+     "pron": "پرُفاوند"
     },
     {
      "es": "propaganda",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "دعاية (تضليل)",
      "ex": "The film was pure propaganda.",
      "a": "propaganda",
@@ -3029,23 +3315,25 @@
     },
     {
      "es": "prosecute",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يقاضي",
      "ex": "The state decided to prosecute.",
      "a": "prosecute",
-     "s": "the-state-decided-to-prosecute"
+     "s": "the-state-decided-to-prosecute",
+     "pron": "پرُسِكيوت"
     },
     {
      "es": "prosecution",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "النيابة (الادعاء)",
      "ex": "The prosecution called two witnesses.",
      "a": "prosecution",
-     "s": "the-prosecution-called-two-witnesses"
+     "s": "the-prosecution-called-two-witnesses",
+     "pron": "پرُسِكيوشِن"
     },
     {
      "es": "prosecutor",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مدعي عام",
      "ex": "The prosecutor asked for a longer sentence.",
      "a": "prosecutor",
@@ -3054,35 +3342,39 @@
     },
     {
      "es": "province",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "محافظة (إقليم)",
      "ex": "He grew up in a northern province.",
      "a": "province",
-     "s": "he-grew-up-in-a-northern-province"
+     "s": "he-grew-up-in-a-northern-province",
+     "pron": "پرُڤِنس"
     },
     {
      "es": "provincial",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "إقليمي",
      "ex": "The provincial government funds the road.",
      "a": "provincial",
-     "s": "the-provincial-government-funds-the-road"
+     "s": "the-provincial-government-funds-the-road",
+     "pron": "پرُڤِنشَل"
     },
     {
      "es": "provoke",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يستفز",
      "ex": "The remark provoked an angry reply.",
      "a": "provoke",
-     "s": "the-remark-provoked-an-angry-reply"
+     "s": "the-remark-provoked-an-angry-reply",
+     "pron": "پرُڤوك"
     },
     {
      "es": "pursuit",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "سعي (مطاردة)",
      "ex": "He gave up the pursuit of wealth.",
      "a": "pursuit",
-     "s": "he-gave-up-the-pursuit-of-wealth"
+     "s": "he-gave-up-the-pursuit-of-wealth",
+     "pron": "پَرسيوت"
     }
    ]
   },
@@ -3093,71 +3385,79 @@
    "words": [
     {
      "es": "quest",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "سعي (بحث)",
      "ex": "The quest for a cure continues.",
      "a": "quest",
-     "s": "the-quest-for-a-cure-continues"
+     "s": "the-quest-for-a-cure-continues",
+     "pron": "كوِست"
     },
     {
      "es": "racist",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "عنصري",
      "ex": "The club banned the racist for life.",
      "a": "racist",
-     "s": "the-club-banned-the-racist-for-life"
+     "s": "the-club-banned-the-racist-for-life",
+     "pron": "ريسِست"
     },
     {
      "es": "raid",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مداهمة",
      "ex": "Police made a raid on the warehouse.",
      "a": "raid",
-     "s": "police-made-a-raid-on-the-warehouse"
+     "s": "police-made-a-raid-on-the-warehouse",
+     "pron": "ريد"
     },
     {
      "es": "rally",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حشد (تجمع)",
      "ex": "Thousands joined the rally.",
      "a": "rally",
-     "s": "thousands-joined-the-rally"
+     "s": "thousands-joined-the-rally",
+     "pron": "رالي"
     },
     {
      "es": "realm",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مجال (عالم)",
      "ex": "That question is in the realm of science.",
      "a": "realm",
-     "s": "that-question-is-in-the-realm-of-science"
+     "s": "that-question-is-in-the-realm-of-science",
+     "pron": "رِلم"
     },
     {
      "es": "reasoning",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "استدلال (تفكير)",
      "ex": "Your reasoning is sound.",
      "a": "reasoning",
-     "s": "your-reasoning-is-sound"
+     "s": "your-reasoning-is-sound",
+     "pron": "ريزِنينغ"
     },
     {
      "es": "recognition",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تقدير (تعرف)",
      "ex": "The work finally got recognition.",
      "a": "recognition",
-     "s": "the-work-finally-got-recognition"
+     "s": "the-work-finally-got-recognition",
+     "pron": "رِكُجنِشِن"
     },
     {
      "es": "recreational",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "ترفيهي",
      "ex": "The lake is used for recreational fishing.",
      "a": "recreational",
-     "s": "the-lake-is-used-for-recreational-fishing"
+     "s": "the-lake-is-used-for-recreational-fishing",
+     "pron": "رِكريِيشِنَل"
     },
     {
      "es": "referendum",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "استفتاء",
      "ex": "The change was approved in a referendum.",
      "a": "referendum",
@@ -3166,47 +3466,52 @@
     },
     {
      "es": "refine",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "ينقي (يحسّن)",
      "ex": "They refined the design after testing.",
      "a": "refine",
-     "s": "they-refined-the-design-after-testing"
+     "s": "they-refined-the-design-after-testing",
+     "pron": "رِفاين"
     },
     {
      "es": "refined",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "مكرر (راقٍ)",
      "ex": "The sugar is refined, not raw.",
      "a": "refined",
-     "s": "the-sugar-is-refined-not-raw"
+     "s": "the-sugar-is-refined-not-raw",
+     "pron": "رِفايند"
     },
     {
      "es": "refuge",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "ملجأ",
      "ex": "They took refuge in a church.",
      "a": "refuge",
-     "s": "they-took-refuge-in-a-church"
+     "s": "they-took-refuge-in-a-church",
+     "pron": "رِفيوج"
     },
     {
      "es": "regime",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "نظام حكم",
      "ex": "The regime fell after protests.",
      "a": "regime",
-     "s": "the-regime-fell-after-protests"
+     "s": "the-regime-fell-after-protests",
+     "pron": "رِجيم"
     },
     {
      "es": "reign",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يحكم",
      "ex": "She reigned for thirty years.",
      "a": "reign",
-     "s": "she-reigned-for-thirty-years"
+     "s": "she-reigned-for-thirty-years",
+     "pron": "رين"
     },
     {
      "es": "rejection",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "رفض",
      "ex": "The rejection letter came in June.",
      "a": "rejection",
@@ -3215,59 +3520,66 @@
     },
     {
      "es": "reliance",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "اعتماد",
      "ex": "The reliance on one supplier is risky.",
      "a": "reliance",
-     "s": "the-reliance-on-one-supplier-is-risky"
+     "s": "the-reliance-on-one-supplier-is-risky",
+     "pron": "رِلايَنس"
     },
     {
      "es": "relieve",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يخفف",
      "ex": "The medicine relieved the pain.",
      "a": "relieve",
-     "s": "the-medicine-relieved-the-pain"
+     "s": "the-medicine-relieved-the-pain",
+     "pron": "رِليڤ"
     },
     {
      "es": "renowned",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "شهير (مشهور)",
      "ex": "He is renowned for his patience.",
      "a": "renowned",
-     "s": "he-is-renowned-for-his-patience"
+     "s": "he-is-renowned-for-his-patience",
+     "pron": "رِنوند"
     },
     {
      "es": "reportedly",
-     "pos": "تعبير",
+     "pos": "ظرف",
      "ar": "بحسب ما ذُكر",
      "ex": "He has reportedly left the country.",
      "a": "reportedly",
-     "s": "he-has-reportedly-left-the-country"
+     "s": "he-has-reportedly-left-the-country",
+     "pron": "رِپورتِدلي"
     },
     {
      "es": "representation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تمثيل",
      "ex": "The union demands better representation.",
      "a": "representation",
-     "s": "the-union-demands-better-representation"
+     "s": "the-union-demands-better-representation",
+     "pron": "رِپرِزِنتِيشِن"
     },
     {
      "es": "reproduction",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تكاثر (نسخة)",
      "ex": "The painting is a reproduction.",
      "a": "reproduction",
-     "s": "the-painting-is-a-reproduction"
+     "s": "the-painting-is-a-reproduction",
+     "pron": "ريپرُدَكشِن"
     },
     {
      "es": "residence",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إقامة (مسكن)",
      "ex": "The family took up residence in Cairo.",
      "a": "residence",
-     "s": "the-family-took-up-residence-in-cairo"
+     "s": "the-family-took-up-residence-in-cairo",
+     "pron": "رِزِدِنس"
     }
    ]
   },
@@ -3278,7 +3590,7 @@
    "words": [
     {
      "es": "resignation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "استقالة",
      "ex": "Her resignation surprised the board.",
      "a": "resignation",
@@ -3287,7 +3599,7 @@
     },
     {
      "es": "resilience",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مرونة (قدرة على التعافي)",
      "ex": "The town showed great resilience after the flood.",
      "a": "resilience",
@@ -3296,15 +3608,16 @@
     },
     {
      "es": "resistance",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مقاومة",
      "ex": "The plan met strong resistance.",
      "a": "resistance",
-     "s": "the-plan-met-strong-resistance"
+     "s": "the-plan-met-strong-resistance",
+     "pron": "رِزِستَنس"
     },
     {
      "es": "resolution",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "قرار (حل)",
      "ex": "The council passed a resolution.",
      "a": "resolution",
@@ -3313,95 +3626,106 @@
     },
     {
      "es": "restriction",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "قيد (تقييد)",
      "ex": "Travel restrictions were lifted.",
      "a": "restriction",
-     "s": "travel-restrictions-were-lifted"
+     "s": "travel-restrictions-were-lifted",
+     "pron": "رِسترِكشِن"
     },
     {
      "es": "retailer",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تاجر تجزئة",
      "ex": "The retailer cut its prices.",
      "a": "retailer",
-     "s": "the-retailer-cut-its-prices"
+     "s": "the-retailer-cut-its-prices",
+     "pron": "ريتيلَر"
     },
     {
      "es": "retention",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "احتفاظ (استبقاء)",
      "ex": "Staff retention is a problem here.",
      "a": "retention",
-     "s": "staff-retention-is-a-problem-here"
+     "s": "staff-retention-is-a-problem-here",
+     "pron": "رِتِنشِن"
     },
     {
      "es": "retreat",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "ينسحب",
      "ex": "The army retreated to the hills.",
      "a": "retreat",
-     "s": "the-army-retreated-to-the-hills"
+     "s": "the-army-retreated-to-the-hills",
+     "pron": "رِتريت"
     },
     {
      "es": "retrieve",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يستعيد",
      "ex": "He retrieved the file from the bin.",
      "a": "retrieve",
-     "s": "he-retrieved-the-file-from-the-bin"
+     "s": "he-retrieved-the-file-from-the-bin",
+     "pron": "رِتريڤ"
     },
     {
      "es": "reunion",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "لقاء (لم شمل)",
      "ex": "The family reunion happens every summer.",
      "a": "reunion",
-     "s": "the-family-reunion-happens-every-summer"
+     "s": "the-family-reunion-happens-every-summer",
+     "pron": "رييونيَن"
     },
     {
      "es": "revelation",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "كشف (معلومة مفاجئة)",
      "ex": "The letters were a revelation to historians.",
      "a": "revelation",
-     "s": "the-letters-were-a-revelation-to-historians"
+     "s": "the-letters-were-a-revelation-to-historians",
+     "pron": "رِڤِلِيشِن"
     },
     {
      "es": "revival",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "إحياء (نهضة)",
      "ex": "There is a revival of interest in folk music.",
      "a": "revival",
-     "s": "there-is-a-revival-of-interest-in-folk-music"
+     "s": "there-is-a-revival-of-interest-in-folk-music",
+     "pron": "رِڤايڤَل"
     },
     {
      "es": "revive",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يحيي (ينعش)",
      "ex": "The rain revived the plants.",
      "a": "revive",
-     "s": "the-rain-revived-the-plants"
+     "s": "the-rain-revived-the-plants",
+     "pron": "رِڤايڤ"
     },
     {
      "es": "ribbon",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "شريط (فيونكة)",
      "ex": "She tied the box with a red ribbon.",
      "a": "ribbon",
-     "s": "she-tied-the-box-with-a-red-ribbon"
+     "s": "she-tied-the-box-with-a-red-ribbon",
+     "pron": "رِبَن"
     },
     {
      "es": "ruling",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حكم (قرار قضائي)",
      "ex": "The ruling was welcomed by the families.",
      "a": "ruling",
-     "s": "the-ruling-was-welcomed-by-the-families"
+     "s": "the-ruling-was-welcomed-by-the-families",
+     "pron": "رولينغ"
     },
     {
      "es": "sanction",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "عقوبة (جزاء)",
      "ex": "The country faces economic sanctions.",
      "a": "sanction",
@@ -3410,7 +3734,7 @@
     },
     {
      "es": "scan",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يمسح ضوئيًا",
      "ex": "Scan the page and send it to me.",
      "a": "scan",
@@ -3419,43 +3743,48 @@
     },
     {
      "es": "scattered",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "متفرق (متناثر)",
      "ex": "Scattered showers are expected.",
      "a": "scattered",
-     "s": "scattered-showers-are-expected"
+     "s": "scattered-showers-are-expected",
+     "pron": "سكاتَرد"
     },
     {
      "es": "sceptical",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "متشكك",
      "ex": "I am sceptical about the figures.",
      "a": "sceptical",
-     "s": "i-am-sceptical-about-the-figures"
+     "s": "i-am-sceptical-about-the-figures",
+     "pron": "سكِپتِكَل"
     },
     {
      "es": "scrap",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يلغي (يطرح)",
      "ex": "They scrapped the plan in June.",
      "a": "scrap",
-     "s": "they-scrapped-the-plan-in-june"
+     "s": "they-scrapped-the-plan-in-june",
+     "pron": "سكراپ"
     },
     {
      "es": "scroll",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "لفافة (ورقة قديمة)",
      "ex": "The museum keeps an ancient scroll.",
      "a": "scroll",
-     "s": "the-museum-keeps-an-ancient-scroll"
+     "s": "the-museum-keeps-an-ancient-scroll",
+     "pron": "سكرول"
     },
     {
      "es": "sentiment",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "شعور (رأي عام)",
      "ex": "Public sentiment turned against the war.",
      "a": "sentiment",
-     "s": "public-sentiment-turned-against-the-war"
+     "s": "public-sentiment-turned-against-the-war",
+     "pron": "سِنتِمِنت"
     }
    ]
   },
@@ -3466,15 +3795,16 @@
    "words": [
     {
      "es": "shield",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "درع",
      "ex": "The police carried shields.",
      "a": "shield",
-     "s": "the-police-carried-shields"
+     "s": "the-police-carried-shields",
+     "pron": "شيلد"
     },
     {
      "es": "sibling",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "أخ أو أخت",
      "ex": "She has three siblings.",
      "a": "sibling",
@@ -3483,15 +3813,16 @@
     },
     {
      "es": "sin",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "ذنب (خطيئة)",
      "ex": "He confessed his sins.",
      "a": "sin",
-     "s": "he-confessed-his-sins"
+     "s": "he-confessed-his-sins",
+     "pron": "سِن"
     },
     {
      "es": "skull",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "جمجمة",
      "ex": "The helmet protects the skull.",
      "a": "skull",
@@ -3500,23 +3831,25 @@
     },
     {
      "es": "slap",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "صفعة",
      "ex": "He felt the slap more than the pain.",
      "a": "slap",
-     "s": "he-felt-the-slap-more-than-the-pain"
+     "s": "he-felt-the-slap-more-than-the-pain",
+     "pron": "سلاپ"
     },
     {
      "es": "snap",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "ينكسر (ينقصف)",
      "ex": "The branch snapped under his weight.",
      "a": "snap",
-     "s": "the-branch-snapped-under-his-weight"
+     "s": "the-branch-snapped-under-his-weight",
+     "pron": "سناپ"
     },
     {
      "es": "soar",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يحلق (يرتفع)",
      "ex": "Temperatures soared to forty.",
      "a": "soar",
@@ -3525,7 +3858,7 @@
     },
     {
      "es": "spark",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "شرارة",
      "ex": "A spark from the wire started the fire.",
      "a": "spark",
@@ -3534,7 +3867,7 @@
     },
     {
      "es": "specimen",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "عينة",
      "ex": "The specimen was sent to the lab.",
      "a": "specimen",
@@ -3543,15 +3876,16 @@
     },
     {
      "es": "spotlight",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "بقعة ضوء (تركيز)",
      "ex": "The scandal put him in the spotlight.",
      "a": "spotlight",
-     "s": "the-scandal-put-him-in-the-spotlight"
+     "s": "the-scandal-put-him-in-the-spotlight",
+     "pron": "سپوتلايت"
     },
     {
      "es": "spouse",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "زوج (الزوج أو الزوجة)",
      "ex": "Your spouse can attend the course.",
      "a": "spouse",
@@ -3560,23 +3894,25 @@
     },
     {
      "es": "squad",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "فريق (مجموعة)",
      "ex": "The squad trained twice a day.",
      "a": "squad",
-     "s": "the-squad-trained-twice-a-day"
+     "s": "the-squad-trained-twice-a-day",
+     "pron": "سكواد"
     },
     {
      "es": "stance",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "موقف",
      "ex": "The party changed its stance on tax.",
      "a": "stance",
-     "s": "the-party-changed-its-stance-on-tax"
+     "s": "the-party-changed-its-stance-on-tax",
+     "pron": "ستانس"
     },
     {
      "es": "stimulus",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حافز (منبه)",
      "ex": "The tax cut acted as a stimulus.",
      "a": "stimulus",
@@ -3585,67 +3921,75 @@
     },
     {
      "es": "strand",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "خيط (جديلة)",
      "ex": "A strand of hair fell across her face.",
      "a": "strand",
-     "s": "a-strand-of-hair-fell-across-her-face"
+     "s": "a-strand-of-hair-fell-across-her-face",
+     "pron": "ستراند"
     },
     {
      "es": "strap",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حزام (شريط)",
      "ex": "The strap on my bag broke.",
      "a": "strap",
-     "s": "the-strap-on-my-bag-broke"
+     "s": "the-strap-on-my-bag-broke",
+     "pron": "ستراپ"
     },
     {
      "es": "strive",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يسعى (يجتهد)",
      "ex": "We strive to answer within a day.",
      "a": "strive",
-     "s": "we-strive-to-answer-within-a-day"
+     "s": "we-strive-to-answer-within-a-day",
+     "pron": "سترايف"
     },
     {
      "es": "structural",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "هيكلي (بنيوي)",
      "ex": "The building has structural problems.",
      "a": "structural",
-     "s": "the-building-has-structural-problems"
+     "s": "the-building-has-structural-problems",
+     "pron": "سترَكتشَرَل"
     },
     {
      "es": "stumble",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتعثر",
      "ex": "He stumbled on the last step.",
      "a": "stumble",
-     "s": "he-stumbled-on-the-last-step"
+     "s": "he-stumbled-on-the-last-step",
+     "pron": "ستَمبِل"
     },
     {
      "es": "successive",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "متتالي",
      "ex": "Three successive governments failed.",
      "a": "successive",
-     "s": "three-successive-governments-failed"
+     "s": "three-successive-governments-failed",
+     "pron": "سَكْسِسِڤ"
     },
     {
      "es": "suck",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يمتص (يرضع)",
      "ex": "The baby sucked on her thumb.",
      "a": "suck",
-     "s": "the-baby-sucked-on-her-thumb"
+     "s": "the-baby-sucked-on-her-thumb",
+     "pron": "سَك"
     },
     {
      "es": "sue",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يقاضي",
      "ex": "She is suing the company for damages.",
      "a": "sue",
-     "s": "she-is-suing-the-company-for-damages"
+     "s": "she-is-suing-the-company-for-damages",
+     "pron": "سو"
     }
    ]
   },
@@ -3656,7 +4000,7 @@
    "words": [
     {
      "es": "summit",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "قمة",
      "ex": "The two leaders met at a summit.",
      "a": "summit",
@@ -3665,7 +4009,7 @@
     },
     {
      "es": "supplement",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مكمل",
      "ex": "He takes an iron supplement.",
      "a": "supplement",
@@ -3674,23 +4018,25 @@
     },
     {
      "es": "suppress",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يقمع (يكبت)",
      "ex": "The government suppressed the report.",
      "a": "suppress",
-     "s": "the-government-suppressed-the-report"
+     "s": "the-government-suppressed-the-report",
+     "pron": "سَپرِس"
     },
     {
      "es": "surpass",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتجاوز",
      "ex": "Sales surpassed our expectations.",
      "a": "surpass",
-     "s": "sales-surpassed-our-expectations"
+     "s": "sales-surpassed-our-expectations",
+     "pron": "سَرپاس"
     },
     {
      "es": "surplus",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "فائض",
      "ex": "The farm sells its surplus at the market.",
      "a": "surplus",
@@ -3699,47 +4045,52 @@
     },
     {
      "es": "surrender",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يستسلم",
      "ex": "The soldiers surrendered at dawn.",
      "a": "surrender",
-     "s": "the-soldiers-surrendered-at-dawn"
+     "s": "the-soldiers-surrendered-at-dawn",
+     "pron": "سَرِندَر"
     },
     {
      "es": "sustainability",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "استدامة",
      "ex": "The report looks at the sustainability of farming.",
      "a": "sustainability",
-     "s": "the-report-looks-at-the-sustainability-of-farming"
+     "s": "the-report-looks-at-the-sustainability-of-farming",
+     "pron": "سَستينَبِلِتي"
     },
     {
      "es": "swift",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "سريع",
      "ex": "The response was swift.",
      "a": "swift",
-     "s": "the-response-was-swift"
+     "s": "the-response-was-swift",
+     "pron": "سوِفت"
     },
     {
      "es": "symbolic",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "رمزي",
      "ex": "The gift was symbolic, not expensive.",
      "a": "symbolic",
-     "s": "the-gift-was-symbolic-not-expensive"
+     "s": "the-gift-was-symbolic-not-expensive",
+     "pron": "سِمبُولِك"
     },
     {
      "es": "systematic",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "منهجي (منظم)",
      "ex": "They made a systematic search of the area.",
      "a": "systematic",
-     "s": "they-made-a-systematic-search-of-the-area"
+     "s": "they-made-a-systematic-search-of-the-area",
+     "pron": "سِستِماتِك"
     },
     {
      "es": "tank",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "خزان (دبابة)",
      "ex": "The water tank is on the roof.",
      "a": "tank",
@@ -3748,7 +4099,7 @@
     },
     {
      "es": "taxpayer",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "دافع الضرائب",
      "ex": "Taxpayers pay for the repairs.",
      "a": "taxpayer",
@@ -3757,7 +4108,7 @@
     },
     {
      "es": "tenant",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مستأجر",
      "ex": "The tenant pays rent on the first day.",
      "a": "tenant",
@@ -3766,31 +4117,34 @@
     },
     {
      "es": "testify",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يشهد",
      "ex": "Two neighbours agreed to testify.",
      "a": "testify",
-     "s": "two-neighbours-agreed-to-testify"
+     "s": "two-neighbours-agreed-to-testify",
+     "pron": "تِستِفاي"
     },
     {
      "es": "theoretical",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "نظري",
      "ex": "The risk is theoretical, not proven.",
      "a": "theoretical",
-     "s": "the-risk-is-theoretical-not-proven"
+     "s": "the-risk-is-theoretical-not-proven",
+     "pron": "ثيَرِتِكَل"
     },
     {
      "es": "thereafter",
-     "pos": "تعبير",
+     "pos": "ظرف",
      "ar": "بعد كده",
      "ex": "He left in 2010 and was never seen thereafter.",
      "a": "thereafter",
-     "s": "he-left-in-2010-and-was-never-seen-thereafter"
+     "s": "he-left-in-2010-and-was-never-seen-thereafter",
+     "pron": "ذيرآفتَر"
     },
     {
      "es": "thread",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "خيط",
      "ex": "She sewed the button with black thread.",
      "a": "thread",
@@ -3799,7 +4153,7 @@
     },
     {
      "es": "threshold",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حد (عتبة)",
      "ex": "Income above that threshold is taxed.",
      "a": "threshold",
@@ -3808,23 +4162,25 @@
     },
     {
      "es": "timber",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "خشب",
      "ex": "The roof is made of timber.",
      "a": "timber",
-     "s": "the-roof-is-made-of-timber"
+     "s": "the-roof-is-made-of-timber",
+     "pron": "تِمبَر"
     },
     {
      "es": "tire",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتعب",
      "ex": "The long walk tired the children.",
      "a": "tire",
-     "s": "the-long-walk-tired-the-children"
+     "s": "the-long-walk-tired-the-children",
+     "pron": "تايَر"
     },
     {
      "es": "toddler",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "طفل صغير",
      "ex": "The toddler is learning to walk.",
      "a": "toddler",
@@ -3833,11 +4189,12 @@
     },
     {
      "es": "tolerance",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تسامح (تحمل)",
      "ex": "The city is known for its tolerance.",
      "a": "tolerance",
-     "s": "the-city-is-known-for-its-tolerance"
+     "s": "the-city-is-known-for-its-tolerance",
+     "pron": "تُلَرَنس"
     }
    ]
   },
@@ -3848,47 +4205,52 @@
    "words": [
     {
      "es": "torture",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تعذيب",
      "ex": "The report describes torture in the prison.",
      "a": "torture",
-     "s": "the-report-describes-torture-in-the-prison"
+     "s": "the-report-describes-torture-in-the-prison",
+     "pron": "تورتشَر"
     },
     {
      "es": "toss",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يقذف (يرمي)",
      "ex": "He tossed the keys onto the table.",
      "a": "toss",
-     "s": "he-tossed-the-keys-onto-the-table"
+     "s": "he-tossed-the-keys-onto-the-table",
+     "pron": "توس"
     },
     {
      "es": "trader",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تاجر",
      "ex": "Traders come from all over the region.",
      "a": "trader",
-     "s": "traders-come-from-all-over-the-region"
+     "s": "traders-come-from-all-over-the-region",
+     "pron": "تريدَر"
     },
     {
      "es": "transmission",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "نقل (بث)",
      "ex": "The transmission of the disease is fast.",
      "a": "transmission",
-     "s": "the-transmission-of-the-disease-is-fast"
+     "s": "the-transmission-of-the-disease-is-fast",
+     "pron": "ترانزمِشِن"
     },
     {
      "es": "trash",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "زبالة",
      "ex": "Put the trash outside.",
      "a": "trash",
-     "s": "put-the-trash-outside"
+     "s": "put-the-trash-outside",
+     "pron": "تراش"
     },
     {
      "es": "trauma",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "صدمة",
      "ex": "He is still dealing with the trauma.",
      "a": "trauma",
@@ -3897,7 +4259,7 @@
     },
     {
      "es": "treaty",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "معاهدة",
      "ex": "The two countries signed a treaty.",
      "a": "treaty",
@@ -3906,87 +4268,97 @@
     },
     {
      "es": "tribal",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "قبلي",
      "ex": "The area is run by tribal leaders.",
      "a": "tribal",
-     "s": "the-area-is-run-by-tribal-leaders"
+     "s": "the-area-is-run-by-tribal-leaders",
+     "pron": "ترايبَل"
     },
     {
      "es": "tribute",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تكريم (إشادة)",
      "ex": "The concert was a tribute to her work.",
      "a": "tribute",
-     "s": "the-concert-was-a-tribute-to-her-work"
+     "s": "the-concert-was-a-tribute-to-her-work",
+     "pron": "ترِبيوت"
     },
     {
      "es": "trio",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "ثلاثي",
      "ex": "A trio played in the corner.",
      "a": "trio",
-     "s": "a-trio-played-in-the-corner"
+     "s": "a-trio-played-in-the-corner",
+     "pron": "تريو"
     },
     {
      "es": "troop",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "جندي (وحدة)",
      "ex": "Troops were sent to the border.",
      "a": "troop",
-     "s": "troops-were-sent-to-the-border"
+     "s": "troops-were-sent-to-the-border",
+     "pron": "تروپ"
     },
     {
      "es": "twist",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يلوي",
      "ex": "Twist the wire around the post.",
      "a": "twist",
-     "s": "twist-the-wire-around-the-post"
+     "s": "twist-the-wire-around-the-post",
+     "pron": "توِست"
     },
     {
      "es": "undermine",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يقوض",
      "ex": "The delay undermined trust in the plan.",
      "a": "undermine",
-     "s": "the-delay-undermined-trust-in-the-plan"
+     "s": "the-delay-undermined-trust-in-the-plan",
+     "pron": "أندَرماين"
     },
     {
      "es": "unprecedented",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "غير مسبوق",
      "ex": "The heat was unprecedented for April.",
      "a": "unprecedented",
-     "s": "the-heat-was-unprecedented-for-april"
+     "s": "the-heat-was-unprecedented-for-april",
+     "pron": "أنپرِسِدِنتِد"
     },
     {
      "es": "uphold",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يؤيد (يحمي)",
      "ex": "The court upheld the earlier decision.",
      "a": "uphold",
-     "s": "the-court-upheld-the-earlier-decision"
+     "s": "the-court-upheld-the-earlier-decision",
+     "pron": "أَفهولد"
     },
     {
      "es": "vaccinate",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يطعم",
      "ex": "They vaccinate children at six months.",
      "a": "vaccinate",
-     "s": "they-vaccinate-children-at-six-months"
+     "s": "they-vaccinate-children-at-six-months",
+     "pron": "ڤاكسِنيت"
     },
     {
      "es": "vaccination",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "تطعيم",
      "ex": "Vaccination reduced the number of cases.",
      "a": "vaccination",
-     "s": "vaccination-reduced-the-number-of-cases"
+     "s": "vaccination-reduced-the-number-of-cases",
+     "pron": "ڤاكسِنِيشِن"
     },
     {
      "es": "vaccine",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "لقاح",
      "ex": "The vaccine is given in two doses.",
      "a": "vaccine",
@@ -3995,31 +4367,34 @@
     },
     {
      "es": "validity",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "صلاحية",
      "ex": "The court questioned the validity of the contract.",
      "a": "validity",
-     "s": "the-court-questioned-the-validity-of-the-contract"
+     "s": "the-court-questioned-the-validity-of-the-contract",
+     "pron": "ڤالِدِتي"
     },
     {
      "es": "velvet",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مخمل",
      "ex": "The curtains are made of velvet.",
      "a": "velvet",
-     "s": "the-curtains-are-made-of-velvet"
+     "s": "the-curtains-are-made-of-velvet",
+     "pron": "ڤِلڤِت"
     },
     {
      "es": "verbal",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "لفظي (شفهي)",
      "ex": "They had a verbal agreement only.",
      "a": "verbal",
-     "s": "they-had-a-verbal-agreement-only"
+     "s": "they-had-a-verbal-agreement-only",
+     "pron": "ڤِربَل"
     },
     {
      "es": "verdict",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حكم (قرار المحكمة)",
      "ex": "The verdict came after three hours.",
      "a": "verdict",
@@ -4035,55 +4410,61 @@
    "words": [
     {
      "es": "veteran",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "محارب قديم (خبير)",
      "ex": "He is a veteran of the local music scene.",
      "a": "veteran",
-     "s": "he-is-a-veteran-of-the-local-music-scene"
+     "s": "he-is-a-veteran-of-the-local-music-scene",
+     "pron": "ڤِتِرَن"
     },
     {
      "es": "viable",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "قابل للتطبيق",
      "ex": "The plan is not financially viable.",
      "a": "viable",
-     "s": "the-plan-is-not-financially-viable"
+     "s": "the-plan-is-not-financially-viable",
+     "pron": "ڤايَبِل"
     },
     {
      "es": "vice",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "نائب (بادئة)",
      "ex": "He was promoted to vice president.",
      "a": "vice",
-     "s": "he-was-promoted-to-vice-president"
+     "s": "he-was-promoted-to-vice-president",
+     "pron": "ڤايس"
     },
     {
      "es": "vicious",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "شرس (عنيف)",
      "ex": "The dog gave a vicious bark.",
      "a": "vicious",
-     "s": "the-dog-gave-a-vicious-bark"
+     "s": "the-dog-gave-a-vicious-bark",
+     "pron": "ڤِشِس"
     },
     {
      "es": "villager",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "قروي",
      "ex": "Villagers gathered at the well.",
      "a": "villager",
-     "s": "villagers-gathered-at-the-well"
+     "s": "villagers-gathered-at-the-well",
+     "pron": "ڤِلِجَر"
     },
     {
      "es": "virgin",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "عذراء",
      "ex": "The painting shows a virgin with a child.",
      "a": "virgin",
-     "s": "the-painting-shows-a-virgin-with-a-child"
+     "s": "the-painting-shows-a-virgin-with-a-child",
+     "pron": "ڤِرجِن"
     },
     {
      "es": "vow",
-     "pos": "تعبير",
+     "pos": "فعل",
      "ar": "يتعهد",
      "ex": "He vowed never to return.",
      "a": "vow",
@@ -4092,7 +4473,7 @@
     },
     {
      "es": "warehouse",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "مخزن",
      "ex": "The goods are stored in a warehouse.",
      "a": "warehouse",
@@ -4101,7 +4482,7 @@
     },
     {
      "es": "weed",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "حشيشة ضارة",
      "ex": "She pulled the weeds from the garden.",
      "a": "weed",
@@ -4110,23 +4491,25 @@
     },
     {
      "es": "wholly",
-     "pos": "تعبير",
+     "pos": "ظرف",
      "ar": "بالكامل",
      "ex": "I am wholly responsible for the mistake.",
      "a": "wholly",
-     "s": "i-am-wholly-responsible-for-the-mistake"
+     "s": "i-am-wholly-responsible-for-the-mistake",
+     "pron": "هولي"
     },
     {
      "es": "wicked",
-     "pos": "تعبير",
+     "pos": "صفة",
      "ar": "شرير",
      "ex": "The wicked stepmother appears in the story.",
      "a": "wicked",
-     "s": "the-wicked-stepmother-appears-in-the-story"
+     "s": "the-wicked-stepmother-appears-in-the-story",
+     "pron": "وِكِد"
     },
     {
      "es": "wilderness",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "برية (قفر)",
      "ex": "They walked for days in the wilderness.",
      "a": "wilderness",
@@ -4135,7 +4518,7 @@
     },
     {
      "es": "withdrawal",
-     "pos": "تعبير",
+     "pos": "اسم",
      "ar": "سحب (انسحاب)",
      "ex": "The withdrawal of troops began in March.",
      "a": "withdrawal",
