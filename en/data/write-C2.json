@@ -1,0 +1,53 @@
+[
+{
+"id": "en-w-c2-essay",
+"title": "اكتب مقال جدلي C2",
+"intro": "اكتب مقال (٢٥٠–٣٠٠ كلمة): «حرية التعبير تشمل الحق في أن تُنسى». خد موقف وتعامل مع التعارض بين حقين.",
+"lv": "C2",
+"model": [
+["Is there a right to be forgotten? The question is usually posed as a conflict between privacy and free expression, but that framing hides the more difficult issue: power over the past. A person who cannot escape an old record is not merely embarrassed; they are governed by a version of themselves that no longer exists. In a world where search results function as a permanent public memory, the absence of a remedy is itself a policy choice, and it favours those who can afford reputation management. The strongest objection is that deleting information lets the powerful rewrite history. This is a real danger, and it is precisely why the right should be narrow and procedural rather than broad and discretionary. A workable version applies to private individuals, to information that is no longer relevant, and only where the public interest is not decisive. Courts, not platforms, should weigh those conditions. What should not happen is the current arrangement, in which the decision is made by an algorithm optimising for engagement and the affected person has no route to argue. Freedom of expression is not weakened by a procedure that asks why a piece of information should remain the first thing a stranger learns about someone. It is strengthened, because a right that protects only the comfortable is not a right at all.", "هل فيه حق إنك تتنسى؟ السؤال بيتطرح عادة كصراع بين الخصوصية وحرية التعبير، بس التأطير ده بيخفي المشكلة الأصعب: السلطة على الماضي. الشخص اللي مش قادر يهرب من سجل قديم مش بس بيتبهدل؛ هو محكوم بنسخة من نفسه مبقتش موجودة. في عالم نتايج البحث فيه بتشتغل كذاكرة عامة دائمة، غياب العلاج نفسه قرار سياسة، وبيخدم اللي يقدر يدفع لإدارة السمعة. أقوى اعتراض إن الحذف بيسمح للأقوياء بإعادة كتابة التاريخ. ده خطر حقيقي، وهو بالظبط السبب إن الحق لازم يكون ضيق وإجرائي مش واسع وتقديري. النسخة القابلة للتطبيق بتخص الأفراد العاديين، ومعلومة مبقتش ذات صلة، وبس لما المصلحة العامة مش حاسمة. المحاكم، مش المنصات، هي اللي توزن الشروط دي. اللي مش لازم يحصل هو الوضع الحالي، اللي القرار فيه بيتاخد بألجوريثم بيحسّن التفاعل، والشخص المتأثر مالوش طريق يجادل. حرية التعبير مش بتضعف بإجراء بيسأل ليه معلومة معينة تفضل أول حاجة غريب يعرفها عن حد. بالعكس بتتقوى، لأن الحق اللي بيحمي المرتاحين بس مش حق أصلًا."]
+],
+"checks": [
+"أعدت تأطير السؤال بدل ما أقبل الصياغة الجاهزة.",
+"عرضت أقوى اعتراض ورديت عليه بشرط عملي.",
+"حددت معايير قابلة للتطبيق (أفراد، عدم الصلة، المصلحة العامة).",
+"ذكرت من بيقرر (محاكم مش منصات).",
+"خاتمة بتقلب التوقع (الحرية بتتقوى مش بتضعف).",
+"لغة دقيقة بدون مبالغة، والطول في الحدود."
+]
+},
+{
+"id": "en-w-c2-speech",
+"title": "اكتب كلمة قصيرة",
+"intro": "اكتب كلمة (٢٠٠–٢٥٠ كلمة) لفريق في نهاية مشروع صعب: ماذا تحقق، ماذا تعلمنا، وماذا بعد.",
+"lv": "C2",
+"model": [
+["We shipped it. Not on the date we first promised, and not with every feature we designed, but the thing works and the people who use it trust it. I want to be precise about what that cost, because a vague thank-you is a way of not looking at it. Three of you worked through a holiday. Two of you rebuilt something you had already finished, because I changed my mind about the scope. That was my decision, and the delay was its price. So here is what I think we learned, and I would rather say it plainly than dress it up. We are good at solving hard problems and bad at saying no early. Our estimates were optimistic not because we were careless but because we were negotiating with ourselves instead of with reality. Next time we will write down what we are not building before we write down what we are. Tonight is not for lessons, though. It is for the fact that a year ago this did not exist and now it does, and that is because of the people in this room.", "إحنا سلّمنا. مش في التاريخ اللي وعدنا بيه أول مرة، ومش بكل خصيصة صممناها، بس الحاجة شغالة والناس اللي بتستخدمها بتثق فيها. عايز أكون دقيق في تكلفة ده، لأن شكر غامض هو طريقة إننا منبصّش. تلاتة منكم اشتغلوا في أجازة. اتنين أعادوا بناء حاجة كانوا خلصوها، لأني غيّرت رأيي في النطاق. ده كان قراري، والتأخير كان تمنه. فده اللي أعتقد إننا اتعلمناه، وأفضل أقوله بصراحة بدل ما أزوقه. إحنا كويسين في حل المشاكل الصعبة وضعاف في قول «لأ» بدري. تقديراتنا كانت متفائلة مش لأننا مهملين، لكن لأننا كنا بنتفاوض مع نفسنا بدل ما نتفاوض مع الواقع. المرة الجاية هنكتب إيه اللي مش هنعمله قبل ما نكتب إيه اللي هنعمله. الليلة مش للدروس. الليلة للحقيقة إن الحاجة دي من سنة مكانتش موجودة ودلوقتي موجودة، وده بفضل الناس اللي في الأوضة دي."]
+],
+"checks": [
+"اعتراف محدد بالتكلفة (مين اشتغل في الأجازة، مين أعاد الشغل).",
+"تحمل مسؤولية القرار (ده كان قراري).",
+"درس واحد واضح بدل قائمة دروس.",
+"تحول في النبرة في النهاية بدون مبالغة.",
+"جمل قصيرة ووقفات طبيعية للكلام المسموع.",
+"مفيش شكر عام غامض."
+]
+},
+{
+"id": "en-w-c2-report",
+"title": "اكتب تقرير بسيناريوهات",
+"intro": "اكتب تقرير (٢٠٠–٢٥٠ كلمة) بسيناريوهات لموقف فيه عدم يقين: السؤال، السيناريوهات، والمؤشرات اللي تراقبها.",
+"lv": "C2",
+"model": [
+["Scenario note: demand for the evening course. Question. Should we add a third weekly group next term? The decision cannot be settled by past data alone, because the last two terms included a discounted offer that has now ended. Three scenarios. Base case (most likely): demand falls by ten percent after the discount ends, which fills two groups comfortably. Upside: demand holds, in which case two groups leave about fifteen students on a waiting list. Downside: demand falls by thirty percent, and a third group would run at half capacity. Recommendation. Do not open a third group before the first two are full. Instead, hold a waiting list, and release a third group only if twenty-five students are registered four weeks before the start. Indicators to watch. Weekly registration rate against the same week last term, the share of students renewing, and the number of enquiries that mention price. Review point. Four weeks before term, and again two weeks before, when the final decision is either taken or dropped.", "مذكرة سيناريوهات: الطلب على الكورس المسائي. السؤال. نضيف جروب تالت أسبوعي الترم الجاي؟ القرار مش هيتحسم من بيانات الماضي لوحدها، لأن الترمين اللي فاتوا كان فيهم عرض خصم انتهى دلوقتي. تلات سيناريوهات. السيناريو الأساسي (الأرجح): الطلب يقل ١٠٪ بعد انتهاء الخصم، وده بيملا جروبين براحة. السيناريو الأعلى: الطلب يفضل، وفي الحالة دي جروبين هيسيبوا حوالي ١٥ طالب في قائمة انتظار. السيناريو الأوطى: الطلب يقل ٣٠٪، والجروب التالت هيشتغل بنص السعة. التوصية. منفتحش جروب تالت قبل ما الأولين يتملوا. بدل كده، نحتفظ بقائمة انتظار، ونفتح الجروب التالت بس لو ٢٥ طالب سجلوا قبل البداية بأربع أسابيع. المؤشرات المطلوب مراقبتها. معدل التسجيل الأسبوعي مقابل نفس الأسبوع من الترم اللي فات، ونسبة الطلبة اللي بيجددوا، وعدد الاستفسارات اللي بتذكر السعر. نقطة المراجعة. أربع أسابيع قبل الترم، ومرة تانية قبل الترم بأسبوعين، وقت ما القرار يتاخد أو يتلغى."]
+],
+"checks": [
+"السؤال محدد وقابل للقرار.",
+"ذكرت لماذا البيانات السابقة غير كافية (انتهاء الخصم).",
+"ثلاثة سيناريوهات باحتمالات وأرقام.",
+"التوصية مشروطة بمؤشر واضح (٢٥ مسجل قبل ٤ أسابيع).",
+"مؤشرات مراقبة محددة وقابلة للقياس.",
+"نقطة مراجعة بتاريخين."
+]
+}
+]

@@ -1,0 +1,44 @@
+[
+{
+"id": "en-r-c2-freedom",
+"title": "الحرية والاختيار",
+"intro": "نص فلسفي مبسط. اقراه ببطء — الحجة مبنية على تعريفات.",
+"lv": "C2",
+"text": "The claim that we are free because we can do what we want is either trivial or false, depending on what \"want\" means. If wanting is simply the state we happen to be in, then freedom describes nothing more than the absence of an obstacle, and a river is free to flow. If wanting is something we can examine and revise, then freedom is not a starting condition but a capacity, and capacities can be developed or neglected. This distinction has practical consequences. It explains why people can be unfree without chains: an addiction, a fear, or a habit of deferring to others can constrain choice as effectively as a wall. It also explains why education is not merely instrumental. Learning to see one's own preferences as objects of judgement is precisely the practice of the capacity in question. The uncomfortable implication is that freedom is a task rather than a possession, and that most of us exercise it less than we assume.",
+"gloss": [["trivial", "تافه/بديهي"], ["revise", "تراجع/تعدّل"], ["instrumental", "وسيلة لغاية"], ["deferring to", "بتقديم رأي غيرك على رأيك"]],
+"qs": [
+{"q": "ادعاء «إحنا أحرار لأننا بنعمل اللي عايزينه» بيتوصف إزاي؟", "opts": ["إما تافه أو غلط حسب معنى «عايزين»", "صح دايمًا", "غلط دايمًا"], "why": "«either trivial or false, depending on what want means»."},
+{"q": "الحرية في المعنى التاني إيه؟", "opts": ["قدرة قابلة للتطوير أو الإهمال", "غياب العوائق بس", "حالة ثابتة"], "why": "«freedom is not a starting condition but a capacity»."},
+{"q": "ليه التعليم مش مجرد وسيلة؟", "opts": ["لأنه تمرين على الحكم على رغباتك", "لأنه بيجيب فلوس", "لأنه إجباري"], "why": "«Learning to see one's own preferences as objects of judgement»."},
+{"q": "الاستنتاج المقلق إيه؟", "opts": ["الحرية مهمة مش ملكية", "الحرية مستحيلة", "الحرية ملكية دائمة"], "why": "«freedom is a task rather than a possession»."}
+]
+},
+{
+"id": "en-r-c2-rhetoric",
+"title": "تحليل خطاب",
+"intro": "مقطع من خطاب سياسي مع تحليل لأساليبه. ركّز على الوسائل البلاغية.",
+"lv": "C2",
+"text": "The speaker began with a list of three: hospitals, schools, and the roads between them. The list is doing work beyond information. Three items create a rhythm that a fourth would break, and the third item, the roads, quietly connects two institutions that are otherwise separate. Note the absence of numbers in the first two minutes; numbers invite checking, and the opening is designed to invite agreement instead. When figures finally appear, they are relative (\"twice what it was\") rather than absolute, which is persuasive and almost impossible to verify from the speech alone. The most effective move comes at the end: the speaker concedes a genuine weakness in the policy, and the concession makes the rest of the speech seem tested rather than sold. A listener who wants to resist the argument must resist the rhythm, the sequencing, and the honesty, not merely the facts. That is a great deal of work, which is precisely why the technique is used.",
+"gloss": [["rhythm", "إيقاع"], ["absolute", "مطلق (رقم كامل)"], ["concedes", "يعترف"], ["sold", "بيتباع/بيتسوّق"]],
+"qs": [
+{"q": "القائمة الثلاثية بتعمل إيه غير المعلومة؟", "opts": ["بتخلق إيقاع وبتوصل بين مؤسستين", "بتوفر وقت", "بتخفي الحقائق"], "why": "«Three items create a rhythm … the roads, quietly connects two institutions»."},
+{"q": "ليه الأرقام غايبة في الأول؟", "opts": ["الأرقام بتدعو للتحقق والبداية عايزة موافقة", "لأن مفيش أرقام", "لأن الجمهور مش بيفهم"], "why": "«numbers invite checking, and the opening is designed to invite agreement»."},
+{"q": "الحركة الأقوى في الخطاب إيه؟", "opts": ["الاعتراف بضعف حقيقي", "الختام العالي", "التكرار"], "why": "«the speaker concedes a genuine weakness … makes the rest seem tested»."},
+{"q": "«tested rather than sold» معناها إيه؟", "opts": ["مُختبر مش مسوّق", "مُختبر ومُباع", "مسوّق بس"], "why": "الاعتراف بيخلي الخطاب يبان مُختبَر مش دعائي."}
+]
+},
+{
+"id": "en-r-c2-uncertainty",
+"title": "عدم اليقين في النماذج",
+"intro": "نص علمي عن كيفية تعامل الباحثين مع عدم اليقين.",
+"lv": "C2",
+"text": "A model that gives a single number and no range is making a claim it cannot support. In climate science, economics and medicine alike, the honest output of a model is a distribution, and the most useful part of that distribution is often its tail: the unlikely case that would be catastrophic. Yet tails are exactly what public communication omits, because a probability of one in a thousand sounds like reassurance while carrying almost no information about consequence. The result is a systematic mismatch. Experts describe uncertainty as a shape; audiences receive it as a level. This is not primarily a failure of public understanding. It is a failure of translation: the information exists, but the format in which it is published strips out the part that matters. The practical fix is unglamorous. Publish ranges, name the assumptions, and state the consequence of being wrong in plain language. None of this resolves the underlying uncertainty, but it restores the reader's ability to judge, which is the only thing that was ever on offer.",
+"gloss": [["distribution", "توزيع احتمالي"], ["tail", "ذيل التوزيع (الحالة النادرة)"], ["mismatch", "عدم تطابق"], ["unglamorous", "غير لامع/عملي"]],
+"qs": [
+{"q": "الموديل اللي بيدي رقم واحد بيعمل إيه؟", "opts": ["بيدعي حاجة مش قادر يدعمها", "بيدي إجابة دقيقة", "بيقلل التكلفة"], "why": "«making a claim it cannot support»."},
+{"q": "ليه الذيل (الحالة النادرة) مهم؟", "opts": ["لأنه ممكن يكون كارثي", "لأنه الأكثر احتمالًا", "لأنه سهل الشرح"], "why": "«the unlikely case that would be catastrophic»."},
+{"q": "المشكلة الأساسية بتوصف إزاي؟", "opts": ["مشكلة ترجمة مش فهم", "فشل الجمهور", "غياب البيانات"], "why": "«This is not primarily a failure of public understanding. It is a failure of translation»."},
+{"q": "الحل العملي؟", "opts": ["نطاقات + افتراضات + نتيجة الخطأ بلغة واضحة", "أرقام أدق", "عدم نشر النتائج"], "why": "«Publish ranges, name the assumptions, and state the consequence of being wrong»."}
+]
+}
+]

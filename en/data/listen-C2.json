@@ -1,0 +1,91 @@
+[
+{
+"id": "en-l-c2-ads",
+"title": "مناظرة: حظر الإعلانات المموّلة",
+"intro": "مناظرة إذاعية. اسمع الحجتين والردود، وركّز على الفروق المنطقية.",
+"lv": "C2",
+"lines": [
+{"en": "My position is that paid political advertising on social platforms should be banned outright, not merely labelled.", "ar": "موقفي إن الإعلانات السياسية المدفوعة على منصات التواصل لازم تتحظر بالكامل، مش تتحط عليها لافتة بس."},
+{"en": "And my objection is that you are treating a symptom while claiming to cure the disease.", "ar": "واعتراضي إنك بتعالج عَرَض وبتقول إنك بتشفي المرض."},
+{"en": "The disease, as you put it, is the purchase of attention without accountability for what that attention produces.", "ar": "المرض، زي ما بتقول، هو شراء الانتباه بدون مسؤولية عن اللي الانتباه ده بينتجه."},
+{"en": "But banning paid ads does not remove the incentive; it pushes spending into channels nobody can audit, including influencers and encrypted groups.", "ar": "بس حظر الإعلانات المدفوعة مش بيشيل الدافع؛ بينقل الإنفاق لقنوات محدش يقدر يراجعها، منها المؤثرين والجروبات المشفرة."},
+{"en": "That is an argument for regulating those channels too, not for preserving the most industrialised form of manipulation.", "ar": "دي حجة لتنظيم القنوات دي كمان، مش للحفاظ على أكتر شكل صناعي من التلاعب."},
+{"en": "You are also assuming that voters cannot evaluate a labelled advertisement. That assumption is itself patronising.", "ar": "إنت كمان بتفترض إن الناخبين مش قادرين يقيّموا إعلان مكتوب عليه مصدره. الافتراض ده في حد ذاته استعلاء."},
+{"en": "I am assuming that no one can evaluate a thousand targeted variants of the same claim, which is what the technology delivers.", "ar": "أنا بفترض إن محدش يقدر يقيّم ألف نسخة موجهة من نفس الادعاء، وده اللي التقنية بتقدمه."},
+{"en": "On that point, at least, we agree. The question is whether a ban is proportionate.", "ar": "في النقطة دي على الأقل، إحنا متفقين. السؤال إذا كان الحظر متناسب ولا لأ."}
+],
+"qs": [
+{"q": "الموقف الأول بيطالب بإيه؟", "opts": ["حظر كامل للإعلانات السياسية المدفوعة", "لافتة توضيح على الإعلانات", "تنظيم المؤثرين بس"], "why": "«should be banned outright, not merely labelled»."},
+{"q": "اعتراض المتحدث التاني إيه؟", "opts": ["الحظر بينقل الإنفاق لقنوات غير قابلة للمراجعة", "الحظر مكلف", "الإعلانات مفيدة"], "why": "«it pushes spending into channels nobody can audit»."},
+{"q": "رد المتحدث الأول على الاعتراض؟", "opts": ["دي حجة لتنظيم القنوات دي كمان", "الاعتراض غلط", "مفيش مشكلة أصلًا"], "why": "«an argument for regulating those channels too»."},
+{"q": "على أنهي نقطة اتفقوا؟", "opts": ["إن محدش يقدر يقيّم ألف نسخة موجهة", "إن الحظر ضروري", "إن الناخبين أغبياء"], "why": "«On that point, at least, we agree» بعد جملة النسخ الموجهة."}
+]
+},
+{
+"id": "en-l-c2-language",
+"title": "محاضرة: اللغة والهوية",
+"intro": "مقطع من محاضرة في علم اللغة الاجتماعي. ركّز على التمييز بين المفاهيم.",
+"lv": "C2",
+"lines": [
+{"en": "It is often said that a language is a worldview. The claim is attractive and, taken literally, false.", "ar": "بيتقال كتير إن اللغة هي نظرة للعالم. الادعاء جاذب، ومأخوذ حرفيًا، غلط."},
+{"en": "What is defensible is weaker and more interesting: a language makes certain distinctions easy to make and others easy to ignore.", "ar": "اللي يمكن الدفاع عنه أضعف وأكثر تشويقًا: اللغة بتخلي بعض الفروق سهلة، وفروق تانية سهلة التجاهل."},
+{"en": "Could you give an example that is not the usual one about snow?", "ar": "تقدر تدينا مثال غير المثال المعتاد عن التلج؟"},
+{"en": "Certainly. Languages that require you to mark whether you witnessed an event force speakers to attend to evidence every time they speak.", "ar": "أكيد. اللغات اللي بتفرض عليك تحدد إذا كنت شاهدت الحدث بتجبر المتكلم ينتبه للأدلة كل مرة يتكلم."},
+{"en": "Does that make the speakers more careful thinkers?", "ar": "ده بيخلي المتكلمين مفكرين أدق؟"},
+{"en": "Not necessarily. It makes a certain kind of caution habitual in speech, which is not the same thing as scepticism in thought.", "ar": "مش بالضرورة. بيخلي نوع من الحذر عادة في الكلام، وده مش نفس الشك في التفكير."},
+{"en": "So the strong version of the claim fails, but something survives.", "ar": "يعني النسخة القوية من الادعاء بتفشل، بس فيه حاجة بتفضل."},
+{"en": "Something survives, and it is enough to make language policy a serious matter rather than a sentimental one.", "ar": "فيه حاجة بتفضل، وهي كافية تخلي سياسة اللغة موضوع جدي مش عاطفي."}
+],
+"qs": [
+{"q": "رأي المحاضر في «اللغة نظرة للعالم»؟", "opts": ["جاذب بس غلط لو أخذناه حرفيًا", "صح تمامًا", "مش مفهوم"], "why": "«taken literally, false»."},
+{"q": "النسخة اللي بيدافع عنها إيه؟", "opts": ["اللغة بتسهّل فروق وتسهّل تجاهل غيرها", "اللغة بتحدد التفكير بالكامل", "اللغة مجرد أداة"], "why": "«makes certain distinctions easy to make and others easy to ignore»."},
+{"q": "مثال الأدلة (evidentiality) بيثبت إيه؟", "opts": ["حذر عادة في الكلام مش شك في التفكير", "إن المتكلمين أشك", "إن اللغات دي أقدم"], "why": "«caution habitual in speech, which is not the same thing as scepticism in thought»."},
+{"q": "النتيجة العملية؟", "opts": ["سياسة اللغة موضوع جدي مش عاطفي", "تغيير اللغات", "اللغة مش مهمة"], "why": "«enough to make language policy a serious matter rather than a sentimental one»."}
+]
+},
+{
+"id": "en-l-c2-translator",
+"title": "مقابلة مع مترجم",
+"intro": "مترجم أدبي بيتكلم عن الخيانة والأمانة في الترجمة.",
+"lv": "C2",
+"lines": [
+{"en": "People ask whether I feel I am betraying the original. I tell them translation is a series of decisions, not a single act of loyalty.", "ar": "الناس بتسألني إذا كنت حاسس إني بخون الأصل. بقوللهم الترجمة سلسلة قرارات، مش فعل وفاء واحد."},
+{"en": "Which decision is the hardest?", "ar": "أنهي قرار أصعب؟"},
+{"en": "Whether to reproduce the effect or the words. A joke that lands in one language often dies in another, and a literal rendering kills the scene.", "ar": "إذا أعيد إنتاج الأثر ولا الكلمات. نكتة بتشتغل في لغة بتموت في لغة تانية، والترجمة الحرفية بتقتل المشهد."},
+{"en": "So you rewrite?", "ar": "يعني بتعيد الكتابة؟"},
+{"en": "I rewrite locally, then declare it in the notes. The reader deserves to know where the translator's hand is.", "ar": "بعيد الكتابة محليًا، وبعدين بصرّح بها في الهوامش. القارئ يستحق يعرف فين إيد المترجم."},
+{"en": "Is there a limit to that freedom?", "ar": "فيه حد للحرية دي؟"},
+{"en": "Yes: you may not make the author say something they argued against. Stylistic freedom is broad; intellectual freedom is not.", "ar": "أيوه: مينفعش تخلي المؤلف يقول حاجة كان ضدها. الحرية الأسلوبية واسعة؛ الفكرية مش كذلك."},
+{"en": "And if the author is dead and cannot object?", "ar": "ولو المؤلف ميت ومش قادر يعترض؟"},
+{"en": "Then the text becomes the authority, which is a heavier responsibility, not a lighter one.", "ar": "ساعتها النص نفسه يبقى المرجع، ودي مسؤولية أتقل مش أخف."}
+],
+"qs": [
+{"q": "المترجم بيشوف الترجمة إيه؟", "opts": ["سلسلة قرارات", "فعل وفاء واحد", "خيانة دايماً"], "why": "«translation is a series of decisions, not a single act of loyalty»."},
+{"q": "أصعب قرار إيه؟", "opts": ["إعادة إنتاج الأثر ولا الكلمات", "اختيار الناشر", "طول الهوامش"], "why": "«Whether to reproduce the effect or the words»."},
+{"q": "حد الحرية عنده إيه؟", "opts": ["مينفعش تخلي المؤلف يقول عكس رأيه", "مينفعش تغيّر الأسلوب", "مينفعش تكتب هوامش"], "why": "«you may not make the author say something they argued against»."},
+{"q": "«the text becomes the authority» معناها إيه؟", "opts": ["النص هو المرجع والمسؤولية أتقل", "النص مش مهم", "المترجم حر تمامًا"], "why": "«a heavier responsibility, not a lighter one»."}
+]
+},
+{
+"id": "en-l-c2-smartcity",
+"title": "المدن الذكية والخصوصية",
+"intro": "نقاش بين مهندس ومسؤولة خصوصية عن بيانات المدينة.",
+"lv": "C2",
+"lines": [
+{"en": "The sensors cut water losses by a third. That is not a marginal improvement; it is the difference between a functioning network and a failing one.", "ar": "الحساسات قللت فاقد المياه بالتلت. ده مش تحسين هامشي؛ ده الفرق بين شبكة شغالة وشبكة بتفشل."},
+{"en": "I do not dispute the benefit. I dispute that the benefit requires continuous individual-level data.", "ar": "أنا مش بجادل في الفايدة. بجادل إن الفايدة مش محتاجة بيانات فردية مستمرة."},
+{"en": "The system needs granularity to locate a leak quickly.", "ar": "النظام محتاج تفصيل عشان يحدد مكان التسريب بسرعة."},
+{"en": "Granularity in space is not the same as granularity in persons. You can locate a leak in a building without identifying who showers at six.", "ar": "التفصيل المكاني مش زي التفصيل في الأشخاص. تقدر تحدد تسريب في مبنى بدون ما تعرف مين بيستحمى الساعة ستة."},
+{"en": "In practice, the two get entangled in the same feed.", "ar": "عمليًا، الاتنين بيتلخبطوا في نفس مصدر البيانات."},
+{"en": "Then that is an engineering problem to solve, not a justification for collecting more than you need.", "ar": "يبقى دي مشكلة هندسية تتحل، مش مبرر لتجميع أكتر من اللي محتاجه."},
+{"en": "I can accept a principle of minimum necessary data, provided it does not become a veto on every project.", "ar": "أقدر أقبل مبدأ الحد الأدنى من البيانات اللازمة، بشرط ما يبقاش فيتو على كل مشروع."},
+{"en": "A principle with a documented test is not a veto; it is a filter.", "ar": "مبدأ باختبار موثّق مش فيتو؛ هو فلتر."}
+],
+"qs": [
+{"q": "المهندس بيقول إيه عن الحساسات؟", "opts": ["قللت فاقد المياه بالتلت", "قللته ١٠٪", "مش مفيدة"], "why": "«cut water losses by a third»."},
+{"q": "اعتراض مسؤولة الخصوصية إيه؟", "opts": ["الفايدة مش محتاجة بيانات فردية مستمرة", "التكلفة عالية", "الحساسات مش دقيقة"], "why": "«the benefit requires continuous individual-level data» — وهي بتنكر الضرورة."},
+{"q": "الفرق اللي بتعمله إيه؟", "opts": ["التفصيل المكاني مش زي تفصيل الأشخاص", "البيانات مش مهمة", "المياه مش مشكلة"], "why": "«Granularity in space is not the same as granularity in persons»."},
+{"q": "«A principle with a documented test is a filter, not a veto» معناها إيه؟", "opts": ["مبدأ باختبار واضح بينقّي المشاريع مش بيرفضها كلها", "المبدأ بيرفض كل مشروع", "المبدأ مش محتاج اختبار"], "why": "«filter» بينقّي، و«veto» بيرفض."}
+]
+}
+]

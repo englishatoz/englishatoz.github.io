@@ -1,0 +1,20 @@
+{
+"lv": "C2",
+"qs": [
+{"t": "g", "q": "«___ of the two proposals is workable.»", "opts": ["Neither", "Either", "None"], "why": "مع طرفين بنستخدم neither/either، و«none» لأكتر من اتنين."},
+{"t": "g", "q": "«The committee, ___ members disagreed, postponed the vote.»", "opts": ["whose", "which", "who"], "why": "الملكية في الوصل: whose members."},
+{"t": "g", "q": "«It is essential that every report ___ reviewed before release.»", "opts": ["be", "is", "will be"], "why": "بعد essential that بنستخدم الصيغة الشرطية be (subjunctive)."},
+{"t": "g", "q": "«Hardly ___ the meeting begun when the power failed.»", "opts": ["had", "has", "did"], "why": "بعد Hardly في البداية بنقلب: Hardly had the meeting begun…"},
+{"t": "g", "q": "«The results, ___ were published last week, contradict the earlier study.»", "opts": ["which", "that", "what"], "why": "وصل غير محدد بياخد which بين فاصلتين."},
+{"t": "g", "q": "«Were the funding ___ , the project would continue.»", "opts": ["available", "availability", "available it"], "why": "شرط مقلوب: Were the funding available = If the funding were available."},
+{"t": "v", "q": "«a moot point» معناها إيه؟", "opts": ["نقطة اختلفوا فيها/مبقتش ذات صلة", "نقطة واضحة", "نقطة محسومة"], "why": "«moot» = محل جدل أو فقدت صلاحيتها."},
+{"t": "v", "q": "«to table a proposal» في الإنجليزية البريطانية معناها إيه؟", "opts": ["يقدّم اقتراحًا للنقاش", "يأجّله", "يلغيه"], "why": "في البريطاني «table» = يقدّم. في الأمريكي معناها يأجّل — فرق مهم."},
+{"t": "v", "q": "«the upshot» معناها إيه؟", "opts": ["النتيجة النهائية", "المقدمة", "الاعتراض"], "why": "«upshot» = المحصلة/النتيجة."},
+{"t": "v", "q": "«to hedge one's bets» معناها إيه؟", "opts": ["يوزّع مخاطره", "يراهن بكل حاجة", "يمتنع عن القرار"], "why": "«hedge bets» = يقلل المخاطرة بتوزيع الرهان."},
+{"t": "r", "q": "«The intervention reduced mortality but the confidence interval crosses zero.» — معنى ده إيه؟", "opts": ["التأثير ممكن يكون صفر إحصائيًا", "التأثير مؤكد", "الدراسة فاشلة"], "why": "فترة ثقة بتعدي الصفر = الأثر الإحصائي مش مؤكد."},
+{"t": "r", "q": "«The author's concession weakens the argument's force but strengthens its credibility.» — إزاي؟", "opts": ["بيقلل قوة الحجة وبيزيد مصداقيتها", "بيزود القوة والمصداقية", "بيقلل الاتنين"], "why": "«weakens … but strengthens» — تناقض ظاهري مقصود."},
+{"t": "r", "q": "«Absent a change in policy, the trend will continue.» — معنى absent هنا؟", "opts": ["في غياب", "بسبب", "رغم"], "why": "«absent» في الاستخدام الرسمي = في غياب."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-c2-1", "text": "The claim is attractive and, taken literally, false.", "opts": ["The claim is attractive and, taken literally, false.", "The claim is attractive and, taken lightly, false.", "The claim is attractive and, taken literally, true."], "why": "«taken literally, false»."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-c2-2", "text": "A right that protects only the comfortable is not a right at all.", "opts": ["A right that protects only the comfortable is not a right at all.", "A right that protects only the comfortable is not a rule at all.", "A right that protects only the wealthy is not a right at all."], "why": "«protects only the comfortable» و«not a right at all»."}
+]
+}

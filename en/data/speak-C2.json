@@ -1,0 +1,122 @@
+[
+{
+"id": "en-s-c2-debate",
+"title": "تفنيد حجة",
+"intro": "جمل تفكك حجة الخصم بمنطق: تسمّي الافتراض، تطلب الدليل، وتعرض البديل.",
+"lv": "C2",
+"phrases": [
+{"en": "Your conclusion follows only if we accept an assumption you have not defended: that faster always means better.", "ar": "نتيجتك مبنية بس لو قبلنا افتراض ما دافعتش عنه: إن الأسرع دايمًا أحسن.", "tip": "«follows only if» بتكشف الافتراض المخفي."},
+{"en": "That is a correlation presented as a cause.", "ar": "ده ارتباط بيتقدم كأنه سببية.", "tip": "تمييز منطقي أساسي في أي مناظرة."},
+{"en": "What evidence would change your mind?", "ar": "أنهي دليل يغيّر رأيك؟", "tip": "سؤال قوي بيكشف إذا كان الموقف قابل للاختبار."},
+{"en": "I accept the first half of your claim and reject the second.", "ar": "أنا بقبل النص الأول من كلامك وبرفض التاني.", "tip": "«accept the first half … reject the second» تفنيد دقيق مش رفض شامل."},
+{"en": "If that were true, we would expect to see the same pattern in the countries that did not adopt the policy.", "ar": "لو ده صح، كنا نتوقع نفس النمط في البلاد اللي ما اتبعتش السياسة.", "tip": "اختبار مضاد (counterfactual) بيفضح السببية الضعيفة."},
+{"en": "My alternative explains the same facts with fewer assumptions.", "ar": "بديلي بيفسر نفس الحقائق بافتراضات أقل.", "tip": "معيار البساطة التفسيرية — حجة قوية."}
+],
+"tips": [
+"قبل ما ترد، لخص حجة الخصم بشكل أقوى مما قالها، وبعدين رد.",
+"اسأل عن الدليل والافتراض، مش عن النية.",
+"لو خصمك محق في جزء، قوله — ده بيقوي باقي حجتك."
+],
+"qs": [
+{"q": "«That is a correlation presented as a cause» بتنتقد إيه؟", "opts": ["خلط الارتباط بالسببية", "ضعف الأرقام", "طول الكلام"], "why": "التمييز بين الارتباط والسببية أساس التفنيد."},
+{"q": "أقوى سؤال للخصم إيه؟", "opts": ["What evidence would change your mind?", "Why are you wrong?", "Do you agree with me?"], "why": "سؤال الدليل بيكشف قابلية الموقف للاختبار."},
+{"q": "«fewer assumptions» معناها إيه؟", "opts": ["تفسير أبسط بافتراضات أقل", "تفسير أطول", "تفسير بدون دليل"], "why": "معيار البساطة: نفس الحقائق بافتراضات أقل."}
+]
+},
+{
+"id": "en-s-c2-change",
+"title": "تقود تغيير مؤسسي",
+"intro": "خطاب قصير لفريق كبير عن تغيير صعب: لماذا الآن، ماذا سيتغير، وماذا لن يتغير.",
+"lv": "C2",
+"phrases": [
+{"en": "I want to be direct about why we are doing this now, and equally direct about what it costs.", "ar": "عايز أكون صريح ليه بنعمل ده دلوقتي، وصريح بنفس القدر عن تكلفته.", "tip": "«equally direct about what it costs» بتبني مصداقية فورًا."},
+{"en": "The honest answer is that our current model works, and will stop working within two years.", "ar": "الإجابة الصادقة إن نموذجنا الحالي شغال، وهيبطل يشتغل خلال سنتين.", "tip": "«works, and will stop working» بتوضح إن التغيير مش بسبب فشل."},
+{"en": "Three things will change; two will not. Our standards and our promise to clients stay exactly as they are.", "ar": "تلات حاجات هتتغير؛ اتنين لأ. معاييرنا ووعدنا للعملاء هيفضلوا زي ما هما بالظبط.", "tip": "«what will not change» مهم زي «what will change»."},
+{"en": "I will not pretend this is painless. Some roles will change shape, and I will not hide behind the word 'restructuring'.", "ar": "مش هدّعي إن ده بدون ألم. بعض الوظايف هتتغير، ومش هختفي ورا كلمة «إعادة هيكلة».", "tip": "الصراحة في التكلفة بتمنع الشائعات."},
+{"en": "Every team will have a named person to ask, and every question will get an answer within a week.", "ar": "كل فريق هيكون له شخص محدد يسأله، وكل سؤال هياخد رد في خلال أسبوع.", "tip": "«a named person» بتحول الوعود لإجراء."},
+{"en": "Judge us in six months, not on the announcement.", "ar": "احكموا علينا بعد ست شهور، مش على الإعلان.", "tip": "ختام بيحول التركيز من الكلام للنتايج."}
+],
+"tips": [
+"قول «إيه اللي مش هيتغير» — ده بيقلل القلق أكتر من أي وعد.",
+"حدد اسم شخص لكل فريق يسألوه (مش بريد عام).",
+"اربط التغيير بسبب خارجي حقيقي، مش بسبب إداري."
+],
+"qs": [
+{"q": "ليه التغيير دلوقتي؟", "opts": ["النموذج الحالي هيقف عن الشغل خلال سنتين", "النموذج فشل بالفعل", "الإدارة عايزة تغيير"], "why": "«works, and will stop working within two years»."},
+{"q": "إيه اللي مش هيتغير؟", "opts": ["المعايير والوعد للعملاء", "أسماء الوظايف", "هيكل الفرق"], "why": "«Our standards and our promise to clients stay exactly as they are»."},
+{"q": "«I will not hide behind the word restructuring» بتقول إيه؟", "opts": ["هيسمي التكلفة بوضوح", "مفيش تغيير", "التغيير سهل"], "why": "رفض اللغة الإدارية اللي بتخفي الأثر."}
+]
+},
+{
+"id": "en-s-c2-crisis",
+"title": "تتعامل مع أزمة",
+"intro": "تصريح في أزمة (خلل خدمة): الاعتراف، الحقائق، الإجراء، والمتابعة.",
+"lv": "C2",
+"phrases": [
+{"en": "At six this morning, a fault in our payment system affected about nine thousand customers. Here is what we know.", "ar": "الساعة ستة الصبح، خلل في نظام الدفع أثر على حوالي تسعة آلاف عميل. ده اللي نعرفه.", "tip": "«Here is what we know» بتفصل المعلوم عن غير المعلوم."},
+{"en": "We do not yet know the root cause; we will say so when we do rather than speculate.", "ar": "لسه مش عارفين السبب الجذري؛ هنقول لما نعرف بدل ما نُخمّن.", "tip": "رفض التخمين بيبني ثقة أكتر من التوقع."},
+{"en": "Every affected customer has been refunded automatically. No one needs to contact us to claim it.", "ar": "كل عميل متأثر اترجعله المبلغ تلقائيًا. محدش محتاج يتواصل معانا يطالب بيه.", "tip": "«automatically» بتشيل عبء عن العميل."},
+{"en": "We are sorry. That is not a formality; the failure was ours and the inconvenience was yours.", "ar": "إحنا آسفين. ده مش مجاملة؛ الفشل كان مننا والإزعاج كان عليكم.", "tip": "اعتذار بدون شروط أو «لو»."},
+{"en": "At four this afternoon we will publish a short report with the timeline and the changes we are making.", "ar": "الساعة أربعة بعد الضهر هننشر تقرير قصير بالخط الزمني والتغييرات اللي بنعملها.", "tip": "ميعاد محدد للمتابعة بيمنع الفراغ الإعلامي."},
+{"en": "If you are still affected, our line is open and staffed until midnight.", "ar": "لو لسه متأثر، خطنا مفتوح وفيه ناس لحد نص الليل.", "tip": "قناة واضحة للمتأثرين."}
+],
+"tips": [
+"في الأزمة: مين، إيه، إمتى، وإيه الخطوة الجاية — في أول ٣٠ ثانية.",
+"قول اللي مش عارفه بصراحة؛ التخمين بيتحول لخبر كاذب.",
+"ميعاد المتابعة أهم من التفاصيل الكاملة."
+],
+"qs": [
+{"q": "أهم حاجة في أول ٣٠ ثانية؟", "opts": ["مين وإيه وإمتى والخطوة الجاية", "شرح تقني طويل", "اعتذار قانوني"], "why": "التصريح بيبدأ بالوقت والأثر والخطوة."},
+{"q": "ليه مبيخمّنش السبب؟", "opts": ["التخمين بيتحول لخبر كاذب", "لأنه مش مهم", "لأنه سري"], "why": "«we will say so when we do rather than speculate»."},
+{"q": "«That is not a formality» بتضيف إيه؟", "opts": ["اعتذار حقيقي مش شكلي", "اعتذار قانوني", "شرح تقني"], "why": "الجملة بتفصل الاعتذار الحقيقي عن المجاملة."}
+]
+},
+{
+"id": "en-s-c2-contract",
+"title": "تفاوض عقد معقد",
+"intro": "تفاوض على بند في عقد: المخاطرة، الضمانات، والخروج.",
+"lv": "C2",
+"phrases": [
+{"en": "The commercial terms are acceptable; my concern is the liability clause, which is open-ended.", "ar": "الشروط التجارية مقبولة؛ قلقي في بند المسؤولية، وهو مفتوح بلا حد.", "tip": "«open-ended» = بلا سقف/حد."},
+{"en": "We can accept a cap, provided it is proportionate to the contract value.", "ar": "نقدر نقبل سقف، بشرط يكون متناسب مع قيمة العقد.", "tip": "«provided it is proportionate» شرط واضح ومقبول."},
+{"en": "What happens if either side wants to exit after year one?", "ar": "يحصل إيه لو أي طرف عايز يخرج بعد السنة الأولى؟", "tip": "بند الخروج أهم من السعر في العقود الطويلة."},
+{"en": "We would need sixty days' notice and payment for work already delivered.", "ar": "محتاجين إشعار ستين يوم ودفع الشغل اللي اتسلّم بالفعل.", "tip": "«notice» هنا مدة الإشعار."},
+{"en": "I can live with that if the notice period is mutual.", "ar": "أقدر أعيش مع ده لو مدة الإشعار متبادلة.", "tip": "«mutual» = على الطرفين — شرط عدالة أساسي."},
+{"en": "Let us put the disputed points in writing and settle them before signature, not after.", "ar": "خلينا نكتب النقط الخلافية ونحلها قبل التوقيع مش بعده.", "tip": "«before signature, not after» قاعدة تفاوض سليمة."}
+],
+"tips": [
+"افصل الشروط التجارية عن بند المخاطرة؛ الخلط بيبطئ التفاوض.",
+"أي سقف مسؤولية لازم يكون مرتبط بقيمة العقد.",
+"اتفق على بند الخروج وإشعار متبادل قبل التوقيع."
+],
+"qs": [
+{"q": "قلق المتحدث الأساسي إيه؟", "opts": ["بند المسؤولية المفتوح", "السعر", "مدة العقد"], "why": "«my concern is the liability clause, which is open-ended»."},
+{"q": "«proportionate to the contract value» معناها إيه؟", "opts": ["متناسب مع قيمة العقد", "أكبر من قيمة العقد", "ثابت"], "why": "«proportionate» = متناسب."},
+{"q": "شرط قبول بند الخروج؟", "opts": ["إشعار ستين يوم متبادل", "إشعار من طرف واحد", "بدون إشعار"], "why": "«if the notice period is mutual»."}
+]
+},
+{
+"id": "en-s-c2-leadership",
+"title": "مقابلة قيادة C2",
+"intro": "أسئلة عن فلسفة القيادة والقرارات تحت عدم اليقين.",
+"lv": "C2",
+"phrases": [
+{"en": "My view of leadership is unglamorous: it is the design of decisions, not the delivery of speeches.", "ar": "نظرتي للقيادة غير لامعة: هي تصميم القرارات، مش إلقاء الخطب.", "tip": "«unglamorous» بتبني صورة واقعية وواثقة."},
+{"en": "Under uncertainty I optimise for reversibility: small bets, fast feedback, cheap exits.", "ar": "تحت عدم اليقين بحسّن القابلية للتراجع: رهانات صغيرة، تغذية راجعة سريعة، خروج رخيص.", "tip": "«optimise for reversibility» مبدأ إداري واضح."},
+{"en": "The failure mode I watch for in myself is confusing being busy with being effective.", "ar": "نمط الفشل اللي براقبه في نفسي هو الخلط بين الانشغال والفاعلية.", "tip": "«failure mode» بتوضح وعي ذاتي."},
+{"en": "I would rather be told bad news early than good news late.", "ar": "أفضل أسمع خبر وحش بدري عن خبر حلو متأخر.", "tip": "«rather X than Y» بتبني ثقافة صراحة."},
+{"en": "How do you make a decision when the data are incomplete but the deadline is not negotiable?", "ar": "إزاي تاخد قرار والبيانات ناقصة والموعد النهائي غير قابل للتفاوض؟", "tip": "سؤال بيختبر المنهج مش المعلومة."},
+{"en": "What would you want your team to say about you two years from now?", "ar": "تحب فريقك يقول عنك إيه بعد سنتين؟", "tip": "سؤال بيربط الأثر بالعلاقة."}
+],
+"tips": [
+"اربط كل مبدأ بمثال حقيقي قصير.",
+"قول نمط فشلك بصراحة — بيبني مصداقية أكتر من قائمة نجاحات.",
+"اسأل سؤال عن طريقة القرار مش عن المعلومة."
+],
+"qs": [
+{"q": "فلسفة القيادة عنده إيه؟", "opts": ["تصميم القرارات مش الخطابات", "الإلهام بالكلام", "السيطرة الكاملة"], "why": "«the design of decisions, not the delivery of speeches»."},
+{"q": "«optimise for reversibility» معناها إيه؟", "opts": ["تفضيل القرارات اللي تقدر تتراجع عنها", "تفضيل القرارات النهائية", "تجنب القرارات"], "why": "«small bets, fast feedback, cheap exits»."},
+{"q": "«I would rather be told bad news early» بتوضح إيه؟", "opts": ["ثقافة صراحة ومعلومة بدري", "تفضيل الأخبار الحلوة", "تجنب الأخبار"], "why": "«rather … than» بتفضّل الصراحة المبكرة."}
+]
+}
+]
