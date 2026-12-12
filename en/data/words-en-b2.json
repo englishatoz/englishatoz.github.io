@@ -16569,6 +16569,1248 @@
      "exar": "هو اتلوى من الألم."
     }
    ]
+  },
+  {
+   "id": "b2-w-98",
+   "title": "كلمات B2 إضافية · 98",
+   "desc": "20 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "abbreviate",
+     "pos": "فعل",
+     "ar": "يختصر",
+     "ex": "You can abbreviate the word here.",
+     "a": "abbreviate",
+     "s": "you-can-abbreviate-the-word-here",
+     "pron": "أبريڤيِيت",
+     "exar": "تقدر تختصر الكلمة هنا."
+    },
+    {
+     "es": "abound",
+     "pos": "فعل",
+     "ar": "يكثر",
+     "ex": "Fish abound in this river.",
+     "a": "abound",
+     "s": "fish-abound-in-this-river",
+     "pron": "أباوند",
+     "exar": "السمك بيكثر في النهر ده."
+    },
+    {
+     "es": "absolve",
+     "pos": "فعل",
+     "ar": "يبرّئ",
+     "ex": "The court absolved him of blame.",
+     "a": "absolve",
+     "s": "the-court-absolved-him-of-blame",
+     "pron": "أبزولڤ",
+     "exar": "المحكمة برّأته من اللوم."
+    },
+    {
+     "es": "accentuate",
+     "pos": "فعل",
+     "ar": "يبرز",
+     "ex": "The light accentuates the colours.",
+     "a": "accentuate",
+     "s": "the-light-accentuates-the-colours",
+     "pron": "أكسنتشوِيت",
+     "exar": "النور بيبرز الألوان."
+    },
+    {
+     "es": "accrue",
+     "pos": "فعل",
+     "ar": "يتراكم",
+     "ex": "Interest accrues monthly.",
+     "a": "accrue",
+     "s": "interest-accrues-monthly",
+     "pron": "أكرو",
+     "exar": "الفوائد بتتراكم شهريًا."
+    },
+    {
+     "es": "acquaint",
+     "pos": "فعل",
+     "ar": "يعرّف بـ",
+     "ex": "Let me acquaint you with the rules.",
+     "a": "acquaint",
+     "s": "let-me-acquaint-you-with-the-rules",
+     "pron": "أكوينت",
+     "exar": "خليني أعرّفك بالقواعد."
+    },
+    {
+     "es": "adamant",
+     "pos": "صفة",
+     "ar": "مصمم",
+     "ex": "She was adamant about leaving.",
+     "a": "adamant",
+     "s": "she-was-adamant-about-leaving",
+     "pron": "أدمِنت",
+     "exar": "هي كانت مصممة على المشي."
+    },
+    {
+     "es": "adorn",
+     "pos": "فعل",
+     "ar": "يزيّن",
+     "ex": "Flowers adorned the table.",
+     "a": "adorn",
+     "s": "flowers-adorned-the-table",
+     "pron": "أدورن",
+     "exar": "ورد زيّن الترابيزة."
+    },
+    {
+     "es": "afflict",
+     "pos": "فعل",
+     "ar": "يبتلي",
+     "ex": "Drought afflicted the region.",
+     "a": "afflict",
+     "s": "drought-afflicted-the-region",
+     "pron": "أفليكت",
+     "exar": "الجفاف ابتلى المنطقة."
+    },
+    {
+     "es": "aggregate",
+     "pos": "اسم",
+     "ar": "إجمالي",
+     "ex": "The aggregate cost is high.",
+     "a": "aggregate",
+     "s": "the-aggregate-cost-is-high",
+     "pron": "أجريجِيت",
+     "exar": "الإجمالي عالي."
+    },
+    {
+     "es": "agitate",
+     "pos": "فعل",
+     "ar": "يثير",
+     "ex": "The news agitated the crowd.",
+     "a": "agitate",
+     "s": "the-news-agitated-the-crowd",
+     "pron": "أجيتِيت",
+     "exar": "الخبر أثار الزحمة."
+    },
+    {
+     "es": "ail",
+     "pos": "فعل",
+     "ar": "يتوعّك",
+     "ex": "What ails you today?",
+     "a": "ail",
+     "s": "what-ails-you-today",
+     "pron": "إيل",
+     "exar": "إيه اللي متوعّكك النهاردة؟"
+    },
+    {
+     "es": "allot",
+     "pos": "فعل",
+     "ar": "يخصّص",
+     "ex": "Each team was allotted two hours.",
+     "a": "allot",
+     "s": "each-team-was-allotted-two-hours",
+     "pron": "ألوت",
+     "exar": "كل فريق اتخصص له ساعتين."
+    },
+    {
+     "es": "amass",
+     "pos": "فعل",
+     "ar": "يجمع بكثرة",
+     "ex": "He amassed a large library.",
+     "a": "amass",
+     "s": "he-amassed-a-large-library",
+     "pron": "أماس",
+     "exar": "هو جمع مكتبة كبيرة."
+    },
+    {
+     "es": "annul",
+     "pos": "فعل",
+     "ar": "يبطل",
+     "ex": "The court annulled the marriage.",
+     "a": "annul",
+     "s": "the-court-annulled-the-marriage",
+     "pron": "أنل",
+     "exar": "المحكمة أبطلت الجواز."
+    },
+    {
+     "es": "appease",
+     "pos": "فعل",
+     "ar": "يسترضي",
+     "ex": "He tried to appease the angry client.",
+     "a": "appease",
+     "s": "he-tried-to-appease-the-angry-client",
+     "pron": "أپيز",
+     "exar": "هو حاول يسترضي العميل الغضبان."
+    },
+    {
+     "es": "arbitrate",
+     "pos": "فعل",
+     "ar": "يحكّم",
+     "ex": "She arbitrated between the two firms.",
+     "a": "arbitrate",
+     "s": "she-arbitrated-between-the-two-firms",
+     "pron": "أربيتريت",
+     "exar": "هي حكّمت بين الشركتين."
+    },
+    {
+     "es": "arraign",
+     "pos": "فعل",
+     "ar": "يستدعي للمحاكمة",
+     "ex": "He was arraigned on Monday.",
+     "a": "arraign",
+     "s": "he-was-arraigned-on-monday",
+     "pron": "أرين",
+     "exar": "هو اتدعي للمحاكمة يوم الاتنين."
+    },
+    {
+     "es": "arouse",
+     "pos": "فعل",
+     "ar": "يستثير",
+     "ex": "The speech aroused strong feelings.",
+     "a": "arouse",
+     "s": "the-speech-aroused-strong-feelings",
+     "pron": "أراوز",
+     "exar": "الخطاب استثار مشاعر قوية."
+    },
+    {
+     "es": "ascribe",
+     "pos": "فعل",
+     "ar": "ينسب",
+     "ex": "He ascribed the error to bad luck.",
+     "a": "ascribe",
+     "s": "he-ascribed-the-error-to-bad-luck",
+     "pron": "أسكرايب",
+     "exar": "هو نسب الغلط للحظ الوحش."
+    }
+   ]
+  },
+  {
+   "id": "b2-w-99",
+   "title": "كلمات B2 إضافية · 99",
+   "desc": "20 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "assuage",
+     "pos": "فعل",
+     "ar": "يهدّئ",
+     "ex": "Her words assuaged his worry.",
+     "a": "assuage",
+     "s": "her-words-assuaged-his-worry",
+     "pron": "أسوِيج",
+     "exar": "كلامها هدّى قلقه."
+    },
+    {
+     "es": "atone",
+     "pos": "فعل",
+     "ar": "يكفّر",
+     "ex": "He wanted to atone for his mistake.",
+     "a": "atone",
+     "s": "he-wanted-to-atone-for-his-mistake",
+     "pron": "أتون",
+     "exar": "هو عايز يكفّر عن غلطه."
+    },
+    {
+     "es": "attest",
+     "pos": "فعل",
+     "ar": "يشهد على",
+     "ex": "Two witnesses attest to it.",
+     "a": "attest",
+     "s": "two-witnesses-attest-to-it",
+     "pron": "أتست",
+     "exar": "شاهدين بيشهدوا على ده."
+    },
+    {
+     "es": "avail",
+     "pos": "فعل",
+     "ar": "ينفع",
+     "ex": "Nothing could avail him now.",
+     "a": "avail",
+     "s": "nothing-could-avail-him-now",
+     "pron": "أڤيل",
+     "exar": "مفيش حاجة تنفعه دلوقتي."
+    },
+    {
+     "es": "balk",
+     "pos": "فعل",
+     "ar": "يتردد",
+     "ex": "He balked at the price.",
+     "a": "balk",
+     "s": "he-balked-at-the-price",
+     "pron": "بولك",
+     "exar": "هو اتردد من السعر."
+    },
+    {
+     "es": "bask",
+     "pos": "فعل",
+     "ar": "يتشمس",
+     "ex": "The cat basks in the sun.",
+     "a": "bask",
+     "s": "the-cat-basks-in-the-sun",
+     "pron": "باسك",
+     "exar": "القطة بتتشمس في الشمس."
+    },
+    {
+     "es": "befall",
+     "pos": "فعل",
+     "ar": "يلمّ بـ",
+     "ex": "Nothing bad befell them.",
+     "a": "befall",
+     "s": "nothing-bad-befell-them",
+     "pron": "بيفول",
+     "exar": "مفيش حاجة وحشة لمّت بيهم."
+    },
+    {
+     "es": "befit",
+     "pos": "فعل",
+     "ar": "يليق بـ",
+     "ex": "It befits a man in his position.",
+     "a": "befit",
+     "s": "it-befits-a-man-in-his-position",
+     "pron": "بيفيت",
+     "exar": "ده يليق براجل في مكانته."
+    },
+    {
+     "es": "bemoan",
+     "pos": "فعل",
+     "ar": "يتحسر على",
+     "ex": "He bemoaned the loss of his youth.",
+     "a": "bemoan",
+     "s": "he-bemoaned-the-loss-of-his-youth",
+     "pron": "بيمون",
+     "exar": "هو اتحسر على ضياع شبابه."
+    },
+    {
+     "es": "beseech",
+     "pos": "فعل",
+     "ar": "يتوسل",
+     "ex": "She beseeched him to stay.",
+     "a": "beseech",
+     "s": "she-beseeched-him-to-stay",
+     "pron": "بيسيتش",
+     "exar": "هي توسلتله يقعد."
+    },
+    {
+     "es": "bestow",
+     "pos": "فعل",
+     "ar": "يمنح",
+     "ex": "The king bestowed a gift on him.",
+     "a": "bestow",
+     "s": "the-king-bestowed-a-gift-on-him",
+     "pron": "بيستو",
+     "exar": "الملك منحه هدية."
+    },
+    {
+     "es": "bequeath",
+     "pos": "فعل",
+     "ar": "يورّث",
+     "ex": "He bequeathed the house to his son.",
+     "a": "bequeath",
+     "s": "he-bequeathed-the-house-to-his-son",
+     "pron": "بيكويث",
+     "exar": "هو ورّث البيت لابنه."
+    },
+    {
+     "es": "blare",
+     "pos": "فعل",
+     "ar": "يدوّي",
+     "ex": "The horn blared behind us.",
+     "a": "blare",
+     "s": "the-horn-blared-behind-us",
+     "pron": "بلير",
+     "exar": "الكلاكس دوّى ورانا."
+    },
+    {
+     "es": "blemish",
+     "pos": "اسم",
+     "ar": "شائبة",
+     "ex": "There is a blemish on the surface.",
+     "a": "blemish",
+     "s": "there-is-a-blemish-on-the-surface",
+     "pron": "بليمِش",
+     "exar": "فيه شائبة على السطح."
+    },
+    {
+     "es": "bloat",
+     "pos": "فعل",
+     "ar": "ينتفخ",
+     "ex": "The meal bloated him.",
+     "a": "bloat",
+     "s": "the-meal-bloated-him",
+     "pron": "بلوت",
+     "exar": "الأكل نفخه."
+    },
+    {
+     "es": "blot",
+     "pos": "فعل",
+     "ar": "يلطخ",
+     "ex": "Ink blotted the page.",
+     "a": "blot",
+     "s": "ink-blotted-the-page",
+     "pron": "بلوت",
+     "exar": "الحبر لطخ الصفحة."
+    },
+    {
+     "es": "brandish",
+     "pos": "فعل",
+     "ar": "يلوّح بـ",
+     "ex": "He brandished the letter angrily.",
+     "a": "brandish",
+     "s": "he-brandished-the-letter-angrily",
+     "pron": "براندِش",
+     "exar": "هو لوّح بالخطاب بغضب."
+    },
+    {
+     "es": "broach",
+     "pos": "فعل",
+     "ar": "يطرح موضوعاً",
+     "ex": "He broached the subject gently.",
+     "a": "broach",
+     "s": "he-broached-the-subject-gently",
+     "pron": "بروتش",
+     "exar": "هو طرح الموضوع بلطف."
+    },
+    {
+     "es": "budge",
+     "pos": "فعل",
+     "ar": "يتزحزح",
+     "ex": "The door wouldn't budge.",
+     "a": "budge",
+     "s": "the-door-wouldn-t-budge",
+     "pron": "بَدج",
+     "exar": "الباب مش عايز يتزحزح."
+    },
+    {
+     "es": "bulge",
+     "pos": "فعل",
+     "ar": "ينتفخ",
+     "ex": "His pocket bulged with coins.",
+     "a": "bulge",
+     "s": "his-pocket-bulged-with-coins",
+     "pron": "بلج",
+     "exar": "جيبه انتفخ بالفلوس المعدنية."
+    }
+   ]
+  },
+  {
+   "id": "b2-w-100",
+   "title": "كلمات B2 إضافية · 100",
+   "desc": "20 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "bungle",
+     "pos": "فعل",
+     "ar": "يفشل بغباء",
+     "ex": "They bungled the whole job.",
+     "a": "bungle",
+     "s": "they-bungled-the-whole-job",
+     "pron": "بَنغل",
+     "exar": "هم فشلوا في الشغل كله بغباء."
+    },
+    {
+     "es": "burgeon",
+     "pos": "فعل",
+     "ar": "ينمو سريعاً",
+     "ex": "The market burgeoned in two years.",
+     "a": "burgeon",
+     "s": "the-market-burgeoned-in-two-years",
+     "pron": "بِرجِن",
+     "exar": "السوق نما سريعاً في سنتين."
+    },
+    {
+     "es": "burnish",
+     "pos": "فعل",
+     "ar": "يصقل",
+     "ex": "He burnished the brass plate.",
+     "a": "burnish",
+     "s": "he-burnished-the-brass-plate",
+     "pron": "بِرنِش",
+     "exar": "هو صقل اللوح النحاسي."
+    },
+    {
+     "es": "capsize",
+     "pos": "فعل",
+     "ar": "ينقلب",
+     "ex": "The small boat capsized.",
+     "a": "capsize",
+     "s": "the-small-boat-capsized",
+     "pron": "كاپسايز",
+     "exar": "المركب الصغير انقلب."
+    },
+    {
+     "es": "castigate",
+     "pos": "فعل",
+     "ar": "يوبّخ بشدة",
+     "ex": "The report castigated the management.",
+     "a": "castigate",
+     "s": "the-report-castigated-the-management",
+     "pron": "كاستيجِيت",
+     "exar": "التقرير وبّخ الإدارة بشدة."
+    },
+    {
+     "es": "cavort",
+     "pos": "فعل",
+     "ar": "يمرح",
+     "ex": "The children cavorted in the yard.",
+     "a": "cavort",
+     "s": "the-children-cavorted-in-the-yard",
+     "pron": "كاڤورت",
+     "exar": "الأطفال مرحوا في الحوش."
+    },
+    {
+     "es": "cede",
+     "pos": "فعل",
+     "ar": "يتنازل عن",
+     "ex": "They ceded the land to the state.",
+     "a": "cede",
+     "s": "they-ceded-the-land-to-the-state",
+     "pron": "سيد",
+     "exar": "هم تنازلوا عن الأرض للدولة."
+    },
+    {
+     "es": "chronicle",
+     "pos": "فعل",
+     "ar": "يؤرّخ",
+     "ex": "The book chronicles the war.",
+     "a": "chronicle",
+     "s": "the-book-chronicles-the-war",
+     "pron": "كرونيكل",
+     "exar": "الكتاب بيؤرّخ الحرب."
+    },
+    {
+     "es": "circumvent",
+     "pos": "فعل",
+     "ar": "يتحايل على",
+     "ex": "They circumvented the rule.",
+     "a": "circumvent",
+     "s": "they-circumvented-the-rule",
+     "pron": "سِركَمڤِنت",
+     "exar": "هم اتحايلوا على القاعدة."
+    },
+    {
+     "es": "clarion",
+     "pos": "صفة",
+     "ar": "صاخب منبّه",
+     "ex": "It was a clarion call for change.",
+     "a": "clarion",
+     "s": "it-was-a-clarion-call-for-change",
+     "pron": "كلاريَن",
+     "exar": "كان نداء صاخب منبّه للتغيير."
+    },
+    {
+     "es": "clatter",
+     "pos": "اسم",
+     "ar": "قعقعة",
+     "ex": "The clatter woke the baby.",
+     "a": "clatter",
+     "s": "the-clatter-woke-the-baby",
+     "pron": "كلاتَر",
+     "exar": "القعقعة صحّت البيبي."
+    },
+    {
+     "es": "clinch",
+     "pos": "فعل",
+     "ar": "يحسم",
+     "ex": "They clinched the deal at noon.",
+     "a": "clinch",
+     "s": "they-clinched-the-deal-at-noon",
+     "pron": "كلينتش",
+     "exar": "هم حسموا الصفقة الضهر."
+    },
+    {
+     "es": "coalesce",
+     "pos": "فعل",
+     "ar": "يتوحد",
+     "ex": "The groups coalesced into one party.",
+     "a": "coalesce",
+     "s": "the-groups-coalesced-into-one-party",
+     "pron": "كوِليس",
+     "exar": "الجماعات اتوحدت في حزب واحد."
+    },
+    {
+     "es": "coax",
+     "pos": "فعل",
+     "ar": "يستدرج بلطف",
+     "ex": "She coaxed the child to eat.",
+     "a": "coax",
+     "s": "she-coaxed-the-child-to-eat",
+     "pron": "كوكس",
+     "exar": "هي استدرجت الطفل ياكل بلطف."
+    },
+    {
+     "es": "cogent",
+     "pos": "صفة",
+     "ar": "مقنع",
+     "ex": "He made a cogent argument.",
+     "a": "cogent",
+     "s": "he-made-a-cogent-argument",
+     "pron": "كوجِنت",
+     "exar": "هو عمل حجة مقنعة."
+    },
+    {
+     "es": "commend",
+     "pos": "فعل",
+     "ar": "يثني على",
+     "ex": "The judge commended her courage.",
+     "a": "commend",
+     "s": "the-judge-commended-her-courage",
+     "pron": "كومِند",
+     "exar": "القاضي أثنى على شجاعتها."
+    },
+    {
+     "es": "commiserate",
+     "pos": "فعل",
+     "ar": "يواسي",
+     "ex": "We commiserated with him over the loss.",
+     "a": "commiserate",
+     "s": "we-commiserated-with-him-over-the-loss",
+     "pron": "كوميزِرِيت",
+     "exar": "إحنا واسيناه على الخسارة."
+    },
+    {
+     "es": "comport",
+     "pos": "فعل",
+     "ar": "يتوافق",
+     "ex": "That doesn't comport with the facts.",
+     "a": "comport",
+     "s": "that-doesn-t-comport-with-the-facts",
+     "pron": "كومپورت",
+     "exar": "ده مش بيتوافق مع الحقائق."
+    },
+    {
+     "es": "confound",
+     "pos": "فعل",
+     "ar": "يربك",
+     "ex": "The result confounded the experts.",
+     "a": "confound",
+     "s": "the-result-confounded-the-experts",
+     "pron": "كونفاوند",
+     "exar": "النتيجة أربكت الخبرا."
+    },
+    {
+     "es": "conjure",
+     "pos": "فعل",
+     "ar": "يستحضر",
+     "ex": "The name conjures old memories.",
+     "a": "conjure",
+     "s": "the-name-conjures-old-memories",
+     "pron": "كونجَر",
+     "exar": "الاسم بيستحضر ذكريات قديمة."
+    }
+   ]
+  },
+  {
+   "id": "b2-w-101",
+   "title": "كلمات B2 إضافية · 101",
+   "desc": "20 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "consecrate",
+     "pos": "فعل",
+     "ar": "يكرّس دينياً",
+     "ex": "They consecrated the new church.",
+     "a": "consecrate",
+     "s": "they-consecrated-the-new-church",
+     "pron": "كونسيكرِيت",
+     "exar": "هم كرّسوا الكنيسة الجديدة."
+    },
+    {
+     "es": "conspire",
+     "pos": "فعل",
+     "ar": "يتآمر",
+     "ex": "They conspired to hide the truth.",
+     "a": "conspire",
+     "s": "they-conspired-to-hide-the-truth",
+     "pron": "كونسپايَر",
+     "exar": "هم تآمروا يخفوا الحقيقة."
+    },
+    {
+     "es": "contravene",
+     "pos": "فعل",
+     "ar": "يخالف",
+     "ex": "That action contravenes the law.",
+     "a": "contravene",
+     "s": "that-action-contravenes-the-law",
+     "pron": "كونتراڤين",
+     "exar": "التصرف ده بيخالف القانون."
+    },
+    {
+     "es": "convoke",
+     "pos": "فعل",
+     "ar": "يدعو لاجتماع",
+     "ex": "They convoked an emergency meeting.",
+     "a": "convoke",
+     "s": "they-convoked-an-emergency-meeting",
+     "pron": "كونڤوك",
+     "exar": "هم دعوا لاجتماع طارئ."
+    },
+    {
+     "es": "cower",
+     "pos": "فعل",
+     "ar": "ينكمش خوفاً",
+     "ex": "The dog cowered in the corner.",
+     "a": "cower",
+     "s": "the-dog-cowered-in-the-corner",
+     "pron": "كاوَر",
+     "exar": "الكلب انكمش خوفاً في الناصية."
+    },
+    {
+     "es": "cripple",
+     "pos": "فعل",
+     "ar": "يشل",
+     "ex": "The strike crippled the port.",
+     "a": "cripple",
+     "s": "the-strike-crippled-the-port",
+     "pron": "كريبَل",
+     "exar": "الإضراب شل الميناء."
+    },
+    {
+     "es": "cull",
+     "pos": "فعل",
+     "ar": "ينتقي",
+     "ex": "They culled the best photos.",
+     "a": "cull",
+     "s": "they-culled-the-best-photos",
+     "pron": "كل",
+     "exar": "هم انتخبوا أحسن الصور."
+    },
+    {
+     "es": "dabble",
+     "pos": "فعل",
+     "ar": "يشتغل بغير جدية",
+     "ex": "He dabbles in painting.",
+     "a": "dabble",
+     "s": "he-dabbles-in-painting",
+     "pron": "دابل",
+     "exar": "هو بيشتغل في الرسم بغير جدية."
+    },
+    {
+     "es": "daunt",
+     "pos": "فعل",
+     "ar": "يرهب",
+     "ex": "The size of the task didn't daunt her.",
+     "a": "daunt",
+     "s": "the-size-of-the-task-didn-t-daunt-her",
+     "pron": "دونت",
+     "exar": "حجم المهمة ما رهبهاش."
+    },
+    {
+     "es": "decorum",
+     "pos": "اسم",
+     "ar": "لياقة",
+     "ex": "He behaved with decorum.",
+     "a": "decorum",
+     "s": "he-behaved-with-decorum",
+     "pron": "ديكورَم",
+     "exar": "هو اتصرف بلياقة."
+    },
+    {
+     "es": "defer",
+     "pos": "فعل",
+     "ar": "يؤجل",
+     "ex": "They deferred the decision.",
+     "a": "defer",
+     "s": "they-deferred-the-decision",
+     "pron": "ديفِر",
+     "exar": "هم أجّلوا القرار."
+    },
+    {
+     "es": "deflect",
+     "pos": "فعل",
+     "ar": "يحوّل",
+     "ex": "He deflected the question politely.",
+     "a": "deflect",
+     "s": "he-deflected-the-question-politely",
+     "pron": "ديفليكت",
+     "exar": "هو حوّل السؤال بلطف."
+    },
+    {
+     "es": "degrade",
+     "pos": "فعل",
+     "ar": "يُحط من قدر",
+     "ex": "Such remarks degrade the debate.",
+     "a": "degrade",
+     "s": "such-remarks-degrade-the-debate",
+     "pron": "ديجريد",
+     "exar": "تعليقات زي دي بتحط من قدر النقاش."
+    },
+    {
+     "es": "dehydrate",
+     "pos": "فعل",
+     "ar": "يجفف",
+     "ex": "Heat dehydrates the body.",
+     "a": "dehydrate",
+     "s": "heat-dehydrates-the-body",
+     "pron": "ديهيدريت",
+     "exar": "الحر بيجفف الجسم."
+    },
+    {
+     "es": "deluge",
+     "pos": "اسم",
+     "ar": "طوفان",
+     "ex": "The deluge closed the roads.",
+     "a": "deluge",
+     "s": "the-deluge-closed-the-roads",
+     "pron": "ديلوج",
+     "exar": "الطوفان قفل الطرق."
+    },
+    {
+     "es": "demeanour",
+     "pos": "اسم",
+     "ar": "هيئة",
+     "ex": "Her demeanour was calm.",
+     "a": "demeanour",
+     "s": "her-demeanour-was-calm",
+     "pron": "ديمينَر",
+     "exar": "هيئتها كانت هادية."
+    },
+    {
+     "es": "deport",
+     "pos": "فعل",
+     "ar": "يرحّل",
+     "ex": "They deported him last month.",
+     "a": "deport",
+     "s": "they-deported-him-last-month",
+     "pron": "ديپورت",
+     "exar": "هم رحّلوه الشهر اللي فات."
+    },
+    {
+     "es": "depose",
+     "pos": "فعل",
+     "ar": "يعزل",
+     "ex": "The king was deposed.",
+     "a": "depose",
+     "s": "the-king-was-deposed",
+     "pron": "ديبوز",
+     "exar": "الملك اتعزل."
+    },
+    {
+     "es": "deride",
+     "pos": "فعل",
+     "ar": "يسخر من",
+     "ex": "Critics derided the plan.",
+     "a": "deride",
+     "s": "critics-derided-the-plan",
+     "pron": "ديرايد",
+     "exar": "النقاد سخروا من الخطة."
+    },
+    {
+     "es": "descry",
+     "pos": "فعل",
+     "ar": "يلمح",
+     "ex": "He descried a boat in the distance.",
+     "a": "descry",
+     "s": "he-descried-a-boat-in-the-distance",
+     "pron": "ديسكراي",
+     "exar": "هو لمح مركب من بعيد."
+    }
+   ]
+  },
+  {
+   "id": "b2-w-102",
+   "title": "كلمات B2 إضافية · 102",
+   "desc": "20 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "desecrate",
+     "pos": "فعل",
+     "ar": "يدنّس",
+     "ex": "They desecrated the old grave.",
+     "a": "desecrate",
+     "s": "they-desecrated-the-old-grave",
+     "pron": "ديسيكرِيت",
+     "exar": "هم دنّسوا القبر القديم."
+    },
+    {
+     "es": "desist",
+     "pos": "فعل",
+     "ar": "يكف عن",
+     "ex": "They desisted after the warning.",
+     "a": "desist",
+     "s": "they-desisted-after-the-warning",
+     "pron": "ديزيست",
+     "exar": "هم كفّوا بعد التحذير."
+    },
+    {
+     "es": "detach",
+     "pos": "فعل",
+     "ar": "يفصل",
+     "ex": "Detach the cable first.",
+     "a": "detach",
+     "s": "detach-the-cable-first",
+     "pron": "ديتاتش",
+     "exar": "افصل الكابل الأول."
+    },
+    {
+     "es": "dilute",
+     "pos": "فعل",
+     "ar": "يخفف",
+     "ex": "Dilute the juice with water.",
+     "a": "dilute",
+     "s": "dilute-the-juice-with-water",
+     "pron": "دايلوت",
+     "exar": "خفف العصير بالميّة."
+    },
+    {
+     "es": "disclaim",
+     "pos": "فعل",
+     "ar": "ينفي مسؤوليته",
+     "ex": "The company disclaimed responsibility.",
+     "a": "disclaim",
+     "s": "the-company-disclaimed-responsibility",
+     "pron": "ديسكليم",
+     "exar": "الشركة نفت مسؤوليتها."
+    },
+    {
+     "es": "disconcert",
+     "pos": "فعل",
+     "ar": "يربك",
+     "ex": "The question disconcerted him.",
+     "a": "disconcert",
+     "s": "the-question-disconcerted-him",
+     "pron": "ديسكونسِرت",
+     "exar": "السؤال أربكه."
+    },
+    {
+     "es": "dishevel",
+     "pos": "فعل",
+     "ar": "يشعث",
+     "ex": "The wind dishevelled her hair.",
+     "a": "dishevel",
+     "s": "the-wind-dishevelled-her-hair",
+     "pron": "ديشِڤل",
+     "exar": "الريح شعّثت شعرها."
+    },
+    {
+     "es": "dislodge",
+     "pos": "فعل",
+     "ar": "يُزيح",
+     "ex": "They dislodged the stone.",
+     "a": "dislodge",
+     "s": "they-dislodged-the-stone",
+     "pron": "ديسلودج",
+     "exar": "هم أزاحوا الحجر."
+    },
+    {
+     "es": "dispel",
+     "pos": "فعل",
+     "ar": "يبدد",
+     "ex": "The news dispelled our doubts.",
+     "a": "dispel",
+     "s": "the-news-dispelled-our-doubts",
+     "pron": "ديسپل",
+     "exar": "الخبر بدد شكوكنا."
+    },
+    {
+     "es": "dissuade",
+     "pos": "فعل",
+     "ar": "يثني عن",
+     "ex": "She dissuaded him from quitting.",
+     "a": "dissuade",
+     "s": "she-dissuaded-him-from-quitting",
+     "pron": "ديسوِيد",
+     "exar": "هي ثنته عن إنه يسيب."
+    },
+    {
+     "es": "distend",
+     "pos": "فعل",
+     "ar": "ينتفخ",
+     "ex": "The balloon distended quickly.",
+     "a": "distend",
+     "s": "the-balloon-distended-quickly",
+     "pron": "ديستند",
+     "exar": "البالون انتفخ بسرعة."
+    },
+    {
+     "es": "divulge",
+     "pos": "فعل",
+     "ar": "يفشي",
+     "ex": "He divulged the secret by accident.",
+     "a": "divulge",
+     "s": "he-divulged-the-secret-by-accident",
+     "pron": "دايفولج",
+     "exar": "هو أفشى السر بالغلط."
+    },
+    {
+     "es": "dole",
+     "pos": "فعل",
+     "ar": "يوزّع بالحصص",
+     "ex": "They doled out food slowly.",
+     "a": "dole",
+     "s": "they-doled-out-food-slowly",
+     "pron": "دول",
+     "exar": "هم وزّعوا الأكل بالحصص ببطء."
+    },
+    {
+     "es": "downplay",
+     "pos": "فعل",
+     "ar": "يهوّن من",
+     "ex": "He downplayed the damage.",
+     "a": "downplay",
+     "s": "he-downplayed-the-damage",
+     "pron": "داونپلي",
+     "exar": "هو هوّن من الضرر."
+    },
+    {
+     "es": "dupe",
+     "pos": "فعل",
+     "ar": "يخدع",
+     "ex": "They duped him out of his money.",
+     "a": "dupe",
+     "s": "they-duped-him-out-of-his-money",
+     "pron": "ديوب",
+     "exar": "هم خدعوه وأخدوا فلوسه."
+    },
+    {
+     "es": "ebb",
+     "pos": "فعل",
+     "ar": "ينحسر",
+     "ex": "The tide ebbed by noon.",
+     "a": "ebb",
+     "s": "the-tide-ebbed-by-noon",
+     "pron": "إب",
+     "exar": "المد انحسر قبل الضهر."
+    },
+    {
+     "es": "edify",
+     "pos": "فعل",
+     "ar": "ينفع بالعلم",
+     "ex": "The lecture edified the students.",
+     "a": "edify",
+     "s": "the-lecture-edified-the-students",
+     "pron": "إديفاي",
+     "exar": "المحاضرة نفعت الطلبة بالعلم."
+    },
+    {
+     "es": "efface",
+     "pos": "فعل",
+     "ar": "يمحو",
+     "ex": "Time effaced the writing.",
+     "a": "efface",
+     "s": "time-effaced-the-writing",
+     "pron": "إفيس",
+     "exar": "الوقت محا الكتابة."
+    },
+    {
+     "es": "elude",
+     "pos": "فعل",
+     "ar": "يفلت من",
+     "ex": "The answer eluded me.",
+     "a": "elude",
+     "s": "the-answer-eluded-me",
+     "pron": "إلود",
+     "exar": "الإجابة فلتت مني."
+    },
+    {
+     "es": "embed",
+     "pos": "فعل",
+     "ar": "يدمج",
+     "ex": "The clip is embedded in the page.",
+     "a": "embed",
+     "s": "the-clip-is-embedded-in-the-page",
+     "pron": "إمبيد",
+     "exar": "المقطع مدمج في الصفحة."
+    }
+   ]
+  },
+  {
+   "id": "b2-w-103",
+   "title": "كلمات B2 إضافية · 103",
+   "desc": "20 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "embezzle",
+     "pos": "فعل",
+     "ar": "يختلس",
+     "ex": "He embezzled company funds.",
+     "a": "embezzle",
+     "s": "he-embezzled-company-funds",
+     "pron": "إمبيزل",
+     "exar": "هو اختلس فلوس الشركة."
+    },
+    {
+     "es": "empower",
+     "pos": "فعل",
+     "ar": "يمكّن",
+     "ex": "Training empowers young people.",
+     "a": "empower",
+     "s": "training-empowers-young-people",
+     "pron": "إمپاوَر",
+     "exar": "التدريب بيمكّن الشباب."
+    },
+    {
+     "es": "encroach",
+     "pos": "فعل",
+     "ar": "يتعدى على",
+     "ex": "Buildings encroach on the farmland.",
+     "a": "encroach",
+     "s": "buildings-encroach-on-the-farmland",
+     "pron": "إنكروتش",
+     "exar": "المباني بتتعدى على الأراضي الزراعية."
+    },
+    {
+     "es": "endow",
+     "pos": "فعل",
+     "ar": "يوهب",
+     "ex": "She is endowed with great patience.",
+     "a": "endow",
+     "s": "she-is-endowed-with-great-patience",
+     "pron": "إنداو",
+     "exar": "هي موهوبة بصبر عظيم."
+    },
+    {
+     "es": "enjoin",
+     "pos": "فعل",
+     "ar": "يأمر",
+     "ex": "The court enjoined the company.",
+     "a": "enjoin",
+     "s": "the-court-enjoined-the-company",
+     "pron": "إنجوين",
+     "exar": "المحكمة أمرت الشركة."
+    },
+    {
+     "es": "enrage",
+     "pos": "فعل",
+     "ar": "يغيظ",
+     "ex": "The decision enraged the workers.",
+     "a": "enrage",
+     "s": "the-decision-enraged-the-workers",
+     "pron": "إنريج",
+     "exar": "القرار غيّظ العمال."
+    },
+    {
+     "es": "ensue",
+     "pos": "فعل",
+     "ar": "يعقب",
+     "ex": "A long argument ensued.",
+     "a": "ensue",
+     "s": "a-long-argument-ensued",
+     "pron": "إنسو",
+     "exar": "جدال طويل عقب."
+    },
+    {
+     "es": "entice",
+     "pos": "فعل",
+     "ar": "يغري",
+     "ex": "The sale enticed many shoppers.",
+     "a": "entice",
+     "s": "the-sale-enticed-many-shoppers",
+     "pron": "إنتايس",
+     "exar": "التخفيض أغرى متسوقين كتير."
+    },
+    {
+     "es": "entreat",
+     "pos": "فعل",
+     "ar": "يتوسل",
+     "ex": "She entreated him to listen.",
+     "a": "entreat",
+     "s": "she-entreated-him-to-listen",
+     "pron": "إنترِيت",
+     "exar": "هي توسلتله يسمع."
+    },
+    {
+     "es": "enumerate",
+     "pos": "فعل",
+     "ar": "يعدّد",
+     "ex": "He enumerated three reasons.",
+     "a": "enumerate",
+     "s": "he-enumerated-three-reasons",
+     "pron": "إنيومِرِيت",
+     "exar": "هو عدّد تلات أسباب."
+    },
+    {
+     "es": "envelop",
+     "pos": "فعل",
+     "ar": "يلف",
+     "ex": "Fog enveloped the town.",
+     "a": "envelop",
+     "s": "fog-enveloped-the-town",
+     "pron": "إنڤِلوب",
+     "exar": "الضباب لفّ البلد."
+    },
+    {
+     "es": "evict",
+     "pos": "فعل",
+     "ar": "يطرد",
+     "ex": "They evicted the tenants.",
+     "a": "evict",
+     "s": "they-evicted-the-tenants",
+     "pron": "إڤيكت",
+     "exar": "هم طردوا المستأجرين."
+    },
+    {
+     "es": "exalt",
+     "pos": "فعل",
+     "ar": "يمجّد",
+     "ex": "The poem exalts freedom.",
+     "a": "exalt",
+     "s": "the-poem-exalts-freedom",
+     "pron": "إجزولت",
+     "exar": "القصيدة بتمجّد الحرية."
+    },
+    {
+     "es": "exasperate",
+     "pos": "فعل",
+     "ar": "يستفز",
+     "ex": "The delays exasperated us.",
+     "a": "exasperate",
+     "s": "the-delays-exasperated-us",
+     "pron": "إجزاسپِرِيت",
+     "exar": "التأخيرات استفزتنا."
+    },
+    {
+     "es": "exculpate",
+     "pos": "فعل",
+     "ar": "يبرّئ",
+     "ex": "The evidence exculpated him.",
+     "a": "exculpate",
+     "s": "the-evidence-exculpated-him",
+     "pron": "إكسكلپِيت",
+     "exar": "الدليل برّأه."
+    },
+    {
+     "es": "exhort",
+     "pos": "فعل",
+     "ar": "يحثّ",
+     "ex": "He exhorted the team to try harder.",
+     "a": "exhort",
+     "s": "he-exhorted-the-team-to-try-harder",
+     "pron": "إجزورت",
+     "exar": "هو حثّ الفريق يحاول أكتر."
+    },
+    {
+     "es": "exonerate",
+     "pos": "فعل",
+     "ar": "يبرئ",
+     "ex": "The inquiry exonerated her.",
+     "a": "exonerate",
+     "s": "the-inquiry-exonerated-her",
+     "pron": "إجزونِرِيت",
+     "exar": "التحقيق برّأها."
+    },
+    {
+     "es": "expel",
+     "pos": "فعل",
+     "ar": "يطرد",
+     "ex": "He was expelled from school.",
+     "a": "expel",
+     "s": "he-was-expelled-from-school",
+     "pron": "إكسپل",
+     "exar": "هو اتنقل من المدرسة."
+    },
+    {
+     "es": "expound",
+     "pos": "فعل",
+     "ar": "يشرح بتفصيل",
+     "ex": "He expounded his theory at length.",
+     "a": "expound",
+     "s": "he-expounded-his-theory-at-length",
+     "pron": "إكسپاوند",
+     "exar": "هو شرح نظريته بتفصيل."
+    },
+    {
+     "es": "expunge",
+     "pos": "فعل",
+     "ar": "يمحو",
+     "ex": "They expunged the record.",
+     "a": "expunge",
+     "s": "they-expunged-the-record",
+     "pron": "إكسپنج",
+     "exar": "هم محوا السجل."
+    }
+   ]
   }
  ]
 }
