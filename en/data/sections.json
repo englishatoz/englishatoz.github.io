@@ -1,1 +1,1 @@
-{}
+{"listen":{"levels":["A1"],"items":4},"speak":{"levels":["A1"],"items":5},"read":{"levels":["A1"],"items":3},"write":{"levels":["A1"],"items":3},"tests":{"levels":["A1"],"items":15,"per":{"A1":15}}}

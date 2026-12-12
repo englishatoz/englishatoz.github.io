@@ -1,0 +1,47 @@
+[
+{
+"id": "en-w-a1-aboutme",
+"title": "اكتب ٥ جمل عن نفسك",
+"intro": "اكتب اسمك، بلدك، شغلك، حاجة بتحبها، وحاجة بتعملها كل يوم. استخدم الأفعال اللي اتعلمتها: am, live, work, like.",
+"lv": "A1",
+"model": [
+["My name is Karim. I am from Egypt and I live in Cairo. I work in an office. I like football and music. Every day I study English for one hour.", "اسمي كريم. أنا من مصر وساكن في القاهرة. بشتغل في مكتب. بحب الكورة والموسيقى. كل يوم بذاكر إنجليزي ساعة."]
+],
+"checks": [
+"كل جملة فيها فاعل + فعل: I am, I live, I work.",
+"استخدمت am/is/are صح: I am، he is، they are.",
+"كل اسم مفرد عادي من غير a/an لو مش معدود (music, football).",
+"حرف كبير في أول الجملة ونقطة في آخرها."
+]
+},
+{
+"id": "en-w-a1-routine",
+"title": "اكتب روتين يومك",
+"intro": "اكتب ٦ جمل عن يومك من الصبح للليل: بتصحى إمتى، بتفطر إيه، بتروح فين، وبترجع إمتى.",
+"lv": "A1",
+"model": [
+["I get up at seven. I have breakfast with my family. I go to work at eight by bus. I have lunch at two. I come home at six and I study English. I go to bed at eleven.", "بصحى الساعة سبعة. بفطر مع عيلتي. بروح الشغل الساعة تمانية بالأتوبيس. بتغدى الساعة اتنين. برجع البيت الساعة ستة وبذاكر إنجليزي. بنام الساعة حداشر."]
+],
+"checks": [
+"استخدمت زمن المضارع البسيط في كل الجمل (get up, have, go).",
+"حطيت at قبل الساعة، وby قبل وسيلة المواصلات.",
+"كل فعل مع الفاعل I من غير s في الآخر.",
+"الجمل قصيرة وواضحة، مش جملة واحدة طويلة."
+]
+},
+{
+"id": "en-w-a1-invite",
+"title": "اكتب رسالة دعوة قصيرة",
+"intro": "اكتب رسالة لصاحبك بتعزمه على عشاء يوم الجمعة الساعة تمانية، وقولّه يجيب إيه.",
+"lv": "A1",
+"model": [
+["Hi Ali, How are you? I am having dinner at my house on Friday at eight. Please come. My mother is making chicken and rice. Bring your sister if she wants. Write to me and tell me if you can come. See you, Karim.", "أهلاً علي، إزيك؟ عامل عشاء في بيتي الجمعة الساعة تمانعة. تعالى. ماما بتعمل فراخ ورز. جيب أختك لو عايزة. اكتبلي وقوللي تقدر تجي ولا لأ. أشوفك، كريم."]
+],
+"checks": [
+"بدأت بتحية وفي الآخر اسمك.",
+"ذكرت اليوم والساعة والمكان.",
+"استخدمت Please come أو Can you come?",
+"سألت سؤال في الآخر عشان تخليه يرد."
+]
+}
+]

@@ -26,10 +26,17 @@ function play(id,text,btn,rate){
   document.querySelectorAll('.play.on').forEach(function(b){b.classList.remove('on')});
   if(btn)btn.classList.add('on');
   function off(){if(btn)btn.classList.remove('on')}
-  var a=new Audio();a.preload='auto';a.src='/audio/'+afn(text)+'.mp3';cur=a;window.__audio=a;
+  var base='/audio/'+afn(text),slow=base+'-slow.mp3',norm=base+'.mp3';
+  var a=new Audio();a.preload='auto';a.src=(rate&&rate<1)?slow:norm;cur=a;window.__audio=a;
+  var fell=false;
+  function fallback(){
+    if(fell)return;fell=true;
+    if(a.src.indexOf('-slow.mp3')>=0){a.src=norm;var p2=a.play();if(p2&&p2.catch)p2.catch(function(){});return}
+    if(cur===a){if(!speak(text,(rate||1)*.85))off();else setTimeout(off,1800)}
+  }
   a.addEventListener('ended',off);
-  a.addEventListener('error',function(){if(cur===a){if(!speak(text,(rate||1)*.85))off();else setTimeout(off,1800)}});
-  var p=a.play();if(p&&p.catch)p.catch(function(){if(cur===a&&a.error){if(!speak(text,(rate||1)*.85))off();else setTimeout(off,1800)}else off()});
+  a.addEventListener('error',fallback);
+  var p=a.play();if(p&&p.catch)p.catch(function(){if(cur===a&&a.error)fallback();else off()});
 }
 document.addEventListener('click',function(e){var b=e.target.closest('[data-audio]');if(!b)return;play(b.getAttribute('data-audio'),b.getAttribute('data-text'),b,+b.getAttribute('data-rate')||1)});
 function P(id,text,sm,rate){return '<button type="button" class="play'+(sm?' sm':'')+'" data-audio="'+esc(id)+'" data-text="'+esc(text)+'" data-rate="'+(rate||1)+'" aria-label="شغّل النطق">▶</button>'}
@@ -49,9 +56,13 @@ function playSeq(texts,btn,rate){
   function step(){
     if(i>=texts.length)return end();
     var t=texts[i++],used=false;
-    var a=new Audio('/audio/'+afn(t)+'.mp3');a.preload='auto';
+    var base='/audio/'+afn(t),a=new Audio();a.preload='auto';a.src=(rate&&rate<1)?base+'-slow.mp3':base+'.mp3';
     a.addEventListener('ended',function(){if(!used){used=true;setTimeout(step,140)}});
-    a.addEventListener('error',function(){if(!used){used=true;tts(t)}});
+    a.addEventListener('error',function(){
+      if(used)return;
+      if(a.src.indexOf('-slow.mp3')>=0){a.src=base+'.mp3';var p2=a.play();if(p2&&p2.catch)p2.catch(function(){});return}
+      used=true;tts(t);
+    });
     var p=a.play();if(p&&p.catch)p.catch(function(){});
   }
   step();
@@ -136,6 +147,7 @@ pages.home=function(){
         ['read','القراءة','M4 19.5A2.5 2.5 0 0 1 6.5 17H20','M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z','نصوص قصيرة وأسئلة فهم عليها'],
         ['write','الكتابة','M12 20h9','M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z','اكتب وبعدها تشوف نموذج الإجابة'],
         ['tests','اختبارات المستويات','M9 11l3 3L22 4','M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11','اختبار شامل لكل مستوى، بتصحيح وشرح كل سؤال']];
+  var UNITS={listen:'حوار',speak:'موقف',read:'نص',write:'تمرين',tests:'سؤال'};
   MORE.forEach(function(m){
     if(!secReady(m[0]))return;
     var info=secInfo(m[0]);

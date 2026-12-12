@@ -1,0 +1,117 @@
+[
+{
+"id": "en-s-a1-intro",
+"title": "عرّف بنفسك",
+"intro": "أول موقف في أي لغة. اسمك، بلدك، شغلك، وحاجة بتحبها، في أربع جمل بس.",
+"lv": "A1",
+"phrases": [
+{"en": "My name is Karim.", "ar": "اسمي كريم.", "tip": "«My name is…» أسهل وأوضح من «I am called…». وفي الكلام السريع بتسمع «My name's Karim»."},
+{"en": "I am from Egypt.", "ar": "أنا من مصر.", "tip": "«I am from» + البلد. خد بالك: «I am Egyptian» كمان صح، بس دي صفة مش مكان."},
+{"en": "I work in a shop.", "ar": "بشتغل في محل.", "tip": "«I work in» للمكان، و«I work as a teacher» للمهنة. الاتنين مختلفين."},
+{"en": "I like football and music.", "ar": "بحب الكورة والموسيقى.", "tip": "«I like» + اسم أو فعل+ing: «I like reading»."},
+{"en": "Nice to meet you.", "ar": "تشرفنا.", "tip": "بتتقال أول مرة بس. لو قابلته تاني: «Nice to see you again»."}
+],
+"tips": [
+"قول الأربع جمل ورا بعض من غير ما تبص، وسجل نفسك بالموبايل واسمع.",
+"لو نسيت كلمة، استخدم جملة أبسط: «I work in a shop» أحسن من السكوت.",
+"النغمة بتفرق: «Nice to meet you» بتنزل في الآخر، مش بتطلع زي السؤال."
+],
+"qs": [
+{"q": "إزاي تقول «أنا من مصر»؟", "opts": ["I am from Egypt.", "I am Egypt.", "My name Egypt."], "why": "«from» لازم قبل البلد: I am from Egypt."},
+{"q": "«I work as a teacher» معناها إيه؟", "opts": ["بشتغل مدرّس (المهنة)", "بشتغل في مدرسة (المكان بس)", "بدرس"], "why": "«work as» + المهنة، و«work in» + المكان."},
+{"q": "إمتى تقول «Nice to meet you»؟", "opts": ["أول مرة تقابل حد", "كل مرة تقابله", "وقت السفر"], "why": "«meet» أول لقاء. بعد كده «Nice to see you again»."}
+]
+},
+{
+"id": "en-s-a1-directions",
+"title": "تسأل عن الطريق",
+"intro": "بتسأل حد في الشارع عن أقرب صيدلية أو محطة مترو، وتفهم الرد.",
+"lv": "A1",
+"phrases": [
+{"en": "Excuse me, where is the nearest pharmacy?", "ar": "لو سمحت، أقرب صيدلية فين؟", "tip": "«Excuse me» قبل أي سؤال لشخص غريب. و«nearest» = الأقرب."},
+{"en": "Is it far from here?", "ar": "بعيدة من هنا؟", "tip": "«far from» = بعيد عن. الرد: «No, it is five minutes on foot»."},
+{"en": "Go straight and turn left at the traffic light.", "ar": "امشي على طول ولف شمال عند الإشارة.", "tip": "«go straight» على طول، «turn left/right» لف شمال/يمين، «traffic light» الإشارة."},
+{"en": "It is next to the bank, opposite the school.", "ar": "جنب البنك، قصاد المدرسة.", "tip": "«next to» جنب، «opposite» قصاد (في الناحية التانية)."},
+{"en": "Thank you very much. Have a nice day.", "ar": "شكرًا جزيلًا. يوم سعيد.", "tip": "«Have a nice day» رد مهذب شائع جدًا مع الغرباء."}
+],
+"tips": [
+"اسأل سؤال واحد بس في المرة: «Where is the pharmacy?» أوضح من سؤالين ورا بعض.",
+"كرر الكلام اللي سمعته: «So, straight and then left?» — كده تتأكد إنك فهمت صح.",
+"لو مش فاهم، قول «Sorry, could you say that again, please?» بدل ما تمشي في الاتجاه الغلط."
+],
+"qs": [
+{"q": "«turn left at the traffic light» معناها إيه؟", "opts": ["لف شمال عند الإشارة", "امشي على طول للإشارة", "اقف عند الإشارة"], "why": "«turn left» لف شمال، و«traffic light» الإشارة."},
+{"q": "إزاي تسأل «بعيدة من هنا؟»", "opts": ["Is it far from here?", "Is it near from here?", "How far you?"], "why": "«far from here» هي الصيغة الصح للسؤال عن المسافة."},
+{"q": "«opposite the school» معناها إيه؟", "opts": ["قصاد المدرسة", "جنب المدرسة", "جوه المدرسة"], "why": "«opposite» قصاد، و«next to» جنب."}
+]
+},
+{
+"id": "en-s-a1-food",
+"title": "تطلب أكل",
+"intro": "بتطلب في مطعم صغير: الأكل، الشرب، والحساب.",
+"lv": "A1",
+"phrases": [
+{"en": "A table for two, please.", "ar": "طاولة لاتنين، لو سمحت.", "tip": "«for two» للعدد. و«please» في آخر الجملة بتخلي الطلب مهذب."},
+{"en": "Can I see the menu?", "ar": "أشوف المنيو؟", "tip": "«Can I…» أسهل طريقة للطلب. مش محتاج «May I» في A1."},
+{"en": "I would like a chicken sandwich.", "ar": "عايز ساندويتش فراخ.", "tip": "«I would like» أهذب من «I want». في الكلام: «I'd like»."},
+{"en": "No sugar in my tea, please.", "ar": "الشاي من غير سكر، لو سمحت.", "tip": "«no» + الحاجة اللي مش عايزها. أو «without sugar»."},
+{"en": "The bill, please.", "ar": "الحساب، لو سمحت.", "tip": "في أمريكا بيقولوا «the check». «bill» في إنجلترا."}
+],
+"tips": [
+"اطلب بالترتيب: الأكل الأول، وبعدين الشرب، وبعدين أي تعديل (من غير سكر، حار، إلخ).",
+"لو مش عارف اسم الأكلة، قول «What do you recommend?» — إيه اللي تنصح بيه؟",
+"«I would like» بتنطق «آيد لايك» في الكلام السريع، مش «آي وود لايك»."
+],
+"qs": [
+{"q": "إزاي تطلب طاولة لاتنين؟", "opts": ["A table for two, please.", "Two table, please.", "I want two tables for me."], "why": "«a table for two» هي الصيغة الثابتة."},
+{"q": "«I would like» أحسن من إيه؟", "opts": ["I want", "I need", "Give me"], "why": "«I would like» أهذب من «I want» و«Give me»."},
+{"q": "في أمريكا الحساب بيتقال عليه إيه؟", "opts": ["the check", "the bill", "the money"], "why": "«check» في أمريكا، «bill» في إنجلترا."}
+]
+},
+{
+"id": "en-s-a1-shopping",
+"title": "تشتري حاجة",
+"intro": "في محل هدوم: المقاس، السعر، والدفع.",
+"lv": "A1",
+"phrases": [
+{"en": "How much is this shirt?", "ar": "القميص ده بكام؟", "tip": "«How much is…» للمفرد، و«How much are these shoes?» للجمع."},
+{"en": "Do you have it in a larger size?", "ar": "عندكم منه مقاس أكبر؟", "tip": "«in a larger size» = بمقاس أكبر. و«smaller» أصغر."},
+{"en": "Can I try it on?", "ar": "أقدر أقيّسه؟", "tip": "«try on» بيفصل: try it on. مش «try on it»."},
+{"en": "It is too expensive. Do you have something cheaper?", "ar": "غالي أوي. عندكم حاجة أرخص؟", "tip": "«too» هنا = أكتر من اللازم. «very expensive» = غالي جدًا بس من غير حكم."},
+{"en": "I will take it. Can I pay by card?", "ar": "هاخده. أدفع بالكارت؟", "tip": "«pay by card» أو «pay in cash». و«I will take it» قرار الشراء."}
+],
+"tips": [
+"السعر بيسمع أسرع من أي كلمة تانية: ركّز على الأرقام.",
+"لو مش عايز تشتري، «I will think about it, thank you» أسهل من الشرح.",
+"«try it on» — الضمير في النص: try it on، try them on."
+],
+"qs": [
+{"q": "إزاي تسأل عن مقاس أكبر؟", "opts": ["Do you have it in a larger size?", "Do you have a big it?", "Is it larger you?"], "why": "«in a larger size» هي الصيغة الصح."},
+{"q": "«Can I try it on?» معناها إيه؟", "opts": ["أقدر أقيّسه؟", "أقدر أشتريه؟", "أقدر أرجّعه؟"], "why": "«try on» = يقيّس الهدوم."},
+{"q": "«too expensive» أحسن ترجمتها إيه؟", "opts": ["غالي أكتر من اللازم", "غالي جدًا بس مقبول", "رخيص"], "why": "«too» = أكتر من اللازم، و«very» = جدًا."}
+]
+},
+{
+"id": "en-s-a1-smalltalk",
+"title": "كلام صغير مع حد",
+"intro": "محادثة قصيرة مع زميل أو جار: السؤال عن الحال، والرد، والوداع.",
+"lv": "A1",
+"phrases": [
+{"en": "Hi, how are you?", "ar": "أهلاً، إزيك؟", "tip": "الرد المعتاد «Fine, thanks. And you?» مش شرح طويل."},
+{"en": "Not bad, thanks. Busy week at work.", "ar": "مش وحش، شكرًا. أسبوع مشغول في الشغل.", "tip": "«Not bad» = الحال مقبول. الإنجليزي بيحب الرد القصير الصادق."},
+{"en": "What do you do?", "ar": "بتشتغل إيه؟", "tip": "«What do you do?» سؤال عن الشغل، مش عن اللي بتعمله دلوقتي."},
+{"en": "How is the weather today?", "ar": "الجو النهاردة عامل إيه؟", "tip": "أسهل موضوع لبدء كلام مع أي حد."},
+{"en": "See you tomorrow. Take care.", "ar": "أشوفك بكرة. خلي بالك من نفسك.", "tip": "«Take care» وداع ودود جدًا في الكلام اليومي."}
+],
+"tips": [
+"الأسئلة القصيرة أحسن من الطويلة في الكلام الصغير.",
+"اسأل سؤال واحد، واسمعه، ورد على اللي قاله قبل ما تسأل تاني.",
+"«How are you?» مش سؤال حقيقي عن صحتك — إجابة قصيرة ومهذبة هي المطلوبة."
+],
+"qs": [
+{"q": "الرد المعتاد على «How are you?» إيه؟", "opts": ["Fine, thanks. And you?", "I am 25 years old.", "My name is Karim."], "why": "الرد المعتاد قصير وبيرجع السؤال: Fine, thanks. And you?"},
+{"q": "«What do you do?» بيسأل عن إيه؟", "opts": ["الشغل", "اللي بتعمله دلوقتي", "اسمك"], "why": "سؤال عن المهنة، مش عن اللحظة الحالية."},
+{"q": "«Take care» معناها إيه؟", "opts": ["خلي بالك من نفسك (وداع)", "خد حذرك مني", "اعتني بالشنطة"], "why": "تعبير وداع ودود، مش تحذير."}
+]
+}
+]

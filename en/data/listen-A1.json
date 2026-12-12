@@ -1,0 +1,78 @@
+[
+{
+"id": "en-l-a1-cafe",
+"title": "في الكافيه",
+"intro": "حوار قصير بين الجرسون والعميل. اسمعه الأول من غير ما تبص على النص، وبعدين جملة جملة.",
+"lv": "A1",
+"lines": [
+{"en": "Good morning. What can I get you?", "ar": "صباح الخير. أطلبلك إيه؟"},
+{"en": "A coffee with milk, please.", "ar": "قهوة باللبن، لو سمحت."},
+{"en": "Small or large?", "ar": "صغيرة ولا كبيرة؟"},
+{"en": "Large, please. And a glass of water.", "ar": "كبيرة لو سمحت. وكوباية مياه."},
+{"en": "That is three pounds fifty.", "ar": "ده تلاتة جنيه وخمسين."},
+{"en": "Here you are. Thank you.", "ar": "اتفضل. شكرًا."}
+],
+"qs": [
+{"q": "العميل طلب إيه؟", "opts": ["قهوة باللبن وكوباية مياه", "شاي وساندويتش", "عصير برتقان"], "why": "العميل قال «A coffee with milk» وبعدها «a glass of water». مفيش ذكر لحاجة تانية."},
+{"q": "القهوة صغيرة ولا كبيرة؟", "opts": ["كبيرة", "صغيرة", "مفيش قهوة"], "why": "الجرسون سأل «Small or large?» والعميل رد «Large, please» يعني كبيرة."},
+{"q": "«What can I get you?» معناها إيه؟", "opts": ["أطلبلك إيه؟", "الحساب كام؟", "قاعد فين؟"], "why": "«get you» في الكافيه معناها أجبلك إيه. دي جملة الجرسون المعتادة أول ما تقعد."}
+]
+},
+{
+"id": "en-l-a1-station",
+"title": "في المحطة",
+"intro": "بتشتري تذكرة قطر وتسأل عن الساعة. ركّز على الأرقام وأسماء المدن.",
+"lv": "A1",
+"lines": [
+{"en": "Hello. I want a ticket to Alexandria.", "ar": "أهلاً. عايز تذكرة للإسكندرية."},
+{"en": "One way or return?", "ar": "ذهاب بس ولا رايح جاي؟"},
+{"en": "Return, please.", "ar": "رايح جاي، لو سمحت."},
+{"en": "The next train leaves at six fifteen.", "ar": "القطر اللي بعده بيقوم الساعة ستة وربع."},
+{"en": "Which platform?", "ar": "من أنهي رصيف؟"},
+{"en": "Platform three. Have a good trip.", "ar": "الرصيف التلاتة. رحلة سعيدة."}
+],
+"qs": [
+{"q": "العميل رايح فين؟", "opts": ["الإسكندرية", "أسوان", "الجيزة"], "why": "أول جملة: «I want a ticket to Alexandria»."},
+{"q": "القطر بيقوم الساعة كام؟", "opts": ["ستة وربع", "ستة ونص", "سبعة"], "why": "«six fifteen» يعني ٦:١٥. لو كانت «six thirty» كانت ستة ونص."},
+{"q": "«One way or return?» معناها إيه؟", "opts": ["ذهاب بس ولا رايح جاي؟", "الدرجة الأولى ولا التانية؟", "كام تذكرة؟"], "why": "«one way» اتجاه واحد، و«return» رايح جاي."}
+]
+},
+{
+"id": "en-l-a1-shop",
+"title": "في السوبر ماركت",
+"intro": "بتسأل عن حاجة في السوبر ماركت. اسمع الأرقام والكميات.",
+"lv": "A1",
+"lines": [
+{"en": "Excuse me, where is the milk?", "ar": "لو سمحت، اللبن فين؟"},
+{"en": "It is in the back, next to the bread.", "ar": "في الآخر، جانب العيش."},
+{"en": "Thank you. How much is this cheese?", "ar": "شكرًا. الجبنة دي بكام؟"},
+{"en": "Twenty pounds for one pack.", "ar": "عشرين جنيه للعلبة."},
+{"en": "I will take two packs.", "ar": "هاخد علبتين."},
+{"en": "Anything else? The bags are by the door.", "ar": "حاجة تانية؟ الشنط عند الباب."}
+],
+"qs": [
+{"q": "اللبن فين؟", "opts": ["في الآخر جانب العيش", "عند الباب", "أول رف"], "why": "«in the back, next to the bread» يعني في الآخر جانب العيش."},
+{"q": "العميل هياخد كام علبة جبنة؟", "opts": ["علبتين", "علبة واحدة", "تلات علب"], "why": "«I will take two packs» يعني علبتين."},
+{"q": "«Anything else?» معناها إيه؟", "opts": ["حاجة تانية؟", "الحساب كام؟", "في شنط؟"], "why": "سؤال معتاد في المحل: عايز حاجة تانية ولا خلصت؟"}
+]
+},
+{
+"id": "en-l-a1-hotel",
+"title": "في الفندق",
+"intro": "بتوصل الفندق وتحجز ليلة. ركّز على اسمك ورقم الأوضة.",
+"lv": "A1",
+"lines": [
+{"en": "Good evening. Do you have a room for tonight?", "ar": "مساء الخير. عندكم أوضة لليلة دي؟"},
+{"en": "Yes, a single room is fifty pounds.", "ar": "أيوه، أوضة فردية بخمسين جنيه."},
+{"en": "That is fine. My name is Karim.", "ar": "تمام. اسمي كريم."},
+{"en": "Room two hundred and four, on the second floor.", "ar": "أوضة ميتين وأربعة، في الدور التاني."},
+{"en": "What time is breakfast?", "ar": "الفطار الساعة كام؟"},
+{"en": "From seven to ten in the morning.", "ar": "من سبعة لعشرة الصبح."}
+],
+"qs": [
+{"q": "الأوضة بكام؟", "opts": ["خمسين جنيه", "خمستاشر جنيه", "مية جنيه"], "why": "«a single room is fifty pounds» يعني خمسين جنيه."},
+{"q": "الفطار من الساعة كام للساعة كام؟", "opts": ["من سبعة لعشرة", "من ستة لتسعة", "من عشرة لاتنين"], "why": "«From seven to ten in the morning»."},
+{"q": "«on the second floor» يعني أنهي دور؟", "opts": ["الدور التاني", "الدور الأول", "الدور الأخير"], "why": "«second» = تاني. خد بالك: في الإنجليزي الدور الأرضي اسمه ground floor."}
+]
+}
+]

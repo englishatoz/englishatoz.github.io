@@ -1,0 +1,20 @@
+{
+"lv": "A1",
+"qs": [
+{"t": "g", "q": "«___ from Egypt.» — «أنا من مصر»", "opts": ["I am", "I is", "I are"], "why": "مع I بنستخدم am: I am from Egypt."},
+{"t": "g", "q": "«She ___ in a school.» — «هي بتشتغل في مدرسة»", "opts": ["works", "work", "working"], "why": "مع he/she/it الفعل بياخد s في المضارع البسيط: works."},
+{"t": "g", "q": "«___ two brothers.» — «عندي أخين»", "opts": ["I have", "I has", "I am have"], "why": "«عندي» في الإنجليزي بـ have: I have two brothers."},
+{"t": "g", "q": "«This is ___ apple.» — «ده تفاحة»", "opts": ["an", "a", "the an"], "why": "قبل الكلمة اللي بتبدأ بصوت متحرك (a, e, i, o, u) بنستخدم an."},
+{"t": "g", "q": "«___ is your name?» — «اسمك إيه؟»", "opts": ["What", "Who", "Where"], "why": "السؤال عن الاسم بـ What: What is your name?"},
+{"t": "g", "q": "«They ___ at home now.» — «هما في البيت دلوقتي»", "opts": ["are", "is", "am"], "why": "مع they بنستخدم are: They are at home."},
+{"t": "v", "q": "«kitchen» إيه؟", "opts": ["المطبخ", "الحمام", "الأوضة"], "why": "«kitchen» المطبخ، و«bathroom» الحمام، و«bedroom» أوضة النوم."},
+{"t": "v", "q": "عكس كلمة «expensive»؟", "opts": ["cheap", "big", "slow"], "why": "«expensive» غالي، وعكسها «cheap» رخيص."},
+{"t": "v", "q": "«I ___ a shower every morning.»", "opts": ["take", "do", "make"], "why": "بنقول «take a shower» و«have a shower»، مش do ولا make."},
+{"t": "v", "q": "«always» معناها إيه؟", "opts": ["دايمًا", "أبدًا", "أحيانًا"], "why": "«always» دايمًا، و«never» أبدًا، و«sometimes» أحيانًا."},
+{"t": "r", "q": "«Sara gets up at six and walks to school.» — سارة بتروح المدرسة إزاي؟", "opts": ["ماشية على رجليها", "بالأتوبيس", "بالعربية"], "why": "«walks to school» يعني بتمشي للمدرسة."},
+{"t": "r", "q": "«The shop is closed on Friday.» — المحل قافل إمتى؟", "opts": ["يوم الجمعة", "يوم السبت", "كل يوم"], "why": "«closed on Friday» يعني قافل الجمعة."},
+{"t": "r", "q": "«Ali has a small dog and two cats.» — علي عنده كام حيوان؟", "opts": ["تلاتة", "اتنين", "واحد"], "why": "كلب واحد + قطتين = تلاتة."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-a1-1", "text": "I have two brothers and one sister.", "opts": ["I have two brothers and one sister.", "I have two sisters and one brother.", "I have three brothers."], "why": "الجملة فيها two brothers (أخين) وone sister (أخت واحدة)."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-a1-2", "text": "The train leaves at half past six.", "opts": ["The train leaves at half past six.", "The train leaves at half past seven.", "The train leaves at six fifteen."], "why": "«half past six» يعني ٦:٣٠."}
+]
+}

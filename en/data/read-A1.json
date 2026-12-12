@@ -1,0 +1,44 @@
+[
+{
+"id": "en-r-a1-myday",
+"title": "يومي",
+"intro": "نص قصير عن يوم عادي. اقرا مرة بسرعة، ومرة تانية وأنت بتدور على تفاصيل الأسئلة.",
+"lv": "A1",
+"text": "My name is Nour and I live in Cairo. I work in a small office near my home. I get up at seven and have breakfast with my family. At eight I walk to work. I have lunch at two with my friends, and in the evening I study English for one hour. On Fridays I do not work. I visit my mother and we cook together.",
+"gloss": [["get up", "أصحى من النوم"], ["have breakfast", "بفطر"], ["walk to work", "بروح الشغل ماشي"], ["visit", "أزور"]],
+"qs": [
+{"q": "نور ساكنة فين؟", "opts": ["القاهرة", "الإسكندرية", "أسوان"], "why": "«I live in Cairo»."},
+{"q": "بتروح الشغل إزاي؟", "opts": ["ماشية على رجليها", "بالأتوبيس", "بالعربية"], "why": "«At eight I walk to work» — بتمشي."},
+{"q": "بتعمل إيه يوم الجمعة؟", "opts": ["بتزور أمها وبيطبخوا", "بتروح الشغل", "بتذاكر إنجليزي"], "why": "«On Fridays I do not work. I visit my mother and we cook together»."},
+{"q": "بتذاكر إنجليزي قد إيه في اليوم؟", "opts": ["ساعة", "ساعتين", "نص ساعة"], "why": "«I study English for one hour»."}
+]
+},
+{
+"id": "en-r-a1-family",
+"title": "عيلتي",
+"intro": "نص عن عيلة صغيرة. ركّز على الأسماء والأعمار والشغل.",
+"lv": "A1",
+"text": "I have a small family. My father is a driver and my mother is a teacher. I have one brother and two sisters. My brother is eighteen and he is a student at the university. My sisters are younger; they go to school. We live in a flat with three rooms. My grandmother lives with us too. She is seventy years old and she likes cooking.",
+"gloss": [["driver", "سواق"], ["younger", "أصغر"], ["flat", "شقة"], ["grandmother", "جدة"]],
+"qs": [
+{"q": "بابا بيشتغل إيه؟", "opts": ["سواق", "مدرّس", "طالب"], "why": "«My father is a driver»."},
+{"q": "عندهم كام أخ وأخت؟", "opts": ["أخ واحد وأختين", "أخين وأخت", "تلات أخوات"], "why": "«I have one brother and two sisters»."},
+{"q": "الشقة كام أوضة؟", "opts": ["تلاتة", "اتنين", "أربعة"], "why": "«a flat with three rooms»."},
+{"q": "الجدة عندها كام سنة؟", "opts": ["سبعين", "ستين", "تمانين"], "why": "«She is seventy years old»."}
+]
+},
+{
+"id": "en-r-a1-message",
+"title": "رسالة قصيرة",
+"intro": "رسالة من صاحبك بيعزمك على عشاء. اقراها ورد على الأسئلة.",
+"lv": "A1",
+"text": "Hi Ahmed, How are you? I am fine, thanks. Next Thursday is my birthday and I am having dinner at my house at eight. My sister is making fish and rice. Please come and bring your brother. Do not bring anything, just come. Write to me and tell me if you can come. See you soon, Omar.",
+"gloss": [["birthday", "عيد ميلاد"], ["dinner", "عشاء"], ["bring", "تجيب معاك"], ["soon", "قريب"]],
+"qs": [
+{"q": "عمر بيعزم أحمد على إيه؟", "opts": ["عشاء عيد ميلاده", "فطار شغل", "رحلة"], "why": "«Next Thursday is my birthday and I am having dinner at my house at eight»."},
+{"q": "الأكل هيكون إيه؟", "opts": ["سمك ورز", "فراخ", "لحمة"], "why": "«My sister is making fish and rice»."},
+{"q": "عمر طلب من أحمد يجيب إيه؟", "opts": ["مفيش حاجة، يجي بس", "هدية", "أخوه"], "why": "«Do not bring anything, just come» — بس يجيب أخوه معاه."},
+{"q": "العشاء الساعة كام؟", "opts": ["تمانعة", "سبعة", "تسعة"], "why": "«dinner at my house at eight»."}
+]
+}
+]
