@@ -15547,6 +15547,340 @@
      "s": "the-figures-are-accurate"
     }
    ]
+  },
+  {
+   "id": "b2-x-82",
+   "title": "كلمات B2 إضافية · 82",
+   "desc": "20 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "accommodate",
+     "pos": "فعل",
+     "ar": "يستوعب",
+     "ex": "The hall can accommodate 300 people.",
+     "a": "accommodate",
+     "s": "the-hall-can-accommodate-300-people",
+     "pron": "أكومودِيت",
+     "exar": "القاعة تستوعب 300 شخص."
+    },
+    {
+     "es": "ambitious",
+     "pos": "صفة",
+     "ar": "طَموح",
+     "ex": "She is an ambitious young manager.",
+     "a": "ambitious",
+     "s": "she-is-an-ambitious-young-manager",
+     "pron": "أمبيشِس",
+     "exar": "هي مديرة شابة طَموح."
+    },
+    {
+     "es": "cite",
+     "pos": "فعل",
+     "ar": "يستشهد بـ",
+     "ex": "He cited two studies in his talk.",
+     "a": "cite",
+     "s": "he-cited-two-studies-in-his-talk",
+     "pron": "سايت",
+     "exar": "هو استشهد بدراستين في كلامه."
+    },
+    {
+     "es": "despite",
+     "pos": "حرف جر",
+     "ar": "بالرغم من",
+     "ex": "Despite the rain, we went out.",
+     "a": "despite",
+     "s": "despite-the-rain-we-went-out",
+     "pron": "ديسبايت",
+     "exar": "بالرغم من المطر، خرجنا."
+    },
+    {
+     "es": "emphasize",
+     "pos": "فعل",
+     "ar": "يؤكّد على",
+     "ex": "He emphasized the need for speed.",
+     "a": "emphasize",
+     "s": "he-emphasized-the-need-for-speed",
+     "pron": "إمفاسايز",
+     "exar": "هو أكّد على ضرورة السرعة."
+    },
+    {
+     "es": "manipulate",
+     "pos": "فعل",
+     "ar": "يتلاعب بـ",
+     "ex": "They manipulate the numbers.",
+     "a": "manipulate",
+     "s": "they-manipulate-the-numbers",
+     "pron": "مَنِبيوليت",
+     "exar": "هم بيتلاعبوا بالأرقام."
+    },
+    {
+     "es": "prioritize",
+     "pos": "فعل",
+     "ar": "يرتّب أولويات",
+     "ex": "Prioritize the urgent tasks.",
+     "a": "prioritize",
+     "s": "prioritize-the-urgent-tasks",
+     "pron": "برايورِتايز",
+     "exar": "رتّب المهام العاجلة الأول."
+    },
+    {
+     "es": "utilize",
+     "pos": "فعل",
+     "ar": "يستخدم",
+     "ex": "We utilize every resource.",
+     "a": "utilize",
+     "s": "we-utilize-every-resource",
+     "pron": "يوتِلايز",
+     "exar": "إحنا بنستخدم كل مورد."
+    },
+    {
+     "es": "autonomous",
+     "pos": "صفة",
+     "ar": "مستقل",
+     "ex": "The region is largely autonomous.",
+     "a": "autonomous",
+     "s": "the-region-is-largely-autonomous",
+     "pron": "أتونومِس",
+     "exar": "المنطقة مستقلة لحد كبير."
+    },
+    {
+     "es": "compel",
+     "pos": "فعل",
+     "ar": "يجبر",
+     "ex": "Bad weather compelled us to stay.",
+     "a": "compel",
+     "s": "bad-weather-compelled-us-to-stay",
+     "pron": "كومبيل",
+     "exar": "الطقس الوحش أجبرنا نقعد."
+    },
+    {
+     "es": "conform",
+     "pos": "فعل",
+     "ar": "يتوافق مع",
+     "ex": "The product must conform to the standard.",
+     "a": "conform",
+     "s": "the-product-must-conform-to-the-standard",
+     "pron": "كونفورم",
+     "exar": "المنتج لازم يتوافق مع المعيار."
+    },
+    {
+     "es": "constrain",
+     "pos": "فعل",
+     "ar": "يقيّد",
+     "ex": "Low funds constrained the project.",
+     "a": "constrain",
+     "s": "low-funds-constrained-the-project",
+     "pron": "كونستراين",
+     "exar": "قلة الفلوس قيّدت المشروع."
+    },
+    {
+     "es": "designate",
+     "pos": "فعل",
+     "ar": "يحدّد",
+     "ex": "This area is designated for parking.",
+     "a": "designate",
+     "s": "this-area-is-designated-for-parking",
+     "pron": "ديزيجنِيت",
+     "exar": "المنطقة دي محدّدة للباركنج."
+    },
+    {
+     "es": "deviate",
+     "pos": "فعل",
+     "ar": "ينحرف عن",
+     "ex": "Don't deviate from the plan.",
+     "a": "deviate",
+     "s": "don-t-deviate-from-the-plan",
+     "pron": "ديفيِيت",
+     "exar": "ماتنحرفش عن الخطة."
+    },
+    {
+     "es": "elicit",
+     "pos": "فعل",
+     "ar": "يستدعي",
+     "ex": "The question elicited a long answer.",
+     "a": "elicit",
+     "s": "the-question-elicited-a-long-answer",
+     "pron": "إليسِت",
+     "exar": "السؤال استدعى إجابة طويلة."
+    },
+    {
+     "es": "endeavor",
+     "pos": "اسم",
+     "ar": "مسعى",
+     "ex": "The project was a serious endeavor.",
+     "a": "endeavor",
+     "s": "the-project-was-a-serious-endeavor",
+     "pron": "إنديفَر",
+     "exar": "المشروع كان مسعى جدي."
+    },
+    {
+     "es": "entail",
+     "pos": "فعل",
+     "ar": "يستلزم",
+     "ex": "The job entails a lot of travel.",
+     "a": "entail",
+     "s": "the-job-entails-a-lot-of-travel",
+     "pron": "إنتيل",
+     "exar": "الشغل بيستلزم سفر كتير."
+    },
+    {
+     "es": "expedite",
+     "pos": "فعل",
+     "ar": "يعجّل",
+     "ex": "They expedited the delivery.",
+     "a": "expedite",
+     "s": "they-expedited-the-delivery",
+     "pron": "إكسپِدايت",
+     "exar": "هم عجّلوا التسليم."
+    },
+    {
+     "es": "foster",
+     "pos": "فعل",
+     "ar": "يشجّع",
+     "ex": "Good teachers foster curiosity.",
+     "a": "foster",
+     "s": "good-teachers-foster-curiosity",
+     "pron": "فوستر",
+     "exar": "المدرسين الكويسين بيشجعوا الفضول."
+    },
+    {
+     "es": "hinder",
+     "pos": "فعل",
+     "ar": "يعرقل",
+     "ex": "Heavy rain hindered the search.",
+     "a": "hinder",
+     "s": "heavy-rain-hindered-the-search",
+     "pron": "هيندر",
+     "exar": "المطر الشديد عرقل البحث."
+    }
+   ]
+  },
+  {
+   "id": "b2-x-83",
+   "title": "كلمات B2 إضافية · 83",
+   "desc": "12 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "impair",
+     "pos": "فعل",
+     "ar": "يضرّ بـ",
+     "ex": "Lack of sleep impairs memory.",
+     "a": "impair",
+     "s": "lack-of-sleep-impairs-memory",
+     "pron": "إمبير",
+     "exar": "قلة النوم بتضر بالذاكرة."
+    },
+    {
+     "es": "instigate",
+     "pos": "فعل",
+     "ar": "يحرّض على",
+     "ex": "He instigated the whole change.",
+     "a": "instigate",
+     "s": "he-instigated-the-whole-change",
+     "pron": "إنستيجِيت",
+     "exar": "هو حرّض على التغيير كله."
+    },
+    {
+     "es": "necessitate",
+     "pos": "فعل",
+     "ar": "يستوجب",
+     "ex": "The delay necessitated a new plan.",
+     "a": "necessitate",
+     "s": "the-delay-necessitated-a-new-plan",
+     "pron": "نيسيسيتِيت",
+     "exar": "التأخير استوجب خطة جديدة."
+    },
+    {
+     "es": "outweigh",
+     "pos": "فعل",
+     "ar": "يفوق في الأهمية",
+     "ex": "The benefits outweigh the risks.",
+     "a": "outweigh",
+     "s": "the-benefits-outweigh-the-risks",
+     "pron": "أوتوي",
+     "exar": "الفوائد تفوق المخاطر."
+    },
+    {
+     "es": "predominant",
+     "pos": "صفة",
+     "ar": "سائد",
+     "ex": "Blue is the predominant color here.",
+     "a": "predominant",
+     "s": "blue-is-the-predominant-color-here",
+     "pron": "بريدومينِنت",
+     "exar": "الأزرق هو اللون السائد هنا."
+    },
+    {
+     "es": "prolong",
+     "pos": "فعل",
+     "ar": "يطيل",
+     "ex": "Bad roads prolonged the trip.",
+     "a": "prolong",
+     "s": "bad-roads-prolonged-the-trip",
+     "pron": "برولونغ",
+     "exar": "الطرق الوحشة طالت الرحلة."
+    },
+    {
+     "es": "reinstate",
+     "pos": "فعل",
+     "ar": "يعيد",
+     "ex": "They reinstated the old rule.",
+     "a": "reinstate",
+     "s": "they-reinstated-the-old-rule",
+     "pron": "رينستِيت",
+     "exar": "هم رجّعوا القاعدة القديمة."
+    },
+    {
+     "es": "reside",
+     "pos": "فعل",
+     "ar": "يقيم",
+     "ex": "She resides in Cairo now.",
+     "a": "reside",
+     "s": "she-resides-in-cairo-now",
+     "pron": "ريزايد",
+     "exar": "هي مقيمة في القاهرة دلوقتي."
+    },
+    {
+     "es": "scrutinize",
+     "pos": "فعل",
+     "ar": "يدقّق في",
+     "ex": "They scrutinized every line of the contract.",
+     "a": "scrutinize",
+     "s": "they-scrutinized-every-line-of-the-contract",
+     "pron": "سكروتِنايز",
+     "exar": "هم دققوا في كل سطر في العقد."
+    },
+    {
+     "es": "terminate",
+     "pos": "فعل",
+     "ar": "ينهي",
+     "ex": "They terminated the agreement early.",
+     "a": "terminate",
+     "s": "they-terminated-the-agreement-early",
+     "pron": "تِرمينِيت",
+     "exar": "هم أنهوا الاتفاق بدري."
+    },
+    {
+     "es": "upheld",
+     "pos": "فعل",
+     "ar": "أيّد",
+     "ex": "The court upheld the earlier ruling.",
+     "a": "upheld",
+     "s": "the-court-upheld-the-earlier-ruling",
+     "pron": "أفهيلد",
+     "exar": "المحكمة أيّدت الحكم السابق."
+    },
+    {
+     "es": "warrant",
+     "pos": "فعل",
+     "ar": "يبرّر",
+     "ex": "The evidence doesn't warrant such a claim.",
+     "a": "warrant",
+     "s": "the-evidence-doesn-t-warrant-such-a-claim",
+     "pron": "وورنت",
+     "exar": "الدليل مايبرّرش ادعاء زي ده."
+    }
+   ]
   }
  ]
 }

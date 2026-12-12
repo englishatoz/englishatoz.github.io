@@ -12927,6 +12927,213 @@
      "exar": "الجزم دي بوظت في سنة."
     }
    ]
+  },
+  {
+   "id": "b1-x-60",
+   "title": "كلمات B1 إضافية · 60",
+   "desc": "20 كلمة من مستوى B1 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "although",
+     "pos": "حرف عطف",
+     "ar": "على الرغم من",
+     "ex": "Although it was late, she kept working.",
+     "a": "although",
+     "s": "although-it-was-late-she-kept-working",
+     "pron": "أولذو",
+     "exar": "على الرغم إنه كان متأخر، فضلت شغالة."
+    },
+    {
+     "es": "apologize",
+     "pos": "فعل",
+     "ar": "يعتذر",
+     "ex": "He apologized for being late.",
+     "a": "apologize",
+     "s": "he-apologized-for-being-late",
+     "pron": "أبولوجايز",
+     "exar": "هو اعتذر لأنه اتأخر."
+    },
+    {
+     "es": "common",
+     "pos": "صفة",
+     "ar": "شائع",
+     "ex": "That name is very common here.",
+     "a": "common",
+     "s": "that-name-is-very-common-here",
+     "pron": "كومون",
+     "exar": "الاسم ده شائع جدًا هنا."
+    },
+    {
+     "es": "depend",
+     "pos": "فعل",
+     "ar": "يعتمد على",
+     "ex": "Children depend on their parents.",
+     "a": "depend",
+     "s": "children-depend-on-their-parents",
+     "pron": "ديبند",
+     "exar": "الأطفال بيعتمدوا على أهلهم."
+    },
+    {
+     "es": "except",
+     "pos": "حرف جر",
+     "ar": "ما عدا",
+     "ex": "Everyone came except him.",
+     "a": "except",
+     "s": "everyone-came-except-him",
+     "pron": "إكسِبت",
+     "exar": "الكل جه ما عدا هو."
+    },
+    {
+     "es": "neighbor",
+     "pos": "اسم",
+     "ar": "جار",
+     "ex": "My neighbor helped me fix the door.",
+     "a": "neighbor",
+     "s": "my-neighbor-helped-me-fix-the-door",
+     "pron": "نَيبَر",
+     "exar": "جاري ساعدني أصلّح الباب."
+    },
+    {
+     "es": "organize",
+     "pos": "فعل",
+     "ar": "ينظّم",
+     "ex": "She organized the meeting very well.",
+     "a": "organize",
+     "s": "she-organized-the-meeting-very-well",
+     "pron": "أورجانيز",
+     "exar": "هي نظّمت الاجتماع كويس جدًا."
+    },
+    {
+     "es": "plenty",
+     "pos": "ضمير",
+     "ar": "كثير",
+     "ex": "There is plenty of time left.",
+     "a": "plenty",
+     "s": "there-is-plenty-of-time-left",
+     "pron": "بلينتي",
+     "exar": "فاضل وقت كثير."
+    },
+    {
+     "es": "pollute",
+     "pos": "فعل",
+     "ar": "يلوّث",
+     "ex": "Factories pollute the river.",
+     "a": "pollute",
+     "s": "factories-pollute-the-river",
+     "pron": "بولوت",
+     "exar": "المصانع بتلوّث النهر."
+    },
+    {
+     "es": "recognize",
+     "pos": "فعل",
+     "ar": "يتعرّف على",
+     "ex": "I didn't recognize you with glasses.",
+     "a": "recognize",
+     "s": "i-didn-t-recognize-you-with-glasses",
+     "pron": "ريكوجنايز",
+     "exar": "معرفتكش وأنت لابس نضارة."
+    },
+    {
+     "es": "shock",
+     "pos": "اسم",
+     "ar": "صدمة",
+     "ex": "The news was a big shock.",
+     "a": "shock",
+     "s": "the-news-was-a-big-shock",
+     "pron": "شوك",
+     "exar": "الخبر كان صدمة كبيرة."
+    },
+    {
+     "es": "solve",
+     "pos": "فعل",
+     "ar": "يحل",
+     "ex": "Can you solve this problem?",
+     "a": "solve",
+     "s": "can-you-solve-this-problem",
+     "pron": "سولف",
+     "exar": "تقدر تحل المشكلة دي؟"
+    },
+    {
+     "es": "stair",
+     "pos": "اسم",
+     "ar": "درجة سلم",
+     "ex": "She ran up the stairs.",
+     "a": "stair",
+     "s": "she-ran-up-the-stairs",
+     "pron": "ستير",
+     "exar": "هي طلعت السلم بسرعة."
+    },
+    {
+     "es": "though",
+     "pos": "حرف عطف",
+     "ar": "مع إن",
+     "ex": "It was hard, though I enjoyed it.",
+     "a": "though",
+     "s": "it-was-hard-though-i-enjoyed-it",
+     "pron": "ذو",
+     "exar": "كان صعب، مع إني استمتعت بيه."
+    },
+    {
+     "es": "toward",
+     "pos": "حرف جر",
+     "ar": "ناحية",
+     "ex": "He walked toward the door.",
+     "a": "toward",
+     "s": "he-walked-toward-the-door",
+     "pron": "تووُرد",
+     "exar": "هو مشي ناحية الباب."
+    },
+    {
+     "es": "unless",
+     "pos": "حرف عطف",
+     "ar": "إلا لو",
+     "ex": "I won't go unless you come.",
+     "a": "unless",
+     "s": "i-won-t-go-unless-you-come",
+     "pron": "أنليس",
+     "exar": "مش هروح إلا لو إنت جيت."
+    },
+    {
+     "es": "until",
+     "pos": "حرف جر",
+     "ar": "لغاية",
+     "ex": "Wait until I come back.",
+     "a": "until",
+     "s": "wait-until-i-come-back",
+     "pron": "أنتيل",
+     "exar": "استنى لغاية ما أرجع."
+    },
+    {
+     "es": "vacation",
+     "pos": "اسم",
+     "ar": "إجازة",
+     "ex": "We spent our vacation at the sea.",
+     "a": "vacation",
+     "s": "we-spent-our-vacation-at-the-sea",
+     "pron": "فاكيشن",
+     "exar": "قضينا الإجازة عند البحر."
+    },
+    {
+     "es": "wage",
+     "pos": "اسم",
+     "ar": "أجر",
+     "ex": "He works for a low wage.",
+     "a": "wage",
+     "s": "he-works-for-a-low-wage",
+     "pron": "ويج",
+     "exar": "هو بيشتغل بأجر قليل."
+    },
+    {
+     "es": "well",
+     "pos": "ظرف",
+     "ar": "كويس",
+     "ex": "She sings very well.",
+     "a": "well",
+     "s": "she-sings-very-well",
+     "pron": "ويل",
+     "exar": "هي بتغني كويس جدًا."
+    }
+   ]
   }
  ]
 }
