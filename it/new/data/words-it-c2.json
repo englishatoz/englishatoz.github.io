@@ -6,7 +6,7 @@
 "name": "بناء يدوي لمفردات C2 الإيطالية",
 "url": "https://www.internazionale.it/opinione/tullio-de-mauro/2016/12/23/il-nuovo-vocabolario-di-base-della-lingua-italiana",
 "officialItems": 1500,
-"note": "مستوى C2: 830 كلمة مكتوبة بالإيد في 152 موضوع. كل كلمة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم."
+"note": "مستوى C2: 1520 كلمة مكتوبة بالإيد في 267 موضوع. كل كلمة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم."
 },
 "log": [
 "C2 rebuild: 32 words in 4 topics",
@@ -30,7 +30,21 @@
 "C2 rebuild: 614 words in 116 topics",
 "C2 rebuild: 686 words in 128 topics",
 "C2 rebuild: 758 words in 140 topics",
-"C2 rebuild: 830 words in 152 topics"
+"C2 rebuild: 830 words in 152 topics",
+"C2 rebuild: 902 words in 164 topics",
+"C2 rebuild: 974 words in 176 topics",
+"C2 rebuild: 1046 words in 188 topics",
+"C2 rebuild: 1094 words in 196 topics",
+"C2 rebuild: 1142 words in 204 topics",
+"C2 rebuild: 1190 words in 212 topics",
+"C2 rebuild: 1262 words in 224 topics",
+"C2 rebuild: 1262 words in 224 topics",
+"C2 rebuild: 1262 words in 224 topics",
+"C2 rebuild: 1370 words in 242 topics",
+"C2 rebuild: 1370 words in 242 topics",
+"C2 rebuild: 1472 words in 259 topics",
+"C2 rebuild: 1472 words in 259 topics",
+"C2 rebuild: 1520 words in 267 topics"
 ],
 "topics": [
 {
@@ -3017,7 +3031,7 @@
 },
 {
 "es": "mediazione",
-"pron": "ميديatsيونِه",
+"pron": "ميدياتسيونِه",
 "pos": "اسم",
 "ar": "وساطة",
 "ex": "La mediazione è discreta.",
@@ -5995,7 +6009,7 @@
 },
 {
 "es": "volontariato",
-"pron": "ڤولونتاريato",
+"pron": "ڤولونتاريَاتو",
 "pos": "اسم",
 "ar": "تطوع",
 "ex": "Il volontariato sostituisce lo Stato.",
@@ -7144,7 +7158,7 @@
 },
 {
 "es": "dissalazione",
-"pron": "ديسّالatsيونِه",
+"pron": "ديسّالاتسيونِه",
 "pos": "اسم",
 "ar": "تحلية",
 "ex": "La dissalazione consuma.",
@@ -7402,7 +7416,7 @@
 },
 {
 "es": "algoritmo di assegnazione",
-"pron": "ألگوريتّمو دي أسّينيatsيونِه",
+"pron": "ألگوريتّمو دي أسّينيَاتسيونِه",
 "pos": "تعبير",
 "ar": "خوارزمية توزيع",
 "ex": "L algoritmo di assegnazione è opaco.",
@@ -7506,6 +7520,1882 @@
 "exar": "الترصد ناقص.",
 "a": "it-c2-sorveglianza-epidemiologica",
 "s": "it-c2-sorveglianza-epidemiologica-slow"
+}
+]
+},
+{
+"id": "it-c2-epistemologia2",
+"title": "إبستمولوجيا C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "fondamento",
+"pron": "فوندامِنتو",
+"pos": "اسم",
+"ar": "أساس",
+"ex": "Il fondamento è fragile.",
+"exar": "الأساس هش.",
+"a": "it-c2-fondamento",
+"s": "it-c2-fondamento-slow"
+},
+{
+"es": "scetticismo",
+"pron": "شيتّيتشيزمو",
+"pos": "اسم",
+"ar": "تشكك",
+"ex": "Lo scetticismo è metodico.",
+"exar": "التشكك منهجي.",
+"a": "it-c2-scetticismo",
+"s": "it-c2-scetticismo-slow"
+},
+{
+"es": "evidenza",
+"pron": "إڤيدِنزا",
+"pos": "اسم",
+"ar": "دليل",
+"ex": "L evidenza è contestabile.",
+"exar": "الدليل قابل للنقض.",
+"a": "it-c2-evidenza",
+"s": "it-c2-evidenza-slow"
+},
+{
+"es": "verità",
+"pron": "ڤيريتا",
+"pos": "اسم",
+"ar": "حقيقة",
+"ex": "La verità è provvisoria.",
+"exar": "الحقيقة مؤقتة.",
+"a": "it-c2-verita",
+"s": "it-c2-verita-slow"
+},
+{
+"es": "autorità epistemica",
+"pron": "أوتوريتا إپيستيميكا",
+"pos": "تعبير",
+"ar": "سلطة معرفية",
+"ex": "L autorità epistemica si contesta.",
+"exar": "السلطة المعرفية متنازع عليها.",
+"a": "it-c2-autorita-epistemica",
+"s": "it-c2-autorita-epistemica-slow"
+},
+{
+"es": "credenza",
+"pron": "كرِدِنزا",
+"pos": "اسم",
+"ar": "اعتقاد",
+"ex": "La credenza è giustificata.",
+"exar": "الاعتقاد مبرر.",
+"a": "it-c2-credenza",
+"s": "it-c2-credenza-slow"
+}
+]
+},
+{
+"id": "it-c2-misura2",
+"title": "قياس C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "unità di misura",
+"pron": "أونيتا دي ميزورا",
+"pos": "تعبير",
+"ar": "وحدة قياس",
+"ex": "L unità di misura è convenzionale.",
+"exar": "الوحدة اصطلاحية.",
+"a": "it-c2-unita-di-misura",
+"s": "it-c2-unita-di-misura-slow"
+},
+{
+"es": "taratura",
+"pron": "تاراتورا",
+"pos": "اسم",
+"ar": "معايرة",
+"ex": "La taratura è scaduta.",
+"exar": "المعايرة منتهية.",
+"a": "it-c2-taratura",
+"s": "it-c2-taratura-slow"
+},
+{
+"es": "margine di errore",
+"pron": "مارجينِه دي إرّورِه",
+"pos": "تعبير",
+"ar": "هامش خطأ",
+"ex": "Il margine di errore è ampio.",
+"exar": "الهامش واسع.",
+"a": "it-c2-margine-di-errore",
+"s": "it-c2-margine-di-errore-slow"
+},
+{
+"es": "approssimazione",
+"pron": "أپّروسّيماتسيونِه",
+"pos": "اسم",
+"ar": "تقريب",
+"ex": "L approssimazione è accettabile.",
+"exar": "التقريب مقبول.",
+"a": "it-c2-approssimazione",
+"s": "it-c2-approssimazione-slow"
+},
+{
+"es": "scala",
+"pron": "سكالا",
+"pos": "اسم",
+"ar": "مقياس",
+"ex": "La scala è logaritmica.",
+"exar": "المقياس لوغاريتمي.",
+"a": "it-c2-scala",
+"s": "it-c2-scala-slow"
+},
+{
+"es": "riferimento",
+"pron": "ريفيريمِنتو",
+"pos": "اسم",
+"ar": "مرجع",
+"ex": "Il riferimento è assoluto.",
+"exar": "المرجع مطلق.",
+"a": "it-c2-riferimento",
+"s": "it-c2-riferimento-slow"
+}
+]
+},
+{
+"id": "it-c2-competenze2",
+"title": "مهارات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "competenza",
+"pron": "كومپِتِنزا",
+"pos": "اسم",
+"ar": "كفاءة",
+"ex": "La competenza è tacita.",
+"exar": "الكفاءة ضمنية.",
+"a": "it-c2-competenza",
+"s": "it-c2-competenza-slow"
+},
+{
+"es": "qualifica",
+"pron": "كواليفيكا",
+"pos": "اسم",
+"ar": "مؤهل",
+"ex": "La qualifica è riconosciuta.",
+"exar": "المؤهل معترف بيه.",
+"a": "it-c2-qualifica",
+"s": "it-c2-qualifica-slow"
+},
+{
+"es": "apprendistato",
+"pron": "أپّرِنديستاتو",
+"pos": "اسم",
+"ar": "تلمذة مهنية",
+"ex": "L apprendistato è scomparso.",
+"exar": "التلمذة اختفت.",
+"a": "it-c2-apprendistato",
+"s": "it-c2-apprendistato-slow"
+},
+{
+"es": "aggiornamento",
+"pron": "أجّيورنامِنتو",
+"pos": "اسم",
+"ar": "تحديث مهني",
+"ex": "L aggiornamento è obbligatorio.",
+"exar": "التحديث إلزامي.",
+"a": "it-c2-aggiornamento",
+"s": "it-c2-aggiornamento-slow"
+},
+{
+"es": "obsolescenza delle competenze",
+"pron": "أوبسولِشِنزا دِلّي كومپِتِنتسِه",
+"pos": "تعبير",
+"ar": "تقادم مهارات",
+"ex": "L obsolescenza delle competenze accelera.",
+"exar": "تقادم المهارات بيتسارع.",
+"a": "it-c2-obsolescenza-delle-competenze",
+"s": "it-c2-obsolescenza-delle-competenze-slow"
+},
+{
+"es": "mobilità professionale",
+"pron": "موبيليتا پروفسيونالِه",
+"pos": "تعبير",
+"ar": "حراك مهني",
+"ex": "La mobilità professionale è bassa.",
+"exar": "الحراك المهني ضعيف.",
+"a": "it-c2-mobilita-professionale",
+"s": "it-c2-mobilita-professionale-slow"
+}
+]
+},
+{
+"id": "it-c2-teatro2",
+"title": "مسرح C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "allestimento scenico",
+"pron": "ألّيستيمِنتو شِنيكو",
+"pos": "تعبير",
+"ar": "إخراج مسرحي",
+"ex": "L allestimento scenico è essenziale.",
+"exar": "الإخراج مقتضب.",
+"a": "it-c2-allestimento-scenico",
+"s": "it-c2-allestimento-scenico-slow"
+},
+{
+"es": "prova",
+"pron": "پروڤا",
+"pos": "اسم",
+"ar": "بروفة",
+"ex": "La prova generale è domani.",
+"exar": "البروفة النهائية بكرة.",
+"a": "it-c2-prova",
+"s": "it-c2-prova-slow"
+},
+{
+"es": "platea",
+"pron": "پلاتِيا",
+"pos": "اسم",
+"ar": "صالة",
+"ex": "La platea è vuota.",
+"exar": "الصالة فاضية.",
+"a": "it-c2-platea",
+"s": "it-c2-platea-slow"
+},
+{
+"es": "monologo",
+"pron": "مونولوگو",
+"pos": "اسم",
+"ar": "مونولوج",
+"ex": "Il monologo è lungo.",
+"exar": "المونولوج طويل.",
+"a": "it-c2-monologo",
+"s": "it-c2-monologo-slow"
+},
+{
+"es": "improvvisazione",
+"pron": "إمپروڤيزّاتسيونِه",
+"pos": "اسم",
+"ar": "ارتجال",
+"ex": "L improvvisazione è guidata.",
+"exar": "الارتجال موجّه.",
+"a": "it-c2-improvvisazione",
+"s": "it-c2-improvvisazione-slow"
+},
+{
+"es": "didascalia",
+"pron": "ديداسكاليا",
+"pos": "اسم",
+"ar": "إرشاد مسرحي",
+"ex": "La didascalia è assente.",
+"exar": "الإرشاد غايب.",
+"a": "it-c2-didascalia",
+"s": "it-c2-didascalia-slow"
+}
+]
+},
+{
+"id": "it-c2-inflazione2",
+"title": "تضخم C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "inflazione",
+"pron": "إنفلاتسيونِه",
+"pos": "اسم",
+"ar": "تضخم",
+"ex": "L inflazione erode i salari.",
+"exar": "التضخم بياكل الأجور.",
+"a": "it-c2-inflazione",
+"s": "it-c2-inflazione-slow"
+},
+{
+"es": "deflazione",
+"pron": "دِفلاتسيونِه",
+"pos": "اسم",
+"ar": "انكماش أسعار",
+"ex": "La deflazione paralizza.",
+"exar": "الانكماش بيشل.",
+"a": "it-c2-deflazione",
+"s": "it-c2-deflazione-slow"
+},
+{
+"es": "potere d acquisto",
+"pron": "پوتِرِه داتّكوِستو",
+"pos": "تعبير",
+"ar": "قوة شرائية",
+"ex": "Il potere d acquisto cala.",
+"exar": "القوة الشرائية بتقل.",
+"a": "it-c2-potere-d-acquisto",
+"s": "it-c2-potere-d-acquisto-slow"
+},
+{
+"es": "paniere",
+"pron": "پانيِرِه",
+"pos": "اسم",
+"ar": "سلة سلع",
+"ex": "Il paniere è aggiornato.",
+"exar": "السلة بتتحدث.",
+"a": "it-c2-paniere",
+"s": "it-c2-paniere-slow"
+},
+{
+"es": "rincaro",
+"pron": "رينكارو",
+"pos": "اسم",
+"ar": "غلاء",
+"ex": "Il rincaro è generalizzato.",
+"exar": "الغلاء عام.",
+"a": "it-c2-rincaro",
+"s": "it-c2-rincaro-slow"
+},
+{
+"es": "svalutazione salariale",
+"pron": "سڤالوتاتسيونِه سالاريالِه",
+"pos": "تعبير",
+"ar": "تآكل الأجور",
+"ex": "La svalutazione salariale è silenziosa.",
+"exar": "تآكل الأجور صامت.",
+"a": "it-c2-svalutazione-salariale",
+"s": "it-c2-svalutazione-salariale-slow"
+}
+]
+},
+{
+"id": "it-c2-logistica2",
+"title": "لوجستيات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "approvvigionamento",
+"pron": "أپّروڤيجيونامِنتو",
+"pos": "اسم",
+"ar": "تزويد",
+"ex": "L approvvigionamento è fragile.",
+"exar": "التزويد هش.",
+"a": "it-c2-approvvigionamento",
+"s": "it-c2-approvvigionamento-slow"
+},
+{
+"es": "magazzino",
+"pron": "ماگاتسينو",
+"pos": "اسم",
+"ar": "مخزن",
+"ex": "Il magazzino è saturo.",
+"exar": "المخزن متشبع.",
+"a": "it-c2-magazzino",
+"s": "it-c2-magazzino-slow"
+},
+{
+"es": "collo",
+"pron": "كولّو",
+"pos": "اسم",
+"ar": "طرد",
+"ex": "Il collo è danneggiato.",
+"exar": "الطرد تالف.",
+"a": "it-c2-collo",
+"s": "it-c2-collo-slow"
+},
+{
+"es": "dogana",
+"pron": "دوغانا",
+"pos": "اسم",
+"ar": "جمارك",
+"ex": "La dogana è lenta.",
+"exar": "الجمارك بطيئة.",
+"a": "it-c2-dogana",
+"s": "it-c2-dogana-slow"
+},
+{
+"es": "tracciabilità",
+"pron": "تراتشّابيليتا",
+"pos": "اسم",
+"ar": "تتبع",
+"ex": "La tracciabilità è parziale.",
+"exar": "التتبع جزئي.",
+"a": "it-c2-tracciabilita",
+"s": "it-c2-tracciabilita-slow"
+},
+{
+"es": "ultimo miglio",
+"pron": "أولتيمو ميليو",
+"pos": "تعبير",
+"ar": "الميل الأخير",
+"ex": "L ultimo miglio costa.",
+"exar": "الميل الأخير بيكلّف.",
+"a": "it-c2-ultimo-miglio",
+"s": "it-c2-ultimo-miglio-slow"
+}
+]
+},
+{
+"id": "it-c2-idrogeno2",
+"title": "هيدروجين C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "elettrolisi",
+"pron": "إلِتّروليزي",
+"pos": "اسم",
+"ar": "تحليل كهربائي",
+"ex": "L elettrolisi consuma.",
+"exar": "التحليل بيستهلك.",
+"a": "it-c2-elettrolisi",
+"s": "it-c2-elettrolisi-slow"
+},
+{
+"es": "idrogeno verde",
+"pron": "إيدروجِنو ڤِردِه",
+"pos": "تعبير",
+"ar": "هيدروجين أخضر",
+"ex": "L idrogeno verde è scarso.",
+"exar": "الهيدروجين الأخضر قليل.",
+"a": "it-c2-idrogeno-verde",
+"s": "it-c2-idrogeno-verde-slow"
+},
+{
+"es": "trasporto",
+"pron": "تراسپورتو",
+"pos": "اسم",
+"ar": "نقل",
+"ex": "Il trasporto pesante è difficile.",
+"exar": "النقل الثقيل صعب.",
+"a": "it-c2-trasporto",
+"s": "it-c2-trasporto-slow"
+},
+{
+"es": "serbatoio",
+"pron": "سِرباتويو",
+"pos": "اسم",
+"ar": "خزان",
+"ex": "Il serbatoio è sicuro.",
+"exar": "الخزان آمن.",
+"a": "it-c2-serbatoio",
+"s": "it-c2-serbatoio-slow"
+},
+{
+"es": "rendimento",
+"pron": "رِنديمِنتو",
+"pos": "اسم",
+"ar": "مردود",
+"ex": "Il rendimento è basso.",
+"exar": "المردود منخفض.",
+"a": "it-c2-rendimento",
+"s": "it-c2-rendimento-slow"
+},
+{
+"es": "sussidio pubblico",
+"pron": "سوسّيديو پوبّليكو",
+"pos": "تعبير",
+"ar": "دعم عام",
+"ex": "Il sussidio pubblico è decisivo.",
+"exar": "الدعم العام حاسم.",
+"a": "it-c2-sussidio-pubblico",
+"s": "it-c2-sussidio-pubblico-slow"
+}
+]
+},
+{
+"id": "it-c2-reti2",
+"title": "شبكات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "cablaggio",
+"pron": "كابلاجّو",
+"pos": "اسم",
+"ar": "تمديد كابلات",
+"ex": "Il cablaggio è incompleto.",
+"exar": "التمديد ناقص.",
+"a": "it-c2-cablaggio",
+"s": "it-c2-cablaggio-slow"
+},
+{
+"es": "fibra",
+"pron": "فيبرا",
+"pos": "اسم",
+"ar": "ألياف",
+"ex": "La fibra è diseguale.",
+"exar": "الألياف غير متساوية.",
+"a": "it-c2-fibra",
+"s": "it-c2-fibra-slow"
+},
+{
+"es": "copertura",
+"pron": "كوپِرتورا",
+"pos": "اسم",
+"ar": "تغطية",
+"ex": "La copertura è parziale.",
+"exar": "التغطية جزئية.",
+"a": "it-c2-copertura",
+"s": "it-c2-copertura-slow"
+},
+{
+"es": "monopolio naturale",
+"pron": "مونوپوليو ناتورالِه",
+"pos": "تعبير",
+"ar": "احتكار طبيعي",
+"ex": "Il monopolio naturale va regolato.",
+"exar": "الاحتكار الطبيعي محتاج تنظيم.",
+"a": "it-c2-monopolio-naturale",
+"s": "it-c2-monopolio-naturale-slow"
+},
+{
+"es": "canone d accesso",
+"pron": "كانونِه داتّشِسّو",
+"pos": "تعبير",
+"ar": "رسم وصول",
+"ex": "Il canone d accesso è alto.",
+"exar": "رسم الوصول عالي.",
+"a": "it-c2-canone-d-accesso",
+"s": "it-c2-canone-d-accesso-slow"
+},
+{
+"es": "neutralità della rete",
+"pron": "نِوتراليتا دِلّا رِتِه",
+"pos": "تعبير",
+"ar": "حياد الشبكة",
+"ex": "La neutralità della rete è violata.",
+"exar": "حياد الشبكة بينتهك.",
+"a": "it-c2-neutralita-della-rete",
+"s": "it-c2-neutralita-della-rete-slow"
+}
+]
+},
+{
+"id": "it-c2-opera2",
+"title": "أوبرا C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "libretto",
+"pron": "ليبريتّو",
+"pos": "اسم",
+"ar": "نص أوبرالي",
+"ex": "Il libretto è datato.",
+"exar": "النص قديم.",
+"a": "it-c2-libretto",
+"s": "it-c2-libretto-slow"
+},
+{
+"es": "aria",
+"pron": "آريا",
+"pos": "اسم",
+"ar": "أريا",
+"ex": "L aria è celebre.",
+"exar": "الأريا شهيرة.",
+"a": "it-c2-aria",
+"s": "it-c2-aria-slow"
+},
+{
+"es": "soprano",
+"pron": "سوپرانو",
+"pos": "اسم",
+"ar": "سوبرانو",
+"ex": "Il soprano è acuto.",
+"exar": "السوبرانو حاد.",
+"a": "it-c2-soprano",
+"s": "it-c2-soprano-slow"
+},
+{
+"es": "allestimento",
+"pron": "ألّيستيمِنتو",
+"pos": "اسم",
+"ar": "إنتاج مسرحي",
+"ex": "L allestimento è moderno.",
+"exar": "الإنتاج حديث.",
+"a": "it-c2-allestimento",
+"s": "it-c2-allestimento-slow"
+},
+{
+"es": "sipario",
+"pron": "سيپاريو",
+"pos": "اسم",
+"ar": "ستارة",
+"ex": "Il sipario è calato.",
+"exar": "الستارة اتسدلت.",
+"a": "it-c2-sipario",
+"s": "it-c2-sipario-slow"
+},
+{
+"es": "applauso",
+"pron": "أپّلاوزو",
+"pos": "اسم",
+"ar": "تصفيق",
+"ex": "L applauso è tiepido.",
+"exar": "التصفيق فاتر.",
+"a": "it-c2-applauso",
+"s": "it-c2-applauso-slow"
+}
+]
+},
+{
+"id": "it-c2-poesia2",
+"title": "شعر C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "metrica",
+"pron": "مِتريكا",
+"pos": "اسم",
+"ar": "عروض",
+"ex": "La metrica è regolare.",
+"exar": "العروض منتظم.",
+"a": "it-c2-metrica",
+"s": "it-c2-metrica-slow"
+},
+{
+"es": "rima",
+"pron": "ريما",
+"pos": "اسم",
+"ar": "قافية",
+"ex": "La rima è interna.",
+"exar": "القافية داخلية.",
+"a": "it-c2-rima",
+"s": "it-c2-rima-slow"
+},
+{
+"es": "verso libero",
+"pron": "ڤِرسو ليبِرو",
+"pos": "تعبير",
+"ar": "شعر حر",
+"ex": "Il verso libero domina.",
+"exar": "الشعر الحر مسيطر.",
+"a": "it-c2-verso-libero",
+"s": "it-c2-verso-libero-slow"
+},
+{
+"es": "metafora",
+"pron": "ميتافورا",
+"pos": "اسم",
+"ar": "استعارة",
+"ex": "La metafora è ardita.",
+"exar": "الاستعارة جسورة.",
+"a": "it-c2-metafora",
+"s": "it-c2-metafora-slow"
+},
+{
+"es": "enjambement",
+"pron": "أنجامبمِنت",
+"pos": "اسم",
+"ar": "تدوير",
+"ex": "L enjambement spezza il ritmo.",
+"exar": "التدوير بيكسر الإيقاع.",
+"a": "it-c2-enjambement",
+"s": "it-c2-enjambement-slow"
+},
+{
+"es": "raccolta",
+"pron": "راكّولتا",
+"pos": "اسم",
+"ar": "ديوان",
+"ex": "La raccolta è postuma.",
+"exar": "الديوان صدر بعد وفاته.",
+"a": "it-c2-raccolta",
+"s": "it-c2-raccolta-slow"
+}
+]
+},
+{
+"id": "it-c2-riviste2",
+"title": "دوريات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "periodico",
+"pron": "پيريوديكو",
+"pos": "اسم",
+"ar": "دورية",
+"ex": "Il periodico è indipendente.",
+"exar": "الدورية مستقلة.",
+"a": "it-c2-periodico",
+"s": "it-c2-periodico-slow"
+},
+{
+"es": "abbonamento",
+"pron": "أبّونامِنتو",
+"pos": "اسم",
+"ar": "اشتراك",
+"ex": "L abbonamento è digitale.",
+"exar": "الاشتراك رقمي.",
+"a": "it-c2-abbonamento",
+"s": "it-c2-abbonamento-slow"
+},
+{
+"es": "tiratura ridotta",
+"pron": "تيراتورا ريدوتّا",
+"pos": "تعبير",
+"ar": "عدد نسخ منخفض",
+"ex": "La tiratura ridotta pesa.",
+"exar": "العدد المنخفض بيتقل.",
+"a": "it-c2-tiratura-ridotta",
+"s": "it-c2-tiratura-ridotta-slow"
+},
+{
+"es": "revisione paritaria",
+"pron": "رِيڤيزيونِه پاريتاريا",
+"pos": "تعبير",
+"ar": "تحكيم أقران",
+"ex": "La revisione paritaria è lenta.",
+"exar": "التحكيم بطيء.",
+"a": "it-c2-revisione-paritaria",
+"s": "it-c2-revisione-paritaria-slow"
+},
+{
+"es": "comitato di redazione",
+"pron": "كوميتاتو دي رِداتسيونِه",
+"pos": "تعبير",
+"ar": "هيئة تحرير",
+"ex": "Il comitato di redazione decide.",
+"exar": "الهيئة بتقرر.",
+"a": "it-c2-comitato-di-redazione",
+"s": "it-c2-comitato-di-redazione-slow"
+},
+{
+"es": "accesso aperto",
+"pron": "أتّشِسّو أپِرتو",
+"pos": "تعبير",
+"ar": "وصول مفتوح",
+"ex": "L accesso aperto è parziale.",
+"exar": "الوصول المفتوح جزئي.",
+"a": "it-c2-accesso-aperto",
+"s": "it-c2-accesso-aperto-slow"
+}
+]
+},
+{
+"id": "it-c2-televisione2",
+"title": "تلفزيون C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "palinsesto televisivo",
+"pron": "پالينسِستو تِلِڤيزيڤو",
+"pos": "تعبير",
+"ar": "خريطة برامج",
+"ex": "Il palinsesto televisivo è ripetitivo.",
+"exar": "الخريطة مكررة.",
+"a": "it-c2-palinsesto-televisivo",
+"s": "it-c2-palinsesto-televisivo-slow"
+},
+{
+"es": "share",
+"pron": "شير",
+"pos": "اسم",
+"ar": "حصة مشاهدة",
+"ex": "Lo share decide.",
+"exar": "الحصة بتقرر.",
+"a": "it-c2-share",
+"s": "it-c2-share-slow"
+},
+{
+"es": "pubblicità",
+"pron": "پوبّليتشيتا",
+"pos": "اسم",
+"ar": "إعلان",
+"ex": "La pubblicità finanzia.",
+"exar": "الإعلان بيموّل.",
+"a": "it-c2-pubblicita",
+"s": "it-c2-pubblicita-slow"
+},
+{
+"es": "paywall",
+"pron": "پايوول",
+"pos": "اسم",
+"ar": "جدار دفع",
+"ex": "Il paywall si diffonde.",
+"exar": "جدار الدفع بينتشر.",
+"a": "it-c2-paywall",
+"s": "it-c2-paywall-slow"
+},
+{
+"es": "streaming",
+"pron": "ستريمينغ",
+"pos": "اسم",
+"ar": "بث",
+"ex": "Lo streaming ha vinto.",
+"exar": "البث كسب.",
+"a": "it-c2-streaming",
+"s": "it-c2-streaming-slow"
+},
+{
+"es": "servizio pubblico",
+"pron": "سِرڤيتسيو پوبّليكو",
+"pos": "تعبير",
+"ar": "خدمة عامة",
+"ex": "Il servizio pubblico resiste.",
+"exar": "الخدمة العامة صامدة.",
+"a": "it-c2-servizio-pubblico",
+"s": "it-c2-servizio-pubblico-slow"
+}
+]
+},
+{
+"id": "it-c2-debito2",
+"title": "دين عام C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "debito pubblico",
+"pron": "ديبيتو پوبّليكو",
+"pos": "تعبير",
+"ar": "دين عام",
+"ex": "Il debito pubblico cresce.",
+"exar": "الدين العام بيزيد.",
+"a": "it-c2-debito-pubblico",
+"s": "it-c2-debito-pubblico-slow"
+},
+{
+"es": "deficit",
+"pron": "ديفيتشيت",
+"pos": "اسم",
+"ar": "عجز",
+"ex": "Il deficit è strutturale.",
+"exar": "العجز بنيوي.",
+"a": "it-c2-deficit",
+"s": "it-c2-deficit-slow"
+},
+{
+"es": "avanzo",
+"pron": "أڤانتسو",
+"pos": "اسم",
+"ar": "فائض",
+"ex": "L avanzo è minimo.",
+"exar": "الفائض ضئيل.",
+"a": "it-c2-avanzo",
+"s": "it-c2-avanzo-slow"
+},
+{
+"es": "spesa corrente",
+"pron": "سپِزا كورِنتِه",
+"pos": "تعبير",
+"ar": "إنفاق جارٍ",
+"ex": "La spesa corrente è rigida.",
+"exar": "الإنفاق الجاري جامد.",
+"a": "it-c2-spesa-corrente",
+"s": "it-c2-spesa-corrente-slow"
+},
+{
+"es": "investimento pubblico",
+"pron": "إنڤِستيمِنتو پوبّليكو",
+"pos": "تعبير",
+"ar": "استثمار عام",
+"ex": "L investimento pubblico cala.",
+"exar": "الاستثمار العام بيقل.",
+"a": "it-c2-investimento-pubblico",
+"s": "it-c2-investimento-pubblico-slow"
+},
+{
+"es": "rating",
+"pron": "راتينغ",
+"pos": "اسم",
+"ar": "تصنيف ائتماني",
+"ex": "Il rating è sceso.",
+"exar": "التصنيف نزل.",
+"a": "it-c2-rating",
+"s": "it-c2-rating-slow"
+}
+]
+},
+{
+"id": "it-c2-burocrazia2",
+"title": "بيروقراطية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "procedimento",
+"pron": "پروتشِديمِنتو",
+"pos": "اسم",
+"ar": "إجراء إداري",
+"ex": "Il procedimento è lungo.",
+"exar": "الإجراء طويل.",
+"a": "it-c2-procedimento",
+"s": "it-c2-procedimento-slow"
+},
+{
+"es": "sportello",
+"pron": "سپورتِلّو",
+"pos": "اسم",
+"ar": "شباك خدمة",
+"ex": "Lo sportello è chiuso.",
+"exar": "الشباك مقفول.",
+"a": "it-c2-sportello",
+"s": "it-c2-sportello-slow"
+},
+{
+"es": "autocertificazione",
+"pron": "أوتوتشِرّتيفيكاتسيونِه",
+"pos": "اسم",
+"ar": "إقرار ذاتي",
+"ex": "L autocertificazione basta.",
+"exar": "الإقرار الذاتي كافي.",
+"a": "it-c2-autocertificazione",
+"s": "it-c2-autocertificazione-slow"
+},
+{
+"es": "semplificazione",
+"pron": "سِمپليفيكاتسيونِه",
+"pos": "اسم",
+"ar": "تبسيط",
+"ex": "La semplificazione è annunciata.",
+"exar": "التبسيط معلن.",
+"a": "it-c2-semplificazione",
+"s": "it-c2-semplificazione-slow"
+},
+{
+"es": "silenzio assenso",
+"pron": "سيلِنتسيو أسّينسو",
+"pos": "تعبير",
+"ar": "موافقة ضمنية",
+"ex": "Il silenzio assenso è contestato.",
+"exar": "الموافقة الضمنية متنازع عليها.",
+"a": "it-c2-silenzio-assenso",
+"s": "it-c2-silenzio-assenso-slow"
+},
+{
+"es": "firma digitale",
+"pron": "فيرما ديجيتالِه",
+"pos": "تعبير",
+"ar": "توقيع رقمي",
+"ex": "La firma digitale è obbligatoria.",
+"exar": "التوقيع الرقمي إلزامي.",
+"a": "it-c2-firma-digitale",
+"s": "it-c2-firma-digitale-slow"
+}
+]
+},
+{
+"id": "it-c2-pa-digitale2",
+"title": "إدارة رقمية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "interoperabilità dei sistemi",
+"pron": "إنتِروپِرابيليتا دِي سيستيمي",
+"pos": "تعبير",
+"ar": "تشغيل متبادل",
+"ex": "L interoperabilità dei sistemi manca.",
+"exar": "التشغيل المتبادل ناقص.",
+"a": "it-c2-interoperabilita-dei-sistemi",
+"s": "it-c2-interoperabilita-dei-sistemi-slow"
+},
+{
+"es": "identità digitale",
+"pron": "إيدِنتيتا ديجيتالِه",
+"pos": "تعبير",
+"ar": "هوية رقمية",
+"ex": "L identità digitale è diffusa.",
+"exar": "الهوية الرقمية منتشرة.",
+"a": "it-c2-identita-digitale",
+"s": "it-c2-identita-digitale-slow"
+},
+{
+"es": "registro pubblico",
+"pron": "رِجيسترو پوبّليكو",
+"pos": "تعبير",
+"ar": "سجل عام",
+"ex": "Il registro pubblico è aperto.",
+"exar": "السجل العام مفتوح.",
+"a": "it-c2-registro-pubblico",
+"s": "it-c2-registro-pubblico-slow"
+},
+{
+"es": "open data",
+"pron": "أوپِن داتا",
+"pos": "تعبير",
+"ar": "بيانات مفتوحة",
+"ex": "Gli open data sono grezzi.",
+"exar": "البيانات المفتوحة خام.",
+"a": "it-c2-open-data",
+"s": "it-c2-open-data-slow"
+},
+{
+"es": "servizio online",
+"pron": "سِرڤيتسيو أونلاين",
+"pos": "تعبير",
+"ar": "خدمة إلكترونية",
+"ex": "Il servizio online è inutile.",
+"exar": "الخدمة مش مفيدة.",
+"a": "it-c2-servizio-online",
+"s": "it-c2-servizio-online-slow"
+},
+{
+"es": "assistenza tecnica",
+"pron": "أسّيستِنزا تِكنيكا",
+"pos": "تعبير",
+"ar": "دعم فني",
+"ex": "L assistenza tecnica è assente.",
+"exar": "الدعم الفني غايب.",
+"a": "it-c2-assistenza-tecnica",
+"s": "it-c2-assistenza-tecnica-slow"
+}
+]
+},
+{
+"id": "it-c2-corruzione2",
+"title": "فساد C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "tangente",
+"pron": "تانجِنتِه",
+"pos": "اسم",
+"ar": "رشوة",
+"ex": "La tangente è provata.",
+"exar": "الرشوة ثبتت.",
+"a": "it-c2-tangente",
+"s": "it-c2-tangente-slow"
+},
+{
+"es": "appalto truccato",
+"pron": "أپّالتو تروكّاتو",
+"pos": "تعبير",
+"ar": "مناقصة مزورة",
+"ex": "L appalto truccato è frequente.",
+"exar": "المناقصة المزورة متكررة.",
+"a": "it-c2-appalto-truccato",
+"s": "it-c2-appalto-truccato-slow"
+},
+{
+"es": "conflitto di ruoli",
+"pron": "كونفليتّو دي رولّي",
+"pos": "تعبير",
+"ar": "تضارب أدوار",
+"ex": "Il conflitto di ruoli è ignorato.",
+"exar": "تضارب الأدوار متجاهل.",
+"a": "it-c2-conflitto-di-ruoli",
+"s": "it-c2-conflitto-di-ruoli-slow"
+},
+{
+"es": "trasparenza",
+"pron": "تراسپارِنزا",
+"pos": "اسم",
+"ar": "شفافية",
+"ex": "La trasparenza è formale.",
+"exar": "الشفافية شكلية.",
+"a": "it-c2-trasparenza",
+"s": "it-c2-trasparenza-slow"
+},
+{
+"es": "controllo",
+"pron": "كونترولّو",
+"pos": "اسم",
+"ar": "رقابة",
+"ex": "Il controllo è interno.",
+"exar": "الرقابة داخلية.",
+"a": "it-c2-controllo",
+"s": "it-c2-controllo-slow"
+},
+{
+"es": "impunità",
+"pron": "إمپونيتا",
+"pos": "اسم",
+"ar": "إفلات من عقاب",
+"ex": "L impunità è diffusa.",
+"exar": "الإفلات منتشر.",
+"a": "it-c2-impunita",
+"s": "it-c2-impunita-slow"
+}
+]
+},
+{
+"id": "it-c2-riciclo2",
+"title": "تدوير C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "raccolta differenziata",
+"pron": "راكّولتا ديفِرِنتسيّاتا",
+"pos": "تعبير",
+"ar": "جمع مفروز",
+"ex": "La raccolta differenziata è parziale.",
+"exar": "الجمع المفروز جزئي.",
+"a": "it-c2-raccolta-differenziata",
+"s": "it-c2-raccolta-differenziata-slow"
+},
+{
+"es": "imballaggio",
+"pron": "إمبّلاجّو",
+"pos": "اسم",
+"ar": "تغليف",
+"ex": "L imballaggio è eccessivo.",
+"exar": "التغليف مبالغ فيه.",
+"a": "it-c2-imballaggio",
+"s": "it-c2-imballaggio-slow"
+},
+{
+"es": "compostaggio",
+"pron": "كومپوستاجّو",
+"pos": "اسم",
+"ar": "تسميد",
+"ex": "Il compostaggio riduce.",
+"exar": "التسميد بيقلل.",
+"a": "it-c2-compostaggio",
+"s": "it-c2-compostaggio-slow"
+},
+{
+"es": "inceneritore",
+"pron": "إنتشِنِريتورِه",
+"pos": "اسم",
+"ar": "محرقة",
+"ex": "L inceneritore è contestato.",
+"exar": "المحرقة متنازع عليها.",
+"a": "it-c2-inceneritore",
+"s": "it-c2-inceneritore-slow"
+},
+{
+"es": "discarica",
+"pron": "ديسكاريكا",
+"pos": "اسم",
+"ar": "مقلب",
+"ex": "La discarica è satura.",
+"exar": "المقلب متشبع.",
+"a": "it-c2-discarica",
+"s": "it-c2-discarica-slow"
+},
+{
+"es": "economia circolare",
+"pron": "إيكونوميا تشيركولارِه",
+"pos": "تعبير",
+"ar": "اقتصاد دائري",
+"ex": "L economia circolare è un obiettivo.",
+"exar": "الاقتصاد الدائري هدف.",
+"a": "it-c2-economia-circolare",
+"s": "it-c2-economia-circolare-slow"
+}
+]
+},
+{
+"id": "it-c2-verde-urbano2",
+"title": "خضرة حضرية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "alberata",
+"pron": "ألبِراتا",
+"pos": "اسم",
+"ar": "صف أشجار",
+"ex": "L alberata è scomparsa.",
+"exar": "صف الأشجار اختفى.",
+"a": "it-c2-alberata",
+"s": "it-c2-alberata-slow"
+},
+{
+"es": "isola di calore",
+"pron": "إيزولا دي كالورِه",
+"pos": "تعبير",
+"ar": "جزيرة حرارة",
+"ex": "L isola di calore peggiora.",
+"exar": "جزيرة الحرارة بتسوء.",
+"a": "it-c2-isola-di-calore",
+"s": "it-c2-isola-di-calore-slow"
+},
+{
+"es": "verde pubblico",
+"pron": "ڤِردِه پوبّليكو",
+"pos": "تعبير",
+"ar": "مساحات خضراء",
+"ex": "Il verde pubblico è trascurato.",
+"exar": "المساحات الخضراء مهملة.",
+"a": "it-c2-verde-pubblico",
+"s": "it-c2-verde-pubblico-slow"
+},
+{
+"es": "manutenzione del verde",
+"pron": "مانوتِنتسيونِه دِل ڤِردِه",
+"pos": "تعبير",
+"ar": "صيانة خضراء",
+"ex": "La manutenzione del verde manca.",
+"exar": "الصيانة ناقصة.",
+"a": "it-c2-manutenzione-del-verde",
+"s": "it-c2-manutenzione-del-verde-slow"
+},
+{
+"es": "permeabilità del suolo",
+"pron": "پِرمِابيليتا دِل سوولو",
+"pos": "تعبير",
+"ar": "نفاذية تربة",
+"ex": "La permeabilità del suolo è ridotta.",
+"exar": "النفاذية اتقلت.",
+"a": "it-c2-permeabilita-del-suolo",
+"s": "it-c2-permeabilita-del-suolo-slow"
+},
+{
+"es": "ombra",
+"pron": "أومبرا",
+"pos": "اسم",
+"ar": "ظل",
+"ex": "L ombra è diseguale.",
+"exar": "الظل غير متساوٍ.",
+"a": "it-c2-ombra",
+"s": "it-c2-ombra-slow"
+}
+]
+},
+{
+"id": "it-c2-eventi-estremi2",
+"title": "ظواهر قصوى C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "alluvione",
+"pron": "ألّوڤيونِه",
+"pos": "اسم",
+"ar": "فيضان",
+"ex": "L alluvione ha distrutto.",
+"exar": "الفيضان دمّر.",
+"a": "it-c2-alluvione",
+"s": "it-c2-alluvione-slow"
+},
+{
+"es": "ondata di calore",
+"pron": "أوندا دي كالورِه",
+"pos": "تعبير",
+"ar": "موجة حر",
+"ex": "L ondata di calore uccide.",
+"exar": "موجة الحر بتقتل.",
+"a": "it-c2-ondata-di-calore",
+"s": "it-c2-ondata-di-calore-slow"
+},
+{
+"es": "frana",
+"pron": "فرانا",
+"pos": "اسم",
+"ar": "انهيار أرضي",
+"ex": "La frana è ricorrente.",
+"exar": "الانهيار متكرر.",
+"a": "it-c2-frana",
+"s": "it-c2-frana-slow"
+},
+{
+"es": "precipitazione",
+"pron": "پرِتشيپيتاتسيونِه",
+"pos": "اسم",
+"ar": "تساقط",
+"ex": "La precipitazione è irregolare.",
+"exar": "التساقط غير منتظم.",
+"a": "it-c2-precipitazione",
+"s": "it-c2-precipitazione-slow"
+},
+{
+"es": "protezione civile",
+"pron": "پروتِتسيونِه تشيڤيلِه",
+"pos": "تعبير",
+"ar": "حماية مدنية",
+"ex": "La protezione civile è sotto organico.",
+"exar": "الحماية المدنية ناقصة أفراد.",
+"a": "it-c2-protezione-civile",
+"s": "it-c2-protezione-civile-slow"
+},
+{
+"es": "zona rossa",
+"pron": "زونا روسّا",
+"pos": "تعبير",
+"ar": "منطقة حمراء",
+"ex": "La zona rossa è evacuata.",
+"exar": "المنطقة اتحولت.",
+"a": "it-c2-zona-rossa",
+"s": "it-c2-zona-rossa-slow"
+}
+]
+},
+{
+"id": "it-c2-assicurazioni2",
+"title": "تأمين C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "polizza",
+"pron": "پوليتسّا",
+"pos": "اسم",
+"ar": "وثيقة تأمين",
+"ex": "La polizza è scritta male.",
+"exar": "الوثيقة مكتوبة وحش.",
+"a": "it-c2-polizza",
+"s": "it-c2-polizza-slow"
+},
+{
+"es": "premio",
+"pron": "پرِيميو",
+"pos": "اسم",
+"ar": "قسط",
+"ex": "Il premio è aumentato.",
+"exar": "القسط زاد.",
+"a": "it-c2-premio",
+"s": "it-c2-premio-slow"
+},
+{
+"es": "franchigia",
+"pron": "فرانكيجيا",
+"pos": "اسم",
+"ar": "تحمل",
+"ex": "La franchigia è alta.",
+"exar": "التحمل عالي.",
+"a": "it-c2-franchigia",
+"s": "it-c2-franchigia-slow"
+},
+{
+"es": "rischio catastrofale",
+"pron": "ريسكيو كاتاستروفالِه",
+"pos": "تعبير",
+"ar": "خطر كارثي",
+"ex": "Il rischio catastrofale è assicurabile.",
+"exar": "الخطر الكارثي ممكن يتأمّن.",
+"a": "it-c2-rischio-catastrofale",
+"s": "it-c2-rischio-catastrofale-slow"
+},
+{
+"es": "sinistro",
+"pron": "سينيسترو",
+"pos": "اسم",
+"ar": "حادث مؤمّن",
+"ex": "Il sinistro è contestato.",
+"exar": "الحادث متنازع عليه.",
+"a": "it-c2-sinistro",
+"s": "it-c2-sinistro-slow"
+},
+{
+"es": "risarcimento danni",
+"pron": "ريسارتشيمِنتو دانّي",
+"pos": "تعبير",
+"ar": "تعويض أضرار",
+"ex": "Il risarcimento danni è lento.",
+"exar": "التعويض بطيء.",
+"a": "it-c2-risarcimento-danni",
+"s": "it-c2-risarcimento-danni-slow"
+}
+]
+},
+{
+"id": "it-c2-dialetti2",
+"title": "لهجات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "dialetto",
+"pron": "ديالِتّو",
+"pos": "اسم",
+"ar": "لهجة",
+"ex": "Il dialetto resiste.",
+"exar": "اللهجة صامدة.",
+"a": "it-c2-dialetto",
+"s": "it-c2-dialetto-slow"
+},
+{
+"es": "minoranza linguistica",
+"pron": "مينورانزا لينغويستيكا",
+"pos": "تعبير",
+"ar": "أقلية لغوية",
+"ex": "La minoranza linguistica è tutelata.",
+"exar": "الأقلية محمية.",
+"a": "it-c2-minoranza-linguistica",
+"s": "it-c2-minoranza-linguistica-slow"
+},
+{
+"es": "bilinguismo",
+"pron": "بيلينغويزمو",
+"pos": "اسم",
+"ar": "ثنائية لغوية",
+"ex": "Il bilinguismo è un vantaggio.",
+"exar": "الثنائية ميزة.",
+"a": "it-c2-bilinguismo",
+"s": "it-c2-bilinguismo-slow"
+},
+{
+"es": "variante",
+"pron": "ڤاريانتِه",
+"pos": "اسم",
+"ar": "تنويع",
+"ex": "La variante è locale.",
+"exar": "التنويع محلي.",
+"a": "it-c2-variante",
+"s": "it-c2-variante-slow"
+},
+{
+"es": "standardizzazione",
+"pron": "ستاندرديزّاتسيونِه",
+"pos": "اسم",
+"ar": "توحيد معياري",
+"ex": "La standardizzazione cancella.",
+"exar": "التوحيد بيمسح.",
+"a": "it-c2-standardizzazione",
+"s": "it-c2-standardizzazione-slow"
+},
+{
+"es": "tutela linguistica",
+"pron": "توتيلا لينغويستيكا",
+"pos": "تعبير",
+"ar": "حماية لغوية",
+"ex": "La tutela linguistica è debole.",
+"exar": "الحماية ضعيفة.",
+"a": "it-c2-tutela-linguistica",
+"s": "it-c2-tutela-linguistica-slow"
+}
+]
+},
+{
+"id": "it-c2-identita2",
+"title": "هوية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "appartenenza",
+"pron": "أپّارتِنِنزا",
+"pos": "اسم",
+"ar": "انتماء",
+"ex": "L appartenenza è plurima.",
+"exar": "الانتماء متعدد.",
+"a": "it-c2-appartenenza",
+"s": "it-c2-appartenenza-slow"
+},
+{
+"es": "radici",
+"pron": "راديتشي",
+"pos": "اسم",
+"ar": "جذور",
+"ex": "Le radici sono mitizzate.",
+"exar": "الجذور متأسطرة.",
+"a": "it-c2-radici",
+"s": "it-c2-radici-slow"
+},
+{
+"es": "ibridazione",
+"pron": "إبريداتسيونِه",
+"pos": "اسم",
+"ar": "تهجين ثقافي",
+"ex": "L ibridazione è creativa.",
+"exar": "التهجين خلّاق.",
+"a": "it-c2-ibridazione",
+"s": "it-c2-ibridazione-slow"
+},
+{
+"es": "stereotipo",
+"pron": "ستيريوتيپو",
+"pos": "اسم",
+"ar": "صورة نمطية",
+"ex": "Lo stereotipo è tenace.",
+"exar": "الصورة النمطية عنيدة.",
+"a": "it-c2-stereotipo",
+"s": "it-c2-stereotipo-slow"
+},
+{
+"es": "orgoglio",
+"pron": "أورغوليو",
+"pos": "اسم",
+"ar": "فخر",
+"ex": "L orgoglio è ambiguo.",
+"exar": "الفخر غامض.",
+"a": "it-c2-orgoglio",
+"s": "it-c2-orgoglio-slow"
+},
+{
+"es": "riconoscersi",
+"pron": "ريكوونوسكِرسي",
+"pos": "فعل",
+"ar": "يعترف بذاته",
+"ex": "Riconoscersi è un processo.",
+"exar": "الاعتراف بالذات عملية.",
+"a": "it-c2-riconoscersi",
+"s": "it-c2-riconoscersi-slow"
+}
+]
+},
+{
+"id": "it-c2-nazione2",
+"title": "أمة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "patria",
+"pron": "پاتريا",
+"pos": "اسم",
+"ar": "وطن",
+"ex": "La patria è costruita.",
+"exar": "الوطن مبني.",
+"a": "it-c2-patria",
+"s": "it-c2-patria-slow"
+},
+{
+"es": "confine",
+"pron": "كونفينِه",
+"pos": "اسم",
+"ar": "حد",
+"ex": "Il confine è poroso.",
+"exar": "الحدود مسامية.",
+"a": "it-c2-confine",
+"s": "it-c2-confine-slow"
+},
+{
+"es": "cittadinanza",
+"pron": "تشتّادينانزا",
+"pos": "اسم",
+"ar": "مواطنة",
+"ex": "La cittadinanza è negata.",
+"exar": "المواطنة منكورة.",
+"a": "it-c2-cittadinanza",
+"s": "it-c2-cittadinanza-slow"
+},
+{
+"es": "nazionalismo",
+"pron": "ناتسيوناليزمو",
+"pos": "اسم",
+"ar": "قومية",
+"ex": "Il nazionalismo risorge.",
+"exar": "القومية بترجع.",
+"a": "it-c2-nazionalismo",
+"s": "it-c2-nazionalismo-slow"
+},
+{
+"es": "patriottismo",
+"pron": "پاتريوتّيزمو",
+"pos": "اسم",
+"ar": "وطنية",
+"ex": "Il patriottismo è strumentale.",
+"exar": "الوطنية أداة.",
+"a": "it-c2-patriottismo",
+"s": "it-c2-patriottismo-slow"
+},
+{
+"es": "popolo",
+"pron": "پوپولو",
+"pos": "اسم",
+"ar": "شعب",
+"ex": "Il popolo è un invenzione.",
+"exar": "الشعب اختراع.",
+"a": "it-c2-popolo",
+"s": "it-c2-popolo-slow"
+}
+]
+},
+{
+"id": "it-c2-censura2",
+"title": "رقابة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "libertà di stampa",
+"pron": "ليبِرتا دي ستامپا",
+"pos": "تعبير",
+"ar": "حرية صحافة",
+"ex": "La libertà di stampa si restringe.",
+"exar": "حرية الصحافة بتقلص.",
+"a": "it-c2-liberta-di-stampa",
+"s": "it-c2-liberta-di-stampa-slow"
+},
+{
+"es": "diffamazione",
+"pron": "ديفّاماتسيونِه",
+"pos": "اسم",
+"ar": "تشهير",
+"ex": "La diffamazione è querelata.",
+"exar": "التشهير بيتقاضي.",
+"a": "it-c2-diffamazione",
+"s": "it-c2-diffamazione-slow"
+},
+{
+"es": "segreto di Stato",
+"pron": "سِغريتو دي ستاتو",
+"pos": "تعبير",
+"ar": "سر دولة",
+"ex": "Il segreto di Stato copre.",
+"exar": "سر الدولة بيغطي.",
+"a": "it-c2-segreto-di-stato",
+"s": "it-c2-segreto-di-stato-slow"
+},
+{
+"es": "autocensura",
+"pron": "أوتوتشِنسورا",
+"pos": "اسم",
+"ar": "رقابة ذاتية",
+"ex": "L autocensura cresce.",
+"exar": "الرقابة الذاتية بتزيد.",
+"a": "it-c2-autocensura",
+"s": "it-c2-autocensura-slow"
+},
+{
+"es": "fuga di notizie",
+"pron": "فوغا دي نوتيتسيِه",
+"pos": "تعبير",
+"ar": "تسريب",
+"ex": "La fuga di notizie è punita.",
+"exar": "التسريب بيعاقب.",
+"a": "it-c2-fuga-di-notizie",
+"s": "it-c2-fuga-di-notizie-slow"
+},
+{
+"es": "diritto di cronaca",
+"pron": "ديريتّو دي كروناكا",
+"pos": "تعبير",
+"ar": "حق التغطية",
+"ex": "Il diritto di cronaca è limitato.",
+"exar": "حق التغطية محدود.",
+"a": "it-c2-diritto-di-cronaca",
+"s": "it-c2-diritto-di-cronaca-slow"
+}
+]
+},
+{
+"id": "it-c2-emozioni2",
+"title": "انفعالات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "emozione",
+"pron": "إموتسيونِه",
+"pos": "اسم",
+"ar": "انفعال",
+"ex": "L emozione è regolata.",
+"exar": "الانفعال منظّم.",
+"a": "it-c2-emozione",
+"s": "it-c2-emozione-slow"
+},
+{
+"es": "rabbia",
+"pron": "رابّا",
+"pos": "اسم",
+"ar": "غضب",
+"ex": "La rabbia è strumentale.",
+"exar": "الغضب أداة.",
+"a": "it-c2-rabbia",
+"s": "it-c2-rabbia-slow"
+},
+{
+"es": "paura",
+"pron": "پاورا",
+"pos": "اسم",
+"ar": "خوف",
+"ex": "La paura è appresa.",
+"exar": "الخوف مكتسب.",
+"a": "it-c2-paura",
+"s": "it-c2-paura-slow"
+},
+{
+"es": "vergogna",
+"pron": "ڤِرغونيا",
+"pos": "اسم",
+"ar": "خزي",
+"ex": "La vergogna è sociale.",
+"exar": "الخزي اجتماعي.",
+"a": "it-c2-vergogna",
+"s": "it-c2-vergogna-slow"
+},
+{
+"es": "empatia",
+"pron": "إمپاتيا",
+"pos": "اسم",
+"ar": "تعاطف",
+"ex": "L empatia è limitata.",
+"exar": "التعاطف محدود.",
+"a": "it-c2-empatia",
+"s": "it-c2-empatia-slow"
+},
+{
+"es": "regolazione emotiva",
+"pron": "رِيغولاتسيونِه إموتيڤا",
+"pos": "تعبير",
+"ar": "تنظيم انفعالي",
+"ex": "La regolazione emotiva si impara.",
+"exar": "التنظيم بيتعلم.",
+"a": "it-c2-regolazione-emotiva",
+"s": "it-c2-regolazione-emotiva-slow"
+}
+]
+},
+{
+"id": "it-c2-neuroscienze2",
+"title": "علوم أعصاب C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "neurone",
+"pron": "نيورونِه",
+"pos": "اسم",
+"ar": "عصبون",
+"ex": "Il neurone è plastico.",
+"exar": "العصبون مرن.",
+"a": "it-c2-neurone",
+"s": "it-c2-neurone-slow"
+},
+{
+"es": "sinapsi",
+"pron": "سيناپسي",
+"pos": "اسم",
+"ar": "مشبك",
+"ex": "La sinapsi si rafforza.",
+"exar": "المشبك بيتقوى.",
+"a": "it-c2-sinapsi",
+"s": "it-c2-sinapsi-slow"
+},
+{
+"es": "corteccia",
+"pron": "كورتِتشّا",
+"pos": "اسم",
+"ar": "قشرة دماغية",
+"ex": "La corteccia è mappata.",
+"exar": "القشرة مرسومة.",
+"a": "it-c2-corteccia",
+"s": "it-c2-corteccia-slow"
+},
+{
+"es": "plasticità",
+"pron": "پلاستيتشيتا",
+"pos": "اسم",
+"ar": "لدونة",
+"ex": "La plasticità è massima da piccoli.",
+"exar": "اللدونة أعلى في الصغر.",
+"a": "it-c2-plasticita",
+"s": "it-c2-plasticita-slow"
+},
+{
+"es": "stimolo",
+"pron": "ستيمولو",
+"pos": "اسم",
+"ar": "منبّه",
+"ex": "Lo stimolo è ripetuto.",
+"exar": "المنبه متكرر.",
+"a": "it-c2-stimolo",
+"s": "it-c2-stimolo-slow"
+},
+{
+"es": "danno cerebrale",
+"pron": "دانّو تشِرِبرالِه",
+"pos": "تعبير",
+"ar": "تلف دماغي",
+"ex": "Il danno cerebrale è irreversibile.",
+"exar": "التلف غير رجعي.",
+"a": "it-c2-danno-cerebrale",
+"s": "it-c2-danno-cerebrale-slow"
+}
+]
+},
+{
+"id": "it-c2-sonno2",
+"title": "نوم C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "veglia",
+"pron": "ڤِغليا",
+"pos": "اسم",
+"ar": "يقظة",
+"ex": "La veglia è frammentata.",
+"exar": "اليقظة مقطعة.",
+"a": "it-c2-veglia",
+"s": "it-c2-veglia-slow"
+},
+{
+"es": "insonnia",
+"pron": "إنسونيا",
+"pos": "اسم",
+"ar": "أرق",
+"ex": "L insonnia è cronica.",
+"exar": "الأرق مزمن.",
+"a": "it-c2-insonnia",
+"s": "it-c2-insonnia-slow"
+},
+{
+"es": "ritmo circadiano",
+"pron": "ريتّمو تشيركاديانو",
+"pos": "تعبير",
+"ar": "إيقاع يومي",
+"ex": "Il ritmo circadiano si sfasa.",
+"exar": "الإيقاع بيتلخبط.",
+"a": "it-c2-ritmo-circadiano",
+"s": "it-c2-ritmo-circadiano-slow"
+},
+{
+"es": "riposo",
+"pron": "ريپوزو",
+"pos": "اسم",
+"ar": "راحة",
+"ex": "Il riposo è insufficiente.",
+"exar": "الراحة مش كافية.",
+"a": "it-c2-riposo",
+"s": "it-c2-riposo-slow"
+},
+{
+"es": "sonnolenza",
+"pron": "سونّولِنزا",
+"pos": "اسم",
+"ar": "نعاس",
+"ex": "La sonnolenza è pericolosa.",
+"exar": "النعاس خطر.",
+"a": "it-c2-sonnolenza",
+"s": "it-c2-sonnolenza-slow"
+},
+{
+"es": "privazione di sonno",
+"pron": "پريڤاتسيونِه دي سونّو",
+"pos": "تعبير",
+"ar": "حرمان نوم",
+"ex": "La privazione di sonno pesa.",
+"exar": "حرمان النوم بيتقل.",
+"a": "it-c2-privazione-di-sonno",
+"s": "it-c2-privazione-di-sonno-slow"
+}
+]
+},
+{
+"id": "it-c2-stress2",
+"title": "ضغط نفسي C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "carico di lavoro",
+"pron": "كاريكو دي لاڤورو",
+"pos": "تعبير",
+"ar": "عبء عمل",
+"ex": "Il carico di lavoro è eccessivo.",
+"exar": "العبء زايد.",
+"a": "it-c2-carico-di-lavoro",
+"s": "it-c2-carico-di-lavoro-slow"
+},
+{
+"es": "burnout",
+"pron": "بورناوت",
+"pos": "اسم",
+"ar": "احتراق وظيفي",
+"ex": "Il burnout è riconosciuto.",
+"exar": "الاحتراق معترف بيه.",
+"a": "it-c2-burnout",
+"s": "it-c2-burnout-slow"
+},
+{
+"es": "esaurimento",
+"pron": "إزاومِنتو",
+"pos": "اسم",
+"ar": "إنهاك",
+"ex": "L esaurimento è totale.",
+"exar": "الإنهاك كامل.",
+"a": "it-c2-esaurimento",
+"s": "it-c2-esaurimento-slow"
+},
+{
+"es": "resilienza",
+"pron": "رِزيليِنزا",
+"pos": "اسم",
+"ar": "مرونة نفسية",
+"ex": "La resilienza non è infinita.",
+"exar": "المرونة مش لا نهائية.",
+"a": "it-c2-resilienza",
+"s": "it-c2-resilienza-slow"
+},
+{
+"es": "sostegno",
+"pron": "سوستِنيو",
+"pos": "اسم",
+"ar": "سند",
+"ex": "Il sostegno è informale.",
+"exar": "السند غير رسمي.",
+"a": "it-c2-sostegno",
+"s": "it-c2-sostegno-slow"
+},
+{
+"es": "pausa",
+"pron": "پاوزا",
+"pos": "اسم",
+"ar": "استراحة",
+"ex": "La pausa è negata.",
+"exar": "الاستراحة مرفوضة.",
+"a": "it-c2-pausa",
+"s": "it-c2-pausa-slow"
 }
 ]
 },
@@ -7902,6 +9792,2686 @@
 ]
 },
 {
+"id": "it-c2-dieta2",
+"title": "تغذية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "apporto calorico",
+"pron": "أپّورتو كالوريكو",
+"pos": "تعبير",
+"ar": "مدخول حراري",
+"ex": "L apporto calorico è eccessivo.",
+"exar": "المدخول زايد.",
+"a": "it-c2-apporto-calorico",
+"s": "it-c2-apporto-calorico-slow"
+},
+{
+"es": "nutriente",
+"pron": "نوتريِنتِه",
+"pos": "اسم",
+"ar": "عنصر غذائي",
+"ex": "Il nutriente è essenziale.",
+"exar": "العنصر أساسي.",
+"a": "it-c2-nutriente",
+"s": "it-c2-nutriente-slow"
+},
+{
+"es": "dieta mediterranea",
+"pron": "ديِتا ميديتِرانِيا",
+"pos": "تعبير",
+"ar": "حمية متوسطية",
+"ex": "La dieta mediterranea protegge.",
+"exar": "الحمية المتوسطية بتحمي.",
+"a": "it-c2-dieta-mediterranea",
+"s": "it-c2-dieta-mediterranea-slow"
+},
+{
+"es": "zucchero aggiunto",
+"pron": "زوكّيرو أجّونتو",
+"pos": "تعبير",
+"ar": "سكر مضاف",
+"ex": "Lo zucchero aggiunto è ovunque.",
+"exar": "السكر المضاف في كل حاجة.",
+"a": "it-c2-zucchero-aggiunto",
+"s": "it-c2-zucchero-aggiunto-slow"
+},
+{
+"es": "etichetta nutrizionale",
+"pron": "إتيكِتّا نوتريتسيونالِه",
+"pos": "تعبير",
+"ar": "ملصق غذائي",
+"ex": "L etichetta nutrizionale confonde.",
+"exar": "الملصق بيلخبط.",
+"a": "it-c2-etichetta-nutrizionale",
+"s": "it-c2-etichetta-nutrizionale-slow"
+},
+{
+"es": "integratori",
+"pron": "إنتِغراتوري",
+"pos": "اسم",
+"ar": "مكمّلات",
+"ex": "Gli integratori sono inutili.",
+"exar": "المكملات مش مفيدة.",
+"a": "it-c2-integratori",
+"s": "it-c2-integratori-slow"
+}
+]
+},
+{
+"id": "it-c2-obesita2",
+"title": "سمنة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "sovrappeso",
+"pron": "سوڤراپِزو",
+"pos": "اسم",
+"ar": "زيادة وزن",
+"ex": "Il sovrappeso è normalizzato.",
+"exar": "الزيادة اتعود عليها.",
+"a": "it-c2-sovrappeso",
+"s": "it-c2-sovrappeso-slow"
+},
+{
+"es": "obesità infantile",
+"pron": "أوبيزيتا إنفانتيلِه",
+"pos": "تعبير",
+"ar": "سمنة أطفال",
+"ex": "L obesità infantile cresce.",
+"exar": "السمنة بتزيد.",
+"a": "it-c2-obesita-infantile",
+"s": "it-c2-obesita-infantile-slow"
+},
+{
+"es": "sedentarietà",
+"pron": "سِدِنتاريتا",
+"pos": "اسم",
+"ar": "قلة حركة",
+"ex": "La sedentarietà è strutturale.",
+"exar": "قلة الحركة بنيوية.",
+"a": "it-c2-sedentarieta",
+"s": "it-c2-sedentarieta-slow"
+},
+{
+"es": "disturbo alimentare",
+"pron": "ديستوربو أليمِنتارِه",
+"pos": "تعبير",
+"ar": "اضطراب أكل",
+"ex": "Il disturbo alimentare è taciuto.",
+"exar": "الاضطراب مسكوت عنه.",
+"a": "it-c2-disturbo-alimentare",
+"s": "it-c2-disturbo-alimentare-slow"
+},
+{
+"es": "stigma del peso",
+"pron": "ستيغما دِل پِزو",
+"pos": "تعبير",
+"ar": "وصمة الوزن",
+"ex": "Lo stigma del peso danneggia.",
+"exar": "الوصمة بتضر.",
+"a": "it-c2-stigma-del-peso",
+"s": "it-c2-stigma-del-peso-slow"
+},
+{
+"es": "prevenzione scolastica",
+"pron": "پرِڤِنتسيونِه سكولاستيكا",
+"pos": "تعبير",
+"ar": "وقاية مدرسية",
+"ex": "La prevenzione scolastica è discontinua.",
+"exar": "الوقاية متقطعة.",
+"a": "it-c2-prevenzione-scolastica",
+"s": "it-c2-prevenzione-scolastica-slow"
+}
+]
+},
+{
+"id": "it-c2-farmaci2",
+"title": "أدوية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "prescrizione",
+"pron": "پرِسكريتسيونِه",
+"pos": "اسم",
+"ar": "وصفة طبية",
+"ex": "La prescrizione è ripetibile.",
+"exar": "الوصفة قابلة للتكرار.",
+"a": "it-c2-prescrizione",
+"s": "it-c2-prescrizione-slow"
+},
+{
+"es": "farmacovigilanza",
+"pron": "فارماكوڤيجيلانزا",
+"pos": "اسم",
+"ar": "تيقظ دوائي",
+"ex": "La farmacovigilanza è debole.",
+"exar": "التيقظ ضعيف.",
+"a": "it-c2-farmacovigilanza",
+"s": "it-c2-farmacovigilanza-slow"
+},
+{
+"es": "effetto collaterale",
+"pron": "إفّيتّو كولاتِرالِه",
+"pos": "تعبير",
+"ar": "أثر جانبي",
+"ex": "L effetto collaterale è raro.",
+"exar": "الأثر نادر.",
+"a": "it-c2-effetto-collaterale",
+"s": "it-c2-effetto-collaterale-slow"
+},
+{
+"es": "dosaggio",
+"pron": "دوزاجّو",
+"pos": "اسم",
+"ar": "جرعة",
+"ex": "Il dosaggio è individuale.",
+"exar": "الجرعة فردية.",
+"a": "it-c2-dosaggio",
+"s": "it-c2-dosaggio-slow"
+},
+{
+"es": "interazione",
+"pron": "إنتِراتسيونِه",
+"pos": "اسم",
+"ar": "تفاعل دوائي",
+"ex": "L interazione è rischiosa.",
+"exar": "التفاعل خطير.",
+"a": "it-c2-interazione",
+"s": "it-c2-interazione-slow"
+},
+{
+"es": "antibiotico-resistenza",
+"pron": "أنتيبيوتيكو رِزيستِنزا",
+"pos": "اسم",
+"ar": "مقاومة مضادات",
+"ex": "L antibiotico-resistenza avanza.",
+"exar": "المقاومة بتتقدم.",
+"a": "it-c2-antibiotico-resistenza",
+"s": "it-c2-antibiotico-resistenza-slow"
+}
+]
+},
+{
+"id": "it-c2-fotografia2",
+"title": "تصوير C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "scatto",
+"pron": "سكاتّو",
+"pos": "اسم",
+"ar": "لقطة فوتو",
+"ex": "Lo scatto è rubato.",
+"exar": "اللقطة مسروقة.",
+"a": "it-c2-scatto",
+"s": "it-c2-scatto-slow"
+},
+{
+"es": "pellicola",
+"pron": "پِلّيكولا",
+"pos": "اسم",
+"ar": "فيلم",
+"ex": "La pellicola ritorna.",
+"exar": "الفيلم بيرجع.",
+"a": "it-c2-pellicola",
+"s": "it-c2-pellicola-slow"
+},
+{
+"es": "obiettivo",
+"pron": "أوبيِتّيڤو",
+"pos": "اسم",
+"ar": "عدسة",
+"ex": "L obiettivo è luminoso.",
+"exar": "العدسة ساطعة.",
+"a": "it-c2-obiettivo",
+"s": "it-c2-obiettivo-slow"
+},
+{
+"es": "sviluppo",
+"pron": "سڤيلوپّو",
+"pos": "اسم",
+"ar": "تحميض",
+"ex": "Lo sviluppo è chimico.",
+"exar": "التحميض كيميائي.",
+"a": "it-c2-sviluppo",
+"s": "it-c2-sviluppo-slow"
+},
+{
+"es": "fotoritocco",
+"pron": "فوتوريتّوكّو",
+"pos": "اسم",
+"ar": "تعديل صور",
+"ex": "Il fotoritocco è invisibile.",
+"exar": "التعديل خفي.",
+"a": "it-c2-fotoritocco",
+"s": "it-c2-fotoritocco-slow"
+},
+{
+"es": "archivio fotografico",
+"pron": "أركيڤيو فوتوغرافيكو",
+"pos": "تعبير",
+"ar": "أرشيف صور",
+"ex": "L archivio fotografico è privato.",
+"exar": "الأرشيف خاص.",
+"a": "it-c2-archivio-fotografico",
+"s": "it-c2-archivio-fotografico-slow"
+}
+]
+},
+{
+"id": "it-c2-paesaggio2",
+"title": "مشهد C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "paesaggio",
+"pron": "پايزاجّو",
+"pos": "اسم",
+"ar": "مشهد طبيعي",
+"ex": "Il paesaggio è costruito.",
+"exar": "المشهد مبني.",
+"a": "it-c2-paesaggio",
+"s": "it-c2-paesaggio-slow"
+},
+{
+"es": "vincolo paesaggistico",
+"pron": "ڤينكولو پايزاجّيستيكو",
+"pos": "تعبير",
+"ar": "قيد جمالي",
+"ex": "Il vincolo paesaggistico blocca.",
+"exar": "القيد بيعطّل.",
+"a": "it-c2-vincolo-paesaggistico",
+"s": "it-c2-vincolo-paesaggistico-slow"
+},
+{
+"es": "abbandono rurale",
+"pron": "أبّاندونو رورالِه",
+"pos": "تعبير",
+"ar": "هجر ريفي",
+"ex": "L abbandono rurale avanza.",
+"exar": "الهجر الريفي بيتقدم.",
+"a": "it-c2-abbandono-rurale",
+"s": "it-c2-abbandono-rurale-slow"
+},
+{
+"es": "terrazzamento",
+"pron": "تِرّاتسّامِنتو",
+"pos": "اسم",
+"ar": "مصاطب",
+"ex": "Il terrazzamento è patrimonio.",
+"exar": "المصاطب تراث.",
+"a": "it-c2-terrazzamento",
+"s": "it-c2-terrazzamento-slow"
+},
+{
+"es": "bosco",
+"pron": "بوسكو",
+"pos": "اسم",
+"ar": "غابة",
+"ex": "Il bosco si richiude.",
+"exar": "الغابة بتتقفل.",
+"a": "it-c2-bosco",
+"s": "it-c2-bosco-slow"
+},
+{
+"es": "sentiero",
+"pron": "سينتيِرو",
+"pos": "اسم",
+"ar": "ممر",
+"ex": "Il sentiero è cancellato.",
+"exar": "الممر اتمسح.",
+"a": "it-c2-sentiero",
+"s": "it-c2-sentiero-slow"
+}
+]
+},
+{
+"id": "it-c2-medioevo2",
+"title": "عصور وسطى C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "feudo",
+"pron": "فِودو",
+"pos": "اسم",
+"ar": "إقطاعة",
+"ex": "Il feudo è autonomo.",
+"exar": "الإقطاعة مستقلة.",
+"a": "it-c2-feudo",
+"s": "it-c2-feudo-slow"
+},
+{
+"es": "vassallaggio",
+"pron": "ڤاسّالّاجّو",
+"pos": "اسم",
+"ar": "تبعية إقطاعية",
+"ex": "Il vassallaggio è personale.",
+"exar": "التبعية شخصية.",
+"a": "it-c2-vassallaggio",
+"s": "it-c2-vassallaggio-slow"
+},
+{
+"es": "corporazione",
+"pron": "كورپورَاتسيونِه",
+"pos": "اسم",
+"ar": "طائفة حرفية",
+"ex": "La corporazione regola.",
+"exar": "الطائفة بتنظم.",
+"a": "it-c2-corporazione",
+"s": "it-c2-corporazione-slow"
+},
+{
+"es": "monastero",
+"pron": "موناستِرو",
+"pos": "اسم",
+"ar": "دير",
+"ex": "Il monastero conserva.",
+"exar": "الدير بيحفظ.",
+"a": "it-c2-monastero",
+"s": "it-c2-monastero-slow"
+},
+{
+"es": "pellegrinaggio medievale",
+"pron": "پِلّيغريناجّو ميديِڤالِه",
+"pos": "تعبير",
+"ar": "حج وسيط",
+"ex": "Il pellegrinaggio medievale muove.",
+"exar": "الحج بيحرّك.",
+"a": "it-c2-pellegrinaggio-medievale",
+"s": "it-c2-pellegrinaggio-medievale-slow"
+},
+{
+"es": "cronaca",
+"pron": "كروناكا",
+"pos": "اسم",
+"ar": "حوليات",
+"ex": "La cronaca è parziale.",
+"exar": "الحوليات منحازة.",
+"a": "it-c2-cronaca",
+"s": "it-c2-cronaca-slow"
+}
+]
+},
+{
+"id": "it-c2-restauro2",
+"title": "ترميم C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "tutela dei beni culturali",
+"pron": "توتيلا دِي بِني كولتورالي",
+"pos": "تعبير",
+"ar": "حماية التراث",
+"ex": "La tutela dei beni culturali è fragile.",
+"exar": "حماية التراث هشة.",
+"a": "it-c2-tutela-dei-beni-culturali",
+"s": "it-c2-tutela-dei-beni-culturali-slow"
+},
+{
+"es": "soprintendenza",
+"pron": "سوپرينتِندِنزا",
+"pos": "اسم",
+"ar": "إشراف آثار",
+"ex": "La soprintendenza vigila.",
+"exar": "الإشراف بيراقب.",
+"a": "it-c2-soprintendenza",
+"s": "it-c2-soprintendenza-slow"
+},
+{
+"es": "manutenzione programmata",
+"pron": "مانوتِنتسيونِه پروگرامّاتا",
+"pos": "تعبير",
+"ar": "صيانة مبرمجة",
+"ex": "La manutenzione programmata manca.",
+"exar": "الصيانة المبرمجة ناقصة.",
+"a": "it-c2-manutenzione-programmata",
+"s": "it-c2-manutenzione-programmata-slow"
+},
+{
+"es": "materiale originale",
+"pron": "ماتِريالِه أوريگينالِه",
+"pos": "تعبير",
+"ar": "مادة أصلية",
+"ex": "Il materiale originale è minimo.",
+"exar": "المادة الأصلية قليلة.",
+"a": "it-c2-materiale-originale",
+"s": "it-c2-materiale-originale-slow"
+},
+{
+"es": "compatibilità",
+"pron": "كومپاتيبيليتا",
+"pos": "اسم",
+"ar": "توافق",
+"ex": "La compatibilità è dubbia.",
+"exar": "التوافق مشكوك فيه.",
+"a": "it-c2-compatibilita",
+"s": "it-c2-compatibilita-slow"
+},
+{
+"es": "reversibilità",
+"pron": "رِيڤِرسيبيليتا",
+"pos": "اسم",
+"ar": "قابلية الرجوع",
+"ex": "La reversibilità è un principio.",
+"exar": "الرجوع مبدأ.",
+"a": "it-c2-reversibilita",
+"s": "it-c2-reversibilita-slow"
+}
+]
+},
+{
+"id": "it-c2-lingua-scritta2",
+"title": "لغة مكتوبة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "ortografia",
+"pron": "أورتوغرافيا",
+"pos": "اسم",
+"ar": "إملاء",
+"ex": "L ortografia è semplificata.",
+"exar": "الإملاء مبسّط.",
+"a": "it-c2-ortografia",
+"s": "it-c2-ortografia-slow"
+},
+{
+"es": "punteggiatura",
+"pron": "پونتِجّاتورا",
+"pos": "اسم",
+"ar": "ترقيم",
+"ex": "La punteggiatura cambia il senso.",
+"exar": "الترقيم بيغير المعنى.",
+"a": "it-c2-punteggiatura",
+"s": "it-c2-punteggiatura-slow"
+},
+{
+"es": "coesione testuale",
+"pron": "كوِزيونِه تِستوالِه",
+"pos": "تعبير",
+"ar": "تلاحم نصي",
+"ex": "La coesione testuale è debole.",
+"exar": "التلاحم ضعيف.",
+"a": "it-c2-coesione-testuale",
+"s": "it-c2-coesione-testuale-slow"
+},
+{
+"es": "paragrafo",
+"pron": "پاراگرافو",
+"pos": "اسم",
+"ar": "فقرة",
+"ex": "Il paragrafo è troppo lungo.",
+"exar": "الفقرة طويلة.",
+"a": "it-c2-paragrafo",
+"s": "it-c2-paragrafo-slow"
+},
+{
+"es": "sinonimia",
+"pron": "سينونيميا",
+"pos": "اسم",
+"ar": "ترادف",
+"ex": "La sinonimia è imperfetta.",
+"exar": "الترادف ناقص.",
+"a": "it-c2-sinonimia",
+"s": "it-c2-sinonimia-slow"
+},
+{
+"es": "collocazione",
+"pron": "كولّوكاتسيونِه",
+"pos": "اسم",
+"ar": "تلازم لفظي",
+"ex": "La collocazione è sbagliata.",
+"exar": "التلازم غلط.",
+"a": "it-c2-collocazione",
+"s": "it-c2-collocazione-slow"
+}
+]
+},
+{
+"id": "it-c2-montagna2",
+"title": "جبل C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "rifugio",
+"pron": "ريفوجيو",
+"pos": "اسم",
+"ar": "مأوى جبلي",
+"ex": "Il rifugio è affollato.",
+"exar": "المأوى مزدحم.",
+"a": "it-c2-rifugio",
+"s": "it-c2-rifugio-slow"
+},
+{
+"es": "sentiero escursionistico",
+"pron": "سينتيِرو إسكورسيونيستيكو",
+"pos": "تعبير",
+"ar": "مسار مشي",
+"ex": "Il sentiero escursionistico è chiuso.",
+"exar": "المسار مقفول.",
+"a": "it-c2-sentiero-escursionistico",
+"s": "it-c2-sentiero-escursionistico-slow"
+},
+{
+"es": "valanga",
+"pron": "ڤالانغا",
+"pos": "اسم",
+"ar": "انهيار ثلجي",
+"ex": "La valanga è imprevedibile.",
+"exar": "الانهيار غير متوقع.",
+"a": "it-c2-valanga",
+"s": "it-c2-valanga-slow"
+},
+{
+"es": "dislivello",
+"pron": "ديسليڤِلّو",
+"pos": "اسم",
+"ar": "فرق ارتفاع",
+"ex": "Il dislivello è notevole.",
+"exar": "فرق الارتفاع كبير.",
+"a": "it-c2-dislivello",
+"s": "it-c2-dislivello-slow"
+},
+{
+"es": "funivia",
+"pron": "فونيڤيا",
+"pos": "اسم",
+"ar": "تلفريك",
+"ex": "La funivia è ferma.",
+"exar": "التلفريك واقف.",
+"a": "it-c2-funivia",
+"s": "it-c2-funivia-slow"
+},
+{
+"es": "spopolamento",
+"pron": "سپوپولامِنتو",
+"pos": "اسم",
+"ar": "هجرة سكان",
+"ex": "Lo spopolamento avanza.",
+"exar": "هجرة السكان بتتقدم.",
+"a": "it-c2-spopolamento",
+"s": "it-c2-spopolamento-slow"
+}
+]
+},
+{
+"id": "it-c2-mare2",
+"title": "ساحل C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "erosione costiera",
+"pron": "إروزيونِه كوستيِرا",
+"pos": "تعبير",
+"ar": "تآكل ساحلي",
+"ex": "L erosione costiera accelera.",
+"exar": "التآكل بيتسارع.",
+"a": "it-c2-erosione-costiera",
+"s": "it-c2-erosione-costiera-slow"
+},
+{
+"es": "arenile",
+"pron": "أرِنيلِه",
+"pos": "اسم",
+"ar": "شاطئ رملي",
+"ex": "L arenile è privatizzato.",
+"exar": "الشاطئ مخصخص.",
+"a": "it-c2-arenile",
+"s": "it-c2-arenile-slow"
+},
+{
+"es": "porto turistico",
+"pron": "پورتو توريستيكو",
+"pos": "تعبير",
+"ar": "مرسى",
+"ex": "Il porto turistico è saturo.",
+"exar": "المرسى متشبع.",
+"a": "it-c2-porto-turistico",
+"s": "it-c2-porto-turistico-slow"
+},
+{
+"es": "pesca",
+"pron": "پِسكا",
+"pos": "اسم",
+"ar": "صيد",
+"ex": "La pesca è in crisi.",
+"exar": "الصيد في أزمة.",
+"a": "it-c2-pesca",
+"s": "it-c2-pesca-slow"
+},
+{
+"es": "corrente",
+"pron": "كورِنتِه",
+"pos": "اسم",
+"ar": "تيار",
+"ex": "La corrente è forte.",
+"exar": "التيار قوي.",
+"a": "it-c2-corrente",
+"s": "it-c2-corrente-slow"
+},
+{
+"es": "barriera corallina",
+"pron": "بارّيِرا كورالّينا",
+"pos": "تعبير",
+"ar": "حاجز مرجاني",
+"ex": "La barriera corallina sbianca.",
+"exar": "الحاجز بيبيض.",
+"a": "it-c2-barriera-corallina",
+"s": "it-c2-barriera-corallina-slow"
+}
+]
+},
+{
+"id": "it-c2-campagna2",
+"title": "ريف C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "podere",
+"pron": "پودِرِه",
+"pos": "اسم",
+"ar": "ضيعة",
+"ex": "Il podere è abbandonato.",
+"exar": "الضيعة مهجورة.",
+"a": "it-c2-podere",
+"s": "it-c2-podere-slow"
+},
+{
+"es": "mezzadria",
+"pron": "مِزّادريا",
+"pos": "اسم",
+"ar": "مزارعة",
+"ex": "La mezzadria è scomparsa.",
+"exar": "المزارعة اختفت.",
+"a": "it-c2-mezzadria",
+"s": "it-c2-mezzadria-slow"
+},
+{
+"es": "bracciante",
+"pron": "براتشانتِه",
+"pos": "اسم",
+"ar": "عامل زراعي",
+"ex": "Il bracciante è sottopagato.",
+"exar": "العامل منقوص الأجر.",
+"a": "it-c2-bracciante",
+"s": "it-c2-bracciante-slow"
+},
+{
+"es": "caporale",
+"pron": "كاپورالِه",
+"pos": "اسم",
+"ar": "مسخّر عمال",
+"ex": "Il caporale sfrutta.",
+"exar": "المسخّر بيستغل.",
+"a": "it-c2-caporale",
+"s": "it-c2-caporale-slow"
+},
+{
+"es": "cooperativa agricola",
+"pron": "كوپِراتيڤا أگريكولا",
+"pos": "تعبير",
+"ar": "تعاونية زراعية",
+"ex": "La cooperativa agricola resiste.",
+"exar": "التعاونية صامدة.",
+"a": "it-c2-cooperativa-agricola",
+"s": "it-c2-cooperativa-agricola-slow"
+},
+{
+"es": "terreno incolto",
+"pron": "تِرّينو إنكولتو",
+"pos": "تعبير",
+"ar": "أرض بور",
+"ex": "Il terreno incolto cresce.",
+"exar": "الأرض البور بتزيد.",
+"a": "it-c2-terreno-incolto",
+"s": "it-c2-terreno-incolto-slow"
+}
+]
+},
+{
+"id": "it-c2-pragmatica2",
+"title": "تداولية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "implicatura",
+"pron": "إمپليكاتورا",
+"pos": "اسم",
+"ar": "مفهوم ضمني",
+"ex": "L implicatura si deduce.",
+"exar": "المفهوم الضمني بيتفهم.",
+"a": "it-c2-implicatura",
+"s": "it-c2-implicatura-slow"
+},
+{
+"es": "atto linguistico",
+"pron": "أتّو لينغويستيكو",
+"pos": "تعبير",
+"ar": "فعل كلامي",
+"ex": "L atto linguistico obbliga.",
+"exar": "الفعل الكلامي بيلزم.",
+"a": "it-c2-atto-linguistico",
+"s": "it-c2-atto-linguistico-slow"
+},
+{
+"es": "cortesia",
+"pron": "كورتِزيا",
+"pos": "اسم",
+"ar": "تأدب",
+"ex": "La cortesia è strategica.",
+"exar": "التأدب استراتيجي.",
+"a": "it-c2-cortesia",
+"s": "it-c2-cortesia-slow"
+},
+{
+"es": "turno di parola",
+"pron": "تورنو دي پارولا",
+"pos": "تعبير",
+"ar": "دور الكلام",
+"ex": "Il turno di parola si sovrappone.",
+"exar": "الأدوار بتتقاطع.",
+"a": "it-c2-turno-di-parola",
+"s": "it-c2-turno-di-parola-slow"
+},
+{
+"es": "sottinteso",
+"pron": "سوتّينتِزو",
+"pos": "اسم",
+"ar": "مضمَر",
+"ex": "Il sottinteso pesa.",
+"exar": "المضمَر بيتقل.",
+"a": "it-c2-sottinteso",
+"s": "it-c2-sottinteso-slow"
+},
+{
+"es": "malinteso",
+"pron": "مالينتِزو",
+"pos": "اسم",
+"ar": "سوء فهم",
+"ex": "Il malinteso è frequente.",
+"exar": "سوء الفهم متكرر.",
+"a": "it-c2-malinteso",
+"s": "it-c2-malinteso-slow"
+}
+]
+},
+{
+"id": "it-c2-umorismo2",
+"title": "فكاهة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "barzelletta",
+"pron": "بارزِلِتّا",
+"pos": "اسم",
+"ar": "نكتة",
+"ex": "La barzelletta invecchia.",
+"exar": "النكتة بتقدم.",
+"a": "it-c2-barzelletta",
+"s": "it-c2-barzelletta-slow"
+},
+{
+"es": "satira",
+"pron": "ساتيرا",
+"pos": "اسم",
+"ar": "هجاء",
+"ex": "La satira è necessaria.",
+"exar": "الهجاء ضروري.",
+"a": "it-c2-satira",
+"s": "it-c2-satira-slow"
+},
+{
+"es": "paradosso",
+"pron": "پارادوسّو",
+"pos": "اسم",
+"ar": "مفارقة",
+"ex": "Il paradosso diverte.",
+"exar": "المفارقة بتضحك.",
+"a": "it-c2-paradosso",
+"s": "it-c2-paradosso-slow"
+},
+{
+"es": "ironia",
+"pron": "إيرونيا",
+"pos": "اسم",
+"ar": "سخرية لطيفة",
+"ex": "L ironia è fragile.",
+"exar": "السخرية هشة.",
+"a": "it-c2-ironia",
+"s": "it-c2-ironia-slow"
+},
+{
+"es": "sarcasmo",
+"pron": "ساركازمو",
+"pos": "اسم",
+"ar": "تهكم",
+"ex": "Il sarcasmo ferisce.",
+"exar": "التهكم بيجرح.",
+"a": "it-c2-sarcasmo",
+"s": "it-c2-sarcasmo-slow"
+},
+{
+"es": "autoderisione",
+"pron": "أوتودِريزيونِه",
+"pos": "اسم",
+"ar": "سخرية من الذات",
+"ex": "L autoderisione disarma.",
+"exar": "السخرية من الذات بتنزع السلاح.",
+"a": "it-c2-autoderisione",
+"s": "it-c2-autoderisione-slow"
+}
+]
+},
+{
+"id": "it-c2-istituzioni-eu2",
+"title": "مؤسسات أوروبية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "trattato istitutivo",
+"pron": "تراتّاتو إيستيتوتيڤو",
+"pos": "تعبير",
+"ar": "معاهدة تأسيسية",
+"ex": "Il trattato istitutivo è vincolante.",
+"exar": "المعاهدة ملزمة.",
+"a": "it-c2-trattato-istitutivo",
+"s": "it-c2-trattato-istitutivo-slow"
+},
+{
+"es": "sussidiarietà",
+"pron": "سوسّيدياريِتا",
+"pos": "اسم",
+"ar": "تبعية مساعدة",
+"ex": "La sussidiarietà è invocata.",
+"exar": "التبعية المساعدة مستدعاة.",
+"a": "it-c2-sussidiarieta",
+"s": "it-c2-sussidiarieta-slow"
+},
+{
+"es": "competenza esclusiva",
+"pron": "كومپِتِنزا إسكلوزيڤا",
+"pos": "تعبير",
+"ar": "اختصاص حصري",
+"ex": "La competenza esclusiva è limitata.",
+"exar": "الاختصاص الحصري محدود.",
+"a": "it-c2-competenza-esclusiva",
+"s": "it-c2-competenza-esclusiva-slow"
+},
+{
+"es": "quadro finanziario",
+"pron": "كوادرو فينانتسياريو",
+"pos": "تعبير",
+"ar": "إطار مالي",
+"ex": "Il quadro finanziario è negoziato.",
+"exar": "الإطار المالي تفاوضي.",
+"a": "it-c2-quadro-finanziario",
+"s": "it-c2-quadro-finanziario-slow"
+},
+{
+"es": "voto all unanimità",
+"pron": "ڤوتو ألّونانيميتا",
+"pos": "تعبير",
+"ar": "تصويت بالإجماع",
+"ex": "Il voto all unanimità blocca.",
+"exar": "الإجماع بيعطّل.",
+"a": "it-c2-voto-all-unanimita",
+"s": "it-c2-voto-all-unanimita-slow"
+},
+{
+"es": "déficit democratico",
+"pron": "ديفيتشيت ديموكراتيكو",
+"pos": "تعبير",
+"ar": "عجز ديمقراطي",
+"ex": "Il déficit democratico è denunciato.",
+"exar": "العجز الديمقراطي مرفوض.",
+"a": "it-c2-deficit-democratico",
+"s": "it-c2-deficit-democratico-slow"
+}
+]
+},
+{
+"id": "it-c2-aiuti-umanitari2",
+"title": "إغاثة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "corridoio umanitario",
+"pron": "كورّيدويو أومانيتاريو",
+"pos": "تعبير",
+"ar": "ممر إنساني",
+"ex": "Il corridoio umanitario è aperto.",
+"exar": "الممر مفتوح.",
+"a": "it-c2-corridoio-umanitario",
+"s": "it-c2-corridoio-umanitario-slow"
+},
+{
+"es": "sfollamento",
+"pron": "سفولّامِنتو",
+"pos": "اسم",
+"ar": "إجلاء",
+"ex": "Lo sfollamento è forzato.",
+"exar": "الإجلاء قسري.",
+"a": "it-c2-sfollamento",
+"s": "it-c2-sfollamento-slow"
+},
+{
+"es": "aiuto alimentare",
+"pron": "أيوتو أليمِنتارِه",
+"pos": "تعبير",
+"ar": "مساعدة غذائية",
+"ex": "L aiuto alimentare è tagliato.",
+"exar": "المساعدة اتقصت.",
+"a": "it-c2-aiuto-alimentare",
+"s": "it-c2-aiuto-alimentare-slow"
+},
+{
+"es": "campo profughi",
+"pron": "كامپو پروفوغي",
+"pos": "تعبير",
+"ar": "مخيم لاجئين",
+"ex": "Il campo profughi è permanente.",
+"exar": "المخيم دائم.",
+"a": "it-c2-campo-profughi",
+"s": "it-c2-campo-profughi-slow"
+},
+{
+"es": "acqua potabile",
+"pron": "أكوا پوتابيلِه",
+"pos": "تعبير",
+"ar": "مياه شرب",
+"ex": "L acqua potabile manca.",
+"exar": "مياه الشرب ناقصة.",
+"a": "it-c2-acqua-potabile",
+"s": "it-c2-acqua-potabile-slow"
+},
+{
+"es": "soccorso",
+"pron": "سوكّورسو",
+"pos": "اسم",
+"ar": "إغاثة",
+"ex": "Il soccorso è ritardato.",
+"exar": "الإغاثة متأخرة.",
+"a": "it-c2-soccorso",
+"s": "it-c2-soccorso-slow"
+}
+]
+},
+{
+"id": "it-c2-ong2",
+"title": "منظمات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "organizzazione non governativa",
+"pron": "أورغانيزّاتسيونِه نون غوڤِرناتيڤا",
+"pos": "تعبير",
+"ar": "منظمة غير حكومية",
+"ex": "L organizzazione non governativa è indipendente.",
+"exar": "المنظمة مستقلة.",
+"a": "it-c2-organizzazione-non-governativa",
+"s": "it-c2-organizzazione-non-governativa-slow"
+},
+{
+"es": "finanziamento estero",
+"pron": "فينانتسيامِنتو إستِرو",
+"pos": "تعبير",
+"ar": "تمويل أجنبي",
+"ex": "Il finanziamento estero condiziona.",
+"exar": "التمويل بيأثر.",
+"a": "it-c2-finanziamento-estero",
+"s": "it-c2-finanziamento-estero-slow"
+},
+{
+"es": "rendiconto",
+"pron": "رِنديكونتو",
+"pos": "اسم",
+"ar": "تقرير حساب",
+"ex": "Il rendiconto è pubblico.",
+"exar": "التقرير علني.",
+"a": "it-c2-rendiconto",
+"s": "it-c2-rendiconto-slow"
+},
+{
+"es": "volontario",
+"pron": "ڤولونتاريو",
+"pos": "اسم",
+"ar": "متطوع",
+"ex": "Il volontario è formato.",
+"exar": "المتطوع مدرب.",
+"a": "it-c2-volontario",
+"s": "it-c2-volontario-slow"
+},
+{
+"es": "missione",
+"pron": "ميسّيونِه",
+"pos": "اسم",
+"ar": "مهمة",
+"ex": "La missione è definita.",
+"exar": "المهمة محددة.",
+"a": "it-c2-missione",
+"s": "it-c2-missione-slow"
+},
+{
+"es": "neutralità",
+"pron": "نِوتراليتا",
+"pos": "اسم",
+"ar": "حياد",
+"ex": "La neutralità è contestata.",
+"exar": "الحياد متنازع عليه.",
+"a": "it-c2-neutralita",
+"s": "it-c2-neutralita-slow"
+}
+]
+},
+{
+"id": "it-c2-carcere2",
+"title": "سجون C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "pena",
+"pron": "پِنا",
+"pos": "اسم",
+"ar": "عقوبة",
+"ex": "La pena è certa.",
+"exar": "العقوبة مؤكدة.",
+"a": "it-c2-pena",
+"s": "it-c2-pena-slow"
+},
+{
+"es": "rieducazione",
+"pron": "ريِدوكاتسيونِه",
+"pos": "اسم",
+"ar": "إعادة تأهيل",
+"ex": "La rieducazione è teorica.",
+"exar": "إعادة التأهيل نظرية.",
+"a": "it-c2-rieducazione",
+"s": "it-c2-rieducazione-slow"
+},
+{
+"es": "recidiva",
+"pron": "رِتشيديڤا",
+"pos": "اسم",
+"ar": "عود",
+"ex": "La recidiva è alta.",
+"exar": "العود عالي.",
+"a": "it-c2-recidiva",
+"s": "it-c2-recidiva-slow"
+},
+{
+"es": "sovraffollamento",
+"pron": "سوڤرافّولّامِنتو",
+"pos": "اسم",
+"ar": "تكدس",
+"ex": "Il sovraffollamento è cronico.",
+"exar": "التكدس مزمن.",
+"a": "it-c2-sovraffollamento",
+"s": "it-c2-sovraffollamento-slow"
+},
+{
+"es": "permesso premio",
+"pron": "پِرمِسّو پرِيميو",
+"pos": "تعبير",
+"ar": "إذن مكافأة",
+"ex": "Il permesso premio è negato.",
+"exar": "الإذن مرفوض.",
+"a": "it-c2-permesso-premio",
+"s": "it-c2-permesso-premio-slow"
+},
+{
+"es": "isolamento",
+"pron": "إيزولامِنتو",
+"pos": "اسم",
+"ar": "عزل انفرادي",
+"ex": "L isolamento è contestato.",
+"exar": "العزل متنازع عليه.",
+"a": "it-c2-isolamento",
+"s": "it-c2-isolamento-slow"
+}
+]
+},
+{
+"id": "it-c2-tribunali2",
+"title": "محاكم C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "udienza",
+"pron": "أوديِنزا",
+"pos": "اسم",
+"ar": "جلسة",
+"ex": "L udienza è rinviata.",
+"exar": "الجلسة مؤجلة.",
+"a": "it-c2-udienza",
+"s": "it-c2-udienza-slow"
+},
+{
+"es": "sentenza",
+"pron": "سِنتِنزا",
+"pos": "اسم",
+"ar": "حكم",
+"ex": "La sentenza è motivata.",
+"exar": "الحكم معلّل.",
+"a": "it-c2-sentenza",
+"s": "it-c2-sentenza-slow"
+},
+{
+"es": "appello",
+"pron": "أپّيلّو",
+"pos": "اسم",
+"ar": "استئناف",
+"ex": "L appello è pendente.",
+"exar": "الاستئناف معلّق.",
+"a": "it-c2-appello",
+"s": "it-c2-appello-slow"
+},
+{
+"es": "cassazione",
+"pron": "كاسّاتسيونِه",
+"pos": "اسم",
+"ar": "نقض",
+"ex": "La cassazione annulla.",
+"exar": "النقض بيبطل.",
+"a": "it-c2-cassazione",
+"s": "it-c2-cassazione-slow"
+},
+{
+"es": "prova documentale",
+"pron": "پروڤا دوكومِنتالِه",
+"pos": "تعبير",
+"ar": "دليل مستندي",
+"ex": "La prova documentale è decisiva.",
+"exar": "الدليل حاسم.",
+"a": "it-c2-prova-documentale",
+"s": "it-c2-prova-documentale-slow"
+},
+{
+"es": "testimone",
+"pron": "تيستيمونِه",
+"pos": "اسم",
+"ar": "شاهد",
+"ex": "Il testimone è inattendibile.",
+"exar": "الشاهد غير موثوق.",
+"a": "it-c2-testimone",
+"s": "it-c2-testimone-slow"
+}
+]
+},
+{
+"id": "it-c2-contratti2",
+"title": "عقود C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "clausola",
+"pron": "كلاوزولا",
+"pos": "اسم",
+"ar": "بند",
+"ex": "La clausola è vessatoria.",
+"exar": "البند تعسفي.",
+"a": "it-c2-clausola",
+"s": "it-c2-clausola-slow"
+},
+{
+"es": "penale",
+"pron": "پِنالِه",
+"pos": "اسم",
+"ar": "شرط جزائي",
+"ex": "La penale è sproporzionata.",
+"exar": "الشرط مبالغ فيه.",
+"a": "it-c2-penale",
+"s": "it-c2-penale-slow"
+},
+{
+"es": "recesso",
+"pron": "رِتشِسّو",
+"pos": "اسم",
+"ar": "انسحاب",
+"ex": "Il recesso è libero.",
+"exar": "الانسحاب حر.",
+"a": "it-c2-recesso",
+"s": "it-c2-recesso-slow"
+},
+{
+"es": "inadempimento",
+"pron": "إيناديمپيمِنتو",
+"pos": "اسم",
+"ar": "إخلال بالتزام",
+"ex": "L inadempimento è grave.",
+"exar": "الإخلال جسيم.",
+"a": "it-c2-inadempimento",
+"s": "it-c2-inadempimento-slow"
+},
+{
+"es": "fideiussione",
+"pron": "فيديوسّيونِه",
+"pos": "اسم",
+"ar": "كفالة",
+"ex": "La fideiussione è bancaria.",
+"exar": "الكفالة بنكية.",
+"a": "it-c2-fideiussione",
+"s": "it-c2-fideiussione-slow"
+},
+{
+"es": "rinnovo tacito",
+"pron": "رينّوڤو تاتشيتو",
+"pos": "تعبير",
+"ar": "تجديد ضمني",
+"ex": "Il rinnovo tacito è insidioso.",
+"exar": "التجديد الضمني خطير.",
+"a": "it-c2-rinnovo-tacito",
+"s": "it-c2-rinnovo-tacito-slow"
+}
+]
+},
+{
+"id": "it-c2-immobiliare2",
+"title": "عقارات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "mutuo",
+"pron": "موتوو",
+"pos": "اسم",
+"ar": "قرض عقاري",
+"ex": "Il mutuo è trentennale.",
+"exar": "القرض 30 سنة.",
+"a": "it-c2-mutuo",
+"s": "it-c2-mutuo-slow"
+},
+{
+"es": "ipoteca",
+"pron": "إپوتِكا",
+"pos": "اسم",
+"ar": "رهن عقاري",
+"ex": "L ipoteca è iscritta.",
+"exar": "الرهن مسجل.",
+"a": "it-c2-ipoteca",
+"s": "it-c2-ipoteca-slow"
+},
+{
+"es": "perizia",
+"pron": "پِريتسيا",
+"pos": "اسم",
+"ar": "تقييم عقاري",
+"ex": "La perizia è prudente.",
+"exar": "التقييم حذر.",
+"a": "it-c2-perizia",
+"s": "it-c2-perizia-slow"
+},
+{
+"es": "plusvalenza",
+"pron": "پلوسڤالِنزا",
+"pos": "اسم",
+"ar": "ربح رأسمالي",
+"ex": "La plusvalenza è tassata.",
+"exar": "الربح بيتضرى.",
+"a": "it-c2-plusvalenza",
+"s": "it-c2-plusvalenza-slow"
+},
+{
+"es": "rendita catastale",
+"pron": "رِنديتا كاتاستالِه",
+"pos": "تعبير",
+"ar": "قيمة مساحية",
+"ex": "La rendita catastale è datata.",
+"exar": "القيمة قديمة.",
+"a": "it-c2-rendita-catastale",
+"s": "it-c2-rendita-catastale-slow"
+},
+{
+"es": "compravendita",
+"pron": "كومپرаڤِنديتا",
+"pos": "اسم",
+"ar": "بيع وشراء",
+"ex": "La compravendita è conclusa.",
+"exar": "البيع تم.",
+"a": "it-c2-compravendita",
+"s": "it-c2-compravendita-slow"
+}
+]
+},
+{
+"id": "it-c2-benessere2",
+"title": "رفاه C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "benessere",
+"pron": "بِنِسّيرِه",
+"pos": "اسم",
+"ar": "رفاه",
+"ex": "Il benessere è misurato.",
+"exar": "الرفاه بيتقاس.",
+"a": "it-c2-benessere",
+"s": "it-c2-benessere-slow"
+},
+{
+"es": "qualità della vita",
+"pron": "كواليتا دِلّا ڤيتا",
+"pos": "تعبير",
+"ar": "جودة حياة",
+"ex": "La qualità della vita cala.",
+"exar": "جودة الحياة بتقل.",
+"a": "it-c2-qualita-della-vita",
+"s": "it-c2-qualita-della-vita-slow"
+},
+{
+"es": "soddisfazione",
+"pron": "سودّيسفاتسيونِه",
+"pos": "اسم",
+"ar": "رضا",
+"ex": "La soddisfazione è momentanea.",
+"exar": "الرضا لحظي.",
+"a": "it-c2-soddisfazione",
+"s": "it-c2-soddisfazione-slow"
+},
+{
+"es": "aspettativa",
+"pron": "أسپِتّاتيڤا",
+"pos": "اسم",
+"ar": "توقّع",
+"ex": "L aspettativa delude.",
+"exar": "التوقع بيخيّب.",
+"a": "it-c2-aspettativa",
+"s": "it-c2-aspettativa-slow"
+},
+{
+"es": "disagio",
+"pron": "ديزاجيو",
+"pos": "اسم",
+"ar": "ضيق",
+"ex": "Il disagio è diffuso.",
+"exar": "الضيق منتشر.",
+"a": "it-c2-disagio",
+"s": "it-c2-disagio-slow"
+},
+{
+"es": "equilibrio",
+"pron": "إكويلبريو",
+"pos": "اسم",
+"ar": "توازن",
+"ex": "L equilibrio è precario.",
+"exar": "التوازن هش.",
+"a": "it-c2-equilibrio",
+"s": "it-c2-equilibrio-slow"
+}
+]
+},
+{
+"id": "it-c2-temporalita2",
+"title": "زمنية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "fretta",
+"pron": "فريتّا",
+"pos": "اسم",
+"ar": "عجلة",
+"ex": "La fretta produce errori.",
+"exar": "العجلة بتعمل أخطاء.",
+"a": "it-c2-fretta",
+"s": "it-c2-fretta-slow"
+},
+{
+"es": "attesa",
+"pron": "أتّيسا",
+"pos": "اسم",
+"ar": "انتظار",
+"ex": "L attesa è strutturale.",
+"exar": "الانتظار بنيوي.",
+"a": "it-c2-attesa",
+"s": "it-c2-attesa-slow"
+},
+{
+"es": "durata",
+"pron": "دوراتا",
+"pos": "اسم",
+"ar": "مدة",
+"ex": "La durata è variabile.",
+"exar": "المدة متغيرة.",
+"a": "it-c2-durata",
+"s": "it-c2-durata-slow"
+},
+{
+"es": "simultaneità",
+"pron": "سيمولتانيتا",
+"pos": "اسم",
+"ar": "تزامن",
+"ex": "La simultaneità è illusoria.",
+"exar": "التزامن وهمي.",
+"a": "it-c2-simultaneita",
+"s": "it-c2-simultaneita-slow"
+},
+{
+"es": "ritardo",
+"pron": "ريتاردو",
+"pos": "اسم",
+"ar": "تأخير",
+"ex": "Il ritardo è sistemico.",
+"exar": "التأخير منظم.",
+"a": "it-c2-ritardo",
+"s": "it-c2-ritardo-slow"
+},
+{
+"es": "scadenza",
+"pron": "سكادِنزا",
+"pos": "اسم",
+"ar": "أجل",
+"ex": "La scadenza è perentoria.",
+"exar": "الأجل قاطع.",
+"a": "it-c2-scadenza",
+"s": "it-c2-scadenza-slow"
+}
+]
+},
+{
+"id": "it-c2-caso2",
+"title": "مصادفة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "caso",
+"pron": "كازو",
+"pos": "اسم",
+"ar": "مصادفة",
+"ex": "Il caso è governato.",
+"exar": "المصادفة محكومة.",
+"a": "it-c2-caso",
+"s": "it-c2-caso-slow"
+},
+{
+"es": "coincidenza",
+"pron": "كوينتشيدِنزا",
+"pos": "اسم",
+"ar": "تطابق",
+"ex": "La coincidenza è sospetta.",
+"exar": "التطابق مشبوه.",
+"a": "it-c2-coincidenza",
+"s": "it-c2-coincidenza-slow"
+},
+{
+"es": "imprevisto",
+"pron": "إمپرِڤيستو",
+"pos": "اسم",
+"ar": "طارئ",
+"ex": "L imprevisto è costoso.",
+"exar": "الطارئ مكلف.",
+"a": "it-c2-imprevisto",
+"s": "it-c2-imprevisto-slow"
+},
+{
+"es": "rischio",
+"pron": "ريسكيو",
+"pos": "اسم",
+"ar": "خطر",
+"ex": "Il rischio è calcolato.",
+"exar": "الخطر محسوب.",
+"a": "it-c2-rischio",
+"s": "it-c2-rischio-slow"
+},
+{
+"es": "incertezza",
+"pron": "إنتشِرتِتسا",
+"pos": "اسم",
+"ar": "لايقين",
+"ex": "L incertezza è radicale.",
+"exar": "اللايقين جذري.",
+"a": "it-c2-incertezza",
+"s": "it-c2-incertezza-slow"
+},
+{
+"es": "probabilità",
+"pron": "پروبابيليتا",
+"pos": "اسم",
+"ar": "احتمال",
+"ex": "La probabilità è soggettiva.",
+"exar": "الاحتمال ذاتي.",
+"a": "it-c2-probabilita",
+"s": "it-c2-probabilita-slow"
+}
+]
+},
+{
+"id": "it-c2-menzogna2",
+"title": "كذب C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "bugia",
+"pron": "بوجيا",
+"pos": "اسم",
+"ar": "كذبة",
+"ex": "La bugia è piccola.",
+"exar": "الكذبة صغيرة.",
+"a": "it-c2-bugia",
+"s": "it-c2-bugia-slow"
+},
+{
+"es": "menzogna",
+"pron": "مِنزونيا",
+"pos": "اسم",
+"ar": "كذب",
+"ex": "La menzogna è sistematica.",
+"exar": "الكذب منهجي.",
+"a": "it-c2-menzogna",
+"s": "it-c2-menzogna-slow"
+},
+{
+"es": "inganno",
+"pron": "إنغانّو",
+"pos": "اسم",
+"ar": "خداع",
+"ex": "L inganno è reciproco.",
+"exar": "الخداع متبادل.",
+"a": "it-c2-inganno",
+"s": "it-c2-inganno-slow"
+},
+{
+"es": "illusione",
+"pron": "إلّوزيونِه",
+"pos": "اسم",
+"ar": "وهم",
+"ex": "L illusione consola.",
+"exar": "الوهم بيواسي.",
+"a": "it-c2-illusione",
+"s": "it-c2-illusione-slow"
+},
+{
+"es": "finzione",
+"pron": "فينتسيونِه",
+"pos": "اسم",
+"ar": "تظاهر",
+"ex": "La finzione è sociale.",
+"exar": "التظاهر اجتماعي.",
+"a": "it-c2-finzione",
+"s": "it-c2-finzione-slow"
+},
+{
+"es": "segreto",
+"pron": "سِغريتو",
+"pos": "اسم",
+"ar": "سر",
+"ex": "Il segreto pesa.",
+"exar": "السر بيتقل.",
+"a": "it-c2-segreto",
+"s": "it-c2-segreto-slow"
+}
+]
+},
+{
+"id": "it-c2-giornalismo2",
+"title": "صحافة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "inchiesta",
+"pron": "إنكيِستا",
+"pos": "اسم",
+"ar": "تحقيق صحفي",
+"ex": "L inchiesta è scomoda.",
+"exar": "التحقيق مزعج.",
+"a": "it-c2-inchiesta",
+"s": "it-c2-inchiesta-slow"
+},
+{
+"es": "editoriale",
+"pron": "إديتوريالِه",
+"pos": "اسم",
+"ar": "افتتاحية",
+"ex": "L editoriale è schierato.",
+"exar": "الافتتاحية منحازة.",
+"a": "it-c2-editoriale",
+"s": "it-c2-editoriale-slow"
+},
+{
+"es": "fonte riservata",
+"pron": "فونتِه ريزِرڤاتا",
+"pos": "تعبير",
+"ar": "مصدر سري",
+"ex": "La fonte riservata è protetta.",
+"exar": "المصدر محمي.",
+"a": "it-c2-fonte-riservata",
+"s": "it-c2-fonte-riservata-slow"
+},
+{
+"es": "smentita",
+"pron": "زمِنتيتا",
+"pos": "اسم",
+"ar": "تكذيب",
+"ex": "La smentita è tardiva.",
+"exar": "التكذيب متأخر.",
+"a": "it-c2-smentita",
+"s": "it-c2-smentita-slow"
+},
+{
+"es": "agenzia di stampa",
+"pron": "أجِنزيا دي ستامپا",
+"pos": "تعبير",
+"ar": "وكالة أنباء",
+"ex": "L agenzia di stampa filtra.",
+"exar": "الوكالة بتفلتر.",
+"a": "it-c2-agenzia-di-stampa",
+"s": "it-c2-agenzia-di-stampa-slow"
+},
+{
+"es": "retroscena",
+"pron": "رِتروشِنا",
+"pos": "اسم",
+"ar": "كواليس",
+"ex": "Il retroscena è rivelatore.",
+"exar": "الكواليس كاشفة.",
+"a": "it-c2-retroscena",
+"s": "it-c2-retroscena-slow"
+}
+]
+},
+{
+"id": "it-c2-pubblicita2",
+"title": "إعلان C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "campagna pubblicitaria",
+"pron": "كامپانيا پوبّليتشيتاريا",
+"pos": "تعبير",
+"ar": "حملة إعلانية",
+"ex": "La campagna pubblicitaria è massiccia.",
+"exar": "الحملة ضخمة.",
+"a": "it-c2-campagna-pubblicitaria",
+"s": "it-c2-campagna-pubblicitaria-slow"
+},
+{
+"es": "testimonial",
+"pron": "تيستيمونيال",
+"pos": "اسم",
+"ar": "وجه إعلاني",
+"ex": "Il testimonial è credibile.",
+"exar": "الوجه مصدق.",
+"a": "it-c2-testimonial",
+"s": "it-c2-testimonial-slow"
+},
+{
+"es": "slogan",
+"pron": "سلوغان",
+"pos": "اسم",
+"ar": "شعار دعائي",
+"ex": "Lo slogan resta.",
+"exar": "الشعار بيفضل.",
+"a": "it-c2-slogan",
+"s": "it-c2-slogan-slow"
+},
+{
+"es": "target",
+"pron": "تارغِت",
+"pos": "اسم",
+"ar": "جمهور مستهدف",
+"ex": "Il target è ristretto.",
+"exar": "الجمهور ضيق.",
+"a": "it-c2-target",
+"s": "it-c2-target-slow"
+},
+{
+"es": "persuasione",
+"pron": "پِرسوازيونِه",
+"pos": "اسم",
+"ar": "إقناع",
+"ex": "La persuasione è occulta.",
+"exar": "الإقناع خفي.",
+"a": "it-c2-persuasione",
+"s": "it-c2-persuasione-slow"
+},
+{
+"es": "consumo ostentato",
+"pron": "كونسومو أوستِنتاتو",
+"pos": "تعبير",
+"ar": "استهلاك استعراضي",
+"ex": "Il consumo ostentato divide.",
+"exar": "الاستهلاك الاستعراضي بيفرّق.",
+"a": "it-c2-consumo-ostentato",
+"s": "it-c2-consumo-ostentato-slow"
+}
+]
+},
+{
+"id": "it-c2-radio2",
+"title": "راديو C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "frequenza",
+"pron": "فرِكوِنزا",
+"pos": "اسم",
+"ar": "تردد",
+"ex": "La frequenza è contesa.",
+"exar": "التردد متنازع عليه.",
+"a": "it-c2-frequenza",
+"s": "it-c2-frequenza-slow"
+},
+{
+"es": "ascolto",
+"pron": "أسكولتو",
+"pos": "اسم",
+"ar": "استماع",
+"ex": "L ascolto è frammentato.",
+"exar": "الاستماع مفتّت.",
+"a": "it-c2-ascolto",
+"s": "it-c2-ascolto-slow"
+},
+{
+"es": "podcast",
+"pron": "پودكاست",
+"pos": "اسم",
+"ar": "بودكاست",
+"ex": "Il podcast sostituisce.",
+"exar": "البودكاست بيحل محل.",
+"a": "it-c2-podcast",
+"s": "it-c2-podcast-slow"
+},
+{
+"es": "annunciatore",
+"pron": "أنّونتشاتورِه",
+"pos": "اسم",
+"ar": "مذيع",
+"ex": "L annunciatore è storico.",
+"exar": "المذيع تاريخي.",
+"a": "it-c2-annunciatore",
+"s": "it-c2-annunciatore-slow"
+},
+{
+"es": "diretta",
+"pron": "ديرِتّا",
+"pos": "اسم",
+"ar": "بث مباشر",
+"ex": "La diretta è rischiosa.",
+"exar": "البث المباشر خطر.",
+"a": "it-c2-diretta",
+"s": "it-c2-diretta-slow"
+},
+{
+"es": "palinsesto radiofonico",
+"pron": "پالينسِستو راديوفونيكو",
+"pos": "تعبير",
+"ar": "خريطة برامج",
+"ex": "Il palinsesto radiofonico è rigido.",
+"exar": "الخريطة جامدة.",
+"a": "it-c2-palinsesto-radiofonico",
+"s": "it-c2-palinsesto-radiofonico-slow"
+}
+]
+},
+{
+"id": "it-c2-tipografia2",
+"title": "طباعة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "carattere",
+"pron": "كاراتّرِه",
+"pos": "اسم",
+"ar": "خط حرفي",
+"ex": "Il carattere è leggibile.",
+"exar": "الخط مقروء.",
+"a": "it-c2-carattere",
+"s": "it-c2-carattere-slow"
+},
+{
+"es": "impaginazione",
+"pron": "إمپاجيناتسيونِه",
+"pos": "اسم",
+"ar": "تنسيق صفحات",
+"ex": "L impaginazione è serrata.",
+"exar": "التنسيق مضغوط.",
+"a": "it-c2-impaginazione",
+"s": "it-c2-impaginazione-slow"
+},
+{
+"es": "copertina",
+"pron": "كوپِرتينا",
+"pos": "اسم",
+"ar": "غلاف",
+"ex": "La copertina vende.",
+"exar": "الغلاف بيبيع.",
+"a": "it-c2-copertina",
+"s": "it-c2-copertina-slow"
+},
+{
+"es": "carta riciclata",
+"pron": "كارتا ريتشيكلاتا",
+"pos": "تعبير",
+"ar": "ورق معاد",
+"ex": "La carta riciclata è opaca.",
+"exar": "الورق المعاد مطفي.",
+"a": "it-c2-carta-riciclata",
+"s": "it-c2-carta-riciclata-slow"
+},
+{
+"es": "rilegatura",
+"pron": "ريلِغاتورا",
+"pos": "اسم",
+"ar": "تجليد",
+"ex": "La rilegatura è artigianale.",
+"exar": "التجليد حرفي.",
+"a": "it-c2-rilegatura",
+"s": "it-c2-rilegatura-slow"
+},
+{
+"es": "bozza di stampa",
+"pron": "بوتسا دي ستامپا",
+"pos": "تعبير",
+"ar": "تسويدة طباعة",
+"ex": "La bozza di stampa è corretta.",
+"exar": "التسويدة مصححة.",
+"a": "it-c2-bozza-di-stampa",
+"s": "it-c2-bozza-di-stampa-slow"
+}
+]
+},
+{
+"id": "it-c2-allevamento2",
+"title": "ثروة حيوانية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "allevamento",
+"pron": "ألّيڤامِنتو",
+"pos": "اسم",
+"ar": "تربية حيوانية",
+"ex": "L allevamento è intensivo.",
+"exar": "التربية مكثفة.",
+"a": "it-c2-allevamento",
+"s": "it-c2-allevamento-slow"
+},
+{
+"es": "stalla",
+"pron": "ستالّا",
+"pos": "اسم",
+"ar": "حظيرة",
+"ex": "La stalla è affollata.",
+"exar": "الحظيرة مزدحمة.",
+"a": "it-c2-stalla",
+"s": "it-c2-stalla-slow"
+},
+{
+"es": "pascolo",
+"pron": "پاسكولو",
+"pos": "اسم",
+"ar": "مرعى",
+"ex": "Il pascolo è degradato.",
+"exar": "المرعى متدهور.",
+"a": "it-c2-pascolo",
+"s": "it-c2-pascolo-slow"
+},
+{
+"es": "mangime",
+"pron": "مانجيمِه",
+"pos": "اسم",
+"ar": "علف",
+"ex": "Il mangime è importato.",
+"exar": "العلف مستورد.",
+"a": "it-c2-mangime",
+"s": "it-c2-mangime-slow"
+},
+{
+"es": "benessere animale",
+"pron": "بِنِسّيرِه أنيمالِه",
+"pos": "تعبير",
+"ar": "رفق بالحيوان",
+"ex": "Il benessere animale si vende.",
+"exar": "الرفق بيتسوّق.",
+"a": "it-c2-benessere-animale",
+"s": "it-c2-benessere-animale-slow"
+},
+{
+"es": "macellazione",
+"pron": "ماتشِلّاتسيونِه",
+"pos": "اسم",
+"ar": "ذبح",
+"ex": "La macellazione è industrializzata.",
+"exar": "الذبح صناعي.",
+"a": "it-c2-macellazione",
+"s": "it-c2-macellazione-slow"
+}
+]
+},
+{
+"id": "it-c2-forestale2",
+"title": "غابات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "disboscamento",
+"pron": "ديسبوسكامِنتو",
+"pos": "اسم",
+"ar": "قطع أشجار",
+"ex": "Il disboscamento è illegale.",
+"exar": "القطع غير قانوني.",
+"a": "it-c2-disboscamento",
+"s": "it-c2-disboscamento-slow"
+},
+{
+"es": "rimboschimento",
+"pron": "ريمبوسكيمِنتو",
+"pos": "اسم",
+"ar": "تشجير",
+"ex": "Il rimboschimento è lento.",
+"exar": "التشجير بطيء.",
+"a": "it-c2-rimboschimento",
+"s": "it-c2-rimboschimento-slow"
+},
+{
+"es": "incendio doloso",
+"pron": "إنتشِنديو دولوزو",
+"pos": "تعبير",
+"ar": "حريق متعمد",
+"ex": "L incendio doloso è ricorrente.",
+"exar": "الحريق المتعمد متكرر.",
+"a": "it-c2-incendio-doloso",
+"s": "it-c2-incendio-doloso-slow"
+},
+{
+"es": "guardia forestale",
+"pron": "غوارديا فورِستالِه",
+"pos": "تعبير",
+"ar": "حرس غابات",
+"ex": "La guardia forestale è sotto organico.",
+"exar": "الحرس ناقص أفراد.",
+"a": "it-c2-guardia-forestale",
+"s": "it-c2-guardia-forestale-slow"
+},
+{
+"es": "taglio raso",
+"pron": "تاجليو راسو",
+"pos": "تعبير",
+"ar": "قطع كامل",
+"ex": "Il taglio raso impoverisce.",
+"exar": "القطع الكامل بيفقّر.",
+"a": "it-c2-taglio-raso",
+"s": "it-c2-taglio-raso-slow"
+},
+{
+"es": "biomassa",
+"pron": "بيوماسّا",
+"pos": "اسم",
+"ar": "كتلة حيوية",
+"ex": "La biomassa è una risorsa.",
+"exar": "الكتلة مورد.",
+"a": "it-c2-biomassa",
+"s": "it-c2-biomassa-slow"
+}
+]
+},
+{
+"id": "it-c2-catastrofi2",
+"title": "كوارث C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "terremoto",
+"pron": "تِرّيموتو",
+"pos": "اسم",
+"ar": "زلزال",
+"ex": "Il terremoto ha raso al suolo.",
+"exar": "الزلزال سوى بالأرض.",
+"a": "it-c2-terremoto",
+"s": "it-c2-terremoto-slow"
+},
+{
+"es": "magnitudo",
+"pron": "ماغنيتودو",
+"pos": "اسم",
+"ar": "قوة الزلزال",
+"ex": "La magnitudo è stata alta.",
+"exar": "القوة كانت عالية.",
+"a": "it-c2-magnitudo",
+"s": "it-c2-magnitudo-slow"
+},
+{
+"es": "scossa",
+"pron": "سكوسّا",
+"pos": "اسم",
+"ar": "هزة",
+"ex": "La scossa è stata avvertita.",
+"exar": "الهزة اتحست.",
+"a": "it-c2-scossa",
+"s": "it-c2-scossa-slow"
+},
+{
+"es": "macerie",
+"pron": "ماتشِريِه",
+"pos": "اسم",
+"ar": "أنقاض",
+"ex": "Le macerie restano per anni.",
+"exar": "الأنقاض بتفضل سنين.",
+"a": "it-c2-macerie",
+"s": "it-c2-macerie-slow"
+},
+{
+"es": "ricostruzione",
+"pron": "ريكوستروتسيونِه",
+"pos": "اسم",
+"ar": "إعادة بناء",
+"ex": "La ricostruzione è lenta.",
+"exar": "إعادة البناء بطيئة.",
+"a": "it-c2-ricostruzione",
+"s": "it-c2-ricostruzione-slow"
+},
+{
+"es": "allerta",
+"pron": "ألّيرتا",
+"pos": "اسم",
+"ar": "إنذار",
+"ex": "L allerta è arrivata tardi.",
+"exar": "الإنذار وصل متأخر.",
+"a": "it-c2-allerta",
+"s": "it-c2-allerta-slow"
+}
+]
+},
+{
+"id": "it-c2-vino2",
+"title": "نبيذ C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "vigneto",
+"pron": "ڤينيِتو",
+"pos": "اسم",
+"ar": "كرم",
+"ex": "Il vigneto è collinare.",
+"exar": "الكرم على تلال.",
+"a": "it-c2-vigneto",
+"s": "it-c2-vigneto-slow"
+},
+{
+"es": "vendemmia",
+"pron": "ڤِندِمّا",
+"pos": "اسم",
+"ar": "حصاد عنب",
+"ex": "La vendemmia è anticipata.",
+"exar": "الحصاد اتقدم.",
+"a": "it-c2-vendemmia",
+"s": "it-c2-vendemmia-slow"
+},
+{
+"es": "cantina",
+"pron": "كانتينا",
+"pos": "اسم",
+"ar": "معصرة",
+"ex": "La cantina è sociale.",
+"exar": "المعصرة تعاونية.",
+"a": "it-c2-cantina",
+"s": "it-c2-cantina-slow"
+},
+{
+"es": "annata",
+"pron": "أنّاتا",
+"pos": "اسم",
+"ar": "سنة إنتاج",
+"ex": "L annata è eccezionale.",
+"exar": "السنة استثنائية.",
+"a": "it-c2-annata",
+"s": "it-c2-annata-slow"
+},
+{
+"es": "degustazione",
+"pron": "ديغوستاتسيونِه",
+"pos": "اسم",
+"ar": "تذوّق",
+"ex": "La degustazione è guidata.",
+"exar": "التذوق موجّه.",
+"a": "it-c2-degustazione",
+"s": "it-c2-degustazione-slow"
+},
+{
+"es": "denominazione controllata",
+"pron": "دِنوميناتسيونِه كونترولّاتا",
+"pos": "تعبير",
+"ar": "تسمية مراقبة",
+"ex": "La denominazione controllata tutela.",
+"exar": "التسمية بتحمي.",
+"a": "it-c2-denominazione-controllata",
+"s": "it-c2-denominazione-controllata-slow"
+}
+]
+},
+{
+"id": "it-c2-retorica2",
+"title": "بلاغة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "retorica",
+"pron": "رِتوريكا",
+"pos": "اسم",
+"ar": "بلاغة",
+"ex": "La retorica è antica.",
+"exar": "البلاغة قديمة.",
+"a": "it-c2-retorica",
+"s": "it-c2-retorica-slow"
+},
+{
+"es": "argomentazione",
+"pron": "أرغومِنتاتسيونِه",
+"pos": "اسم",
+"ar": "حجاج",
+"ex": "L argomentazione è fragile.",
+"exar": "الحجاج هش.",
+"a": "it-c2-argomentazione",
+"s": "it-c2-argomentazione-slow"
+},
+{
+"es": "sillogismo",
+"pron": "سيلّوجيزمو",
+"pos": "اسم",
+"ar": "قياس منطقي",
+"ex": "Il sillogismo è valido.",
+"exar": "القياس صحيح.",
+"a": "it-c2-sillogismo",
+"s": "it-c2-sillogismo-slow"
+},
+{
+"es": "eloquenza",
+"pron": "إلوكوِنزا",
+"pos": "اسم",
+"ar": "فصاحة",
+"ex": "L eloquenza persuade.",
+"exar": "الفصاحة بتقنع.",
+"a": "it-c2-eloquenza",
+"s": "it-c2-eloquenza-slow"
+},
+{
+"es": "demagogia",
+"pron": "ديماغوجيا",
+"pos": "اسم",
+"ar": "ديماغوجية",
+"ex": "La demagogia semplifica.",
+"exar": "الديماغوجية بتبسّط.",
+"a": "it-c2-demagogia",
+"s": "it-c2-demagogia-slow"
+},
+{
+"es": "sofisma",
+"pron": "سوفيزما",
+"pos": "اسم",
+"ar": "سفسطة",
+"ex": "Il sofisma inganna.",
+"exar": "السفسطة بتخدع.",
+"a": "it-c2-sofisma",
+"s": "it-c2-sofisma-slow"
+}
+]
+},
+{
+"id": "it-c2-ermeneutica2",
+"title": "تأويلية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "commento",
+"pron": "كومّينتو",
+"pos": "اسم",
+"ar": "شرح",
+"ex": "Il commento è esteso.",
+"exar": "الشرح موسّع.",
+"a": "it-c2-commento",
+"s": "it-c2-commento-slow"
+},
+{
+"es": "glossa",
+"pron": "غلوسّا",
+"pos": "اسم",
+"ar": "حاشية تفسيرية",
+"ex": "La glossa è marginale.",
+"exar": "الحاشية على الهامش.",
+"a": "it-c2-glossa",
+"s": "it-c2-glossa-slow"
+},
+{
+"es": "esegesi",
+"pron": "إزيجيزي",
+"pos": "اسم",
+"ar": "تفسير نصي",
+"ex": "L esegesi è filologica.",
+"exar": "التفسير فقهي لغوي.",
+"a": "it-c2-esegesi",
+"s": "it-c2-esegesi-slow"
+},
+{
+"es": "orizzonte di senso",
+"pron": "أوريتسونتِه دي سِنزو",
+"pos": "تعبير",
+"ar": "أفق المعنى",
+"ex": "L orizzonte di senso cambia.",
+"exar": "أفق المعنى بيتغير.",
+"a": "it-c2-orizzonte-di-senso",
+"s": "it-c2-orizzonte-di-senso-slow"
+},
+{
+"es": "lettura",
+"pron": "لِتّورا",
+"pos": "اسم",
+"ar": "قراءة",
+"ex": "La lettura è plurale.",
+"exar": "القراءة متعددة.",
+"a": "it-c2-lettura",
+"s": "it-c2-lettura-slow"
+},
+{
+"es": "travisamento",
+"pron": "تراڤيزامِنتو",
+"pos": "اسم",
+"ar": "تحريف",
+"ex": "Il travisamento è frequente.",
+"exar": "التحريف متكرر.",
+"a": "it-c2-travisamento",
+"s": "it-c2-travisamento-slow"
+}
+]
+},
+{
+"id": "it-c2-estetica2",
+"title": "جماليات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "bellezza",
+"pron": "بِلّيتسا",
+"pos": "اسم",
+"ar": "جمال",
+"ex": "La bellezza è relativa.",
+"exar": "الجمال نسبي.",
+"a": "it-c2-bellezza",
+"s": "it-c2-bellezza-slow"
+},
+{
+"es": "sublime",
+"pron": "سوبليمِه",
+"pos": "اسم",
+"ar": "جليل",
+"ex": "Il sublime inquieta.",
+"exar": "الجليل بيقلق.",
+"a": "it-c2-sublime",
+"s": "it-c2-sublime-slow"
+},
+{
+"es": "gusto",
+"pron": "غوستو",
+"pos": "اسم",
+"ar": "ذوق",
+"ex": "Il gusto si educa.",
+"exar": "الذوق بيتهذب.",
+"a": "it-c2-gusto",
+"s": "it-c2-gusto-slow"
+},
+{
+"es": "kitsch",
+"pron": "كيتش",
+"pos": "اسم",
+"ar": "كيتش",
+"ex": "Il kitsch è rassicurante.",
+"exar": "الكيتش مطمئن.",
+"a": "it-c2-kitsch",
+"s": "it-c2-kitsch-slow"
+},
+{
+"es": "forma",
+"pron": "فورما",
+"pos": "اسم",
+"ar": "شكل",
+"ex": "La forma è contenuto.",
+"exar": "الشكل مضمون.",
+"a": "it-c2-forma",
+"s": "it-c2-forma-slow"
+},
+{
+"es": "bruttezza",
+"pron": "بروتّيتسا",
+"pos": "اسم",
+"ar": "قبح",
+"ex": "La bruttezza è produttiva.",
+"exar": "القبح منتج.",
+"a": "it-c2-bruttezza",
+"s": "it-c2-bruttezza-slow"
+}
+]
+},
+{
+"id": "it-c2-pedagogia2",
+"title": "تربية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "didattica",
+"pron": "ديداتّيكا",
+"pos": "اسم",
+"ar": "تدريسية",
+"ex": "La didattica è frontale.",
+"exar": "التدريس تقليدي.",
+"a": "it-c2-didattica",
+"s": "it-c2-didattica-slow"
+},
+{
+"es": "apprendimento",
+"pron": "أپّرِنديمِنتو",
+"pos": "اسم",
+"ar": "تعلّم",
+"ex": "L apprendimento è situato.",
+"exar": "التعلم سياقي.",
+"a": "it-c2-apprendimento",
+"s": "it-c2-apprendimento-slow"
+},
+{
+"es": "disciplina",
+"pron": "ديشيپلينا",
+"pos": "اسم",
+"ar": "مادة وانضباط",
+"ex": "La disciplina è negoziata.",
+"exar": "الانضباط تفاوضي.",
+"a": "it-c2-disciplina",
+"s": "it-c2-disciplina-slow"
+},
+{
+"es": "autorità educativa",
+"pron": "أوتوريتا إدوكاتيڤا",
+"pos": "تعبير",
+"ar": "سلطة تربوية",
+"ex": "L autorità educativa è in crisi.",
+"exar": "السلطة في أزمة.",
+"a": "it-c2-autorita-educativa",
+"s": "it-c2-autorita-educativa-slow"
+},
+{
+"es": "autonomia scolastica",
+"pron": "أوتونوميا سكولاستيكا",
+"pos": "تعبير",
+"ar": "استقلال مدرسي",
+"ex": "L autonomia scolastica è formale.",
+"exar": "الاستقلال شكلي.",
+"a": "it-c2-autonomia-scolastica",
+"s": "it-c2-autonomia-scolastica-slow"
+},
+{
+"es": "valutazione formativa",
+"pron": "ڤالوتاتسيونِه فورماتيڤا",
+"pos": "تعبير",
+"ar": "تقييم تكويني",
+"ex": "La valutazione formativa aiuta.",
+"exar": "التقييم التكويني بيساعد.",
+"a": "it-c2-valutazione-formativa",
+"s": "it-c2-valutazione-formativa-slow"
+}
+]
+},
+{
+"id": "it-c2-biblioteche2",
+"title": "مكتبات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "biblioteca",
+"pron": "بيبليوتيكا",
+"pos": "اسم",
+"ar": "مكتبة",
+"ex": "La biblioteca è aperta.",
+"exar": "المكتبة مفتوحة.",
+"a": "it-c2-biblioteca",
+"s": "it-c2-biblioteca-slow"
+},
+{
+"es": "scaffale",
+"pron": "سكافّالِه",
+"pos": "اسم",
+"ar": "رف",
+"ex": "Lo scaffale è ordinato.",
+"exar": "الرف مرتب.",
+"a": "it-c2-scaffale",
+"s": "it-c2-scaffale-slow"
+},
+{
+"es": "schedatura",
+"pron": "سكيداتورا",
+"pos": "اسم",
+"ar": "فهرسة",
+"ex": "La schedatura è digitale.",
+"exar": "الفهرسة رقمية.",
+"a": "it-c2-schedatura",
+"s": "it-c2-schedatura-slow"
+},
+{
+"es": "prestito interbibliotecario",
+"pron": "پرِستيتو إنتِربيبلوتيكاريو",
+"pos": "تعبير",
+"ar": "إعارة بين المكتبات",
+"ex": "Il prestito interbibliotecario è lento.",
+"exar": "الإعارة بطيئة.",
+"a": "it-c2-prestito-interbibliotecario",
+"s": "it-c2-prestito-interbibliotecario-slow"
+},
+{
+"es": "digitalizzazione",
+"pron": "ديجيتاليزّاتسيونِه",
+"pos": "اسم",
+"ar": "رقمنة",
+"ex": "La digitalizzazione avanza.",
+"exar": "الرقمنة بتتقدم.",
+"a": "it-c2-digitalizzazione",
+"s": "it-c2-digitalizzazione-slow"
+},
+{
+"es": "emeroteca",
+"pron": "إمِروتيكا",
+"pos": "اسم",
+"ar": "مكتبة دوريات",
+"ex": "L emeroteca è consultabile.",
+"exar": "الدوريات متاحة.",
+"a": "it-c2-emeroteca",
+"s": "it-c2-emeroteca-slow"
+}
+]
+},
+{
+"id": "it-c2-archivi2",
+"title": "أرشيف C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "documento",
+"pron": "دوكومِنتو",
+"pos": "اسم",
+"ar": "مستند",
+"ex": "Il documento è classificato.",
+"exar": "المستند مصنف.",
+"a": "it-c2-documento",
+"s": "it-c2-documento-slow"
+},
+{
+"es": "protocollo",
+"pron": "پروتوكولّو",
+"pos": "اسم",
+"ar": "سجل وارد",
+"ex": "Il protocollo è obbligatorio.",
+"exar": "السجل إلزامي.",
+"a": "it-c2-protocollo",
+"s": "it-c2-protocollo-slow"
+},
+{
+"es": "fascicolo",
+"pron": "فاشيكولو",
+"pos": "اسم",
+"ar": "ملف",
+"ex": "Il fascicolo è incompleto.",
+"exar": "الملف ناقص.",
+"a": "it-c2-fascicolo",
+"s": "it-c2-fascicolo-slow"
+},
+{
+"es": "scarto",
+"pron": "سكارتو",
+"pos": "اسم",
+"ar": "إتلاف وثائق",
+"ex": "Lo scarto è selettivo.",
+"exar": "الإتلاف انتقائي.",
+"a": "it-c2-scarto",
+"s": "it-c2-scarto-slow"
+},
+{
+"es": "consultazione",
+"pron": "كونسولتاتسيونِه",
+"pos": "اسم",
+"ar": "اطلاع",
+"ex": "La consultazione è libera.",
+"exar": "الاطلاع حر.",
+"a": "it-c2-consultazione",
+"s": "it-c2-consultazione-slow"
+},
+{
+"es": "vincolo archivistico",
+"pron": "ڤينكولو أركيڤيستيكو",
+"pos": "تعبير",
+"ar": "قيد أرشيفي",
+"ex": "Il vincolo archivistico è rispettato.",
+"exar": "القيد محترم.",
+"a": "it-c2-vincolo-archivistico",
+"s": "it-c2-vincolo-archivistico-slow"
+}
+]
+},
+{
+"id": "it-c2-museologia2",
+"title": "علم المتاحف C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "esposizione",
+"pron": "إسپوزيزيونِه",
+"pos": "اسم",
+"ar": "معرض",
+"ex": "L esposizione è permanente.",
+"exar": "المعرض دائم.",
+"a": "it-c2-esposizione",
+"s": "it-c2-esposizione-slow"
+},
+{
+"es": "visitatore",
+"pron": "ڤيزيتاتورِه",
+"pos": "اسم",
+"ar": "زائر",
+"ex": "Il visitatore è distratto.",
+"exar": "الزائر مش مركز.",
+"a": "it-c2-visitatore",
+"s": "it-c2-visitatore-slow"
+},
+{
+"es": "didattica museale",
+"pron": "ديداتّيكا موزيالِه",
+"pos": "تعبير",
+"ar": "تعليم متحفي",
+"ex": "La didattica museale cresce.",
+"exar": "التعليم المتحفي بيزيد.",
+"a": "it-c2-didattica-museale",
+"s": "it-c2-didattica-museale-slow"
+},
+{
+"es": "deposito",
+"pron": "ديپوزيتو",
+"pos": "اسم",
+"ar": "مخزن",
+"ex": "Il deposito è saturo.",
+"exar": "المخزن متشبع.",
+"a": "it-c2-deposito",
+"s": "it-c2-deposito-slow"
+},
+{
+"es": "acquisizione",
+"pron": "أكويزيتسيونِه",
+"pos": "اسم",
+"ar": "اقتناء",
+"ex": "L acquisizione è contestata.",
+"exar": "الاقتناء متنازع عليه.",
+"a": "it-c2-acquisizione",
+"s": "it-c2-acquisizione-slow"
+},
+{
+"es": "collezione privata",
+"pron": "كولّيتسيونِه پريڤاتا",
+"pos": "تعبير",
+"ar": "مجموعة خاصة",
+"ex": "La collezione privata è invisibile.",
+"exar": "المجموعة الخاصة مستخبية.",
+"a": "it-c2-collezione-privata",
+"s": "it-c2-collezione-privata-slow"
+}
+]
+},
+{
+"id": "it-c2-patrimonio-immateriale2",
+"title": "تراث لامادي C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "tradizione orale",
+"pron": "تراديتسيونِه أورالِه",
+"pos": "تعبير",
+"ar": "تقليد شفهي",
+"ex": "La tradizione orale si perde.",
+"exar": "التقليد الشفهي بيضيع.",
+"a": "it-c2-tradizione-orale",
+"s": "it-c2-tradizione-orale-slow"
+},
+{
+"es": "canto popolare",
+"pron": "كانتو پوپولارِه",
+"pos": "تعبير",
+"ar": "غناء شعبي",
+"ex": "Il canto popolare resiste.",
+"exar": "الغناء الشعبي صامد.",
+"a": "it-c2-canto-popolare",
+"s": "it-c2-canto-popolare-slow"
+},
+{
+"es": "festa patronale",
+"pron": "فِستا پاترونالِه",
+"pos": "تعبير",
+"ar": "عيد شفيع",
+"ex": "La festa patronale è turistica.",
+"exar": "العيد بقى سياحي.",
+"a": "it-c2-festa-patronale",
+"s": "it-c2-festa-patronale-slow"
+},
+{
+"es": "memoria orale",
+"pron": "ميموريا أورالِه",
+"pos": "تعبير",
+"ar": "ذاكرة شفهية",
+"ex": "La memoria orale è fragile.",
+"exar": "الذاكرة الشفهية هشة.",
+"a": "it-c2-memoria-orale",
+"s": "it-c2-memoria-orale-slow"
+},
+{
+"es": "sapere locale",
+"pron": "ساپيرِه لوكالِه",
+"pos": "تعبير",
+"ar": "معرفة محلية",
+"ex": "Il sapere locale è ignorato.",
+"exar": "المعرفة المحلية متجاهلة.",
+"a": "it-c2-sapere-locale",
+"s": "it-c2-sapere-locale-slow"
+},
+{
+"es": "artigianato tradizionale",
+"pron": "أرتيدجانّاتو تراديتسيونالِه",
+"pos": "تعبير",
+"ar": "حرف تقليدية",
+"ex": "L artigianato tradizionale muore.",
+"exar": "الحرف التقليدية بتموت.",
+"a": "it-c2-artigianato-tradizionale",
+"s": "it-c2-artigianato-tradizionale-slow"
+}
+]
+},
+{
 "id": "it-c2-verbi2",
 "title": "أفعال C2 (٢)",
 "desc": "أفعال التحليل النقدي.",
@@ -8183,6 +12753,3155 @@
 "exar": "تراجع النمو اختيار.",
 "a": "it-c2-decrescita",
 "s": "it-c2-decrescita-slow"
+}
+]
+},
+{
+"id": "it-c2-cittadinanza-attiva2",
+"title": "مشاركة مدنية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "partecipazione",
+"pron": "پارتِتشيپاتسيونِه",
+"pos": "اسم",
+"ar": "مشاركة",
+"ex": "La partecipazione cala.",
+"exar": "المشاركة بتقل.",
+"a": "it-c2-partecipazione",
+"s": "it-c2-partecipazione-slow"
+},
+{
+"es": "consultazione",
+"pron": "كونسولتاتسيونِه",
+"pos": "اسم",
+"ar": "استشارة",
+"ex": "La consultazione è finta.",
+"exar": "الاستشارة صورية.",
+"a": "it-c2-consultazione",
+"s": "it-c2-consultazione-slow"
+},
+{
+"es": "petizione",
+"pron": "پِتيتسيونِه",
+"pos": "اسم",
+"ar": "عرائض",
+"ex": "La petizione raccoglie firme.",
+"exar": "العريضة بتجمع توقيعات.",
+"a": "it-c2-petizione",
+"s": "it-c2-petizione-slow"
+},
+{
+"es": "assemblea",
+"pron": "أسّيمبلِيا",
+"pos": "اسم",
+"ar": "جمعية",
+"ex": "L assemblea è sovrana.",
+"exar": "الجمعية صاحبة القرار.",
+"a": "it-c2-assemblea",
+"s": "it-c2-assemblea-slow"
+},
+{
+"es": "comitato",
+"pron": "كوميتاتو",
+"pos": "اسم",
+"ar": "لجنة",
+"ex": "Il comitato è spontaneo.",
+"exar": "اللجنة عشوائية.",
+"a": "it-c2-comitato",
+"s": "it-c2-comitato-slow"
+},
+{
+"es": "mobilitazione",
+"pron": "موبيليتاتسيونِه",
+"pos": "اسم",
+"ar": "تعبئة",
+"ex": "La mobilitazione è rapida.",
+"exar": "التعبئة سريعة.",
+"a": "it-c2-mobilitazione",
+"s": "it-c2-mobilitazione-slow"
+}
+]
+},
+{
+"id": "it-c2-negoziazione2",
+"title": "تفاوض C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "trattativa",
+"pron": "تراتّاتيڤا",
+"pos": "اسم",
+"ar": "مفاوضة",
+"ex": "La trattativa è segreta.",
+"exar": "المفاوضة سرية.",
+"a": "it-c2-trattativa",
+"s": "it-c2-trattativa-slow"
+},
+{
+"es": "compromesso",
+"pron": "كومپرومِسّو",
+"pos": "اسم",
+"ar": "تسوية",
+"ex": "Il compromesso è onorevole.",
+"exar": "التسوية مشرفة.",
+"a": "it-c2-compromesso",
+"s": "it-c2-compromesso-slow"
+},
+{
+"es": "ultimatum",
+"pron": "أولتيماتوم",
+"pos": "اسم",
+"ar": "إنذار نهائي",
+"ex": "L ultimatum è scaduto.",
+"exar": "الإنذار انتهى.",
+"a": "it-c2-ultimatum",
+"s": "it-c2-ultimatum-slow"
+},
+{
+"es": "accordo quadro",
+"pron": "أكّوردو كوادرو",
+"pos": "تعبير",
+"ar": "اتفاق إطاري",
+"ex": "L accordo quadro è generico.",
+"exar": "الاتفاق الإطاري عام.",
+"a": "it-c2-accordo-quadro",
+"s": "it-c2-accordo-quadro-slow"
+},
+{
+"es": "scadenza contrattuale",
+"pron": "سكادِنزا كونتراتّوالِه",
+"pos": "تعبير",
+"ar": "أجل تعاقدي",
+"ex": "La scadenza contrattuale si avvicina.",
+"exar": "الأجل بيقرب.",
+"a": "it-c2-scadenza-contrattuale",
+"s": "it-c2-scadenza-contrattuale-slow"
+},
+{
+"es": "arbitrato",
+"pron": "أربيتراتو",
+"pos": "اسم",
+"ar": "تحكيم",
+"ex": "L arbitrato è vincolante.",
+"exar": "التحكيم ملزم.",
+"a": "it-c2-arbitrato",
+"s": "it-c2-arbitrato-slow"
+}
+]
+},
+{
+"id": "it-c2-sicurezza-informatica2",
+"title": "أمن معلوماتي C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "autenticazione",
+"pron": "أوتِنتيكاتسيونِه",
+"pos": "اسم",
+"ar": "توثيق هوية",
+"ex": "L autenticazione è a due fattori.",
+"exar": "التوثيق بخطوتين.",
+"a": "it-c2-autenticazione",
+"s": "it-c2-autenticazione-slow"
+},
+{
+"es": "cifratura",
+"pron": "تشيفراتورا",
+"pos": "اسم",
+"ar": "تشفير",
+"ex": "La cifratura è end-to-end.",
+"exar": "التشفير طرف لطرف.",
+"a": "it-c2-cifratura",
+"s": "it-c2-cifratura-slow"
+},
+{
+"es": "attacco informatico",
+"pron": "أتّاكّو إنفورماتيكو",
+"pos": "تعبير",
+"ar": "هجوم إلكتروني",
+"ex": "L attacco informatico è massivo.",
+"exar": "الهجوم ضخم.",
+"a": "it-c2-attacco-informatico",
+"s": "it-c2-attacco-informatico-slow"
+},
+{
+"es": "phishing",
+"pron": "فيشينغ",
+"pos": "اسم",
+"ar": "تصيّد",
+"ex": "Il phishing è sofisticato.",
+"exar": "التصيّد متطور.",
+"a": "it-c2-phishing",
+"s": "it-c2-phishing-slow"
+},
+{
+"es": "ransomware",
+"pron": "رانسوموير",
+"pos": "اسم",
+"ar": "فدية إلكترونية",
+"ex": "Il ransomware blocca tutto.",
+"exar": "الفدية بتوقف كل حاجة.",
+"a": "it-c2-ransomware",
+"s": "it-c2-ransomware-slow"
+},
+{
+"es": "violazione dei dati",
+"pron": "ڤيولاتسيونِه دِي داتي",
+"pos": "تعبير",
+"ar": "انتهاك بيانات",
+"ex": "La violazione dei dati è nascosta.",
+"exar": "الانتهاك متخفي.",
+"a": "it-c2-violazione-dei-dati",
+"s": "it-c2-violazione-dei-dati-slow"
+}
+]
+},
+{
+"id": "it-c2-intelligenza-artificiale2",
+"title": "ذكاء اصطناعي C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "apprendimento automatico",
+"pron": "أپّرِنديمِنتو أوتوماتيكو",
+"pos": "تعبير",
+"ar": "تعلّم آلي",
+"ex": "L apprendimento automatico imita.",
+"exar": "التعلم الآلي بيحاكي.",
+"a": "it-c2-apprendimento-automatico",
+"s": "it-c2-apprendimento-automatico-slow"
+},
+{
+"es": "insieme di dati",
+"pron": "إنسيِمِه دي داتي",
+"pos": "تعبير",
+"ar": "مجموعة بيانات",
+"ex": "L insieme di dati è sbilanciato.",
+"exar": "المجموعة غير متوازنة.",
+"a": "it-c2-insieme-di-dati",
+"s": "it-c2-insieme-di-dati-slow"
+},
+{
+"es": "allucinazione",
+"pron": "ألّوتشيناتسيونِه",
+"pos": "اسم",
+"ar": "هلوسة",
+"ex": "L allucinazione è frequente.",
+"exar": "الهلوسة متكررة.",
+"a": "it-c2-allucinazione",
+"s": "it-c2-allucinazione-slow"
+},
+{
+"es": "supervisione umana",
+"pron": "سوپِرڤيزيونِه أومانا",
+"pos": "تعبير",
+"ar": "إشراف بشري",
+"ex": "La supervisione umana è nominale.",
+"exar": "الإشراف شكلي.",
+"a": "it-c2-supervisione-umana",
+"s": "it-c2-supervisione-umana-slow"
+},
+{
+"es": "scatola nera",
+"pron": "سكاتولا نِرا",
+"pos": "تعبير",
+"ar": "صندوق أسود",
+"ex": "La scatola nera impedisce il controllo.",
+"exar": "الصندوق بيمنع الرقابة.",
+"a": "it-c2-scatola-nera",
+"s": "it-c2-scatola-nera-slow"
+},
+{
+"es": "etica algoritmica",
+"pron": "إتيكا ألگوريتميكا",
+"pos": "تعبير",
+"ar": "أخلاقيات خوارزمية",
+"ex": "L etica algoritmica è dibattuta.",
+"exar": "الأخلاقيات محل نقاش.",
+"a": "it-c2-etica-algoritmica",
+"s": "it-c2-etica-algoritmica-slow"
+}
+]
+},
+{
+"id": "it-c2-fisco-locale2",
+"title": "ضرائب محلية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "tributo",
+"pron": "تري بوتو",
+"pos": "اسم",
+"ar": "ضريبة",
+"ex": "Il tributo è locale.",
+"exar": "الضريبة محلية.",
+"a": "it-c2-tributo",
+"s": "it-c2-tributo-slow"
+},
+{
+"es": "imposta",
+"pron": "إمپوستا",
+"pos": "اسم",
+"ar": "ضريبة مباشرة",
+"ex": "L imposta è progressiva.",
+"exar": "الضريبة تصاعدية.",
+"a": "it-c2-imposta",
+"s": "it-c2-imposta-slow"
+},
+{
+"es": "esenzione",
+"pron": "إزِنزيونِه",
+"pos": "اسم",
+"ar": "إعفاء",
+"ex": "L esenzione è temporanea.",
+"exar": "الإعفاء مؤقت.",
+"a": "it-c2-esenzione",
+"s": "it-c2-esenzione-slow"
+},
+{
+"es": "catasto",
+"pron": "كاتاستو",
+"pos": "اسم",
+"ar": "سجل عقاري",
+"ex": "Il catasto è disallineato.",
+"exar": "السجل غير متطابق.",
+"a": "it-c2-catasto",
+"s": "it-c2-catasto-slow"
+},
+{
+"es": "riscossione",
+"pron": "ريسكوسّيونِه",
+"pos": "اسم",
+"ar": "تحصيل",
+"ex": "La riscossione è coatta.",
+"exar": "التحصيل قسري.",
+"a": "it-c2-riscossione",
+"s": "it-c2-riscossione-slow"
+},
+{
+"es": "addizionale",
+"pron": "أدّيتسيونالِه",
+"pos": "اسم",
+"ar": "رسم إضافي",
+"ex": "L addizionale è impopolare.",
+"exar": "الرسم الإضافي مكروه.",
+"a": "it-c2-addizionale",
+"s": "it-c2-addizionale-slow"
+}
+]
+},
+{
+"id": "it-c2-sanita2",
+"title": "صحة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "reparto",
+"pron": "رِپارتو",
+"pos": "اسم",
+"ar": "قسم مستشفى",
+"ex": "Il reparto è sotto organico.",
+"exar": "القسم ناقص أفراد.",
+"a": "it-c2-reparto",
+"s": "it-c2-reparto-slow"
+},
+{
+"es": "degenza",
+"pron": "ديجِنزا",
+"pos": "اسم",
+"ar": "إقامة بالمستشفى",
+"ex": "La degenza è breve.",
+"exar": "الإقامة قصيرة.",
+"a": "it-c2-degenza",
+"s": "it-c2-degenza-slow"
+},
+{
+"es": "cartella clinica",
+"pron": "كارتِلّا كلينيكا",
+"pos": "تعبير",
+"ar": "ملف طبي",
+"ex": "La cartella clinica è digitalizzata.",
+"exar": "الملف رقمي.",
+"a": "it-c2-cartella-clinica",
+"s": "it-c2-cartella-clinica-slow"
+},
+{
+"es": "triage",
+"pron": "ترياجِه",
+"pos": "اسم",
+"ar": "فرز طبي",
+"ex": "Il triage decide le priorità.",
+"exar": "الفرز بيحدد الأولويات.",
+"a": "it-c2-triage",
+"s": "it-c2-triage-slow"
+},
+{
+"es": "personale sanitario",
+"pron": "پِرسونالِه سانيتاريو",
+"pos": "تعبير",
+"ar": "كادر صحي",
+"ex": "Il personale sanitario è stanco.",
+"exar": "الكادر تعبان.",
+"a": "it-c2-personale-sanitario",
+"s": "it-c2-personale-sanitario-slow"
+},
+{
+"es": "pronta disponibilità",
+"pron": "پرونتا ديسپونيبيليتا",
+"pos": "تعبير",
+"ar": "جاهزية استدعاء",
+"ex": "La pronta disponibilità è obbligatoria.",
+"exar": "الجاهزية إلزامية.",
+"a": "it-c2-pronta-disponibilita",
+"s": "it-c2-pronta-disponibilita-slow"
+}
+]
+},
+{
+"id": "it-c2-scuola2",
+"title": "مدرسة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "classe",
+"pron": "كلاسّي",
+"pos": "اسم",
+"ar": "فصل",
+"ex": "La classe è numerosa.",
+"exar": "الفصل مزدحم.",
+"a": "it-c2-classe",
+"s": "it-c2-classe-slow"
+},
+{
+"es": "organico",
+"pron": "أورغانيكو",
+"pos": "اسم",
+"ar": "هيئة تدريس",
+"ex": "L organico è incompleto.",
+"exar": "الهيئة ناقصة.",
+"a": "it-c2-organico",
+"s": "it-c2-organico-slow"
+},
+{
+"es": "supplente",
+"pron": "سوپّلِنتِه",
+"pos": "اسم",
+"ar": "مدرّس بديل",
+"ex": "Il supplente è precario.",
+"exar": "البديل هش.",
+"a": "it-c2-supplente",
+"s": "it-c2-supplente-slow"
+},
+{
+"es": "scrutinio",
+"pron": "سكروتينيو",
+"pos": "اسم",
+"ar": "تقييم نهاية العام",
+"ex": "Lo scrutinio è formale.",
+"exar": "التقييم شكلي.",
+"a": "it-c2-scrutinio",
+"s": "it-c2-scrutinio-slow"
+},
+{
+"es": "bocciatura",
+"pron": "بوتّاتورا",
+"pos": "اسم",
+"ar": "رسوب",
+"ex": "La bocciatura è contestata.",
+"exar": "الرسوب متنازع عليه.",
+"a": "it-c2-bocciatura",
+"s": "it-c2-bocciatura-slow"
+},
+{
+"es": "programma ministeriale",
+"pron": "پروغرامّا مينيستيريالِه",
+"pos": "تعبير",
+"ar": "منهج وزاري",
+"ex": "Il programma ministeriale è vasto.",
+"exar": "المنهج واسع.",
+"a": "it-c2-programma-ministeriale",
+"s": "it-c2-programma-ministeriale-slow"
+}
+]
+},
+{
+"id": "it-c2-alta-velocita2",
+"title": "قطارات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "binario",
+"pron": "بيناريو",
+"pos": "اسم",
+"ar": "رصيف سكة",
+"ex": "Il binario è cambiato.",
+"exar": "الرصيف اتغير.",
+"a": "it-c2-binario",
+"s": "it-c2-binario-slow"
+},
+{
+"es": "convoglio",
+"pron": "كونڤوغليو",
+"pos": "اسم",
+"ar": "قطار",
+"ex": "Il convoglio è in ritardo.",
+"exar": "القطار متأخر.",
+"a": "it-c2-convoglio",
+"s": "it-c2-convoglio-slow"
+},
+{
+"es": "deragliamento",
+"pron": "دِراغليامِنتو",
+"pos": "اسم",
+"ar": "خروج عن القضبان",
+"ex": "Il deragliamento è evitato.",
+"exar": "الخروج اتمنع.",
+"a": "it-c2-deragliamento",
+"s": "it-c2-deragliamento-slow"
+},
+{
+"es": "stazione centrale",
+"pron": "ستاتسيونِه تشِنتّرالِه",
+"pos": "تعبير",
+"ar": "محطة مركزية",
+"ex": "La stazione centrale è caotica.",
+"exar": "المحطة فوضى.",
+"a": "it-c2-stazione-centrale",
+"s": "it-c2-stazione-centrale-slow"
+},
+{
+"es": "collegamento",
+"pron": "كولّيغامِنتو",
+"pos": "اسم",
+"ar": "ربط",
+"ex": "Il collegamento è diretto.",
+"exar": "الربط مباشر.",
+"a": "it-c2-collegamento",
+"s": "it-c2-collegamento-slow"
+},
+{
+"es": "pendolare",
+"pron": "پِندولارِه",
+"pos": "اسم",
+"ar": "مسافر يومي",
+"ex": "Il pendolare perde ore.",
+"exar": "المسافر بيخسر ساعات.",
+"a": "it-c2-pendolare",
+"s": "it-c2-pendolare-slow"
+}
+]
+},
+{
+"id": "it-c2-porti2",
+"title": "موانئ C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "scalo merci",
+"pron": "سكالو مِرسي",
+"pos": "تعبير",
+"ar": "مرفأ بضائع",
+"ex": "Lo scalo merci è saturo.",
+"exar": "المرفأ متشبع.",
+"a": "it-c2-scalo-merci",
+"s": "it-c2-scalo-merci-slow"
+},
+{
+"es": "banchina",
+"pron": "بانكينا",
+"pos": "اسم",
+"ar": "رصيف ميناء",
+"ex": "La banchina è chiusa.",
+"exar": "الرصيف مقفول.",
+"a": "it-c2-banchina",
+"s": "it-c2-banchina-slow"
+},
+{
+"es": "container",
+"pron": "كونتينِر",
+"pos": "اسم",
+"ar": "حاوية",
+"ex": "Il container è tracciato.",
+"exar": "الحاوية متتبعة.",
+"a": "it-c2-container",
+"s": "it-c2-container-slow"
+},
+{
+"es": "peschereccio",
+"pron": "پِسكِريتشّو",
+"pos": "اسم",
+"ar": "قارب صيد",
+"ex": "Il peschereccio è fermo.",
+"exar": "قارب الصيد واقف.",
+"a": "it-c2-peschereccio",
+"s": "it-c2-peschereccio-slow"
+},
+{
+"es": "traffico commerciale",
+"pron": "ترافيكو كومّيرتشالِه",
+"pos": "تعبير",
+"ar": "حركة تجارية",
+"ex": "Il traffico commerciale cresce.",
+"exar": "الحركة التجارية بتزيد.",
+"a": "it-c2-traffico-commerciale",
+"s": "it-c2-traffico-commerciale-slow"
+},
+{
+"es": "ormeggio",
+"pron": "أورمِجّو",
+"pos": "اسم",
+"ar": "رسو",
+"ex": "L ormeggio è conteso.",
+"exar": "الرسو متنازع عليه.",
+"a": "it-c2-ormeggio",
+"s": "it-c2-ormeggio-slow"
+}
+]
+},
+{
+"id": "it-c2-aeroporti2",
+"title": "مطارات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "pista",
+"pron": "پيستا",
+"pos": "اسم",
+"ar": "مدرج",
+"ex": "La pista è chiusa.",
+"exar": "المدرج مقفول.",
+"a": "it-c2-pista",
+"s": "it-c2-pista-slow"
+},
+{
+"es": "torre di controllo",
+"pron": "تورّي دي كونترولّو",
+"pos": "تعبير",
+"ar": "برج مراقبة",
+"ex": "La torre di controllo autorizza.",
+"exar": "البرج بيأذن.",
+"a": "it-c2-torre-di-controllo",
+"s": "it-c2-torre-di-controllo-slow"
+},
+{
+"es": "bagaglio",
+"pron": "باغاجليو",
+"pos": "اسم",
+"ar": "أمتعة",
+"ex": "Il bagaglio è smarrito.",
+"exar": "الأمتعة ضاعت.",
+"a": "it-c2-bagaglio",
+"s": "it-c2-bagaglio-slow"
+},
+{
+"es": "imbarco",
+"pron": "إمباركو",
+"pos": "اسم",
+"ar": "صعود الطائرة",
+"ex": "L imbarco è immediato.",
+"exar": "الصعود فوري.",
+"a": "it-c2-imbarco",
+"s": "it-c2-imbarco-slow"
+},
+{
+"es": "volo di linea",
+"pron": "ڤولو دي لينيا",
+"pos": "تعبير",
+"ar": "رحلة منتظمة",
+"ex": "Il volo di linea è pieno.",
+"exar": "الرحلة مليانة.",
+"a": "it-c2-volo-di-linea",
+"s": "it-c2-volo-di-linea-slow"
+},
+{
+"es": "sicurezza aeroportuale",
+"pron": "سيكورتسا أيروپورتوالِه",
+"pos": "تعبير",
+"ar": "أمن المطار",
+"ex": "La sicurezza aeroportuale è lenta.",
+"exar": "الأمن بطيء.",
+"a": "it-c2-sicurezza-aeroportuale",
+"s": "it-c2-sicurezza-aeroportuale-slow"
+}
+]
+},
+{
+"id": "it-c2-metodologia2",
+"title": "منهجية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "protocollo sperimentale",
+"pron": "پروتوكولّو سپِريمِنتالِه",
+"pos": "تعبير",
+"ar": "بروتوكول تجريبي",
+"ex": "Il protocollo sperimentale è registrato.",
+"exar": "البروتوكول مسجل.",
+"a": "it-c2-protocollo-sperimentale",
+"s": "it-c2-protocollo-sperimentale-slow"
+},
+{
+"es": "validità",
+"pron": "ڤاليديتا",
+"pos": "اسم",
+"ar": "صلاحية",
+"ex": "La validità è interna.",
+"exar": "الصلاحية داخلية.",
+"a": "it-c2-validita",
+"s": "it-c2-validita-slow"
+},
+{
+"es": "replica",
+"pron": "رِپليكا",
+"pos": "اسم",
+"ar": "تكرار",
+"ex": "La replica è rara.",
+"exar": "التكرار نادر.",
+"a": "it-c2-replica",
+"s": "it-c2-replica-slow"
+},
+{
+"es": "osservazione",
+"pron": "أوسِرڤاتسيونِه",
+"pos": "اسم",
+"ar": "ملاحظة",
+"ex": "L osservazione è sistematica.",
+"exar": "الملاحظة منهجية.",
+"a": "it-c2-osservazione",
+"s": "it-c2-osservazione-slow"
+},
+{
+"es": "triangolazione",
+"pron": "تريانغولاتسيونِه",
+"pos": "اسم",
+"ar": "تثليث",
+"ex": "La triangolazione rafforza.",
+"exar": "التثليث بيقوّي.",
+"a": "it-c2-triangolazione",
+"s": "it-c2-triangolazione-slow"
+},
+{
+"es": "consenso dei partecipanti",
+"pron": "كونسِنسو دِي پارتِتشيپانتي",
+"pos": "تعبير",
+"ar": "موافقة المشاركين",
+"ex": "Il consenso dei partecipanti è scritto.",
+"exar": "الموافقة مكتوبة.",
+"a": "it-c2-consenso-dei-partecipanti",
+"s": "it-c2-consenso-dei-partecipanti-slow"
+}
+]
+},
+{
+"id": "it-c2-etnografia2",
+"title": "إثنوغرافيا C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "osservazione partecipante",
+"pron": "أوسِرڤاتسيونِه پارتِتشيپانتِه",
+"pos": "تعبير",
+"ar": "ملاحظة مشاركة",
+"ex": "L osservazione partecipante è lunga.",
+"exar": "الملاحظة المشاركة طويلة.",
+"a": "it-c2-osservazione-partecipante",
+"s": "it-c2-osservazione-partecipante-slow"
+},
+{
+"es": "intervista",
+"pron": "إنتِرڤيستا",
+"pos": "اسم",
+"ar": "مقابلة",
+"ex": "L intervista è semi-strutturata.",
+"exar": "المقابلة نصف منظمة.",
+"a": "it-c2-intervista",
+"s": "it-c2-intervista-slow"
+},
+{
+"es": "trascrizione",
+"pron": "تراسكريتسيونِه",
+"pos": "اسم",
+"ar": "تفريغ نصي",
+"ex": "La trascrizione è fedele.",
+"exar": "التفريغ أمين.",
+"a": "it-c2-trascrizione",
+"s": "it-c2-trascrizione-slow"
+},
+{
+"es": "note di campo",
+"pron": "نوتِه دي كامپو",
+"pos": "تعبير",
+"ar": "ملاحظات ميدانية",
+"ex": "Le note di campo sono disordinate.",
+"exar": "الملاحظات مشوشة.",
+"a": "it-c2-note-di-campo",
+"s": "it-c2-note-di-campo-slow"
+},
+{
+"es": "codifica",
+"pron": "كوديفيكا",
+"pos": "اسم",
+"ar": "ترميز",
+"ex": "La codifica è aperta.",
+"exar": "الترميز مفتوح.",
+"a": "it-c2-codifica",
+"s": "it-c2-codifica-slow"
+},
+{
+"es": "riflessività",
+"pron": "ريفليسّيڤيتا",
+"pos": "اسم",
+"ar": "تأملية",
+"ex": "La riflessività è richiesta.",
+"exar": "التأملية مطلوبة.",
+"a": "it-c2-riflessivita",
+"s": "it-c2-riflessivita-slow"
+}
+]
+},
+{
+"id": "it-c2-diritto-comparato2",
+"title": "قانون مقارن C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "ordinamento",
+"pron": "أوردينامِنتو",
+"pos": "اسم",
+"ar": "نظام قانوني",
+"ex": "L ordinamento è coerente.",
+"exar": "النظام متماسك.",
+"a": "it-c2-ordinamento",
+"s": "it-c2-ordinamento-slow"
+},
+{
+"es": "recepimento",
+"pron": "رِتشِپيمِنتو",
+"pos": "اسم",
+"ar": "تضمين تشريعي",
+"ex": "Il recepimento è tardivo.",
+"exar": "التضمين متأخر.",
+"a": "it-c2-recepimento",
+"s": "it-c2-recepimento-slow"
+},
+{
+"es": "direttiva",
+"pron": "ديرِتّيڤا",
+"pos": "اسم",
+"ar": "توجيه",
+"ex": "La direttiva va recepita.",
+"exar": "التوجيه لازم يتضمن.",
+"a": "it-c2-direttiva",
+"s": "it-c2-direttiva-slow"
+},
+{
+"es": "giurisprudenza",
+"pron": "جوريسپرودِنزا",
+"pos": "اسم",
+"ar": "اجتهاد قضائي",
+"ex": "La giurisprudenza oscilla.",
+"exar": "الاجتهاد بيتذبذب.",
+"a": "it-c2-giurisprudenza",
+"s": "it-c2-giurisprudenza-slow"
+},
+{
+"es": "dottrina",
+"pron": "دوتّرينا",
+"pos": "اسم",
+"ar": "فقه قانوني",
+"ex": "La dottrina è divisa.",
+"exar": "الفقه منقسم.",
+"a": "it-c2-dottrina",
+"s": "it-c2-dottrina-slow"
+},
+{
+"es": "interpretazione conforme",
+"pron": "إنتِرپرِتاتسيونِه كونفورمِه",
+"pos": "تعبير",
+"ar": "تفسير مطابق",
+"ex": "L interpretazione conforme è obbligatoria.",
+"exar": "التفسير المطابق إلزامي.",
+"a": "it-c2-interpretazione-conforme",
+"s": "it-c2-interpretazione-conforme-slow"
+}
+]
+},
+{
+"id": "it-c2-filosofia-scienza2",
+"title": "فلسفة علم C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "induzione",
+"pron": "إندوتسيونِه",
+"pos": "اسم",
+"ar": "استقراء",
+"ex": "L induzione è problematica.",
+"exar": "الاستقراء مشكل.",
+"a": "it-c2-induzione",
+"s": "it-c2-induzione-slow"
+},
+{
+"es": "deduzione",
+"pron": "ديدوتسيونِه",
+"pos": "اسم",
+"ar": "استنباط",
+"ex": "La deduzione è certa.",
+"exar": "الاستنباط مؤكد.",
+"a": "it-c2-deduzione",
+"s": "it-c2-deduzione-slow"
+},
+{
+"es": "falsificazione",
+"pron": "فالزيفيكاتسيونِه",
+"pos": "اسم",
+"ar": "تكذيب",
+"ex": "La falsificazione è decisiva.",
+"exar": "التكذيب حاسم.",
+"a": "it-c2-falsificazione",
+"s": "it-c2-falsificazione-slow"
+},
+{
+"es": "anomalia",
+"pron": "أنوماليا",
+"pos": "اسم",
+"ar": "شذوذ",
+"ex": "L anomalia è ignorata.",
+"exar": "الشذوذ متجاهل.",
+"a": "it-c2-anomalia",
+"s": "it-c2-anomalia-slow"
+},
+{
+"es": "programma di ricerca",
+"pron": "پروغرامّا دي ريتشيركا",
+"pos": "تعبير",
+"ar": "برنامج بحثي",
+"ex": "Il programma di ricerca progredisce.",
+"exar": "البرنامج بيتقدم.",
+"a": "it-c2-programma-di-ricerca",
+"s": "it-c2-programma-di-ricerca-slow"
+},
+{
+"es": "commensurabilità",
+"pron": "كومّينسورابيليتا",
+"pos": "اسم",
+"ar": "قابلية مقارنة",
+"ex": "La commensurabilità è negata.",
+"exar": "القابلية منكورة.",
+"a": "it-c2-commensurabilita",
+"s": "it-c2-commensurabilita-slow"
+}
+]
+},
+{
+"id": "it-c2-semiotica2",
+"title": "سيميائيات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "segno",
+"pron": "سينيو",
+"pos": "اسم",
+"ar": "علامة",
+"ex": "Il segno è arbitrario.",
+"exar": "العلامة اعتباطية.",
+"a": "it-c2-segno",
+"s": "it-c2-segno-slow"
+},
+{
+"es": "significante",
+"pron": "سينيفيكانتِه",
+"pos": "اسم",
+"ar": "دال",
+"ex": "Il significante è materiale.",
+"exar": "الدال مادي.",
+"a": "it-c2-significante",
+"s": "it-c2-significante-slow"
+},
+{
+"es": "codice",
+"pron": "كوديتشِه",
+"pos": "اسم",
+"ar": "شفرة",
+"ex": "Il codice è condiviso.",
+"exar": "الشفرة مشتركة.",
+"a": "it-c2-codice",
+"s": "it-c2-codice-slow"
+},
+{
+"es": "messaggio",
+"pron": "مِسّاجّو",
+"pos": "اسم",
+"ar": "رسالة",
+"ex": "Il messaggio è ambiguo.",
+"exar": "الرسالة غامضة.",
+"a": "it-c2-messaggio",
+"s": "it-c2-messaggio-slow"
+},
+{
+"es": "decodifica",
+"pron": "ديكوديفيكا",
+"pos": "اسم",
+"ar": "تفكيك الشفرة",
+"ex": "La decodifica è soggettiva.",
+"exar": "التفكيك ذاتي.",
+"a": "it-c2-decodifica",
+"s": "it-c2-decodifica-slow"
+},
+{
+"es": "referente",
+"pron": "رِفِرِنتِه",
+"pos": "اسم",
+"ar": "مرجع خارجي",
+"ex": "Il referente è assente.",
+"exar": "المرجع غايب.",
+"a": "it-c2-referente",
+"s": "it-c2-referente-slow"
+}
+]
+},
+{
+"id": "it-c2-critica-letteraria2",
+"title": "نقد أدبي C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "genere",
+"pron": "جِنِرِه",
+"pos": "اسم",
+"ar": "جنس أدبي",
+"ex": "Il genere è ibrido.",
+"exar": "الجنس هجين.",
+"a": "it-c2-genere",
+"s": "it-c2-genere-slow"
+},
+{
+"es": "stile",
+"pron": "ستيلِه",
+"pos": "اسم",
+"ar": "أسلوب",
+"ex": "Lo stile è riconoscibile.",
+"exar": "الأسلوب معروف.",
+"a": "it-c2-stile",
+"s": "it-c2-stile-slow"
+},
+{
+"es": "intertestualità",
+"pron": "إنتِرتِستواليتا",
+"pos": "اسم",
+"ar": "تناص",
+"ex": "L intertestualità è fitta.",
+"exar": "التناص كثيف.",
+"a": "it-c2-intertestualita",
+"s": "it-c2-intertestualita-slow"
+},
+{
+"es": "ricezione",
+"pron": "ريتشِتسيونِه",
+"pos": "اسم",
+"ar": "تلقّي",
+"ex": "La ricezione è tiepida.",
+"exar": "التلقي فاتر.",
+"a": "it-c2-ricezione",
+"s": "it-c2-ricezione-slow"
+},
+{
+"es": "canone letterario",
+"pron": "كانونِه لِتّيراريو",
+"pos": "تعبير",
+"ar": "كانون أدبي",
+"ex": "Il canone letterario si allarga.",
+"exar": "الكانون بيتوسع.",
+"a": "it-c2-canone-letterario",
+"s": "it-c2-canone-letterario-slow"
+},
+{
+"es": "opera",
+"pron": "أوپِرا",
+"pos": "اسم",
+"ar": "عمل أدبي",
+"ex": "L opera è incompiuta.",
+"exar": "العمل غير مكتمل.",
+"a": "it-c2-opera",
+"s": "it-c2-opera-slow"
+}
+]
+},
+{
+"id": "it-c2-storia-economica2",
+"title": "تاريخ اقتصادي C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "manifattura",
+"pron": "مانيفاتّورا",
+"pos": "اسم",
+"ar": "صناعة يدوية",
+"ex": "La manifattura precede la fabbrica.",
+"exar": "الصناعة اليدوية سبقت المصنع.",
+"a": "it-c2-manifattura",
+"s": "it-c2-manifattura-slow"
+},
+{
+"es": "capitalismo",
+"pron": "كاپيتاليزمو",
+"pos": "اسم",
+"ar": "رأسمالية",
+"ex": "Il capitalismo si trasforma.",
+"exar": "الرأسمالية بتتحول.",
+"a": "it-c2-capitalismo",
+"s": "it-c2-capitalismo-slow"
+},
+{
+"es": "accumulazione",
+"pron": "أكّومولاتسيونِه",
+"pos": "اسم",
+"ar": "تراكم",
+"ex": "L accumulazione è diseguale.",
+"exar": "التراكم غير متساوٍ.",
+"a": "it-c2-accumulazione",
+"s": "it-c2-accumulazione-slow"
+},
+{
+"es": "crisi ciclica",
+"pron": "كريزي تشيكليكا",
+"pos": "تعبير",
+"ar": "أزمة دورية",
+"ex": "La crisi ciclica ritorna.",
+"exar": "الأزمة بترجع.",
+"a": "it-c2-crisi-ciclica",
+"s": "it-c2-crisi-ciclica-slow"
+},
+{
+"es": "protezionismo",
+"pron": "پروتِتسيونيزمو",
+"pos": "اسم",
+"ar": "حمائية",
+"ex": "Il protezionismo avanza.",
+"exar": "الحمائية بتتقدم.",
+"a": "it-c2-protezionismo",
+"s": "it-c2-protezionismo-slow"
+},
+{
+"es": "globalizzazione",
+"pron": "غلوباليزّاتسيونِه",
+"pos": "اسم",
+"ar": "عولمة",
+"ex": "La globalizzazione rallenta.",
+"exar": "العولمة بتبطأ.",
+"a": "it-c2-globalizzazione",
+"s": "it-c2-globalizzazione-slow"
+}
+]
+},
+{
+"id": "it-c2-sociologia2",
+"title": "سوسيولوجيا C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "norma sociale",
+"pron": "نورما سوتشالِه",
+"pos": "تعبير",
+"ar": "قاعدة اجتماعية",
+"ex": "La norma sociale è implicita.",
+"exar": "القاعدة ضمنية.",
+"a": "it-c2-norma-sociale",
+"s": "it-c2-norma-sociale-slow"
+},
+{
+"es": "devianza",
+"pron": "ديڤيانزا",
+"pos": "اسم",
+"ar": "انحراف",
+"ex": "La devianza è relativa.",
+"exar": "الانحراف نسبي.",
+"a": "it-c2-devianza",
+"s": "it-c2-devianza-slow"
+},
+{
+"es": "controllo sociale",
+"pron": "كونترولّو سوتشالِه",
+"pos": "تعبير",
+"ar": "ضبط اجتماعي",
+"ex": "Il controllo sociale è diffuso.",
+"exar": "الضبط منتشر.",
+"a": "it-c2-controllo-sociale",
+"s": "it-c2-controllo-sociale-slow"
+},
+{
+"es": "socializzazione",
+"pron": "سوتشاليزّاتسيونِه",
+"pos": "اسم",
+"ar": "تنشئة",
+"ex": "La socializzazione è primaria.",
+"exar": "التنشئة أولية.",
+"a": "it-c2-socializzazione",
+"s": "it-c2-socializzazione-slow"
+},
+{
+"es": "ruolo",
+"pron": "رولو",
+"pos": "اسم",
+"ar": "دور اجتماعي",
+"ex": "Il ruolo è conflittuale.",
+"exar": "الدور متعارض.",
+"a": "it-c2-ruolo",
+"s": "it-c2-ruolo-slow"
+},
+{
+"es": "status",
+"pron": "ستاتوس",
+"pos": "اسم",
+"ar": "مكانة",
+"ex": "Lo status è ereditato.",
+"exar": "المكانة موروثة.",
+"a": "it-c2-status",
+"s": "it-c2-status-slow"
+}
+]
+},
+{
+"id": "it-c2-psicologia-sociale2",
+"title": "سيكولوجيا اجتماعية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "conformismo",
+"pron": "كونفورميزمو",
+"pos": "اسم",
+"ar": "امتثال",
+"ex": "Il conformismo è tacito.",
+"exar": "الامتثال صامت.",
+"a": "it-c2-conformismo",
+"s": "it-c2-conformismo-slow"
+},
+{
+"es": "obbedienza",
+"pron": "أوبّيدينزا",
+"pos": "اسم",
+"ar": "طاعة",
+"ex": "L obbedienza è inquietante.",
+"exar": "الطاعة مقلقة.",
+"a": "it-c2-obbedienza",
+"s": "it-c2-obbedienza-slow"
+},
+{
+"es": "pregiudizio",
+"pron": "پرِجيوديتسيو",
+"pos": "اسم",
+"ar": "تحيّز مسبق",
+"ex": "Il pregiudizio è inconscio.",
+"exar": "التحيز لاواعي.",
+"a": "it-c2-pregiudizio",
+"s": "it-c2-pregiudizio-slow"
+},
+{
+"es": "influenza",
+"pron": "إنفلوِنزا",
+"pos": "اسم",
+"ar": "تأثير",
+"ex": "L influenza è reciproca.",
+"exar": "التأثير متبادل.",
+"a": "it-c2-influenza",
+"s": "it-c2-influenza-slow"
+},
+{
+"es": "dissonanza cognitiva",
+"pron": "ديسّونانزا كوغنيتيڤا",
+"pos": "تعبير",
+"ar": "تنافر معرفي",
+"ex": "La dissonanza cognitiva spinge.",
+"exar": "التنافر بيدفع.",
+"a": "it-c2-dissonanza-cognitiva",
+"s": "it-c2-dissonanza-cognitiva-slow"
+},
+{
+"es": "appartenenza di gruppo",
+"pron": "أپّارتِنِنزا دي غروپّو",
+"pos": "تعبير",
+"ar": "انتماء جماعي",
+"ex": "L appartenenza di gruppo esclude.",
+"exar": "الانتماء بيقصي.",
+"a": "it-c2-appartenenza-di-gruppo",
+"s": "it-c2-appartenenza-di-gruppo-slow"
+}
+]
+},
+{
+"id": "it-c2-linguaggio-politico2",
+"title": "خطاب سياسي C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "propaganda",
+"pron": "پروپاغاندا",
+"pos": "اسم",
+"ar": "دعاية",
+"ex": "La propaganda è martellante.",
+"exar": "الدعاية متكررة.",
+"a": "it-c2-propaganda",
+"s": "it-c2-propaganda-slow"
+},
+{
+"es": "eufemismo",
+"pron": "إوفيميزمو",
+"pos": "اسم",
+"ar": "تلطيف لفظي",
+"ex": "L eufemismo nasconde.",
+"exar": "التلطيف بيخفي.",
+"a": "it-c2-eufemismo",
+"s": "it-c2-eufemismo-slow"
+},
+{
+"es": "lessico politico",
+"pron": "لِسّيكو پوليتيكو",
+"pos": "تعبير",
+"ar": "معجم سياسي",
+"ex": "Il lessico politico si svuota.",
+"exar": "المعجم بيفضى.",
+"a": "it-c2-lessico-politico",
+"s": "it-c2-lessico-politico-slow"
+},
+{
+"es": "discorso pubblico",
+"pron": "ديسكورسو پوبّليكو",
+"pos": "تعبير",
+"ar": "خطاب عام",
+"ex": "Il discorso pubblico si polarizza.",
+"exar": "الخطاب بيستقطب.",
+"a": "it-c2-discorso-pubblico",
+"s": "it-c2-discorso-pubblico-slow"
+},
+{
+"es": "appello",
+"pron": "أپّيلّو",
+"pos": "اسم",
+"ar": "مناشدة",
+"ex": "L appello è emotivo.",
+"exar": "المناشدة عاطفية.",
+"a": "it-c2-appello",
+"s": "it-c2-appello-slow"
+},
+{
+"es": "legittimazione",
+"pron": "لِجيتّيماتسيونِه",
+"pos": "اسم",
+"ar": "تبرير",
+"ex": "La legittimazione è costruita.",
+"exar": "التبرير مبني.",
+"a": "it-c2-legittimazione",
+"s": "it-c2-legittimazione-slow"
+}
+]
+},
+{
+"id": "it-c2-filosofia-morale2",
+"title": "فلسفة أخلاق C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "dovere",
+"pron": "دوڤِرِه",
+"pos": "اسم",
+"ar": "واجب",
+"ex": "Il dovere è categorico.",
+"exar": "الواجب قاطع.",
+"a": "it-c2-dovere",
+"s": "it-c2-dovere-slow"
+},
+{
+"es": "virtù",
+"pron": "ڤيرتو",
+"pos": "اسم",
+"ar": "فضيلة",
+"ex": "La virtù è pratica.",
+"exar": "الفضيلة ممارسة.",
+"a": "it-c2-virtu",
+"s": "it-c2-virtu-slow"
+},
+{
+"es": "bene comune",
+"pron": "بِنِه كومونِه",
+"pos": "تعبير",
+"ar": "خير عام",
+"ex": "Il bene comune è invocato.",
+"exar": "الخير العام مستدعى.",
+"a": "it-c2-bene-comune",
+"s": "it-c2-bene-comune-slow"
+},
+{
+"es": "coscienza",
+"pron": "كوشِنزا",
+"pos": "اسم",
+"ar": "ضمير",
+"ex": "La coscienza è formata.",
+"exar": "الضمير متكوّن.",
+"a": "it-c2-coscienza",
+"s": "it-c2-coscienza-slow"
+},
+{
+"es": "obbligazione",
+"pron": "أوبّليغاتسيونِه",
+"pos": "اسم",
+"ar": "التزام",
+"ex": "L obbligazione è morale.",
+"exar": "الالتزام أخلاقي.",
+"a": "it-c2-obbligazione",
+"s": "it-c2-obbligazione-slow"
+},
+{
+"es": "massima",
+"pron": "ماسّيما",
+"pos": "اسم",
+"ar": "قاعدة سلوك",
+"ex": "La massima è universale.",
+"exar": "القاعدة كلية.",
+"a": "it-c2-massima",
+"s": "it-c2-massima-slow"
+}
+]
+},
+{
+"id": "it-c2-diritto-costituzionale2",
+"title": "قانون دستوري C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "costituzione",
+"pron": "كوستيتوتسيونِه",
+"pos": "اسم",
+"ar": "دستور",
+"ex": "La costituzione è rigida.",
+"exar": "الدستور جامد.",
+"a": "it-c2-costituzione",
+"s": "it-c2-costituzione-slow"
+},
+{
+"es": "emendamento",
+"pron": "إمِندامِنتو",
+"pos": "اسم",
+"ar": "تعديل",
+"ex": "L emendamento è respinto.",
+"exar": "التعديل اترفض.",
+"a": "it-c2-emendamento",
+"s": "it-c2-emendamento-slow"
+},
+{
+"es": "controllo di costituzionalità",
+"pron": "كونترولّو دي كوستيتوتسيوناليتا",
+"pos": "تعبير",
+"ar": "رقابة دستورية",
+"ex": "Il controllo di costituzionalità è diffuso.",
+"exar": "الرقابة موزعة.",
+"a": "it-c2-controllo-di-costituzionalita",
+"s": "it-c2-controllo-di-costituzionalita-slow"
+},
+{
+"es": "separazione dei poteri",
+"pron": "سِپاراتسيونِه دِي پوتِري",
+"pos": "تعبير",
+"ar": "فصل سلطات",
+"ex": "La separazione dei poteri si erode.",
+"exar": "الفصل بيتآكل.",
+"a": "it-c2-separazione-dei-poteri",
+"s": "it-c2-separazione-dei-poteri-slow"
+},
+{
+"es": "stato di diritto",
+"pron": "ستاتو دي ديريتّو",
+"pos": "تعبير",
+"ar": "دولة قانون",
+"ex": "Lo stato di diritto è minacciato.",
+"exar": "الدولة مهددة.",
+"a": "it-c2-stato-di-diritto",
+"s": "it-c2-stato-di-diritto-slow"
+},
+{
+"es": "riserva di legge",
+"pron": "ريسِرڤا دي لِجّي",
+"pos": "تعبير",
+"ar": "تحفظ تشريعي",
+"ex": "La riserva di legge è aggirata.",
+"exar": "التحفظ بيتلف.",
+"a": "it-c2-riserva-di-legge",
+"s": "it-c2-riserva-di-legge-slow"
+}
+]
+},
+{
+"id": "it-c2-linguistica-storica2",
+"title": "لسانيات تاريخية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "etimologia",
+"pron": "إتيمولوجيا",
+"pos": "اسم",
+"ar": "تأثيل",
+"ex": "L etimologia è incerta.",
+"exar": "التأثيل غير مؤكد.",
+"a": "it-c2-etimologia",
+"s": "it-c2-etimologia-slow"
+},
+{
+"es": "latino volgare",
+"pron": "لاتينو ڤولغارِه",
+"pos": "تعبير",
+"ar": "لاتينية دارجة",
+"ex": "Il latino volgare spiega.",
+"exar": "اللاتينية الدارجة بتفسّر.",
+"a": "it-c2-latino-volgare",
+"s": "it-c2-latino-volgare-slow"
+},
+{
+"es": "evoluzione fonetica",
+"pron": "إڤولوتسيونِه فونيتيكا",
+"pos": "تعبير",
+"ar": "تطور صوتي",
+"ex": "L evoluzione fonetica è regolare.",
+"exar": "التطور منتظم.",
+"a": "it-c2-evoluzione-fonetica",
+"s": "it-c2-evoluzione-fonetica-slow"
+},
+{
+"es": "attestazione",
+"pron": "أتّيستاتسيونِه",
+"pos": "اسم",
+"ar": "شهادة نصية",
+"ex": "L attestazione è tarda.",
+"exar": "الشهادة متأخرة.",
+"a": "it-c2-attestazione",
+"s": "it-c2-attestazione-slow"
+},
+{
+"es": "famiglia linguistica",
+"pron": "فاميغليا لينغويستيكا",
+"pos": "تعبير",
+"ar": "أسرة لغوية",
+"ex": "La famiglia linguistica è ampia.",
+"exar": "الأسرة واسعة.",
+"a": "it-c2-famiglia-linguistica",
+"s": "it-c2-famiglia-linguistica-slow"
+},
+{
+"es": "sostrato",
+"pron": "سوستراتو",
+"pos": "اسم",
+"ar": "طبقة لغوية سابقة",
+"ex": "Il sostrato resiste.",
+"exar": "الطبقة السابقة صامدة.",
+"a": "it-c2-sostrato",
+"s": "it-c2-sostrato-slow"
+}
+]
+},
+{
+"id": "it-c2-filologia2",
+"title": "تحقيق النصوص C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "manoscritto",
+"pron": "مانوسكريتّو",
+"pos": "اسم",
+"ar": "مخطوط",
+"ex": "Il manoscritto è miniato.",
+"exar": "المخطوط مزخرف.",
+"a": "it-c2-manoscritto",
+"s": "it-c2-manoscritto-slow"
+},
+{
+"es": "edizione critica",
+"pron": "إديتسيونِه كريتيكا",
+"pos": "تعبير",
+"ar": "طبعة نقدية",
+"ex": "L edizione critica è accurata.",
+"exar": "الطبعة دقيقة.",
+"a": "it-c2-edizione-critica",
+"s": "it-c2-edizione-critica-slow"
+},
+{
+"es": "apparato",
+"pron": "أپّاراتو",
+"pos": "اسم",
+"ar": "جهاز الفروق",
+"ex": "L apparato è fitto.",
+"exar": "جهاز الفروق كثيف.",
+"a": "it-c2-apparato",
+"s": "it-c2-apparato-slow"
+},
+{
+"es": "lacuna",
+"pron": "لاكِونا",
+"pos": "اسم",
+"ar": "فجوة نصية",
+"ex": "La lacuna è integrata.",
+"exar": "الفجوة اتكمّلت.",
+"a": "it-c2-lacuna",
+"s": "it-c2-lacuna-slow"
+},
+{
+"es": "tradizione manoscritta",
+"pron": "تراديتسيونِه مانوسكريتّا",
+"pos": "تعبير",
+"ar": "تقليد مخطوط",
+"ex": "La tradizione manoscritta è ricca.",
+"exar": "التقليد غني.",
+"a": "it-c2-tradizione-manoscritta",
+"s": "it-c2-tradizione-manoscritta-slow"
+},
+{
+"es": "variante di lettura",
+"pron": "ڤاريانتِه دي لِتّورا",
+"pos": "تعبير",
+"ar": "قراءة مختلفة",
+"ex": "La variante di lettura è plausibile.",
+"exar": "القراءة معقولة.",
+"a": "it-c2-variante-di-lettura",
+"s": "it-c2-variante-di-lettura-slow"
+}
+]
+},
+{
+"id": "it-c2-teologia2",
+"title": "لاهوت C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "teologia",
+"pron": "تِولوجيا",
+"pos": "اسم",
+"ar": "لاهوت",
+"ex": "La teologia è sistematica.",
+"exar": "اللاهوت منهجي.",
+"a": "it-c2-teologia",
+"s": "it-c2-teologia-slow"
+},
+{
+"es": "concilio",
+"pron": "كونتشيليو",
+"pos": "اسم",
+"ar": "مجمع كنسي",
+"ex": "Il concilio decide.",
+"exar": "المجمع بيقرر.",
+"a": "it-c2-concilio",
+"s": "it-c2-concilio-slow"
+},
+{
+"es": "eresia",
+"pron": "إريزيا",
+"pos": "اسم",
+"ar": "هرطقة",
+"ex": "L eresia è condannata.",
+"exar": "الهرطقة مدانة.",
+"a": "it-c2-eresia",
+"s": "it-c2-eresia-slow"
+},
+{
+"es": "scisma",
+"pron": "شيزما",
+"pos": "اسم",
+"ar": "انشقاق",
+"ex": "Lo scisma è duraturo.",
+"exar": "الانشقاق طويل.",
+"a": "it-c2-scisma",
+"s": "it-c2-scisma-slow"
+},
+{
+"es": "misticismo",
+"pron": "ميستيتشيزمو",
+"pos": "اسم",
+"ar": "تصوّف",
+"ex": "Il misticismo cerca l unione.",
+"exar": "التصوف بيطلب الاتحاد.",
+"a": "it-c2-misticismo",
+"s": "it-c2-misticismo-slow"
+},
+{
+"es": "liturgia",
+"pron": "ليتورجيا",
+"pos": "اسم",
+"ar": "طقس ديني",
+"ex": "La liturgia è codificata.",
+"exar": "الطقس مقنن.",
+"a": "it-c2-liturgia",
+"s": "it-c2-liturgia-slow"
+}
+]
+},
+{
+"id": "it-c2-antropologia-culturale2",
+"title": "أنثروبولوجيا ثقافية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "relativismo culturale",
+"pron": "رِلاتيڤيزمو كولتورالِه",
+"pos": "تعبير",
+"ar": "نسبية ثقافية",
+"ex": "Il relativismo culturale è discusso.",
+"exar": "النسبية محل نقاش.",
+"a": "it-c2-relativismo-culturale",
+"s": "it-c2-relativismo-culturale-slow"
+},
+{
+"es": "etnocentrismo",
+"pron": "إتنوتشِنتريزمو",
+"pos": "اسم",
+"ar": "تمركز إثني",
+"ex": "L etnocentrismo è inconscio.",
+"exar": "التمركز لاواعي.",
+"a": "it-c2-etnocentrismo",
+"s": "it-c2-etnocentrismo-slow"
+},
+{
+"es": "acculturazione",
+"pron": "أكّولتوراتسيونِه",
+"pos": "اسم",
+"ar": "تمثّل ثقافي",
+"ex": "L acculturazione è forzata.",
+"exar": "التمثّل قسري.",
+"a": "it-c2-acculturazione",
+"s": "it-c2-acculturazione-slow"
+},
+{
+"es": "sincretismo",
+"pron": "سينكريتيزمو",
+"pos": "اسم",
+"ar": "تزاوج عقائدي",
+"ex": "Il sincretismo è diffuso.",
+"exar": "التزاوج منتشر.",
+"a": "it-c2-sincretismo",
+"s": "it-c2-sincretismo-slow"
+},
+{
+"es": "simbolo",
+"pron": "سيمبولو",
+"pos": "اسم",
+"ar": "رمز",
+"ex": "Il simbolo è polisemico.",
+"exar": "الرمز متعدد المعاني.",
+"a": "it-c2-simbolo",
+"s": "it-c2-simbolo-slow"
+},
+{
+"es": "cosmologia",
+"pron": "كوزمولوجيا",
+"pos": "اسم",
+"ar": "تصور كوني",
+"ex": "La cosmologia locale resiste.",
+"exar": "التصور المحلي صامد.",
+"a": "it-c2-cosmologia",
+"s": "it-c2-cosmologia-slow"
+}
+]
+},
+{
+"id": "it-c2-psicanalisi2",
+"title": "تحليل نفسي C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "inconscio",
+"pron": "إنكونشيو",
+"pos": "اسم",
+"ar": "لاوعي",
+"ex": "L inconscio agisce.",
+"exar": "اللاوعي بيفعل.",
+"a": "it-c2-inconscio",
+"s": "it-c2-inconscio-slow"
+},
+{
+"es": "sogno",
+"pron": "سونيو",
+"pos": "اسم",
+"ar": "حلم",
+"ex": "Il sogno è censurato.",
+"exar": "الحلم بيُرقّب.",
+"a": "it-c2-sogno",
+"s": "it-c2-sogno-slow"
+},
+{
+"es": "interpretazione dei sogni",
+"pron": "إنتِرپرِتاتسيونِه دِي سوني",
+"pos": "تعبير",
+"ar": "تفسير الأحلام",
+"ex": "L interpretazione dei sogni è simbolica.",
+"exar": "التفسير رمزي.",
+"a": "it-c2-interpretazione-dei-sogni",
+"s": "it-c2-interpretazione-dei-sogni-slow"
+},
+{
+"es": "transfert",
+"pron": "ترانسفِر",
+"pos": "اسم",
+"ar": "تحويل عاطفي",
+"ex": "Il transfert si analizza.",
+"exar": "التحويل بيتحلل.",
+"a": "it-c2-transfert",
+"s": "it-c2-transfert-slow"
+},
+{
+"es": "istanza psichica",
+"pron": "إستانزا پسيكيكا",
+"pos": "تعبير",
+"ar": "بنية نفسية",
+"ex": "L istanza psichica è tripartita.",
+"exar": "البنية ثلاثية.",
+"a": "it-c2-istanza-psichica",
+"s": "it-c2-istanza-psichica-slow"
+},
+{
+"es": "rimozione",
+"pron": "ريموتسيونِه",
+"pos": "اسم",
+"ar": "كبت",
+"ex": "La rimozione protegge.",
+"exar": "الكبت بيحمي.",
+"a": "it-c2-rimozione",
+"s": "it-c2-rimozione-slow"
+}
+]
+},
+{
+"id": "it-c2-linguistica-applicata2",
+"title": "لسانيات تطبيقية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "glottodidattica",
+"pron": "غلوّتوديداتّيكا",
+"pos": "اسم",
+"ar": "تعليم اللغات",
+"ex": "La glottodidattica si rinnova.",
+"exar": "تعليم اللغات بيتجدد.",
+"a": "it-c2-glottodidattica",
+"s": "it-c2-glottodidattica-slow"
+},
+{
+"es": "competenza linguistica",
+"pron": "كومپِتِنزا لينغويستيكا",
+"pos": "تعبير",
+"ar": "كفاءة لغوية",
+"ex": "La competenza linguistica è parziale.",
+"exar": "الكفاءة جزئية.",
+"a": "it-c2-competenza-linguistica",
+"s": "it-c2-competenza-linguistica-slow"
+},
+{
+"es": "errore",
+"pron": "إرّورِه",
+"pos": "اسم",
+"ar": "خطأ لغوي",
+"ex": "L errore è sistematico.",
+"exar": "الخطأ منهجي.",
+"a": "it-c2-errore",
+"s": "it-c2-errore-slow"
+},
+{
+"es": "interlingua",
+"pron": "إنتِرلينغوا",
+"pos": "اسم",
+"ar": "لغة وسيطة",
+"ex": "L interlingua è instabile.",
+"exar": "اللغة الوسيطة متقلبة.",
+"a": "it-c2-interlingua",
+"s": "it-c2-interlingua-slow"
+},
+{
+"es": "input comprensibile",
+"pron": "إينپوت كومپرِنسيبيلي",
+"pos": "تعبير",
+"ar": "مدخل مفهوم",
+"ex": "L input comprensibile basta.",
+"exar": "المدخل المفهوم كافي.",
+"a": "it-c2-input-comprensibile",
+"s": "it-c2-input-comprensibile-slow"
+},
+{
+"es": "produzione scritta",
+"pron": "پرودوتسيونِه سكريتّا",
+"pos": "تعبير",
+"ar": "إنتاج كتابي",
+"ex": "La produzione scritta è trascurata.",
+"exar": "الإنتاج الكتابي مهمل.",
+"a": "it-c2-produzione-scritta",
+"s": "it-c2-produzione-scritta-slow"
+}
+]
+},
+{
+"id": "it-c2-mercato-finanziario2",
+"title": "أسواق مالية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "quotazione",
+"pron": "كووتاتسيونِه",
+"pos": "اسم",
+"ar": "إدراج بسعر",
+"ex": "La quotazione oscilla.",
+"exar": "الإدراج بيتذبذب.",
+"a": "it-c2-quotazione",
+"s": "it-c2-quotazione-slow"
+},
+{
+"es": "azione",
+"pron": "أتسيونِه",
+"pos": "اسم",
+"ar": "سهم",
+"ex": "L azione è sopravvalutata.",
+"exar": "السهم مبالغ في قيمته.",
+"a": "it-c2-azione",
+"s": "it-c2-azione-slow"
+},
+{
+"es": "indice",
+"pron": "إنديتشِه",
+"pos": "اسم",
+"ar": "مؤشر",
+"ex": "L indice è composito.",
+"exar": "المؤشر مركب.",
+"a": "it-c2-indice",
+"s": "it-c2-indice-slow"
+},
+{
+"es": "speculazione",
+"pron": "سپيكولاتسيونِه",
+"pos": "اسم",
+"ar": "مضاربة",
+"ex": "La speculazione destabilizza.",
+"exar": "المضاربة بتزعزع.",
+"a": "it-c2-speculazione",
+"s": "it-c2-speculazione-slow"
+},
+{
+"es": "bolla",
+"pron": "بولّا",
+"pos": "اسم",
+"ar": "فقاعة",
+"ex": "La bolla scoppia.",
+"exar": "الفقاعة بتنفجر.",
+"a": "it-c2-bolla",
+"s": "it-c2-bolla-slow"
+},
+{
+"es": "crollo",
+"pron": "كرولّو",
+"pos": "اسم",
+"ar": "انهيار",
+"ex": "Il crollo è improvviso.",
+"exar": "الانهيار مفاجئ.",
+"a": "it-c2-crollo",
+"s": "it-c2-crollo-slow"
+}
+]
+},
+{
+"id": "it-c2-banca-centrale2",
+"title": "بنك مركزي C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "tasso d interesse",
+"pron": "تاسّو دينتِرِسّي",
+"pos": "تعبير",
+"ar": "سعر فائدة",
+"ex": "Il tasso d interesse sale.",
+"exar": "الفائدة بتزيد.",
+"a": "it-c2-tasso-d-interesse",
+"s": "it-c2-tasso-d-interesse-slow"
+},
+{
+"es": "politica monetaria",
+"pron": "پوليتيكا مونِتاريا",
+"pos": "تعبير",
+"ar": "سياسة نقدية",
+"ex": "La politica monetaria è restrittiva.",
+"exar": "السياسة تقييدية.",
+"a": "it-c2-politica-monetaria",
+"s": "it-c2-politica-monetaria-slow"
+},
+{
+"es": "riserva obbligatoria",
+"pron": "ريسِرڤا أوبّليغاتوريا",
+"pos": "تعبير",
+"ar": "احتياطي إلزامي",
+"ex": "La riserva obbligatoria è ridotta.",
+"exar": "الاحتياطي اتقل.",
+"a": "it-c2-riserva-obbligatoria",
+"s": "it-c2-riserva-obbligatoria-slow"
+},
+{
+"es": "acquisto di titoli",
+"pron": "أكويستو دي تيتولي",
+"pos": "تعبير",
+"ar": "شراء سندات",
+"ex": "L acquisto di titoli sostiene.",
+"exar": "الشراء بيدعم.",
+"a": "it-c2-acquisto-di-titoli",
+"s": "it-c2-acquisto-di-titoli-slow"
+},
+{
+"es": "credibilità",
+"pron": "كرِديبيليتا",
+"pos": "اسم",
+"ar": "مصداقية",
+"ex": "La credibilità si costruisce.",
+"exar": "المصداقية بتتبني.",
+"a": "it-c2-credibilita",
+"s": "it-c2-credibilita-slow"
+},
+{
+"es": "mandato istituzionale",
+"pron": "مانداتو إيستيتوتسيونالِه",
+"pos": "تعبير",
+"ar": "تكليف مؤسسي",
+"ex": "Il mandato istituzionale è chiaro.",
+"exar": "التكليف واضح.",
+"a": "it-c2-mandato-istituzionale",
+"s": "it-c2-mandato-istituzionale-slow"
+}
+]
+},
+{
+"id": "it-c2-commercio-estero2",
+"title": "تجارة خارجية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "bilancia commerciale",
+"pron": "بيلانتشا كومّيرتشالِه",
+"pos": "تعبير",
+"ar": "ميزان تجاري",
+"ex": "La bilancia commerciale peggiora.",
+"exar": "الميزان بيسوء.",
+"a": "it-c2-bilancia-commerciale",
+"s": "it-c2-bilancia-commerciale-slow"
+},
+{
+"es": "esportazione",
+"pron": "إسپورتاتسيونِه",
+"pos": "اسم",
+"ar": "تصدير",
+"ex": "L esportazione cresce.",
+"exar": "التصدير بيزيد.",
+"a": "it-c2-esportazione",
+"s": "it-c2-esportazione-slow"
+},
+{
+"es": "importazione",
+"pron": "إمپورتاتسيونِه",
+"pos": "اسم",
+"ar": "استيراد",
+"ex": "L importazione dipende.",
+"exar": "الاستيراد بيعتمد.",
+"a": "it-c2-importazione",
+"s": "it-c2-importazione-slow"
+},
+{
+"es": "cambio",
+"pron": "كامبيو",
+"pos": "اسم",
+"ar": "سعر صرف",
+"ex": "Il cambio è volatile.",
+"exar": "الصرف متقلب.",
+"a": "it-c2-cambio",
+"s": "it-c2-cambio-slow"
+},
+{
+"es": "surplus",
+"pron": "سورپلوس",
+"pos": "اسم",
+"ar": "فائض",
+"ex": "Il surplus è temporaneo.",
+"exar": "الفائض مؤقت.",
+"a": "it-c2-surplus",
+"s": "it-c2-surplus-slow"
+},
+{
+"es": "partita corrente",
+"pron": "پارتيتا كورِنتِه",
+"pos": "تعبير",
+"ar": "حساب جارٍ",
+"ex": "La partita corrente è in rosso.",
+"exar": "الحساب بالعجز.",
+"a": "it-c2-partita-corrente",
+"s": "it-c2-partita-corrente-slow"
+}
+]
+},
+{
+"id": "it-c2-impresa-sociale2",
+"title": "مشروع اجتماعي C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "cooperativa sociale",
+"pron": "كوپِراتيڤا سوتشالِه",
+"pos": "تعبير",
+"ar": "تعاونية اجتماعية",
+"ex": "La cooperativa sociale assume.",
+"exar": "التعاونية بتوظّف.",
+"a": "it-c2-cooperativa-sociale",
+"s": "it-c2-cooperativa-sociale-slow"
+},
+{
+"es": "mutualismo",
+"pron": "موتواليزمو",
+"pos": "اسم",
+"ar": "تعاونية إحلالية",
+"ex": "Il mutualismo è storico.",
+"exar": "التعاونية تاريخية.",
+"a": "it-c2-mutualismo",
+"s": "it-c2-mutualismo-slow"
+},
+{
+"es": "scopo sociale",
+"pron": "سكوپو سوتشالِه",
+"pos": "تعبير",
+"ar": "غرض اجتماعي",
+"ex": "Lo scopo sociale prevale.",
+"exar": "الغرض بيغلب.",
+"a": "it-c2-scopo-sociale",
+"s": "it-c2-scopo-sociale-slow"
+},
+{
+"es": "utile",
+"pron": "أوتيلِه",
+"pos": "اسم",
+"ar": "ربح",
+"ex": "L utile è reinvestito.",
+"exar": "الربح بيتعاد استثماره.",
+"a": "it-c2-utile",
+"s": "it-c2-utile-slow"
+},
+{
+"es": "reinvestimento",
+"pron": "رِينڤِستيمِنتو",
+"pos": "اسم",
+"ar": "إعادة استثمار",
+"ex": "Il reinvestimento è limitato.",
+"exar": "الاستثمار محدود.",
+"a": "it-c2-reinvestimento",
+"s": "it-c2-reinvestimento-slow"
+},
+{
+"es": "impatto sociale",
+"pron": "إمپاتّو سوتشالِه",
+"pos": "تعبير",
+"ar": "أثر اجتماعي",
+"ex": "L impatto sociale è misurato.",
+"exar": "الأثر بيتقاس.",
+"a": "it-c2-impatto-sociale",
+"s": "it-c2-impatto-sociale-slow"
+}
+]
+},
+{
+"id": "it-c2-appalti2",
+"title": "مناقصات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "bando",
+"pron": "باندو",
+"pos": "اسم",
+"ar": "إعلان مناقصة",
+"ex": "Il bando è generico.",
+"exar": "الإعلان عام.",
+"a": "it-c2-bando",
+"s": "it-c2-bando-slow"
+},
+{
+"es": "offerta",
+"pron": "أفّيرتا",
+"pos": "اسم",
+"ar": "عرض",
+"ex": "L offerta è anomala.",
+"exar": "العرض شاذ.",
+"a": "it-c2-offerta",
+"s": "it-c2-offerta-slow"
+},
+{
+"es": "aggiudicazione",
+"pron": "أجّوديكاتسيونِه",
+"pos": "اسم",
+"ar": "إرساء",
+"ex": "L aggiudicazione è contestata.",
+"exar": "الإرساء متنازع عليه.",
+"a": "it-c2-aggiudicazione",
+"s": "it-c2-aggiudicazione-slow"
+},
+{
+"es": "ribasso",
+"pron": "ريباسّو",
+"pos": "اسم",
+"ar": "تخفيض سعري",
+"ex": "Il ribasso è eccessivo.",
+"exar": "التخفيض مبالغ فيه.",
+"a": "it-c2-ribasso",
+"s": "it-c2-ribasso-slow"
+},
+{
+"es": "subappalto",
+"pron": "سوباپّالتو",
+"pos": "اسم",
+"ar": "إسناد من الباطن",
+"ex": "Il subappalto è illegale.",
+"exar": "الإسناد غير قانوني.",
+"a": "it-c2-subappalto",
+"s": "it-c2-subappalto-slow"
+},
+{
+"es": "stazione appaltante",
+"pron": "ستاتسيونِه أپّالتانتِه",
+"pos": "تعبير",
+"ar": "جهة متعاقدة",
+"ex": "La stazione appaltante è inerte.",
+"exar": "الجهة سلبية.",
+"a": "it-c2-stazione-appaltante",
+"s": "it-c2-stazione-appaltante-slow"
+}
+]
+},
+{
+"id": "it-c2-urbanistica-partecipata2",
+"title": "تخطيط تشاركي C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "dibattito pubblico",
+"pron": "ديباتّيتو پوبّليكو",
+"pos": "تعبير",
+"ar": "نقاش عام",
+"ex": "Il dibattito pubblico è obbligatorio.",
+"exar": "النقاش إلزامي.",
+"a": "it-c2-dibattito-pubblico",
+"s": "it-c2-dibattito-pubblico-slow"
+},
+{
+"es": "proposta",
+"pron": "پروپوستا",
+"pos": "اسم",
+"ar": "مقترح",
+"ex": "La proposta è ignorata.",
+"exar": "المقترح متجاهل.",
+"a": "it-c2-proposta",
+"s": "it-c2-proposta-slow"
+},
+{
+"es": "controdeduzione",
+"pron": "كونترودِدوتسيونِه",
+"pos": "اسم",
+"ar": "رد تفصيلي",
+"ex": "La controdeduzione è formale.",
+"exar": "الرد شكلي.",
+"a": "it-c2-controdeduzione",
+"s": "it-c2-controdeduzione-slow"
+},
+{
+"es": "variante urbanistica",
+"pron": "ڤاريانتِه أوربانيستيكا",
+"pos": "تعبير",
+"ar": "تعديل تنظيمي",
+"ex": "La variante urbanistica passa.",
+"exar": "التعديل بيعدي.",
+"a": "it-c2-variante-urbanistica",
+"s": "it-c2-variante-urbanistica-slow"
+},
+{
+"es": "conflitto d uso",
+"pron": "كونفليتّو دوزو",
+"pos": "تعبير",
+"ar": "تعارض استخدامات",
+"ex": "Il conflitto d uso è aspro.",
+"exar": "التعارض حاد.",
+"a": "it-c2-conflitto-d-uso",
+"s": "it-c2-conflitto-d-uso-slow"
+},
+{
+"es": "mediazione territoriale",
+"pron": "ميدياتسيونِه تِريتورْيالِه",
+"pos": "تعبير",
+"ar": "وساطة محلية",
+"ex": "La mediazione territoriale manca.",
+"exar": "الوساطة ناقصة.",
+"a": "it-c2-mediazione-territoriale",
+"s": "it-c2-mediazione-territoriale-slow"
+}
+]
+},
+{
+"id": "it-c2-filosofia-del-diritto2",
+"title": "فلسفة القانون C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "legalità",
+"pron": "لِغاليتا",
+"pos": "اسم",
+"ar": "قانونية",
+"ex": "La legalità è sostanziale.",
+"exar": "القانونية جوهرية.",
+"a": "it-c2-legalita",
+"s": "it-c2-legalita-slow"
+},
+{
+"es": "giustizia",
+"pron": "جوستيتسيا",
+"pos": "اسم",
+"ar": "عدالة",
+"ex": "La giustizia è lenta.",
+"exar": "العدالة بطيئة.",
+"a": "it-c2-giustizia",
+"s": "it-c2-giustizia-slow"
+},
+{
+"es": "coercizione",
+"pron": "كوِرتشيتسيونِه",
+"pos": "اسم",
+"ar": "إكراه",
+"ex": "La coercizione è statale.",
+"exar": "الإكراه دولي.",
+"a": "it-c2-coercizione",
+"s": "it-c2-coercizione-slow"
+},
+{
+"es": "obbligatorietà",
+"pron": "أوبّليغاتوريتا",
+"pos": "اسم",
+"ar": "إلزامية",
+"ex": "L obbligatorietà è relativa.",
+"exar": "الإلزامية نسبية.",
+"a": "it-c2-obbligatorieta",
+"s": "it-c2-obbligatorieta-slow"
+},
+{
+"es": "fonte del diritto",
+"pron": "فونتِه دِل ديريتّو",
+"pos": "تعبير",
+"ar": "مصدر قانون",
+"ex": "La fonte del diritto è plurima.",
+"exar": "المصادر متعددة.",
+"a": "it-c2-fonte-del-diritto",
+"s": "it-c2-fonte-del-diritto-slow"
+},
+{
+"es": "equità",
+"pron": "إكويتا",
+"pos": "اسم",
+"ar": "إنصاف",
+"ex": "L equità corregge la norma.",
+"exar": "الإنصاف بيصحح القاعدة.",
+"a": "it-c2-equita",
+"s": "it-c2-equita-slow"
+}
+]
+},
+{
+"id": "it-c2-giornalismo-dati2",
+"title": "صحافة بيانات C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "visualizzazione",
+"pron": "ڤيزواليزّاتسيونِه",
+"pos": "اسم",
+"ar": "تمثيل بصري",
+"ex": "La visualizzazione è chiara.",
+"exar": "التمثيل واضح.",
+"a": "it-c2-visualizzazione",
+"s": "it-c2-visualizzazione-slow"
+},
+{
+"es": "fonte aperta",
+"pron": "فونتِه أپِرتا",
+"pos": "تعبير",
+"ar": "مصدر مفتوح",
+"ex": "La fonte aperta è verificabile.",
+"exar": "المصدر قابل للتحقق.",
+"a": "it-c2-fonte-aperta",
+"s": "it-c2-fonte-aperta-slow"
+},
+{
+"es": "fact checking",
+"pron": "فاكت تشيكينغ",
+"pos": "اسم",
+"ar": "تدقيق وقائع",
+"ex": "Il fact checking è sistematico.",
+"exar": "التدقيق منهجي.",
+"a": "it-c2-fact-checking",
+"s": "it-c2-fact-checking-slow"
+},
+{
+"es": "infografica",
+"pron": "إنفوغرافيكا",
+"pos": "اسم",
+"ar": "رسم معلوماتي",
+"ex": "L infografica è sintetica.",
+"exar": "الرسم موجز.",
+"a": "it-c2-infografica",
+"s": "it-c2-infografica-slow"
+},
+{
+"es": "errore statistico",
+"pron": "إرّورِه ستاتيستيكو",
+"pos": "تعبير",
+"ar": "خطأ إحصائي",
+"ex": "L errore statistico è nascosto.",
+"exar": "الخطأ متخفي.",
+"a": "it-c2-errore-statistico",
+"s": "it-c2-errore-statistico-slow"
+},
+{
+"es": "accesso ai dati",
+"pron": "أتّشِسّو أي داتي",
+"pos": "تعبير",
+"ar": "نفاذ للبيانات",
+"ex": "L accesso ai dati è negato.",
+"exar": "النفاذ مرفوض.",
+"a": "it-c2-accesso-ai-dati",
+"s": "it-c2-accesso-ai-dati-slow"
+}
+]
+},
+{
+"id": "it-c2-media-sociali2",
+"title": "شبكات اجتماعية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "viralità",
+"pron": "ڤيراليتا",
+"pos": "اسم",
+"ar": "انتشار واسع",
+"ex": "La viralità premia l eccesso.",
+"exar": "الانتشار بيكافئ المبالغة.",
+"a": "it-c2-viralita",
+"s": "it-c2-viralita-slow"
+},
+{
+"es": "moderazione",
+"pron": "مودِراتسيونِه",
+"pos": "اسم",
+"ar": "إشراف محتوى",
+"ex": "La moderazione è opaca.",
+"exar": "الإشراف معتم.",
+"a": "it-c2-moderazione",
+"s": "it-c2-moderazione-slow"
+},
+{
+"es": "bolle informative",
+"pron": "بولّي إنفورماتيڤِه",
+"pos": "تعبير",
+"ar": "فقاعات معلوماتية",
+"ex": "Le bolle informative si chiudono.",
+"exar": "الفقاعات بتتقفل.",
+"a": "it-c2-bolle-informative",
+"s": "it-c2-bolle-informative-slow"
+},
+{
+"es": "engagement",
+"pron": "إنغاجمِنت",
+"pos": "اسم",
+"ar": "تفاعل",
+"ex": "L engagement è la metrica.",
+"exar": "التفاعل هو المقياس.",
+"a": "it-c2-engagement",
+"s": "it-c2-engagement-slow"
+},
+{
+"es": "censura privata",
+"pron": "تشِنسورا پريڤاتا",
+"pos": "تعبير",
+"ar": "رقابة خاصة",
+"ex": "La censura privata è invisibile.",
+"exar": "الرقابة الخاصة مستخبية.",
+"a": "it-c2-censura-privata",
+"s": "it-c2-censura-privata-slow"
+},
+{
+"es": "dipendenza da schermo",
+"pron": "ديپِندِنزا دا سكيرمو",
+"pos": "تعبير",
+"ar": "إدمان الشاشة",
+"ex": "La dipendenza da schermo cresce.",
+"exar": "الإدمان بيزيد.",
+"a": "it-c2-dipendenza-da-schermo",
+"s": "it-c2-dipendenza-da-schermo-slow"
+}
+]
+},
+{
+"id": "it-c2-cinema-industria2",
+"title": "صناعة السينما C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "produzione",
+"pron": "پرودوتسيونِه",
+"pos": "اسم",
+"ar": "إنتاج",
+"ex": "La produzione è indipendente.",
+"exar": "الإنتاج مستقل.",
+"a": "it-c2-produzione",
+"s": "it-c2-produzione-slow"
+},
+{
+"es": "esercizio",
+"pron": "إزِرتشيتسيو",
+"pos": "اسم",
+"ar": "دور عرض",
+"ex": "L esercizio chiude.",
+"exar": "دور العرض بتقفل.",
+"a": "it-c2-esercizio",
+"s": "it-c2-esercizio-slow"
+},
+{
+"es": "incasso",
+"pron": "إنكاسّو",
+"pos": "اسم",
+"ar": "إيراد",
+"ex": "L incasso è deludente.",
+"exar": "الإيراد مخيّب.",
+"a": "it-c2-incasso",
+"s": "it-c2-incasso-slow"
+},
+{
+"es": "finanziamento pubblico",
+"pron": "فينانتسيامِنتو پوبّليكو",
+"pos": "تعبير",
+"ar": "تمويل عام",
+"ex": "Il finanziamento pubblico è selettivo.",
+"exar": "التمويل انتقائي.",
+"a": "it-c2-finanziamento-pubblico",
+"s": "it-c2-finanziamento-pubblico-slow"
+},
+{
+"es": "festival",
+"pron": "فِستيڤال",
+"pos": "اسم",
+"ar": "مهرجان",
+"ex": "Il festival lancia autori.",
+"exar": "المهرجان بيكشف مخرجين.",
+"a": "it-c2-festival",
+"s": "it-c2-festival-slow"
+},
+{
+"es": "mercato audiovisivo",
+"pron": "مِركَتو أوديوڤيزيڤو",
+"pos": "تعبير",
+"ar": "سوق سمعي بصري",
+"ex": "Il mercato audiovisivo si concentra.",
+"exar": "السوق بيتركز.",
+"a": "it-c2-mercato-audiovisivo",
+"s": "it-c2-mercato-audiovisivo-slow"
+}
+]
+},
+{
+"id": "it-c2-musica-industria2",
+"title": "صناعة الموسيقى C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "etichetta discografica",
+"pron": "إتيكِتّا ديسكوغرافيكا",
+"pos": "تعبير",
+"ar": "شركة أسطوانات",
+"ex": "L etichetta discografica controlla.",
+"exar": "الشركة بتتحكم.",
+"a": "it-c2-etichetta-discografica",
+"s": "it-c2-etichetta-discografica-slow"
+},
+{
+"es": "royalty",
+"pron": "رويالتي",
+"pos": "اسم",
+"ar": "حقوق إتاوة",
+"ex": "La royalty è minima.",
+"exar": "الإتاوة ضئيلة.",
+"a": "it-c2-royalty",
+"s": "it-c2-royalty-slow"
+},
+{
+"es": "tournée",
+"pron": "تورنيه",
+"pos": "اسم",
+"ar": "جولة فنية",
+"ex": "La tournée è estenuante.",
+"exar": "الجولة مرهقة.",
+"a": "it-c2-tournee",
+"s": "it-c2-tournee-slow"
+},
+{
+"es": "concerto",
+"pron": "كونتشِرتو",
+"pos": "اسم",
+"ar": "حفل",
+"ex": "Il concerto è sold out.",
+"exar": "الحفل مكتمل.",
+"a": "it-c2-concerto",
+"s": "it-c2-concerto-slow"
+},
+{
+"es": "classifica",
+"pron": "كلاسّيفيكا",
+"pos": "اسم",
+"ar": "قائمة ترتيب",
+"ex": "La classifica è pilotata.",
+"exar": "القائمة موجّهة.",
+"a": "it-c2-classifica",
+"s": "it-c2-classifica-slow"
+},
+{
+"es": "cachet",
+"pron": "كاشيه",
+"pos": "اسم",
+"ar": "أجر فنان",
+"ex": "Il cachet è astronomico.",
+"exar": "الأجر فلكي.",
+"a": "it-c2-cachet",
+"s": "it-c2-cachet-slow"
+}
+]
+},
+{
+"id": "it-c2-filosofia-conoscenza2",
+"title": "نظرية المعرفة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "esperienza",
+"pron": "إسپِريِنزا",
+"pos": "اسم",
+"ar": "خبرة",
+"ex": "L esperienza è mediata.",
+"exar": "الخبرة متوسطة.",
+"a": "it-c2-esperienza",
+"s": "it-c2-esperienza-slow"
+},
+{
+"es": "intuizione",
+"pron": "إنتويتسيونِه",
+"pos": "اسم",
+"ar": "حدس",
+"ex": "L intuizione è fallibile.",
+"exar": "الحدس معرّض للخطأ.",
+"a": "it-c2-intuizione",
+"s": "it-c2-intuizione-slow"
+},
+{
+"es": "ragione",
+"pron": "راجيونِه",
+"pos": "اسم",
+"ar": "عقل",
+"ex": "La ragione è strumentale.",
+"exar": "العقل أداتي.",
+"a": "it-c2-ragione",
+"s": "it-c2-ragione-slow"
+},
+{
+"es": "dubbio",
+"pron": "دوبيو",
+"pos": "اسم",
+"ar": "شك",
+"ex": "Il dubbio è fecondo.",
+"exar": "الشك مثمر.",
+"a": "it-c2-dubbio",
+"s": "it-c2-dubbio-slow"
+},
+{
+"es": "certezza",
+"pron": "تشِرتِتسا",
+"pos": "اسم",
+"ar": "يقين",
+"ex": "La certezza è rara.",
+"exar": "اليقين نادر.",
+"a": "it-c2-certezza",
+"s": "it-c2-certezza-slow"
+},
+{
+"es": "limite della conoscenza",
+"pron": "ليميتِه دِلّا كونوشِنزا",
+"pos": "تعبير",
+"ar": "حدود المعرفة",
+"ex": "Il limite della conoscenza è umano.",
+"exar": "الحدود بشرية.",
+"a": "it-c2-limite-della-conoscenza",
+"s": "it-c2-limite-della-conoscenza-slow"
+}
+]
+},
+{
+"id": "it-c2-ecologia-politica2",
+"title": "إيكولوجيا سياسية C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "giustizia ambientale",
+"pron": "جوستيتسيا أمبيِنتالِه",
+"pos": "تعبير",
+"ar": "عدالة بيئية",
+"ex": "La giustizia ambientale è disattesa.",
+"exar": "العدالة البيئية مهملة.",
+"a": "it-c2-giustizia-ambientale",
+"s": "it-c2-giustizia-ambientale-slow"
+},
+{
+"es": "conflitto ecologico",
+"pron": "كونفليتّو إكولوجيكو",
+"pos": "تعبير",
+"ar": "نزاع بيئي",
+"ex": "Il conflitto ecologico è locale.",
+"exar": "النزاع محلي.",
+"a": "it-c2-conflitto-ecologico",
+"s": "it-c2-conflitto-ecologico-slow"
+},
+{
+"es": "transizione energetica",
+"pron": "ترانزيزيونِه إنِرجيتيكا",
+"pos": "تعبير",
+"ar": "تحول طاقي",
+"ex": "La transizione energetica è diseguale.",
+"exar": "التحول غير متساوٍ.",
+"a": "it-c2-transizione-energetica",
+"s": "it-c2-transizione-energetica-slow"
+},
+{
+"es": "costo sociale",
+"pron": "كوستو سوتشالِه",
+"pos": "تعبير",
+"ar": "تكلفة اجتماعية",
+"ex": "Il costo sociale è esternalizzato.",
+"exar": "التكلفة مُحمّلة على الغير.",
+"a": "it-c2-costo-sociale",
+"s": "it-c2-costo-sociale-slow"
+},
+{
+"es": "movimento ambientalista",
+"pron": "موڤيمِنتو أمبيِنتاليستا",
+"pos": "تعبير",
+"ar": "حركة بيئية",
+"ex": "Il movimento ambientalista si divide.",
+"exar": "الحركة بتنقسم.",
+"a": "it-c2-movimento-ambientalista",
+"s": "it-c2-movimento-ambientalista-slow"
+},
+{
+"es": "responsabilità intergenerazionale",
+"pron": "رِسپونسابيليتا إنتِرغِنِراتسيونالِه",
+"pos": "تعبير",
+"ar": "مسؤولية بين الأجيال",
+"ex": "La responsabilità intergenerazionale è ignorata.",
+"exar": "المسؤولية متجاهلة.",
+"a": "it-c2-responsabilita-intergenerazionale",
+"s": "it-c2-responsabilita-intergenerazionale-slow"
+}
+]
+},
+{
+"id": "it-c2-economia-circolare2",
+"title": "اقتصاد دائري C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "riuso",
+"pron": "ريوزو",
+"pos": "اسم",
+"ar": "إعادة استخدام",
+"ex": "Il riuso è marginale.",
+"exar": "الاستخدام هامشي.",
+"a": "it-c2-riuso",
+"s": "it-c2-riuso-slow"
+},
+{
+"es": "riparabilità",
+"pron": "ريپارابيليتا",
+"pos": "اسم",
+"ar": "قابلية الإصلاح",
+"ex": "La riparabilità è ostacolata.",
+"exar": "القابلية معطّلة.",
+"a": "it-c2-riparabilita",
+"s": "it-c2-riparabilita-slow"
+},
+{
+"es": "obsolescenza programmata",
+"pron": "أوبسولِشِنزا پروگرامّاتا",
+"pos": "تعبير",
+"ar": "تقادم مبرمج",
+"ex": "L obsolescenza programmata è denunciata.",
+"exar": "التقادم مرفوض.",
+"a": "it-c2-obsolescenza-programmata",
+"s": "it-c2-obsolescenza-programmata-slow"
+},
+{
+"es": "materia seconda",
+"pron": "ماتِريا سِكوندا",
+"pos": "تعبير",
+"ar": "مادة ثانوية",
+"ex": "La materia seconda è scarsa.",
+"exar": "المادة الثانوية قليلة.",
+"a": "it-c2-materia-seconda",
+"s": "it-c2-materia-seconda-slow"
+},
+{
+"es": "ciclo di vita",
+"pron": "تشيكلو دي ڤيتا",
+"pos": "تعبير",
+"ar": "دورة حياة",
+"ex": "Il ciclo di vita è valutato.",
+"exar": "الدورة بتقيّم.",
+"a": "it-c2-ciclo-di-vita",
+"s": "it-c2-ciclo-di-vita-slow"
+},
+{
+"es": "filiура? no: filiera corta",
+"pron": "فيليِرا كورتا",
+"pos": "تعبير",
+"ar": "سلسلة قصيرة",
+"ex": "La filiera corta riduce i trasporti.",
+"exar": "السلسلة القصيرة بتقلل النقل.",
+"a": "it-c2-fili-no-filiera-corta",
+"s": "it-c2-fili-no-filiera-corta-slow"
+}
+]
+},
+{
+"id": "it-c2-istruzione-tecnica2",
+"title": "تعليم تقني C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "istituto tecnico",
+"pron": "إيستيتوتو تِكنيكو",
+"pos": "تعبير",
+"ar": "معهد تقني",
+"ex": "L istituto tecnico è svalutato.",
+"exar": "المعهد مُقلّل من قيمته.",
+"a": "it-c2-istituto-tecnico",
+"s": "it-c2-istituto-tecnico-slow"
+},
+{
+"es": "alternanza scuola lavoro",
+"pron": "ألتِرنانزا سكولا لاڤورو",
+"pos": "تعبير",
+"ar": "تناوب مدرسة وعمل",
+"ex": "L alternanza scuola lavoro è contestata.",
+"exar": "التناوب متنازع عليه.",
+"a": "it-c2-alternanza-scuola-lavoro",
+"s": "it-c2-alternanza-scuola-lavoro-slow"
+},
+{
+"es": "laboratorio",
+"pron": "لابوراتوريو",
+"pos": "اسم",
+"ar": "ورشة",
+"ex": "Il laboratorio è attrezzato male.",
+"exar": "الورشة مجهزة بشكل سيئ.",
+"a": "it-c2-laboratorio",
+"s": "it-c2-laboratorio-slow"
+},
+{
+"es": "competenza pratica",
+"pron": "كومپِتِنزا پراتيكا",
+"pos": "تعبير",
+"ar": "كفاءة عملية",
+"ex": "La competenza pratica manca.",
+"exar": "الكفاءة العملية ناقصة.",
+"a": "it-c2-competenza-pratica",
+"s": "it-c2-competenza-pratica-slow"
+},
+{
+"es": "certificazione",
+"pron": "تشِرّتيفيكاتسيونِه",
+"pos": "اسم",
+"ar": "شهادة معتمدة",
+"ex": "La certificazione è riconosciuta.",
+"exar": "الشهادة معترف بها.",
+"a": "it-c2-certificazione",
+"s": "it-c2-certificazione-slow"
+},
+{
+"es": "tirocinio",
+"pron": "تيروتشينيو",
+"pos": "اسم",
+"ar": "تدريب مهني",
+"ex": "Il tirocinio è gratuito.",
+"exar": "التدريب مجاني.",
+"a": "it-c2-tirocinio",
+"s": "it-c2-tirocinio-slow"
+}
+]
+},
+{
+"id": "it-c2-servizi-pubblici2",
+"title": "خدمات عامة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "servizio universale",
+"pron": "سِرڤيتسيو أونيڤِرسالِه",
+"pos": "تعبير",
+"ar": "خدمة شاملة",
+"ex": "Il servizio universale è garantito.",
+"exar": "الخدمة مضمونة.",
+"a": "it-c2-servizio-universale",
+"s": "it-c2-servizio-universale-slow"
+},
+{
+"es": "privatizzazione",
+"pron": "پريڤاتيزّاتسيونِه",
+"pos": "اسم",
+"ar": "تخصيص",
+"ex": "La privatizzazione è parziale.",
+"exar": "التخصيص جزئي.",
+"a": "it-c2-privatizzazione",
+"s": "it-c2-privatizzazione-slow"
+},
+{
+"es": "concessione",
+"pron": "كونتشِسّيونِه",
+"pos": "اسم",
+"ar": "امتياز",
+"ex": "La concessione è rinnovata.",
+"exar": "الامتياز بيتجدد.",
+"a": "it-c2-concessione",
+"s": "it-c2-concessione-slow"
+},
+{
+"es": "tariffa",
+"pron": "تاريفّا",
+"pos": "اسم",
+"ar": "تسعيرة",
+"ex": "La tariffa è sociale.",
+"exar": "التسعيرة اجتماعية.",
+"a": "it-c2-tariffa",
+"s": "it-c2-tariffa-slow"
+},
+{
+"es": "qualità del servizio",
+"pron": "كواليتا دِل سِرڤيتسيو",
+"pos": "تعبير",
+"ar": "جودة الخدمة",
+"ex": "La qualità del servizio peggiora.",
+"exar": "الجودة بتسوء.",
+"a": "it-c2-qualita-del-servizio",
+"s": "it-c2-qualita-del-servizio-slow"
+},
+{
+"es": "carta dei servizi",
+"pron": "كارتا دِي سِرڤيتسي",
+"pos": "تعبير",
+"ar": "ميثاق خدمة",
+"ex": "La carta dei servizi è ignorata.",
+"exar": "الميثاق متجاهل.",
+"a": "it-c2-carta-dei-servizi",
+"s": "it-c2-carta-dei-servizi-slow"
+}
+]
+},
+{
+"id": "it-c2-migrazioni-lavoro2",
+"title": "هجرة وعمل C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "manodopera straniera",
+"pron": "مانودوپِرا سترانيِرا",
+"pos": "تعبير",
+"ar": "عمالة أجنبية",
+"ex": "La manodopera straniera sostiene.",
+"exar": "العمالة بتدعم.",
+"a": "it-c2-manodopera-straniera",
+"s": "it-c2-manodopera-straniera-slow"
+},
+{
+"es": "permesso di soggiorno",
+"pron": "پِرمِسّو دي سوجّيورنو",
+"pos": "تعبير",
+"ar": "إقامة",
+"ex": "Il permesso di soggiorno scade.",
+"exar": "الإقامة بتنتهي.",
+"a": "it-c2-permesso-di-soggiorno",
+"s": "it-c2-permesso-di-soggiorno-slow"
+},
+{
+"es": "ricongiungimento familiare",
+"pron": "ريكوونجونجيمِنتو فاميليارِه",
+"pos": "تعبير",
+"ar": "لمّ شمل",
+"ex": "Il ricongiungimento familiare è lento.",
+"exar": "لمّ الشمل بطيء.",
+"a": "it-c2-ricongiungimento-familiare",
+"s": "it-c2-ricongiungimento-familiare-slow"
+},
+{
+"es": "cittadinanza per nascita",
+"pron": "تشتّادينانزا پِر ناسّيتا",
+"pos": "تعبير",
+"ar": "جنسية بالميلاد",
+"ex": "La cittadinanza per nascita è negata.",
+"exar": "الجنسية مرفوضة.",
+"a": "it-c2-cittadinanza-per-nascita",
+"s": "it-c2-cittadinanza-per-nascita-slow"
+},
+{
+"es": "seconda generazione",
+"pron": "سِكوندا جِنِراتسيونِه",
+"pos": "تعبير",
+"ar": "جيل ثانٍ",
+"ex": "La seconda generazione reclama diritti.",
+"exar": "الجيل الثاني بيطالب بحقوق.",
+"a": "it-c2-seconda-generazione",
+"s": "it-c2-seconda-generazione-slow"
+},
+{
+"es": "caporalato",
+"pron": "كاپورالاتو",
+"pos": "اسم",
+"ar": "تسخير عمالي",
+"ex": "Il caporalato è punito.",
+"exar": "التسخير بيعاقب.",
+"a": "it-c2-caporalato",
+"s": "it-c2-caporalato-slow"
+}
+]
+},
+{
+"id": "it-c2-turismo-sostenibile2",
+"title": "سياحة مستدامة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "turismo di massa",
+"pron": "توريستو دي ماسّا",
+"pos": "تعبير",
+"ar": "سياحة جماهيرية",
+"ex": "Il turismo di massa consuma.",
+"exar": "السياحة بتستهلك.",
+"a": "it-c2-turismo-di-massa",
+"s": "it-c2-turismo-di-massa-slow"
+},
+{
+"es": "capacità di carico turistica",
+"pron": "كاپاتشيتا دي كاريكو توريستيكا",
+"pos": "تعبير",
+"ar": "قدرة استيعاب",
+"ex": "La capacità di carico turistica è superata.",
+"exar": "القدرة اتعدت.",
+"a": "it-c2-capacita-di-carico-turistica",
+"s": "it-c2-capacita-di-carico-turistica-slow"
+},
+{
+"es": "impronta ecologica",
+"pron": "إمپرونتا إكولوجيكا",
+"pos": "تعبير",
+"ar": "بصمة بيئية",
+"ex": "L impronta ecologica cresce.",
+"exar": "البصمة بتزيد.",
+"a": "it-c2-impronta-ecologica",
+"s": "it-c2-impronta-ecologica-slow"
+},
+{
+"es": "turismo lento",
+"pron": "توريستو لِنتو",
+"pos": "تعبير",
+"ar": "سياحة بطيئة",
+"ex": "Il turismo lento si diffonde.",
+"exar": "السياحة البطيئة بتنتشر.",
+"a": "it-c2-turismo-lento",
+"s": "it-c2-turismo-lento-slow"
+},
+{
+"es": "destagionalizzazione",
+"pron": "ديستاجيوناليزّاتسيونِه",
+"pos": "اسم",
+"ar": "توزيع المواسم",
+"ex": "La destagionalizzazione è difficile.",
+"exar": "التوزيع صعب.",
+"a": "it-c2-destagionalizzazione",
+"s": "it-c2-destagionalizzazione-slow"
+},
+{
+"es": "comunità ospitante",
+"pron": "كومونيتا أوسپيتانتِه",
+"pos": "تعبير",
+"ar": "مجتمع مضيف",
+"ex": "La comunità ospitante protesta.",
+"exar": "المجتمع المضيف بيحتج.",
+"a": "it-c2-comunita-ospitante",
+"s": "it-c2-comunita-ospitante-slow"
+}
+]
+},
+{
+"id": "it-c2-salute-pubblica2",
+"title": "صحة عامة C2",
+"desc": "مفاهيم.",
+"words": [
+{
+"es": "prevenzione primaria",
+"pron": "پرِڤِنتسيونِه پريماريا",
+"pos": "تعبير",
+"ar": "وقاية أولية",
+"ex": "La prevenzione primaria è trascurata.",
+"exar": "الوقاية مهملة.",
+"a": "it-c2-prevenzione-primaria",
+"s": "it-c2-prevenzione-primaria-slow"
+},
+{
+"es": "screening",
+"pron": "سكرينينغ",
+"pos": "اسم",
+"ar": "فحص استكشافي",
+"ex": "Lo screening è mirato.",
+"exar": "الفحص موجّه.",
+"a": "it-c2-screening",
+"s": "it-c2-screening-slow"
+},
+{
+"es": "disuguaglianza sanitaria",
+"pron": "ديسوغواليانزا سانيتاريا",
+"pos": "تعبير",
+"ar": "تفاوت صحي",
+"ex": "La disuguaglianza sanitaria cresce.",
+"exar": "التفاوت بيزيد.",
+"a": "it-c2-disuguaglianza-sanitaria",
+"s": "it-c2-disuguaglianza-sanitaria-slow"
+},
+{
+"es": "spesa sanitaria",
+"pron": "سپِزا سانيتاريا",
+"pos": "تعبير",
+"ar": "إنفاق صحي",
+"ex": "La spesa sanitaria è pubblica.",
+"exar": "الإنفاق عمومي.",
+"a": "it-c2-spesa-sanitaria",
+"s": "it-c2-spesa-sanitaria-slow"
+},
+{
+"es": "medicina di base",
+"pron": "ميديتشينا دي باسِه",
+"pos": "تعبير",
+"ar": "طب أساسي",
+"ex": "La medicina di base è sotto pressione.",
+"exar": "الطب الأساسي تحت ضغط.",
+"a": "it-c2-medicina-di-base",
+"s": "it-c2-medicina-di-base-slow"
+},
+{
+"es": "educazione alla salute",
+"pron": "إدوكاتسيونِه ألّا سالوتِه",
+"pos": "تعبير",
+"ar": "تربية صحية",
+"ex": "L educazione alla salute è discontinua.",
+"exar": "التربية الصحية متقطعة.",
+"a": "it-c2-educazione-alla-salute",
+"s": "it-c2-educazione-alla-salute-slow"
 }
 ]
 },
