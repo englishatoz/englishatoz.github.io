@@ -201,7 +201,7 @@ pages.level=function(code){
 pages.abc=function(){
   var s=st(),h=crumb('الحروف والنطق')+'<h1>الحروف والنطق</h1><p class="lead">٢٧ حرف: ٢٦ من الأبجدية اللاتينية وزيهم Ñ. كل حرف له اسم وصوت وكلمتين بمعناهم وجملة. النطق الإسباني ثابت: كل حرف متحرك له صوت واحد، والحرف بيتنطق زي ما هو مكتوب في أغلب الحالات.</p><div class="grid ltr">';
   (DB.letters||[]).forEach(function(l){h+=tile('#abc/'+l.id,l.l,l.name+(l.words.length?' · '+l.words.length+' كلمات':''),s.done['abc:'+l.id]!=null)});
-  return h+'</div><h2>أهم ٥ حاجات في النطق</h2><div class="card"><ol class="steps"><li>الحروف المتحركة خمسة وبس: a, e, i, o, u، وكل واحد له صوت واحد ثابت — مفيش حرف بيتنطق بطريقتين زي الإنجليزي.</li><li>h صامتة دايمًا: hola = «أولا».</li><li>j بتنطق «خ»: trabajo = «تراباخو».</li><li>ll بتنطق «ي» في أغلب إسبانيا وأمريكا اللاتينية: llamo = «يامو».</li><li>ñ = «ن» مدغومة في «ي»: año = «أنيو».</li></ol></div>';
+  return h+'</div><h2>أهم ٥ حاجات في النطق</h2><div class="card"><ol class="steps"><li>الحروف المتحركة خمسة وبس: a, e, i, o, u، وكل واحد له صوت واحد ثابت — مفيش حرف بيتنطق بطريقتين زي الإنجليزي.</li><li>h صامتة دايمًا: hola = «أهلاً».</li><li>j بتنطق «خ»: trabajo = «تراباخو».</li><li>ll بتنطق «ي» في أغلب إسبانيا وأمريكا اللاتينية: llamo = «يامو».</li><li>ñ = «ن» مدغومة في «ي»: año = «أنيو».</li></ol></div>';
 };
 pages.letter=function(id){
   var k=(DB.letters||[]).map(function(l){return l.id}).indexOf(id);

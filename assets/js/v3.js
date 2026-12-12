@@ -82,7 +82,7 @@ window.V3=(function(){
         (L.audio?'<span>·</span><span>'+ar(L.audio)+' ملف صوت</span>':'')+'</div>'+
       (L.sub?'<div class="lc-sub">'+esc(L.sub)+'</div>':'')+
       '<div class="lc-bar"><i style="width:'+p.pct+'%"></i></div>'+
-      '<div class="lc-prog"><span><b>'+ar(p.pct)+'٪</b> كمّلت</span>'+
+      '<div class="lc-prog"><span><b>'+ar(p.pct)+'٪</b> زرت</span>'+
         (p.last&&p.last.title?'<span>آخر موضع: '+esc(p.last.title)+'</span>':'<span>لسه ما بدأتش</span>')+'</div>'+
       tryHtml+
       '<a class="v3btn" href="'+esc(go)+'">'+cta+'</a>'+
