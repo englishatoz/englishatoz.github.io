@@ -3951,17 +3951,6 @@
      "a": "gym",
      "s": "i-go-to-the-gym",
      "src": "a2-old"
-    },
-    {
-     "es": "half",
-     "pron": "هاف",
-     "pos": "اسم",
-     "ar": "نص",
-     "ex": "Half of the class is here.",
-     "exar": "نص الفصل هنا.",
-     "a": "half",
-     "s": "half-of-the-class-is-here",
-     "src": "a2-old"
     }
    ]
   },
@@ -4897,17 +4886,6 @@
      "src": "a2-old"
     },
     {
-     "es": "key",
-     "pron": "كي",
-     "pos": "اسم",
-     "ar": "مفتاح",
-     "ex": "I lost my house key.",
-     "exar": "ضيّعت مفتاح البيت.",
-     "a": "key",
-     "s": "i-lost-my-house-key",
-     "src": "a2-old"
-    },
-    {
      "es": "king",
      "pron": "كينج",
      "pos": "اسم",
@@ -5702,17 +5680,6 @@
      "src": "a2-old"
     },
     {
-     "es": "hour",
-     "pron": "أور",
-     "pos": "اسم",
-     "ar": "ساعة مدة",
-     "ex": "The trip takes two hours.",
-     "exar": "الرحلة بتاخد ساعتين.",
-     "a": "hour",
-     "s": "the-trip-takes-two-hours",
-     "src": "a2-old"
-    },
-    {
      "es": "horrible",
      "pron": "هوريبل",
      "pos": "صفة",
@@ -5841,17 +5808,6 @@
      "src": "a2-old"
     },
     {
-     "es": "month",
-     "pron": "مانث",
-     "pos": "اسم",
-     "ar": "شهر",
-     "ex": "There are twelve months in a year.",
-     "exar": "في السنة اتناشر شهر.",
-     "a": "month",
-     "s": "there-are-twelve-months-in-a-year",
-     "src": "a2-old"
-    },
-    {
      "es": "moment",
      "pron": "مومنت",
      "pos": "اسم",
@@ -5860,17 +5816,6 @@
      "exar": "استنى لحظة لو سمحت.",
      "a": "moment",
      "s": "wait-a-moment-please",
-     "src": "a2-old"
-    },
-    {
-     "es": "minute",
-     "pron": "مينت",
-     "pos": "اسم",
-     "ar": "دقيقة",
-     "ex": "Wait a minute.",
-     "exar": "استنى دقيقة.",
-     "a": "minute",
-     "s": "wait-a-minute",
      "src": "a2-old"
     },
     {
@@ -7173,17 +7118,6 @@
      "src": "a2-old"
     },
     {
-     "es": "quarter",
-     "pron": "كوارتر",
-     "pos": "اسم",
-     "ar": "ربع",
-     "ex": "It is a quarter past seven.",
-     "exar": "الساعة سبعة وربع.",
-     "a": "quarter",
-     "s": "it-is-a-quarter-past-seven",
-     "src": "a2-old"
-    },
-    {
      "es": "queen",
      "pron": "كوين",
      "pos": "اسم",
@@ -7901,17 +7835,6 @@
      "src": "a2-old"
     },
     {
-     "es": "several",
-     "pron": "سيفرل",
-     "pos": "صفة",
-     "ar": "عدة",
-     "ex": "I have several friends.",
-     "exar": "عندي كذا صاحب.",
-     "a": "several",
-     "s": "i-have-several-friends",
-     "src": "a2-old"
-    },
-    {
      "es": "shame",
      "pron": "شيم",
      "pos": "اسم",
@@ -7978,17 +7901,6 @@
      "src": "a2-old"
     },
     {
-     "es": "shop assistant",
-     "pron": "شوب أسِستنت",
-     "pos": "اسم",
-     "ar": "بياع",
-     "ex": "The shop assistant is helpful.",
-     "exar": "البياع بيساعد.",
-     "a": "shop-assistant",
-     "s": "the-shop-assistant-is-helpful",
-     "src": "a2-old"
-    },
-    {
      "es": "shopper",
      "pron": "شوبر",
      "pos": "اسم",
@@ -8006,17 +7918,6 @@
    "title": "متنوعات A2 · 13",
    "desc": "كلمات كانت ناقصة من الدفعات اللي فاتت.",
    "words": [
-    {
-     "es": "shopping centre",
-     "pron": "شوبنج سنتر",
-     "pos": "اسم",
-     "ar": "مول",
-     "ex": "We go to the shopping centre.",
-     "exar": "بنروح المول.",
-     "a": "shopping-centre",
-     "s": "we-go-to-the-shopping-centre",
-     "src": "a2-old"
-    },
     {
      "es": "shut",
      "pron": "شَت",
@@ -8457,17 +8358,6 @@
      "src": "a2-old"
     },
     {
-     "es": "soap",
-     "pron": "سوب",
-     "pos": "اسم",
-     "ar": "صابون",
-     "ex": "Wash with soap.",
-     "exar": "اغسل بالصابون.",
-     "a": "soap",
-     "s": "wash-with-soap",
-     "src": "a2-old"
-    },
-    {
      "es": "soccer",
      "pron": "ساكر",
      "pos": "اسم",
@@ -8670,17 +8560,6 @@
      "exar": "بصرف فلوس كتير على القهوة.",
      "a": "spend",
      "s": "i-spend-too-much-money-on-coffee",
-     "src": "a2-old"
-    },
-    {
-     "es": "spoon",
-     "pron": "سبون",
-     "pos": "اسم",
-     "ar": "معلقة",
-     "ex": "Eat with a spoon.",
-     "exar": "كل بمعلقة.",
-     "a": "spoon",
-     "s": "eat-with-a-spoon",
      "src": "a2-old"
     },
     {

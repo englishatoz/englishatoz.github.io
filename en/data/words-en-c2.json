@@ -10,26 +10,6 @@
    "desc": "22 كلمة من مستوى C2 بجملة مثال ونطق.",
    "words": [
     {
-     "es": "bias",
-     "pos": "اسم",
-     "ar": "تحيّز",
-     "ex": "The report shows a clear bias.",
-     "a": "bias",
-     "s": "the-report-shows-a-clear-bias",
-     "pron": "بايَس",
-     "exar": "التقرير بيّن تحيّز واضح."
-    },
-    {
-     "es": "blend",
-     "pos": "اسم",
-     "ar": "خليط",
-     "ex": "This tea is a blend of three kinds.",
-     "a": "blend",
-     "s": "this-tea-is-a-blend-of-three-kinds",
-     "pron": "بلِند",
-     "exar": "الشاي ده مزيج من تلات أنواع."
-    },
-    {
      "es": "combat",
      "pos": "اسم",
      "ar": "قتال (صراع)",
@@ -48,26 +28,6 @@
      "s": "reading-is-at-the-core-of-the-course",
      "pron": "كور",
      "exar": "القراية في قلب الكورس."
-    },
-    {
-     "es": "dispute",
-     "pos": "اسم",
-     "ar": "خلاف (نزاع)",
-     "ex": "They had a dispute over the land.",
-     "a": "dispute",
-     "s": "they-had-a-dispute-over-the-land",
-     "pron": "دِسپيوت",
-     "exar": "كان بينهم خلاف على الأرض."
-    },
-    {
-     "es": "drought",
-     "pos": "اسم",
-     "ar": "جفاف",
-     "ex": "The drought lasted three years.",
-     "a": "drought",
-     "s": "the-drought-lasted-three-years",
-     "pron": "دراوت",
-     "exar": "الجفاف استمر تلات سنين."
     },
     {
      "es": "essence",
@@ -90,36 +50,6 @@
      "exar": "ناس حوالين الكرة الأرضية اتفرجوا على الماتش."
     },
     {
-     "es": "heritage",
-     "pos": "اسم",
-     "ar": "تراث",
-     "ex": "The old town is part of our heritage.",
-     "a": "heritage",
-     "s": "the-old-town-is-part-of-our-heritage",
-     "pron": "هِرِتِج",
-     "exar": "البلدة القديمة جزء من تراثنا."
-    },
-    {
-     "es": "horizon",
-     "pos": "اسم",
-     "ar": "أفق",
-     "ex": "The sun sank below the horizon.",
-     "a": "horizon",
-     "s": "the-sun-sank-below-the-horizon",
-     "pron": "هورايزِن",
-     "exar": "الشمس غربت تحت الأفق."
-    },
-    {
-     "es": "hypothesis",
-     "pos": "اسم",
-     "ar": "فرضية",
-     "ex": "The test supports our hypothesis.",
-     "a": "hypothesis",
-     "s": "the-test-supports-our-hypothesis",
-     "pron": "هايپوثِسِس",
-     "exar": "الاختبار بيدعم فرضيتنا."
-    },
-    {
      "es": "image",
      "pos": "اسم",
      "ar": "صورة (سمعة)",
@@ -127,16 +57,6 @@
      "a": "image",
      "pron": "إمِج",
      "exar": "سمعة الشركة اتحسنت."
-    },
-    {
-     "es": "impact",
-     "pos": "اسم",
-     "ar": "أثر",
-     "ex": "The film had a big impact on me.",
-     "a": "impact",
-     "s": "the-film-had-a-big-impact-on-me",
-     "pron": "إمپاكت",
-     "exar": "الفيلم كان ليه تأثير كبير عليّا."
     },
     {
      "es": "legislation",
@@ -147,16 +67,6 @@
      "s": "new-legislation-protects-tenants",
      "pron": "لِجِسلِيشِن",
      "exar": "تشريع جديد بيحمي المستأجرين."
-    },
-    {
-     "es": "margin",
-     "pos": "اسم",
-     "ar": "هامش",
-     "ex": "He won by a narrow margin.",
-     "a": "margin",
-     "s": "he-won-by-a-narrow-margin",
-     "pron": "مارجِن",
-     "exar": "كسب بفارق صغير."
     },
     {
      "es": "mission",
@@ -179,15 +89,6 @@
      "exar": "اكتب مخطط قبل المقال."
     },
     {
-     "es": "output",
-     "pos": "اسم",
-     "ar": "إنتاج",
-     "ex": "The factory's output doubled.",
-     "a": "output",
-     "pron": "أوتپوت",
-     "exar": "إنتاج المصنع اتضاعف."
-    },
-    {
      "es": "pioneer",
      "pos": "اسم",
      "ar": "رائد",
@@ -196,26 +97,6 @@
      "s": "she-was-a-pioneer-in-this-field",
      "pron": "پايَنير",
      "exar": "كانت رائدة في المجال ده."
-    },
-    {
-     "es": "pressure",
-     "pos": "اسم",
-     "ar": "ضغط",
-     "ex": "He works well under pressure.",
-     "a": "pressure",
-     "s": "he-works-well-under-pressure",
-     "pron": "پرِشَر",
-     "exar": "بيشتغل كويس تحت ضغط."
-    },
-    {
-     "es": "ritual",
-     "pos": "اسم",
-     "ar": "طقس (عادة)",
-     "ex": "Morning coffee is his ritual.",
-     "a": "ritual",
-     "s": "morning-coffee-is-his-ritual",
-     "pron": "رِتشُوَل",
-     "exar": "قهوة الصبح طقس عنده."
     },
     {
      "es": "scenario",
@@ -313,26 +194,6 @@
      "s": "patience-is-a-virtue",
      "pron": "ڤِرتشو",
      "exar": "الصبر فضيلة."
-    },
-    {
-     "es": "welfare",
-     "pos": "اسم",
-     "ar": "رعاية (رفاهية)",
-     "ex": "The state looks after child welfare.",
-     "a": "welfare",
-     "s": "the-state-looks-after-child-welfare",
-     "pron": "وِلفير",
-     "exar": "الدولة بتراعي رعاية الطفل."
-    },
-    {
-     "es": "workforce",
-     "pos": "اسم",
-     "ar": "القوى العاملة",
-     "ex": "Half the workforce is under thirty.",
-     "a": "workforce",
-     "s": "half-the-workforce-is-under-thirty",
-     "pron": "ووركفورس",
-     "exar": "نص العمالة تحت التلاتين."
     }
    ]
   },
@@ -480,16 +341,6 @@
      "s": "the-design-incorporates-two-screens",
      "pron": "إنكورپَريت",
      "exar": "التصميم بيدمج شاشتين."
-    },
-    {
-     "es": "inherit",
-     "pos": "فعل",
-     "ar": "يرث",
-     "ex": "She inherited the house from her uncle.",
-     "a": "inherit",
-     "s": "she-inherited-the-house-from-her-uncle",
-     "pron": "إنهِرت",
-     "exar": "ورث البيت من عمه."
     },
     {
      "es": "merge",
@@ -673,16 +524,6 @@
      "s": "it-is-not-ethical-to-share-that-data",
      "pron": "إثِكَل",
      "exar": "مش أخلاقي تشارك البيانات دي."
-    },
-    {
-     "es": "fragile",
-     "pos": "صفة",
-     "ar": "هشّ",
-     "ex": "The glass is fragile.",
-     "a": "fragile",
-     "s": "the-glass-is-fragile",
-     "pron": "فراجايل",
-     "exar": "الكوباية رقيقة وقابلة للكسر."
     },
     {
      "es": "fundamental",
@@ -939,16 +780,6 @@
      "exar": "شرح الفكرة بتشبيه عن المرور."
     },
     {
-     "es": "anchor",
-     "pos": "اسم",
-     "ar": "مرساة",
-     "ex": "The boat dragged its anchor during the storm.",
-     "a": "anchor",
-     "s": "the-boat-dragged-its-anchor-during-the-storm",
-     "pron": "أنكَر",
-     "exar": "المركب جرف مرساته في العاصفة."
-    },
-    {
      "es": "animated",
      "pos": "صفة",
      "ar": "متحرك (رسوم متحركة)",
@@ -997,26 +828,6 @@
      "s": "her-aspiration-is-to-study-medicine-abroad",
      "pron": "أَسپِريشِن",
      "exar": "طموحها إنها تدرس طب برّه."
-    },
-    {
-     "es": "assault",
-     "pos": "اسم",
-     "ar": "اعتداء",
-     "ex": "He was charged with assault after the fight.",
-     "a": "assault",
-     "s": "he-was-charged-with-assault-after-the-fight",
-     "pron": "أسولت",
-     "exar": "اتهم بالاعتداء بعد الخناقة."
-    },
-    {
-     "es": "assembly",
-     "pos": "اسم",
-     "ar": "تجميع (جمعية)",
-     "ex": "The parts arrive for assembly on Monday.",
-     "a": "assembly",
-     "s": "the-parts-arrive-for-assembly-on-monday",
-     "pron": "أسِمبلي",
-     "exar": "القطع بتوصل للتجميع يوم الاتنين."
     }
    ]
   },
@@ -1105,16 +916,6 @@
      "exar": "كسبت برونز في النهائي."
     },
     {
-     "es": "bundle",
-     "pos": "اسم",
-     "ar": "حزمة (ربطة)",
-     "ex": "He carried a bundle of newspapers.",
-     "a": "bundle",
-     "s": "he-carried-a-bundle-of-newspapers",
-     "pron": "بَندَل",
-     "exar": "شال ربطة جرانين."
-    },
-    {
      "es": "burial",
      "pos": "اسم",
      "ar": "دفن",
@@ -1165,26 +966,6 @@
      "exar": "البلد فتح أسواقه لمستثمرين رأسماليين."
     },
     {
-     "es": "cargo",
-     "pos": "اسم",
-     "ar": "حمولة (بضاعة)",
-     "ex": "The ship carries cargo between the two ports.",
-     "a": "cargo",
-     "s": "the-ship-carries-cargo-between-the-two-ports",
-     "pron": "كارجو",
-     "exar": "المركب بيشيل حمولة بين الميناءين."
-    },
-    {
-     "es": "carriage",
-     "pos": "اسم",
-     "ar": "عربة (قطار)",
-     "ex": "We sat in the last carriage of the train.",
-     "a": "carriage",
-     "s": "we-sat-in-the-last-carriage-of-the-train",
-     "pron": "كارِج",
-     "exar": "قعدنا في آخر عربية في القطر."
-    },
-    {
      "es": "carve",
      "pos": "فعل",
      "ar": "ينحت",
@@ -1193,16 +974,6 @@
      "s": "he-carved-a-small-bird-out-of-wood",
      "pron": "كارڤ",
      "exar": "نحت عصفورة صغيرة من الخشب."
-    },
-    {
-     "es": "casualty",
-     "pos": "اسم",
-     "ar": "ضحية (إصابة أو وفاة)",
-     "ex": "The accident caused one casualty and several injuries.",
-     "a": "casualty",
-     "s": "the-accident-caused-one-casualty-and-several-injuries",
-     "pron": "كاجُوَلي",
-     "exar": "الحادثة خلّفت ضحية واحدة وإصابات كتير."
     },
     {
      "es": "chancellor",
@@ -1233,16 +1004,6 @@
      "s": "chill-the-soup-in-the-fridge-for-an-hour",
      "pron": "تشِل",
      "exar": "برّد الشوربة في التلاجة ساعة."
-    },
-    {
-     "es": "chronic",
-     "pos": "صفة",
-     "ar": "مزمن",
-     "ex": "He suffers from chronic back pain.",
-     "a": "chronic",
-     "s": "he-suffers-from-chronic-back-pain",
-     "pron": "كرونِك",
-     "exar": "بيعاني من وجع مزمن في ضهره."
     }
    ]
   },
@@ -1251,26 +1012,6 @@
    "title": "تعابير C2 · 3",
    "desc": "22 كلمة من مستوى C2 بجملة مثال ونطق.",
    "words": [
-    {
-     "es": "circuit",
-     "pos": "اسم",
-     "ar": "دائرة (كهربائية)",
-     "ex": "A loose wire broke the circuit.",
-     "a": "circuit",
-     "s": "a-loose-wire-broke-the-circuit",
-     "pron": "سِركِت",
-     "exar": "سلك مفكوك قطع الدائرة الكهربائية."
-    },
-    {
-     "es": "circulation",
-     "pos": "اسم",
-     "ar": "دوران (توزيع)",
-     "ex": "Exercise improves your blood circulation.",
-     "a": "circulation",
-     "s": "exercise-improves-your-blood-circulation",
-     "pron": "سِركيُوليشِن",
-     "exar": "التمرين بيحسن الدورة الدموية."
-    },
     {
      "es": "civilian",
      "pos": "اسم",
@@ -1411,16 +1152,6 @@
      "exar": "مش قادر أتخيل سبب لرفضه."
     },
     {
-     "es": "concession",
-     "pos": "اسم",
-     "ar": "تنازل (امتياز)",
-     "ex": "Both sides made concessions to reach a deal.",
-     "a": "concession",
-     "s": "both-sides-made-concessions-to-reach-a-deal",
-     "pron": "كُنسِشِن",
-     "exar": "الطرفين عملوا تنازلات عشان يوصلوا لاتفاق."
-    },
-    {
      "es": "condemn",
      "pos": "فعل",
      "ar": "يدين (يستنكر)",
@@ -1478,16 +1209,6 @@
    "desc": "22 كلمة من مستوى C2 بجملة مثال ونطق.",
    "words": [
     {
-     "es": "consensus",
-     "pos": "اسم",
-     "ar": "توافق (إجماع)",
-     "ex": "The committee reached a consensus on the budget.",
-     "a": "consensus",
-     "s": "the-committee-reached-a-consensus-on-the-budget",
-     "pron": "كُنسِنسَس",
-     "exar": "اللجنة وصلت لتوافق على الميزانية."
-    },
-    {
      "es": "consistent",
      "pos": "صفة",
      "ar": "ثابت (متسق)",
@@ -1516,16 +1237,6 @@
      "s": "the-court-said-the-law-was-not-constitutional",
      "pron": "كَنستِتيوشِنَل",
      "exar": "المحكمة قالت إن القانون غير دستوري."
-    },
-    {
-     "es": "constraint",
-     "pos": "اسم",
-     "ar": "قيد",
-     "ex": "Time is the main constraint on this plan.",
-     "a": "constraint",
-     "s": "time-is-the-main-constraint-on-this-plan",
-     "pron": "كونسترينت",
-     "exar": "الوقت هو القيد الأساسي في الخطة دي."
     },
     {
      "es": "consultation",
@@ -1734,16 +1445,6 @@
      "exar": "الكوباية مقطوعة زي الكريستال."
     },
     {
-     "es": "custody",
-     "pos": "اسم",
-     "ar": "حضانة (احتجاز)",
-     "ex": "The mother was given custody of the children.",
-     "a": "custody",
-     "s": "the-mother-was-given-custody-of-the-children",
-     "pron": "كستودي",
-     "exar": "الأم خدت حضانة العيال."
-    },
-    {
      "es": "deem",
      "pos": "فعل",
      "ar": "يعتبر",
@@ -1772,26 +1473,6 @@
      "s": "the-workers-defied-the-order-and-stayed-at-home",
      "pron": "دِفاي",
      "exar": "العمال تحدوا الأمر وفضلوا في بيوتهم."
-    },
-    {
-     "es": "delegation",
-     "pos": "اسم",
-     "ar": "وفد",
-     "ex": "A trade delegation arrived from Japan.",
-     "a": "delegation",
-     "s": "a-trade-delegation-arrived-from-japan",
-     "pron": "دِلِجِيشِن",
-     "exar": "وصل وفد تجاري من اليابان."
-    },
-    {
-     "es": "denial",
-     "pos": "اسم",
-     "ar": "إنكار (رفض)",
-     "ex": "His denial of the charges did not convince anyone.",
-     "a": "denial",
-     "s": "his-denial-of-the-charges-did-not-convince-anyone",
-     "pron": "دِنايَل",
-     "exar": "نكره للتهم مقنعش حد."
     },
     {
      "es": "dependence",
@@ -1831,36 +1512,6 @@
      "s": "they-devised-a-simple-system-to-track-the-money",
      "pron": "دِڤايز",
      "exar": "ابتكروا نظام بسيط لمتابعة الفلوس."
-    },
-    {
-     "es": "diagnosis",
-     "pos": "اسم",
-     "ar": "تشخيص",
-     "ex": "The diagnosis took several weeks.",
-     "a": "diagnosis",
-     "s": "the-diagnosis-took-several-weeks",
-     "pron": "دايَغنوسِس",
-     "exar": "التشخيص خد كام أسبوع."
-    },
-    {
-     "es": "dice",
-     "pos": "اسم",
-     "ar": "زهر (نرد)",
-     "ex": "Roll the dice to start the game.",
-     "a": "dice",
-     "s": "roll-the-dice-to-start-the-game",
-     "pron": "دايس",
-     "exar": "ارمي الزهر عشان تبدأ اللعبة."
-    },
-    {
-     "es": "dignity",
-     "pos": "اسم",
-     "ar": "كرامة",
-     "ex": "He faced his illness with dignity.",
-     "a": "dignity",
-     "s": "he-faced-his-illness-with-dignity",
-     "pron": "ديجنِتي",
-     "exar": "واجه مرضه بكرامة."
     },
     {
      "es": "dim",
@@ -2109,16 +1760,6 @@
      "exar": "قضى عشر سنين في منفى في باريس."
     },
     {
-     "es": "expenditure",
-     "pos": "اسم",
-     "ar": "إنفاق",
-     "ex": "Public expenditure on health has increased.",
-     "a": "expenditure",
-     "s": "public-expenditure-on-health-has-increased",
-     "pron": "إكسپِندِتشَر",
-     "exar": "الإنفاق العام على الصحة زاد."
-    },
-    {
      "es": "experimental",
      "pos": "صفة",
      "ar": "تجريبي",
@@ -2206,16 +1847,6 @@
      "exar": "طلوع الحيطة كان إنجاز حقيقي."
     },
     {
-     "es": "filter",
-     "pos": "اسم",
-     "ar": "فلتر (مرشح)",
-     "ex": "Change the water filter every six months.",
-     "a": "filter",
-     "s": "change-the-water-filter-every-six-months",
-     "pron": "فِلتَر",
-     "exar": "غيّر فلتر الماية كل ست شهور."
-    },
-    {
      "es": "finite",
      "pos": "صفة",
      "ar": "محدود",
@@ -2224,16 +1855,6 @@
      "s": "we-have-a-finite-amount-of-time",
      "pron": "فاينايت",
      "exar": "عندنا وقت محدود."
-    },
-    {
-     "es": "fireplace",
-     "pos": "اسم",
-     "ar": "مدفأة",
-     "ex": "They sat by the fireplace.",
-     "a": "fireplace",
-     "s": "they-sat-by-the-fireplace",
-     "pron": "فايَرپليس",
-     "exar": "قعدوا جنب المدفأة."
     },
     {
      "es": "fist",
@@ -2296,16 +1917,6 @@
      "exar": "المريض محتاج سوائل كتير."
     },
     {
-     "es": "follower",
-     "pos": "اسم",
-     "ar": "تابع (متابع)",
-     "ex": "The account has a million followers.",
-     "a": "follower",
-     "s": "the-account-has-a-million-followers",
-     "pron": "فولُوَر",
-     "exar": "الحساب عنده مليون متابع."
-    },
-    {
      "es": "formation",
      "pos": "اسم",
      "ar": "تشكيل (تكوين)",
@@ -2354,26 +1965,6 @@
      "s": "the-garden-was-full-of-fragrance",
      "pron": "فريجرَنس",
      "exar": "الجنينة كانت مليانة عطر."
-    },
-    {
-     "es": "framework",
-     "pos": "اسم",
-     "ar": "إطار (هيكل)",
-     "ex": "The report sets out a framework for reform.",
-     "a": "framework",
-     "s": "the-report-sets-out-a-framework-for-reform",
-     "pron": "فريم‌وورك",
-     "exar": "التقرير بيضع إطار للإصلاح."
-    },
-    {
-     "es": "fraud",
-     "pos": "اسم",
-     "ar": "احتيال",
-     "ex": "He was charged with bank fraud.",
-     "a": "fraud",
-     "s": "he-was-charged-with-bank-fraud",
-     "pron": "فرود",
-     "exar": "اتهم باحتيال بنكي."
     }
    ]
   },
@@ -2433,16 +2024,6 @@
      "exar": "المرض بيأثر على الأمعاء."
     },
     {
-     "es": "hail",
-     "pos": "اسم",
-     "ar": "بَرَد",
-     "ex": "Hail damaged the roofs last night.",
-     "a": "hail",
-     "s": "hail-damaged-the-roofs-last-night",
-     "pron": "هيل",
-     "exar": "البرد ضرّ الأسطح امبارح."
-    },
-    {
      "es": "handy",
      "pos": "صفة",
      "ar": "عملي (في المتناول)",
@@ -2453,16 +2034,6 @@
      "exar": "خلي كشاف في العربية يكون في المتناول."
     },
     {
-     "es": "harmony",
-     "pos": "اسم",
-     "ar": "انسجام",
-     "ex": "The two voices sang in harmony.",
-     "a": "harmony",
-     "s": "the-two-voices-sang-in-harmony",
-     "pron": "هارمُني",
-     "exar": "الصوتين غنوا بانسناس."
-    },
-    {
      "es": "hazardous",
      "pos": "صفة",
      "ar": "خطير",
@@ -2471,16 +2042,6 @@
      "s": "hazardous-waste-must-be-stored-safely",
      "pron": "هازَردَس",
      "exar": "المخلفات الخطرة لازم تتخزن بأمان."
-    },
-    {
-     "es": "hierarchy",
-     "pos": "اسم",
-     "ar": "تسلسل هرمي",
-     "ex": "The company has a flat hierarchy.",
-     "a": "hierarchy",
-     "s": "the-company-has-a-flat-hierarchy",
-     "pron": "هايراركي",
-     "exar": "الشركة هيكلها مسطح."
     },
     {
      "es": "high-profile",
@@ -2563,16 +2124,6 @@
      "exar": "تنفيذ الخطة بيبدأ في مايو."
     },
     {
-     "es": "implication",
-     "pos": "اسم",
-     "ar": "تبعات (مغزى)",
-     "ex": "The decision has serious implications for staff.",
-     "a": "implication",
-     "s": "the-decision-has-serious-implications-for-staff",
-     "pron": "إمپلِكيشِن",
-     "exar": "القرار ليه تبعات خطيرة على الموظفين."
-    },
-    {
      "es": "imprisonment",
      "pos": "اسم",
      "ar": "سجن",
@@ -2581,16 +2132,6 @@
      "s": "he-faces-up-to-five-years-imprisonment",
      "pron": "إمپرِزِنمِنت",
      "exar": "بيواجه لحد خمس سنين سجن."
-    },
-    {
-     "es": "incentive",
-     "pos": "اسم",
-     "ar": "حافز",
-     "ex": "Tax cuts are an incentive to invest.",
-     "a": "incentive",
-     "s": "tax-cuts-are-an-incentive-to-invest",
-     "pron": "إنسِنتِڤ",
-     "exar": "تخفيض الضرايب حافز للاستثمار."
     },
     {
      "es": "inclined",
@@ -2650,26 +2191,6 @@
      "exar": "مرة في الأسبوع بيدلل نفسه بحلو كتير."
     },
     {
-     "es": "inequality",
-     "pos": "اسم",
-     "ar": "عدم المساواة",
-     "ex": "The report looks at inequality in pay.",
-     "a": "inequality",
-     "s": "the-report-looks-at-inequality-in-pay",
-     "pron": "إينيكوولِتي",
-     "exar": "التقرير بيبحث في عدم المساواة في الأجور."
-    },
-    {
-     "es": "infant",
-     "pos": "اسم",
-     "ar": "رضيع",
-     "ex": "The clinic weighs every infant.",
-     "a": "infant",
-     "s": "the-clinic-weighs-every-infant",
-     "pron": "إنفَنت",
-     "exar": "العيادة بتوزن كل رضيع."
-    },
-    {
      "es": "infectious",
      "pos": "صفة",
      "ar": "معدٍ",
@@ -2718,26 +2239,6 @@
      "s": "they-initiated-talks-last-month",
      "pron": "إنِشِيت",
      "exar": "بدأوا محادثات الشهر اللي فات."
-    },
-    {
-     "es": "injection",
-     "pos": "اسم",
-     "ar": "حقنة",
-     "ex": "The nurse gave him an injection.",
-     "a": "injection",
-     "s": "the-nurse-gave-him-an-injection",
-     "pron": "إنجِكشِن",
-     "exar": "الممرضة إدته حقنة."
-    },
-    {
-     "es": "instinct",
-     "pos": "اسم",
-     "ar": "غريزة",
-     "ex": "Her first instinct was to run.",
-     "a": "instinct",
-     "s": "her-first-instinct-was-to-run",
-     "pron": "إنستِنكت",
-     "exar": "أول غريزة عندها كانت تجري."
     },
     {
      "es": "instruction",
@@ -2907,26 +2408,6 @@
      "exar": "مفيش تبرير للتكلفة دي."
     },
     {
-     "es": "kidney",
-     "pos": "اسم",
-     "ar": "كلية",
-     "ex": "He is waiting for a kidney transplant.",
-     "a": "kidney",
-     "s": "he-is-waiting-for-a-kidney-transplant",
-     "pron": "كيدني",
-     "exar": "مستني زرع كلية."
-    },
-    {
-     "es": "lawsuit",
-     "pos": "اسم",
-     "ar": "قضية (دعوى)",
-     "ex": "The company faces a lawsuit over the design.",
-     "a": "lawsuit",
-     "s": "the-company-faces-a-lawsuit-over-the-design",
-     "pron": "لوسوت",
-     "exar": "الشركة بتواجه قضية بسبب التصميم."
-    },
-    {
      "es": "leap",
      "pos": "فعل",
      "ar": "يقفز",
@@ -3064,36 +2545,6 @@
    "desc": "22 كلمة من مستوى C2 بجملة مثال ونطق.",
    "words": [
     {
-     "es": "measurement",
-     "pos": "اسم",
-     "ar": "قياس",
-     "ex": "Take the measurement twice.",
-     "a": "measurement",
-     "s": "take-the-measurement-twice",
-     "pron": "مِژَرمِنت",
-     "exar": "خد القياس مرتين."
-    },
-    {
-     "es": "medication",
-     "pos": "اسم",
-     "ar": "دواء",
-     "ex": "He takes medication for his heart.",
-     "a": "medication",
-     "s": "he-takes-medication-for-his-heart",
-     "pron": "مِدِكيشِن",
-     "exar": "بياخد دوا لقلبه."
-    },
-    {
-     "es": "melody",
-     "pos": "اسم",
-     "ar": "لحن",
-     "ex": "The melody stayed in my head all day.",
-     "a": "melody",
-     "s": "the-melody-stayed-in-my-head-all-day",
-     "pron": "مِلَدي",
-     "exar": "اللحن فضل في دماغي طول اليوم."
-    },
-    {
      "es": "memorial",
      "pos": "اسم",
      "ar": "نصب تذكاري",
@@ -3112,16 +2563,6 @@
      "s": "the-court-showed-mercy-because-of-his-age",
      "pron": "مِرسي",
      "exar": "المحكمة أرحمت بسبب سنه."
-    },
-    {
-     "es": "merger",
-     "pos": "اسم",
-     "ar": "اندماج",
-     "ex": "The merger created the largest bank in the country.",
-     "a": "merger",
-     "s": "the-merger-created-the-largest-bank-in-the-country",
-     "pron": "مِرجَر",
-     "exar": "الاندماج عمل أكبر بنك في البلد."
     },
     {
      "es": "metaphor",
@@ -3194,16 +2635,6 @@
      "exar": "البنك بيتحكم في السياسة النقدية."
     },
     {
-     "es": "monopoly",
-     "pos": "اسم",
-     "ar": "احتكار",
-     "ex": "The law limits monopoly in the market.",
-     "a": "monopoly",
-     "s": "the-law-limits-monopoly-in-the-market",
-     "pron": "مُنوپولي",
-     "exar": "القانون بيحد من الاحتكار في السوق."
-    },
-    {
      "es": "mortality",
      "pos": "اسم",
      "ar": "وفيات (معدل الوفاة)",
@@ -3232,16 +2663,6 @@
      "s": "pressure-mounted-on-the-government",
      "pron": "ماونت",
      "exar": "الضغط زاد على الحكومة."
-    },
-    {
-     "es": "narrative",
-     "pos": "اسم",
-     "ar": "سرد (رواية)",
-     "ex": "The film tells its narrative through letters.",
-     "a": "narrative",
-     "s": "the-film-tells-its-narrative-through-letters",
-     "pron": "نارَتِڤ",
-     "exar": "الفيلم بيحكي سرده من خلال جوابات."
     },
     {
      "es": "naval",
@@ -3351,16 +2772,6 @@
      "exar": "العادة نشأت في الشمال."
     },
     {
-     "es": "outbreak",
-     "pos": "اسم",
-     "ar": "تفشي",
-     "ex": "An outbreak of flu closed the school.",
-     "a": "outbreak",
-     "s": "an-outbreak-of-flu-closed-the-school",
-     "pron": "أوتبريك",
-     "exar": "تفشي الأنفلونزا قفل المدرسة."
-    },
-    {
      "es": "outlet",
      "pos": "اسم",
      "ar": "منفذ (مخرج)",
@@ -3391,16 +2802,6 @@
      "exar": "مسكت الحجر في كفها."
     },
     {
-     "es": "particle",
-     "pos": "اسم",
-     "ar": "جزيء (ذرة صغيرة)",
-     "ex": "Dust particles filled the air.",
-     "a": "particle",
-     "s": "dust-particles-filled-the-air",
-     "pron": "پارتِكِل",
-     "exar": "جزيئات تراب ملات الهوا."
-    },
-    {
      "es": "pat",
      "pos": "فعل",
      "ar": "يربت",
@@ -3411,16 +2812,6 @@
      "exar": "ربتت الكلب على راسه."
     },
     {
-     "es": "patch",
-     "pos": "اسم",
-     "ar": "رقعة (بقعة)",
-     "ex": "He wore a patch over one eye.",
-     "a": "patch",
-     "s": "he-wore-a-patch-over-one-eye",
-     "pron": "پاتش",
-     "exar": "لبس رقعة على عين واحدة."
-    },
-    {
      "es": "peer",
      "pos": "فعل",
      "ar": "يحدق (ينظر بتمعن)",
@@ -3429,16 +2820,6 @@
      "s": "she-peered-at-the-small-print",
      "pron": "پير",
      "exar": "حدّقت في الخط الصغير."
-    },
-    {
-     "es": "perception",
-     "pos": "اسم",
-     "ar": "إدراك (انطباع)",
-     "ex": "Public perception of the police has changed.",
-     "a": "perception",
-     "s": "public-perception-of-the-police-has-changed",
-     "pron": "پِرسِپشِن",
-     "exar": "انطباع الناس عن الشرطة اتغير."
     },
     {
      "es": "persist",
@@ -3588,16 +2969,6 @@
      "exar": "المنطقة أغلبيتها أرض زراعية."
     },
     {
-     "es": "premium",
-     "pos": "اسم",
-     "ar": "علاوة (سعر أعلى)",
-     "ex": "You pay a premium for the brand.",
-     "a": "premium",
-     "s": "you-pay-a-premium-for-the-brand",
-     "pron": "پريميَم",
-     "exar": "بتدفع سعر أعلى عشان الماركة."
-    },
-    {
      "es": "prescribe",
      "pos": "فعل",
      "ar": "يصف (دواء)",
@@ -3616,16 +2987,6 @@
      "s": "common-sense-finally-prevailed",
      "pron": "پرِڤيل",
      "exar": "في الآخر الحس السليم انتصر."
-    },
-    {
-     "es": "prey",
-     "pos": "اسم",
-     "ar": "فريسة",
-     "ex": "The bird hunts its prey at night.",
-     "a": "prey",
-     "s": "the-bird-hunts-its-prey-at-night",
-     "pron": "پري",
-     "exar": "الطير بيصطاد فريسته بالليل."
     },
     {
      "es": "prime",
@@ -3658,16 +3019,6 @@
      "exar": "الكتاب كان ليه تأثير عميق عليّا."
     },
     {
-     "es": "propaganda",
-     "pos": "اسم",
-     "ar": "دعاية (تضليل)",
-     "ex": "The film was pure propaganda.",
-     "a": "propaganda",
-     "s": "the-film-was-pure-propaganda",
-     "pron": "پرُپَغاندَ",
-     "exar": "الفيلم كان دعاية بحتة."
-    },
-    {
      "es": "prosecute",
      "pos": "فعل",
      "ar": "يقاضي",
@@ -3686,16 +3037,6 @@
      "s": "the-prosecution-called-two-witnesses",
      "pron": "پرُسِكيوشِن",
      "exar": "النيابة نادت شاهدين."
-    },
-    {
-     "es": "prosecutor",
-     "pos": "اسم",
-     "ar": "مدعي عام",
-     "ex": "The prosecutor asked for a longer sentence.",
-     "a": "prosecutor",
-     "s": "the-prosecutor-asked-for-a-longer-sentence",
-     "pron": "پراسيكيوتَر",
-     "exar": "المدعي العام طلب حكم أطول."
     },
     {
      "es": "province",
@@ -3825,16 +3166,6 @@
      "exar": "البحيرة بتتستخدم لصيد ترفيهي."
     },
     {
-     "es": "referendum",
-     "pos": "اسم",
-     "ar": "استفتاء",
-     "ex": "The change was approved in a referendum.",
-     "a": "referendum",
-     "s": "the-change-was-approved-in-a-referendum",
-     "pron": "رِفِرِندَم",
-     "exar": "التغيير اتوافق عليه في استفتاء."
-    },
-    {
      "es": "refine",
      "pos": "فعل",
      "ar": "ينقي (يحسّن)",
@@ -3883,16 +3214,6 @@
      "s": "she-reigned-for-thirty-years",
      "pron": "رين",
      "exar": "حكمت تلاتين سنة."
-    },
-    {
-     "es": "rejection",
-     "pos": "اسم",
-     "ar": "رفض",
-     "ex": "The rejection letter came in June.",
-     "a": "rejection",
-     "s": "the-rejection-letter-came-in-june",
-     "pron": "رِجِكشِن",
-     "exar": "جواب الرفض وصل في يونيو."
     },
     {
      "es": "reliance",
@@ -3972,26 +3293,6 @@
    "desc": "22 كلمة من مستوى C2 بجملة مثال ونطق.",
    "words": [
     {
-     "es": "resignation",
-     "pos": "اسم",
-     "ar": "استقالة",
-     "ex": "Her resignation surprised the board.",
-     "a": "resignation",
-     "s": "her-resignation-surprised-the-board",
-     "pron": "رِزيغنِيشِن",
-     "exar": "استقالتها فاجأت المجلس."
-    },
-    {
-     "es": "resilience",
-     "pos": "اسم",
-     "ar": "مرونة (قدرة على التعافي)",
-     "ex": "The town showed great resilience after the flood.",
-     "a": "resilience",
-     "s": "the-town-showed-great-resilience-after-the-flood",
-     "pron": "رِزيليِنس",
-     "exar": "البلدة ورّت مرونة كبيرة بعد الفيضان."
-    },
-    {
      "es": "resistance",
      "pos": "اسم",
      "ar": "مقاومة",
@@ -4000,16 +3301,6 @@
      "s": "the-plan-met-strong-resistance",
      "pron": "رِزِستَنس",
      "exar": "الخطة قابلت مقاومة قوية."
-    },
-    {
-     "es": "resolution",
-     "pos": "اسم",
-     "ar": "قرار (حل)",
-     "ex": "The council passed a resolution.",
-     "a": "resolution",
-     "s": "the-council-passed-a-resolution",
-     "pron": "رِزُلوشِن",
-     "exar": "المجلس عدّى قرار."
     },
     {
      "es": "restriction",
@@ -4122,16 +3413,6 @@
      "exar": "الحكم رحبوا بيه العيلات."
     },
     {
-     "es": "sanction",
-     "pos": "اسم",
-     "ar": "عقوبة (جزاء)",
-     "ex": "The country faces economic sanctions.",
-     "a": "sanction",
-     "s": "the-country-faces-economic-sanctions",
-     "pron": "سانكشِن",
-     "exar": "البلد بيواجه عقوبات اقتصادية."
-    },
-    {
      "es": "scan",
      "pos": "فعل",
      "ar": "يمسح ضوئيًا",
@@ -4209,16 +3490,6 @@
      "exar": "الشرطة شالت دروع."
     },
     {
-     "es": "sibling",
-     "pos": "اسم",
-     "ar": "أخ أو أخت",
-     "ex": "She has three siblings.",
-     "a": "sibling",
-     "s": "she-has-three-siblings",
-     "pron": "سِب‌لينغ",
-     "exar": "عندها تلات أشقاء."
-    },
-    {
      "es": "sin",
      "pos": "اسم",
      "ar": "ذنب (خطيئة)",
@@ -4227,16 +3498,6 @@
      "s": "he-confessed-his-sins",
      "pron": "سِن",
      "exar": "اعترف بخطاياه."
-    },
-    {
-     "es": "skull",
-     "pos": "اسم",
-     "ar": "جمجمة",
-     "ex": "The helmet protects the skull.",
-     "a": "skull",
-     "s": "the-helmet-protects-the-skull",
-     "pron": "سكَل",
-     "exar": "الخوذة بتحمي الجمجمة."
     },
     {
      "es": "slap",
@@ -4259,36 +3520,6 @@
      "exar": "الفرع اتكسر تحت وزنه."
     },
     {
-     "es": "soar",
-     "pos": "فعل",
-     "ar": "يحلق (يرتفع)",
-     "ex": "Temperatures soared to forty.",
-     "a": "soar",
-     "s": "temperatures-soared-to-forty",
-     "pron": "سور",
-     "exar": "الحرارة طلعت لأربعين."
-    },
-    {
-     "es": "spark",
-     "pos": "اسم",
-     "ar": "شرارة",
-     "ex": "A spark from the wire started the fire.",
-     "a": "spark",
-     "s": "a-spark-from-the-wire-started-the-fire",
-     "pron": "سپارك",
-     "exar": "شرارة من السلك بدأت الحريقة."
-    },
-    {
-     "es": "specimen",
-     "pos": "اسم",
-     "ar": "عينة",
-     "ex": "The specimen was sent to the lab.",
-     "a": "specimen",
-     "s": "the-specimen-was-sent-to-the-lab",
-     "pron": "سپِسِمِن",
-     "exar": "العينة اتبعتت للمعمل."
-    },
-    {
      "es": "spotlight",
      "pos": "اسم",
      "ar": "بقعة ضوء (تركيز)",
@@ -4297,16 +3528,6 @@
      "s": "the-scandal-put-him-in-the-spotlight",
      "pron": "سپوتلايت",
      "exar": "الفضيحة حطته تحت الأضواء."
-    },
-    {
-     "es": "spouse",
-     "pos": "اسم",
-     "ar": "زوج (الزوج أو الزوجة)",
-     "ex": "Your spouse can attend the course.",
-     "a": "spouse",
-     "s": "your-spouse-can-attend-the-course",
-     "pron": "سپاوس",
-     "exar": "زوجك يقدر يحضر الكورس."
     },
     {
      "es": "squad",
@@ -4327,16 +3548,6 @@
      "s": "the-party-changed-its-stance-on-tax",
      "pron": "ستانس",
      "exar": "الحزب غيّر موقفه من الضريبة."
-    },
-    {
-     "es": "stimulus",
-     "pos": "اسم",
-     "ar": "حافز (منبه)",
-     "ex": "The tax cut acted as a stimulus.",
-     "a": "stimulus",
-     "s": "the-tax-cut-acted-as-a-stimulus",
-     "pron": "ستِميُلَس",
-     "exar": "تخفيض الضريبة عمل حافز."
     },
     {
      "es": "strand",
@@ -4426,26 +3637,6 @@
    "desc": "22 كلمة من مستوى C2 بجملة مثال ونطق.",
    "words": [
     {
-     "es": "summit",
-     "pos": "اسم",
-     "ar": "قمة",
-     "ex": "The two leaders met at a summit.",
-     "a": "summit",
-     "s": "the-two-leaders-met-at-a-summit",
-     "pron": "سَمِت",
-     "exar": "القائدين اتقابلوا في قمة."
-    },
-    {
-     "es": "supplement",
-     "pos": "اسم",
-     "ar": "مكمل",
-     "ex": "He takes an iron supplement.",
-     "a": "supplement",
-     "s": "he-takes-an-iron-supplement",
-     "pron": "سَپلِمِنت",
-     "exar": "بياخد مكمل حديد."
-    },
-    {
      "es": "suppress",
      "pos": "فعل",
      "ar": "يقمع (يكبت)",
@@ -4464,16 +3655,6 @@
      "s": "sales-surpassed-our-expectations",
      "pron": "سَرپاس",
      "exar": "المبيعات فاقت توقعاتنا."
-    },
-    {
-     "es": "surplus",
-     "pos": "اسم",
-     "ar": "فائض",
-     "ex": "The farm sells its surplus at the market.",
-     "a": "surplus",
-     "s": "the-farm-sells-its-surplus-at-the-market",
-     "pron": "سِرپلَس",
-     "exar": "المزرعة بتبيع فايزها في السوق."
     },
     {
      "es": "surrender",
@@ -4526,36 +3707,6 @@
      "exar": "عملوا بحث منهجي في المنطقة."
     },
     {
-     "es": "tank",
-     "pos": "اسم",
-     "ar": "خزان (دبابة)",
-     "ex": "The water tank is on the roof.",
-     "a": "tank",
-     "s": "the-water-tank-is-on-the-roof",
-     "pron": "تانك",
-     "exar": "خزان الماية على السطح."
-    },
-    {
-     "es": "taxpayer",
-     "pos": "اسم",
-     "ar": "دافع الضرائب",
-     "ex": "Taxpayers pay for the repairs.",
-     "a": "taxpayer",
-     "s": "taxpayers-pay-for-the-repairs",
-     "pron": "تاكمِيزَر",
-     "exar": "دافعي الضرايب بيدفعوا للإصلاحات."
-    },
-    {
-     "es": "tenant",
-     "pos": "اسم",
-     "ar": "مستأجر",
-     "ex": "The tenant pays rent on the first day.",
-     "a": "tenant",
-     "s": "the-tenant-pays-rent-on-the-first-day",
-     "pron": "تِنَنت",
-     "exar": "المستأجر بيدفع الإيجار أول يوم."
-    },
-    {
      "es": "testify",
      "pos": "فعل",
      "ar": "يشهد",
@@ -4586,26 +3737,6 @@
      "exar": "مشي سنة 2010 ومحدش شافه بعدها."
     },
     {
-     "es": "thread",
-     "pos": "اسم",
-     "ar": "خيط",
-     "ex": "She sewed the button with black thread.",
-     "a": "thread",
-     "s": "she-sewed-the-button-with-black-thread",
-     "pron": "ثرِد",
-     "exar": "خيّطت الزرار بخيط أسود."
-    },
-    {
-     "es": "threshold",
-     "pos": "اسم",
-     "ar": "حد (عتبة)",
-     "ex": "Income above that threshold is taxed.",
-     "a": "threshold",
-     "s": "income-above-that-threshold-is-taxed",
-     "pron": "ثريشهولد",
-     "exar": "الدخل فوق الحد ده بيتحط عليه ضريبة."
-    },
-    {
      "es": "timber",
      "pos": "اسم",
      "ar": "خشب",
@@ -4624,16 +3755,6 @@
      "s": "the-long-walk-tired-the-children",
      "pron": "تايَر",
      "exar": "المشية الطويلة تعّبت العيال."
-    },
-    {
-     "es": "toddler",
-     "pos": "اسم",
-     "ar": "طفل صغير",
-     "ex": "The toddler is learning to walk.",
-     "a": "toddler",
-     "s": "the-toddler-is-learning-to-walk",
-     "pron": "تودلَر",
-     "exar": "الطفل الصغير بيتعلم يمشي."
     },
     {
      "es": "tolerance",
@@ -4701,26 +3822,6 @@
      "s": "put-the-trash-outside",
      "pron": "تراش",
      "exar": "حط الزبالة برّه."
-    },
-    {
-     "es": "trauma",
-     "pos": "اسم",
-     "ar": "صدمة",
-     "ex": "He is still dealing with the trauma.",
-     "a": "trauma",
-     "s": "he-is-still-dealing-with-the-trauma",
-     "pron": "ترومَ",
-     "exar": "لسه بيتعامل مع الصدمة."
-    },
-    {
-     "es": "treaty",
-     "pos": "اسم",
-     "ar": "معاهدة",
-     "ex": "The two countries signed a treaty.",
-     "a": "treaty",
-     "s": "the-two-countries-signed-a-treaty",
-     "pron": "تريتي",
-     "exar": "البلدين وقّعوا معاهدة."
     },
     {
      "es": "tribal",
@@ -4823,16 +3924,6 @@
      "exar": "التطعيم قلل عدد الحالات."
     },
     {
-     "es": "vaccine",
-     "pos": "اسم",
-     "ar": "لقاح",
-     "ex": "The vaccine is given in two doses.",
-     "a": "vaccine",
-     "s": "the-vaccine-is-given-in-two-doses",
-     "pron": "ڤاكسين",
-     "exar": "اللقاح بيتاخد على جرعتين."
-    },
-    {
      "es": "validity",
      "pos": "اسم",
      "ar": "صلاحية",
@@ -4861,16 +3952,6 @@
      "s": "they-had-a-verbal-agreement-only",
      "pron": "ڤِربَل",
      "exar": "كان بينهم اتفاق لفظي بس."
-    },
-    {
-     "es": "verdict",
-     "pos": "اسم",
-     "ar": "حكم (قرار المحكمة)",
-     "ex": "The verdict came after three hours.",
-     "a": "verdict",
-     "s": "the-verdict-came-after-three-hours",
-     "pron": "ڤِردِكت",
-     "exar": "الحكم جه بعد تلات ساعات."
     }
    ]
   },
@@ -4950,26 +4031,6 @@
      "exar": "تعهد إنه مش هيرجع أبدًا."
     },
     {
-     "es": "warehouse",
-     "pos": "اسم",
-     "ar": "مخزن",
-     "ex": "The goods are stored in a warehouse.",
-     "a": "warehouse",
-     "s": "the-goods-are-stored-in-a-warehouse",
-     "pron": "ويرهاوس",
-     "exar": "البضاعة متخزنة في مخزن."
-    },
-    {
-     "es": "weed",
-     "pos": "اسم",
-     "ar": "حشيشة ضارة",
-     "ex": "She pulled the weeds from the garden.",
-     "a": "weed",
-     "s": "she-pulled-the-weeds-from-the-garden",
-     "pron": "ويد",
-     "exar": "شالت الحشيش الضار من الجنينة."
-    },
-    {
      "es": "wholly",
      "pos": "ظرف",
      "ar": "بالكامل",
@@ -4988,26 +4049,6 @@
      "s": "the-wicked-stepmother-appears-in-the-story",
      "pron": "وِكِد",
      "exar": "زوجة الأب الشريرة بتبان في الحكاية."
-    },
-    {
-     "es": "wilderness",
-     "pos": "اسم",
-     "ar": "برية (قفر)",
-     "ex": "They walked for days in the wilderness.",
-     "a": "wilderness",
-     "s": "they-walked-for-days-in-the-wilderness",
-     "pron": "ويلدِرنِس",
-     "exar": "مشوا أيام في البرية."
-    },
-    {
-     "es": "withdrawal",
-     "pos": "اسم",
-     "ar": "سحب (انسحاب)",
-     "ex": "The withdrawal of troops began in March.",
-     "a": "withdrawal",
-     "s": "the-withdrawal-of-troops-began-in-march",
-     "pron": "وِذدروَل",
-     "exar": "انسحاب القوات بدأ في مارس."
     }
    ]
   },
@@ -5127,16 +4168,6 @@
      "s": "the-methodology-is-sound"
     },
     {
-     "es": "reliability",
-     "pron": "رِلايَبِلِتي",
-     "pos": "اسم",
-     "ar": "موثوقية",
-     "ex": "Reliability improves with repeats.",
-     "exar": "الموثوقية بتزيد بالتكرار.",
-     "a": "reliability",
-     "s": "reliability-improves-with-repeats"
-    },
-    {
      "es": "correlation",
      "pron": "كورِلِيشِن",
      "pos": "اسم",
@@ -5202,16 +4233,6 @@
      "exar": "العقد بينص على تاريخ.",
      "a": "stipulate",
      "s": "the-contract-stipulates-a-date"
-    },
-    {
-     "es": "provision",
-     "pron": "پرُڤِژِن",
-     "pos": "اسم",
-     "ar": "بند أو حكم",
-     "ex": "One provision protects the tenant.",
-     "exar": "بند واحد بيحمي المستأجر.",
-     "a": "provision",
-     "s": "one-provision-protects-the-tenant"
     },
     {
      "es": "ordinance",
@@ -6132,26 +5153,6 @@
      "s": "the-puree-is-smooth"
     },
     {
-     "es": "infusion",
-     "pron": "إنفيوژِن",
-     "pos": "اسم",
-     "ar": "نقيع",
-     "ex": "The infusion needs time.",
-     "exar": "النقيع محتاج وقت.",
-     "a": "infusion",
-     "s": "the-infusion-needs-time"
-    },
-    {
-     "es": "seasonal",
-     "pron": "سيزِنَل",
-     "pos": "صفة",
-     "ar": "موسمي",
-     "ex": "Seasonal produce is cheaper.",
-     "exar": "المنتجات الموسمية أرخص.",
-     "a": "seasonal",
-     "s": "seasonal-produce-is-cheaper"
-    },
-    {
      "es": "overcooked",
      "pron": "أوڤَركوكت",
      "pos": "صفة",
@@ -6516,16 +5517,6 @@
      "s": "prices-fluctuate-daily"
     },
     {
-     "es": "deteriorate",
-     "pron": "دِتيريُوريِت",
-     "pos": "فعل",
-     "ar": "يتدهور",
-     "ex": "The road deteriorated fast.",
-     "exar": "الطريق اتدهور بسرعة.",
-     "a": "deteriorate",
-     "s": "the-road-deteriorated-fast"
-    },
-    {
      "es": "halt",
      "pron": "هولت",
      "pos": "فعل",
@@ -6701,16 +5692,6 @@
      "exar": "عضوين اعترضوا.",
      "a": "dissent",
      "s": "two-members-dissented"
-    },
-    {
-     "es": "presume",
-     "pron": "پرِزيوم",
-     "pos": "فعل",
-     "ar": "يفترض",
-     "ex": "I presume you agree.",
-     "exar": "أفترض إنك موافق.",
-     "a": "presume",
-     "s": "i-presume-you-agree"
     }
    ]
   },
@@ -6758,26 +5739,6 @@
      "exar": "اعتذار متأخر وصل.",
      "a": "belated",
      "s": "a-belated-apology-arrived"
-    },
-    {
-     "es": "subsequent",
-     "pron": "سَبسِكوٰنت",
-     "pos": "صفة",
-     "ar": "لاحق",
-     "ex": "Subsequent events proved him right.",
-     "exar": "الأحداث اللاحقة أثبتت إنه صح.",
-     "a": "subsequent",
-     "s": "subsequent-events-proved-him-right"
-    },
-    {
-     "es": "prior",
-     "pron": "پرايَر",
-     "pos": "صفة",
-     "ar": "سابق",
-     "ex": "Prior approval is needed.",
-     "exar": "موافقة سابقة مطلوبة.",
-     "a": "prior",
-     "s": "prior-approval-is-needed"
     },
     {
      "es": "simultaneous",
@@ -6848,16 +5809,6 @@
      "exar": "نهاية مفاجئة لخبطتنا.",
      "a": "abrupt",
      "s": "an-abrupt-end-confused-us"
-    },
-    {
-     "es": "gradual",
-     "pron": "گراجُوَل",
-     "pos": "صفة",
-     "ar": "تدريجي",
-     "ex": "A gradual recovery followed.",
-     "exar": "تعافي تدريجي جه بعد كده.",
-     "a": "gradual",
-     "s": "a-gradual-recovery-followed"
     },
     {
      "es": "eventual",
@@ -6945,16 +5896,6 @@
      "exar": "الفرق عايزة استقلالية أكتر.",
      "a": "autonomy",
      "s": "teams-want-more-autonomy"
-    },
-    {
-     "es": "competence",
-     "pron": "كومپِتِنس",
-     "pos": "اسم",
-     "ar": "كفاءة",
-     "ex": "Competence beats seniority.",
-     "exar": "الكفاءة أهم من الأقدمية.",
-     "a": "competence",
-     "s": "competence-beats-seniority"
     },
     {
      "es": "discrepancy",
@@ -7478,16 +6419,6 @@
      "s": "the-insurgency-spread-inland"
     },
     {
-     "es": "rebellion",
-     "pron": "رِبِليَن",
-     "pos": "اسم",
-     "ar": "ثورة",
-     "ex": "The rebellion was crushed.",
-     "exar": "الثورة اتحطمت.",
-     "a": "rebellion",
-     "s": "the-rebellion-was-crushed"
-    },
-    {
      "es": "upheaval",
      "pron": "أپهيڤَل",
      "pos": "اسم",
@@ -7675,16 +6606,6 @@
      "s": "a-minimalist-set-works-better"
     },
     {
-     "es": "abstract",
-     "pron": "أبستراكت",
-     "pos": "صفة",
-     "ar": "تجريدي",
-     "ex": "Abstract shapes fill the canvas.",
-     "exar": "أشكال تجريدية بتملا اللوحة.",
-     "a": "abstract",
-     "s": "abstract-shapes-fill-the-canvas"
-    },
-    {
      "es": "figurative",
      "pron": "فِگيُرَتِڤ",
      "pos": "صفة",
@@ -7870,16 +6791,6 @@
      "exar": "مرض تنكسي بيتقدم ببطء.",
      "a": "degenerative",
      "s": "a-degenerative-disease-progresses-slowly"
-    },
-    {
-     "es": "therapeutic",
-     "pron": "ثِرَپيوتِك",
-     "pos": "صفة",
-     "ar": "علاجي",
-     "ex": "Therapeutic doses are small.",
-     "exar": "الجرعات العلاجية صغيرة.",
-     "a": "therapeutic",
-     "s": "therapeutic-doses-are-small"
     },
     {
      "es": "holistic",
@@ -8109,16 +7020,6 @@
      "s": "depreciation-hit-the-accounts"
     },
     {
-     "es": "appreciation",
-     "pron": "أپريشِيِيشِن",
-     "pos": "اسم",
-     "ar": "ارتفاع قيمة",
-     "ex": "Currency appreciation hurt exports.",
-     "exar": "ارتفاع العملة ضرب التصدير.",
-     "a": "appreciation",
-     "s": "currency-appreciation-hurt-exports"
-    },
-    {
      "es": "valuation",
      "pron": "ڤاليُويشِن",
      "pos": "اسم",
@@ -8137,16 +7038,6 @@
      "exar": "شراء مضارب رفع الأسعار.",
      "a": "speculative",
      "s": "speculative-buying-raised-prices"
-    },
-    {
-     "es": "capital",
-     "pron": "كاپِتَل",
-     "pos": "اسم",
-     "ar": "رأس مال",
-     "ex": "Capital is scarce now.",
-     "exar": "رأس المال نادر دلوقتي.",
-     "a": "capital",
-     "s": "capital-is-scarce-now"
     },
     {
      "es": "solvency",
@@ -8194,16 +7085,6 @@
      "exar": "الحفظ الآلي بيتبخر بسرعة.",
      "a": "rote",
      "s": "rote-learning-fades-fast"
-    },
-    {
-     "es": "aptitude",
-     "pron": "أپتِتيود",
-     "pos": "اسم",
-     "ar": "استعداد",
-     "ex": "He shows aptitude for numbers.",
-     "exar": "عنده استعداد للأرقام.",
-     "a": "aptitude",
-     "s": "he-shows-aptitude-for-numbers"
     },
     {
      "es": "recall",
@@ -8286,16 +7167,6 @@
      "s": "cramming-fails-long-term"
     },
     {
-     "es": "revise",
-     "pron": "رِڤايز",
-     "pos": "فعل",
-     "ar": "يراجع",
-     "ex": "Revise the notes weekly.",
-     "exar": "راجع الملاحظات أسبوعيًا.",
-     "a": "revise",
-     "s": "revise-the-notes-weekly"
-    },
-    {
      "es": "plagiarise",
      "pron": "پليجَرايز",
      "pos": "فعل",
@@ -8353,16 +7224,6 @@
      "s": "policy-marginalised-migrants"
     },
     {
-     "es": "integrate",
-     "pron": "إنتِگريت",
-     "pos": "فعل",
-     "ar": "يدمج",
-     "ex": "Schools integrate newcomers.",
-     "exar": "المدارس بتدمج القادمين.",
-     "a": "integrate",
-     "s": "schools-integrate-newcomers"
-    },
-    {
      "es": "assimilate",
      "pron": "أسِمِلِيت",
      "pos": "فعل",
@@ -8383,16 +7244,6 @@
      "s": "some-employers-still-discriminate"
     },
     {
-     "es": "prejudice",
-     "pron": "پرِجُدِس",
-     "pos": "اسم",
-     "ar": "تحامل",
-     "ex": "Prejudice survives quietly.",
-     "exar": "التحامل بيفضل بهدوء.",
-     "a": "prejudice",
-     "s": "prejudice-survives-quietly"
-    },
-    {
      "es": "stigma",
      "pron": "ستِگمَ",
      "pos": "اسم",
@@ -8403,16 +7254,6 @@
      "s": "stigma-delays-treatment"
     },
     {
-     "es": "stereotype",
-     "pron": "ستيريُوتايپ",
-     "pos": "اسم",
-     "ar": "صورة نمطية",
-     "ex": "The stereotype ignores variation.",
-     "exar": "الصورة النمطية بتتجاهل الاختلاف.",
-     "a": "stereotype",
-     "s": "the-stereotype-ignores-variation"
-    },
-    {
      "es": "taboo",
      "pron": "تابو",
      "pos": "اسم",
@@ -8421,26 +7262,6 @@
      "exar": "الموضوع لسه محرم.",
      "a": "taboo",
      "s": "the-topic-stays-taboo"
-    },
-    {
-     "es": "norm",
-     "pron": "نورم",
-     "pos": "اسم",
-     "ar": "معيار سلوكي",
-     "ex": "Social norms shift slowly.",
-     "exar": "المعايير الاجتماعية بتتغير ببطء.",
-     "a": "norm",
-     "s": "social-norms-shift-slowly"
-    },
-    {
-     "es": "solidarity",
-     "pron": "سولِدارِتي",
-     "pos": "اسم",
-     "ar": "تضامن",
-     "ex": "Solidarity funded the strike.",
-     "exar": "التضامن مول الإضراب.",
-     "a": "solidarity",
-     "s": "solidarity-funded-the-strike"
     },
     {
      "es": "altruism",
@@ -8508,16 +7329,6 @@
      "exar": "الأثر ضئيل جدًا.",
      "a": "negligible",
      "s": "the-effect-is-negligible"
-    },
-    {
-     "es": "substantial",
-     "pron": "سَبستانشَل",
-     "pos": "صفة",
-     "ar": "جوهري",
-     "ex": "A substantial rise followed.",
-     "exar": "ارتفاع جوهري جه بعد كده.",
-     "a": "substantial",
-     "s": "a-substantial-rise-followed"
     },
     {
      "es": "incremental",
@@ -9158,16 +7969,6 @@
      "s": "mitigation-costs-less-than-repair"
     },
     {
-     "es": "adaptation",
-     "pron": "أداپتِيشِن",
-     "pos": "اسم",
-     "ar": "تكيّف",
-     "ex": "Adaptation is now urgent.",
-     "exar": "التكيّف بقى عاجل.",
-     "a": "adaptation",
-     "s": "adaptation-is-now-urgent"
-    },
-    {
      "es": "sequestration",
      "pron": "سيكوِسترِيشِن",
      "pos": "اسم",
@@ -9335,16 +8136,6 @@
      "s": "scalability-decides-the-cost"
     },
     {
-     "es": "redundancy",
-     "pron": "رِدَندِنسي",
-     "pos": "اسم",
-     "ar": "تعدد احتياطي",
-     "ex": "Redundancy keeps the service up.",
-     "exar": "التعدد الاحتياطي بيخلي الخدمة شغالة.",
-     "a": "redundancy",
-     "s": "redundancy-keeps-the-service-up"
-    },
-    {
      "es": "throughput",
      "pron": "ثروٰپوت",
      "pos": "اسم",
@@ -9405,16 +8196,6 @@
      "s": "debug-it-before-release"
     },
     {
-     "es": "compile",
-     "pron": "كومپايل",
-     "pos": "فعل",
-     "ar": "يجمّع كودًا",
-     "ex": "Compile the code first.",
-     "exar": "جمّع الكود الأول.",
-     "a": "compile",
-     "s": "compile-the-code-first"
-    },
-    {
      "es": "cache",
      "pron": "كاش",
      "pos": "اسم",
@@ -9443,16 +8224,6 @@
      "exar": "المجموعة بتشيل الحمل.",
      "a": "cluster",
      "s": "the-cluster-handles-the-load"
-    },
-    {
-     "es": "token",
-     "pron": "توكِن",
-     "pos": "اسم",
-     "ar": "رمز دخول",
-     "ex": "The token expired.",
-     "exar": "الرمز انتهى.",
-     "a": "token",
-     "s": "the-token-expired"
     },
     {
      "es": "sandbox",
@@ -9522,16 +8293,6 @@
      "s": "deglaze-the-pan-with-stock"
     },
     {
-     "es": "fold",
-     "pron": "فولد",
-     "pos": "فعل",
-     "ar": "يقلب برفق",
-     "ex": "Fold the cream in gently.",
-     "exar": "قلب الكريمة بلطف.",
-     "a": "fold",
-     "s": "fold-the-cream-in-gently"
-    },
-    {
      "es": "sift",
      "pron": "سِفت",
      "pos": "فعل",
@@ -9550,16 +8311,6 @@
      "exar": "غمس السمك في الدقيق.",
      "a": "dredge",
      "s": "dredge-the-fish-in-flour"
-    },
-    {
-     "es": "reduce",
-     "pron": "رِديوس",
-     "pos": "فعل",
-     "ar": "يقلل بالتبخير",
-     "ex": "Reduce the sauce by half.",
-     "exar": "قلل الصوص للنص.",
-     "a": "reduce",
-     "s": "reduce-the-sauce-by-half"
     },
     {
      "es": "season",
@@ -9588,16 +8339,6 @@
    "title": "سفر متقدم C2",
    "desc": "كلمات الرحلات الطويلة.",
    "words": [
-    {
-     "es": "expedition",
-     "pron": "إكسپِدِشِن",
-     "pos": "اسم",
-     "ar": "بعثة",
-     "ex": "The expedition lasted six weeks.",
-     "exar": "البعثة استمرت ست أسابيع.",
-     "a": "expedition",
-     "s": "the-expedition-lasted-six-weeks"
-    },
     {
      "es": "sojourn",
      "pron": "سوژِرن",
@@ -9756,16 +8497,6 @@
      "s": "guardianship-passed-to-an-aunt"
     },
     {
-     "es": "widow",
-     "pron": "ويدو",
-     "pos": "اسم",
-     "ar": "أرملة",
-     "ex": "The widow runs the shop.",
-     "exar": "الأرملة بتدير المحل.",
-     "a": "widow",
-     "s": "the-widow-runs-the-shop"
-    },
-    {
      "es": "widower",
      "pron": "ويدُوَر",
      "pos": "اسم",
@@ -9784,16 +8515,6 @@
      "exar": "ابن زوجة انضم للعيلة.",
      "a": "stepchild",
      "s": "a-stepchild-joined-the-family"
-    },
-    {
-     "es": "adoption",
-     "pron": "أدوپشِن",
-     "pos": "اسم",
-     "ar": "تبنٍ",
-     "ex": "Adoption takes two years.",
-     "exar": "التبني بياخد سنتين.",
-     "a": "adoption",
-     "s": "adoption-takes-two-years"
     },
     {
      "es": "reconcile",
@@ -9963,16 +8684,6 @@
      "s": "reassess-the-plan-in-spring"
     },
     {
-     "es": "differentiate",
-     "pron": "دِفِرِنشيِيت",
-     "pos": "فعل",
-     "ar": "يفرّق",
-     "ex": "Differentiate between cause and effect.",
-     "exar": "فرق بين السبب والنتيجة.",
-     "a": "differentiate",
-     "s": "differentiate-between-cause-and-effect"
-    },
-    {
      "es": "rationalise",
      "pron": "راشِنَلايز",
      "pos": "فعل",
@@ -10060,26 +8771,6 @@
      "s": "arguably-the-best-year-yet"
     },
     {
-     "es": "seemingly",
-     "pron": "سيمينغلي",
-     "pos": "ظرف",
-     "ar": "على ما يبدو",
-     "ex": "A seemingly small error spread.",
-     "exar": "غلط صغير على ما يبدو انتشر.",
-     "a": "seemingly",
-     "s": "a-seemingly-small-error-spread"
-    },
-    {
-     "es": "notably",
-     "pron": "نوتَبلي",
-     "pos": "ظرف",
-     "ar": "بوجه خاص",
-     "ex": "Notably, prices stayed flat.",
-     "exar": "بوجه خاص، الأسعار فضلت ثابتة.",
-     "a": "notably",
-     "s": "notably-prices-stayed-flat"
-    },
-    {
      "es": "markedly",
      "pron": "ماركِدلي",
      "pos": "ظرف",
@@ -10148,16 +8839,6 @@
      "exar": "المنطقة مروية بوفرة.",
      "a": "abundantly",
      "s": "the-region-is-abundantly-watered"
-    },
-    {
-     "es": "precisely",
-     "pron": "پرِسايسلي",
-     "pos": "ظرف",
-     "ar": "بدقة تامة",
-     "ex": "That is precisely the issue.",
-     "exar": "دي بالظبط المشكلة.",
-     "a": "precisely",
-     "s": "that-is-precisely-the-issue"
     },
     {
      "es": "virtually",
@@ -10237,16 +8918,6 @@
      "s": "the-cleaver-needs-sharpening"
     },
     {
-     "es": "mortar",
-     "pron": "مورتَر",
-     "pos": "اسم",
-     "ar": "هاون",
-     "ex": "Grind the spice in a mortar.",
-     "exar": "اطحن التوابل في الهاون.",
-     "a": "mortar",
-     "s": "grind-the-spice-in-a-mortar"
-    },
-    {
      "es": "pestle",
      "pron": "پِستِل",
      "pos": "اسم",
@@ -10295,16 +8966,6 @@
      "exar": "التتبيلة محتاجة حامض.",
      "a": "marinade",
      "s": "the-marinade-needs-acid"
-    },
-    {
-     "es": "stock",
-     "pron": "ستوك",
-     "pos": "اسم",
-     "ar": "مرقة أساس",
-     "ex": "The stock simmers all day.",
-     "exar": "المرقة بتطبخ طول اليوم.",
-     "a": "stock",
-     "s": "the-stock-simmers-all-day"
     },
     {
      "es": "roux",
@@ -10382,16 +9043,6 @@
      "exar": "الحوليات محتاجة زرع كل سنة.",
      "a": "annual",
      "s": "annuals-need-replanting-yearly"
-    },
-    {
-     "es": "bulb",
-     "pron": "بَلب",
-     "pos": "اسم",
-     "ar": "بصلة نبات",
-     "ex": "Plant the bulbs in autumn.",
-     "exar": "ازرع البصيلات في الخريف.",
-     "a": "bulb",
-     "s": "plant-the-bulbs-in-autumn"
     },
     {
      "es": "cutting",
@@ -10549,16 +9200,6 @@
      "exar": "الإزميل تلم.",
      "a": "chisel",
      "s": "the-chisel-is-blunt"
-    },
-    {
-     "es": "plane",
-     "pron": "پلين",
-     "pos": "اسم",
-     "ar": "مسحجة",
-     "ex": "The plane smooths the board.",
-     "exar": "المسحجة بتنعّم اللوح.",
-     "a": "plane",
-     "s": "the-plane-smooths-the-board"
     },
     {
      "es": "lathe",
@@ -10845,16 +9486,6 @@
      "s": "the-covenant-limits-borrowing"
     },
     {
-     "es": "portfolio",
-     "pron": "پورت‌فوليُو",
-     "pos": "اسم",
-     "ar": "محفظة استثمار",
-     "ex": "The portfolio is diversified.",
-     "exar": "المحفظة متنوعة.",
-     "a": "portfolio",
-     "s": "the-portfolio-is-diversified"
-    },
-    {
      "es": "maturity",
      "pron": "مِتشُورِتي",
      "pos": "اسم",
@@ -11010,16 +9641,6 @@
      "exar": "العرض ملزم بعد التوقيع.",
      "a": "binding",
      "s": "the-offer-is-binding-once-signed"
-    },
-    {
-     "es": "counterpart",
-     "pron": "كاونتَرپارت",
-     "pos": "اسم",
-     "ar": "نسخة موازية",
-     "ex": "Each party keeps a counterpart.",
-     "exar": "كل طرف بيحتفظ بنسخة موازية.",
-     "a": "counterpart",
-     "s": "each-party-keeps-a-counterpart"
     },
     {
      "es": "therein",
@@ -11567,36 +10188,6 @@
      "s": "she-sings-an-octave-higher"
     },
     {
-     "es": "interval",
-     "pron": "إنتِرڤَل",
-     "pos": "اسم",
-     "ar": "مسافة موسيقية",
-     "ex": "The interval is a fifth.",
-     "exar": "المسافة خامسة.",
-     "a": "interval",
-     "s": "the-interval-is-a-fifth"
-    },
-    {
-     "es": "scale",
-     "pron": "سكيل",
-     "pos": "اسم",
-     "ar": "سلم موسيقي",
-     "ex": "The scale is minor.",
-     "exar": "السلم صغير.",
-     "a": "scale",
-     "s": "the-scale-is-minor"
-    },
-    {
-     "es": "key",
-     "pron": "كي",
-     "pos": "اسم",
-     "ar": "مقام",
-     "ex": "The piece changes key twice.",
-     "exar": "القطعة بتغير المقام مرتين.",
-     "a": "key",
-     "s": "the-piece-changes-key-twice"
-    },
-    {
      "es": "modulation",
      "pron": "موديُولِيشِن",
      "pos": "اسم",
@@ -11714,16 +10305,6 @@
      "s": "the-storyboard-guides-the-shoot"
     },
     {
-     "es": "location",
-     "pron": "لوكيشِن",
-     "pos": "اسم",
-     "ar": "موقع تصوير",
-     "ex": "The location cost a fortune.",
-     "exar": "موقع التصوير كلّف كتير.",
-     "a": "location",
-     "s": "the-location-cost-a-fortune"
-    },
-    {
      "es": "gaffer",
      "pron": "گافَر",
      "pos": "اسم",
@@ -11811,16 +10392,6 @@
    "desc": "كلمات التصوير الاحترافي.",
    "words": [
     {
-     "es": "bracket",
-     "pron": "براكِت",
-     "pos": "اسم",
-     "ar": "تصوير متعدد التعريض",
-     "ex": "Bracket the shot for safety.",
-     "exar": "صور بتعريضات متعددة للأمان.",
-     "a": "bracket",
-     "s": "bracket-the-shot-for-safety"
-    },
-    {
      "es": "histogram",
      "pron": "هِستُگرام",
      "pos": "اسم",
@@ -11829,26 +10400,6 @@
      "exar": "المدرج بيوضح قطع الإضاءة.",
      "a": "histogram",
      "s": "the-histogram-shows-clipping"
-    },
-    {
-     "es": "raw",
-     "pron": "رو",
-     "pos": "صفة",
-     "ar": "ملف خام",
-     "ex": "Shoot in raw format.",
-     "exar": "صور بصيغة خام.",
-     "a": "raw",
-     "s": "shoot-in-raw-format"
-    },
-    {
-     "es": "perspective",
-     "pron": "پِرسپِكتِڤ",
-     "pos": "اسم",
-     "ar": "منظور",
-     "ex": "The perspective feels flat.",
-     "exar": "المنظور حاسس مسطح.",
-     "a": "perspective",
-     "s": "the-perspective-feels-flat"
     },
     {
      "es": "silhouette",
@@ -11918,16 +10469,6 @@
    "desc": "كلمات الأداء الرياضي.",
    "words": [
     {
-     "es": "endurance",
-     "pron": "إنديورَنس",
-     "pos": "اسم",
-     "ar": "تحمل طويل",
-     "ex": "Endurance separates the winners.",
-     "exar": "التحمل بيفرق الفايزين.",
-     "a": "endurance",
-     "s": "endurance-separates-the-winners"
-    },
-    {
      "es": "sprint",
      "pron": "سپرِنت",
      "pos": "اسم",
@@ -11938,16 +10479,6 @@
      "s": "the-final-sprint-decided-it"
     },
     {
-     "es": "tactic",
-     "pron": "تاكتیك",
-     "pos": "اسم",
-     "ar": "خطة لعب",
-     "ex": "The tactic backfired.",
-     "exar": "الخطة ارتدت عليهم.",
-     "a": "tactic",
-     "s": "the-tactic-backfired"
-    },
-    {
      "es": "offside",
      "pron": "أوفسايد",
      "pos": "اسم",
@@ -11956,26 +10487,6 @@
      "exar": "التسلل ألغى الجون.",
      "a": "offside",
      "s": "offside-cancelled-the-goal"
-    },
-    {
-     "es": "penalty",
-     "pron": "پِنَلتي",
-     "pos": "اسم",
-     "ar": "ضربة جزاء",
-     "ex": "The penalty hit the post.",
-     "exar": "ضربة الجزاء خبطت القايم.",
-     "a": "penalty",
-     "s": "the-penalty-hit-the-post"
-    },
-    {
-     "es": "substitution",
-     "pron": "سَبستِتشُوشِن",
-     "pos": "اسم",
-     "ar": "تبديل لاعب",
-     "ex": "A late substitution worked.",
-     "exar": "تبديل متأخر نجح.",
-     "a": "substitution",
-     "s": "a-late-substitution-worked"
     },
     {
      "es": "foul",
@@ -11996,16 +10507,6 @@
      "exar": "الرشاقة مهمة في التنس.",
      "a": "agility",
      "s": "agility-matters-in-tennis"
-    },
-    {
-     "es": "technique",
-     "pron": "تِكنيك",
-     "pos": "اسم",
-     "ar": "أداء فني",
-     "ex": "His technique is flawless.",
-     "exar": "أداؤه الفني بلا عيب.",
-     "a": "technique",
-     "s": "his-technique-is-flawless"
     }
    ]
   },
@@ -12043,16 +10544,6 @@
      "exar": "التمويه بيخفي البرص.",
      "a": "camouflage",
      "s": "camouflage-hides-the-lizard"
-    },
-    {
-     "es": "territory",
-     "pron": "تِرتوري",
-     "pos": "اسم",
-     "ar": "منطقة نفوذ",
-     "ex": "The male guards his territory.",
-     "exar": "الذكر بيحمي منطقته.",
-     "a": "territory",
-     "s": "the-male-guards-his-territory"
     },
     {
      "es": "forage",
@@ -12259,16 +10750,6 @@
      "s": "isobars-crowd-near-the-storm"
     },
     {
-     "es": "front",
-     "pron": "فرَنت",
-     "pos": "اسم",
-     "ar": "جبهة هوائية",
-     "ex": "A cold front brings rain.",
-     "exar": "الجبهة الباردة بتجيب مطر.",
-     "a": "front",
-     "s": "a-cold-front-brings-rain"
-    },
-    {
      "es": "barometric",
      "pron": "بارومِترِك",
      "pos": "صفة",
@@ -12396,16 +10877,6 @@
      "s": "the-interchange-connects-two-lines"
     },
     {
-     "es": "corridor",
-     "pron": "كوريدور",
-     "pos": "اسم",
-     "ar": "ممر نقل",
-     "ex": "A bus corridor cuts the centre.",
-     "exar": "ممر أتوبيسات بيقطع الوسط.",
-     "a": "corridor",
-     "s": "a-bus-corridor-cuts-the-centre"
-    },
-    {
      "es": "feeder",
      "pron": "فيدَر",
      "pos": "صفة",
@@ -12434,16 +10905,6 @@
      "exar": "التحول بين الوسايل بيفضل القطارات.",
      "a": "modal",
      "s": "modal-shift-favours-trains"
-    },
-    {
-     "es": "toll",
-     "pron": "تول",
-     "pos": "اسم",
-     "ar": "رسم مرور",
-     "ex": "The toll doubled this year.",
-     "exar": "رسم المرور اتضاعف السنة دي.",
-     "a": "toll",
-     "s": "the-toll-doubled-this-year"
     },
     {
      "es": "bypass",
@@ -12521,16 +10982,6 @@
      "exar": "تعميم راح لكل الموظفين.",
      "a": "circular",
      "s": "a-circular-went-to-all-staff"
-    },
-    {
-     "es": "minute",
-     "pron": "مِنِت",
-     "pos": "اسم",
-     "ar": "محضر",
-     "ex": "The minutes were approved.",
-     "exar": "المحضر اتوافق عليه.",
-     "a": "minute",
-     "s": "the-minutes-were-approved"
     },
     {
      "es": "appendix",
@@ -12708,16 +11159,6 @@
      "exar": "الدليل فيه كل المقررات.",
      "a": "prospectus",
      "s": "the-prospectus-lists-all-courses"
-    },
-    {
-     "es": "examination",
-     "pron": "إگزَمِنِيشِن",
-     "pos": "اسم",
-     "ar": "امتحان رسمي",
-     "ex": "The examination is oral.",
-     "exar": "الامتحان شفوي.",
-     "a": "examination",
-     "s": "the-examination-is-oral"
     },
     {
      "es": "moderation",
@@ -12902,16 +11343,6 @@
      "exar": "هو انتصر للإصلاح.",
      "a": "champion",
      "s": "he-championed-the-reform"
-    },
-    {
-     "es": "oppose",
-     "pron": "أپوز",
-     "pos": "فعل",
-     "ar": "يعارض",
-     "ex": "Residents oppose the tower.",
-     "exar": "السكان بيعارضوا البرج.",
-     "a": "oppose",
-     "s": "residents-oppose-the-tower"
     },
     {
      "es": "denigrate",
@@ -13168,16 +11599,6 @@
      "s": "they-reclaimed-the-marsh"
     },
     {
-     "es": "restore",
-     "pron": "رِستور",
-     "pos": "فعل",
-     "ar": "يعيد تأهيل",
-     "ex": "They restored the wetland.",
-     "exar": "هم أعادوا تأهيل الأرض الرطبة.",
-     "a": "restore",
-     "s": "they-restored-the-wetland"
-    },
-    {
      "es": "depredation",
      "pron": "دِپرِديشِن",
      "pos": "اسم",
@@ -13419,16 +11840,6 @@
    "desc": "كلمات المواسير.",
    "words": [
     {
-     "es": "pipe",
-     "pron": "پايپ",
-     "pos": "اسم",
-     "ar": "ماسورة",
-     "ex": "The pipe burst at night.",
-     "exar": "الماسورة فرقعت بالليل.",
-     "a": "pipe",
-     "s": "the-pipe-burst-at-night"
-    },
-    {
      "es": "valve",
      "pron": "ڤالڤ",
      "pos": "اسم",
@@ -13447,16 +11858,6 @@
      "exar": "السيفون كسر الختم.",
      "a": "siphon",
      "s": "the-siphon-broke-the-seal"
-    },
-    {
-     "es": "trap",
-     "pron": "تراپ",
-     "pos": "اسم",
-     "ar": "مصيدة روائح",
-     "ex": "The trap dried out.",
-     "exar": "مصيدة الروائح نشفت.",
-     "a": "trap",
-     "s": "the-trap-dried-out"
     },
     {
      "es": "sealant",
@@ -13545,16 +11946,6 @@
    "title": "الكهرباء C2",
    "desc": "كلمات الدوائر الكهربية.",
    "words": [
-    {
-     "es": "conductor",
-     "pron": "كوندَكتَر",
-     "pos": "اسم",
-     "ar": "موصل",
-     "ex": "Copper is a good conductor.",
-     "exar": "النحاس موصل كويس.",
-     "a": "conductor",
-     "s": "copper-is-a-good-conductor"
-    },
     {
      "es": "insulator",
      "pron": "إنسُليتَر",
@@ -13800,16 +12191,6 @@
      "s": "laminated-dough-makes-croissants"
     },
     {
-     "es": "filling",
-     "pron": "فيلينغ",
-     "pos": "اسم",
-     "ar": "حشوة",
-     "ex": "The filling is too sweet.",
-     "exar": "الحشوة حلوة زيادة.",
-     "a": "filling",
-     "s": "the-filling-is-too-sweet"
-    },
-    {
      "es": "icing",
      "pron": "آيسينغ",
      "pos": "اسم",
@@ -13944,16 +12325,6 @@
      "s": "the-van-skidded-on-ice"
     },
     {
-     "es": "hazard",
-     "pron": "هازَرد",
-     "pos": "اسم",
-     "ar": "خطر على الطريق",
-     "ex": "Hazard lights flashed.",
-     "exar": "أنوار الخطر نورت.",
-     "a": "hazard",
-     "s": "hazard-lights-flashed"
-    },
-    {
      "es": "merging",
      "pron": "مِرجينغ",
      "pos": "اسم",
@@ -13962,16 +12333,6 @@
      "exar": "الدخول للمسار محتاج حذر.",
      "a": "merging",
      "s": "merging-needs-care"
-    },
-    {
-     "es": "signpost",
-     "pron": "سايْنپوست",
-     "pos": "اسم",
-     "ar": "لافتة إرشاد",
-     "ex": "The signpost is missing.",
-     "exar": "اللافتة ناقصة.",
-     "a": "signpost",
-     "s": "the-signpost-is-missing"
     }
    ]
   },
@@ -14031,16 +12392,6 @@
      "s": "sharpen-the-blade-first"
     },
     {
-     "es": "strip",
-     "pron": "سترِپ",
-     "pos": "فعل",
-     "ar": "يفكك",
-     "ex": "Strip the old paint.",
-     "exar": "فكك الدهان القديم.",
-     "a": "strip",
-     "s": "strip-the-old-paint"
-    },
-    {
      "es": "dismantle",
      "pron": "دِسمَنتَل",
      "pos": "فعل",
@@ -14049,16 +12400,6 @@
      "exar": "فكك الإطار بحذر.",
      "a": "dismantle",
      "s": "dismantle-the-frame-carefully"
-    },
-    {
-     "es": "replace",
-     "pron": "رِپليس",
-     "pos": "فعل",
-     "ar": "يستبدل",
-     "ex": "Replace the worn seal.",
-     "exar": "استبدل الجوان المتآكل.",
-     "a": "replace",
-     "s": "replace-the-worn-seal"
     },
     {
      "es": "tweak",
@@ -14096,16 +12437,6 @@
      "exar": "تهيئة الغرفة بتبدأ سبعة.",
      "a": "turndown",
      "s": "turndown-starts-at-seven"
-    },
-    {
-     "es": "tariff",
-     "pron": "تارِف",
-     "pos": "اسم",
-     "ar": "قائمة أسعار",
-     "ex": "The tariff rises in season.",
-     "exar": "قايمة الأسعار بتزيد في الموسم.",
-     "a": "tariff",
-     "s": "the-tariff-rises-in-season"
     },
     {
      "es": "overbook",
@@ -14220,16 +12551,6 @@
      "exar": "تقديم الطبق محتاج مهارة.",
      "a": "plating",
      "s": "plating-takes-real-skill"
-    },
-    {
-     "es": "turnover",
-     "pron": "تِرنوڤَر",
-     "pos": "اسم",
-     "ar": "سرعة دوران الترابيزة",
-     "ex": "Table turnover matters at lunch.",
-     "exar": "سرعة دوران الترابيزة مهمة في الغدا.",
-     "a": "turnover",
-     "s": "table-turnover-matters-at-lunch"
     },
     {
      "es": "cover",
@@ -14391,16 +12712,6 @@
      "exar": "التثبيت بيمسك القطعة.",
      "a": "jig",
      "s": "the-jig-holds-the-part"
-    },
-    {
-     "es": "mould",
-     "pron": "مولد",
-     "pos": "اسم",
-     "ar": "قالب صب",
-     "ex": "The mould cracked.",
-     "exar": "القالب اتشقق.",
-     "a": "mould",
-     "s": "the-mould-cracked"
     },
     {
      "es": "extrusion",
@@ -14849,16 +13160,6 @@
    "desc": "كلمات التطور.",
    "words": [
     {
-     "es": "attachment",
-     "pron": "أتاتشمِنت",
-     "pos": "اسم",
-     "ar": "تعلق عاطفي",
-     "ex": "Secure attachment predicts confidence.",
-     "exar": "التعلق الآمن بيتنبأ بالثقة.",
-     "a": "attachment",
-     "s": "secure-attachment-predicts-confidence"
-    },
-    {
      "es": "coordination",
      "pron": "كوٓوردِنِيشِن",
      "pos": "اسم",
@@ -14867,16 +13168,6 @@
      "exar": "التناسق بيتحسن باللعب.",
      "a": "coordination",
      "s": "coordination-improves-with-play"
-    },
-    {
-     "es": "speech",
-     "pron": "سپيتش",
-     "pos": "اسم",
-     "ar": "نطق وكلام",
-     "ex": "Speech therapy helped early.",
-     "exar": "علاج النطق ساعد بدري.",
-     "a": "speech",
-     "s": "speech-therapy-helped-early"
     }
    ]
   },
@@ -14924,16 +13215,6 @@
      "exar": "المعيار فيه أربع مستويات.",
      "a": "rubric",
      "s": "the-rubric-lists-four-levels"
-    },
-    {
-     "es": "engagement",
-     "pron": "إنگيج‌مِنت",
-     "pos": "اسم",
-     "ar": "تفاعل",
-     "ex": "Engagement drops after lunch.",
-     "exar": "التفاعل بيقل بعد الغدا.",
-     "a": "engagement",
-     "s": "engagement-drops-after-lunch"
     }
    ]
   },
@@ -15105,26 +13386,6 @@
      "exar": "الوسيط أقل من المتوسط.",
      "a": "median",
      "s": "the-median-is-lower-than-the-mean"
-    },
-    {
-     "es": "distribution",
-     "pron": "دِستربيُوشِن",
-     "pos": "اسم",
-     "ar": "توزيع إحصائي",
-     "ex": "The distribution is skewed.",
-     "exar": "التوزيع مايل.",
-     "a": "distribution",
-     "s": "the-distribution-is-skewed"
-    },
-    {
-     "es": "significance",
-     "pron": "سيگنِفِكِنس",
-     "pos": "اسم",
-     "ar": "دلالة إحصائية",
-     "ex": "Statistical significance is marginal.",
-     "exar": "الدلالة الإحصائية حدية.",
-     "a": "significance",
-     "s": "statistical-significance-is-marginal"
     }
    ]
   },
@@ -15133,16 +13394,6 @@
    "title": "الأمن السيبراني C2",
    "desc": "كلمات الحماية الرقمية.",
    "words": [
-    {
-     "es": "breach",
-     "pron": "بريتش",
-     "pos": "اسم",
-     "ar": "اختراق بيانات",
-     "ex": "The breach exposed emails.",
-     "exar": "الاختراق كشف إيميلات.",
-     "a": "breach",
-     "s": "the-breach-exposed-emails"
-    },
     {
      "es": "ransomware",
      "pron": "رانسَموير",
@@ -15209,16 +13460,6 @@
      "exar": "الهيئة برّتها.",
      "a": "acquit",
      "s": "the-jury-acquitted-her"
-    },
-    {
-     "es": "enforce",
-     "pron": "إنفورس",
-     "pos": "فعل",
-     "ar": "ينفذ",
-     "ex": "The ruling was enforced at once.",
-     "exar": "الحكم اتنفذ فورًا.",
-     "a": "enforce",
-     "s": "the-ruling-was-enforced-at-once"
     }
    ]
   },
@@ -15246,16 +13487,6 @@
      "exar": "أدوات بدائية بس استخدمت.",
      "a": "rudimentary",
      "s": "only-rudimentary-tools-were-used"
-    },
-    {
-     "es": "sophisticated",
-     "pron": "سوفِستِكيتِد",
-     "pos": "صفة",
-     "ar": "متطور",
-     "ex": "The system is sophisticated.",
-     "exar": "النظام متطور.",
-     "a": "sophisticated",
-     "s": "the-system-is-sophisticated"
     },
     {
      "es": "cumbersome",
@@ -15366,16 +13597,6 @@
      "exar": "الرمل خشن.",
      "a": "coarse",
      "s": "the-sand-is-coarse"
-    },
-    {
-     "es": "delicate",
-     "pron": "دِلِكِت",
-     "pos": "صفة",
-     "ar": "رقيق حساس",
-     "ex": "Delicate work needs light.",
-     "exar": "الشغل الرقيق محتاج نور.",
-     "a": "delicate",
-     "s": "delicate-work-needs-light"
     }
    ]
   },
@@ -15384,46 +13605,6 @@
    "title": "أفعال التعديل C2",
    "desc": "كلمات التغيير والتحويل.",
    "words": [
-    {
-     "es": "convert",
-     "pron": "كونڤِرت",
-     "pos": "فعل",
-     "ar": "يحول",
-     "ex": "They converted the barn.",
-     "exar": "هم حولوا المخزن.",
-     "a": "convert",
-     "s": "they-converted-the-barn"
-    },
-    {
-     "es": "adapt",
-     "pron": "أداپت",
-     "pos": "فعل",
-     "ar": "يكيّف",
-     "ex": "Adapt the plan to reality.",
-     "exar": "كيّف الخطة للواقع.",
-     "a": "adapt",
-     "s": "adapt-the-plan-to-reality"
-    },
-    {
-     "es": "modify",
-     "pron": "مودِفاي",
-     "pos": "فعل",
-     "ar": "يعدل",
-     "ex": "They modified the design.",
-     "exar": "هم عدلوا التصميم.",
-     "a": "modify",
-     "s": "they-modified-the-design"
-    },
-    {
-     "es": "adjust",
-     "pron": "أجَست",
-     "pos": "فعل",
-     "ar": "يضبط",
-     "ex": "Adjust the seat height.",
-     "exar": "اضبط ارتفاع الكرسي.",
-     "a": "adjust",
-     "s": "adjust-the-seat-height"
-    },
     {
      "es": "overhaul",
      "pron": "أوڤَرهول",
@@ -15502,36 +13683,6 @@
    "desc": "كلمات العلاقات الاجتماعية.",
    "words": [
     {
-     "es": "greet",
-     "pron": "گريت",
-     "pos": "فعل",
-     "ar": "يرحب",
-     "ex": "He greeted every guest.",
-     "exar": "هو رحب بكل ضيف.",
-     "a": "greet",
-     "s": "he-greeted-every-guest"
-    },
-    {
-     "es": "introduce",
-     "pron": "إنترُديوس",
-     "pos": "فعل",
-     "ar": "يعرّف بشخص",
-     "ex": "Introduce me to the manager.",
-     "exar": "عرّفني بالمدير.",
-     "a": "introduce",
-     "s": "introduce-me-to-the-manager"
-    },
-    {
-     "es": "congratulate",
-     "pron": "كونگراتشُوليت",
-     "pos": "فعل",
-     "ar": "يهنئ",
-     "ex": "They congratulated the winner.",
-     "exar": "هنّوا الفايز.",
-     "a": "congratulate",
-     "s": "they-congratulated-the-winner"
-    },
-    {
      "es": "console",
      "pron": "كونسول",
      "pos": "فعل",
@@ -15540,26 +13691,6 @@
      "exar": "هي واسّت العيلة.",
      "a": "console",
      "s": "she-consoled-the-family"
-    },
-    {
-     "es": "discourage",
-     "pron": "دِسكَرِج",
-     "pos": "فعل",
-     "ar": "يثبط",
-     "ex": "The fee discouraged buyers.",
-     "exar": "الرسم ثبّط المشترين.",
-     "a": "discourage",
-     "s": "the-fee-discouraged-buyers"
-    },
-    {
-     "es": "encourage",
-     "pron": "إنكَرِج",
-     "pos": "فعل",
-     "ar": "يشجع",
-     "ex": "They encouraged young writers.",
-     "exar": "هم شجعوا الكتاب الشباب.",
-     "a": "encourage",
-     "s": "they-encouraged-young-writers"
     },
     {
      "es": "compliment",
@@ -15580,46 +13711,6 @@
      "exar": "التعليق أهانهم.",
      "a": "insult",
      "s": "the-remark-insulted-them"
-    },
-    {
-     "es": "apologise",
-     "pron": "أپولُجايز",
-     "pos": "فعل",
-     "ar": "يعتذر",
-     "ex": "He apologised sincerely.",
-     "exar": "هو اعتذر بصدق.",
-     "a": "apologise",
-     "s": "he-apologised-sincerely"
-    },
-    {
-     "es": "forgive",
-     "pron": "فورگِڤ",
-     "pos": "فعل",
-     "ar": "يغفر",
-     "ex": "She forgave the mistake.",
-     "exar": "هي غفرت الغلطة.",
-     "a": "forgive",
-     "s": "she-forgave-the-mistake"
-    },
-    {
-     "es": "decline",
-     "pron": "دِكلاين",
-     "pos": "فعل",
-     "ar": "يعتذر عن قبول",
-     "ex": "He declined the invitation.",
-     "exar": "هو اعتذر عن الدعوة.",
-     "a": "decline",
-     "s": "he-declined-the-invitation"
-    },
-    {
-     "es": "accept",
-     "pron": "أكسِپت",
-     "pos": "فعل",
-     "ar": "يقبل",
-     "ex": "They accepted the terms.",
-     "exar": "هم قبلوا الشروط.",
-     "a": "accept",
-     "s": "they-accepted-the-terms"
     }
    ]
   },
@@ -15628,56 +13719,6 @@
    "title": "كميات ونسب C2",
    "desc": "كلمات الكمية.",
    "words": [
-    {
-     "es": "majority",
-     "pron": "مِجورِتي",
-     "pos": "اسم",
-     "ar": "أغلبية",
-     "ex": "The majority agreed.",
-     "exar": "الأغلبية وافقت.",
-     "a": "majority",
-     "s": "the-majority-agreed"
-    },
-    {
-     "es": "minority",
-     "pron": "ماينورِتي",
-     "pos": "اسم",
-     "ar": "أقلية",
-     "ex": "A minority objected.",
-     "exar": "أقلية اعترضت.",
-     "a": "minority",
-     "s": "a-minority-objected"
-    },
-    {
-     "es": "proportion",
-     "pron": "پرُپورشِن",
-     "pos": "اسم",
-     "ar": "نسبة",
-     "ex": "The proportion is one in five.",
-     "exar": "النسبة واحد من خمسة.",
-     "a": "proportion",
-     "s": "the-proportion-is-one-in-five"
-    },
-    {
-     "es": "handful",
-     "pron": "هاندفول",
-     "pos": "اسم",
-     "ar": "عدد قليل",
-     "ex": "A handful of seats remain.",
-     "exar": "عدد قليل من الكراسي فاضل.",
-     "a": "handful",
-     "s": "a-handful-of-seats-remain"
-    },
-    {
-     "es": "bulk",
-     "pron": "بَلك",
-     "pos": "اسم",
-     "ar": "الجزء الأكبر",
-     "ex": "The bulk of the cost is labour.",
-     "exar": "أكبر جزء من التكلفة عمالة.",
-     "a": "bulk",
-     "s": "the-bulk-of-the-cost-is-labour"
-    },
     {
      "es": "abundance",
      "pron": "أبَندَنس",
@@ -15697,26 +13738,6 @@
      "exar": "الندرة رفعت الأسعار.",
      "a": "scarcity",
      "s": "scarcity-raised-prices"
-    },
-    {
-     "es": "excess",
-     "pron": "إكسِس",
-     "pos": "اسم",
-     "ar": "زيادة",
-     "ex": "Excess stock was dumped.",
-     "exar": "المخزون الزايد اترمى.",
-     "a": "excess",
-     "s": "excess-stock-was-dumped"
-    },
-    {
-     "es": "shortage",
-     "pron": "شورتِج",
-     "pos": "اسم",
-     "ar": "نقص",
-     "ex": "A shortage of nurses hit wards.",
-     "exar": "نقص الممرضين ضرب العنابر.",
-     "a": "shortage",
-     "s": "a-shortage-of-nurses-hit-wards"
     }
    ]
   },
@@ -15726,26 +13747,6 @@
    "desc": "كلمات الملاحظة.",
    "words": [
     {
-     "es": "glimpse",
-     "pron": "گلِمپس",
-     "pos": "فعل",
-     "ar": "يلمح سريعًا",
-     "ex": "I glimpsed the file.",
-     "exar": "لمحت الملف.",
-     "a": "glimpse",
-     "s": "i-glimpsed-the-file"
-    },
-    {
-     "es": "glance",
-     "pron": "گلانس",
-     "pos": "فعل",
-     "ar": "يلقي نظرة",
-     "ex": "She glanced at the clock.",
-     "exar": "هي بصلت للساعة.",
-     "a": "glance",
-     "s": "she-glanced-at-the-clock"
-    },
-    {
      "es": "stare",
      "pron": "ستير",
      "pos": "فعل",
@@ -15754,56 +13755,6 @@
      "exar": "هو حدق في الشاشة.",
      "a": "stare",
      "s": "he-stared-at-the-screen"
-    },
-    {
-     "es": "gaze",
-     "pron": "گيز",
-     "pos": "فعل",
-     "ar": "ينظر مطولًا",
-     "ex": "They gazed at the sea.",
-     "exar": "هما نظروا للبحر.",
-     "a": "gaze",
-     "s": "they-gazed-at-the-sea"
-    },
-    {
-     "es": "observe",
-     "pron": "أوبزِرڤ",
-     "pos": "فعل",
-     "ar": "يراقب",
-     "ex": "Observe the process twice.",
-     "exar": "راقب العملية مرتين.",
-     "a": "observe",
-     "s": "observe-the-process-twice"
-    },
-    {
-     "es": "detect",
-     "pron": "دِتِكت",
-     "pos": "فعل",
-     "ar": "يكتشف أثرًا",
-     "ex": "The sensor detects smoke.",
-     "exar": "المستشعر بيكتشف الدخان.",
-     "a": "detect",
-     "s": "the-sensor-detects-smoke"
-    },
-    {
-     "es": "distinguish",
-     "pron": "دِستِنگوِش",
-     "pos": "فعل",
-     "ar": "يفرق",
-     "ex": "Hard to distinguish the twins.",
-     "exar": "صعب تفرق التوأم.",
-     "a": "distinguish",
-     "s": "hard-to-distinguish-the-twins"
-    },
-    {
-     "es": "perceive",
-     "pron": "پِرسيڤ",
-     "pos": "فعل",
-     "ar": "يدرك",
-     "ex": "They perceived a threat.",
-     "exar": "هم أدركوا تهديد.",
-     "a": "perceive",
-     "s": "they-perceived-a-threat"
     }
    ]
   },
@@ -15833,16 +13784,6 @@
      "s": "they-strolled-along-the-nile"
     },
     {
-     "es": "wander",
-     "pron": "واندَر",
-     "pos": "فعل",
-     "ar": "يتجول بلا هدف",
-     "ex": "We wandered through the market.",
-     "exar": "تجولنا في السوق.",
-     "a": "wander",
-     "s": "we-wandered-through-the-market"
-    },
-    {
      "es": "trudge",
      "pron": "ترَج",
      "pos": "فعل",
@@ -15851,16 +13792,6 @@
      "exar": "هم طلعوا التل متعبين.",
      "a": "trudge",
      "s": "they-trudged-up-the-hill"
-    },
-    {
-     "es": "dash",
-     "pron": "داش",
-     "pos": "فعل",
-     "ar": "يندفع بسرعة",
-     "ex": "She dashed to the platform.",
-     "exar": "هي اندفعت للرصيف.",
-     "a": "dash",
-     "s": "she-dashed-to-the-platform"
     },
     {
      "es": "shuffle",
@@ -15893,16 +13824,6 @@
      "s": "he-limped-for-a-week"
     },
     {
-     "es": "crawl",
-     "pron": "كرول",
-     "pos": "فعل",
-     "ar": "يزحف",
-     "ex": "The baby crawled across.",
-     "exar": "البيبي زحف عبر الأوضة.",
-     "a": "crawl",
-     "s": "the-baby-crawled-across"
-    },
-    {
      "es": "ascend",
      "pron": "أسِند",
      "pos": "فعل",
@@ -15911,16 +13832,6 @@
      "exar": "هم صعدوا ببطء.",
      "a": "ascend",
      "s": "they-ascended-slowly"
-    },
-    {
-     "es": "descend",
-     "pron": "دِسِند",
-     "pos": "فعل",
-     "ar": "ينزل",
-     "ex": "The path descends sharply.",
-     "exar": "الممر بينزل بحدّة.",
-     "a": "descend",
-     "s": "the-path-descends-sharply"
     }
    ]
   },
@@ -15980,26 +13891,6 @@
      "s": "the-medicine-is-unpalatable"
     },
     {
-     "es": "bitter",
-     "pron": "بِتَر",
-     "pos": "صفة",
-     "ar": "مرّ",
-     "ex": "The coffee is bitter.",
-     "exar": "القهوة مرة.",
-     "a": "bitter",
-     "s": "the-coffee-is-bitter"
-    },
-    {
-     "es": "sour",
-     "pron": "ساوَر",
-     "pos": "صفة",
-     "ar": "حامض",
-     "ex": "The milk turned sour.",
-     "exar": "اللبن حمض.",
-     "a": "sour",
-     "s": "the-milk-turned-sour"
-    },
-    {
      "es": "fiery",
      "pron": "فايَري",
      "pos": "صفة",
@@ -16018,16 +13909,6 @@
      "exar": "الجبنة نكهتها معتدلة.",
      "a": "mellow",
      "s": "the-cheese-is-mellow"
-    },
-    {
-     "es": "rich",
-     "pron": "رِتش",
-     "pos": "صفة",
-     "ar": "غني دسم",
-     "ex": "The cake is very rich.",
-     "exar": "الكيكة غنية جدًا.",
-     "a": "rich",
-     "s": "the-cake-is-very-rich"
     }
    ]
   },
@@ -16036,16 +13917,6 @@
    "title": "أفعال النبات C2",
    "desc": "كلمات النمو.",
    "words": [
-    {
-     "es": "thrive",
-     "pron": "ثرايڤ",
-     "pos": "فعل",
-     "ar": "ينمو بقوة",
-     "ex": "These plants thrive in shade.",
-     "exar": "النباتات دي بتنمو بقوة في الظل.",
-     "a": "thrive",
-     "s": "these-plants-thrive-in-shade"
-    },
     {
      "es": "blossom",
      "pron": "بلوسَم",
@@ -16112,16 +13983,6 @@
      "exar": "هي بتحوك بطانيات.",
      "a": "crochet",
      "s": "she-crochets-blankets"
-    },
-    {
-     "es": "knit",
-     "pron": "نِت",
-     "pos": "فعل",
-     "ar": "يحوك صوفًا",
-     "ex": "He knits scarves in winter.",
-     "exar": "هو بيحوك أوشحة في الشتا.",
-     "a": "knit",
-     "s": "he-knits-scarves-in-winter"
     },
     {
      "es": "weave",
@@ -16199,16 +14060,6 @@
      "exar": "انزع عظم فراخ الفخد.",
      "a": "debone",
      "s": "debone-the-chicken-thighs"
-    },
-    {
-     "es": "squeeze",
-     "pron": "سكوِز",
-     "pos": "فعل",
-     "ar": "يعصر",
-     "ex": "Squeeze half a lemon.",
-     "exar": "اعصر نص ليمونة.",
-     "a": "squeeze",
-     "s": "squeeze-half-a-lemon"
     }
    ]
   },
@@ -16236,16 +14087,6 @@
      "exar": "هم أعادوا جدولة المراجعة.",
      "a": "reschedule",
      "s": "they-rescheduled-the-review"
-    },
-    {
-     "es": "postpone",
-     "pron": "پوستپون",
-     "pos": "فعل",
-     "ar": "يؤجل",
-     "ex": "The meeting was postponed.",
-     "exar": "الاجتماع اتأجل.",
-     "a": "postpone",
-     "s": "the-meeting-was-postponed"
     },
     {
      "es": "overrun",
@@ -16579,16 +14420,6 @@
      "s": "a-string-quartet-played"
     },
     {
-     "es": "choir",
-     "pron": "كوايَر",
-     "pos": "اسم",
-     "ar": "جوقة",
-     "ex": "The choir rehearses twice weekly.",
-     "exar": "الجوقة بتتمرن مرتين أسبوعيًا.",
-     "a": "choir",
-     "s": "the-choir-rehearses-twice-weekly"
-    },
-    {
      "es": "refrain",
      "pron": "رِفرين",
      "pos": "اسم",
@@ -16661,16 +14492,6 @@
      "exar": "كرة مرتفعة عدّت الحارس.",
      "a": "lob",
      "s": "a-lob-beat-the-keeper"
-    },
-    {
-     "es": "dribble",
-     "pron": "دريبَل",
-     "pos": "فعل",
-     "ar": "يراوغ",
-     "ex": "He dribbled past three.",
-     "exar": "هو راوغ تلاتة.",
-     "a": "dribble",
-     "s": "he-dribbled-past-three"
     }
    ]
   },
@@ -16679,16 +14500,6 @@
    "title": "أوصاف الشخصية C2",
    "desc": "كلمات الطبع.",
    "words": [
-    {
-     "es": "generous",
-     "pron": "جِنِرَس",
-     "pos": "صفة",
-     "ar": "كريم",
-     "ex": "A generous offer came.",
-     "exar": "عرض كريم جه.",
-     "a": "generous",
-     "s": "a-generous-offer-came"
-    },
     {
      "es": "stingy",
      "pron": "ستِنجي",
@@ -16718,16 +14529,6 @@
      "exar": "سواق متهور سببها.",
      "a": "reckless",
      "s": "a-reckless-driver-caused-it"
-    },
-    {
-     "es": "cautious",
-     "pron": "كوشَس",
-     "pos": "صفة",
-     "ar": "حذر",
-     "ex": "A cautious approach worked.",
-     "exar": "أسلوب حذر نجح.",
-     "a": "cautious",
-     "s": "a-cautious-approach-worked"
     },
     {
      "es": "impulsive",
@@ -16760,16 +14561,6 @@
      "s": "a-spontaneous-trip-refreshed-them"
     },
     {
-     "es": "sociable",
-     "pron": "سوشَبَل",
-     "pos": "صفة",
-     "ar": "أنيس",
-     "ex": "She is sociable by nature.",
-     "exar": "هي أنيسة بطبعها.",
-     "a": "sociable",
-     "s": "she-is-sociable-by-nature"
-    },
-    {
      "es": "solitary",
      "pron": "سولِتَري",
      "pos": "صفة",
@@ -16788,16 +14579,6 @@
      "exar": "جار غريب الأطوار صبغ كل حاجة أزرق.",
      "a": "eccentric",
      "s": "an-eccentric-neighbour-painted-everything-blue"
-    },
-    {
-     "es": "conventional",
-     "pron": "كونڤِنشِنَل",
-     "pos": "صفة",
-     "ar": "تقليدي",
-     "ex": "Conventional methods still work.",
-     "exar": "الطرق التقليدية لسه بتنفع.",
-     "a": "conventional",
-     "s": "conventional-methods-still-work"
     },
     {
      "es": "rebellious",
@@ -16835,16 +14616,6 @@
      "exar": "الكريم بيهدي الجلد.",
      "a": "soothe",
      "s": "the-cream-soothes-the-skin"
-    },
-    {
-     "es": "endure",
-     "pron": "إنديور",
-     "pos": "فعل",
-     "ar": "يتحمل",
-     "ex": "She endured months of therapy.",
-     "exar": "هي تحملت شهور علاج.",
-     "a": "endure",
-     "s": "she-endured-months-of-therapy"
     }
    ]
   },
@@ -16853,16 +14624,6 @@
    "title": "أفعال الإدارة C2",
    "desc": "كلمات المسؤولية.",
    "words": [
-    {
-     "es": "undertake",
-     "pron": "أندَرتيك",
-     "pos": "فعل",
-     "ar": "يتولى",
-     "ex": "They undertook the survey.",
-     "exar": "هم تولوا الاستطلاع.",
-     "a": "undertake",
-     "s": "they-undertook-the-survey"
-    },
     {
      "es": "oversee",
      "pron": "أوڤَرسي",
@@ -16894,26 +14655,6 @@
      "s": "liaise-with-the-supplier-daily"
     },
     {
-     "es": "allocate",
-     "pron": "ألُكيت",
-     "pos": "فعل",
-     "ar": "يخصص",
-     "ex": "Allocate the budget by March.",
-     "exar": "خصص الميزانية بحلول مارس.",
-     "a": "allocate",
-     "s": "allocate-the-budget-by-march"
-    },
-    {
-     "es": "assign",
-     "pron": "أساين",
-     "pos": "فعل",
-     "ar": "يسند مهمة",
-     "ex": "Assign one owner per task.",
-     "exar": "أسند مسؤول واحد لكل مهمة.",
-     "a": "assign",
-     "s": "assign-one-owner-per-task"
-    },
-    {
      "es": "entrust",
      "pron": "إنترَست",
      "pos": "فعل",
@@ -16922,16 +14663,6 @@
      "exar": "هم أأتمنوه على المفاتيح.",
      "a": "entrust",
      "s": "they-entrusted-him-with-the-keys"
-    },
-    {
-     "es": "supervise",
-     "pron": "سوپَرڤايز",
-     "pos": "فعل",
-     "ar": "يراقب العمل",
-     "ex": "She supervises the trainees.",
-     "exar": "هي بتراقب المتدربين.",
-     "a": "supervise",
-     "s": "she-supervises-the-trainees"
     }
    ]
   },
@@ -16940,16 +14671,6 @@
    "title": "أفعال مالية C2",
    "desc": "كلمات الدفع.",
    "words": [
-    {
-     "es": "owe",
-     "pron": "او",
-     "pos": "فعل",
-     "ar": "يدين بـ",
-     "ex": "He owes two months rent.",
-     "exar": "هو مدين بإيجار شهرين.",
-     "a": "owe",
-     "s": "he-owes-two-months-rent"
-    },
     {
      "es": "repay",
      "pron": "ريپي",
@@ -16969,16 +14690,6 @@
      "exar": "هم ردوا نفقات السفر.",
      "a": "reimburse",
      "s": "they-reimbursed-the-travel"
-    },
-    {
-     "es": "compensate",
-     "pron": "كومپِنسيت",
-     "pos": "فعل",
-     "ar": "يعوض",
-     "ex": "The airline compensated passengers.",
-     "exar": "الشركة عوضت الركاب.",
-     "a": "compensate",
-     "s": "the-airline-compensated-passengers"
     },
     {
      "es": "charge",
@@ -17008,26 +14719,6 @@
      "s": "the-shopping-precinct-is-closed"
     },
     {
-     "es": "quarter",
-     "pron": "كوٰرتَر",
-     "pos": "اسم",
-     "ar": "حي",
-     "ex": "The old quarter is quiet.",
-     "exar": "الحي القديم هادي.",
-     "a": "quarter",
-     "s": "the-old-quarter-is-quiet"
-    },
-    {
-     "es": "district",
-     "pron": "دِسترِكت",
-     "pos": "اسم",
-     "ar": "منطقة إدارية",
-     "ex": "The district has one clinic.",
-     "exar": "المنطقة فيها عيادة واحدة.",
-     "a": "district",
-     "s": "the-district-has-one-clinic"
-    },
-    {
      "es": "borough",
      "pron": "بَرَ",
      "pos": "اسم",
@@ -17046,16 +14737,6 @@
      "exar": "البلدة كبرت بسرعة.",
      "a": "township",
      "s": "the-township-grew-fast"
-    },
-    {
-     "es": "settlement",
-     "pron": "سِتِلمِنت",
-     "pos": "اسم",
-     "ar": "مستوطنة",
-     "ex": "An old settlement lies north.",
-     "exar": "مستوطنة قديمة في الشمال.",
-     "a": "settlement",
-     "s": "an-old-settlement-lies-north"
     },
     {
      "es": "hamlet",
@@ -17125,16 +14806,6 @@
      "s": "isolate-the-variable"
     },
     {
-     "es": "verify",
-     "pron": "ڤِرِفاي",
-     "pos": "فعل",
-     "ar": "يتحقق",
-     "ex": "Verify the results independently.",
-     "exar": "تحقق من النتايج بشكل مستقل.",
-     "a": "verify",
-     "s": "verify-the-results-independently"
-    },
-    {
      "es": "simulate",
      "pron": "سيميُوليت",
      "pos": "فعل",
@@ -17153,16 +14824,6 @@
      "exar": "الأرقام بتقارب الواقع.",
      "a": "approximate",
      "s": "the-figures-approximate-reality"
-    },
-    {
-     "es": "derive",
-     "pron": "دِرايف",
-     "pos": "فعل",
-     "ar": "يستخلص",
-     "ex": "They derived the formula.",
-     "exar": "هم استخلصوا المعادلة.",
-     "a": "derive",
-     "s": "they-derived-the-formula"
     }
    ]
   },
@@ -17257,16 +14918,6 @@
      "exar": "الإيقاع بيبطأ في النص.",
      "a": "pacing",
      "s": "the-pacing-drags-midway"
-    },
-    {
-     "es": "dialogue",
-     "pron": "دايَلوگ",
-     "pos": "اسم",
-     "ar": "حوار",
-     "ex": "The dialogue feels real.",
-     "exar": "الحوار حاسس حقيقي.",
-     "a": "dialogue",
-     "s": "the-dialogue-feels-real"
     }
    ]
   },
@@ -17284,16 +14935,6 @@
      "exar": "رش مطر خفيف طول الصبح.",
      "a": "drizzle",
      "s": "it-drizzled-all-morning"
-    },
-    {
-     "es": "pour",
-     "pron": "پور",
-     "pos": "فعل",
-     "ar": "ينهمر",
-     "ex": "It poured for an hour.",
-     "exar": "المطر انهمر ساعة.",
-     "a": "pour",
-     "s": "it-poured-for-an-hour"
     },
     {
      "es": "clear",
@@ -17348,16 +14989,6 @@
      "exar": "المحكمة استدعت شاهدين.",
      "a": "summon",
      "s": "the-court-summoned-two-witnesses"
-    },
-    {
-     "es": "settle",
-     "pron": "سِتَل",
-     "pos": "فعل",
-     "ar": "يتسوى",
-     "ex": "They settled out of court.",
-     "exar": "هم تسووا بره المحكمة.",
-     "a": "settle",
-     "s": "they-settled-out-of-court"
     }
    ]
   },
@@ -17375,16 +15006,6 @@
      "exar": "قليل اللي بيفهم الخطر بعمق.",
      "a": "comprehend",
      "s": "few-comprehend-the-risk"
-    },
-    {
-     "es": "grasp",
-     "pron": "گراسپ",
-     "pos": "فعل",
-     "ar": "يستوعب",
-     "ex": "She grasped the concept fast.",
-     "exar": "هي استوعبت الفكرة بسرعة.",
-     "a": "grasp",
-     "s": "she-grasped-the-concept-fast"
     },
     {
      "es": "misconceive",
@@ -17412,16 +15033,6 @@
      "exar": "مشاركة السيارة بتقلل التكلفة للنص.",
      "a": "carpool",
      "s": "carpooling-halves-the-cost"
-    },
-    {
-     "es": "cycle",
-     "pron": "سايكَل",
-     "pos": "فعل",
-     "ar": "يركب دراجة",
-     "ex": "She cycles to work.",
-     "exar": "هي بتركب الدراجة للشغل.",
-     "a": "cycle",
-     "s": "she-cycles-to-work"
     }
    ]
   },
@@ -17525,46 +15136,6 @@
      "s": "he-ruminated-on-the-failure"
     },
     {
-     "es": "reflect",
-     "pron": "رِفلِكت",
-     "pos": "فعل",
-     "ar": "يتأمل",
-     "ex": "Reflect before replying.",
-     "exar": "اتأمل قبل ما ترد.",
-     "a": "reflect",
-     "s": "reflect-before-replying"
-    },
-    {
-     "es": "weigh",
-     "pron": "وي",
-     "pos": "فعل",
-     "ar": "يوازن بين",
-     "ex": "Weigh both options carefully.",
-     "exar": "وازن بين الخيارين بعناية.",
-     "a": "weigh",
-     "s": "weigh-both-options-carefully"
-    },
-    {
-     "es": "assess",
-     "pron": "أسِس",
-     "pos": "فعل",
-     "ar": "يقيّم",
-     "ex": "Assess the damage first.",
-     "exar": "قيّم الضرر الأول.",
-     "a": "assess",
-     "s": "assess-the-damage-first"
-    },
-    {
-     "es": "evaluate",
-     "pron": "إڤاليُويت",
-     "pos": "فعل",
-     "ar": "يقيّم الجدوى",
-     "ex": "They evaluated three bids.",
-     "exar": "هم قيموا تلات عروض.",
-     "a": "evaluate",
-     "s": "they-evaluated-three-bids"
-    },
-    {
      "es": "appraise",
      "pron": "أپرِيز",
      "pos": "فعل",
@@ -17583,16 +15154,6 @@
      "exar": "قيس المزاج الأول.",
      "a": "gauge",
      "s": "gauge-the-mood-first"
-    },
-    {
-     "es": "reckon",
-     "pron": "رِكِن",
-     "pos": "فعل",
-     "ar": "يحسب ظنيًا",
-     "ex": "I reckon it will pass.",
-     "exar": "أحسب إنه هينجح.",
-     "a": "reckon",
-     "s": "i-reckon-it-will-pass"
     }
    ]
   },
@@ -17610,16 +15171,6 @@
      "exar": "هم طعنوا في الغرامة.",
      "a": "contest",
      "s": "they-contested-the-fine"
-    },
-    {
-     "es": "deny",
-     "pron": "دِناي",
-     "pos": "فعل",
-     "ar": "ينكر",
-     "ex": "He denied the charge.",
-     "exar": "هو أنكر التهمة.",
-     "a": "deny",
-     "s": "he-denied-the-charge"
     },
     {
      "es": "counter",
@@ -17650,66 +15201,6 @@
      "exar": "هم احتجوا على الإغلاق.",
      "a": "protest",
      "s": "they-protested-the-closure"
-    },
-    {
-     "es": "insist",
-     "pron": "إنسِست",
-     "pos": "فعل",
-     "ar": "يلح",
-     "ex": "She insisted on a receipt.",
-     "exar": "هي ألحت على إيصال.",
-     "a": "insist",
-     "s": "she-insisted-on-a-receipt"
-    },
-    {
-     "es": "maintain",
-     "pron": "مينتين",
-     "pos": "فعل",
-     "ar": "يؤكد موقفه",
-     "ex": "He maintained his innocence.",
-     "exar": "هو أكد براءته.",
-     "a": "maintain",
-     "s": "he-maintained-his-innocence"
-    },
-    {
-     "es": "acknowledge",
-     "pron": "أكنولِج",
-     "pos": "فعل",
-     "ar": "يعترف بوجود",
-     "ex": "They acknowledged the error.",
-     "exar": "هم اعترفوا بالغلط.",
-     "a": "acknowledge",
-     "s": "they-acknowledged-the-error"
-    },
-    {
-     "es": "admit",
-     "pron": "أدمِت",
-     "pos": "فعل",
-     "ar": "يقر",
-     "ex": "He admitted the delay.",
-     "exar": "هو أقر بالتأخير.",
-     "a": "admit",
-     "s": "he-admitted-the-delay"
-    },
-    {
-     "es": "confess",
-     "pron": "كونفِس",
-     "pos": "فعل",
-     "ar": "يعترف بذنب",
-     "ex": "She confessed to the mistake.",
-     "exar": "هي اعترفت بالغلطة.",
-     "a": "confess",
-     "s": "she-confessed-to-the-mistake"
-    },
-    {
-     "es": "clarify",
-     "pron": "كلارِفاي",
-     "pos": "فعل",
-     "ar": "يوضح",
-     "ex": "Clarify the terms please.",
-     "exar": "وضّح الشروط لو سمحت.",
-     "a": "clarify",
-     "s": "clarify-the-terms-please"
     }
    ]
   },
@@ -17819,16 +15310,6 @@
      "s": "a-baffling-error-repeated"
     },
     {
-     "es": "straightforward",
-     "pron": "ستريت‌فوروَد",
-     "pos": "صفة",
-     "ar": "مباشر سهل",
-     "ex": "The fix is straightforward.",
-     "exar": "الإصلاح مباشر.",
-     "a": "straightforward",
-     "s": "the-fix-is-straightforward"
-    },
-    {
      "es": "effortless",
      "pron": "إفَورتلِس",
      "pos": "صفة",
@@ -17867,16 +15348,6 @@
      "exar": "الحر بقى لا يُحتمل.",
      "a": "unbearable",
      "s": "the-heat-became-unbearable"
-    },
-    {
-     "es": "overwhelming",
-     "pron": "أوڤَروِلمينغ",
-     "pos": "صفة",
-     "ar": "طاغٍ",
-     "ex": "The response was overwhelming.",
-     "exar": "الرد كان طاغي.",
-     "a": "overwhelming",
-     "s": "the-response-was-overwhelming"
     }
    ]
   },
@@ -17885,26 +15356,6 @@
    "title": "أوصاف الأهمية C2",
    "desc": "كلمات القيمة والوزن.",
    "words": [
-    {
-     "es": "vital",
-     "pron": "ڤايتَل",
-     "pos": "صفة",
-     "ar": "حيوي",
-     "ex": "Water is vital here.",
-     "exar": "الميه حيوية هنا.",
-     "a": "vital",
-     "s": "water-is-vital-here"
-    },
-    {
-     "es": "essential",
-     "pron": "إسِنشَل",
-     "pos": "صفة",
-     "ar": "ضروري",
-     "ex": "Sleep is essential.",
-     "exar": "النوم ضروري.",
-     "a": "essential",
-     "s": "sleep-is-essential"
-    },
     {
      "es": "paramount",
      "pron": "پارَماونت",
@@ -17962,26 +15413,6 @@
    "title": "أدلة وقرائن C2",
    "desc": "كلمات الإثبات.",
    "words": [
-    {
-     "es": "indication",
-     "pron": "إندِكيشِن",
-     "pos": "اسم",
-     "ar": "مؤشر",
-     "ex": "There is no indication of fraud.",
-     "exar": "مفيش مؤشر على احتيال.",
-     "a": "indication",
-     "s": "there-is-no-indication-of-fraud"
-    },
-    {
-     "es": "clue",
-     "pron": "كلو",
-     "pos": "اسم",
-     "ar": "خيط إرشاد",
-     "ex": "A small clue helped.",
-     "exar": "خيط إرشاد صغير ساعد.",
-     "a": "clue",
-     "s": "a-small-clue-helped"
-    },
     {
      "es": "trace",
      "pron": "تريس",
@@ -18070,26 +15501,6 @@
      "s": "the-council-licensed-the-venue"
     },
     {
-     "es": "prohibit",
-     "pron": "پرُهِبِت",
-     "pos": "فعل",
-     "ar": "يحظر",
-     "ex": "Rules prohibit smoking here.",
-     "exar": "القواعد بتحظر التدخين هنا.",
-     "a": "prohibit",
-     "s": "rules-prohibit-smoking-here"
-    },
-    {
-     "es": "forbid",
-     "pron": "فوربِد",
-     "pos": "فعل",
-     "ar": "يمنع",
-     "ex": "The contract forbids subletting.",
-     "exar": "العقد بيمنع التأجير من الباطن.",
-     "a": "forbid",
-     "s": "the-contract-forbids-subletting"
-    },
-    {
      "es": "outlaw",
      "pron": "أوتلو",
      "pos": "فعل",
@@ -18098,16 +15509,6 @@
      "exar": "الممارسة اتجرمت.",
      "a": "outlaw",
      "s": "the-practice-was-outlawed"
-    },
-    {
-     "es": "restrict",
-     "pron": "رِسترِكت",
-     "pos": "فعل",
-     "ar": "يقيد",
-     "ex": "They restricted access.",
-     "exar": "هم قيدوا الوصول.",
-     "a": "restrict",
-     "s": "they-restricted-access"
     }
    ]
   },
@@ -18214,26 +15615,6 @@
    "desc": "كلمات التخطيط.",
    "words": [
     {
-     "es": "objective",
-     "pron": "أوبجِكتِڤ",
-     "pos": "اسم",
-     "ar": "هدف محدد",
-     "ex": "The objective is measurable.",
-     "exar": "الهدف قابل للقياس.",
-     "a": "objective",
-     "s": "the-objective-is-measurable"
-    },
-    {
-     "es": "target",
-     "pron": "تارگِت",
-     "pos": "اسم",
-     "ar": "مستهدف رقمي",
-     "ex": "The target is ten thousand.",
-     "exar": "المستهدف عشرة آلاف.",
-     "a": "target",
-     "s": "the-target-is-ten-thousand"
-    },
-    {
      "es": "roadmap",
      "pron": "رودماپ",
      "pos": "اسم",
@@ -18271,26 +15652,6 @@
    "desc": "كلمات النمو والانكماش.",
    "words": [
     {
-     "es": "expand",
-     "pron": "إكسپاند",
-     "pos": "فعل",
-     "ar": "يوسع",
-     "ex": "They expanded the branch.",
-     "exar": "هم وسّعوا الفرع.",
-     "a": "expand",
-     "s": "they-expanded-the-branch"
-    },
-    {
-     "es": "extend",
-     "pron": "إكستِند",
-     "pos": "فعل",
-     "ar": "يمدد",
-     "ex": "They extended the deadline.",
-     "exar": "هم مددوا الموعد.",
-     "a": "extend",
-     "s": "they-extended-the-deadline"
-    },
-    {
      "es": "heighten",
      "pron": "هايتِن",
      "pos": "فعل",
@@ -18299,26 +15660,6 @@
      "exar": "الخبر رفع التوتر.",
      "a": "heighten",
      "s": "the-news-heightened-tension"
-    },
-    {
-     "es": "multiply",
-     "pron": "مَلتِپلاي",
-     "pos": "فعل",
-     "ar": "يتضاعف",
-     "ex": "Errors multiply under stress.",
-     "exar": "الأخطاء بتتضاعف تحت الضغط.",
-     "a": "multiply",
-     "s": "errors-multiply-under-stress"
-    },
-    {
-     "es": "boost",
-     "pron": "بوست",
-     "pos": "فعل",
-     "ar": "يرفع",
-     "ex": "The ad boosted sales.",
-     "exar": "الإعلان رفع المبيعات.",
-     "a": "boost",
-     "s": "the-ad-boosted-sales"
     },
     {
      "es": "augment",
@@ -18339,16 +15680,6 @@
      "exar": "وسّع نطاق البحث.",
      "a": "broaden",
      "s": "broaden-the-search-area"
-    },
-    {
-     "es": "diminish",
-     "pron": "دِمِنِش",
-     "pos": "فعل",
-     "ar": "يتضاءل",
-     "ex": "Interest diminished slowly.",
-     "exar": "الاهتمام تضاءل ببطء.",
-     "a": "diminish",
-     "s": "interest-diminished-slowly"
     }
    ]
   },
@@ -18396,26 +15727,6 @@
      "exar": "ملاحظات مهملة سببت لبس.",
      "a": "sloppy",
      "s": "sloppy-notes-caused-confusion"
-    },
-    {
-     "es": "careless",
-     "pron": "كِيرلِس",
-     "pos": "صفة",
-     "ar": "غير متحرز",
-     "ex": "A careless reply offended them.",
-     "exar": "رد غير متحرز ضايقهم.",
-     "a": "careless",
-     "s": "a-careless-reply-offended-them"
-    },
-    {
-     "es": "thorough",
-     "pron": "ثِرُو",
-     "pos": "صفة",
-     "ar": "شامل",
-     "ex": "A thorough check found two faults.",
-     "exar": "فحص شامل لقى عيبين.",
-     "a": "thorough",
-     "s": "a-thorough-check-found-two-faults"
     },
     {
      "es": "haphazard",
@@ -18483,16 +15794,6 @@
      "exar": "الادعاء مفيهوش سند.",
      "a": "assertion",
      "s": "the-assertion-lacks-support"
-    },
-    {
-     "es": "announcement",
-     "pron": "أناونسمِنت",
-     "pos": "اسم",
-     "ar": "إعلان",
-     "ex": "The announcement came late.",
-     "exar": "الإعلان جه متأخر.",
-     "a": "announcement",
-     "s": "the-announcement-came-late"
     },
     {
      "es": "utterance",
@@ -18572,46 +15873,6 @@
      "s": "they-disregarded-the-advice"
     },
     {
-     "es": "overlook",
-     "pron": "أوڤَرلُك",
-     "pos": "فعل",
-     "ar": "يغفل عن",
-     "ex": "They overlooked one detail.",
-     "exar": "هم أغفلوا تفصيلة.",
-     "a": "overlook",
-     "s": "they-overlooked-one-detail"
-    },
-    {
-     "es": "attend",
-     "pron": "أتِند",
-     "pos": "فعل",
-     "ar": "ينتبه إلى",
-     "ex": "Attend to the small print.",
-     "exar": "انتبه للخط الصغير.",
-     "a": "attend",
-     "s": "attend-to-the-small-print"
-    },
-    {
-     "es": "concentrate",
-     "pron": "كونسِنترِيت",
-     "pos": "فعل",
-     "ar": "يركز",
-     "ex": "Concentrate on one task.",
-     "exar": "ركز على مهمة واحدة.",
-     "a": "concentrate",
-     "s": "concentrate-on-one-task"
-    },
-    {
-     "es": "absorb",
-     "pron": "أبزورب",
-     "pos": "فعل",
-     "ar": "يستوعب",
-     "ex": "He absorbed the briefing fast.",
-     "exar": "هو استوعب الإحاطة بسرعة.",
-     "a": "absorb",
-     "s": "he-absorbed-the-briefing-fast"
-    },
-    {
      "es": "digest",
      "pron": "دايجِست",
      "pos": "فعل",
@@ -18628,16 +15889,6 @@
    "title": "أوصاف المدة C2",
    "desc": "كلمات الوقت.",
    "words": [
-    {
-     "es": "lengthy",
-     "pron": "لِنثي",
-     "pos": "صفة",
-     "ar": "مطوّل",
-     "ex": "A lengthy delay followed.",
-     "exar": "تأخير مطوّل جه بعد كده.",
-     "a": "lengthy",
-     "s": "a-lengthy-delay-followed"
-    },
     {
      "es": "momentary",
      "pron": "مومِنتَري",
@@ -18667,16 +15918,6 @@
      "exar": "جفاف ممتد ضر المحاصيل.",
      "a": "prolonged",
      "s": "a-prolonged-drought-hurt-crops"
-    },
-    {
-     "es": "punctual",
-     "pron": "پَنكتشُوَل",
-     "pos": "صفة",
-     "ar": "دقيق الموعد",
-     "ex": "He is always punctual.",
-     "exar": "هو دايمًا دقيق الموعد.",
-     "a": "punctual",
-     "s": "he-is-always-punctual"
     },
     {
      "es": "premature",
@@ -18736,16 +15977,6 @@
      "s": "scepticism-greeted-the-claim"
     },
     {
-     "es": "enthusiasm",
-     "pron": "إنثيوزيازَم",
-     "pos": "اسم",
-     "ar": "حماس",
-     "ex": "Enthusiasm faded by week two.",
-     "exar": "الحماس خف في الأسبوع التاني.",
-     "a": "enthusiasm",
-     "s": "enthusiasm-faded-by-week-two"
-    },
-    {
      "es": "indifference",
      "pron": "إندِفِرِنس",
      "pos": "اسم",
@@ -18764,26 +15995,6 @@
      "exar": "إعجابها كان واضح.",
      "a": "admiration",
      "s": "her-admiration-was-obvious"
-    },
-    {
-     "es": "respect",
-     "pron": "رِسپِكت",
-     "pos": "اسم",
-     "ar": "احترام",
-     "ex": "Respect must be earned.",
-     "exar": "الاحترام لازم يتكسَب.",
-     "a": "respect",
-     "s": "respect-must-be-earned"
-    },
-    {
-     "es": "gratitude",
-     "pron": "گراتِتيود",
-     "pos": "اسم",
-     "ar": "امتنان",
-     "ex": "They expressed gratitude publicly.",
-     "exar": "هم عبروا عن الامتنان علنًا.",
-     "a": "gratitude",
-     "s": "they-expressed-gratitude-publicly"
     },
     {
      "es": "envy",
@@ -18813,26 +16024,6 @@
    "desc": "كلمات الحركة بين الأماكن.",
    "words": [
     {
-     "es": "depart",
-     "pron": "دِپارت",
-     "pos": "فعل",
-     "ar": "يغادر",
-     "ex": "The bus departs at six.",
-     "exar": "الأتوبيس بيغادر الساعة ستة.",
-     "a": "depart",
-     "s": "the-bus-departs-at-six"
-    },
-    {
-     "es": "proceed",
-     "pron": "پرُسيد",
-     "pos": "فعل",
-     "ar": "يتقدم",
-     "ex": "Proceed to gate four.",
-     "exar": "اتقدم للبوابة أربعة.",
-     "a": "proceed",
-     "s": "proceed-to-gate-four"
-    },
-    {
      "es": "advance",
      "pron": "أدڤانس",
      "pos": "فعل",
@@ -18841,16 +16032,6 @@
      "exar": "الصف اتقدم ببطء.",
      "a": "advance",
      "s": "the-line-advanced-slowly"
-    },
-    {
-     "es": "withdraw",
-     "pron": "وِذدرو",
-     "pos": "فعل",
-     "ar": "ينسحب من",
-     "ex": "They withdrew the offer.",
-     "exar": "هم سحبوا العرض.",
-     "a": "withdraw",
-     "s": "they-withdrew-the-offer"
     },
     {
      "es": "roam",
@@ -18950,36 +16131,6 @@
      "s": "scant-attention-was-paid"
     },
     {
-     "es": "insufficient",
-     "pron": "إنسَفِشِنت",
-     "pos": "صفة",
-     "ar": "غير كافٍ",
-     "ex": "Insufficient evidence closed it.",
-     "exar": "دليل غير كافٍ قفل الموضوع.",
-     "a": "insufficient",
-     "s": "insufficient-evidence-closed-it"
-    },
-    {
-     "es": "excessive",
-     "pron": "إكسِسِڤ",
-     "pos": "صفة",
-     "ar": "مفرط",
-     "ex": "Excessive speed caused it.",
-     "exar": "سرعة مفرطة سببته.",
-     "a": "excessive",
-     "s": "excessive-speed-caused-it"
-    },
-    {
-     "es": "minimal",
-     "pron": "مِنِمَل",
-     "pos": "صفة",
-     "ar": "أدنى حد",
-     "ex": "Minimal effort was needed.",
-     "exar": "أدنى مجهود كان مطلوب.",
-     "a": "minimal",
-     "s": "minimal-effort-was-needed"
-    },
-    {
      "es": "optimal",
      "pron": "أپتِمَل",
      "pos": "صفة",
@@ -19005,16 +16156,6 @@
      "exar": "المتانة بتبيع في العُدد.",
      "a": "durability",
      "s": "durability-sells-in-tools"
-    },
-    {
-     "es": "accuracy",
-     "pron": "أكيُرَسي",
-     "pos": "اسم",
-     "ar": "دقة",
-     "ex": "Accuracy matters in figures.",
-     "exar": "الدقة مهمة في الأرقام.",
-     "a": "accuracy",
-     "s": "accuracy-matters-in-figures"
     },
     {
      "es": "precision",
@@ -19054,26 +16195,6 @@
    "desc": "كلمات الإظهار.",
    "words": [
     {
-     "es": "demonstrate",
-     "pron": "دِمِنستريت",
-     "pos": "فعل",
-     "ar": "يبرهن",
-     "ex": "They demonstrated the method.",
-     "exar": "هم برهنوا الطريقة.",
-     "a": "demonstrate",
-     "s": "they-demonstrated-the-method"
-    },
-    {
-     "es": "expose",
-     "pron": "إكسپوز",
-     "pos": "فعل",
-     "ar": "يكشف للعلن",
-     "ex": "The audit exposed gaps.",
-     "exar": "المراجعة كشفت الثغرات.",
-     "a": "expose",
-     "s": "the-audit-exposed-gaps"
-    },
-    {
      "es": "unveil",
      "pron": "أنڤيل",
      "pos": "فعل",
@@ -19082,26 +16203,6 @@
      "exar": "هم كشفوا الستار عن التصميم.",
      "a": "unveil",
      "s": "they-unveiled-the-design"
-    },
-    {
-     "es": "highlight",
-     "pron": "هايلايت",
-     "pos": "فعل",
-     "ar": "يسلط الضوء",
-     "ex": "Highlight the key points.",
-     "exar": "سلط الضوء على النقاط الأساسية.",
-     "a": "highlight",
-     "s": "highlight-the-key-points"
-    },
-    {
-     "es": "emphasise",
-     "pron": "إمفَسايز",
-     "pos": "فعل",
-     "ar": "يؤكد",
-     "ex": "She emphasised the deadline.",
-     "exar": "هي أكدت الموعد.",
-     "a": "emphasise",
-     "s": "she-emphasised-the-deadline"
     },
     {
      "es": "obscure",
@@ -19130,16 +16231,6 @@
    "title": "أفعال الحفظ والتخلص C2",
    "desc": "كلمات الاحتفاظ.",
    "words": [
-    {
-     "es": "preserve",
-     "pron": "پرِزِرڤ",
-     "pos": "فعل",
-     "ar": "يحافظ",
-     "ex": "Preserve the originals.",
-     "exar": "حافظ على الأصول.",
-     "a": "preserve",
-     "s": "preserve-the-originals"
-    },
     {
      "es": "stash",
      "pron": "ستاش",
@@ -19258,16 +16349,6 @@
      "s": "a-selfless-act-saved-him"
     },
     {
-     "es": "selfish",
-     "pron": "سِلفِش",
-     "pos": "صفة",
-     "ar": "أناني",
-     "ex": "A selfish choice hurt the team.",
-     "exar": "اختيار أناني ضر الفريق.",
-     "a": "selfish",
-     "s": "a-selfish-choice-hurt-the-team"
-    },
-    {
      "es": "arrogant",
      "pron": "آروگَنت",
      "pos": "صفة",
@@ -19280,97 +16361,10 @@
    ]
   },
   {
-   "id": "c2-work-nouns",
-   "title": "أدوار ومهام C2",
-   "desc": "كلمات الوظيفة.",
-   "words": [
-    {
-     "es": "task",
-     "pron": "تاسك",
-     "pos": "اسم",
-     "ar": "مهمة",
-     "ex": "The task took two hours.",
-     "exar": "المهمة خدت ساعتين.",
-     "a": "task",
-     "s": "the-task-took-two-hours"
-    },
-    {
-     "es": "assignment",
-     "pron": "أسايْنمِنت",
-     "pos": "اسم",
-     "ar": "تكليف",
-     "ex": "The assignment is due Friday.",
-     "exar": "التكليف مستحق الجمعة.",
-     "a": "assignment",
-     "s": "the-assignment-is-due-friday"
-    },
-    {
-     "es": "duty",
-     "pron": "ديوتي",
-     "pos": "اسم",
-     "ar": "واجب وظيفي",
-     "ex": "Night duty rotates weekly.",
-     "exar": "واجب الليل بيتناوب أسبوعيًا.",
-     "a": "duty",
-     "s": "night-duty-rotates-weekly"
-    },
-    {
-     "es": "responsibility",
-     "pron": "رِسپونسِبِلِتي",
-     "pos": "اسم",
-     "ar": "مسؤولية",
-     "ex": "Responsibility is shared.",
-     "exar": "المسؤولية مشتركة.",
-     "a": "responsibility",
-     "s": "responsibility-is-shared"
-    },
-    {
-     "es": "role",
-     "pron": "رول",
-     "pos": "اسم",
-     "ar": "دور",
-     "ex": "His role changed in June.",
-     "exar": "دوره اتغير في يونيو.",
-     "a": "role",
-     "s": "his-role-changed-in-june"
-    },
-    {
-     "es": "appointment",
-     "pron": "أپوينتمِنت",
-     "pos": "اسم",
-     "ar": "تعيين في منصب",
-     "ex": "The appointment was announced.",
-     "exar": "التعيين اتعلن.",
-     "a": "appointment",
-     "s": "the-appointment-was-announced"
-    },
-    {
-     "es": "dismissal",
-     "pron": "دِسمِسَل",
-     "pos": "اسم",
-     "ar": "فصل من العمل",
-     "ex": "The dismissal was challenged.",
-     "exar": "الفصل اتعارض عليه.",
-     "a": "dismissal",
-     "s": "the-dismissal-was-challenged"
-    }
-   ]
-  },
-  {
    "id": "c2-repair1",
    "title": "أفعال الإصلاح C2",
    "desc": "كلمات الصيانة.",
    "words": [
-    {
-     "es": "mend",
-     "pron": "مِند",
-     "pos": "فعل",
-     "ar": "يرمم",
-     "ex": "They mended the fence.",
-     "exar": "هم رموا السور.",
-     "a": "mend",
-     "s": "they-mended-the-fence"
-    },
     {
      "es": "service",
      "pron": "سِرڤِس",
@@ -19536,16 +16530,6 @@
      "s": "he-took-a-second-helping"
     },
     {
-     "es": "snack",
-     "pron": "سناك",
-     "pos": "اسم",
-     "ar": "وجبة خفيفة",
-     "ex": "A snack before the match.",
-     "exar": "وجبة خفيفة قبل الماتش.",
-     "a": "snack",
-     "s": "a-snack-before-the-match"
-    },
-    {
      "es": "feast",
      "pron": "فيست",
      "pos": "اسم",
@@ -19573,16 +16557,6 @@
    "desc": "كلمات الاقتصاد الشخصي.",
    "words": [
     {
-     "es": "afford",
-     "pron": "أفورد",
-     "pos": "فعل",
-     "ar": "يستطيع تحمل التكلفة",
-     "ex": "We cannot afford delays.",
-     "exar": "مش قادرين نتحمل التأخير.",
-     "a": "afford",
-     "s": "we-cannot-afford-delays"
-    },
-    {
      "es": "overspend",
      "pron": "أوڤَرسپِند",
      "pos": "فعل",
@@ -19591,16 +16565,6 @@
      "exar": "هم أسرفوا في التسويق.",
      "a": "overspend",
      "s": "they-overspent-on-marketing"
-    },
-    {
-     "es": "invest",
-     "pron": "إنڤِست",
-     "pos": "فعل",
-     "ar": "يستثمر",
-     "ex": "Invest in training instead.",
-     "exar": "استثمر في التدريب بدل كده.",
-     "a": "invest",
-     "s": "invest-in-training-instead"
     },
     {
      "es": "squander",
@@ -19629,16 +16593,6 @@
    "title": "أوصاف السرعة C2",
    "desc": "كلمات الإيقاع.",
    "words": [
-    {
-     "es": "rapid",
-     "pron": "راپِد",
-     "pos": "صفة",
-     "ar": "سريع متتابع",
-     "ex": "Rapid growth strained the team.",
-     "exar": "نمو سريع ضغط على الفريق.",
-     "a": "rapid",
-     "s": "rapid-growth-strained-the-team"
-    },
     {
      "es": "sluggish",
      "pron": "سلَگِش",
@@ -19697,16 +16651,6 @@
    "desc": "كلمات الوجدان.",
    "words": [
     {
-     "es": "delight",
-     "pron": "دِلايت",
-     "pos": "اسم",
-     "ar": "بهجة",
-     "ex": "The news brought delight.",
-     "exar": "الخبر جاب بهجة.",
-     "a": "delight",
-     "s": "the-news-brought-delight"
-    },
-    {
      "es": "sorrow",
      "pron": "سورُو",
      "pos": "اسم",
@@ -19715,36 +16659,6 @@
      "exar": "أسى هادي ملا البيت.",
      "a": "sorrow",
      "s": "quiet-sorrow-filled-the-house"
-    },
-    {
-     "es": "relief",
-     "pron": "رِليف",
-     "pos": "اسم",
-     "ar": "ارتياح",
-     "ex": "Relief followed the verdict.",
-     "exar": "ارتياح جه بعد الحكم.",
-     "a": "relief",
-     "s": "relief-followed-the-verdict"
-    },
-    {
-     "es": "shame",
-     "pron": "شيم",
-     "pos": "اسم",
-     "ar": "خزي",
-     "ex": "Shame kept him silent.",
-     "exar": "الخزي خلاّه ساكت.",
-     "a": "shame",
-     "s": "shame-kept-him-silent"
-    },
-    {
-     "es": "guilt",
-     "pron": "گِلت",
-     "pos": "اسم",
-     "ar": "ذنب",
-     "ex": "Guilt slowed his decisions.",
-     "exar": "الذنب بطّأ قراراته.",
-     "a": "guilt",
-     "s": "guilt-slowed-his-decisions"
     },
     {
      "es": "hope",
@@ -19784,16 +16698,6 @@
      "s": "memorise-the-first-paragraph"
     },
     {
-     "es": "practise",
-     "pron": "پرَكتِس",
-     "pos": "فعل",
-     "ar": "يتمرن",
-     "ex": "Practise daily for ten minutes.",
-     "exar": "اتمرن يوميًا عشر دقايق.",
-     "a": "practise",
-     "s": "practise-daily-for-ten-minutes"
-    },
-    {
      "es": "drill",
      "pron": "دريل",
      "pos": "فعل",
@@ -19831,16 +16735,6 @@
    "desc": "كلمات الثمن والقيمة.",
    "words": [
     {
-     "es": "worthwhile",
-     "pron": "وِرثوايل",
-     "pos": "صفة",
-     "ar": "يستحق الجهد",
-     "ex": "A worthwhile investment.",
-     "exar": "استثمار يستحق.",
-     "a": "worthwhile",
-     "s": "a-worthwhile-investment"
-    },
-    {
      "es": "worthless",
      "pron": "وِرثلِس",
      "pos": "صفة",
@@ -19849,16 +16743,6 @@
      "exar": "الضمان بقى بلا قيمة.",
      "a": "worthless",
      "s": "the-guarantee-became-worthless"
-    },
-    {
-     "es": "valuable",
-     "pron": "ڤاليُوَبَل",
-     "pos": "صفة",
-     "ar": "قيّم",
-     "ex": "Valuable feedback arrived.",
-     "exar": "تغذية راجعة قيمة وصلت.",
-     "a": "valuable",
-     "s": "valuable-feedback-arrived"
     },
     {
      "es": "priceless",
@@ -19901,16 +16785,6 @@
      "s": "the-repair-was-overpriced"
     },
     {
-     "es": "reasonable",
-     "pron": "ريزِنَبَل",
-     "pos": "صفة",
-     "ar": "معقول",
-     "ex": "A reasonable price was agreed.",
-     "exar": "سعر معقول اتحقق.",
-     "a": "reasonable",
-     "s": "a-reasonable-price-was-agreed"
-    },
-    {
      "es": "extortionate",
      "pron": "إكستورشِنِت",
      "pos": "صفة",
@@ -19928,46 +16802,6 @@
    "desc": "كلمات المكان.",
    "words": [
     {
-     "es": "venue",
-     "pron": "ڤِنيو",
-     "pos": "اسم",
-     "ar": "مكان إقامة",
-     "ex": "The venue holds two hundred.",
-     "exar": "المكان بياخد ميتين.",
-     "a": "venue",
-     "s": "the-venue-holds-two-hundred"
-    },
-    {
-     "es": "premises",
-     "pron": "پرِمِسِز",
-     "pos": "اسم",
-     "ar": "مقر ومبنى",
-     "ex": "The premises are inspected yearly.",
-     "exar": "المقر بيتفتش سنويًا.",
-     "a": "premises",
-     "s": "the-premises-are-inspected-yearly"
-    },
-    {
-     "es": "facility",
-     "pron": "فَسِلِتي",
-     "pos": "اسم",
-     "ar": "منشأة",
-     "ex": "The facility runs day and night.",
-     "exar": "المنشأة بتشتغل ليل ونهار.",
-     "a": "facility",
-     "s": "the-facility-runs-day-and-night"
-    },
-    {
-     "es": "establishment",
-     "pron": "إستابلِشمِنت",
-     "pos": "اسم",
-     "ar": "مؤسسة",
-     "ex": "The establishment closed early.",
-     "exar": "المؤسسة قفلت بدري.",
-     "a": "establishment",
-     "s": "the-establishment-closed-early"
-    },
-    {
      "es": "compound",
      "pron": "كومپاوند",
      "pos": "اسم",
@@ -19976,16 +16810,6 @@
      "exar": "المجمع فيه بوابة واحدة.",
      "a": "compound",
      "s": "the-compound-has-one-gate"
-    },
-    {
-     "es": "yard",
-     "pron": "يارد",
-     "pos": "اسم",
-     "ar": "ساحة عمل",
-     "ex": "The yard stores the pipes.",
-     "exar": "الساحة بتخزن المواسير.",
-     "a": "yard",
-     "s": "the-yard-stores-the-pipes"
     },
     {
      "es": "depot",
@@ -20005,16 +16829,6 @@
    "desc": "كلمات التقدير والتنبؤ.",
    "words": [
     {
-     "es": "anticipate",
-     "pron": "أنتِسِپيت",
-     "pos": "فعل",
-     "ar": "يتوقع ويستعد",
-     "ex": "Anticipate the objections early.",
-     "exar": "توقع الاعتراضات بدري.",
-     "a": "anticipate",
-     "s": "anticipate-the-objections-early"
-    },
-    {
      "es": "envisage",
      "pron": "إنڤِزاچ",
      "pos": "فعل",
@@ -20025,46 +16839,6 @@
      "s": "they-envisage-three-branches"
     },
     {
-     "es": "imagine",
-     "pron": "إمَجن",
-     "pos": "فعل",
-     "ar": "يتخيل",
-     "ex": "Imagine the cost doubled.",
-     "exar": "تخيل التكلفة اتضاعفت.",
-     "a": "imagine",
-     "s": "imagine-the-cost-doubled"
-    },
-    {
-     "es": "suspect",
-     "pron": "سَسپِكت",
-     "pos": "فعل",
-     "ar": "يظن بارتياب",
-     "ex": "I suspect a mistake here.",
-     "exar": "أظن في غلط هنا.",
-     "a": "suspect",
-     "s": "i-suspect-a-mistake-here"
-    },
-    {
-     "es": "expect",
-     "pron": "إكسپِكت",
-     "pos": "فعل",
-     "ar": "يتوقع",
-     "ex": "We expect a decision today.",
-     "exar": "نتوقع قرار النهاردة.",
-     "a": "expect",
-     "s": "we-expect-a-decision-today"
-    },
-    {
-     "es": "predict",
-     "pron": "پرِدِكت",
-     "pos": "فعل",
-     "ar": "يتنبأ",
-     "ex": "Nobody predicted the drop.",
-     "exar": "محدش تنبأ بالهبوط.",
-     "a": "predict",
-     "s": "nobody-predicted-the-drop"
-    },
-    {
      "es": "doubt",
      "pron": "داوت",
      "pos": "فعل",
@@ -20073,36 +16847,6 @@
      "exar": "أشك في الرقم.",
      "a": "doubt",
      "s": "i-doubt-the-figure"
-    },
-    {
-     "es": "resolve",
-     "pron": "رِزولڤ",
-     "pos": "فعل",
-     "ar": "يحسم",
-     "ex": "They resolved the dispute.",
-     "exar": "هم حسموا الخلاف.",
-     "a": "resolve",
-     "s": "they-resolved-the-dispute"
-    },
-    {
-     "es": "conclude",
-     "pron": "كونكلود",
-     "pos": "فعل",
-     "ar": "يستنتج",
-     "ex": "The panel concluded quickly.",
-     "exar": "اللجنة استنتجت بسرعة.",
-     "a": "conclude",
-     "s": "the-panel-concluded-quickly"
-    },
-    {
-     "es": "decide",
-     "pron": "دِسايد",
-     "pos": "فعل",
-     "ar": "يقرر",
-     "ex": "They decided against it.",
-     "exar": "هم قرروا ضده.",
-     "a": "decide",
-     "s": "they-decided-against-it"
     }
    ]
   },
@@ -20112,36 +16856,6 @@
    "desc": "كلمات الحقب والفترات.",
    "words": [
     {
-     "es": "decade",
-     "pron": "دِكيد",
-     "pos": "اسم",
-     "ar": "عقد",
-     "ex": "The decade brought change.",
-     "exar": "العقد جاب تغيير.",
-     "a": "decade",
-     "s": "the-decade-brought-change"
-    },
-    {
-     "es": "century",
-     "pron": "سِنچَري",
-     "pos": "اسم",
-     "ar": "قرن",
-     "ex": "The century closed quietly.",
-     "exar": "القرن خلص بهدوء.",
-     "a": "century",
-     "s": "the-century-closed-quietly"
-    },
-    {
-     "es": "era",
-     "pron": "إرَ",
-     "pos": "اسم",
-     "ar": "حقبة",
-     "ex": "A new era began.",
-     "exar": "حقبة جديدة بدأت.",
-     "a": "era",
-     "s": "a-new-era-began"
-    },
-    {
      "es": "epoch",
      "pron": "إپُك",
      "pos": "اسم",
@@ -20150,26 +16864,6 @@
      "exar": "عصر فاصل في الطب.",
      "a": "epoch",
      "s": "an-epoch-in-medicine"
-    },
-    {
-     "es": "phase",
-     "pron": "فيز",
-     "pos": "اسم",
-     "ar": "مرحلة",
-     "ex": "The first phase ended.",
-     "exar": "المرحلة الأولى خلصت.",
-     "a": "phase",
-     "s": "the-first-phase-ended"
-    },
-    {
-     "es": "stage",
-     "pron": "ستيج",
-     "pos": "اسم",
-     "ar": "طور",
-     "ex": "The project is at an early stage.",
-     "exar": "المشروع في طور مبكر.",
-     "a": "stage",
-     "s": "the-project-is-at-an-early-stage"
     }
    ]
   },
@@ -20189,16 +16883,6 @@
      "s": "a-youthful-team-led-it"
     },
     {
-     "es": "mature",
-     "pron": "مِتشور",
-     "pos": "صفة",
-     "ar": "ناضج",
-     "ex": "A mature response helped.",
-     "exar": "رد ناضج ساعد.",
-     "a": "mature",
-     "s": "a-mature-response-helped"
-    },
-    {
      "es": "immature",
      "pron": "إمِتشور",
      "pos": "صفة",
@@ -20207,16 +16891,6 @@
      "exar": "تعليق غير ناضج خربه.",
      "a": "immature",
      "s": "an-immature-remark-spoiled-it"
-    },
-    {
-     "es": "senior",
-     "pron": "سينيَر",
-     "pos": "صفة",
-     "ar": "أقدم أو أكبر",
-     "ex": "A senior engineer signed off.",
-     "exar": "مهندس أقدم اعتمد.",
-     "a": "senior",
-     "s": "a-senior-engineer-signed-off"
     }
    ]
   },
@@ -20246,36 +16920,6 @@
      "s": "do-not-mumble-in-interviews"
     },
     {
-     "es": "whisper",
-     "pron": "وِسپَر",
-     "pos": "فعل",
-     "ar": "يهمس",
-     "ex": "They whispered in the corner.",
-     "exar": "هم همسوا في الركن.",
-     "a": "whisper",
-     "s": "they-whispered-in-the-corner"
-    },
-    {
-     "es": "shout",
-     "pron": "شاوت",
-     "pos": "فعل",
-     "ar": "يصيح",
-     "ex": "He shouted across the street.",
-     "exar": "هو صاح عبر الشارع.",
-     "a": "shout",
-     "s": "he-shouted-across-the-street"
-    },
-    {
-     "es": "yell",
-     "pron": "يِل",
-     "pos": "فعل",
-     "ar": "يزعق",
-     "ex": "The coach yelled twice.",
-     "exar": "المدرب زعق مرتين.",
-     "a": "yell",
-     "s": "the-coach-yelled-twice"
-    },
-    {
      "es": "murmur",
      "pron": "مِرمَر",
      "pos": "فعل",
@@ -20284,16 +16928,6 @@
      "exar": "الجمهور دندن.",
      "a": "murmur",
      "s": "the-crowd-murmured"
-    },
-    {
-     "es": "declare",
-     "pron": "دِكلير",
-     "pos": "فعل",
-     "ar": "يعلن رسميًا",
-     "ex": "They declared a shortage.",
-     "exar": "هم أعلنوا نقص.",
-     "a": "declare",
-     "s": "they-declared-a-shortage"
     }
    ]
   },
@@ -20341,16 +16975,6 @@
      "exar": "بداية حيوية حددت النبرة.",
      "a": "energetic",
      "s": "an-energetic-start-set-the-tone"
-    },
-    {
-     "es": "exhausted",
-     "pron": "إگزوٓستِد",
-     "pos": "صفة",
-     "ar": "منهك",
-     "ex": "They were exhausted by noon.",
-     "exar": "هم كانوا منهكين الظهر.",
-     "a": "exhausted",
-     "s": "they-were-exhausted-by-noon"
     },
     {
      "es": "refreshed",
@@ -20408,26 +17032,6 @@
      "exar": "الإجازة السنوية عشرين يوم.",
      "a": "leave",
      "s": "annual-leave-is-twenty-days"
-    },
-    {
-     "es": "absence",
-     "pron": "أبسِنس",
-     "pos": "اسم",
-     "ar": "غياب",
-     "ex": "Absence needs a note.",
-     "exar": "الغياب محتاج مذكرة.",
-     "a": "absence",
-     "s": "absence-needs-a-note"
-    },
-    {
-     "es": "coverage",
-     "pron": "كاڤِرِج",
-     "pos": "اسم",
-     "ar": "تغطية بالنيابة",
-     "ex": "Coverage during holidays is tight.",
-     "exar": "التغطية في الأجازات ضيقة.",
-     "a": "coverage",
-     "s": "coverage-during-holidays-is-tight"
     }
    ]
   },
@@ -20484,16 +17088,6 @@
    "desc": "كلمات التوفر.",
    "words": [
     {
-     "es": "accessible",
-     "pron": "أكسِسِبَل",
-     "pos": "صفة",
-     "ar": "متاح الوصول",
-     "ex": "The site is accessible by bus.",
-     "exar": "الموقع متاح بالأتوبيس.",
-     "a": "accessible",
-     "s": "the-site-is-accessible-by-bus"
-    },
-    {
      "es": "obtainable",
      "pron": "أبتينَبَل",
      "pos": "صفة",
@@ -20512,16 +17106,6 @@
      "exar": "حل دائم طلع عصي المنال.",
      "a": "elusive",
      "s": "a-lasting-fix-proved-elusive"
-    },
-    {
-     "es": "unavailable",
-     "pron": "أنَڤايلَبَل",
-     "pos": "صفة",
-     "ar": "غير متوفر",
-     "ex": "The room is unavailable tonight.",
-     "exar": "الأوضة مش متوفرة الليلة.",
-     "a": "unavailable",
-     "s": "the-room-is-unavailable-tonight"
     }
    ]
   },
@@ -20530,36 +17114,6 @@
    "title": "مفاهيم وأفكار C2",
    "desc": "كلمات الفكر.",
    "words": [
-    {
-     "es": "notion",
-     "pron": "نوشِن",
-     "pos": "اسم",
-     "ar": "فكرة عامة",
-     "ex": "The notion is outdated.",
-     "exar": "الفكرة قديمة.",
-     "a": "notion",
-     "s": "the-notion-is-outdated"
-    },
-    {
-     "es": "concept",
-     "pron": "كونسِپت",
-     "pos": "اسم",
-     "ar": "مفهوم",
-     "ex": "The concept needs testing.",
-     "exar": "المفهوم محتاج اختبار.",
-     "a": "concept",
-     "s": "the-concept-needs-testing"
-    },
-    {
-     "es": "principle",
-     "pron": "پرِنسِپَل",
-     "pos": "اسم",
-     "ar": "مبدأ",
-     "ex": "One principle guides them.",
-     "exar": "مبدأ واحد بيوجههم.",
-     "a": "principle",
-     "s": "one-principle-guides-them"
-    },
     {
      "es": "premise",
      "pron": "پرِميس",
@@ -20626,26 +17180,6 @@
      "exar": "اللجنة اتحلت.",
      "a": "disband",
      "s": "the-committee-was-disbanded"
-    },
-    {
-     "es": "unite",
-     "pron": "يونايت",
-     "pos": "فعل",
-     "ar": "يوحد",
-     "ex": "The crisis united them.",
-     "exar": "الأزمة وحدتهم.",
-     "a": "unite",
-     "s": "the-crisis-united-them"
-    },
-    {
-     "es": "divide",
-     "pron": "دِڤايد",
-     "pos": "فعل",
-     "ar": "يقسم",
-     "ex": "The issue divided the board.",
-     "exar": "الموضوع قسم المجلس.",
-     "a": "divide",
-     "s": "the-issue-divided-the-board"
     }
    ]
   },
@@ -20655,66 +17189,6 @@
    "desc": "كلمات الجلاء والغموض.",
    "words": [
     {
-     "es": "obvious",
-     "pron": "أبڤيَس",
-     "pos": "صفة",
-     "ar": "بديهي",
-     "ex": "The cause is obvious.",
-     "exar": "السبب بديهي.",
-     "a": "obvious",
-     "s": "the-cause-is-obvious"
-    },
-    {
-     "es": "evident",
-     "pron": "إڤِدِنت",
-     "pos": "صفة",
-     "ar": "ظاهر",
-     "ex": "It became evident later.",
-     "exar": "بقى ظاهر بعدين.",
-     "a": "evident",
-     "s": "it-became-evident-later"
-    },
-    {
-     "es": "apparent",
-     "pron": "أپارِنت",
-     "pos": "صفة",
-     "ar": "بيّن",
-     "ex": "The apparent gain was small.",
-     "exar": "المكسب البيّن كان صغير.",
-     "a": "apparent",
-     "s": "the-apparent-gain-was-small"
-    },
-    {
-     "es": "vague",
-     "pron": "ڤيگ",
-     "pos": "صفة",
-     "ar": "مبهم",
-     "ex": "A vague promise means nothing.",
-     "exar": "وعد مبهم ملوش معنى.",
-     "a": "vague",
-     "s": "a-vague-promise-means-nothing"
-    },
-    {
-     "es": "distinct",
-     "pron": "دِستِنكت",
-     "pos": "صفة",
-     "ar": "متمايز",
-     "ex": "Two distinct groups emerged.",
-     "exar": "مجموعتين متمايزتين ظهروا.",
-     "a": "distinct",
-     "s": "two-distinct-groups-emerged"
-    },
-    {
-     "es": "definite",
-     "pron": "دِفِنِت",
-     "pos": "صفة",
-     "ar": "مؤكد",
-     "ex": "A definite answer is needed.",
-     "exar": "رد مؤكد مطلوب.",
-     "a": "definite",
-     "s": "a-definite-answer-is-needed"
-    },
-    {
      "es": "indefinite",
      "pron": "إندِفِنِت",
      "pos": "صفة",
@@ -20723,63 +17197,6 @@
      "exar": "تأخير غير محدد جه بعد كده.",
      "a": "indefinite",
      "s": "an-indefinite-delay-followed"
-    }
-   ]
-  },
-  {
-   "id": "c2-choose1",
-   "title": "أفعال الاختيار C2",
-   "desc": "كلمات الانتقاء.",
-   "words": [
-    {
-     "es": "opt",
-     "pron": "أپت",
-     "pos": "فعل",
-     "ar": "يختار بديلًا",
-     "ex": "They opted for the cheaper plan.",
-     "exar": "هم اختاروا الخطة الأرخص.",
-     "a": "opt",
-     "s": "they-opted-for-the-cheaper-plan"
-    },
-    {
-     "es": "select",
-     "pron": "سِلِكت",
-     "pos": "فعل",
-     "ar": "ينتقي",
-     "ex": "Select two candidates only.",
-     "exar": "انتقي مرشحين اتنين بس.",
-     "a": "select",
-     "s": "select-two-candidates-only"
-    },
-    {
-     "es": "reject",
-     "pron": "رِجِكت",
-     "pos": "فعل",
-     "ar": "يرفض",
-     "ex": "They rejected the bid.",
-     "exar": "هم رفضوا العرض.",
-     "a": "reject",
-     "s": "they-rejected-the-bid"
-    },
-    {
-     "es": "refuse",
-     "pron": "رِفيوز",
-     "pos": "فعل",
-     "ar": "يرفض القبول",
-     "ex": "He refused to sign.",
-     "exar": "هو رفض يوقّع.",
-     "a": "refuse",
-     "s": "he-refused-to-sign"
-    },
-    {
-     "es": "prefer",
-     "pron": "پرِفِر",
-     "pos": "فعل",
-     "ar": "يفضل",
-     "ex": "I prefer the earlier version.",
-     "exar": "بفضّل النسخة الأولى.",
-     "a": "prefer",
-     "s": "i-prefer-the-earlier-version"
     }
    ]
   },
@@ -20797,46 +17214,6 @@
      "exar": "معرفة قديمة اتصلت.",
      "a": "acquaintance",
      "s": "an-old-acquaintance-called"
-    },
-    {
-     "es": "rival",
-     "pron": "رايفَل",
-     "pos": "اسم",
-     "ar": "منافس",
-     "ex": "A rival opened nearby.",
-     "exar": "منافس فتح قريب.",
-     "a": "rival",
-     "s": "a-rival-opened-nearby"
-    },
-    {
-     "es": "stranger",
-     "pron": "ستريجَر",
-     "pos": "اسم",
-     "ar": "غريب",
-     "ex": "A stranger helped us.",
-     "exar": "غريب ساعدنا.",
-     "a": "stranger",
-     "s": "a-stranger-helped-us"
-    },
-    {
-     "es": "host",
-     "pron": "هوست",
-     "pos": "اسم",
-     "ar": "مضيف",
-     "ex": "The host greeted everyone.",
-     "exar": "المضيف رحب بالكل.",
-     "a": "host",
-     "s": "the-host-greeted-everyone"
-    },
-    {
-     "es": "client",
-     "pron": "كلايَنت",
-     "pos": "اسم",
-     "ar": "عميل",
-     "ex": "The client approved the proof.",
-     "exar": "العميل وافق على البروفة.",
-     "a": "client",
-     "s": "the-client-approved-the-proof"
     }
    ]
   },
@@ -20846,26 +17223,6 @@
    "desc": "كلمات الحالة.",
    "words": [
     {
-     "es": "annoyed",
-     "pron": "أنويد",
-     "pos": "صفة",
-     "ar": "منزعج",
-     "ex": "She was annoyed by the noise.",
-     "exar": "هي اتضايقت من الضوضاء.",
-     "a": "annoyed",
-     "s": "she-was-annoyed-by-the-noise"
-    },
-    {
-     "es": "furious",
-     "pron": "فيوريَس",
-     "pos": "صفة",
-     "ar": "غاضب جدًا",
-     "ex": "The manager was furious.",
-     "exar": "المدير كان غاضب جدًا.",
-     "a": "furious",
-     "s": "the-manager-was-furious"
-    },
-    {
      "es": "terrified",
      "pron": "تِرفايد",
      "pos": "صفة",
@@ -20874,26 +17231,6 @@
      "exar": "هو كان مرعوب من الطيران.",
      "a": "terrified",
      "s": "he-was-terrified-of-flying"
-    },
-    {
-     "es": "thrilled",
-     "pron": "ثريلْد",
-     "pos": "صفة",
-     "ar": "مبتهج جدًا",
-     "ex": "They were thrilled with the result.",
-     "exar": "هما اتبسطوا جدًا بالنتيجة.",
-     "a": "thrilled",
-     "s": "they-were-thrilled-with-the-result"
-    },
-    {
-     "es": "bored",
-     "pron": "بورد",
-     "pos": "صفة",
-     "ar": "متملل",
-     "ex": "The class looked bored.",
-     "exar": "الفصل بان متملل.",
-     "a": "bored",
-     "s": "the-class-looked-bored"
     },
     {
      "es": "amused",
@@ -20913,36 +17250,6 @@
    "desc": "كلمات المعاملة المالية.",
    "words": [
     {
-     "es": "lend",
-     "pron": "لِند",
-     "pos": "فعل",
-     "ar": "يقرض",
-     "ex": "They lent him the deposit.",
-     "exar": "هم أقرضوه التأمين.",
-     "a": "lend",
-     "s": "they-lent-him-the-deposit"
-    },
-    {
-     "es": "spend",
-     "pron": "سپِند",
-     "pos": "فعل",
-     "ar": "ينفق",
-     "ex": "They spent the budget early.",
-     "exar": "هم صرفوا الميزانية بدري.",
-     "a": "spend",
-     "s": "they-spent-the-budget-early"
-    },
-    {
-     "es": "donate",
-     "pron": "دونيت",
-     "pos": "فعل",
-     "ar": "يتبرع",
-     "ex": "A firm donated the equipment.",
-     "exar": "شركة تبرعت بالمعدات.",
-     "a": "donate",
-     "s": "a-firm-donated-the-equipment"
-    },
-    {
      "es": "fund",
      "pron": "فَند",
      "pos": "فعل",
@@ -20959,16 +17266,6 @@
    "title": "أفعال الترتيب C2",
    "desc": "كلمات التنظيم.",
    "words": [
-    {
-     "es": "arrange",
-     "pron": "أرينج",
-     "pos": "فعل",
-     "ar": "يرتب",
-     "ex": "Arrange the files by date.",
-     "exar": "رتب الملفات بالتاريخ.",
-     "a": "arrange",
-     "s": "arrange-the-files-by-date"
-    },
     {
      "es": "categorise",
      "pron": "كاتِگُرايز",
@@ -20997,16 +17294,6 @@
    "desc": "كلمات إضافية للمستوى.",
    "words": [
     {
-     "es": "criterion",
-     "pron": "كرايتيريَن",
-     "pos": "اسم",
-     "ar": "معيار حكم",
-     "ex": "Each criterion is weighted.",
-     "exar": "كل معيار له وزن.",
-     "a": "criterion",
-     "s": "each-criterion-is-weighted"
-    },
-    {
      "es": "parameter",
      "pron": "پارامِتَر",
      "pos": "اسم",
@@ -21025,16 +17312,6 @@
      "exar": "الغرامة رادع.",
      "a": "deterrent",
      "s": "the-fine-is-a-deterrent"
-    },
-    {
-     "es": "grievance",
-     "pron": "گريڤَنس",
-     "pos": "اسم",
-     "ar": "شكوى رسمية",
-     "ex": "A grievance was lodged.",
-     "exar": "شكوى رسمية اتقدمت.",
-     "a": "grievance",
-     "s": "a-grievance-was-lodged"
     }
    ]
   },
@@ -21104,16 +17381,6 @@
      "s": "a-credible-source-confirmed-it"
     },
     {
-     "es": "inevitable",
-     "pron": "إنِڤِتَبَل",
-     "pos": "صفة",
-     "ar": "محتوم",
-     "ex": "A price rise was inevitable.",
-     "exar": "زيادة السعر كانت محتومة.",
-     "a": "inevitable",
-     "s": "a-price-rise-was-inevitable"
-    },
-    {
      "es": "versatile",
      "pron": "ڤِرسَتايل",
      "pos": "صفة",
@@ -21122,26 +17389,6 @@
      "exar": "أداة متعددة الاستخدام تستحق مكانها.",
      "a": "versatile",
      "s": "a-versatile-tool-earns-its-place"
-    },
-    {
-     "es": "adequate",
-     "pron": "أدِكوِت",
-     "pos": "صفة",
-     "ar": "كافٍ",
-     "ex": "Adequate notice was given.",
-     "exar": "إخطار كافٍ اتدى.",
-     "a": "adequate",
-     "s": "adequate-notice-was-given"
-    },
-    {
-     "es": "comprehensive",
-     "pron": "كومپرِهِنِسِڤ",
-     "pos": "صفة",
-     "ar": "شامل",
-     "ex": "A comprehensive review was done.",
-     "exar": "مراجعة شاملة اتعملت.",
-     "a": "comprehensive",
-     "s": "a-comprehensive-review-was-done"
     },
     {
      "es": "unanimous",
@@ -21266,16 +17513,6 @@
      "exar": "بعد الحدث التحذير كان واضح.",
      "a": "hindsight",
      "s": "in-hindsight-the-warning-was-clear"
-    },
-    {
-     "es": "insight",
-     "pron": "إنسايت",
-     "pos": "اسم",
-     "ar": "بصيرة",
-     "ex": "An insight changed the plan.",
-     "exar": "بصيرة غيرت الخطة.",
-     "a": "insight",
-     "s": "an-insight-changed-the-plan"
     },
     {
      "es": "oversight",
