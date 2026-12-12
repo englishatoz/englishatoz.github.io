@@ -40,10 +40,10 @@
    "href": "/en/",
    "img": "/assets/img/v3/lang-en.png",
    "on": true,
-   "words": 6889,
-   "topics": 410,
+   "words": 8416,
+   "topics": 576,
    "grammar": 90,
-   "audio": 13665,
+   "audio": 16385,
    "range": "A1 → C2",
    "sectionIds": [
     "abc",
