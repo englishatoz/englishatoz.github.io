@@ -6,7 +6,7 @@
 "name": "بناء يدوي لمفردات C1 الإيطالية",
 "url": "https://www.internazionale.it/opinione/tullio-de-mauro/2016/12/23/il-nuovo-vocabolario-di-base-della-lingua-italiana",
 "officialItems": 1500,
-"note": "مستوى C1: 999 كلمة مكتوبة بالإيد في 92 موضوع. كل كلمة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم."
+"note": "مستوى C1: 1093 كلمة مكتوبة بالإيد في 107 موضوع. كل كلمة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم."
 },
 "log": [
 "C1 rebuild: 114 words in 5 topics",
@@ -31,7 +31,12 @@
 "C1 rebuild: 906 words in 80 topics",
 "C1 rebuild: 945 words in 84 topics",
 "C1 rebuild: 971 words in 88 topics",
-"C1 rebuild: 999 words in 92 topics"
+"C1 rebuild: 999 words in 92 topics",
+"C1 rebuild: 1031 words in 97 topics",
+"C1 rebuild: 1031 words in 97 topics",
+"C1 rebuild: 1064 words in 102 topics",
+"C1 rebuild: 1064 words in 102 topics",
+"C1 rebuild: 1093 words in 107 topics"
 ],
 "topics": [
 {
@@ -1039,7 +1044,7 @@
 },
 {
 "es": "stagnazione",
-"pron": "ستانيatsيونِه",
+"pron": "ستانيونِه",
 "pos": "اسم",
 "ar": "ركود",
 "ex": "La stagnazione dura da anni.",
@@ -4594,7 +4599,7 @@
 },
 {
 "es": "partenariato",
-"pron": "پارتِناريato",
+"pron": "پارتِناريّاتو",
 "pos": "اسم",
 "ar": "شراكة",
 "ex": "Il partenariato pubblico-privato è diffuso.",
@@ -6701,6 +6706,1051 @@
 "exar": "منطقة الخطر مسكونة.",
 "a": "it-c1-zona-a-rischio",
 "s": "it-c1-zona-a-rischio-slow"
+}
+]
+},
+{
+"id": "it-c1-societa12",
+"title": "تضامن وسياسات C1",
+"desc": "مصطلحات الحماية.",
+"words": [
+{
+"es": "rete di sicurezza",
+"pron": "رِتِه دي سيكورِتسا",
+"pos": "تعبير",
+"ar": "شبكة أمان",
+"ex": "La rete di sicurezza è lacunosa.",
+"exar": "شبكة الأمان ناقصة.",
+"a": "it-c1-rete-di-sicurezza",
+"s": "it-c1-rete-di-sicurezza-slow"
+},
+{
+"es": "sostegno al reddito",
+"pron": "سوستينييو أل رِدّيتو",
+"pos": "تعبير",
+"ar": "دعم الدخل",
+"ex": "Il sostegno al reddito è temporaneo.",
+"exar": "دعم الدخل مؤقت.",
+"a": "it-c1-sostegno-al-reddito",
+"s": "it-c1-sostegno-al-reddito-slow"
+},
+{
+"es": "reddito di cittadinanza",
+"pron": "رِدّيتو دي تيتّادينانتسا",
+"pos": "تعبير",
+"ar": "دخل المواطنة",
+"ex": "Il reddito di cittadinanza è stato riformato.",
+"exar": "دخل المواطنة اتعمل له إصلاح.",
+"a": "it-c1-reddito-di-cittadinanza",
+"s": "it-c1-reddito-di-cittadinanza-slow"
+},
+{
+"es": "inclusione attiva",
+"pron": "إنكلوزيونِه أتّيڤا",
+"pos": "تعبير",
+"ar": "دمج فعّال",
+"ex": "L inclusione attiva richiede lavoro.",
+"exar": "الدمج الفعال محتاج شغل.",
+"a": "it-c1-inclusione-attiva",
+"s": "it-c1-inclusione-attiva-slow"
+},
+{
+"es": "politica abitativa",
+"pron": "پوليتيكا أبيراتيڤا",
+"pos": "تعبير",
+"ar": "سياسة إسكان",
+"ex": "La politica abitativa è assente.",
+"exar": "سياسة الإسكان غايبة.",
+"a": "it-c1-politica-abitativa",
+"s": "it-c1-politica-abitativa-slow"
+},
+{
+"es": "servizi alla persona",
+"pron": "سِرڤيتسي ألّا پِرسونا",
+"pos": "تعبير",
+"ar": "خدمات شخصية",
+"ex": "I servizi alla persona sono carenti.",
+"exar": "الخدمات الشخصية ناقصة.",
+"a": "it-c1-servizi-alla-persona",
+"s": "it-c1-servizi-alla-persona-slow"
+},
+{
+"es": "non autosufficienza",
+"pron": "نون أوتوسوفّيتشِنتسا",
+"pos": "اسم",
+"ar": "عدم الاكتفاء الذاتي",
+"ex": "La non autosufficienza pesa sulle famiglie.",
+"exar": "عدم الاكتفاء بيثقل على الأسر.",
+"a": "it-c1-non-autosufficienza",
+"s": "it-c1-non-autosufficienza-slow"
+},
+{
+"es": "caregiver",
+"pron": "كيرغيفِر",
+"pos": "اسم",
+"ar": "مقدّم رعاية",
+"ex": "I caregiver sono invisibili.",
+"exar": "مقدّمي الرعاية غير مرئيين.",
+"a": "it-c1-caregiver",
+"s": "it-c1-caregiver-slow"
+}
+]
+},
+{
+"id": "it-c1-economia14",
+"title": "استثمار وتمويل C1",
+"desc": "مصطلحات مالية.",
+"words": [
+{
+"es": "capitale proprio",
+"pron": "كاپيتالِه پروپريو",
+"pos": "تعبير",
+"ar": "حقوق ملكية",
+"ex": "Il capitale proprio è insufficiente.",
+"exar": "حقوق الملكية غير كافية.",
+"a": "it-c1-capitale-proprio",
+"s": "it-c1-capitale-proprio-slow"
+},
+{
+"es": "capitale di debito",
+"pron": "كاپيتالِه دي ديبيتو",
+"pos": "تعبير",
+"ar": "رأس مال مدين",
+"ex": "Il capitale di debito costa.",
+"exar": "رأس المال المدين مكلف.",
+"a": "it-c1-capitale-di-debito",
+"s": "it-c1-capitale-di-debito-slow"
+},
+{
+"es": "leva finanziaria",
+"pron": "لِڤا فينانتسياريا",
+"pos": "تعبير",
+"ar": "رفع مالي",
+"ex": "La leva finanziaria è alta.",
+"exar": "الرفع المالي عالي.",
+"a": "it-c1-leva-finanziaria",
+"s": "it-c1-leva-finanziaria-slow"
+},
+{
+"es": "rendimento atteso",
+"pron": "رِنديمينتو أتّيسو",
+"pos": "تعبير",
+"ar": "عائد متوقع",
+"ex": "Il rendimento atteso è modesto.",
+"exar": "العائد المتوقع متواضع.",
+"a": "it-c1-rendimento-atteso",
+"s": "it-c1-rendimento-atteso-slow"
+},
+{
+"es": "rischio sistemico",
+"pron": "ريسكيو سيستيميكو",
+"pos": "تعبير",
+"ar": "خطر نظامي",
+"ex": "Il rischio sistemico è sottovalutato.",
+"exar": "الخطر النظامي مقلل.",
+"a": "it-c1-rischio-sistemico",
+"s": "it-c1-rischio-sistemico-slow"
+},
+{
+"es": "diversificazione",
+"pron": "ديڤِرسيفيكاتسيونِه",
+"pos": "اسم",
+"ar": "تنويع",
+"ex": "La diversificazione riduce il rischio.",
+"exar": "التنويع بيقلل الخطر.",
+"a": "it-c1-diversificazione",
+"s": "it-c1-diversificazione-slow"
+},
+{
+"es": "orizzonte di investimento",
+"pron": "أوريتسونتِه دي إنڤِستيمينتو",
+"pos": "تعبير",
+"ar": "أفق الاستثمار",
+"ex": "L orizzonte di investimento è lungo.",
+"exar": "أفق الاستثمار طويل.",
+"a": "it-c1-orizzonte-di-investimento",
+"s": "it-c1-orizzonte-di-investimento-slow"
+}
+]
+},
+{
+"id": "it-c1-cultura9",
+"title": "نقد ثقافي C1",
+"desc": "مفاهيم الهوية.",
+"words": [
+{
+"es": "identità culturale",
+"pron": "إيدِنتيتا كولتورالِه",
+"pos": "تعبير",
+"ar": "هوية ثقافية",
+"ex": "L identità culturale non è fissa.",
+"exar": "الهوية الثقافية مش ثابتة.",
+"a": "it-c1-identita-culturale",
+"s": "it-c1-identita-culturale-slow"
+},
+{
+"es": "memoria pubblica",
+"pron": "ميموريا پوبّليكا",
+"pos": "تعبير",
+"ar": "ذاكرة عامة",
+"ex": "La memoria pubblica si seleziona.",
+"exar": "الذاكرة العامة بتُنتقى.",
+"a": "it-c1-memoria-pubblica",
+"s": "it-c1-memoria-pubblica-slow"
+},
+{
+"es": "rappresentazione",
+"pron": "راپّرِزِنتاتسيونِه",
+"pos": "اسم",
+"ar": "تمثيل/صورة",
+"ex": "La rappresentazione dei migranti è stereotipata.",
+"exar": "صورة المهاجرين نمطية.",
+"a": "it-c1-rappresentazione",
+"s": "it-c1-rappresentazione-slow"
+},
+{
+"es": "stereotipo culturale",
+"pron": "ستيريوتيپو كولتورالِه",
+"pos": "تعبير",
+"ar": "صورة نمطية ثقافية",
+"ex": "Lo stereotipo culturale resiste.",
+"exar": "الصورة النمطية صامدة.",
+"a": "it-c1-stereotipo-culturale",
+"s": "it-c1-stereotipo-culturale-slow"
+},
+{
+"es": "appropriazione culturale",
+"pron": "أپّروپرياتسيونِه كولتورالِه",
+"pos": "تعبير",
+"ar": "استيلاء ثقافي",
+"ex": "L appropriazione culturale è contestata.",
+"exar": "الاستيلاء الثقافي متعارض عليه.",
+"a": "it-c1-appropriazione-culturale",
+"s": "it-c1-appropriazione-culturale-slow"
+},
+{
+"es": "ibridazione",
+"pron": "إبريداتسيونِه",
+"pos": "اسم",
+"ar": "تهجين",
+"ex": "L ibridazione produce novità.",
+"exar": "التهجين بيعمل جديد.",
+"a": "it-c1-ibridazione",
+"s": "it-c1-ibridazione-slow"
+}
+]
+},
+{
+"id": "it-c1-tecnologia10",
+"title": "عمل ومنصات C1",
+"desc": "مصطلحات الاقتصاد الرقمي.",
+"words": [
+{
+"es": "economia di piattaforma",
+"pron": "إكونوميا دي پياتّافورما",
+"pos": "تعبير",
+"ar": "اقتصاد المنصات",
+"ex": "L economia di piattaforma precarizza.",
+"exar": "اقتصاد المنصات بيقلل الاستقرار.",
+"a": "it-c1-economia-di-piattaforma",
+"s": "it-c1-economia-di-piattaforma-slow"
+},
+{
+"es": "lavoratore autonomo",
+"pron": "لاڤوراتورِه أوتونومو",
+"pos": "تعبير",
+"ar": "عامل مستقل",
+"ex": "Il lavoratore autonomo è senza tutele.",
+"exar": "العامل المستقل بلا حماية.",
+"a": "it-c1-lavoratore-autonomo",
+"s": "it-c1-lavoratore-autonomo-slow"
+},
+{
+"es": "algoritmo di assegnazione",
+"pron": "ألغوريتمو دي أسّينيازيونِه",
+"pos": "تعبير",
+"ar": "خوارزمية إسناد",
+"ex": "L algoritmo di assegnazione è opaco.",
+"exar": "خوارزمية الإسناد غامضة.",
+"a": "it-c1-algoritmo-di-assegnazione",
+"s": "it-c1-algoritmo-di-assegnazione-slow"
+},
+{
+"es": "valutazione reputazionale",
+"pron": "ڤالوتاتسيونِه رِيپوتاتسيونالِه",
+"pos": "تعبير",
+"ar": "تقييم سمعة",
+"ex": "La valutazione reputazionale è arbitraria.",
+"exar": "تقييم السمعة تعسفي.",
+"a": "it-c1-valutazione-reputazionale",
+"s": "it-c1-valutazione-reputazionale-slow"
+},
+{
+"es": "monopsonio",
+"pron": "مونوپسونيو",
+"pos": "اسم",
+"ar": "احتكار شرائي",
+"ex": "Il monopsonio abbassa i compensi.",
+"exar": "الاحتكار الشرائي بيقلل الأجور.",
+"a": "it-c1-monopsonio",
+"s": "it-c1-monopsonio-slow"
+}
+]
+},
+{
+"id": "it-c1-ambiente12",
+"title": "سياسة مناخية C1",
+"desc": "مصطلحات مفاوضات.",
+"words": [
+{
+"es": "accordo vincolante",
+"pron": "أكّوردو ڤينكولانتِه",
+"pos": "تعبير",
+"ar": "اتفاق ملزم",
+"ex": "Serve un accordo vincolante.",
+"exar": "لازم اتفاق ملزم.",
+"a": "it-c1-accordo-vincolante",
+"s": "it-c1-accordo-vincolante-slow"
+},
+{
+"es": "impegno di riduzione",
+"pron": "إمپينييو دي ريدوتسيونِه",
+"pos": "تعبير",
+"ar": "التزام تخفيض",
+"ex": "Gli impegni di riduzione sono insufficienti.",
+"exar": "التزامات التخفيض غير كافية.",
+"a": "it-c1-impegno-di-riduzione",
+"s": "it-c1-impegno-di-riduzione-slow"
+},
+{
+"es": "fondo per il clima",
+"pron": "فوندو پِر إل كليما",
+"pos": "تعبير",
+"ar": "صندوق مناخي",
+"ex": "Il fondo per il clima è sottofinanziato.",
+"exar": "الصندوق المناخي قليل التمويل.",
+"a": "it-c1-fondo-per-il-clima",
+"s": "it-c1-fondo-per-il-clima-slow"
+},
+{
+"es": "transizione giusta",
+"pron": "ترانزيتسيونِه جوستا",
+"pos": "تعبير",
+"ar": "انتقال عادل",
+"ex": "La transizione giusta protegge i lavoratori.",
+"exar": "الانتقال العادل بيحمي العمال.",
+"a": "it-c1-transizione-giusta",
+"s": "it-c1-transizione-giusta-slow"
+},
+{
+"es": "adattamento",
+"pron": "أداتّامينتو",
+"pos": "اسم",
+"ar": "تكيّف",
+"ex": "L adattamento è sottofinanziato.",
+"exar": "التكيف قليل التمويل.",
+"a": "it-c1-adattamento",
+"s": "it-c1-adattamento-slow"
+},
+{
+"es": "perdita e danno",
+"pron": "پِرديتا إ دانّو",
+"pos": "تعبير",
+"ar": "خسائر وأضرار",
+"ex": "La questione di perdita e danno è aperta.",
+"exar": "مسألة الخسائر والأضرار مفتوحة.",
+"a": "it-c1-perdita-e-danno",
+"s": "it-c1-perdita-e-danno-slow"
+}
+]
+},
+{
+"id": "it-c1-societa13",
+"title": "سكان وهجرة C1",
+"desc": "مصطلحات ديموغرافية.",
+"words": [
+{
+"es": "saldo migratorio",
+"pron": "سالدو ميغراتوريو",
+"pos": "تعبير",
+"ar": "صافي الهجرة",
+"ex": "Il saldo migratorio è positivo.",
+"exar": "صافي الهجرة موجب.",
+"a": "it-c1-saldo-migratorio",
+"s": "it-c1-saldo-migratorio-slow"
+},
+{
+"es": "flusso migratorio",
+"pron": "فلوسّو ميغراتوريو",
+"pos": "تعبير",
+"ar": "تدفق هجرة",
+"ex": "I flussi migratori cambiano.",
+"exar": "تدفقات الهجرة بتتغير.",
+"a": "it-c1-flusso-migratorio",
+"s": "it-c1-flusso-migratorio-slow"
+},
+{
+"es": "richiedente protezione",
+"pron": "ريكيِدِنتِه پروتِتسيونِه",
+"pos": "تعبير",
+"ar": "طالب حماية",
+"ex": "Il richiedente protezione attende.",
+"exar": "طالب الحماية مستني.",
+"a": "it-c1-richiedente-protezione",
+"s": "it-c1-richiedente-protezione-slow"
+},
+{
+"es": "status di rifugiato",
+"pron": "ستاتوس دي ريفوجياتو",
+"pos": "تعبير",
+"ar": "صفة لاجئ",
+"ex": "Lo status di rifugiato è riconosciuto.",
+"exar": "صفة اللاجئ معترف بيها.",
+"a": "it-c1-status-di-rifugiato",
+"s": "it-c1-status-di-rifugiato-slow"
+},
+{
+"es": "integrazione lavorativa",
+"pron": "إنتِغراتسيونِه لاڤوراتيڤا",
+"pos": "تعبير",
+"ar": "اندماج مهني",
+"ex": "L integrazione lavorativa è lenta.",
+"exar": "الاندماج المهني بطيء.",
+"a": "it-c1-integrazione-lavorativa",
+"s": "it-c1-integrazione-lavorativa-slow"
+},
+{
+"es": "rimessa",
+"pron": "ريمِسّا",
+"pos": "اسم",
+"ar": "تحويلات مالية",
+"ex": "Le rimesse sostengono le famiglie.",
+"exar": "التحويلات بتدعم الأسر.",
+"a": "it-c1-rimessa",
+"s": "it-c1-rimessa-slow"
+},
+{
+"es": "ricongiungimento familiare",
+"pron": "ريكوجونجيمينتو",
+"pos": "تعبير",
+"ar": "لمّ شمل الأسرة",
+"ex": "Il ricongiungimento familiare richiede tempo.",
+"exar": "لمّ الشمل محتاج وقت.",
+"a": "it-c1-ricongiungimento-familiare",
+"s": "it-c1-ricongiungimento-familiare-slow"
+}
+]
+},
+{
+"id": "it-c1-economia15",
+"title": "أسواق مالية C1",
+"desc": "مصطلحات البورصة.",
+"words": [
+{
+"es": "mercato azionario",
+"pron": "مِركَتو أتسيوناريو",
+"pos": "تعبير",
+"ar": "سوق الأسهم",
+"ex": "Il mercato azionario è volatile.",
+"exar": "سوق الأسهم متقلب.",
+"a": "it-c1-mercato-azionario",
+"s": "it-c1-mercato-azionario-slow"
+},
+{
+"es": "obbligazione",
+"pron": "أوبّليغاتسيونِه",
+"pos": "اسم",
+"ar": "سند",
+"ex": "L obbligazione rende poco.",
+"exar": "السند عائده قليل.",
+"a": "it-c1-obbligazione",
+"s": "it-c1-obbligazione-slow"
+},
+{
+"es": "rendimento",
+"pron": "رِنديمينتو",
+"pos": "اسم",
+"ar": "عائد",
+"ex": "Il rendimento è negativo.",
+"exar": "العائد سالب.",
+"a": "it-c1-rendimento",
+"s": "it-c1-rendimento-slow"
+},
+{
+"es": "volatilità",
+"pron": "ڤولاتيلِتا",
+"pos": "اسم",
+"ar": "تقلب",
+"ex": "La volatilità è alta.",
+"exar": "التقلب عالي.",
+"a": "it-c1-volatilita",
+"s": "it-c1-volatilita-slow"
+},
+{
+"es": "liquidità",
+"pron": "ليكويديتا",
+"pos": "اسم",
+"ar": "سيولة",
+"ex": "La liquidità è abbondante.",
+"exar": "السيولة وفيرة.",
+"a": "it-c1-liquidita",
+"s": "it-c1-liquidita-slow"
+},
+{
+"es": "bolla speculativa",
+"pron": "بولّا سپيكولاتيڤا",
+"pos": "تعبير",
+"ar": "فقاعة مضاربة",
+"ex": "La bolla speculativa è scoppiata.",
+"exar": "الفقاعة انفجرت.",
+"a": "it-c1-bolla-speculativa",
+"s": "it-c1-bolla-speculativa-slow"
+},
+{
+"es": "default",
+"pron": "دِفولت",
+"pos": "اسم",
+"ar": "تعثر",
+"ex": "Il default è stato evitato.",
+"exar": "التعثر اتمنع.",
+"a": "it-c1-default",
+"s": "it-c1-default-slow"
+}
+]
+},
+{
+"id": "it-c1-cultura10",
+"title": "أدب ومعنى C1",
+"desc": "مفاهيم السرد.",
+"words": [
+{
+"es": "voce narrante",
+"pron": "ڤوتشِه نارّانتِه",
+"pos": "تعبير",
+"ar": "صوت السرد",
+"ex": "La voce narrante è inaffidabile.",
+"exar": "صوت السرد غير موثوق.",
+"a": "it-c1-voce-narrante",
+"s": "it-c1-voce-narrante-slow"
+},
+{
+"es": "punto di vista",
+"pron": "پونتو دي ڤيستا",
+"pos": "تعبير",
+"ar": "وجهة نظر",
+"ex": "Il punto di vista cambia tutto.",
+"exar": "وجهة النظر بتغير كل حاجة.",
+"a": "it-c1-punto-di-vista",
+"s": "it-c1-punto-di-vista-slow"
+},
+{
+"es": "tempo narrativo",
+"pron": "تيمپو نارّاتيڤو",
+"pos": "تعبير",
+"ar": "زمن السرد",
+"ex": "Il tempo narrativo è dilatato.",
+"exar": "زمن السرد ممدود.",
+"a": "it-c1-tempo-narrativo",
+"s": "it-c1-tempo-narrativo-slow"
+},
+{
+"es": "cornice",
+"pron": "كورنيتشِه",
+"pos": "اسم",
+"ar": "إطار سردي",
+"ex": "La cornice regge il racconto.",
+"exar": "الإطار شايل الحكي.",
+"a": "it-c1-cornice",
+"s": "it-c1-cornice-slow"
+},
+{
+"es": "digressione",
+"pron": "ديغرِسّيونِه",
+"pos": "اسم",
+"ar": "استطراد",
+"ex": "La digressione è funzionale.",
+"exar": "الاستطراد وظيفي.",
+"a": "it-c1-digressione",
+"s": "it-c1-digressione-slow"
+},
+{
+"es": "sottotesto",
+"pron": "سوتّوتِستو",
+"pos": "اسم",
+"ar": "نص مضمر",
+"ex": "Il sottotesto è politico.",
+"exar": "النص المضمر سياسي.",
+"a": "it-c1-sottotesto",
+"s": "it-c1-sottotesto-slow"
+}
+]
+},
+{
+"id": "it-c1-istruzione5",
+"title": "تقييم وامتحانات C1",
+"desc": "مصطلحات قياس.",
+"words": [
+{
+"es": "prova strutturata",
+"pron": "پروڤا ستروتّوراتا",
+"pos": "تعبير",
+"ar": "اختبار مُبنى",
+"ex": "La prova strutturata è oggettiva.",
+"exar": "الاختبار المبني موضوعي.",
+"a": "it-c1-prova-strutturata",
+"s": "it-c1-prova-strutturata-slow"
+},
+{
+"es": "griglia di valutazione",
+"pron": "غريغليا دي ڤالوتاتسيونِه",
+"pos": "تعبير",
+"ar": "شبكة تصحيح",
+"ex": "La griglia di valutazione è condivisa.",
+"exar": "شبكة التصحيح متفق عليها.",
+"a": "it-c1-griglia-di-valutazione",
+"s": "it-c1-griglia-di-valutazione-slow"
+},
+{
+"es": "descrittore",
+"pron": "دِسكريببورِه",
+"pos": "اسم",
+"ar": "وصف مستوى",
+"ex": "I descrittori sono chiari.",
+"exar": "أوصاف المستوى واضحة.",
+"a": "it-c1-descrittore",
+"s": "it-c1-descrittore-slow"
+},
+{
+"es": "affidabilità",
+"pron": "أفّيدابيلِتا",
+"pos": "اسم",
+"ar": "ثبات/موثوقية",
+"ex": "L affidabilità dello strumento è alta.",
+"exar": "ثبات الأداة عالي.",
+"a": "it-c1-affidabilita",
+"s": "it-c1-affidabilita-slow"
+},
+{
+"es": "validità",
+"pron": "ڤاليديتا",
+"pos": "اسم",
+"ar": "صلاحية",
+"ex": "La validità del test è dubbia.",
+"exar": "صلاحية الاختبار مشكوك فيها.",
+"a": "it-c1-validita",
+"s": "it-c1-validita-slow"
+},
+{
+"es": "effetto alone",
+"pron": "إفّيتّو ألونِه",
+"pos": "تعبير",
+"ar": "تأثير الهالة",
+"ex": "L effetto alone distorce il voto.",
+"exar": "تأثير الهالة بيحرّف الدرجة.",
+"a": "it-c1-effetto-alone",
+"s": "it-c1-effetto-alone-slow"
+}
+]
+},
+{
+"id": "it-c1-verbi10",
+"title": "أفعال C1 (١٠)",
+"desc": "أفعال تحوّل وتنظيم.",
+"words": [
+{
+"es": "articolare",
+"pron": "أرتيكولاري",
+"pos": "فعل",
+"ar": "يفصّل/ينظّم",
+"ex": "Articolare la proposta.",
+"exar": "نفصّل المقترح.",
+"a": "it-c1-articolare",
+"s": "it-c1-articolare-slow"
+},
+{
+"es": "strutturare",
+"pron": "ستروتّوراري",
+"pos": "فعل",
+"ar": "يهيكل",
+"ex": "Strutturare l intervento.",
+"exar": "نهيكل التدخل.",
+"a": "it-c1-strutturare",
+"s": "it-c1-strutturare-slow"
+},
+{
+"es": "organizzare",
+"pron": "أورغانيتساري",
+"pos": "فعل",
+"ar": "ينظّم",
+"ex": "Organizzare i tempi.",
+"exar": "نظّم المواعيد.",
+"a": "it-c1-organizzare",
+"s": "it-c1-organizzare-slow"
+},
+{
+"es": "gerarchizzare",
+"pron": "جِراركيتساري",
+"pos": "فعل",
+"ar": "يرتّب هرميًا",
+"ex": "Gerarchizzare le priorità.",
+"exar": "نرتّب الأولويات هرميًا.",
+"a": "it-c1-gerarchizzare",
+"s": "it-c1-gerarchizzare-slow"
+},
+{
+"es": "sequenziare",
+"pron": "سِكوِنتسياري",
+"pos": "فعل",
+"ar": "يرتّب تتابعيًا",
+"ex": "Sequenziare le fasi.",
+"exar": "نرتّب المراحل.",
+"a": "it-c1-sequenziare",
+"s": "it-c1-sequenziare-slow"
+},
+{
+"es": "integrare",
+"pron": "إنتِغراري",
+"pos": "فعل",
+"ar": "يدمج",
+"ex": "Integrare i dati.",
+"exar": "ندمج البيانات.",
+"a": "it-c1-integrare",
+"s": "it-c1-integrare-slow"
+},
+{
+"es": "armonizzare",
+"pron": "أرمونيتساري",
+"pos": "فعل",
+"ar": "يوفّق بين",
+"ex": "Armonizzare le norme.",
+"exar": "نوفّق بين القواعد.",
+"a": "it-c1-armonizzare",
+"s": "it-c1-armonizzare-slow"
+}
+]
+},
+{
+"id": "it-c1-ambiente13",
+"title": "طاقة ومدن C1",
+"desc": "مصطلحات بنية تحتية.",
+"words": [
+{
+"es": "infrastruttura",
+"pron": "إنفراستروتّورا",
+"pos": "اسم",
+"ar": "بنية تحتية",
+"ex": "L infrastruttura è vecchia.",
+"exar": "البنية التحتية قديمة.",
+"a": "it-c1-infrastruttura",
+"s": "it-c1-infrastruttura-slow"
+},
+{
+"es": "opera pubblica",
+"pron": "أوپِرا پوبّليكا",
+"pos": "تعبير",
+"ar": "مشروع عام",
+"ex": "L opera pubblica è incompiuta.",
+"exar": "المشروع العام غير مكتمل.",
+"a": "it-c1-opera-pubblica",
+"s": "it-c1-opera-pubblica-slow"
+},
+{
+"es": "cantiere",
+"pron": "كانتيِري",
+"pos": "اسم",
+"ar": "ورشة بناء",
+"ex": "Il cantiere è fermo.",
+"exar": "الورشة واقفة.",
+"a": "it-c1-cantiere",
+"s": "it-c1-cantiere-slow"
+},
+{
+"es": "collaudo",
+"pron": "كولّودو",
+"pos": "اسم",
+"ar": "اختبار استلام",
+"ex": "Il collaudo è rinviato.",
+"exar": "الاستلام اتأجل.",
+"a": "it-c1-collaudo",
+"s": "it-c1-collaudo-slow"
+},
+{
+"es": "manutenzione straordinaria",
+"pron": "مانوتِنتسيونِه ستراورّديناريا",
+"pos": "تعبير",
+"ar": "صيانة استثنائية",
+"ex": "La manutenzione straordinaria è necessaria.",
+"exar": "الصيانة الاستثنائية ضرورية.",
+"a": "it-c1-manutenzione-straordinaria",
+"s": "it-c1-manutenzione-straordinaria-slow"
+},
+{
+"es": "rete stradale",
+"pron": "رِتِه سترادالِه",
+"pos": "تعبير",
+"ar": "شبكة طرق",
+"ex": "La rete stradale è in degrado.",
+"exar": "شبكة الطرق متدهورة.",
+"a": "it-c1-rete-stradale",
+"s": "it-c1-rete-stradale-slow"
+}
+]
+},
+{
+"id": "it-c1-economia16",
+"title": "صناعة وخدمات C1",
+"desc": "مصطلحات قطاعية.",
+"words": [
+{
+"es": "settore manifatturiero",
+"pron": "سِتّورِه مانيفاتّوريِرو",
+"pos": "تعبير",
+"ar": "قطاع تصنيع",
+"ex": "Il settore manifatturiero è in calo.",
+"exar": "قطاع التصنيع بيقل.",
+"a": "it-c1-settore-manifatturiero",
+"s": "it-c1-settore-manifatturiero-slow"
+},
+{
+"es": "terziario",
+"pron": "تِرتسياريو",
+"pos": "اسم",
+"ar": "قطاع خدمات",
+"ex": "Il terziario impiega più persone.",
+"exar": "الخدمات بتشغّل أكتر.",
+"a": "it-c1-terziario",
+"s": "it-c1-terziario-slow"
+},
+{
+"es": "catena di fornitura",
+"pron": "كاتينا دي فورنيتورا",
+"pos": "تعبير",
+"ar": "سلسلة توريد",
+"ex": "La catena di fornitura si è rotta.",
+"exar": "سلسلة التوريد اتقطعت.",
+"a": "it-c1-catena-di-fornitura",
+"s": "it-c1-catena-di-fornitura-slow"
+},
+{
+"es": "scorte",
+"pron": "سكورتِه",
+"pos": "اسم",
+"ar": "مخزون",
+"ex": "Le scorte sono esaurite.",
+"exar": "المخزون خلص.",
+"a": "it-c1-scorte",
+"s": "it-c1-scorte-slow"
+},
+{
+"es": "capacità produttiva",
+"pron": "كاپاتشيتا برودوتّيڤا",
+"pos": "تعبير",
+"ar": "طاقة إنتاجية",
+"ex": "La capacità produttiva è satura.",
+"exar": "الطاقة الإنتاجية مشبعة.",
+"a": "it-c1-capacita-produttiva",
+"s": "it-c1-capacita-produttiva-slow"
+},
+{
+"es": "delocalizzazione",
+"pron": "دِلوكاليتساتسيونِه",
+"pos": "اسم",
+"ar": "نقل الإنتاج",
+"ex": "La delocalizzazione riduce i costi.",
+"exar": "نقل الإنتاج بيقلل التكاليف.",
+"a": "it-c1-delocalizzazione",
+"s": "it-c1-delocalizzazione-slow"
+}
+]
+},
+{
+"id": "it-c1-cultura11",
+"title": "فلسفة السياسة C1",
+"desc": "مفاهيم نظرية.",
+"words": [
+{
+"es": "giustizia distributiva",
+"pron": "جوستيتسيا ديستريبوتيڤا",
+"pos": "تعبير",
+"ar": "عدالة توزيعية",
+"ex": "La giustizia distributiva è contestata.",
+"exar": "العدالة التوزيعية متناقشة.",
+"a": "it-c1-giustizia-distributiva",
+"s": "it-c1-giustizia-distributiva-slow"
+},
+{
+"es": "bene comune",
+"pron": "بِنِه كومونِه",
+"pos": "تعبير",
+"ar": "خير مشترك",
+"ex": "Il bene comune richiede regole.",
+"exar": "الخير المشترك محتاج قواعد.",
+"a": "it-c1-bene-comune",
+"s": "it-c1-bene-comune-slow"
+},
+{
+"es": "contratto sociale",
+"pron": "كونتراتّو سوتشالِه",
+"pos": "تعبير",
+"ar": "عقد اجتماعي",
+"ex": "Il contratto sociale è implicito.",
+"exar": "العقد الاجتماعي ضمني.",
+"a": "it-c1-contratto-sociale",
+"s": "it-c1-contratto-sociale-slow"
+},
+{
+"es": "legittimità democratica",
+"pron": "لِجيتّيميتا دِموكراتيكا",
+"pos": "تعبير",
+"ar": "شرعية ديمقراطية",
+"ex": "La legittimità democratica è in crisi.",
+"exar": "الشرعية الديمقراطية في أزمة.",
+"a": "it-c1-legittimita-democratica",
+"s": "it-c1-legittimita-democratica-slow"
+},
+{
+"es": "pluralismo",
+"pron": "پلوراليزمو",
+"pos": "اسم",
+"ar": "تعددية",
+"ex": "Il pluralismo è una risorsa.",
+"exar": "التعددية مورد.",
+"a": "it-c1-pluralismo",
+"s": "it-c1-pluralismo-slow"
+},
+{
+"es": "tolleranza",
+"pron": "تولّيرانزا",
+"pos": "اسم",
+"ar": "تسامح",
+"ex": "La tolleranza ha limiti.",
+"exar": "التسامح له حدود.",
+"a": "it-c1-tolleranza",
+"s": "it-c1-tolleranza-slow"
+}
+]
+},
+{
+"id": "it-c1-tecnologia11",
+"title": "بحث وتقنية C1",
+"desc": "مصطلحات الابتكار.",
+"words": [
+{
+"es": "prototipazione",
+"pron": "پروتوتيپاتسيونِه",
+"pos": "اسم",
+"ar": "نمذجة أولية",
+"ex": "La prototipazione è rapida.",
+"exar": "النمذجة سريعة.",
+"a": "it-c1-prototipazione",
+"s": "it-c1-prototipazione-slow"
+},
+{
+"es": "sperimentazione clinica",
+"pron": "سپِريمِنتاتسيونِه كلينيكا",
+"pos": "تعبير",
+"ar": "تجارب سريرية",
+"ex": "La sperimentazione clinica è controllata.",
+"exar": "التجارب السريرية مراقبة.",
+"a": "it-c1-sperimentazione-clinica",
+"s": "it-c1-sperimentazione-clinica-slow"
+},
+{
+"es": "prova di concetto",
+"pron": "پروڤا دي كونتشِتّو",
+"pos": "تعبير",
+"ar": "إثبات مفهوم",
+"ex": "La prova di concetto è positiva.",
+"exar": "إثبات المفهوم إيجابي.",
+"a": "it-c1-prova-di-concetto",
+"s": "it-c1-prova-di-concetto-slow"
+},
+{
+"es": "scalabilità",
+"pron": "سكالابيلِتا",
+"pos": "اسم",
+"ar": "قابلية التوسع",
+"ex": "La scalabilità è limitata.",
+"exar": "قابلية التوسع محدودة.",
+"a": "it-c1-scalabilita",
+"s": "it-c1-scalabilita-slow"
+},
+{
+"es": "costo marginale",
+"pron": "كوستو مارجينالِه",
+"pos": "تعبير",
+"ar": "تكلفة حدية",
+"ex": "Il costo marginale è quasi zero.",
+"exar": "التكلفة الحدية تقريبًا صفر.",
+"a": "it-c1-costo-marginale",
+"s": "it-c1-costo-marginale-slow"
+},
+{
+"es": "barriera all ingresso",
+"pron": "باريِرا ألّينغرِسّو",
+"pos": "تعبير",
+"ar": "حاجز دخول",
+"ex": "La barriera all ingresso è alta.",
+"exar": "حاجز الدخول عالي.",
+"a": "it-c1-barriera-all-ingresso",
+"s": "it-c1-barriera-all-ingresso-slow"
+}
+]
+},
+{
+"id": "it-c1-societa14",
+"title": "ثقة ومؤسسات C1",
+"desc": "مفاهيم الثقة.",
+"words": [
+{
+"es": "capitale istituzionale",
+"pron": "كاپيتالِه إستيتوتسيونالِه",
+"pos": "تعبير",
+"ar": "رأس مال مؤسسي",
+"ex": "Il capitale istituzionale è scarso.",
+"exar": "رأس المال المؤسسي ضعيف.",
+"a": "it-c1-capitale-istituzionale",
+"s": "it-c1-capitale-istituzionale-slow"
+},
+{
+"es": "accountability",
+"pron": "أكّاونتّابيليتي",
+"pos": "اسم",
+"ar": "مساءلة",
+"ex": "L accountability è debole.",
+"exar": "المساءلة ضعيفة.",
+"a": "it-c1-accountability",
+"s": "it-c1-accountability-slow"
+},
+{
+"es": "trasparenza decisionale",
+"pron": "تراسپارِنتسا دِتسيزيونالِه",
+"pos": "تعبير",
+"ar": "شفافية القرار",
+"ex": "La trasparenza decisionale è richiesta.",
+"exar": "شفافية القرار مطلوبة.",
+"a": "it-c1-trasparenza-decisionale",
+"s": "it-c1-trasparenza-decisionale-slow"
+},
+{
+"es": "conflitto di interessi",
+"pron": "كونفليتّو دي إنتِرِسّي",
+"pos": "تعبير",
+"ar": "تضارب مصالح",
+"ex": "Il conflitto di interessi va dichiarato.",
+"exar": "تضارب المصالح لازم يتعلن.",
+"a": "it-c1-conflitto-di-interessi",
+"s": "it-c1-conflitto-di-interessi-slow"
+},
+{
+"es": "captazione del consenso",
+"pron": "كاپتاتسيونِه دِل كونسينسو",
+"pos": "تعبير",
+"ar": "استمالة التأييد",
+"ex": "La captazione del consenso è manipolativa.",
+"exar": "استمالة التأييد تلاعبية.",
+"a": "it-c1-captazione-del-consenso",
+"s": "it-c1-captazione-del-consenso-slow"
 }
 ]
 },
