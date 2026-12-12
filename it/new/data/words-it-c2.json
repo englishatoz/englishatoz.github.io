@@ -6,14 +6,19 @@
 "name": "بناء يدوي لمفردات C2 الإيطالية",
 "url": "https://www.internazionale.it/opinione/tullio-de-mauro/2016/12/23/il-nuovo-vocabolario-di-base-della-lingua-italiana",
 "officialItems": 1500,
-"note": "مستوى C2: 152 كلمة مكتوبة بالإيد في 24 موضوع. كل كلمة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم."
+"note": "مستوى C2: 278 كلمة مكتوبة بالإيد في 52 موضوع. كل كلمة: كلمة إيطالية + نطق عربي مكتوب + نوعها + معناها + مثال إيطالي مترجم."
 },
 "log": [
 "C2 rebuild: 32 words in 4 topics",
 "C2 rebuild: 62 words in 8 topics",
 "C2 rebuild: 92 words in 13 topics",
 "C2 rebuild: 127 words in 19 topics",
-"C2 rebuild: 152 words in 24 topics"
+"C2 rebuild: 152 words in 24 topics",
+"C2 rebuild: 184 words in 30 topics",
+"C2 rebuild: 212 words in 36 topics",
+"C2 rebuild: 235 words in 42 topics",
+"C2 rebuild: 257 words in 47 topics",
+"C2 rebuild: 278 words in 52 topics"
 ],
 "topics": [
 {
@@ -361,6 +366,251 @@
 "exar": "الحداثة السائلة بتحل الروابط.",
 "a": "it-c2-modernita-liquida",
 "s": "it-c2-modernita-liquida-slow"
+}
+]
+},
+{
+"id": "it-c2-economia3",
+"title": "اقتصاد سياسي C2 (٢)",
+"desc": "مفاهيم نقدية.",
+"words": [
+{
+"es": "mercantilizzazione",
+"pron": "مِركانتيلليتساتسيونِه",
+"pos": "اسم",
+"ar": "تسليع",
+"ex": "La mercantilizzazione investe i servizi.",
+"exar": "التسليع بيوصل للخدمات.",
+"a": "it-c2-mercantilizzazione",
+"s": "it-c2-mercantilizzazione-slow"
+},
+{
+"es": "finanziarizzazione",
+"pron": "فينانتسياريتساتسيونِه",
+"pos": "اسم",
+"ar": "تمويلنة",
+"ex": "La finanziarizzazione aumenta il rischio.",
+"exar": "التمويلنة بتزيد الخطر.",
+"a": "it-c2-finanziarizzazione",
+"s": "it-c2-finanziarizzazione-slow"
+},
+{
+"es": "estrazione di rendita",
+"pron": "إستراتسيونِه دي رِنديتا",
+"pos": "تعبير",
+"ar": "استخراج ريع",
+"ex": "L estrazione di rendita blocca l innovazione.",
+"exar": "استخراج الريع بيوقف الابتكار.",
+"a": "it-c2-estrazione-di-rendita",
+"s": "it-c2-estrazione-di-rendita-slow"
+},
+{
+"es": "accumulazione flessibile",
+"pron": "أكّومولاتسيونِه فلِسّيبيلِه",
+"pos": "تعبير",
+"ar": "تراكم مرن",
+"ex": "L accumulazione flessibile precarizza.",
+"exar": "التراكم المرن بيقلل الاستقرار.",
+"a": "it-c2-accumulazione-flessibile",
+"s": "it-c2-accumulazione-flessibile-slow"
+}
+]
+},
+{
+"id": "it-c2-ambiente3",
+"title": "عدالة بيئية C2",
+"desc": "مفاهيم نقدية.",
+"words": [
+{
+"es": "razzismo ambientale",
+"pron": "راتسيزمو أمبيِنتالِه",
+"pos": "تعبير",
+"ar": "عنصرية بيئية",
+"ex": "Il razzismo ambientale è documentato.",
+"exar": "العنصرية البيئية موثقة.",
+"a": "it-c2-razzismo-ambientale",
+"s": "it-c2-razzismo-ambientale-slow"
+},
+{
+"es": "debito ecologico",
+"pron": "ديبيتو إكولوجيكو",
+"pos": "تعبير",
+"ar": "دين بيئي",
+"ex": "Il debito ecologico è del nord.",
+"exar": "الدين البيئي على الشمال.",
+"a": "it-c2-debito-ecologico",
+"s": "it-c2-debito-ecologico-slow"
+},
+{
+"es": "giustizia distributiva",
+"pron": "جوستيتسيا ديستريبوتيڤا",
+"pos": "تعبير",
+"ar": "عدالة توزيعية",
+"ex": "La giustizia distributiva è assente.",
+"exar": "العدالة التوزيعية غايبة.",
+"a": "it-c2-giustizia-distributiva",
+"s": "it-c2-giustizia-distributiva-slow"
+},
+{
+"es": "transizione giusta",
+"pron": "ترانزيتسيونِه جوستا",
+"pos": "تعبير",
+"ar": "انتقال عادل",
+"ex": "La transizione giusta protegge i deboli.",
+"exar": "الانتقال العادل بيحمي الضعفاء.",
+"a": "it-c2-transizione-giusta",
+"s": "it-c2-transizione-giusta-slow"
+}
+]
+},
+{
+"id": "it-c2-media",
+"title": "نظرية الإعلام C2",
+"desc": "مفاهيم تحليلية.",
+"words": [
+{
+"es": "sfera pubblica",
+"pron": "سفِرا پوبّليكا",
+"pos": "تعبير",
+"ar": "مجال عام",
+"ex": "La sfera pubblica si frammenta.",
+"exar": "المجال العام بيتشظى.",
+"a": "it-c2-sfera-pubblica",
+"s": "it-c2-sfera-pubblica-slow"
+},
+{
+"es": "agenda setting",
+"pron": "أجِندا سِتّينغ",
+"pos": "تعبير",
+"ar": "ترتيب الأولويات",
+"ex": "L agenda setting orienta l opinione.",
+"exar": "ترتيب الأولويات بيوجّه الرأي.",
+"a": "it-c2-agenda-setting",
+"s": "it-c2-agenda-setting-slow"
+},
+{
+"es": "spirale del silenzio",
+"pron": "سپيرالِه دِل سيلِنتسيو",
+"pos": "تعبير",
+"ar": "دوامة الصمت",
+"ex": "La spirale del silenzio è reale.",
+"exar": "دوامة الصمت حقيقية.",
+"a": "it-c2-spirale-del-silenzio",
+"s": "it-c2-spirale-del-silenzio-slow"
+},
+{
+"es": "dipendenza dai media",
+"pron": "ديپِندِنتسا دَي مِديا",
+"pos": "تعبير",
+"ar": "تبعية إعلامية",
+"ex": "La dipendenza dai media cresce.",
+"exar": "التبعية الإعلامية بتزيد.",
+"a": "it-c2-dipendenza-dai-media",
+"s": "it-c2-dipendenza-dai-media-slow"
+}
+]
+},
+{
+"id": "it-c2-storia2",
+"title": "تاريخ مفاهيم C2",
+"desc": "مفاهيم تاريخية.",
+"words": [
+{
+"es": "modernità",
+"pron": "مودِرنيتا",
+"pos": "اسم",
+"ar": "حداثة",
+"ex": "La modernità è un progetto incompiuto.",
+"exar": "الحداثة مشروع غير مكتمل.",
+"a": "it-c2-modernita",
+"s": "it-c2-modernita-slow"
+},
+{
+"es": "secolarizzazione",
+"pron": "سِكولاريتساتسيونِه",
+"pos": "اسم",
+"ar": "علمنة",
+"ex": "La secolarizzazione non è lineare.",
+"exar": "العلمنة مش خطية.",
+"a": "it-c2-secolarizzazione",
+"s": "it-c2-secolarizzazione-slow"
+},
+{
+"es": "industrializzazione",
+"pron": "إندوسترياليتساتسيونِه",
+"pos": "اسم",
+"ar": "تصنيع",
+"ex": "L industrializzazione ha trasformato i rapporti.",
+"exar": "التصنيع غيّر العلاقات.",
+"a": "it-c2-industrializzazione",
+"s": "it-c2-industrializzazione-slow"
+},
+{
+"es": "urbanizzazione",
+"pron": "أوربانيتساتسيونِه",
+"pos": "اسم",
+"ar": "تحضّر",
+"ex": "L urbanizzazione accelera.",
+"exar": "التحضر بيتسارع.",
+"a": "it-c2-urbanizzazione",
+"s": "it-c2-urbanizzazione-slow"
+}
+]
+},
+{
+"id": "it-c2-verbi5",
+"title": "أفعال C2 (٥)",
+"desc": "أفعال منهجية.",
+"words": [
+{
+"es": "concettualizzare",
+"pron": "كونتِتّواليتساري",
+"pos": "فعل",
+"ar": "ي يصوغ مفهومًا",
+"ex": "Concettualizzare il fenomeno.",
+"exar": "نصوغ المفهوم.",
+"a": "it-c2-concettualizzare",
+"s": "it-c2-concettualizzare-slow"
+},
+{
+"es": "operativizzare",
+"pron": "أوپِراتيڤيتساري",
+"pos": "فعل",
+"ar": "يحوّل لمؤشرات",
+"ex": "Operativizzare le variabili.",
+"exar": "نحوّل المتغيرات لمؤشرات.",
+"a": "it-c2-operativizzare",
+"s": "it-c2-operativizzare-slow"
+},
+{
+"es": "misurare",
+"pron": "ميزوراري",
+"pos": "فعل",
+"ar": "يقيس",
+"ex": "Misurare l impatto.",
+"exar": "نقيس الأثر.",
+"a": "it-c2-misurare",
+"s": "it-c2-misurare-slow"
+},
+{
+"es": "comparare",
+"pron": "كومپاراري",
+"pos": "فعل",
+"ar": "يقارن",
+"ex": "Comparare i sistemi.",
+"exar": "نقارن الأنظمة.",
+"a": "it-c2-comparare",
+"s": "it-c2-comparare-slow"
+},
+{
+"es": "generalizzare",
+"pron": "جينِيراليتساري",
+"pos": "فعل",
+"ar": "يعمّم",
+"ex": "Generalizzare è rischioso.",
+"exar": "التعميم خطر.",
+"a": "it-c2-generalizzare",
+"s": "it-c2-generalizzare-slow"
 }
 ]
 },
@@ -1701,6 +1951,1217 @@
 "exar": "تراجع النمو اختيار.",
 "a": "it-c2-decrescita",
 "s": "it-c2-decrescita-slow"
+}
+]
+},
+{
+"id": "it-c2-retorica",
+"title": "بلاغة متقدمة C2",
+"desc": "مفاهيم الخطاب.",
+"words": [
+{
+"es": "topica",
+"pron": "توپيكا",
+"pos": "اسم",
+"ar": "مبحث المواضع",
+"ex": "La topica organizza gli argomenti.",
+"exar": "مبحث المواضع بينظم الحجج.",
+"a": "it-c2-topica",
+"s": "it-c2-topica-slow"
+},
+{
+"es": "entimema",
+"pron": "إنتيمِما",
+"pos": "اسم",
+"ar": "قياس مضمر",
+"ex": "L entimema omette la premessa.",
+"exar": "القياس المضمر بيحذف المقدمة.",
+"a": "it-c2-entimema",
+"s": "it-c2-entimema-slow"
+},
+{
+"es": "sineddoche",
+"pron": "سينِدّوكِه",
+"pos": "اسم",
+"ar": "مجاز جزئي",
+"ex": "La sineddoche sostituisce il tutto.",
+"exar": "المجاز الجزئي بيحل الكل.",
+"a": "it-c2-sineddoche",
+"s": "it-c2-sineddoche-slow"
+},
+{
+"es": "metonimia",
+"pron": "مِتونيميا",
+"pos": "اسم",
+"ar": "مجاز مجاور",
+"ex": "La metonimia è frequente in politica.",
+"exar": "المجاز المجاور شائع في السياسة.",
+"a": "it-c2-metonimia",
+"s": "it-c2-metonimia-slow"
+},
+{
+"es": "iperbole",
+"pron": "إپِربولِه",
+"pos": "اسم",
+"ar": "مبالغة",
+"ex": "L iperbole svuota il discorso.",
+"exar": "المبالغة بتفرّغ الخطاب.",
+"a": "it-c2-iperbole",
+"s": "it-c2-iperbole-slow"
+},
+{
+"es": "litote",
+"pron": "ليتوتِه",
+"pos": "اسم",
+"ar": "تخفيف بالنفي",
+"ex": "La litote è elegante.",
+"exar": "التخفيف بالنفي أنيق.",
+"a": "it-c2-litote",
+"s": "it-c2-litote-slow"
+},
+{
+"es": "ossimoro",
+"pron": "أوسّيمورو",
+"pos": "اسم",
+"ar": "تناقض لفظي",
+"ex": "L ossimoro attira l attenzione.",
+"exar": "التناقض اللفظي بيجذب الانتباه.",
+"a": "it-c2-ossimoro",
+"s": "it-c2-ossimoro-slow"
+}
+]
+},
+{
+"id": "it-c2-argomentazione",
+"title": "نظرية الحجة C2",
+"desc": "مفاهيم استدلالية.",
+"words": [
+{
+"es": "premessa",
+"pron": "پرِيمِسّا",
+"pos": "اسم",
+"ar": "مقدمة",
+"ex": "La premessa è nascosta.",
+"exar": "المقدمة مخفية.",
+"a": "it-c2-premessa",
+"s": "it-c2-premessa-slow"
+},
+{
+"es": "inferenza",
+"pron": "إنفِرِنتسا",
+"pos": "اسم",
+"ar": "استدلال",
+"ex": "L inferenza è valida.",
+"exar": "الاستدلال سليم.",
+"a": "it-c2-inferenza",
+"s": "it-c2-inferenza-slow"
+},
+{
+"es": "fallacia",
+"pron": "فالّاتشا",
+"pos": "اسم",
+"ar": "مغالطة",
+"ex": "La fallacia è nel nesso.",
+"exar": "المغالطة في الربط.",
+"a": "it-c2-fallacia",
+"s": "it-c2-fallacia-slow"
+},
+{
+"es": "confutazione",
+"pron": "كونفوتاتسيونِه",
+"pos": "اسم",
+"ar": "دحض",
+"ex": "La confutazione è diretta.",
+"exar": "الدحض مباشر.",
+"a": "it-c2-confutazione",
+"s": "it-c2-confutazione-slow"
+},
+{
+"es": "onere della prova",
+"pron": "أونِرِه دِلّا پروڤا",
+"pos": "تعبير",
+"ar": "عبء الإثبات",
+"ex": "L onere della prova spetta a chi afferma.",
+"exar": "عبء الإثبات على من يؤكد.",
+"a": "it-c2-onere-della-prova",
+"s": "it-c2-onere-della-prova-slow"
+}
+]
+},
+{
+"id": "it-c2-istituzioni",
+"title": "نظرية المؤسسات C2",
+"desc": "مفاهيم حكم.",
+"words": [
+{
+"es": "istituzione",
+"pron": "إستيتوتسيونِه",
+"pos": "اسم",
+"ar": "مؤسسة",
+"ex": "L istituzione riproduce norme.",
+"exar": "المؤسسة بتعيد إنتاج القواعد.",
+"a": "it-c2-istituzione",
+"s": "it-c2-istituzione-slow"
+},
+{
+"es": "legittimità",
+"pron": "لِجيتّيميتا",
+"pos": "اسم",
+"ar": "شرعية",
+"ex": "La legittimità è procedurale.",
+"exar": "الشرعية إجرائية.",
+"a": "it-c2-legittimita",
+"s": "it-c2-legittimita-slow"
+},
+{
+"es": "accountability",
+"pron": "أكّاونتّابيليتي",
+"pos": "اسم",
+"ar": "مساءلة",
+"ex": "L accountability è verticale.",
+"exar": "المساءلة رأسية.",
+"a": "it-c2-accountability",
+"s": "it-c2-accountability-slow"
+},
+{
+"es": "governance",
+"pron": "غوڤِرنانس",
+"pos": "اسم",
+"ar": "حوكمة",
+"ex": "La governance è reticolare.",
+"exar": "الحوكمة شبكية.",
+"a": "it-c2-governance",
+"s": "it-c2-governance-slow"
+},
+{
+"es": "sussidiarietà",
+"pron": "سوسّيدياريتا",
+"pos": "اسم",
+"ar": "تفويض",
+"ex": "La sussidiarietà è verticale e orizzontale.",
+"exar": "التفويض رأسي وأفقي.",
+"a": "it-c2-sussidiarieta",
+"s": "it-c2-sussidiarieta-slow"
+}
+]
+},
+{
+"id": "it-c2-epistemologia",
+"title": "معرفة ومنهج C2",
+"desc": "مفاهيم دقيقة.",
+"words": [
+{
+"es": "paradigma",
+"pron": "باراديغما",
+"pos": "اسم",
+"ar": "نموذج",
+"ex": "Il paradigma è in crisi.",
+"exar": "النموذج في أزمة.",
+"a": "it-c2-paradigma",
+"s": "it-c2-paradigma-slow"
+},
+{
+"es": "verità",
+"pron": "ڤيريتا",
+"pos": "اسم",
+"ar": "حقيقة",
+"ex": "La verità è corrispondentista?",
+"exar": "الحقيقة مطابقة؟",
+"a": "it-c2-verita",
+"s": "it-c2-verita-slow"
+},
+{
+"es": "giustificazione",
+"pron": "جوستيفيكاتسيونِه",
+"pos": "اسم",
+"ar": "تبرير",
+"ex": "La giustificazione è circolare.",
+"exar": "التبرير دائري.",
+"a": "it-c2-giustificazione",
+"s": "it-c2-giustificazione-slow"
+},
+{
+"es": "coerenza",
+"pron": "كوِرِنتسا",
+"pos": "اسم",
+"ar": "اتساق",
+"ex": "La coerenza non è verità.",
+"exar": "الاتساق مش حقيقة.",
+"a": "it-c2-coerenza",
+"s": "it-c2-coerenza-slow"
+},
+{
+"es": "evidenza",
+"pron": "إڤيدِنتسا",
+"pos": "اسم",
+"ar": "دليل",
+"ex": "L evidenza è intersoggettiva.",
+"exar": "الدليل بيني.",
+"a": "it-c2-evidenza",
+"s": "it-c2-evidenza-slow"
+}
+]
+},
+{
+"id": "it-c2-estetica",
+"title": "جماليات C2",
+"desc": "مفاهيم فنية.",
+"words": [
+{
+"es": "bello",
+"pron": "بيلّو",
+"pos": "اسم",
+"ar": "جميل",
+"ex": "Il bello non è universale.",
+"exar": "الجميل مش كوني.",
+"a": "it-c2-bello",
+"s": "it-c2-bello-slow"
+},
+{
+"es": "sublime",
+"pron": "سوبليمِه",
+"pos": "اسم",
+"ar": "جليل",
+"ex": "Il sublime eccede la forma.",
+"exar": "الجليل بيتجاوز الشكل.",
+"a": "it-c2-sublime",
+"s": "it-c2-sublime-slow"
+},
+{
+"es": "gusto",
+"pron": "غوستو",
+"pos": "اسم",
+"ar": "ذوق",
+"ex": "Il gusto è socialmente costruito.",
+"exar": "الذوق مبني اجتماعيًا.",
+"a": "it-c2-gusto",
+"s": "it-c2-gusto-slow"
+},
+{
+"es": "mimesi",
+"pron": "ميمِزي",
+"pos": "اسم",
+"ar": "محاكاة",
+"ex": "La mimesi non è copia.",
+"exar": "المحاكاة مش نسخ.",
+"a": "it-c2-mimesi",
+"s": "it-c2-mimesi-slow"
+},
+{
+"es": "avanguardia",
+"pron": "أڤانغوارديا",
+"pos": "اسم",
+"ar": "طليعة",
+"ex": "L avanguardia rompe la norma.",
+"exar": "الطليعة بتكسر القاعدة.",
+"a": "it-c2-avanguardia",
+"s": "it-c2-avanguardia-slow"
+}
+]
+},
+{
+"id": "it-c2-linguistica",
+"title": "لسانيات C2",
+"desc": "مفاهيم بنيوية.",
+"words": [
+{
+"es": "fonema",
+"pron": "فونيما",
+"pos": "اسم",
+"ar": "فونيم",
+"ex": "Il fonema distingue i significati.",
+"exar": "الفونيم بيفرّق المعاني.",
+"a": "it-c2-fonema",
+"s": "it-c2-fonema-slow"
+},
+{
+"es": "morfema",
+"pron": "مورفِيما",
+"pos": "اسم",
+"ar": "مورفيم",
+"ex": "Il morfema è minimo.",
+"exar": "المورفيم أصغر وحدة.",
+"a": "it-c2-morfema",
+"s": "it-c2-morfema-slow"
+},
+{
+"es": "sintagma",
+"pron": "سينتاغما",
+"pos": "اسم",
+"ar": "مركّب نحوي",
+"ex": "Il sintagma è unità intermedia.",
+"exar": "المركب وحدة وسطية.",
+"a": "it-c2-sintagma",
+"s": "it-c2-sintagma-slow"
+},
+{
+"es": "diacronia",
+"pron": "دياكرونيا",
+"pos": "اسم",
+"ar": "تطور زمني",
+"ex": "La diacronia studia il cambiamento.",
+"exar": "التطور بيدرس التغير.",
+"a": "it-c2-diacronia",
+"s": "it-c2-diacronia-slow"
+},
+{
+"es": "sincronia",
+"pron": "سينكرونيا",
+"pos": "اسم",
+"ar": "تزامن",
+"ex": "La sincronia studia un momento.",
+"exar": "التزامن بيدرس لحظة.",
+"a": "it-c2-sincronia",
+"s": "it-c2-sincronia-slow"
+}
+]
+},
+{
+"id": "it-c2-verbi3",
+"title": "أفعال C2 (٣)",
+"desc": "أفعال نظرية.",
+"words": [
+{
+"es": "presupporre",
+"pron": "پرِسوپّورّي",
+"pos": "فعل",
+"ar": "يفترض مسبقًا",
+"ex": "La domanda presuppone la risposta.",
+"exar": "السؤال بيفترض الإجابة.",
+"a": "it-c2-presupporre",
+"s": "it-c2-presupporre-slow"
+},
+{
+"es": "sottendere",
+"pron": "سوتّينديرِه",
+"pos": "فعل",
+"ar": "يستبطن",
+"ex": "Il testo sottende una visione.",
+"exar": "النص بيستبطن رؤية.",
+"a": "it-c2-sottendere",
+"s": "it-c2-sottendere-slow"
+},
+{
+"es": "implicare",
+"pron": "إمپليكاري",
+"pos": "فعل",
+"ar": "يستلزم",
+"ex": "La scelta implica un costo.",
+"exar": "الاختيار بيستلزم تكلفة.",
+"a": "it-c2-implicare",
+"s": "it-c2-implicare-slow"
+},
+{
+"es": "comportare",
+"pron": "كومپورتاري",
+"pos": "فعل",
+"ar": "يستدعي",
+"ex": "La misura comporta rischi.",
+"exar": "الإجراء بيستدعي مخاطر.",
+"a": "it-c2-comportare",
+"s": "it-c2-comportare-slow"
+},
+{
+"es": "derogare",
+"pron": "دِروغاري",
+"pos": "فعل",
+"ar": "يستثني",
+"ex": "Derogare al principio.",
+"exar": "يستثني من المبدأ.",
+"a": "it-c2-derogare",
+"s": "it-c2-derogare-slow"
+},
+{
+"es": "sancire",
+"pron": "سانتيرِه",
+"pos": "فعل",
+"ar": "يقنّن",
+"ex": "La norma sancisce il divieto.",
+"exar": "القاعدة بتقنّن المنع.",
+"a": "it-c2-sancire",
+"s": "it-c2-sancire-slow"
+},
+{
+"es": "istituire",
+"pron": "إستيتويرِه",
+"pos": "فعل",
+"ar": "يؤسّس",
+"ex": "Istituire un organo.",
+"exar": "نؤسّس جهاز.",
+"a": "it-c2-istituire",
+"s": "it-c2-istituire-slow"
+},
+{
+"es": "abrogare",
+"pron": "أبروغاري",
+"pos": "فعل",
+"ar": "يلغي",
+"ex": "Abrogare la norma.",
+"exar": "نلغي القاعدة.",
+"a": "it-c2-abrogare",
+"s": "it-c2-abrogare-slow"
+}
+]
+},
+{
+"id": "it-c2-nomi3",
+"title": "أسماء C2 (٣)",
+"desc": "مفاهيم مؤسسية.",
+"words": [
+{
+"es": "organo",
+"pron": "أورغانو",
+"pos": "اسم",
+"ar": "جهاز",
+"ex": "L organo è collegiale.",
+"exar": "الجهاز جماعي.",
+"a": "it-c2-organo",
+"s": "it-c2-organo-slow"
+},
+{
+"es": "procedura",
+"pron": "پروتشِدورا",
+"pos": "اسم",
+"ar": "إجراء",
+"ex": "La procedura è vincolante.",
+"exar": "الإجراء ملزم.",
+"a": "it-c2-procedura",
+"s": "it-c2-procedura-slow"
+},
+{
+"es": "competenza",
+"pron": "كومبِتِنتسا",
+"pos": "اسم",
+"ar": "اختصاص",
+"ex": "La competenza è esclusiva.",
+"exar": "الاختصاص حصري.",
+"a": "it-c2-competenza",
+"s": "it-c2-competenza-slow"
+},
+{
+"es": "atto",
+"pron": "أتّو",
+"pos": "اسم",
+"ar": "تصرف/وثيقة",
+"ex": "L atto è impugnabile.",
+"exar": "التصرف قابل للطعن.",
+"a": "it-c2-atto",
+"s": "it-c2-atto-slow"
+}
+]
+},
+{
+"id": "it-c2-societa3",
+"title": "مفاهيم السلطة C2",
+"desc": "كلام نظري.",
+"words": [
+{
+"es": "potere simbolico",
+"pron": "پوتِرِه سيمبوليكو",
+"pos": "تعبير",
+"ar": "سلطة رمزية",
+"ex": "Il potere simbolico agisce in silenzio.",
+"exar": "السلطة الرمزية بتشتغل في سكوت.",
+"a": "it-c2-potere-simbolico",
+"s": "it-c2-potere-simbolico-slow"
+},
+{
+"es": "violenza simbolica",
+"pron": "ڤيولِنتسا سيمبوليكا",
+"pos": "تعبير",
+"ar": "عنف رمزي",
+"ex": "La violenza simbolica è invisibile.",
+"exar": "العنف الرمزي غير مرئي.",
+"a": "it-c2-violenza-simbolica",
+"s": "it-c2-violenza-simbolica-slow"
+},
+{
+"es": "disciplinamento",
+"pron": "ديسيپلينامينتو",
+"pos": "اسم",
+"ar": "تأديب",
+"ex": "Il disciplinamento dei corpi è sociale.",
+"exar": "تأديب الأجساد اجتماعي.",
+"a": "it-c2-disciplinamento",
+"s": "it-c2-disciplinamento-slow"
+},
+{
+"es": "norma implicita",
+"pron": "نورما إمپليتشيتا",
+"pos": "تعبير",
+"ar": "قاعدة ضمنية",
+"ex": "La norma implicita è forte.",
+"exar": "القاعدة الضمنية قوية.",
+"a": "it-c2-norma-implicita",
+"s": "it-c2-norma-implicita-slow"
+}
+]
+},
+{
+"id": "it-c2-cultura2",
+"title": "نقد ثقافي C2",
+"desc": "مفاهيم الهوية.",
+"words": [
+{
+"es": "identità",
+"pron": "إيدِنتيتا",
+"pos": "اسم",
+"ar": "هوية",
+"ex": "L identità è relazionale.",
+"exar": "الهوية علائقية.",
+"a": "it-c2-identita",
+"s": "it-c2-identita-slow"
+},
+{
+"es": "alterità",
+"pron": "ألتِريتا",
+"pos": "اسم",
+"ar": "غيرية",
+"ex": "L alterità fonda l identità.",
+"exar": "الغيرية بتأسّس الهوية.",
+"a": "it-c2-alterita",
+"s": "it-c2-alterita-slow"
+},
+{
+"es": "diaspora",
+"pron": "دياسبورا",
+"pos": "اسم",
+"ar": "شتات",
+"ex": "La diaspora produce ibridi.",
+"exar": "الشتات بينتج هجائن.",
+"a": "it-c2-diaspora",
+"s": "it-c2-diaspora-slow"
+},
+{
+"es": "meticciato",
+"pron": "مِتيتشياتو",
+"pos": "اسم",
+"ar": "تهجين ثقافي",
+"ex": "Il meticciato è produttivo.",
+"exar": "التهجين منتج.",
+"a": "it-c2-meticciato",
+"s": "it-c2-meticciato-slow"
+}
+]
+},
+{
+"id": "it-c2-economia2",
+"title": "اقتصاد مؤسسي C2",
+"desc": "مفاهيم تنظيمية.",
+"words": [
+{
+"es": "istituzione economica",
+"pron": "إستيتوتسيونِه إيكونوميكا",
+"pos": "تعبير",
+"ar": "مؤسسة اقتصادية",
+"ex": "L istituzione economica cambia lentamente.",
+"exar": "المؤسسة الاقتصادية بتتغير ببطء.",
+"a": "it-c2-istituzione-economica",
+"s": "it-c2-istituzione-economica-slow"
+},
+{
+"es": "costo di transazione",
+"pron": "كوستو دي ترانزاتسيونِه",
+"pos": "تعبير",
+"ar": "تكلفة معاملة",
+"ex": "Il costo di transazione è alto.",
+"exar": "تكلفة المعاملة عالية.",
+"a": "it-c2-costo-di-transazione",
+"s": "it-c2-costo-di-transazione-slow"
+},
+{
+"es": "informazione asimmetrica",
+"pron": "إنفورماتسيونِه أسيمِتريكا",
+"pos": "تعبير",
+"ar": "معلومة غير متماثلة",
+"ex": "L informazione asimmetrica distorce il mercato.",
+"exar": "المعلومة غير المتماثلة بتحرّف السوق.",
+"a": "it-c2-informazione-asimmetrica",
+"s": "it-c2-informazione-asimmetrica-slow"
+},
+{
+"es": "azzardo morale",
+"pron": "أدتساردو مورالِه",
+"pos": "تعبير",
+"ar": "مخاطرة أخلاقية",
+"ex": "L azzardo morale è sistemico.",
+"exar": "المخاطرة الأخلاقية نظامية.",
+"a": "it-c2-azzardo-morale",
+"s": "it-c2-azzardo-morale-slow"
+}
+]
+},
+{
+"id": "it-c2-ambiente2",
+"title": "خطاب الاستدامة C2",
+"desc": "مفاهيم نقدية.",
+"words": [
+{
+"es": "sviluppo sostenibile",
+"pron": "سڤيلوپّو سوستينيبيلِه",
+"pos": "تعبير",
+"ar": "تنمية مستدامة",
+"ex": "Lo sviluppo sostenibile è un ossimoro?",
+"exar": "التنمية المستدامة تناقض؟",
+"a": "it-c2-sviluppo-sostenibile",
+"s": "it-c2-sviluppo-sostenibile-slow"
+},
+{
+"es": "greenwashing",
+"pron": "غرينواشينغ",
+"pos": "اسم",
+"ar": "تضليل بيئي",
+"ex": "Il greenwashing inganna i consumatori.",
+"exar": "التضليل البيئي بيخدع المستهلكين.",
+"a": "it-c2-greenwashing",
+"s": "it-c2-greenwashing-slow"
+},
+{
+"es": "transizione",
+"pron": "ترانزيتسيونِه",
+"pos": "اسم",
+"ar": "انتقال",
+"ex": "La transizione è diseguale.",
+"exar": "الانتقال غير متكافئ.",
+"a": "it-c2-transizione",
+"s": "it-c2-transizione-slow"
+},
+{
+"es": "giustizia intergenerazionale",
+"pron": "جوستيتسيا إنتِرجِنِراتسيونالِه",
+"pos": "تعبير",
+"ar": "عدالة بين الأجيال",
+"ex": "La giustizia intergenerazionale è ignorata.",
+"exar": "العدالة بين الأجيال متجاهلة.",
+"a": "it-c2-giustizia-intergenerazionale",
+"s": "it-c2-giustizia-intergenerazionale-slow"
+}
+]
+},
+{
+"id": "it-c2-politica",
+"title": "نظرية سياسية C2",
+"desc": "مفاهيم عليا.",
+"words": [
+{
+"es": "sovranità",
+"pron": "سوڤرانيتا",
+"pos": "اسم",
+"ar": "سيادة",
+"ex": "La sovranità è condivisa.",
+"exar": "السيادة مشتركة.",
+"a": "it-c2-sovranita",
+"s": "it-c2-sovranita-slow"
+},
+{
+"es": "rappresentanza",
+"pron": "راپّرِزِنتانتسا",
+"pos": "اسم",
+"ar": "تمثيل",
+"ex": "La rappresentanza è in crisi.",
+"exar": "التمثيل في أزمة.",
+"a": "it-c2-rappresentanza",
+"s": "it-c2-rappresentanza-slow"
+},
+{
+"es": "deliberazione",
+"pron": "دِليبِراتسيونِه",
+"pos": "اسم",
+"ar": "مداولة",
+"ex": "La deliberazione è pubblica.",
+"exar": "المداولة علنية.",
+"a": "it-c2-deliberazione",
+"s": "it-c2-deliberazione-slow"
+},
+{
+"es": "consenso",
+"pron": "كونسينسو",
+"pos": "اسم",
+"ar": "تأييد",
+"ex": "Il consenso si costruisce.",
+"exar": "التأييد بيتبني.",
+"a": "it-c2-consenso",
+"s": "it-c2-consenso-slow"
+},
+{
+"es": "legittimazione",
+"pron": "لِجيتّيماتسيونِه",
+"pos": "اسم",
+"ar": "شرعنة",
+"ex": "La legittimazione è procedurale.",
+"exar": "الشرعنة إجرائية.",
+"a": "it-c2-legittimazione",
+"s": "it-c2-legittimazione-slow"
+}
+]
+},
+{
+"id": "it-c2-verbi4",
+"title": "أفعال C2 (٤)",
+"desc": "أفعال الخطاب.",
+"words": [
+{
+"es": "enunciare",
+"pron": "إنونتشاري",
+"pos": "فعل",
+"ar": "يصوغ قولة",
+"ex": "Enunciare un principio.",
+"exar": "نصوغ مبدأ.",
+"a": "it-c2-enunciare",
+"s": "it-c2-enunciare-slow"
+},
+{
+"es": "asserire",
+"pron": "أسّيريرِه",
+"pos": "فعل",
+"ar": "يؤكد بحزم",
+"ex": "Asserire senza prove.",
+"exar": "يؤكد بلا دليل.",
+"a": "it-c2-asserire",
+"s": "it-c2-asserire-slow"
+},
+{
+"es": "sostenere",
+"pron": "سوستينيرِه",
+"pos": "فعل",
+"ar": "يزعم ويدعم",
+"ex": "Sostenere una tesi.",
+"exar": "ندعم أطروحة.",
+"a": "it-c2-sostenere",
+"s": "it-c2-sostenere-slow"
+},
+{
+"es": "ribadire",
+"pron": "ريباديرِه",
+"pos": "فعل",
+"ar": "يكرر التأكيد",
+"ex": "Ribadire il concetto.",
+"exar": "نكرر المفهوم.",
+"a": "it-c2-ribadire",
+"s": "it-c2-ribadire-slow"
+},
+{
+"es": "precisare",
+"pron": "پرِتسيزاري",
+"pos": "فعل",
+"ar": "يوضّح",
+"ex": "Precisare i limiti.",
+"exar": "نوضّح الحدود.",
+"a": "it-c2-precisare",
+"s": "it-c2-precisare-slow"
+}
+]
+},
+{
+"id": "it-c2-aggettivi3",
+"title": "صفات C2 (٣)",
+"desc": "وصف نظري.",
+"words": [
+{
+"es": "egemonico",
+"pron": "إغِمونيكو",
+"pos": "صفة",
+"ar": "مهيمن",
+"ex": "Un blocco egemonico.",
+"exar": "كتلة مهيمنة.",
+"a": "it-c2-egemonico",
+"s": "it-c2-egemonico-slow"
+},
+{
+"es": "controegemonico",
+"pron": "كونتروإغِمونيكو",
+"pos": "صفة",
+"ar": "مضاد للهيمنة",
+"ex": "Un discorso controegemonico.",
+"exar": "خطاب مضاد للهيمنة.",
+"a": "it-c2-controegemonico",
+"s": "it-c2-controegemonico-slow"
+},
+{
+"es": "egualitario",
+"pron": "إغواليتاريو",
+"pos": "صفة",
+"ar": "مساواتي",
+"ex": "Un modello egualitario.",
+"exar": "نموذج مساواتي.",
+"a": "it-c2-egualitario",
+"s": "it-c2-egualitario-slow"
+},
+{
+"es": "gerarchico",
+"pron": "جِراركيكو",
+"pos": "صفة",
+"ar": "هرمي",
+"ex": "Un ordine gerarchico.",
+"exar": "نظام هرمي.",
+"a": "it-c2-gerarchico",
+"s": "it-c2-gerarchico-slow"
+}
+]
+},
+{
+"id": "it-c2-nomi4",
+"title": "أسماء C2 (٤)",
+"desc": "مفاهيم تحليلية.",
+"words": [
+{
+"es": "egemonia",
+"pron": "إغِمونيا",
+"pos": "اسم",
+"ar": "هيمنة",
+"ex": "L egemonia è culturale.",
+"exar": "الهيمنة ثقافية.",
+"a": "it-c2-egemonia",
+"s": "it-c2-egemonia-slow"
+},
+{
+"es": "consenso attivo",
+"pron": "كونسينسو أتّيڤو",
+"pos": "تعبير",
+"ar": "تأييد فاعل",
+"ex": "Il consenso attivo si organizza.",
+"exar": "التأييد الفاعل بيتنظم.",
+"a": "it-c2-consenso-attivo",
+"s": "it-c2-consenso-attivo-slow"
+},
+{
+"es": "blocco storico",
+"pron": "بلوكّو ستوريكو",
+"pos": "تعبير",
+"ar": "كتلة تاريخية",
+"ex": "Il blocco storico tiene insieme classi.",
+"exar": "الكتلة التاريخية بتجمع الطبقات.",
+"a": "it-c2-blocco-storico",
+"s": "it-c2-blocco-storico-slow"
+}
+]
+},
+{
+"id": "it-c2-linguaggio3",
+"title": "تحليل الخطاب C2",
+"desc": "مفاهيم دقيقة.",
+"words": [
+{
+"es": "formazione discorsiva",
+"pron": "فورماتسيونِه ديسكورسيڤا",
+"pos": "تعبير",
+"ar": "تشكيل خطابي",
+"ex": "La formazione discorsiva è stabile.",
+"exar": "التشكيل الخطابي ثابت.",
+"a": "it-c2-formazione-discorsiva",
+"s": "it-c2-formazione-discorsiva-slow"
+},
+{
+"es": "interdiscorsività",
+"pron": "إنتِرديسكورسيڤيتا",
+"pos": "اسم",
+"ar": "تداخل خطابي",
+"ex": "L interdiscorsività è evidente.",
+"exar": "التداخل الخطابي واضح.",
+"a": "it-c2-interdiscorsivita",
+"s": "it-c2-interdiscorsivita-slow"
+},
+{
+"es": "posizionamento",
+"pron": "پوزيتسيونامينتو",
+"pos": "اسم",
+"ar": "تموضع",
+"ex": "Il posizionamento è implicito.",
+"exar": "التموضع مضمر.",
+"a": "it-c2-posizionamento",
+"s": "it-c2-posizionamento-slow"
+}
+]
+},
+{
+"id": "it-c2-scienza2",
+"title": "منهج علمي C2",
+"desc": "مفاهيم نقدية.",
+"words": [
+{
+"es": "paradigma",
+"pron": "باراديغما",
+"pos": "اسم",
+"ar": "نموذج",
+"ex": "Il paradigma resiste alle anomalie.",
+"exar": "النموذج بيقاوم الشذوذ.",
+"a": "it-c2-paradigma",
+"s": "it-c2-paradigma-slow"
+},
+{
+"es": "rivoluzione scientifica",
+"pron": "رِيڤولوتسيونِه شِنتيفيكا",
+"pos": "تعبير",
+"ar": "ثورة علمية",
+"ex": "La rivoluzione scientifica cambia i criteri.",
+"exar": "الثورة العلمية بتغيّر المعايير.",
+"a": "it-c2-rivoluzione-scientifica",
+"s": "it-c2-rivoluzione-scientifica-slow"
+},
+{
+"es": "comunità scientifica",
+"pron": "كومونيتا شِنتيفيكا",
+"pos": "تعبير",
+"ar": "مجتمع علمي",
+"ex": "La comunità scientifica valida i risultati.",
+"exar": "المجتمع العلمي بيصادق على النتايج.",
+"a": "it-c2-comunita-scientifica",
+"s": "it-c2-comunita-scientifica-slow"
+}
+]
+},
+{
+"id": "it-c2-societa4",
+"title": "سوسيولوجيا C2",
+"desc": "مفاهيم بنيوية.",
+"words": [
+{
+"es": "struttura sociale",
+"pron": "ستروتّورا سوتشالِه",
+"pos": "تعبير",
+"ar": "بنية اجتماعية",
+"ex": "La struttura sociale si riproduce.",
+"exar": "البنية الاجتماعية بتتكرر.",
+"a": "it-c2-struttura-sociale",
+"s": "it-c2-struttura-sociale-slow"
+},
+{
+"es": "capitale simbolico",
+"pron": "كاپيتالِه سيمبوليكو",
+"pos": "تعبير",
+"ar": "رأس مال رمزي",
+"ex": "Il capitale simbolico si converte.",
+"exar": "رأس المال الرمزي بيتحوّل.",
+"a": "it-c2-capitale-simbolico",
+"s": "it-c2-capitale-simbolico-slow"
+},
+{
+"es": "campo",
+"pron": "كامپو",
+"pos": "اسم",
+"ar": "حقل اجتماعي",
+"ex": "Il campo ha proprie regole.",
+"exar": "الحقل له قواعده.",
+"a": "it-c2-campo",
+"s": "it-c2-campo-slow"
+},
+{
+"es": "habitus",
+"pron": "هابيتوس",
+"pos": "اسم",
+"ar": "سجية مكتسبة",
+"ex": "L habitus orienta le pratiche.",
+"exar": "السجية بتوجّه الممارسات.",
+"a": "it-c2-habitus",
+"s": "it-c2-habitus-slow"
+},
+{
+"es": "distinzione",
+"pron": "ديستينتسيونِه",
+"pos": "اسم",
+"ar": "تمييز",
+"ex": "La distinzione produce gerarchie.",
+"exar": "التمييز بينتج هرميات.",
+"a": "it-c2-distinzione",
+"s": "it-c2-distinzione-slow"
+}
+]
+},
+{
+"id": "it-c2-cultura3",
+"title": "دراسات ما بعد استعمارية C2",
+"desc": "مفاهيم نقدية.",
+"words": [
+{
+"es": "colonialismo",
+"pron": "كولونياليزمو",
+"pos": "اسم",
+"ar": "استعمار",
+"ex": "Il colonialismo ha lasciato strutture.",
+"exar": "الاستعمار ساب بنى.",
+"a": "it-c2-colonialismo",
+"s": "it-c2-colonialismo-slow"
+},
+{
+"es": "postcoloniale",
+"pron": "پوستكولونيالِه",
+"pos": "صفة",
+"ar": "ما بعد استعماري",
+"ex": "Il pensiero postcoloniale è critico.",
+"exar": "الفكر ما بعد الاستعماري نقدي.",
+"a": "it-c2-postcoloniale",
+"s": "it-c2-postcoloniale-slow"
+},
+{
+"es": "subalterno",
+"pron": "سوبالتِرنو",
+"pos": "صفة",
+"ar": "تابع",
+"ex": "Il soggetto subalterno parla?",
+"exar": "الذات التابعة بتتكلم؟",
+"a": "it-c2-subalterno",
+"s": "it-c2-subalterno-slow"
+},
+{
+"es": "orientalismo",
+"pron": "أوريِنتاليزمو",
+"pos": "اسم",
+"ar": "استشراق",
+"ex": "L orientalismo costruisce l altro.",
+"exar": "الاستشراق بيبني الآخر.",
+"a": "it-c2-orientalismo",
+"s": "it-c2-orientalismo-slow"
+},
+{
+"es": "ibridità",
+"pron": "إبريديتا",
+"pos": "اسم",
+"ar": "هجنة",
+"ex": "L ibridità è produttiva.",
+"exar": "الهجنة منتجة.",
+"a": "it-c2-ibridita",
+"s": "it-c2-ibridita-slow"
+}
+]
+},
+{
+"id": "it-c2-tecnica2",
+"title": "فلسفة التقنية C2",
+"desc": "مفاهيم نظرية.",
+"words": [
+{
+"es": "tecnica",
+"pron": "تِكنيكا",
+"pos": "اسم",
+"ar": "تقنية",
+"ex": "La tecnica non è neutra.",
+"exar": "التقنية مش محايدة.",
+"a": "it-c2-tecnica",
+"s": "it-c2-tecnica-slow"
+},
+{
+"es": "razionalità strumentale",
+"pron": "راتسيوناليتا سترومِنتالِه",
+"pos": "تعبير",
+"ar": "عقلانية أداتية",
+"ex": "La razionalità strumentale domina.",
+"exar": "العقلانية الأداتية مسيطرة.",
+"a": "it-c2-razionalita-strumentale",
+"s": "it-c2-razionalita-strumentale-slow"
+},
+{
+"es": "automatismo",
+"pron": "أوتوماتيزمو",
+"pos": "اسم",
+"ar": "آلية",
+"ex": "L automatismo riduce il giudizio.",
+"exar": "الآلية بتقلل الحكم.",
+"a": "it-c2-automatismo",
+"s": "it-c2-automatismo-slow"
+},
+{
+"es": "opacità algoritmica",
+"pron": "أوپاتشيتا ألغوريتميكا",
+"pos": "تعبير",
+"ar": "غموض خوارزمي",
+"ex": "L opacità algoritmica è un problema.",
+"exar": "الغموض الخوارزمي مشكلة.",
+"a": "it-c2-opacita-algoritmica",
+"s": "it-c2-opacita-algoritmica-slow"
+}
+]
+},
+{
+"id": "it-c2-diritto2",
+"title": "حقوق الإنسان C2",
+"desc": "مفاهيم قانونية.",
+"words": [
+{
+"es": "universalismo",
+"pron": "أونيڤِرساليزمو",
+"pos": "اسم",
+"ar": "عالمية",
+"ex": "L universalismo è contestato.",
+"exar": "العالمية متعارض عليها.",
+"a": "it-c2-universalismo",
+"s": "it-c2-universalismo-slow"
+},
+{
+"es": "relativismo culturale",
+"pron": "رِلاتيڤيزمو كولتورالِه",
+"pos": "تعبير",
+"ar": "نسبية ثقافية",
+"ex": "Il relativismo culturale ha limiti.",
+"exar": "النسبية الثقافية ليها حدود.",
+"a": "it-c2-relativismo-culturale",
+"s": "it-c2-relativismo-culturale-slow"
+},
+{
+"es": "diritto positivo",
+"pron": "ديريتّو پوزيتيڤو",
+"pos": "تعبير",
+"ar": "قانون وضعي",
+"ex": "Il diritto positivo è scritto.",
+"exar": "القانون الوضعي مكتوب.",
+"a": "it-c2-diritto-positivo",
+"s": "it-c2-diritto-positivo-slow"
+},
+{
+"es": "dignità umana",
+"pron": "ديغنيتا أومانا",
+"pos": "تعبير",
+"ar": "كرامة إنسانية",
+"ex": "La dignità umana è inviolabile.",
+"exar": "الكرامة الإنسانية لا تُمَس.",
+"a": "it-c2-dignita-umana",
+"s": "it-c2-dignita-umana-slow"
+}
+]
+},
+{
+"id": "it-c2-psicologia",
+"title": "إدراك ومعرفة C2",
+"desc": "مفاهيم نفسية.",
+"words": [
+{
+"es": "cognizione",
+"pron": "كوغنيتسيونِه",
+"pos": "اسم",
+"ar": "إدراك معرفي",
+"ex": "La cognizione è incarnata.",
+"exar": "الإدراك متجسد.",
+"a": "it-c2-cognizione",
+"s": "it-c2-cognizione-slow"
+},
+{
+"es": "percezione",
+"pron": "پِرتشِتسيونِه",
+"pos": "اسم",
+"ar": "إدراك حسي",
+"ex": "La percezione è costruita.",
+"exar": "الإدراك الحسي مبني.",
+"a": "it-c2-percezione",
+"s": "it-c2-percezione-slow"
+},
+{
+"es": "memoria di lavoro",
+"pron": "ميموريا دي لاڤورو",
+"pos": "تعبير",
+"ar": "ذاكرة عاملة",
+"ex": "La memoria di lavoro è limitata.",
+"exar": "الذاكرة العاملة محدودة.",
+"a": "it-c2-memoria-di-lavoro",
+"s": "it-c2-memoria-di-lavoro-slow"
+},
+{
+"es": "attenzione selettiva",
+"pron": "أتّنتسيونِه سِلِتّيڤا",
+"pos": "تعبير",
+"ar": "انتباه انتقائي",
+"ex": "L attenzione selettiva è fragile.",
+"exar": "الانتباه الانتقائي هش.",
+"a": "it-c2-attenzione-selettiva",
+"s": "it-c2-attenzione-selettiva-slow"
 }
 ]
 }
