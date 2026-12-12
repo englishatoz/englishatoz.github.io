@@ -13574,6 +13574,981 @@
      "exar": "الدليل مايبرّرش ادعاء زي ده."
     }
    ]
+  },
+  {
+   "id": "b2-y-83",
+   "title": "كلمات B2 إضافية · 83",
+   "desc": "20 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "accustomed",
+     "pos": "صفة",
+     "ar": "متعوّد",
+     "ex": "He is accustomed to early starts.",
+     "a": "accustomed",
+     "s": "he-is-accustomed-to-early-starts",
+     "pron": "أكستم",
+     "exar": "هو متعوّد يبدأ بدري."
+    },
+    {
+     "es": "adhere",
+     "pos": "فعل",
+     "ar": "يلتزم بـ",
+     "ex": "All staff adhere to the safety rules.",
+     "a": "adhere",
+     "s": "all-staff-adhere-to-the-safety-rules",
+     "pron": "أدهير",
+     "exar": "كل الموظفين بيلتزموا بقواعد السلامة."
+    },
+    {
+     "es": "aerial",
+     "pos": "صفة",
+     "ar": "جوي",
+     "ex": "They took aerial photos of the coast.",
+     "a": "aerial",
+     "s": "they-took-aerial-photos-of-the-coast",
+     "pron": "إيريَل",
+     "exar": "هم صوّروا صور جوية للساحل."
+    },
+    {
+     "es": "aggravate",
+     "pos": "فعل",
+     "ar": "يفاقم",
+     "ex": "Stress aggravates the problem.",
+     "a": "aggravate",
+     "s": "stress-aggravates-the-problem",
+     "pron": "أجرَفِيت",
+     "exar": "الضغط بيفاقم المشكلة."
+    },
+    {
+     "es": "aspire",
+     "pos": "فعل",
+     "ar": "يطمح",
+     "ex": "She aspires to lead the team.",
+     "a": "aspire",
+     "s": "she-aspires-to-lead-the-team",
+     "pron": "أسپايَر",
+     "exar": "هي بتطمح تقود الفريق."
+    },
+    {
+     "es": "astonish",
+     "pos": "فعل",
+     "ar": "يذهل",
+     "ex": "The result astonished everyone.",
+     "a": "astonish",
+     "s": "the-result-astonished-everyone",
+     "pron": "أستونِش",
+     "exar": "النتيجة أذهلت الكل."
+    },
+    {
+     "es": "attentive",
+     "pos": "صفة",
+     "ar": "منتبه",
+     "ex": "The class was quiet and attentive.",
+     "a": "attentive",
+     "s": "the-class-was-quiet-and-attentive",
+     "pron": "أتنتِف",
+     "exar": "الفصل كان هادي ومنتبه."
+    },
+    {
+     "es": "avert",
+     "pos": "فعل",
+     "ar": "يتجنّب",
+     "ex": "Quick action averted a disaster.",
+     "a": "avert",
+     "s": "quick-action-averted-a-disaster",
+     "pron": "أفِرت",
+     "exar": "تصرف سريع تجنّب كارثة."
+    },
+    {
+     "es": "calamity",
+     "pos": "اسم",
+     "ar": "كارثة",
+     "ex": "The flood was a real calamity.",
+     "a": "calamity",
+     "s": "the-flood-was-a-real-calamity",
+     "pron": "كلاميتي",
+     "exar": "السيل كان كارثة حقيقية."
+    },
+    {
+     "es": "cherish",
+     "pos": "فعل",
+     "ar": "يعتز بـ",
+     "ex": "I cherish the time we spent there.",
+     "a": "cherish",
+     "s": "i-cherish-the-time-we-spent-there",
+     "pron": "تشيرِش",
+     "exar": "أنا بعتز بالوقت اللي قضيناه هناك."
+    },
+    {
+     "es": "chronological",
+     "pos": "صفة",
+     "ar": "زمني",
+     "ex": "Arrange the events in chronological order.",
+     "a": "chronological",
+     "s": "arrange-the-events-in-chronological-order",
+     "pron": "كرونولوجيكل",
+     "exar": "رتّب الأحداث بالترتيب الزمني."
+    },
+    {
+     "es": "collide",
+     "pos": "فعل",
+     "ar": "يتصادم",
+     "ex": "Two cars collided at the corner.",
+     "a": "collide",
+     "s": "two-cars-collided-at-the-corner",
+     "pron": "كولايد",
+     "exar": "عربيتين اتصادموا عند الناصية."
+    },
+    {
+     "es": "compassion",
+     "pos": "اسم",
+     "ar": "رحمة",
+     "ex": "She treated the patients with compassion.",
+     "a": "compassion",
+     "s": "she-treated-the-patients-with-compassion",
+     "pron": "كومبَشِن",
+     "exar": "هي عاملت المرضى برحمة."
+    },
+    {
+     "es": "complement",
+     "pos": "فعل",
+     "ar": "يكمّل",
+     "ex": "The wine complements the meal.",
+     "a": "complement",
+     "s": "the-wine-complements-the-meal",
+     "pron": "كومبلمِنت",
+     "exar": "النبيت بيكمّل الأكل."
+    },
+    {
+     "es": "condense",
+     "pos": "فعل",
+     "ar": "يكثّف",
+     "ex": "Condense the report into one page.",
+     "a": "condense",
+     "s": "condense-the-report-into-one-page",
+     "pron": "كوندِنس",
+     "exar": "كثّف التقرير في صفحة واحدة."
+    },
+    {
+     "es": "confide",
+     "pos": "فعل",
+     "ar": "يفضي بـ",
+     "ex": "She confided in her sister.",
+     "a": "confide",
+     "s": "she-confided-in-her-sister",
+     "pron": "كونفايد",
+     "exar": "هي فضفضت لأختها."
+    },
+    {
+     "es": "conspicuous",
+     "pos": "صفة",
+     "ar": "بارز",
+     "ex": "His red coat was conspicuous.",
+     "a": "conspicuous",
+     "s": "his-red-coat-was-conspicuous",
+     "pron": "كونسپيكيوِس",
+     "exar": "بالطوّه الأحمر كان بارز."
+    },
+    {
+     "es": "contrive",
+     "pos": "فعل",
+     "ar": "يدبّر",
+     "ex": "They contrived a way to finish early.",
+     "a": "contrive",
+     "s": "they-contrived-a-way-to-finish-early",
+     "pron": "كونترايف",
+     "exar": "هم دبّروا طريقة يخلصوا بدري."
+    },
+    {
+     "es": "corrode",
+     "pos": "فعل",
+     "ar": "يصدأ",
+     "ex": "Salt water corrodes metal fast.",
+     "a": "corrode",
+     "s": "salt-water-corrodes-metal-fast",
+     "pron": "كورود",
+     "exar": "مية الملح بتصدّي المعدن بسرعة."
+    },
+    {
+     "es": "curb",
+     "pos": "فعل",
+     "ar": "يكبح",
+     "ex": "They curbed spending last year.",
+     "a": "curb",
+     "s": "they-curbed-spending-last-year",
+     "pron": "كِرب",
+     "exar": "هم كبحوا المصاريف السنة اللي فاتت."
+    }
+   ]
+  },
+  {
+   "id": "b2-y-84",
+   "title": "كلمات B2 إضافية · 84",
+   "desc": "20 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "deceive",
+     "pos": "فعل",
+     "ar": "يخدع",
+     "ex": "Don't let the price deceive you.",
+     "a": "deceive",
+     "s": "don-t-let-the-price-deceive-you",
+     "pron": "ديسيف",
+     "exar": "متسيبش السعر يخدعك."
+    },
+    {
+     "es": "deduct",
+     "pos": "فعل",
+     "ar": "يخصم",
+     "ex": "The fee is deducted from the total.",
+     "a": "deduct",
+     "s": "the-fee-is-deducted-from-the-total",
+     "pron": "ديدكت",
+     "exar": "الرسم بيتخصم من الإجمالي."
+    },
+    {
+     "es": "denote",
+     "pos": "فعل",
+     "ar": "يدل على",
+     "ex": "The red line denotes the border.",
+     "a": "denote",
+     "s": "the-red-line-denotes-the-border",
+     "pron": "دينوت",
+     "exar": "الخط الأحمر بيدل على الحدود."
+    },
+    {
+     "es": "deplore",
+     "pos": "فعل",
+     "ar": "يستنكر",
+     "ex": "Leaders deplored the violence.",
+     "a": "deplore",
+     "s": "leaders-deplored-the-violence",
+     "pron": "ديبلور",
+     "exar": "القادة استنكروا العنف."
+    },
+    {
+     "es": "deter",
+     "pos": "فعل",
+     "ar": "يردع",
+     "ex": "High fines deter bad parking.",
+     "a": "deter",
+     "s": "high-fines-deter-bad-parking",
+     "pron": "ديتِر",
+     "exar": "الغرامات العالية بتردع الباركنج الغلط."
+    },
+    {
+     "es": "devoid",
+     "pos": "صفة",
+     "ar": "خالي من",
+     "ex": "The room was devoid of furniture.",
+     "a": "devoid",
+     "s": "the-room-was-devoid-of-furniture",
+     "pron": "ديفويد",
+     "exar": "الأوضة كانت خالية من الأثاث."
+    },
+    {
+     "es": "devout",
+     "pos": "صفة",
+     "ar": "متديّن",
+     "ex": "He is a devout man.",
+     "a": "devout",
+     "s": "he-is-a-devout-man",
+     "pron": "ديفاوت",
+     "exar": "هو رجل متديّن."
+    },
+    {
+     "es": "distort",
+     "pos": "فعل",
+     "ar": "يشوّه",
+     "ex": "The photo was distorted by the lens.",
+     "a": "distort",
+     "s": "the-photo-was-distorted-by-the-lens",
+     "pron": "ديستورت",
+     "exar": "الصورة اتشوّهت بسبب العدسة."
+    },
+    {
+     "es": "dwell",
+     "pos": "فعل",
+     "ar": "يسكن",
+     "ex": "They dwell in a small village.",
+     "a": "dwell",
+     "s": "they-dwell-in-a-small-village",
+     "pron": "دوِل",
+     "exar": "هم بيسكنوا في قرية صغيرة."
+    },
+    {
+     "es": "elapse",
+     "pos": "فعل",
+     "ar": "يمر",
+     "ex": "Two hours elapsed before we left.",
+     "a": "elapse",
+     "s": "two-hours-elapsed-before-we-left",
+     "pron": "إلابس",
+     "exar": "ساعتين مرّوا قبل ما نمشي."
+    },
+    {
+     "es": "enact",
+     "pos": "فعل",
+     "ar": "يسنّ",
+     "ex": "The government enacted a new law.",
+     "a": "enact",
+     "s": "the-government-enacted-a-new-law",
+     "pron": "إنكت",
+     "exar": "الحكومة سنّت قانون جديد."
+    },
+    {
+     "es": "eradicate",
+     "pos": "فعل",
+     "ar": "يستأصل",
+     "ex": "The campaign aims to eradicate the disease.",
+     "a": "eradicate",
+     "s": "the-campaign-aims-to-eradicate-the-disease",
+     "pron": "إراديكِيت",
+     "exar": "الحملة بتهدف تستأصل المرض."
+    },
+    {
+     "es": "escort",
+     "pos": "فعل",
+     "ar": "يرافق",
+     "ex": "Security escorted him out.",
+     "a": "escort",
+     "s": "security-escorted-him-out",
+     "pron": "إسكورت",
+     "exar": "الأمن رافقه للخارج."
+    },
+    {
+     "es": "exclaim",
+     "pos": "فعل",
+     "ar": "يهتف",
+     "ex": "She exclaimed in surprise.",
+     "a": "exclaim",
+     "s": "she-exclaimed-in-surprise",
+     "pron": "إكسكليم",
+     "exar": "هي هتفت من المفاجأة."
+    },
+    {
+     "es": "exempt",
+     "pos": "صفة",
+     "ar": "معفى",
+     "ex": "Students are exempt from the fee.",
+     "a": "exempt",
+     "s": "students-are-exempt-from-the-fee",
+     "pron": "إجزيمپت",
+     "exar": "الطلبة معفيين من الرسم."
+    },
+    {
+     "es": "exert",
+     "pos": "فعل",
+     "ar": "يبذل",
+     "ex": "He exerted a lot of effort.",
+     "a": "exert",
+     "s": "he-exerted-a-lot-of-effort",
+     "pron": "إجزِرت",
+     "exar": "هو بذل مجهود كبير."
+    },
+    {
+     "es": "exquisite",
+     "pos": "صفة",
+     "ar": "بديع",
+     "ex": "She wore an exquisite dress.",
+     "a": "exquisite",
+     "s": "she-wore-an-exquisite-dress",
+     "pron": "إكسكوِزيت",
+     "exar": "هي لبست فستان بديع."
+    },
+    {
+     "es": "fertile",
+     "pos": "صفة",
+     "ar": "خصب",
+     "ex": "The land here is very fertile.",
+     "a": "fertile",
+     "s": "the-land-here-is-very-fertile",
+     "pron": "فِرتایل",
+     "exar": "الأرض هنا خصبة جدًا."
+    },
+    {
+     "es": "foresee",
+     "pos": "فعل",
+     "ar": "يتنبأ",
+     "ex": "Nobody could foresee the delay.",
+     "a": "foresee",
+     "s": "nobody-could-foresee-the-delay",
+     "pron": "فورسي",
+     "exar": "محدش كان يقدر يتنبأ بالتأخير."
+    },
+    {
+     "es": "futile",
+     "pos": "صفة",
+     "ar": "عبثي",
+     "ex": "It was a futile attempt.",
+     "a": "futile",
+     "s": "it-was-a-futile-attempt",
+     "pron": "فيوتايل",
+     "exar": "كانت محاولة عبثية."
+    }
+   ]
+  },
+  {
+   "id": "b2-y-85",
+   "title": "كلمات B2 إضافية · 85",
+   "desc": "20 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "gloomy",
+     "pos": "صفة",
+     "ar": "كئيب",
+     "ex": "The room felt gloomy.",
+     "a": "gloomy",
+     "s": "the-room-felt-gloomy",
+     "pron": "جلومي",
+     "exar": "الأوضة كانت كئيبة."
+    },
+    {
+     "es": "incline",
+     "pos": "فعل",
+     "ar": "يميل",
+     "ex": "I incline to agree with her.",
+     "a": "incline",
+     "s": "i-incline-to-agree-with-her",
+     "pron": "إنكلاين",
+     "exar": "أنا بميل أوافقها."
+    },
+    {
+     "es": "induce",
+     "pos": "فعل",
+     "ar": "يستحث",
+     "ex": "Nothing could induce him to stay.",
+     "a": "induce",
+     "s": "nothing-could-induce-him-to-stay",
+     "pron": "إنديوس",
+     "exar": "مفيش حاجة تستحثه يقعد."
+    },
+    {
+     "es": "inflict",
+     "pos": "فعل",
+     "ar": "يوقع",
+     "ex": "The storm inflicted heavy damage.",
+     "a": "inflict",
+     "s": "the-storm-inflicted-heavy-damage",
+     "pron": "إنفليكت",
+     "exar": "العاصفة أوقعت ضرر تقيل."
+    },
+    {
+     "es": "inhabit",
+     "pos": "فعل",
+     "ar": "يسكن",
+     "ex": "Few animals inhabit the desert.",
+     "a": "inhabit",
+     "s": "few-animals-inhabit-the-desert",
+     "pron": "إنهبيت",
+     "exar": "حيوانات قليلة بتسكن الصحرا."
+    },
+    {
+     "es": "inhibit",
+     "pos": "فعل",
+     "ar": "يثبّط",
+     "ex": "Fear inhibits learning.",
+     "a": "inhibit",
+     "s": "fear-inhibits-learning",
+     "pron": "إنهيبت",
+     "exar": "الخوف بيثبّط التعلم."
+    },
+    {
+     "es": "inject",
+     "pos": "فعل",
+     "ar": "يحقن",
+     "ex": "The nurse injected the medicine.",
+     "a": "inject",
+     "s": "the-nurse-injected-the-medicine",
+     "pron": "إنجكت",
+     "exar": "الممرضة حقنت الدوا."
+    },
+    {
+     "es": "innate",
+     "pos": "صفة",
+     "ar": "فطري",
+     "ex": "Children have an innate curiosity.",
+     "a": "innate",
+     "s": "children-have-an-innate-curiosity",
+     "pron": "إنِيت",
+     "exar": "الأطفال عندهم فضول فطري."
+    },
+    {
+     "es": "intimidate",
+     "pos": "فعل",
+     "ar": "يرهب",
+     "ex": "Don't let the size intimidate you.",
+     "a": "intimidate",
+     "s": "don-t-let-the-size-intimidate-you",
+     "pron": "إنتيميدِيت",
+     "exar": "متسيبش الحجم يرهبك."
+    },
+    {
+     "es": "intrigue",
+     "pos": "فعل",
+     "ar": "يثير فضول",
+     "ex": "The story intrigued me.",
+     "a": "intrigue",
+     "s": "the-story-intrigued-me",
+     "pron": "إنترِيج",
+     "exar": "القصة أثارت فضولي."
+    },
+    {
+     "es": "intrude",
+     "pos": "فعل",
+     "ar": "يتطفّل",
+     "ex": "I don't want to intrude.",
+     "a": "intrude",
+     "s": "i-don-t-want-to-intrude",
+     "pron": "إنترود",
+     "exar": "مش عايز أتطفّل."
+    },
+    {
+     "es": "jeopardize",
+     "pos": "فعل",
+     "ar": "يعرّض للخطر",
+     "ex": "Don't jeopardize your career for this.",
+     "a": "jeopardize",
+     "s": "don-t-jeopardize-your-career-for-this",
+     "pron": "جيبِردايز",
+     "exar": "متعرضش شغلك للخطر عشان ده."
+    },
+    {
+     "es": "lament",
+     "pos": "فعل",
+     "ar": "يأسف على",
+     "ex": "He lamented the loss of the old market.",
+     "a": "lament",
+     "s": "he-lamented-the-loss-of-the-old-market",
+     "pron": "لمِنت",
+     "exar": "هو أسف على ضياع السوق القديم."
+    },
+    {
+     "es": "lure",
+     "pos": "فعل",
+     "ar": "يغري",
+     "ex": "The offer lured many buyers.",
+     "a": "lure",
+     "s": "the-offer-lured-many-buyers",
+     "pron": "لور",
+     "exar": "العرض أغرى مشترين كتير."
+    },
+    {
+     "es": "magnify",
+     "pos": "فعل",
+     "ar": "يكبّر",
+     "ex": "The lens magnifies the image.",
+     "a": "magnify",
+     "s": "the-lens-magnifies-the-image",
+     "pron": "ماجنيفاي",
+     "exar": "العدسة بتكبّر الصورة."
+    },
+    {
+     "es": "meager",
+     "pos": "صفة",
+     "ar": "هزيل",
+     "ex": "They survived on a meager income.",
+     "a": "meager",
+     "s": "they-survived-on-a-meager-income",
+     "pron": "ميجَر",
+     "exar": "هم عاشوا على دخل هزيل."
+    },
+    {
+     "es": "mingle",
+     "pos": "فعل",
+     "ar": "يختلط",
+     "ex": "Guests mingled in the hall.",
+     "a": "mingle",
+     "s": "guests-mingled-in-the-hall",
+     "pron": "مينغل",
+     "exar": "الضيوف اختلطوا في القاعة."
+    },
+    {
+     "es": "mobilize",
+     "pos": "فعل",
+     "ar": "يحشد",
+     "ex": "They mobilized support for the campaign.",
+     "a": "mobilize",
+     "s": "they-mobilized-support-for-the-campaign",
+     "pron": "موبِلايز",
+     "exar": "هم حشدوا دعم للحملة."
+    },
+    {
+     "es": "mundane",
+     "pos": "صفة",
+     "ar": "عادي ممل",
+     "ex": "He handles mundane tasks.",
+     "a": "mundane",
+     "s": "he-handles-mundane-tasks",
+     "pron": "مَندين",
+     "exar": "هو بيتعامل مع مهام عادية مملة."
+    },
+    {
+     "es": "onset",
+     "pos": "اسم",
+     "ar": "بداية",
+     "ex": "The onset of winter was sudden.",
+     "a": "onset",
+     "s": "the-onset-of-winter-was-sudden",
+     "pron": "أونسِت",
+     "exar": "بداية الشتا كانت مفاجئة."
+    }
+   ]
+  },
+  {
+   "id": "b2-y-86",
+   "title": "كلمات B2 إضافية · 86",
+   "desc": "20 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "oppress",
+     "pos": "فعل",
+     "ar": "يقهر",
+     "ex": "The law oppressed poor farmers.",
+     "a": "oppress",
+     "s": "the-law-oppressed-poor-farmers",
+     "pron": "أبريس",
+     "exar": "القانون قهر الفلاحين الفقرا."
+    },
+    {
+     "es": "perish",
+     "pos": "فعل",
+     "ar": "يهلك",
+     "ex": "Many plants perished in the heat.",
+     "a": "perish",
+     "s": "many-plants-perished-in-the-heat",
+     "pron": "بيرِش",
+     "exar": "نباتات كتير هلكت في الحر."
+    },
+    {
+     "es": "plight",
+     "pos": "اسم",
+     "ar": "محنة",
+     "ex": "The plight of the workers was ignored.",
+     "a": "plight",
+     "s": "the-plight-of-the-workers-was-ignored",
+     "pron": "بلايت",
+     "exar": "محنة العمال اتجاهلت."
+    },
+    {
+     "es": "precarious",
+     "pos": "صفة",
+     "ar": "محفوف بالخطر",
+     "ex": "They live in a precarious situation.",
+     "a": "precarious",
+     "s": "they-live-in-a-precarious-situation",
+     "pron": "بريكيريِس",
+     "exar": "هم عايشين في وضع محفوف بالخطر."
+    },
+    {
+     "es": "predicament",
+     "pos": "اسم",
+     "ar": "مأزق",
+     "ex": "He was in a real predicament.",
+     "a": "predicament",
+     "s": "he-was-in-a-real-predicament",
+     "pron": "بريديكمِنت",
+     "exar": "هو كان في مأزق حقيقي."
+    },
+    {
+     "es": "prone",
+     "pos": "صفة",
+     "ar": "عُرضة",
+     "ex": "Old cars are prone to rust.",
+     "a": "prone",
+     "s": "old-cars-are-prone-to-rust",
+     "pron": "برون",
+     "exar": "العربيات القديمة عُرضة للصدأ."
+    },
+    {
+     "es": "prosper",
+     "pos": "فعل",
+     "ar": "يزدهر",
+     "ex": "The town prospered after the road.",
+     "a": "prosper",
+     "s": "the-town-prospered-after-the-road",
+     "pron": "بروسپِر",
+     "exar": "البلد ازدهرت بعد الطريق."
+    },
+    {
+     "es": "quench",
+     "pos": "فعل",
+     "ar": "يروي العطش",
+     "ex": "Cold water quenches thirst fast.",
+     "a": "quench",
+     "s": "cold-water-quenches-thirst-fast",
+     "pron": "كوينتش",
+     "exar": "المية الساقعة بتروي العطش بسرعة."
+    },
+    {
+     "es": "recede",
+     "pos": "فعل",
+     "ar": "يتراجع",
+     "ex": "The flood water receded slowly.",
+     "a": "recede",
+     "s": "the-flood-water-receded-slowly",
+     "pron": "ريسيد",
+     "exar": "مية السيل تراجعت ببطء."
+    },
+    {
+     "es": "relentless",
+     "pos": "صفة",
+     "ar": "لا يلين",
+     "ex": "His efforts were relentless.",
+     "a": "relentless",
+     "s": "his-efforts-were-relentless",
+     "pron": "ريلِنتلِس",
+     "exar": "مجهوده كان لا يلين."
+    },
+    {
+     "es": "relinquish",
+     "pos": "فعل",
+     "ar": "يتخلى عن",
+     "ex": "He relinquished control of the firm.",
+     "a": "relinquish",
+     "s": "he-relinquished-control-of-the-firm",
+     "pron": "ريلينكوِش",
+     "exar": "هو تخلى عن السيطرة على الشركة."
+    },
+    {
+     "es": "reminisce",
+     "pos": "فعل",
+     "ar": "يستذكر",
+     "ex": "They reminisced about school days.",
+     "a": "reminisce",
+     "s": "they-reminisced-about-school-days",
+     "pron": "ريمينِس",
+     "exar": "هم استذكروا أيام المدرسة."
+    },
+    {
+     "es": "repeal",
+     "pos": "فعل",
+     "ar": "يلغي",
+     "ex": "The law was repealed last year.",
+     "a": "repeal",
+     "s": "the-law-was-repealed-last-year",
+     "pron": "ريپيل",
+     "exar": "القانون اتلغى السنة اللي فاتت."
+    },
+    {
+     "es": "repel",
+     "pos": "فعل",
+     "ar": "يصد",
+     "ex": "The spray repels insects.",
+     "a": "repel",
+     "s": "the-spray-repels-insects",
+     "pron": "ريپل",
+     "exar": "الاسبراي بيصد الحشرات."
+    },
+    {
+     "es": "repent",
+     "pos": "فعل",
+     "ar": "يتوب",
+     "ex": "He repented after the damage was done.",
+     "a": "repent",
+     "s": "he-repented-after-the-damage-was-done",
+     "pron": "ريپنت",
+     "exar": "هو تاب بعد ما الضرر حصل."
+    },
+    {
+     "es": "resilient",
+     "pos": "صفة",
+     "ar": "صَلد",
+     "ex": "Children are remarkably resilient.",
+     "a": "resilient",
+     "s": "children-are-remarkably-resilient",
+     "pron": "ريزيليِنت",
+     "exar": "الأطفال صَلدين بشكل ملحوظ."
+    },
+    {
+     "es": "revere",
+     "pos": "فعل",
+     "ar": "يوقّر",
+     "ex": "The village reveres its old teacher.",
+     "a": "revere",
+     "s": "the-village-reveres-its-old-teacher",
+     "pron": "ريڤير",
+     "exar": "القرية بتوقّر مدرّسها القديم."
+    },
+    {
+     "es": "robust",
+     "pos": "صفة",
+     "ar": "متين",
+     "ex": "The system is robust enough.",
+     "a": "robust",
+     "s": "the-system-is-robust-enough",
+     "pron": "روبَست",
+     "exar": "النظام متين كفاية."
+    },
+    {
+     "es": "ruthless",
+     "pos": "صفة",
+     "ar": "بلا رحمة",
+     "ex": "He was ruthless in business.",
+     "a": "ruthless",
+     "s": "he-was-ruthless-in-business",
+     "pron": "روثليس",
+     "exar": "هو كان بلا رحمة في البيزنس."
+    },
+    {
+     "es": "scarce",
+     "pos": "صفة",
+     "ar": "نادر",
+     "ex": "Clean water is scarce there.",
+     "a": "scarce",
+     "s": "clean-water-is-scarce-there",
+     "pron": "سكيرس",
+     "exar": "المية النضيفة نادرة هناك."
+    }
+   ]
+  },
+  {
+   "id": "b2-y-87",
+   "title": "كلمات B2 إضافية · 87",
+   "desc": "14 كلمة من مستوى B2 بجملة مثال ونطق.",
+   "words": [
+    {
+     "es": "seclude",
+     "pos": "فعل",
+     "ar": "يعتزل",
+     "ex": "He secluded himself for a week.",
+     "a": "seclude",
+     "s": "he-secluded-himself-for-a-week",
+     "pron": "سيكلود",
+     "exar": "هو اعتزل لمدة أسبوع."
+    },
+    {
+     "es": "shrewd",
+     "pos": "صفة",
+     "ar": "فَطِن",
+     "ex": "She is a shrewd negotiator.",
+     "a": "shrewd",
+     "s": "she-is-a-shrewd-negotiator",
+     "pron": "شروود",
+     "exar": "هي مفاوضة فَطِنة."
+    },
+    {
+     "es": "spur",
+     "pos": "فعل",
+     "ar": "يحفّز",
+     "ex": "The award spurred him on.",
+     "a": "spur",
+     "s": "the-award-spurred-him-on",
+     "pron": "سپِر",
+     "exar": "الجائزة حفّزته."
+    },
+    {
+     "es": "stagnant",
+     "pos": "صفة",
+     "ar": "راكد",
+     "ex": "The water in the pond is stagnant.",
+     "a": "stagnant",
+     "s": "the-water-in-the-pond-is-stagnant",
+     "pron": "ستاجنِنت",
+     "exar": "المية في البركة راكدة."
+    },
+    {
+     "es": "stark",
+     "pos": "صفة",
+     "ar": "صارخ",
+     "ex": "There is a stark difference between them.",
+     "a": "stark",
+     "s": "there-is-a-stark-difference-between-them",
+     "pron": "ستارك",
+     "exar": "فيه فرق صارخ بينهم."
+    },
+    {
+     "es": "strenuous",
+     "pos": "صفة",
+     "ar": "مُجهد",
+     "ex": "It was a strenuous day.",
+     "a": "strenuous",
+     "s": "it-was-a-strenuous-day",
+     "pron": "سترينيوِس",
+     "exar": "كان يوم مُجهد."
+    },
+    {
+     "es": "subdue",
+     "pos": "فعل",
+     "ar": "يخضع",
+     "ex": "Firefighters subdued the fire.",
+     "a": "subdue",
+     "s": "firefighters-subdued-the-fire",
+     "pron": "سبديو",
+     "exar": "المطافي أخضعوا الحريق."
+    },
+    {
+     "es": "succumb",
+     "pos": "فعل",
+     "ar": "يستسلم لـ",
+     "ex": "He succumbed to the pressure.",
+     "a": "succumb",
+     "s": "he-succumbed-to-the-pressure",
+     "pron": "سكَم",
+     "exar": "هو استسلم للضغط."
+    },
+    {
+     "es": "suffice",
+     "pos": "فعل",
+     "ar": "يكفي",
+     "ex": "A short note will suffice.",
+     "a": "suffice",
+     "s": "a-short-note-will-suffice",
+     "pron": "سفايس",
+     "exar": "ملاحظة قصيرة هتكفي."
+    },
+    {
+     "es": "tedious",
+     "pos": "صفة",
+     "ar": "ممل طويل",
+     "ex": "The work is tedious but easy.",
+     "a": "tedious",
+     "s": "the-work-is-tedious-but-easy",
+     "pron": "تيديِس",
+     "exar": "الشغل ممل طويل بس سهل."
+    },
+    {
+     "es": "unravel",
+     "pos": "فعل",
+     "ar": "يفكّ",
+     "ex": "The mystery began to unravel.",
+     "a": "unravel",
+     "s": "the-mystery-began-to-unravel",
+     "pron": "أنرافل",
+     "exar": "اللغز بدأ يتفكك."
+    },
+    {
+     "es": "wary",
+     "pos": "صفة",
+     "ar": "حذر",
+     "ex": "Be wary of cheap offers.",
+     "a": "wary",
+     "s": "be-wary-of-cheap-offers",
+     "pron": "ويري",
+     "exar": "خليك حذر من العروض الرخيصة."
+    },
+    {
+     "es": "withstand",
+     "pos": "فعل",
+     "ar": "يتحمّل",
+     "ex": "The bridge withstands strong winds.",
+     "a": "withstand",
+     "s": "the-bridge-withstands-strong-winds",
+     "pron": "ويذستاند",
+     "exar": "الكوبري بيتحمل رياح قوية."
+    },
+    {
+     "es": "zeal",
+     "pos": "اسم",
+     "ar": "حماس",
+     "ex": "He worked with great zeal.",
+     "a": "zeal",
+     "s": "he-worked-with-great-zeal",
+     "pron": "زيل",
+     "exar": "هو اشتغل بحماس كبير."
+    }
+   ]
   }
  ]
 }
