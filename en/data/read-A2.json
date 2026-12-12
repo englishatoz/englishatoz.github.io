@@ -1,0 +1,44 @@
+[
+{
+"id": "en-r-a2-holiday",
+"title": "رحلة إلى أسوان",
+"intro": "إيميل عن رحلة قصيرة. ركّز على الأماكن والتواريخ والإحساس.",
+"lv": "A2",
+"text": "Hi Salma, I want to tell you about our trip to Aswan. We arrived on Friday morning and stayed in a small hotel near the river. On the first day we visited the temple and took a lot of photos. The weather was hot but the evenings were cool. On Saturday we took a boat at sunset; it was the best part of the trip. We came back on Sunday night, very tired but happy. Next time you must come with us. Love, Hana.",
+"gloss": [["arrived", "وصلنا"], ["stayed", "قعدنا/اتنزلنا"], ["temple", "معبد"], ["sunset", "الغروب"], ["tired", "تعبان"]],
+"qs": [
+{"q": "وصلوا إمتى؟", "opts": ["الجمعة الصبح", "السبت بالليل", "الحد الصبح"], "why": "«We arrived on Friday morning»."},
+{"q": "أحلى حاجة في الرحلة كانت إيه؟", "opts": ["المركب وقت الغروب", "المعبد", "الفندق"], "why": "«we took a boat at sunset; it was the best part of the trip»."},
+{"q": "الجو كان عامل إيه؟", "opts": ["حر بالنهار وبارد شوية بالليل", "بارد طول الوقت", "مطر كل يوم"], "why": "«The weather was hot but the evenings were cool»."},
+{"q": "رجعت إمتى؟", "opts": ["الحد بالليل", "الجمعة بالليل", "السبت الصبح"], "why": "«We came back on Sunday night»."}
+]
+},
+{
+"id": "en-r-a2-email",
+"title": "إيميل شغل",
+"intro": "إيميل قصير لطلب إجازة. لاحظ الفرق بين الإيميل الرسمي والرسالة العادية.",
+"lv": "A2",
+"text": "Dear Mr Hassan, I am writing to ask for three days of holiday, from Monday 12 May to Wednesday 14 May. I have a family wedding in Alexandria. My colleague Omar will finish my urgent work while I am away. I will check my email every morning in case something important happens. Please let me know if these dates are possible. Best regards, Nada Fahmy.",
+"gloss": [["I am writing to ask for", "بكتب عشان أطلب"], ["while I am away", "وأنا مش موجود"], ["in case", "في حالة إن"], ["Best regards", "مع أطيب التحيات"]],
+"qs": [
+{"q": "نضى بتطلب إيه؟", "opts": ["تلات أيام إجازة", "زيادة مرتب", "نقل قسم"], "why": "«ask for three days of holiday»."},
+{"q": "مين هيكمل شغلها؟", "opts": ["زميلها عمر", "مديرها", "هي بالليل"], "why": "«My colleague Omar will finish my urgent work»."},
+{"q": "ليه محتاجة الإجازة؟", "opts": ["فرح في العيلة بالإسكندرية", "سفر شغل", "امتحان"], "why": "«I have a family wedding in Alexandria»."},
+{"q": "«Please let me know if these dates are possible» معناها إيه؟", "opts": ["قوللي لو التواريخ دي ممكنة", "أنا متأكد من التواريخ", "غيّر التواريخ"], "why": "«let me know» = بلّغني/قوللي."}
+]
+},
+{
+"id": "en-r-a2-notice",
+"title": "لافتة في الجيم",
+"intro": "لافتة قصيرة على باب جيم. اقرا الشروط والمواعيد.",
+"lv": "A2",
+"text": "Welcome to City Gym. The gym is open from six in the morning until eleven at night, every day except Friday. Please bring your own towel; we do not lend towels. Children under sixteen cannot use the machines, but they can join the swimming classes on Saturday morning. If you lose your card, the new card costs fifty pounds. For more information, ask at the desk.",
+"gloss": [["except", "ما عدا"], ["lend", "يسلّف/يعير"], ["machines", "أجهزة"], ["desk", "الاستقبال"]],
+"qs": [
+{"q": "الجيم قافل إمتى؟", "opts": ["يوم الجمعة", "يوم الحد", "مفيش يوم قافل"], "why": "«every day except Friday»."},
+{"q": "الجيم بيسلّف فوط؟", "opts": ["لأ، هات فوطة معاك", "أيوه مجانًا", "أيوه بفلوس"], "why": "«Please bring your own towel; we do not lend towels»."},
+{"q": "الأطفال تحت ١٦ سنة يعملوا إيه؟", "opts": ["حصص سباحة السبت الصبح", "يستخدموا الأجهزة", "مش يدخلوا خالص"], "why": "«they can join the swimming classes on Saturday morning»."},
+{"q": "لو ضاعت الكارت، الجديد بكام؟", "opts": ["خمسين جنيه", "مجاني", "مية جنيه"], "why": "«the new card costs fifty pounds»."}
+]
+}
+]

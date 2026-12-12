@@ -1,0 +1,83 @@
+[
+{
+"id": "en-l-a2-restaurant",
+"title": "حجز طاولة",
+"intro": "مكالمة تليفون لحجز طاولة لعيد ميلاد. ركّز على اليوم والعدد والوقت.",
+"lv": "A2",
+"lines": [
+{"en": "Good afternoon, Bella Restaurant. How can I help?", "ar": "مساء الخير، مطعم بيلا. أساعدك في إيه؟"},
+{"en": "I would like to book a table for four on Friday.", "ar": "عايز أحجز طاولة لأربعة أشخاص يوم الجمعة."},
+{"en": "What time would you like?", "ar": "تحب الساعة كام؟"},
+{"en": "Around eight in the evening. It is my sister's birthday.", "ar": "حوالي تمانية بالليل. عيد ميلاد أختي."},
+{"en": "We are full at eight, but I can offer you eight thirty.", "ar": "إحنا كاملين الساعة تمانية، بس أقدر أظبطلك تمانية ونص."},
+{"en": "Eight thirty is perfect. Can you put a candle on the cake?", "ar": "تمانعة ونص تمام. تقدروا تحطوا شمعة على التورتة؟"},
+{"en": "Of course. See you on Friday.", "ar": "طبعًا. أشوفك الجمعة."}
+],
+"qs": [
+{"q": "الحجز لكام شخص؟", "opts": ["أربعة", "اتنين", "ستة"], "why": "«a table for four» يعني طاولة لأربعة."},
+{"q": "الوقت اللي اتأكد في الآخر؟", "opts": ["تمانعة ونص", "تمانعة", "تسعة"], "why": "المطعم كان كامل الساعة تمانية، فعرض تمانية ونص والعميل وافق: «Eight thirty is perfect»."},
+{"q": "ليه العميل بيحجز؟", "opts": ["عيد ميلاد أخته", "عشاء شغل", "ذكرى جواز"], "why": "«It is my sister's birthday» يعني عيد ميلاد أخته."}
+]
+},
+{
+"id": "en-l-a2-doctor",
+"title": "عند الدكتور",
+"intro": "زيارة للدكتور بسبب كحة. اسمع الأعراض والمدة والتعليمات.",
+"lv": "A2",
+"lines": [
+{"en": "Good morning, doctor. I have a bad cough.", "ar": "صباح الخير يا دكتور. عندي كحة وحشة."},
+{"en": "How long have you had it?", "ar": "بقالك قد إيه؟"},
+{"en": "About a week, and I cannot sleep at night.", "ar": "حوالي أسبوع، ومش قادر أنام بالليل."},
+{"en": "Do you have a fever?", "ar": "عندك سخونية؟"},
+{"en": "No fever, but my throat hurts.", "ar": "مفيش سخونية، بس زوري بيوجعني."},
+{"en": "Take this medicine twice a day and drink warm water.", "ar": "خد الدوا ده مرتين في اليوم واشرب مياه دافية."},
+{"en": "Should I come back next week?", "ar": "أرجع الأسبوع الجاي؟"},
+{"en": "Only if the cough is still bad on Monday.", "ar": "بس لو الكحة لسه وحشة يوم الاتنين."}
+],
+"qs": [
+{"q": "بقاله قد إيه بيكح؟", "opts": ["حوالي أسبوع", "حوالي شهر", "يومين"], "why": "«About a week» يعني حوالي أسبوع."},
+{"q": "عنده سخونية؟", "opts": ["لأ، بس زوره بيوجعه", "أيوه سخونية عالية", "مش متأكد"], "why": "«No fever, but my throat hurts» — مفيش سخونية، بس الزور بيوجع."},
+{"q": "الدوا يتاخد إزاي؟", "opts": ["مرتين في اليوم", "تلات مرات في اليوم", "مرة قبل النوم"], "why": "«twice a day» يعني مرتين في اليوم."}
+]
+},
+{
+"id": "en-l-a2-airport",
+"title": "في المطار",
+"intro": "تسجيل في رحلة وشنطة زيادة. ركّز على الوزن والبوابة.",
+"lv": "A2",
+"lines": [
+{"en": "Passport and ticket, please.", "ar": "الباسبور والتذكرة، لو سمحت."},
+{"en": "Here they are. I have one bag to check in.", "ar": "اتفضل. عندي شنطة واحدة تتشحن."},
+{"en": "It is twenty-eight kilos. The limit is twenty-three.", "ar": "وزنها تمانية وعشرين كيلو. الحد المسموح تلاتة وعشرين."},
+{"en": "How much do I pay for the extra weight?", "ar": "أدفع كام للوزن الزيادة؟"},
+{"en": "Fifteen dollars. Do you prefer a window or an aisle seat?", "ar": "خمستاشر دولار. تحب كرسي جنب الشباك ولا على الممر؟"},
+{"en": "A window, please. Which gate?", "ar": "جنب الشباك لو سمحت. أنهي بوابة؟"},
+{"en": "Gate twelve. Boarding starts at half past four.", "ar": "بوابة اتناشر. الصعود يبدأ الساعة أربعة ونص."}
+],
+"qs": [
+{"q": "الشنطة وزنها كام؟", "opts": ["تمانعة وعشرين كيلو", "تلاتة وعشرين كيلو", "خمستاشر كيلو"], "why": "«twenty-eight kilos» والحد المسموح «twenty-three»."},
+{"q": "هيدفع كام للوزن الزيادة؟", "opts": ["خمستاشر دولار", "خمسة دولارات", "تمانعة وعشرين"], "why": "«Fifteen dollars» يعني خمستاشر دولار."},
+{"q": "الصعود يبدأ إمتى؟", "opts": ["أربعة ونص", "أربعة", "خمسة"], "why": "«half past four» يعني ٤:٣٠."}
+]
+},
+{
+"id": "en-l-a2-weekend",
+"title": "الويكند كان عامل إيه؟",
+"intro": "اتنين زمايل بيتكلموا عن الويكند. اسمع المكان والإحساس والمشكلة.",
+"lv": "A2",
+"lines": [
+{"en": "How was your weekend?", "ar": "الويكند كان عامل إيه؟"},
+{"en": "Really good. I went to the beach with my family.", "ar": "حلو جدًا. رحت البحر مع العيلة."},
+{"en": "Was the weather nice?", "ar": "الجو كان حلو؟"},
+{"en": "Sunny on Saturday, but it rained all day Sunday.", "ar": "شمس السبت، بس نزل مطر طول يوم الحد."},
+{"en": "What did you do in the rain?", "ar": "عملتوا إيه في المطر؟"},
+{"en": "We stayed in the hotel and played cards. It was fun anyway.", "ar": "قعدنا في الفندق ولعبنا كوتشينة. كان حلو برضه."},
+{"en": "Next time, check the forecast before you book.", "ar": "المرة الجاية شوف توقعات الجو قبل ما تحجز."}
+],
+"qs": [
+{"q": "راح فين؟", "opts": ["البحر مع العيلة", "الجبال مع أصحابه", "القاهرة"], "why": "«I went to the beach with my family»."},
+{"q": "الجو كان عامل إيه؟", "opts": ["شمس السبت ومطر الحد", "مطر طول الويكند", "شمس طول الويكند"], "why": "«Sunny on Saturday, but it rained all day Sunday»."},
+{"q": "«check the forecast» معناها إيه؟", "opts": ["شوف توقعات الجو", "اسأل حد", "احجز بدري"], "why": "«forecast» توقعات الجو، و«check» تراجع/تشوف."}
+]
+}
+]

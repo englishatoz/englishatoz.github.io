@@ -1,1 +1,1 @@
-{"listen":{"levels":["A1"],"items":4},"speak":{"levels":["A1"],"items":5},"read":{"levels":["A1"],"items":3},"write":{"levels":["A1"],"items":3},"tests":{"levels":["A1"],"items":15,"per":{"A1":15}}}
+{"listen":{"levels":["A1","A2"],"items":8},"speak":{"levels":["A1","A2"],"items":10},"read":{"levels":["A1","A2"],"items":6},"write":{"levels":["A1","A2"],"items":6},"tests":{"levels":["A1","A2"],"items":30,"per":{"A1":15,"A2":15}}}

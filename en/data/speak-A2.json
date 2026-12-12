@@ -1,0 +1,122 @@
+[
+{
+"id": "en-s-a2-phone",
+"title": "مكالمة تليفون",
+"intro": "بتكلم صاحبك عشان تتفقوا على ميعاد. ركّز على الافتتاح، والتأجيل، والتأكيد.",
+"lv": "A2",
+"phrases": [
+{"en": "Hello, this is Karim speaking.", "ar": "أهلاً، أنا كريم.", "tip": "في التليفون بنقول «This is…» مش «I am…».والإنجليز كمان بيقولوا «Speaking» لو هما اللي ردوا."},
+{"en": "Can you hear me well?", "ar": "بتسمعني كويس؟", "tip": "«hear» سمع، و«listen» استمع. في التليفون بنسأل عن «hear»."},
+{"en": "Sorry, I cannot talk now. Can I call you back?", "ar": "معلش، مش قادر أتكلم دلوقتي. أكلمك تاني؟", "tip": "«call back» = يكلم تاني. و«I will call you back» وعد."},
+{"en": "Are you free on Thursday evening?", "ar": "فاضي الخميس بالليل؟", "tip": "«free» هنا معناها فاضي مش مجاني."},
+{"en": "Let us meet at the cafe at seven.", "ar": "نتقابل في الكافيه الساعة سبعة.", "tip": "«Let us» = خلينا. في الكلام: «Let's meet»."},
+{"en": "See you then. Bye.", "ar": "أشوفك ساعتها. باي.", "tip": "«See you then» بتقفل الاتفاق على ميعاد محدد."}
+],
+"tips": [
+"ابدأ المكالمة باسمك، وبعدين اسأل إذا كان الوقت مناسب: «Is this a good time?»",
+"لو الصوت وحش: «You are breaking up» — الصوت بيقطع.",
+"أكد الميعاد في آخر المكالمة: اليوم والساعة والمكان، عشان مفيش لبس."
+],
+"qs": [
+{"q": "إزاي تعرّف نفسك في التليفون؟", "opts": ["This is Karim speaking.", "I am Karim in phone.", "My name Karim here."], "why": "الصيغة المعتادة: This is + الاسم + speaking."},
+{"q": "«call you back» معناها إيه؟", "opts": ["أكلمك تاني بعدين", "أرجعلك الفلوس", "أرن عليك دلوقتي"], "why": "«back» هنا معناها رجوع للمكالمة بعدين."},
+{"q": "«Are you free on Thursday?» بيسأل عن إيه؟", "opts": ["لو فاضي الخميس", "لو الخميس مجاني", "لو بتحب الخميس"], "why": "«free» = فاضي/متاح في السياق ده."}
+]
+},
+{
+"id": "en-s-a2-hotel",
+"title": "مشكلة في الفندق",
+"intro": "الأوضة فيها مشكلة، وعايز تغيّرها. جمل مهذبة بس واضحة.",
+"lv": "A2",
+"phrases": [
+{"en": "Excuse me, there is a problem with my room.", "ar": "لو سمحت، فيه مشكلة في أوضتي.", "tip": "«there is a problem with» أسلوب مهذب لبدء شكوى."},
+{"en": "The air conditioner is not working.", "ar": "التكييف مش شغال.", "tip": "«not working» = مش شغال. أسهل من «broken» في الكلام."},
+{"en": "Could you send someone to fix it, please?", "ar": "تقدروا تبعتوا حد يصلحه؟", "tip": "«Could you…» أهذب من «Can you…» في الطلبات."},
+{"en": "I would prefer another room if possible.", "ar": "أفضل أوضة تانية لو ممكن.", "tip": "«I would prefer» = أفضل، بتعرض رغبتك من غير أمر."},
+{"en": "How long will it take?", "ar": "هياخد وقت قد إيه؟", "tip": "سؤال مهم قبل ما توافق على الانتظار."},
+{"en": "Thank you for your help. I appreciate it.", "ar": "شكرًا على مساعدتك. أنا مقدّر ده.", "tip": "«I appreciate it» بتخلي الشكوى تنتهي بشكل كويس."}
+],
+"tips": [
+"الشكوى في الفندق بتبدأ دايماً بـ Excuse me أو I am sorry to bother you.",
+"قول المشكلة بالظبط: «the air conditioner is not working» أحسن من «the room is bad».",
+"اطلب حل واحد واضح، وبعدين لو مفيش، اطلب مدير: «Could I speak to the manager?»"
+],
+"qs": [
+{"q": "إزاي تقول إن التكييف مش شغال؟", "opts": ["The air conditioner is not working.", "The air conditioner is not work.", "The air conditioner no working."], "why": "بعد is بنستخدم الفعل + ing: is not working."},
+{"q": "«Could you send someone?» أحسن من إيه؟", "opts": ["Can you send someone?", "Send someone now!", "You must send someone."], "why": "«Could» أهذب من «Can» ومن الأمر المباشر."},
+{"q": "«I would prefer another room» معناها إيه؟", "opts": ["أفضل أوضة تانية", "مش عايز أوضة تانية", "الأوضة التانية أغلى"], "why": "«prefer» = يفضل."}
+]
+},
+{
+"id": "en-s-a2-opinion",
+"title": "تقول رأيك",
+"intro": "بتقول رأيك في فيلم أو مطعم، وتسأل عن رأي اللي قدامك.",
+"lv": "A2",
+"phrases": [
+{"en": "In my opinion, the film was too long.", "ar": "في رأيي، الفيلم كان طويل أكتر من اللازم.", "tip": "«In my opinion» بداية رسمية شوية. في الكلام: «I think…»."},
+{"en": "I really liked the music.", "ar": "عجبني المزيكا جدًا.", "tip": "«I liked» = عجبني في الماضي. لو دلوقتي: «I like»."},
+{"en": "I did not enjoy the ending.", "ar": "النهاية معجبتنيش.", "tip": "«did not enjoy» أهذب من «I hated»."},
+{"en": "What did you think of it?", "ar": "إنت رأيك إيه فيه؟", "tip": "«What did you think of…» سؤال الرأي الأكثر استخدامًا."},
+{"en": "I agree with you, but I liked the actors.", "ar": "أنا متفق معاك، بس عجبني الممثلين.", "tip": "«I agree with you» + «but» طريقة كويسة تخالف برأي مهذب."},
+{"en": "That is a good point.", "ar": "دي نقطة كويسة.", "tip": "بتقولها لما حد يقول حاجة خليتك تفكر، حتى لو مش مقتنع تمامًا."}
+],
+"tips": [
+"ابدأ برأيك في جملة واحدة، وبعدين السبب: «I liked it because…».",
+"لو مش متأكد، استخدم «I am not sure, but…» بدل السكوت.",
+"اختلاف الرأي مش خناقة: «I see it differently» بداية مهذبة."
+],
+"qs": [
+{"q": "إزاي تسأل حد عن رأيه في فيلم؟", "opts": ["What did you think of it?", "What you think it?", "How is your opinion it?"], "why": "الصيغة: What did you think of + الحاجة."},
+{"q": "«I did not enjoy the ending» معناها إيه؟", "opts": ["النهاية معجبتنيش", "النهاية كانت حلوة", "مشفتش النهاية"], "why": "«did not enjoy» = معجبنيش."},
+{"q": "إزاي تخالف حد برأي مهذب؟", "opts": ["I agree with you, but…", "You are wrong.", "No, that is stupid."], "why": "«I agree with you, but…» بتعترف برأيه قبل ما تخالفه."}
+]
+},
+{
+"id": "en-s-a2-work",
+"title": "تتكلم عن شغلك",
+"intro": "مقابلة قصيرة أو كلام مع حد جديد: شغلك، مهامك، ومواعيدك.",
+"lv": "A2",
+"phrases": [
+{"en": "I work as an accountant in a small company.", "ar": "بشتغل محاسب في شركة صغيرة.", "tip": "«work as» + المهنة، و«work for» + الشركة: I work for a small company."},
+{"en": "I am responsible for payments and invoices.", "ar": "أنا مسؤول عن المدفوعات والفواتير.", "tip": "«responsible for» + اسم أو فعل+ing: responsible for checking invoices."},
+{"en": "I usually start at nine and finish at five.", "ar": "عادة ببدأ تسعة وأخلص خمسة.", "tip": "«usually» قبل الفعل الأساسي: I usually start."},
+{"en": "I work from home on Sundays.", "ar": "بشتغل من البيت يوم الحد.", "tip": "«work from home» = شغل عن بعد. اختصارها الشائع WFH."},
+{"en": "The best part of my job is meeting people.", "ar": "أحلى حاجة في شغلي إني أقابل ناس.", "tip": "«The best part is» + اسم أو فعل+ing."},
+{"en": "I would like to improve my English for work.", "ar": "عايز أحسّن إنجليزيتي للشغل.", "tip": "«improve» = يحسّن. جملة مفيدة جدًا في المقابلات."}
+],
+"tips": [
+"استخدم أرقام حقيقية: «I answer about thirty calls a day» أقوى من «I answer calls».",
+"لو سألوك «What do you do?» جاوب في جملة واحدة، وبعدين أضف تفصيلة.",
+"قول حاجة اتعلمتها في الشغل: «I learned to work under pressure»."
+],
+"qs": [
+{"q": "إزاي تقول إنك مسؤول عن حاجة؟", "opts": ["I am responsible for it.", "I am responsible of it.", "I responsible it."], "why": "الصيغة: responsible for + الحاجة."},
+{"q": "«I work as an accountant» معناها إيه؟", "opts": ["بشتغل محاسب", "بشتغل في مكتب محاسبة", "بذاكر محاسبة"], "why": "«work as» + المهنة = الوظيفة نفسها."},
+{"q": "«The best part of my job is meeting people» — إيه أحلى حاجة في شغله؟", "opts": ["مقابلة الناس", "المرتب", "المواعيد"], "why": "«meeting people» = مقابلة الناس."}
+]
+},
+{
+"id": "en-s-a2-help",
+"title": "تطلب مساعدة",
+"intro": "حد لسه جديد في المدينة أو في الشغل، وعايز مساعدة بأدب.",
+"lv": "A2",
+"phrases": [
+{"en": "Sorry to bother you, could you help me for a minute?", "ar": "معلش بتعبك، تقدر تساعدني دقيقة؟", "tip": "«Sorry to bother you» بتفتح الطلب بلطف قبل أي حاجة."},
+{"en": "I do not understand this form. Could you explain it?", "ar": "أنا مش فاهم الورقة دي. تقدر تشرحها؟", "tip": "«explain» + الحاجة، من غير «to»: explain it."},
+{"en": "What does this word mean?", "ar": "الكلمة دي معناها إيه؟", "tip": "سؤال المعنى: What does … mean?"},
+{"en": "Can you say that again more slowly, please?", "ar": "تقولها تاني أبطأ شوية؟", "tip": "«more slowly» = أبطأ. مفيدة جدًا لما حد يتكلم بسرعة."},
+{"en": "Thank you. You helped me a lot.", "ar": "شكرًا. ساعدتني كتير.", "tip": "«a lot» في الآخر بتخلي الشكر أكبر."},
+{"en": "Is there anyone who speaks Arabic?", "ar": "فيه حد بيتكلم عربي؟", "tip": "«anyone who speaks…» سؤال مفيد في الأماكن الرسمية."}
+],
+"tips": [
+"اطلب المساعدة من شخص واحد محدد، مش من الجروب كله.",
+"لو محتاج توضيح، قول الجزء اللي فهمته الأول: «So I write my name here, right?»",
+"«Could you…» و«Would you mind…» أهذب من الأمر المباشر."
+],
+"qs": [
+{"q": "إزاي تطلب من حد يشرح حاجة؟", "opts": ["Could you explain it?", "Could you explain me it?", "Could you explain to it?"], "why": "«explain» بياخد المفعول مباشرة: explain it."},
+{"q": "«Say that again more slowly» معناها إيه؟", "opts": ["قولها تاني أبطأ", "قولها أسرع", "متقولهاش تاني"], "why": "«more slowly» = بشكل أبطأ."},
+{"q": "إزاي تسأل عن معنى كلمة؟", "opts": ["What does this word mean?", "What means this word?", "What is mean this word?"], "why": "الصيغة الصح: What does … mean?"}
+]
+}
+]

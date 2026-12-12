@@ -1,0 +1,20 @@
+{
+"lv": "A2",
+"qs": [
+{"t": "g", "q": "«I ___ to the cinema yesterday.» — «رحت السينما امبارح»", "opts": ["went", "go", "gone"], "why": "مع yesterday بنستخدم الماضي البسيط: went."},
+{"t": "g", "q": "«She is ___ than her sister.» — «هي أطول من أختها»", "opts": ["taller", "tall", "more tall"], "why": "الصفة القصيرة بتاخد er + than: taller than."},
+{"t": "g", "q": "«We ___ watching TV when he called.» — «كنا بنتفرج على التلفزيون لما كلم»", "opts": ["were", "was", "are"], "why": "مع we بنستخدم were في الماضي المستمر."},
+{"t": "g", "q": "«I have lived here ___ 2020.» — «ساكن هنا من ٢٠٢٠»", "opts": ["since", "for", "from"], "why": "«since» مع نقطة زمنية، و«for» مع مدة (for three years)."},
+{"t": "g", "q": "«___ you like some tea?» — «تحب شاي؟»", "opts": ["Would", "Do", "Are"], "why": "العرض المهذب بـ Would you like…?"},
+{"t": "g", "q": "«He does not ___ coffee.» — «هو مش بيشرب قهوة»", "opts": ["drink", "drinks", "drinking"], "why": "بعد does not الفعل بيرجع للمصدر: drink."},
+{"t": "v", "q": "«borrow» إيه؟", "opts": ["يستلف (ياخد مؤقتًا)", "يسلّف (يدي مؤقتًا)", "يشتري"], "why": "«borrow» تاخد، و«lend» تدي. Borrow a book from someone."},
+{"t": "v", "q": "«I need to ___ a decision.»", "opts": ["make", "do", "take"], "why": "التعبير الثابت: make a decision."},
+{"t": "v", "q": "«appointment» إيه؟", "opts": ["ميعاد محدد (عند دكتور أو في شغل)", "هدية", "فاتورة"], "why": "«appointment» ميعاد رسمي محدد مسبقًا."},
+{"t": "v", "q": "عكس «noisy»؟", "opts": ["quiet", "loud", "crowded"], "why": "«noisy» دوشة، وعكسها «quiet» هادي."},
+{"t": "r", "q": "«The shop opens at nine and closes at eight, except on Sunday.» — المحل بيفتح إمتى؟", "opts": ["الساعة تسعة", "الساعة تمانية", "الساعة سبعة"], "why": "«opens at nine» — تسعة الصبح."},
+{"t": "r", "q": "«Nada booked a table for six, but only four people came.» — كام واحد جم؟", "opts": ["أربعة", "ستة", "اتنين"], "why": "«only four people came» — أربعة بس."},
+{"t": "r", "q": "«The train was late, so I missed the meeting.» — ليه فاته الاجتماع؟", "opts": ["القطر كان متأخر", "نسي الميعاد", "كان عيان"], "why": "«so» بتوضح النتيجة: القطر اتأخر فالاجتماع فاته."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-a2-1", "text": "I would like to book a table for four on Friday.", "opts": ["I would like to book a table for four on Friday.", "I would like to book a table for two on Friday.", "I would like to book a room for four on Friday."], "why": "«a table for four» طاولة لأربعة، و«on Friday» يوم الجمعة."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-a2-2", "text": "The flight leaves at ten past seven from gate twelve.", "opts": ["The flight leaves at ten past seven from gate twelve.", "The flight leaves at ten past seven from gate twenty.", "The flight leaves at seven past ten from gate twelve."], "why": "«ten past seven» = ٧:١٠، و«gate twelve» = بوابة ١٢."}
+]
+}

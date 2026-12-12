@@ -1,0 +1,47 @@
+[
+{
+"id": "en-w-a2-lastweekend",
+"title": "اكتب عن الويكند اللي فات",
+"intro": "اكتب ٦ جمل بالماضي: رحت فين، عملت إيه، الجو كان عامل إيه، وإمتى رجعت.",
+"lv": "A2",
+"model": [
+["Last weekend I went to my uncle's house in the village. The weather was sunny and warm. In the morning we walked around the fields and took photos. In the afternoon we had lunch together; my aunt made fish and rice. In the evening we watched a film and talked for hours. I came back home on Sunday night, tired but very happy.", "الويكند اللي فات رحت بيت عمي في القرية. الجو كان مشمس ودافي. الصبح مشينا في الأراضي واخدنا صور. بعد الضهر اتغدينا مع بعض؛ مرات عمي عملت سمك ورز. بالليل اتفرجنا على فيلم واتكلمنا ساعات. رجعت البيت الحد بالليل، تعبان بس مبسوط جدًا."]
+],
+"checks": [
+"كل الأفعال في الماضي: went, was, walked, had, watched, came.",
+"استخدمت was/were صح مع الوصف (the weather was sunny).",
+"ذكرت الزمن في كل جملة (in the morning, in the afternoon, on Sunday night).",
+"استخدمت and / but / because لربط الجمل بدل النقط الكتير."
+]
+},
+{
+"id": "en-w-a2-invite-email",
+"title": "اكتب إيميل دعوة",
+"intro": "اكتب إيميل لصاحبك بتعزمه على عشاء في بيتك يوم السبت، واطلب منه يرد.",
+"lv": "A2",
+"model": [
+["Hi Yara, How are you? I hope you are well. I am having a small dinner at my flat on Saturday at eight. Some friends from work are coming too, so it will be a nice evening. Can you bring some juice? I will make pasta and salad. Please let me know if you can come by Thursday. Best wishes, Karim.", "أهلاً يارا، إزيك؟ أتمنى تكوني بخير. عامل عشاء صغير في شقتي السبت الساعة تمانعة. كمان في أصحاب من الشغل جايين، فهيبقى ليلة حلوة. تقدري تجيبي عصير؟ أنا هعمل مكرونة وسلطة. قوللي لو تقدري تيجي قبل الخميس. مع أطيب التمنيات، كريم."]
+],
+"checks": [
+"بدأت بتحية وسألت عن الحال.",
+"ذكرت اليوم والساعة والمكان.",
+"طلبت رد واضح قبل ميعاد محدد (by Thursday).",
+"قفلت الإيميل باسمك."
+]
+},
+{
+"id": "en-w-a2-opinion",
+"title": "اكتب رأيك في حاجة",
+"intro": "اكتب ٥ جمل عن رأيك في مطعم أو فيلم: رأيك، سببين، وحاجة واحدة مش عاجبتك.",
+"lv": "A2",
+"model": [
+["Last month I tried a new restaurant near my office. In my opinion, the food was very good, especially the grilled chicken. The prices were reasonable and the staff were friendly. However, the place was too noisy, so it was difficult to talk. I will go again, but I will choose a table outside.", "الشهر اللي فات جربت مطعم جديد جنب مكتبي. في رأيي، الأكل كان حلو جدًا، خصوصًا الفراخ المشوية. الأسعار كانت معقولة والستاف ودود. بس المكان كان دوشة أوي، فكان صعب نتكلم. هروح تاني، بس هختار طاولة برة."]
+],
+"checks": [
+"قلت رأيك في جملة واضحة (In my opinion / I think).",
+"اديت سبب واحد على الأقل بـ because أو especially.",
+"استخدمت However أو but للحاجة اللي مش عاجبتك.",
+"ختمت بقرار أو نصيحة."
+]
+}
+]
