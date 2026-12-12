@@ -6,6 +6,20 @@ var LVNAME={A1:'مبتدئ',A2:'ابتدائي',B1:'متوسط',B2:'متوسط �
 var READY={};   // which levels actually have any content, computed from the loaded data
 function lvParts(code){var o={};KINDS.forEach(function(k){if(k==='test'){o.test=!!(DB.test&&DB.test[code])}else{o[k]=(DB[k]||[]).filter(function(x){return x.lv===code}).length}});return o}
 function refreshReady(){LV.forEach(function(c){var p=lvParts(c);READY[c]=!!(p.vocab||p.grammar||p.listen||p.speak||p.read||p.write||p.test)})}
+function fullLevels(){
+  return LV.filter(function(c){
+    if(!READY[c])return false;
+    var p=lvParts(c);
+    return !!(p.vocab&&p.grammar&&p.listen&&p.speak&&p.read&&p.write&&p.test);
+  });
+}
+function coverageNote(){
+  var f=fullLevels(),rest=LV.filter(function(c){return f.indexOf(c)<0});
+  var base='الشرح كله بالمصري.';
+  if(!f.length)return 'الأقسام مفتوحة من أول زيارة. '+base;
+  if(!rest.length)return 'الأقسام التسعة مفتوحة من أول زيارة في كل المستويات A1 → C2. '+base;
+  return 'الأقسام التسعة مفتوحة من أول زيارة لحد '+f[f.length-1]+'، وفي '+rest.join(' و')+' كلمات بس. '+base;
+}
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
 function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
 function ar(n){return (window.EAZ&&EAZ.ar)?EAZ.ar(n):String(n)}
@@ -105,7 +119,7 @@ pages.home=function(){
   var last=(window.EazProgress?EazProgress.last():null);
   var canCont=!!(last&&last.lang==='es'&&last.href&&last.section&&last.section!=='home');
   h+='<div class="langhead"><div class="row1"><span class="glyph">ES</span><div><h1>إسباني</h1><div class="latin">Español desde cero</div></div></div>'+
-     '<p class="lead">من الصفر للإتقان، بالعربي. الأقسام التسعة مفتوحة من أول زيارة لحد B2، وفي C1 وC2 كلمات بس. الشرح كله بالمصري.</p>'+
+     '<p class="lead">من الصفر للإتقان، بالعربي. '+coverageNote()+'</p>'+
      '<div class="bar"><i style="width:'+pct+'%"></i></div>'+
      '<p class="note" style="margin:0 0 10px">'+(tot?('خلصت '+ar(dn)+' من '+ar(tot)+' وحدة ('+ar(pct)+'٪)'):'لسه مبدأناش')+'</p>'+
      (canCont?'<a class="go" href="'+esc(last.href)+'">كمّل من حيث وقفت</a>':'<a class="go" href="#test">ابدأ من اختبار المستوى</a>')+
@@ -123,7 +137,7 @@ pages.home=function(){
      '<span class="body"><span class="t">اختبار تحديد المستوى</span><span class="m">'+(s.level?('آخر نتيجة: '+esc(s.level)):'٧ دقايق · بيقولك مستواك وتبدأ منين')+'</span></span></a>';
   h+='<a class="scard" href="#abc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg></span><span class="t">الحروف والنطق</span><span class="m">'+(DB.letters||[]).length+' حرف، كل حرف بصوته وأمثلة وكويز</span></a>';
   h+='<div class="scard"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="t">الكلمات</span><span class="m">'+ar(words)+' كلمة في '+ar(topics)+' موضوع، بنطق وجملة مثال</span><span class="mini"><a href="#vocab">المواضيع</a> · <a href="#cards">فلاش كاردز</a></span></div>';
-  h+='<a class="scard" href="#gram"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="t">القواعد</span><span class="m">'+(DB.grammar||[]).length+' درس، شرح وأمثلة وتمارين لكل مستوى من A1 لـ B2</span></a>';
+  h+='<a class="scard" href="#gram"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="t">القواعد</span><span class="m">'+(DB.grammar||[]).length+' درس، شرح وأمثلة وتمارين من الأساس للمتقدم</span></a>';
   h+='<a class="scard" href="#listen"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></span><span class="t">الاستماع</span><span class="m">'+(DB.listen||[]).length+' حوار، عادي وبطيء بأسئلة</span></a>';
   h+='<a class="scard" href="#speak"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v4"/><path d="M8 23h8"/></svg></span><span class="t">المحادثة</span><span class="m">'+(DB.speak||[]).length+' موقف، تدريب نطق بالتكرار</span></a>';
   h+='<div class="scard"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span><span class="t">القراءة والكتابة</span><span class="m">'+(DB.read||[]).length+' نص بأسئلة، و'+(DB.write||[]).length+' تمرين كتابة بنموذج إجابة</span><span class="mini"><a href="#read">القراءة</a> · <a href="#write">الكتابة</a></span></div>';
@@ -616,7 +630,7 @@ function boot(){
     });
     return V3.langPage({
       id:'es',name:'الإسباني',latin:'Español desde cero',img:'/assets/img/v3/lang-es.png',
-      note:'من الصفر للإتقان، بالعربي. الأقسام التسعة مفتوحة من أول زيارة لحد B2، وفي C1 وC2 كلمات بس. الشرح كله بالمصري.',
+      note:'من الصفر للإتقان، بالعربي. '+coverageNote(),
       secDesc:{gram:'شرح وأمثلة وتمارين من A1 لـ B2 (C1 وC2 كلمات بس)'},
       words:wc,topics:tt,grammar:(DB.grammar||[]).length,
       listen:(DB.listen||[]).length,speak:(DB.speak||[]).length,

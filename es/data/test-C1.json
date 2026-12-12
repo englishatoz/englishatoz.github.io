@@ -1,0 +1,20 @@
+{
+"lv": "C1",
+"qs": [
+{"t": "g", "q": "«Si ___ tiempo, viajaría más.»", "opts": ["tuviera", "tengo", "tendría"], "a": 0, "why": "شرط غير محتمل: si + imperfecto de subjuntivo."},
+{"t": "g", "q": "«Busco un piso que ___ balcón.» (أي شقة)", "opts": ["tenga", "tiene", "tendrá"], "a": 0, "why": "حاجة غير محددة → subjuntivo."},
+{"t": "g", "q": "«Llevo dos horas ___».", "opts": ["esperando", "esperar", "esperado"], "a": 0, "why": "llevar + مدة + gerundio."},
+{"t": "g", "q": "«No hay nadie que ___ la respuesta.»", "opts": ["sepa", "sabe", "sabrá"], "a": 0, "why": "النفي «no hay nadie» بيفرض subjuntivo."},
+{"t": "g", "q": "«Se ___ pisos en el centro.»", "opts": ["venden", "vende", "vendan"], "a": 0, "why": "pasiva refleja: الفعل بيطابق المفعول الجمع."},
+{"t": "g", "q": "«Te lo digo para que lo ___.»", "opts": ["entiendas", "entiendes", "entenderás"], "a": 0, "why": "para que + فاعل مختلف + subjuntivo."},
+{"t": "g", "q": "«___ que cambie la ley, seguimos igual.»", "opts": ["Salvo", "Salvo de", "Salvando"], "a": 0, "why": "«salvo que» + subjuntivo = إلا إذا."},
+{"t": "v", "q": "«arrepentirse de» معناها؟", "opts": ["يندم على", "يفتكر", "يعتذر"], "a": 0, "why": "«arrepentirse de algo» = يندم على حاجة."},
+{"t": "v", "q": "«darse cuenta de» معناها؟", "opts": ["يلاحظ", "يعطي حسابًا", "يستسلم"], "a": 0, "why": "«darse cuenta de» = يلاحظ/يدرك."},
+{"t": "v", "q": "«por consiguiente» معناها؟", "opts": ["وبالتالي", "رغم ذلك", "بالإضافة"], "a": 0, "why": "رابط نتيجة رسمي."},
+{"t": "v", "q": "«estar listo» معناها؟", "opts": ["جاهز", "شاطر", "ذكي"], "a": 0, "why": "«ser listo» = شاطر، «estar listo» = جاهز."},
+{"t": "r", "q": "«El precio subió antes de que existieran las plataformas.» — معنى ده؟", "opts": ["السبب المذكور مش السبب الوحيد", "المنصات سببت الزيادة", "الأسعار نزلت"], "a": 0, "why": "لو الزيادة سبقت المنصات، فالسبب مش المنصات لوحدها."},
+{"t": "r", "q": "«Un derecho que no se puede ejercer no es gran cosa.» — الفكرة؟", "opts": ["الحق بلا وسيلة تنفيذ ضعيف", "الحقوق مش مهمة", "القانون كفاية"], "a": 0, "why": "الحق محتاج وسيلة ممارسة."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "es-c1-lq-1", "txt": "Un sistema que lo guardara todo quedaría paralizado por detalles irrelevantes.", "opts": ["Un sistema que lo guardara todo quedaría paralizado por detalles irrelevantes.", "Un sistema que lo guardara todo quedaría paralizado por datos irrelevantes.", "Un sistema que lo olvidara todo quedaría paralizado por detalles irrelevantes."], "a": 0, "why": "«guardara todo» و«detalles irrelevantes»."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "es-c1-lq-2", "txt": "La comisión se introdujo el año pasado y los clientes fueron informados por correo.", "opts": ["La comisión se introdujo el año pasado y los clientes fueron informados por correo.", "La comisión se introdujo el mes pasado y los clientes fueron informados por correo.", "La comisión se introdujo el año pasado y los clientes fueron informados por teléfono."], "a": 0, "why": "«el año pasado» و«por correo»."}
+]
+}

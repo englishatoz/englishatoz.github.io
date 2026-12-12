@@ -1,0 +1,410 @@
+[
+ {
+  "id": "es-c1-entrevista-memoria",
+  "title": "مقابلة: الذاكرة والنسيان",
+  "intro": "مستوى C1: مقابلة إذاعية مع باحثة في علم النفس المعرفي. ركّز على الحجج والتصحيح.",
+  "lv": "C1",
+  "lines": [
+   {
+    "es": "Tendemos a pensar que olvidar es un fallo, pero usted sostiene que es una función.",
+    "ar": "إحنا عادة بنشوف النسيان كفشل، بس حضرتك بتقولي إنه وظيفة.",
+    "a": "es-c1-t-tendemos-a-pensar-que-olvidar-es-un-fallo-pero-usted-so",
+    "s": "es-c1-t-tendemos-a-pensar-que-olvidar-es-un-fallo-pero-usted-so-slow"
+   },
+   {
+    "es": "Exacto. Un sistema que lo guardara todo quedaría paralizado por detalles irrelevantes.",
+    "ar": "بالظبط. أي نظام بيحفظ كل حاجة هيبقى مشلول بالتفاصيل غير المهمة.",
+    "a": "es-c1-t-exacto-un-sistema-que-lo-guardara-todo-quedar-a-paraliz",
+    "s": "es-c1-t-exacto-un-sistema-que-lo-guardara-todo-quedar-a-paraliz-slow"
+   },
+   {
+    "es": "Entonces, ¿por qué recordamos lo equivocado con tanta seguridad?",
+    "ar": "يبقى ليه بنفتكر الغلط بثقة كبيرة كده؟",
+    "a": "es-c1-t-entonces-por-qu-recordamos-lo-equivocado-con-tanta-segu",
+    "s": "es-c1-t-entonces-por-qu-recordamos-lo-equivocado-con-tanta-segu-slow"
+   },
+   {
+    "es": "Porque la memoria es reconstructiva, no una grabación. Cada vez que recordamos, reconstruimos.",
+    "ar": "لأن الذاكرة بتُعاد بناؤها، مش تسجيل. كل مرة بنفتكر، بنعيد البناء.",
+    "a": "es-c1-t-porque-la-memoria-es-reconstructiva-no-una-grabaci-n-ca",
+    "s": "es-c1-t-porque-la-memoria-es-reconstructiva-no-una-grabaci-n-ca-slow"
+   },
+   {
+    "es": "¿Eso significa que el testimonio de un testigo no es fiable?",
+    "ar": "يعني شهادة الشاهد مش موثوقة؟",
+    "a": "es-c1-t-eso-significa-que-el-testimonio-de-un-testigo-no-es-fia",
+    "s": "es-c1-t-eso-significa-que-el-testimonio-de-un-testigo-no-es-fia-slow"
+   },
+   {
+    "es": "No carece de valor, pero nunca debería ser la única prueba. La confianza y la exactitud están poco relacionadas.",
+    "ar": "مش بلا قيمة، بس مينفعش تكون الدليل الوحيد. الثقة والدقة مرتبطين بشكل ضعيف.",
+    "a": "es-c1-t-no-carece-de-valor-pero-nunca-deber-a-ser-la-nica-prueb",
+    "s": "es-c1-t-no-carece-de-valor-pero-nunca-deber-a-ser-la-nica-prueb-slow"
+   },
+   {
+    "es": "¿Qué deberíamos hacer de otra manera?",
+    "ar": "فإيه اللي لازم نعمله بشكل مختلف؟",
+    "a": "es-c1-t-qu-deber-amos-hacer-de-otra-manera",
+    "s": "es-c1-t-qu-deber-amos-hacer-de-otra-manera-slow"
+   },
+   {
+    "es": "Registrar las declaraciones cuanto antes y hacer preguntas abiertas en lugar de mostrar fotos.",
+    "ar": "نسجّل الأقوال في أقرب وقت ونسأل أسئلة مفتوحة بدل ما نعرض صور.",
+    "a": "es-c1-t-registrar-las-declaraciones-cuanto-antes-y-hacer-pregun",
+    "s": "es-c1-t-registrar-las-declaraciones-cuanto-antes-y-hacer-pregun-slow"
+   }
+  ],
+  "qs": [
+   {
+    "q": "الباحثة شايفة النسيان إيه؟",
+    "opts": [
+     "وظيفة مش فشل",
+     "فشل في الذاكرة",
+     "مرض"
+    ],
+    "a": 0,
+    "why": "«olvidar … es una función» — النسيان وظيفة بتقولنا إيه المهم."
+   },
+   {
+    "q": "الذاكرة بتشتغل إزاي؟",
+    "opts": [
+     "بتُعاد بناؤها كل مرة",
+     "بتتسجل زي الفيديو",
+     "بتتشال بالكامل"
+    ],
+    "a": 0,
+    "why": "«la memoria es reconstructiva, no una grabación»."
+   },
+   {
+    "q": "علاقة الثقة بالدقة إيه؟",
+    "opts": [
+     "ضعيفة",
+     "قوية جدًا",
+     "مفيش علاقة خالص"
+    ],
+    "a": 0,
+    "why": "«La confianza y la exactitud están poco relacionadas»."
+   },
+   {
+    "q": "توصيتها العملية؟",
+    "opts": [
+     "تسجيل الأقوال بدري وأسئلة مفتوحة",
+     "عرض صور",
+     "الاعتماد على الحدس"
+    ],
+    "a": 0,
+    "why": "«Registrar las declaraciones cuanto antes y hacer preguntas abiertas»."
+   }
+  ],
+  "full": {
+   "a": "es-c1-full-memoria",
+   "s": "es-c1-full-memoria-slow"
+  }
+ },
+ {
+  "id": "es-c1-banco-reclamacion",
+  "title": "مكالمة مع البنك",
+  "intro": "مستوى C1: شكوى عن رسم متكرر. اسمع الحجج والنتيجة.",
+  "lv": "C1",
+  "lines": [
+   {
+    "es": "Llamo por un cargo de cuarenta euros que aparece en mi extracto todos los meses.",
+    "ar": "بتكلم بخصوص رسم أربعين يورو بيظهر في كشف حسابي كل شهر.",
+    "a": "es-c1-t-llamo-por-un-cargo-de-cuarenta-euros-que-aparece-en-mi-",
+    "s": "es-c1-t-llamo-por-un-cargo-de-cuarenta-euros-que-aparece-en-mi--slow"
+   },
+   {
+    "es": "Ese es el mantenimiento de la cuenta, señor.",
+    "ar": "ده رسم إدارة الحساب يا فندم.",
+    "a": "es-c1-t-ese-es-el-mantenimiento-de-la-cuenta-se-or",
+    "s": "es-c1-t-ese-es-el-mantenimiento-de-la-cuenta-se-or-slow"
+   },
+   {
+    "es": "Cuando abrí la cuenta me dijeron que no había comisiones mensuales.",
+    "ar": "وقت ما فتحت الحساب قالولي إن مفيش عمولات شهرية.",
+    "a": "es-c1-t-cuando-abr-la-cuenta-me-dijeron-que-no-hab-a-comisiones",
+    "s": "es-c1-t-cuando-abr-la-cuenta-me-dijeron-que-no-hab-a-comisiones-slow"
+   },
+   {
+    "es": "La comisión se introdujo el año pasado y los clientes fueron informados por correo.",
+    "ar": "العمولة اتفرضت السنة اللي فاتت والعملاء اتبلغوا بالإيميل.",
+    "a": "es-c1-t-la-comisi-n-se-introdujo-el-a-o-pasado-y-los-clientes-f",
+    "s": "es-c1-t-la-comisi-n-se-introdujo-el-a-o-pasado-y-los-clientes-f-slow"
+   },
+   {
+    "es": "Nunca recibí ese correo, y un cargo que cambia las condiciones debería acordarse, no anunciarse.",
+    "ar": "معملتش استلام للإيميل ده، والرسم اللي بيغيّر الشروط لازم يتوافق عليه مش يتعلن.",
+    "a": "es-c1-t-nunca-recib-ese-correo-y-un-cargo-que-cambia-las-condic",
+    "s": "es-c1-t-nunca-recib-ese-correo-y-un-cargo-que-cambia-las-condic-slow"
+   },
+   {
+    "es": "Entiendo. Puedo devolverle los últimos tres meses como gesto de buena voluntad.",
+    "ar": "فاهم. أقدر أرجّعلك تلات شهور أخيرة كبادرة حسن نية.",
+    "a": "es-c1-t-entiendo-puedo-devolverle-los-ltimos-tres-meses-como-ge",
+    "s": "es-c1-t-entiendo-puedo-devolverle-los-ltimos-tres-meses-como-ge-slow"
+   },
+   {
+    "es": "Eso cubre el pasado, no el futuro. ¿Se puede eliminar la comisión de forma permanente?",
+    "ar": "ده بيغطي الماضي مش المستقبل. ممكن الرسم يتشال نهائيًا؟",
+    "a": "es-c1-t-eso-cubre-el-pasado-no-el-futuro-se-puede-eliminar-la-c",
+    "s": "es-c1-t-eso-cubre-el-pasado-no-el-futuro-se-puede-eliminar-la-c-slow"
+   },
+   {
+    "es": "Lo escalaré al equipo de retención y tendrá respuesta en cinco días laborables.",
+    "ar": "هرفّع الموضوع لفريق الاستبقاء وهيكون عندك رد في خمسة أيام عمل.",
+    "a": "es-c1-t-lo-escalar-al-equipo-de-retenci-n-y-tendr-respuesta-en-",
+    "s": "es-c1-t-lo-escalar-al-equipo-de-retenci-n-y-tendr-respuesta-en--slow"
+   }
+  ],
+  "qs": [
+   {
+    "q": "الرسم بيظهر كل قد إيه؟",
+    "opts": [
+     "كل شهر",
+     "كل سنة",
+     "مرة واحدة"
+    ],
+    "a": 0,
+    "why": "«todos los meses»."
+   },
+   {
+    "q": "البنك بيقول إن العملاء اتبلغوا إزاي؟",
+    "opts": [
+     "بإيميل",
+     "بمكالمة",
+     "بخطاب ورقي"
+    ],
+    "a": 0,
+    "why": "«fueron informados por correo»."
+   },
+   {
+    "q": "اعتراض العميل الأساسي؟",
+    "opts": [
+     "تغيير الشروط محتاج موافقة مش إعلان",
+     "الرسم غالي",
+     "البنك بطيء"
+    ],
+    "a": 0,
+    "why": "«debería acordarse, no anunciarse»."
+   },
+   {
+    "q": "النتيجة في الآخر؟",
+    "opts": [
+     "اترفع لفريق تاني ورد في ٥ أيام عمل",
+     "الرسم اتشال فورًا",
+     "البنك رفض"
+    ],
+    "a": 0,
+    "why": "«Lo escalaré al equipo de retención… cinco días laborables»."
+   }
+  ],
+  "full": {
+   "a": "es-c1-full-banco",
+   "s": "es-c1-full-banco-slow"
+  }
+ },
+ {
+  "id": "es-c1-ia-educacion",
+  "title": "الذكاء الاصطناعي في التعليم",
+  "intro": "مستوى C1: حوار بين مدرّس وطالب عن استخدام الذكاء الاصطناعي في الواجب.",
+  "lv": "C1",
+  "lines": [
+   {
+    "es": "Me ha marcado el ensayo como si no fuera mío. No es justo; usé una herramienta para mejorar la escritura.",
+    "ar": "حضرتك حطيت على المقال كأنه مش مقالي. ده مش عدل؛ استخدمت أداة عشان أحسّن الكتابة.",
+    "a": "es-c1-t-me-ha-marcado-el-ensayo-como-si-no-fuera-m-o-no-es-just",
+    "s": "es-c1-t-me-ha-marcado-el-ensayo-como-si-no-fuera-m-o-no-es-just-slow"
+   },
+   {
+    "es": "Mejorar una frase es una cosa. Todos los párrafos tenían el mismo ritmo y ninguna idea era suya.",
+    "ar": "تحسين جملة حاجة. كل الفقرات كان لها نفس الإيقاع ومفيش فكرة كانت منك.",
+    "a": "es-c1-t-mejorar-una-frase-es-una-cosa-todos-los-p-rrafos-ten-an",
+    "s": "es-c1-t-mejorar-una-frase-es-una-cosa-todos-los-p-rrafos-ten-an-slow"
+   },
+   {
+    "es": "Pero así trabajará todo el mundo en cinco años.",
+    "ar": "بس كده كل الناس هتشتغل بعد خمس سنين.",
+    "a": "es-c1-t-pero-as-trabajar-todo-el-mundo-en-cinco-a-os",
+    "s": "es-c1-t-pero-as-trabajar-todo-el-mundo-en-cinco-a-os-slow"
+   },
+   {
+    "es": "Puede ser. Pero el objetivo del ensayo es practicar el pensamiento, y usted delegó el pensamiento.",
+    "ar": "ممكن. بس هدف المقال إنك تتمرن على التفكير، وإنت فوّضت التفكير.",
+    "a": "es-c1-t-puede-ser-pero-el-objetivo-del-ensayo-es-practicar-el-p",
+    "s": "es-c1-t-puede-ser-pero-el-objetivo-del-ensayo-es-practicar-el-p-slow"
+   },
+   {
+    "es": "¿Y qué sería un uso aceptable?",
+    "ar": "وإيه اللي يبقى استخدام مقبول؟",
+    "a": "es-c1-t-y-qu-ser-a-un-uso-aceptable",
+    "s": "es-c1-t-y-qu-ser-a-un-uso-aceptable-slow"
+   },
+   {
+    "es": "Úsela después de escribir, no antes. Pídale que cuestione su argumento y respóndale usted.",
+    "ar": "استخدمها بعد ما تكتب مش قبل. اطلب منها تتحدى حجتك ورد إنت.",
+    "a": "es-c1-t-sela-despu-s-de-escribir-no-antes-p-dale-que-cuestione-",
+    "s": "es-c1-t-sela-despu-s-de-escribir-no-antes-p-dale-que-cuestione--slow"
+   },
+   {
+    "es": "¿Y si no se nota la diferencia en el texto final?",
+    "ar": "ولو مبانش الفرق في النص النهائي؟",
+    "a": "es-c1-t-y-si-no-se-nota-la-diferencia-en-el-texto-final",
+    "s": "es-c1-t-y-si-no-se-nota-la-diferencia-en-el-texto-final-slow"
+   },
+   {
+    "es": "Entonces discutiremos su argumento en clase. Si puede defenderlo, lo escribió usted.",
+    "ar": "ساعتها هنتكلم في حجتك في الحصة. لو قدرت تدافع عنها، يبقى إنت اللي كتبتها.",
+    "a": "es-c1-t-entonces-discutiremos-su-argumento-en-clase-si-puede-de",
+    "s": "es-c1-t-entonces-discutiremos-su-argumento-en-clase-si-puede-de-slow"
+   }
+  ],
+  "qs": [
+   {
+    "q": "المدرّس اعترض على إيه؟",
+    "opts": [
+     "الأفكار مش أفكار الطالب والإيقاع واحد",
+     "اللغة ضعيفة",
+     "المقال طويل"
+    ],
+    "a": 0,
+    "why": "«el mismo ritmo y ninguna idea era suya»."
+   },
+   {
+    "q": "حجة الطالب؟",
+    "opts": [
+     "كده كل الناس هتشتغل بعد ٥ سنين",
+     "الأداة مسموحة",
+     "المقال كان صعب"
+    ],
+    "a": 0,
+    "why": "«así trabajará todo el mundo en cinco años»."
+   },
+   {
+    "q": "الاستخدام المقبول؟",
+    "opts": [
+     "بعد الكتابة لتحدي الحجة",
+     "قبل الكتابة",
+     "ممنوع خالص"
+    ],
+    "a": 0,
+    "why": "«Úsela después de escribir, no antes»."
+   },
+   {
+    "q": "معيار الحكم النهائي؟",
+    "opts": [
+     "القدرة على الدفاع عن الحجة",
+     "طول المقال",
+     "عدم وجود أخطاء"
+    ],
+    "a": 0,
+    "why": "«Si puede defenderlo, lo escribió usted»."
+   }
+  ],
+  "full": {
+   "a": "es-c1-full-ia",
+   "s": "es-c1-full-ia-slow"
+  }
+ },
+ {
+  "id": "es-c1-reestructuracion",
+  "title": "إعادة هيكلة فريق",
+  "intro": "مستوى C1: نقاش داخلي عن دمج فريقين. ركّز على المخاوف والحلول.",
+  "lv": "C1",
+  "lines": [
+   {
+    "es": "El plan fusiona diseño y contenido en una unidad de doce personas.",
+    "ar": "الخطة بتدمج التصميم والمحتوى في وحدة من اتناشر شخص.",
+    "a": "es-c1-t-el-plan-fusiona-dise-o-y-contenido-en-una-unidad-de-doc",
+    "s": "es-c1-t-el-plan-fusiona-dise-o-y-contenido-en-una-unidad-de-doc-slow"
+   },
+   {
+    "es": "En el papel eso ahorra dos jefes. En la práctica, ¿quién decide cuando no están de acuerdo?",
+    "ar": "على الورق ده بيوفر مديرين. عمليًا مين بيقرر لما يختلفوا؟",
+    "a": "es-c1-t-en-el-papel-eso-ahorra-dos-jefes-en-la-pr-ctica-qui-n-d",
+    "s": "es-c1-t-en-el-papel-eso-ahorra-dos-jefes-en-la-pr-ctica-qui-n-d-slow"
+   },
+   {
+    "es": "El responsable de la unidad decide, con una regla escrita: la exactitud del contenido prevalece.",
+    "ar": "مسؤول الوحدة بيقرر، بقاعدة مكتوبة: دقة المحتوى هي الأولوية.",
+    "a": "es-c1-t-el-responsable-de-la-unidad-decide-con-una-regla-escrit",
+    "s": "es-c1-t-el-responsable-de-la-unidad-decide-con-una-regla-escrit-slow"
+   },
+   {
+    "es": "¿Y las personas cuyos puestos desaparecen?",
+    "ar": "والناس اللي وظايفهم بتختفي؟",
+    "a": "es-c1-t-y-las-personas-cuyos-puestos-desaparecen",
+    "s": "es-c1-t-y-las-personas-cuyos-puestos-desaparecen-slow"
+   },
+   {
+    "es": "Nadie pierde salario ni antigüedad. Cambian los títulos, no las bandas salariales.",
+    "ar": "محدش بيخسر مرتب ولا أقدمية. المسميات بتتغير مش شرائح المرتبات.",
+    "a": "es-c1-t-nadie-pierde-salario-ni-antig-edad-cambian-los-t-tulos-",
+    "s": "es-c1-t-nadie-pierde-salario-ni-antig-edad-cambian-los-t-tulos--slow"
+   },
+   {
+    "es": "Eso resuelve el dinero, no la ansiedad. La gente necesita ver la nueva carrera profesional.",
+    "ar": "ده بيحل الفلوس مش القلق. الناس محتاجة تشوف المسار المهني الجديد.",
+    "a": "es-c1-t-eso-resuelve-el-dinero-no-la-ansiedad-la-gente-necesita",
+    "s": "es-c1-t-eso-resuelve-el-dinero-no-la-ansiedad-la-gente-necesita-slow"
+   },
+   {
+    "es": "Justo. Publicaremos las nuevas rutas antes del cambio, no después.",
+    "ar": "صح. هننشر المسارات الجديدة قبل التغيير مش بعده.",
+    "a": "es-c1-t-justo-publicaremos-las-nuevas-rutas-antes-del-cambio-no",
+    "s": "es-c1-t-justo-publicaremos-las-nuevas-rutas-antes-del-cambio-no-slow"
+   },
+   {
+    "es": "Entonces puedo apoyarlo, siempre que la regla sobre el contenido esté por escrito.",
+    "ar": "ساعتها أقدر أدعمه، بشرط إن قاعدة المحتوى تكون مكتوبة.",
+    "a": "es-c1-t-entonces-puedo-apoyarlo-siempre-que-la-regla-sobre-el-c",
+    "s": "es-c1-t-entonces-puedo-apoyarlo-siempre-que-la-regla-sobre-el-c-slow"
+   }
+  ],
+  "qs": [
+   {
+    "q": "الخطة بتعمل إيه؟",
+    "opts": [
+     "بتدمج فريقين في وحدة",
+     "بتفصل فريقين",
+     "بتقلل المرتبات"
+    ],
+    "a": 0,
+    "why": "«fusiona diseño y contenido en una unidad»."
+   },
+   {
+    "q": "مين بيقرر عند الخلاف؟",
+    "opts": [
+     "مسؤول الوحدة والمحتوى أولوية",
+     "فريق التصميم",
+     "الإدارة العليا"
+    ],
+    "a": 0,
+    "why": "«El responsable de la unidad decide… la exactitud del contenido prevalece»."
+   },
+   {
+    "q": "الخوف اللي فضل؟",
+    "opts": [
+     "المسار المهني مش واضح",
+     "المرتبات هتقل",
+     "الأقدمية هتضيع"
+    ],
+    "a": 0,
+    "why": "«Eso resuelve el dinero, no la ansiedad»."
+   },
+   {
+    "q": "«siempre que la regla esté por escrito» معناها؟",
+    "opts": [
+     "بشرط إن القاعدة تكون مكتوبة",
+     "لأن القاعدة مكتوبة",
+     "بدون شرط"
+    ],
+    "a": 0,
+    "why": "«siempre que» + subjuntivo = بشرط إن."
+   }
+  ],
+  "full": {
+   "a": "es-c1-full-equipo",
+   "s": "es-c1-full-equipo-slow"
+  }
+ }
+]

@@ -1,0 +1,437 @@
+[
+ {
+  "id": "es-c1-persuadir",
+  "title": "تقنع حد بفكرة",
+  "intro": "مستوى C1: إقناع في شغل — تعرض المشكلة، تعالج الاعتراضات، وتطلب قرار.",
+  "lv": "C1",
+  "phrases": [
+   {
+    "es": "Antes de exponer mi propuesta, ¿qué tendría que ser cierto para que usted dijera que sí?",
+    "ar": "قبل ما أعرض اقتراحي، إيه اللي لازم يكون صح عشان حضرتك تقول أيوه؟",
+    "tip": "سؤال ذكي بيكشف شروط الموافقة قبل الإقناع.",
+    "a": "es-c1-p-antes-de-exponer-mi-propuesta-qu-tendr-a-que-ser-cierto",
+    "s": "es-c1-p-antes-de-exponer-mi-propuesta-qu-tendr-a-que-ser-cierto-slow"
+   },
+   {
+    "es": "Los datos apuntan en una sola dirección: el proceso actual nos cuesta cuatro días al mes.",
+    "ar": "البيانات بتشاور في اتجاه واحد: العملية الحالية بتكلفنا أربعة أيام في الشهر.",
+    "tip": "«apuntan en una sola dirección» = واضح ومتفق عليه.",
+    "a": "es-c1-p-los-datos-apuntan-en-una-sola-direcci-n-el-proceso-actu",
+    "s": "es-c1-p-los-datos-apuntan-en-una-sola-direcci-n-el-proceso-actu-slow"
+   },
+   {
+    "es": "Anticipo una objeción: el periodo de transición. Permítame abordarla directamente.",
+    "ar": "أتوقع اعتراض: فترة الانتقال. خليني أرد عليه مباشرة.",
+    "tip": "«anticipar una objeción» بتتكلم في الاعتراض قبل ما يتقال.",
+    "a": "es-c1-p-anticipo-una-objeci-n-el-periodo-de-transici-n-perm-tam",
+    "s": "es-c1-p-anticipo-una-objeci-n-el-periodo-de-transici-n-perm-tam-slow"
+   },
+   {
+    "es": "Si no hacemos nada, el coste no se queda igual: crece.",
+    "ar": "لو عملنا ولا حاجة، التكلفة مش هتفضل زي ما هي: هتزيد.",
+    "tip": "«no hacer nada» خيار له تكلفة كمان.",
+    "a": "es-c1-p-si-no-hacemos-nada-el-coste-no-se-queda-igual-crece",
+    "s": "es-c1-p-si-no-hacemos-nada-el-coste-no-se-queda-igual-crece-slow"
+   },
+   {
+    "es": "Lo único que pido es una prueba de dos semanas con una medida de éxito clara.",
+    "ar": "كل اللي بطلبه تجربة أسبوعين بمقياس نجاح واضح.",
+    "tip": "«lo único que pido» بتصغّر الطلب وتخليه سهل الموافقة.",
+    "a": "es-c1-p-lo-nico-que-pido-es-una-prueba-de-dos-semanas-con-una-m",
+    "s": "es-c1-p-lo-nico-que-pido-es-una-prueba-de-dos-semanas-con-una-m-slow"
+   },
+   {
+    "es": "¿Le parece bien decidir antes del jueves o lo llevo al grupo amplio?",
+    "ar": "تحب تقرر قبل الخميس ولا أعرضها على الجروب الأوسع؟",
+    "tip": "«¿Le parece bien…?» بتحدد وقت للقرار بدون ضغط.",
+    "a": "es-c1-p-le-parece-bien-decidir-antes-del-jueves-o-lo-llevo-al-g",
+    "s": "es-c1-p-le-parece-bien-decidir-antes-del-jueves-o-lo-llevo-al-g-slow"
+   }
+  ],
+  "tips": [
+   "الإقناع مش معلومات أكتر، هو تقليل مخاطرة القرار عند الطرف التاني.",
+   "اعرض الاعتراض المتوقع بنفسك وبعدين رد عليه.",
+   "اقفل بطلب صغير محدد وبميعاد."
+  ],
+  "qs": [
+   {
+    "q": "«Anticipo una objeción» معناها؟",
+    "opts": [
+     "أتوقع اعتراض",
+     "أنا موافق على الاعتراض",
+     "عندي سؤال"
+    ],
+    "a": 0,
+    "why": "«anticipar» = يتوقع مسبقًا."
+   },
+   {
+    "q": "إزاي تقلل مخاطرة القرار؟",
+    "opts": [
+     "تجربة قصيرة بمقياس نجاح",
+     "قرار نهائي فوري",
+     "بيانات أكتر بس"
+    ],
+    "a": 0,
+    "why": "«una prueba de dos semanas con una medida de éxito clara»."
+   },
+   {
+    "q": "«Si no hacemos nada, el coste crece» — الحجة؟",
+    "opts": [
+     "عدم التحرك له تكلفة",
+     "التكلفة ثابتة",
+     "التكلفة مش مهمة"
+    ],
+    "a": 0,
+    "why": "الوضع الحالي خيار بتكلفة متزايدة."
+   }
+  ]
+ },
+ {
+  "id": "es-c1-conflicto",
+  "title": "تحل خلاف في فريق",
+  "intro": "مستوى C1: خلاف بين اتنين في الفريق. جمل للتهدئة والوصول لاتفاق.",
+  "lv": "C1",
+  "phrases": [
+   {
+    "es": "Quiero entender las dos posiciones antes de que decidamos nada.",
+    "ar": "عايز أفهم الموقفين قبل ما نقرر أي حاجة.",
+    "tip": "«antes de que» + subjuntivo — قاعدة ثابتة.",
+    "a": "es-c1-p-quiero-entender-las-dos-posiciones-antes-de-que-decidam",
+    "s": "es-c1-p-quiero-entender-las-dos-posiciones-antes-de-que-decidam-slow"
+   },
+   {
+    "es": "Me da la impresión de que el problema real no es la fecha sino quién decide.",
+    "ar": "حاسس إن المشكلة الحقيقية مش الموعد لكن مين بيقرر.",
+    "tip": "«Me da la impresión de que» بتعيد صياغة المشكلة بهدوء.",
+    "a": "es-c1-p-me-da-la-impresi-n-de-que-el-problema-real-no-es-la-fec",
+    "s": "es-c1-p-me-da-la-impresi-n-de-que-el-problema-real-no-es-la-fec-slow"
+   },
+   {
+    "es": "¿Podemos separar los hechos de cómo los vivió cada uno?",
+    "ar": "نقدر نفصل الحقائق عن إحساس كل واحد فيها؟",
+    "tip": "الفصل بين الحقائق والمشاعر بيقلل التصعيد.",
+    "a": "es-c1-p-podemos-separar-los-hechos-de-c-mo-los-vivi-cada-uno",
+    "s": "es-c1-p-podemos-separar-los-hechos-de-c-mo-los-vivi-cada-uno-slow"
+   },
+   {
+    "es": "Entiendo que se sintió excluido. ¿Fue intencionado o un malentendido?",
+    "ar": "فاهم إنك حسيت إنك اتقصيت. كان مقصود ولا سوء فهم؟",
+    "tip": "سؤال بيفتح الباب للتوضيح بدون اتهام.",
+    "a": "es-c1-p-entiendo-que-se-sinti-excluido-fue-intencionado-o-un-ma",
+    "s": "es-c1-p-entiendo-que-se-sinti-excluido-fue-intencionado-o-un-ma-slow"
+   },
+   {
+    "es": "Acordemos quién decide qué y pongámoslo por escrito hoy.",
+    "ar": "نتفق مين بيقرر إيه ونكتبها النهاردة.",
+    "tip": "«pongámoslo por escrito» = خلينا نكتبها (أمر للجماعة).",
+    "a": "es-c1-p-acordemos-qui-n-decide-qu-y-pong-moslo-por-escrito-hoy",
+    "s": "es-c1-p-acordemos-qui-n-decide-qu-y-pong-moslo-por-escrito-hoy-slow"
+   },
+   {
+    "es": "No le pido a nadie que asuma la culpa; pido una regla que funcione.",
+    "ar": "مش بطلب من حد يعترف بالغلط؛ بطلب قاعدة تشتغل.",
+    "tip": "«asumir la culpa» = يتحمل اللوم.",
+    "a": "es-c1-p-no-le-pido-a-nadie-que-asuma-la-culpa-pido-una-regla-qu",
+    "s": "es-c1-p-no-le-pido-a-nadie-que-asuma-la-culpa-pido-una-regla-qu-slow"
+   }
+  ],
+  "tips": [
+   "ابدأ بالهدف المشترك قبل أي كلام عن الخلاف.",
+   "اتكلم عن العملية مش عن النية.",
+   "اكتب الاتفاق في نفس اليوم — الذاكرة بتختلف بعد أسبوع."
+  ],
+  "qs": [
+   {
+    "q": "«Me da la impresión de que» بتعمل إيه؟",
+    "opts": [
+     "بتعيد صياغة المشكلة بهدوء",
+     "بتتهم حد",
+     "بتنهي النقاش"
+    ],
+    "a": 0,
+    "why": "إعادة الصياغة بتفصل المشكلة عن الأشخاص."
+   },
+   {
+    "q": "إزاي تمنع تكرار الخلاف؟",
+    "opts": [
+     "تكتب قاعدة مين بيقرر إيه",
+     "تغير الموضوع",
+     "تفصل الفريق"
+    ],
+    "a": 0,
+    "why": "«Acordemos quién decide qué y pongámoslo por escrito»."
+   },
+   {
+    "q": "«No le pido a nadie que asuma la culpa» معناها؟",
+    "opts": [
+     "مش بطلب من حد يعترف بالغلط",
+     "مطلوب اعتذار",
+     "أنا اللي غلطت"
+    ],
+    "a": 0,
+    "why": "الجملة بتشيل اللوم وتطلب قاعدة عملية."
+   }
+  ]
+ },
+ {
+  "id": "es-c1-entrevista-trabajo",
+  "title": "مقابلة عمل C1",
+  "intro": "مستوى C1: أسئلة سلوكية واستراتيجية — فشل، قيادة، وقرار صعب.",
+  "lv": "C1",
+  "phrases": [
+   {
+    "es": "El proyecto fracasó y mi parte fue subestimar el trabajo de integración.",
+    "ar": "المشروع فشل وجزئي كان إني قللت من تقدير شغل الدمج.",
+    "tip": "«mi parte fue» بتتحمل مسؤولية محددة بدون تبرير.",
+    "a": "es-c1-p-el-proyecto-fracas-y-mi-parte-fue-subestimar-el-trabajo",
+    "s": "es-c1-p-el-proyecto-fracas-y-mi-parte-fue-subestimar-el-trabajo-slow"
+   },
+   {
+    "es": "Lo que cambié después fue exigir una revisión técnica antes de cualquier estimación.",
+    "ar": "اللي غيرته بعدها إني بقيت أصر على مراجعة تقنية قبل أي تقدير.",
+    "tip": "«Lo que cambié después» بتخلي الإجابة عن التعلم.",
+    "a": "es-c1-p-lo-que-cambi-despu-s-fue-exigir-una-revisi-n-t-cnica-an",
+    "s": "es-c1-p-lo-que-cambi-despu-s-fue-exigir-una-revisi-n-t-cnica-an-slow"
+   },
+   {
+    "es": "Dirigí a un equipo de seis personas en un cambio que eliminó dos puestos.",
+    "ar": "قدت فريق من ستة أشخاص في تغيير شال وظيفتين.",
+    "tip": "«dirigir» = يقود. قيادة التغيير الصعب أقوى من النجاح السهل.",
+    "a": "es-c1-p-dirig-a-un-equipo-de-seis-personas-en-un-cambio-que-eli",
+    "s": "es-c1-p-dirig-a-un-equipo-de-seis-personas-en-un-cambio-que-eli-slow"
+   },
+   {
+    "es": "La decisión más difícil fue decirle a un buen profesional que su puesto ya no existía.",
+    "ar": "أصعب قرار كان إني أقول لشخص شغال كويس إن وظيفته مبقتش موجودة.",
+    "tip": "«un buen profesional» بتوضح إن القرار كان صعب.",
+    "a": "es-c1-p-la-decisi-n-m-s-dif-cil-fue-decirle-a-un-buen-profesion",
+    "s": "es-c1-p-la-decisi-n-m-s-dif-cil-fue-decirle-a-un-buen-profesion-slow"
+   },
+   {
+    "es": "Lo volvería a hacer, pero comunicaría antes y con más frecuencia.",
+    "ar": "هعملها تاني، بس هتواصل بدري وأكتر.",
+    "tip": "«Lo volvería a hacer, pero…» إجابة متوازنة.",
+    "a": "es-c1-p-lo-volver-a-a-hacer-pero-comunicar-a-antes-y-con-m-s-fr",
+    "s": "es-c1-p-lo-volver-a-a-hacer-pero-comunicar-a-antes-y-con-m-s-fr-slow"
+   },
+   {
+    "es": "¿Cómo se mide el éxito en este puesto en los primeros seis meses?",
+    "ar": "النجاح في الوظيفة دي بيتقاس إزاي في أول ست شهور؟",
+    "tip": "سؤال بيوريهم إنك بتفكر في النتايج.",
+    "a": "es-c1-p-c-mo-se-mide-el-xito-en-este-puesto-en-los-primeros-sei",
+    "s": "es-c1-p-c-mo-se-mide-el-xito-en-este-puesto-en-los-primeros-sei-slow"
+   }
+  ],
+  "tips": [
+   "استخدم STAR باختصار: ٢٠٪ للموقف و٨٠٪ للإجراء والنتيجة.",
+   "اختار مثال فشل حقيقي مش «بشتغل كتير».",
+   "اقفل كل إجابة بنتيجة قابلة للقياس."
+  ],
+  "qs": [
+   {
+    "q": "إزاي تحمل مسؤولية فشل بشكل مهني؟",
+    "opts": [
+     "mi parte fue…",
+     "No fue mi culpa.",
+     "El equipo fracasó."
+    ],
+    "a": 0,
+    "why": "«mi parte fue» مسؤولية محددة."
+   },
+   {
+    "q": "«Lo volvería a hacer, pero comunicaría antes» بتوضح؟",
+    "opts": [
+     "تعلّم مع الاحتفاظ بالقرار",
+     "ندم كامل",
+     "رفض القرار"
+    ],
+    "a": 0,
+    "why": "الصيغة بتوازن بين قبول القرار وتصحيح التنفيذ."
+   },
+   {
+    "q": "أفضل سؤال في الآخر؟",
+    "opts": [
+     "¿Cómo se mide el éxito?",
+     "¿Cuántas vacaciones hay?",
+     "¿Puedo salir antes?"
+    ],
+    "a": 0,
+    "why": "سؤال النتايج بيبني صورة مهنية."
+   }
+  ]
+ },
+ {
+  "id": "es-c1-disculpa",
+  "title": "تعتذر عن خطأ مهني",
+  "intro": "مستوى C1: خطأ منك أثر على عميل. اعتذار واضح من غير تبرير، مع خطة منع التكرار.",
+  "lv": "C1",
+  "phrases": [
+   {
+    "es": "Quiero disculparme sin matices: el informe salió con cifras equivocadas y fue nuestro error.",
+    "ar": "عايز أعتذر من غير أي مبررات: التقرير خرج بأرقام غلط وده كان غلطنا.",
+    "tip": "«sin matices» بتشيل كل «بس» من الاعتذار.",
+    "a": "es-c1-p-quiero-disculparme-sin-matices-el-informe-sali-con-cifr",
+    "s": "es-c1-p-quiero-disculparme-sin-matices-el-informe-sali-con-cifr-slow"
+   },
+   {
+    "es": "El impacto fue que su consejo vio un coste un veinte por ciento más bajo.",
+    "ar": "الأثر إن مجلسكم شاف تكلفة أقل بعشرين في المية.",
+    "tip": "سمّي الأثر بالظبط — الاعتذار من غير أثر بيبان شكلي.",
+    "a": "es-c1-p-el-impacto-fue-que-su-consejo-vio-un-coste-un-veinte-po",
+    "s": "es-c1-p-el-impacto-fue-que-su-consejo-vio-un-coste-un-veinte-po-slow"
+   },
+   {
+    "es": "Esto es lo que ya hemos hecho y esto es lo que cambia la semana que viene.",
+    "ar": "ده اللي عملناه بالفعل وده اللي هيتغير الأسبوع الجاي.",
+    "tip": "«ya hemos hecho» + «cambia la semana que viene» = خطة مش وعود.",
+    "a": "es-c1-p-esto-es-lo-que-ya-hemos-hecho-y-esto-es-lo-que-cambia-l",
+    "s": "es-c1-p-esto-es-lo-que-ya-hemos-hecho-y-esto-es-lo-que-cambia-l-slow"
+   },
+   {
+    "es": "No voy a explicar cómo pasó de una forma que suene a excusa.",
+    "ar": "مش هشرح إزاي حصل بشكل يبان كأنه عذر.",
+    "tip": "الشرح مفيد بس مايبانش كتبرير.",
+    "a": "es-c1-p-no-voy-a-explicar-c-mo-pas-de-una-forma-que-suene-a-exc",
+    "s": "es-c1-p-no-voy-a-explicar-c-mo-pas-de-una-forma-que-suene-a-exc-slow"
+   },
+   {
+    "es": "¿Quiere que me una a la próxima llamada del consejo para responder directamente?",
+    "ar": "تحب أحضر مكالمة المجلس الجاية وأرد على الأسئلة مباشرة؟",
+    "tip": "عرض المساءلة بيبني ثقة أسرع.",
+    "a": "es-c1-p-quiere-que-me-una-a-la-pr-xima-llamada-del-consejo-para",
+    "s": "es-c1-p-quiere-que-me-una-a-la-pr-xima-llamada-del-consejo-para-slow"
+   },
+   {
+    "es": "Entiendo que quieran revisar la cuenta y apoyaré la decisión que tomen.",
+    "ar": "فاهم لو عايزين تراجعوا الحساب وهساند أي قرار تاخدوه.",
+    "tip": "قبول العواقب بدون مقاومة.",
+    "a": "es-c1-p-entiendo-que-quieran-revisar-la-cuenta-y-apoyar-la-deci",
+    "s": "es-c1-p-entiendo-que-quieran-revisar-la-cuenta-y-apoyar-la-deci-slow"
+   }
+  ],
+  "tips": [
+   "اعتذار كامل فيه ٤ أجزاء: الاعتراف، الأثر، الإصلاح، المنع.",
+   "متستخدمش «si» في الاعتذار: «lo siento si se sintió…» بيلغي الاعتذار.",
+   "اتفق على متابعة مكتوبة بعد ٣٠ يوم."
+  ],
+  "qs": [
+   {
+    "q": "«disculparme sin matices» معناها؟",
+    "opts": [
+     "اعتذار من غير مبررات",
+     "اعتذار مشروط",
+     "اعتذار بالبريد"
+    ],
+    "a": 0,
+    "why": "«sin matices» = بدون أي «بس»."
+   },
+   {
+    "q": "أهم جزء في الاعتذار المهني؟",
+    "opts": [
+     "تسمية الأثر وخطة المنع",
+     "شرح الظروف",
+     "طول الرسالة"
+    ],
+    "a": 0,
+    "why": "الأثر + الإصلاح + المنع بيبنوا الثقة."
+   },
+   {
+    "q": "«No voy a explicar cómo pasó de una forma que suene a excusa»؟",
+    "opts": [
+     "هشرح من غير ما يبان تبرير",
+     "مش هشرح خالص",
+     "الشرح مش مهم"
+    ],
+    "a": 0,
+    "why": "الشرح مقبول لو مش تبرير."
+   }
+  ]
+ },
+ {
+  "id": "es-c1-feedback",
+  "title": "تدي تغذية راجعة صعبة",
+  "intro": "مستوى C1: ملاحظات لزميل شغله مش على المستوى، بشكل يبني مش يهدم.",
+  "lv": "C1",
+  "phrases": [
+   {
+    "es": "¿Puedo compartir una observación sobre los dos últimos informes? Viene de una buena intención.",
+    "ar": "ممكن أشارك ملاحظة عن التقريرين الأخيرين؟ جاية بنية كويسة.",
+    "tip": "«Viene de una buena intención» بتوضح النية قبل المحتوى.",
+    "a": "es-c1-p-puedo-compartir-una-observaci-n-sobre-los-dos-ltimos-in",
+    "s": "es-c1-p-puedo-compartir-una-observaci-n-sobre-los-dos-ltimos-in-slow"
+   },
+   {
+    "es": "La estructura era clara, pero el análisis se quedó a un paso de la conclusión.",
+    "ar": "الهيكل كان واضح بس التحليل وقف خطوة قبل النتيجة.",
+    "tip": "«se quedó a un paso de» بتوصف المشكلة بدقة.",
+    "a": "es-c1-p-la-estructura-era-clara-pero-el-an-lisis-se-qued-a-un-p",
+    "s": "es-c1-p-la-estructura-era-clara-pero-el-an-lisis-se-qued-a-un-p-slow"
+   },
+   {
+    "es": "¿Cuál fue la limitación? ¿Tiempo, datos o algo más?",
+    "ar": "كان القيد إيه؟ وقت، بيانات، ولا حاجة تانية؟",
+    "tip": "السؤال عن القيد بيفتح باب المساعدة.",
+    "a": "es-c1-p-cu-l-fue-la-limitaci-n-tiempo-datos-o-algo-m-s",
+    "s": "es-c1-p-cu-l-fue-la-limitaci-n-tiempo-datos-o-algo-m-s-slow"
+   },
+   {
+    "es": "¿Qué te ayudaría a llegar allí la próxima vez?",
+    "ar": "إيه اللي هيساعدك توصل لكده المرة الجاية؟",
+    "tip": "سؤال بيمنح الملكية بدل الأمر.",
+    "a": "es-c1-p-qu-te-ayudar-a-a-llegar-all-la-pr-xima-vez",
+    "s": "es-c1-p-qu-te-ayudar-a-a-llegar-all-la-pr-xima-vez-slow"
+   },
+   {
+    "es": "Prefiero decírtelo ahora que dejar que lo haga un cliente después.",
+    "ar": "أفضل أقولك دلوقتي بدل ما عميل يقولك بعدين.",
+    "tip": "«Prefiero… que…» = أفضل كذا عن كذا.",
+    "a": "es-c1-p-prefiero-dec-rtelo-ahora-que-dejar-que-lo-haga-un-clien",
+    "s": "es-c1-p-prefiero-dec-rtelo-ahora-que-dejar-que-lo-haga-un-clien-slow"
+   },
+   {
+    "es": "Has mejorado mucho este mes y quiero decirlo con la misma claridad.",
+    "ar": "اتحسنت كتير الشهر ده وعايز أقول ده بنفس الوضوح.",
+    "tip": "التوازن بين الملاحظة والتقدير بيمنع الإحباط.",
+    "a": "es-c1-p-has-mejorado-mucho-este-mes-y-quiero-decirlo-con-la-mis",
+    "s": "es-c1-p-has-mejorado-mucho-este-mes-y-quiero-decirlo-con-la-mis-slow"
+   }
+  ],
+  "tips": [
+   "تغذية راجعة محددة: «el análisis se quedó a un paso» مش «tu trabajo es débil».",
+   "اسأل عن القيد قبل ما تقترح حل.",
+   "قول الملاحظة الإيجابية بوضوح زي السلبية."
+  ],
+  "qs": [
+   {
+    "q": "«se quedó a un paso de la conclusión» بتوصف؟",
+    "opts": [
+     "التحليل ناقص النتيجة",
+     "التحليل غلط تمامًا",
+     "التحليل ممتاز"
+    ],
+    "a": 0,
+    "why": "«a un paso de» = على بعد خطوة."
+   },
+   {
+    "q": "ليه تسأل «¿Cuál fue la limitación?»؟",
+    "opts": [
+     "تفهم القيد قبل ما تقترح حل",
+     "تعرف مين الغلطان",
+     "تخلص بسرعة"
+    ],
+    "a": 0,
+    "why": "السؤال عن القيد بيمنع افتراضات غلط."
+   },
+   {
+    "q": "«Prefiero decírtelo ahora que…» معناها؟",
+    "opts": [
+     "أفضل أقولك دلوقتي عن إن حد تاني يقولك",
+     "مش هقولك",
+     "هقولك بعدين"
+    ],
+    "a": 0,
+    "why": "«prefiero X que Y» = أفضل X عن Y."
+   }
+  ]
+ }
+]

@@ -1,0 +1,51 @@
+[
+{
+"id": "es-c1-normas-sociales",
+"title": "قواعد اجتماعية غير مكتوبة",
+"intro": "مستوى C1: نص تحليلي عن القواعد الاجتماعية الضمنية. ركّز على الحجج والاستثناءات.",
+"lv": "C1",
+"text": "Toda comunidad funciona con normas que nadie ha escrito y que casi nadie podría enunciar con precisión. Sabemos que no se debe preguntar el salario en una cena, pero no sabemos explicar por qué. Lo interesante no es la norma, sino su enforcement: quien la rompe no recibe una sanción formal, recibe una mirada. Esa sanción informal es más eficaz que cualquier reglamento, porque es inmediata y no requiere prueba. El problema aparece cuando la norma cambia y el grupo no se entera. En las últimas dos décadas, varias de estas reglas se han desplazado sin que nadie lo anunciara: contestar el móvil durante una conversación pasó de ser normal a ser grosero, y grabar a alguien sin avisar pasó de ser raro a ser inaceptable. La lección práctica es incómoda: si quieres pertenecer a un grupo, no basta con aprender su lengua; hay que observar qué se castiga con una mirada.",
+"gloss": [["enunciar", "يصيغ/ينطق"], ["enforcement", "تطبيق/فرض"], ["desplazado", "اتغيّرت مكانتها"], ["grosero", "وقح"]],
+"a": "es-c1-r-normas-sociales",
+"s": "es-c1-r-normas-sociales-slow",
+"glossNote": "",
+"qs": [
+{"q": "الكاتب شايف إن الأهم إيه؟", "opts": ["تطبيق القاعدة مش القاعدة نفسها", "القاعدة نفسها", "كتابة القواعد"], "a": 0, "why": "«Lo interesante no es la norma, sino su enforcement»."},
+{"q": "ليه الجزاء غير الرسمي أقوى؟", "opts": ["فوري ومش محتاج دليل", "لأنه مكتوب", "لأنه من المحكمة"], "a": 0, "why": "«es inmediata y no requiere prueba»."},
+{"q": "المشكلة بتبدأ إمتى؟", "opts": ["لما القاعدة تتغير والجماعة ما تعرفش", "لما القاعدة تتكتب", "لما الجماعة تكبر"], "a": 0, "why": "«cuando la norma cambia y el grupo no se entera»."},
+{"q": "الدرس العملي؟", "opts": ["تراقب إيه اللي بيتعاقب بنظرة", "تتعلم اللغة بس", "تسأل عن القواعد"], "a": 0, "why": "«hay que observar qué se castiga con una mirada»."}
+]
+},
+{
+"id": "es-c1-vivienda",
+"title": "أزمة السكن: قراءة نقدية",
+"intro": "مستوى C1: مقال عن أزمة السكن. لاحظ الفرق بين السبب والارتباط.",
+"lv": "C1",
+"text": "El precio de la vivienda en las grandes ciudades ha subido un sesenta por ciento en una década, y el debate público suele atribuirlo a una sola causa: los alquileres turísticos. La explicación es atractiva porque es simple y porque tiene culpables identificables. Pero los datos son más aburridos. En varias ciudades, el precio empezó a subir antes de que existieran las plataformas de alquiler turístico, y en otras el número de pisos turísticos es demasiado pequeño para explicar la subida. Lo que sí coincide en casi todos los casos es la diferencia entre el ritmo de creación de hogares y el ritmo de construcción de vivienda nueva. Eso no significa que el turismo sea inocente: agrava un problema que ya existía. Significa que una política que solo ataque el síntoma visible dejará intacta la causa, y que dentro de cinco años el debate volverá al mismo punto con otro culpable.",
+"gloss": [["atribuir", "ينسب"], ["culpables identificables", "مسؤولين واضحين"], ["agrava", "يفاقم"], ["intacta", "سليمة/زي ما هي"]],
+"a": "es-c1-r-vivienda",
+"s": "es-c1-r-vivienda-slow",
+"qs": [
+{"q": "التفسير الشائع للأزمة؟", "opts": ["الإيجار السياحي", "قلة البناء", "الفوايد"], "a": 0, "why": "«suele atribuirlo a una sola causa: los alquileres turísticos»."},
+{"q": "الكاتب بيعترض إزاي؟", "opts": ["الأسعار بدأت تزيد قبل المنصات", "الأرقام غلط", "مفيش أزمة"], "a": 0, "why": "«el precio empezó a subir antes de que existieran las plataformas»."},
+{"q": "السبب اللي بيتكرر في كل الحالات؟", "opts": ["فرق بين تكوين الأسر والبناء الجديد", "السياحة", "الضرايب"], "a": 0, "why": "«la diferencia entre el ritmo de creación de hogares y el ritmo de construcción»."},
+{"q": "موقفه من السياحة؟", "opts": ["بتفاقم مشكلة موجودة أصلًا", "بريئة تمامًا", "السبب الوحيد"], "a": 0, "why": "«agrava un problema que ya existía»."}
+]
+},
+{
+"id": "es-c1-idioma-trabajo",
+"title": "اللغة في بيئة العمل",
+"intro": "مستوى C1: تقرير عن أثر اللغة على اجتماعات الشغل متعددة الجنسيات.",
+"lv": "C1",
+"text": "En las empresas multinacionales se asume que trabajar en inglés resuelve el problema de la comunicación. Un estudio reciente sugiere lo contrario: en las reuniones donde la mayoría no habla inglés como lengua materna, el tiempo de habla se concentra en los tres o cuatro participantes con mayor fluidez. No es una decisión consciente; es el resultado de la velocidad. Quien duda un segundo pierde el turno, y tras tres turnos perdidos deja de intentarlo. La consecuencia no es solo de equidad. Los equipos toman peores decisiones porque las personas con menos fluidez suelen ser las que tienen el conocimiento local del mercado. Las empresas que han corregido esto no han contratado más profesores de idiomas; han cambiado el formato: turnos de intervención, preguntas escritas antes de la reunión y resúmenes en la lengua de cada equipo.",
+"gloss": [["se asume", "بيُفترض"], ["fluidez", "طلاقة"], ["turno de habla", "دور الكلام"], ["equidad", "إنصاف"]],
+"a": "es-c1-r-idioma-trabajo",
+"s": "es-c1-r-idioma-trabajo-slow",
+"qs": [
+{"q": "الافتراض الشائع في الشركات؟", "opts": ["الإنجليزي بيحل مشكلة التواصل", "الإنجليزي مش مهم", "الترجمة ممنوعة"], "a": 0, "why": "«se asume que trabajar en inglés resuelve el problema»."},
+{"q": "النتيجة اللي لقاها البحث؟", "opts": ["وقت الكلام بيتركز عند الأكثر طلاقة", "الكل بيتكلم بالتساوي", "محدش بيتكلم"], "a": 0, "why": "«el tiempo de habla se concentra en los tres o cuatro participantes con mayor fluidez»."},
+{"q": "ليه القرارات بتطلع أسوأ؟", "opts": ["الأقل طلاقة عندهم معرفة السوق المحلي", "الأقل طلاقة أغبى", "الاجتماعات طويلة"], "a": 0, "why": "«las personas con menos fluidez suelen ser las que tienen el conocimiento local del mercado»."},
+{"q": "الحل اللي اشتغل؟", "opts": ["تغيير شكل الاجتماع مش تدريس أكتر", "تعيين مترجمين", "إلغاء الاجتماعات"], "a": 0, "why": "«han cambiado el formato: turnos, preguntas escritas, resúmenes»."}
+]
+}
+]

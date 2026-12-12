@@ -1,0 +1,52 @@
+[
+{
+"id": "es-c1-ensayo-argumentativo",
+"title": "اكتب مقال حجة",
+"intro": "مستوى C1: اكتب مقال (٢٠٠–٢٥٠ كلمة): «هل لازم تنظم الحكومات الذكاء الاصطناعي في التوظيف؟» خد موقف وتعامل مع الحجة المضادة.",
+"lv": "C1",
+"model": [
+["¿Deberían los gobiernos regular la inteligencia artificial en la selección de personal? La defensa de la regulación se apoya en una asimetría simple. La empresa que automatiza el filtro gana eficiencia, pero el coste de una decisión equivocada recae sobre candidatos que quizá nunca sepan por qué fueron descartados. Una decisión que no se puede explicar tampoco se puede recurrir, y un derecho que no se puede ejercer no es gran cosa. El segundo argumento es de escala: un responsable sesgado afecta a decenas de personas; un modelo sesgado afecta a miles del mismo modo. La objeción habitual es que la regulación frena la innovación y que la ley antidiscriminación ya cubre el terreno. Ambas merecen atención, pero ninguna es decisiva. La ley existente se escribió para un mundo en el que alguien tomaba cada decisión y podía justificarla; le cuesta lidiar con patrones estadísticos que nadie quiso. Tampoco hace falta una regulación pesada: exigir documentación de los datos de entrenamiento y una vía de revisión humana es modesto y previsible. La objeción más sólida es que unas normas redactadas con prisa pueden congelar la tecnología de hoy. Eso es una razón para diseñar la regulación en torno a principios como la explicabilidad y el derecho a réplica, no para aplazarla indefinidamente.", "هل لازم الحكومات تنظم الذكاء الاصطناعي في التوظيف؟ الحجة لصالح التنظيم قائمة على عدم تماثل بسيط. الشركة اللي بتأتمت الفلترة بتكسب كفاءة، لكن تكلفة القرار الغلط بتقع على متقدمين ممكن ما يعرفوش أبدًا ليه اترفضوا. القرار اللي ما يتفسرش ما يتعرضش للطعن، والحق اللي مش تقدر تمارسه مش حق كبير. الحجة التانية بتخص الحجم: مسؤول متحيز بيأثر على عشرات، وموديل متحيز بيأثر على آلاف بنفس الطريقة. الاعتراض المعتاد إن التنظيم بيبطّأ الابتكار وإن قانون مكافحة التمييز بيغطي الموضوع. الاتنين يستحقوا اهتمام، بس مفيش واحد حاسم. القانون الحالي اتكتب لعالم كان فيه حد بياخد كل قرار ويقدر يبرره؛ وبيتعثر مع أنماط إحصائية محدش قصدها. والتنظيم مش لازم يكون تقيل: إلزام بتوثيق بيانات التدريب ومسار مراجعة بشرية حاجة بسيطة ومتوقعة. أقوى اعتراض إن قواعد متسرعة ممكن تجمّد تقنية النهاردة. ده سبب لتصميم التنظيم حول مبادئ زي القابلية للتفسير وحق الرد، مش لتأجيله للأبد."]
+],
+"checks": [
+"موقف واضح في أول فقرة.",
+"حجتين مستقلتين (الشفافية + الحجم).",
+"عرضت اعتراضين ورديت على الأقوى.",
+"لغة تحليل: asimetría, decisiva, modesto, previsible.",
+"خاتمة بتعيد صياغة السؤال مش تكرار الموقف.",
+"الطول في الحدود (٢٠٠–٢٥٠ كلمة)."
+]
+},
+{
+"id": "es-c1-memo-politica",
+"title": "اكتب مذكرة سياسة داخلية",
+"intro": "مستوى C1: مذكرة (١٥٠–٢٠٠ كلمة) لمديرك عن سياسة استخدام أدوات الذكاء الاصطناعي في الشغل.",
+"lv": "C1",
+"model": [
+["Nota de política: uso de herramientas de IA para escribir. Asunto. El equipo ya utiliza herramientas de IA para redactar documentos de clientes. No hay una regla acordada sobre divulgación, revisión o tratamiento de datos, lo que genera riesgo de calidad y de confidencialidad. Propuesta. Tres reglas. Primera: no introducir datos de clientes en herramientas no aprobadas por sistemas. Segunda: todo documento redactado con ayuda sustancial de IA debe ser revisado línea por línea por su autor, que sigue siendo responsable de su exactitud. Tercera: los documentos externos con análisis deben indicar al responsable de la relación con el cliente que se usó IA. Implantación. La lista de herramientas aprobadas se publicará este mes. Habrá una sesión de treinta minutos por equipo y una lista de comprobación en la plantilla. Revisión. Analizaremos incidentes y ahorro de tiempo en ocho semanas y ajustaremos las reglas.", "مذكرة سياسة: استخدام أدوات الذكاء الاصطناعي في الكتابة. الموضوع. الفريق بيستخدم بالفعل أدوات ذكاء اصطناعي لصياغة مستندات العملاء. مفيش قاعدة متفق عليها للكشف أو المراجعة أو التعامل مع البيانات، وده بيخلق مخاطر جودة وسرية. المقترح. تلات قواعد. أولًا: ممنوع إدخال بيانات عملاء في أدوات مش معتمدة من الـIT. ثانيًا: أي مستند اتعمل بمساعدة كبيرة من الذكاء الاصطناعي لازم يراجعه مؤلفه سطر بسطر، وهو يبقى مسؤول عن دقته. ثالثًا: المستندات الخارجية اللي فيها تحليل لازم يتذكر لمسؤول علاقة العميل إنه استُخدم ذكاء اصطناعي. التنفيذ. قائمة الأدوات المعتمدة هتتنشر الشهر ده. هيبقى فيه جلسة نص ساعة لكل فريق وتشيك ليست في القالب. المراجعة. هنراجع الحوادث والوقت اللي اتوفر بعد تمانية أسابيع ونعدل القواعد."]
+],
+"checks": [
+"بنية واضحة: Asunto / Propuesta / Implantación / Revisión.",
+"القواعد قابلة للتنفيذ ومحددة.",
+"ذكرت المخاطر (جودة وسرية).",
+"مسؤولية واضحة (المؤلف).",
+"موعد مراجعة وقياس.",
+"لغة رسمية مختصرة."
+]
+},
+{
+"id": "es-c1-critica",
+"title": "اكتب مراجعة نقدية",
+"intro": "مستوى C1: مراجعة (١٥٠–٢٠٠ كلمة) لكتاب أو كورس أو أداة استخدمتها: الحجة، القوة، والحدود.",
+"lv": "C1",
+"model": [
+["Reseña: «Deep Work» como método de trabajo. El libro defiende una tesis fuerte: la capacidad de concentrarse sin interrupciones es cada vez más rara y, por tanto, más valiosa. El argumento convence mientras se mantiene concreto. Los ejemplos de profesionales que organizan su día en bloques largos de concentración son útiles, y el consejo de programar la distracción en lugar de resistirla es práctico. Sus límites aparecen cuando generaliza. El método presupone un control de la agenda que la mayoría de los puestos de atención al público no tiene, y dice poco sobre el trabajo que es interrumpido por diseño. Probé la práctica central durante seis semanas: dos horas sin notificaciones cada mañana. La ganancia fue real pero menor de lo prometido, y provino sobre todo de la primera hora. Mi conclusión es que el libro vale por el marco, no por el sistema: nombra con precisión un problema y luego vende una sola solución más grande que el problema.", "مراجعة: «Deep Work» كطريقة شغل. الكتاب بيدافع عن أطروحة قوية: القدرة على التركيز بدون مقاطعة بتبقى أندر وبالتالي أغلى. الحجة بتقنع لما تفضل ملموسة. الأمثلة عن محترفين بينظموا يومهم في بلوكات تركيز طويلة مفيدة، والنصيحة إنك تجدول التشتيت بدل ما تقاومه عملية. حدودها بتظهر لما تعمّم. الطريقة بتفترض تحكم في الأجندة مش متاح لمعظم وظايف خدمة الجمهور، وبتقول قليل جدًا عن الشغل اللي بطبيعته متقطع. جربت الممارسة الأساسية ست أسابيع: ساعتين بدون إشعارات كل صباح. المكسب كان حقيقي بس أقل من الموعود، وجايه أكتر من الساعة الأولى. استنتاجي إن الكتاب يستحق للتأطير مش للنظام: بيسمّي المشكلة بدقة وبعدين بيبيع حل واحد أكبر من المشكلة."]
+],
+"checks": [
+"لخصت الحجة المركزية في جملة.",
+"فصلت القوة والحدود بأمثلة.",
+"تجربة شخصية بمدة محددة.",
+"حكم نهائي متوازن.",
+"بدون مبالغة أو كلام دعائي."
+]
+}
+]

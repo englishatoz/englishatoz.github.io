@@ -1,0 +1,199 @@
+[
+{
+"id": "es-c1-subjuntivo-relativo",
+"title": "subjuntivo في الجمل الموصولة: el que, quien, cuyo",
+"lv": "C1",
+"summary": "في B1 اتعلمت subjuntivo في الرغبة والشك. في C1 بتستخدمه في وصف حاجة مش موجودة أو مش معروفة. الفرق مش في الشكل، في اللي بتقصده.",
+"blocks": [
+["h", "القاعدة في سطر"],
+["p", "لو الحاجة اللي بتوصفها موجودة ومعروفة عندك: indicative. لو مش موجودة أو مش محددة أو ناكر وجودها: subjunctive."],
+["ex", [["Busco a la profesora que habla árabe.", "بدور على المدرسة اللي بتتكلم عربي (في واحدة معينة في دماغي)."], ["Busco una profesora que hable árabe.", "بدور على مدرسة تتكلم عربي (أي واحدة، مش متأكد إن فيه)."], ["No hay nadie que sepa la respuesta.", "مفيش حد يعرف الإجابة (النفي بيفرض subjuntivo)."], ["Tengo un amigo que vive en Madrid.", "عندي صاحب ساكن في مدريد (محدد وموجود)."]]],
+["h", "الضمائر الموصولة الطويلة"],
+["t", [["الضمير", "الاستخدام", "مثال"], ["el que / la que / los que", "للتحديد بين بدائل", "El que llegue tarde no entra."], ["quien / quienes", "للعاقل بعد حرف جر", "Con quien hables tú, me da igual."], ["cuyo / cuya / cuyos / cuyas", "الملكية (بدل «اللي بتاعه»)", "El autor cuya novela leí."], ["lo que", "لفكرة كاملة مش اسم", "Lo que me molesta es el ruido."]]],
+["p", "«cuyo» لازم يطابق الاسم اللي بعده مش اللي قبله: «la empresa cuyos empleados…» و«el escritor cuya obra…»."],
+["h", "مع النفي والسؤال"],
+["p", "بعد «no hay» أو سؤال عن وجود حاجة، subjuntivo دايماً: «¿Hay alguien que hable italiano?» / «No conozco a nadie que tenga coche»."],
+["p", "لو السؤال عن شخص معروف بعينه: «¿Dónde está el chico que trabaja contigo?» — هنا indicative لأنك بتسأل عن مكانه مش عن وجوده."],
+["h", "الفخ الشائع"],
+["p", "«Busco a alguien que…» لازم subjunctive. كتير بيقولوا «que sabe» وده بيغيّر المعنى: بيبقى كأنك بتتكلم عن شخص محدد تعرفه."]
+],
+"ex": [
+{"q": "«بدور على شقة فيها بلكونة» (أي شقة، مش واحدة معينة)", "opts": ["Busco un piso que tenga balcón.", "Busco un piso que tiene balcón.", "Busco un piso que tendrá balcón."], "a": 0, "why": "الحاجة غير محددة، فبنستخدم subjuntivo: tenga."},
+{"q": "«الشركة اللي موظفيها إسبان»", "opts": ["La empresa cuyos empleados son españoles.", "La empresa cuya empleados son españoles.", "La empresa cuyo empleados son españoles."], "a": 0, "why": "«empleados» مذكر جمع، فـ cuyo لازم يبقى cuyos."},
+{"q": "«مفيش حد يعرف الإجابة»", "opts": ["No hay nadie que sepa la respuesta.", "No hay nadie que sabe la respuesta.", "No hay nadie que sabrá la respuesta."], "a": 0, "why": "النفي «no hay nadie» بيفرض subjuntivo."},
+{"q": "«اللي بيضايقني هو الدوشة»", "opts": ["Lo que me molesta es el ruido.", "El que me molesta es el ruido.", "Quien me molesta es el ruido."], "a": 0, "why": "«lo que» للفكرة مش للشخص."},
+{"q": "«تعرّف حد بيتكلم ياباني؟»", "opts": ["¿Conoces a alguien que hable japonés?", "¿Conoces a alguien que habla japonés?", "¿Conoces a alguien que hablará japonés?"], "a": 0, "why": "السؤال عن وجود شخص (مش محدد) بياخد subjuntivo."}
+]
+},
+{
+"id": "es-c1-perifrasis",
+"title": "التراكيب الفعلية المتقدمة: llevar, acabar de, venir a",
+"lv": "C1",
+"summary": "الأفعال المركبة دي بتخلي كلامك دقيق في الزمن من غير ما تشرح. كل واحدة ليها معنى ثابت، والفرق بينها هو الفرق بين «لسه» و«من ساعة» و«آخر حاجة».",
+"blocks": [
+["h", "خمس تراكيب بتغطي معظم الكلام اليومي"],
+["t", [["التركيب", "المعنى", "مثال"], ["llevar + مدة + gerundio", "بقالي مدة بعمل", "Llevo dos años trabajando aquí."], ["acabar de + مصدر", "لسه خلصت حالًا", "Acabo de llegar."], ["venir a + مصدر", "النتيجة النهائية", "Esto viene a costar mil euros."], ["ponerse a + مصدر", "يبدأ فجأة", "Se puso a llover."], ["echarse a + مصدر", "يبدأ بقوة", "Se echó a reír."]]],
+["h", "الفرق بين llevar و desde hace"],
+["p", "«Llevo tres años estudiando» = «Estudio español desde hace tres años». الاتنين صح، لكن «llevar» بتحط المدة في الأول، وده اللي بيخلي الكلام أسرع وأكثر طبيعية."],
+["p", "مع الأفعال اللي مش بتستمر (llegar, terminar) بنستخدم «llevar + مدة + sin + مصدر»: «Llevo dos días sin dormir»."],
+["h", "acabar de مش معناها «ينهي»"],
+["p", "«Acabo de comer» = لسه أكلت دلوقتي. لكن «Acabé de comer» = خلصت الأكل (حدث ماضي). الفرق في الزمن: المضارع بيدي معنى «لسه»، والماضي بيدي معنى «خلّص»."],
+["p", "النفي بيقلب المعنى: «No acabo de entenderlo» = مش قادر أفهمه (مش «لسه فهمت»)."],
+["h", "venir a و ponerse a"],
+["p", "«viene a ser lo mismo» = تقريبًا نفس الحاجة. «venir a» بتستخدم للتقدير: «viene a costar», «viene a durar»."],
+["p", "«ponerse a» لحظة البداية: «Me puse a estudiar a las ocho». أما «empezar a» أعم: ممكن تكون خطة مش لحظة."]
+],
+"ex": [
+{"q": "«بقالي ساعتين مستني»", "opts": ["Llevo dos horas esperando.", "Llevo dos horas esperar.", "Llevo dos horas esperado."], "a": 0, "why": "llevar + مدة + gerundio."},
+{"q": "«لسه وصلت» (دلوقتي)", "opts": ["Acabo de llegar.", "Acabé de llegar.", "Voy a acabar llegar."], "a": 0, "why": "المضارع + acabar de = لسه حصل حالًا."},
+{"q": "«بقالي يومين مش نايم»", "opts": ["Llevo dos días sin dormir.", "Llevo dos días no durmiendo.", "Llevo dos días sin duermo."], "a": 0, "why": "مع فعل مش مستمر: llevar + مدة + sin + مصدر."},
+{"q": "«مش قادر أفهمه»", "opts": ["No acabo de entenderlo.", "No acabo de lo entender.", "No acabo entenderlo."], "a": 0, "why": "«no acabar de + مصدر» = مش قادر. والضمير بيتعلق بالمصدر: entenderlo."},
+{"q": "«بدأت أعيط» (فجأة وبقوة)", "opts": ["Se echó a llorar.", "Se puso a lloró.", "Echó a llorar se."], "a": 0, "why": "«echarse a + مصدر» للبداية القوية المفاجئة."}
+]
+},
+{
+"id": "es-c1-conectores",
+"title": "روابط الكلام المتقدمة: sin embargo, por consiguiente, a menos que",
+"lv": "C1",
+"summary": "الروابط هي اللي بتفرق بين كلام متراكم وكلام متبني. الفرق بين «pero» و«sin embargo» مش في المعنى بس، في المستوى والتوقع.",
+"blocks": [
+["h", "التناقض بدرجات"],
+["t", [["الرابط", "الوظيفة", "ملاحظة"], ["pero", "تناقض بسيط", "في الكلام اليومي"], ["sin embargo", "تناقض مع توقع", "بعد نقطة، مش بعد فاصلة"], ["no obstante", "نفس sin embargo، أكثر رسمية", "في الكتابة الرسمية"], ["aunque + indicative", "حقيقة مؤكدة", "Aunque llueve, salimos."], ["aunque + subjuntivo", "احتمال مش مؤكد", "Aunque llueva, salimos."]]],
+["h", "السبب والنتيجة"],
+["t", [["الرابط", "المعنى", "مثال"], ["por consiguiente", "وبالتالي (رسمي)", "No hay datos; por consiguiente, no decidimos."], ["por lo tanto", "لذلك (أخف)", "Llegó tarde; por lo tanto, no entró."], ["puesto que / ya que", "بما إن", "Ya que estás aquí, ayúdame."], ["de ahí que + subjuntivo", "ومن هنا إن", "De ahí que sea tan popular."]]],
+["h", "الشرط والاستثناء"],
+["p", "«a menos que + subjuntivo» = إلا إذا. «siempre que + subjuntivo» = بشرط إن. «en caso de que + subjuntivo» = في حالة إن. التلاتة subjuntivo دايماً، ومحدش بيستخدم معاهم indicative."],
+["p", "«salvo que» و«excepto que» نفس المعنى وبرضه subjuntivo: «Salvo que cambie la ley, seguimos»."],
+["h", "خطأ شائع في الكتابة"],
+["p", "«sin embargo» مش بتتكتب بعد فاصلة زي «pero»: «Es caro, sin embargo lo compré» غلط في الكتابة الرسمية. الصح: «Es caro. Sin embargo, lo compré» أو «Es caro; sin embargo, lo compré»."]
+],
+"ex": [
+{"q": "«مفيش بيانات؛ وبالتالي مش هنقرر»", "opts": ["No hay datos; por consiguiente, no decidimos.", "No hay datos; por consiguiente no decidimos nunca.", "No hay datos; por consiguiente, no decidir."], "a": 0, "why": "por consiguiente + جملة كاملة بفعل مصرّف."},
+{"q": "«إلا إذا غيّر القانون»", "opts": ["Salvo que cambie la ley.", "Salvo que cambia la ley.", "Salvo que cambiará la ley."], "a": 0, "why": "salvo que بياخد subjuntivo دايماً."},
+{"q": "«بما إنك هنا، ساعدني»", "opts": ["Ya que estás aquí, ayúdame.", "Ya que estés aquí, ayúdame.", "Ya que estarás aquí, ayúdame."], "a": 0, "why": "«ya que» بتقدم سبب حقيقي، فـ indicative."},
+{"q": "«رغم إنه بيشتغل كتير، مش بيربح» (حقيقة مؤكدة)", "opts": ["Aunque trabaja mucho, no gana.", "Aunque trabaje mucho, no gana.", "Aunque trabajará mucho, no gana."], "a": 0, "why": "حقيقة مؤكدة → indicative. subjunctive للاحتمال."},
+{"q": "«غالي. ومع ذلك اشتريته» (كتابة صحيحة)", "opts": ["Es caro. Sin embargo, lo compré.", "Es caro, sin embargo lo compré.", "Es caro sin embargo, lo compré."], "a": 0, "why": "sin embargo بتبدأ جملة جديدة أو بعد فاصلة منقوطة."}
+]
+},
+{
+"id": "es-c1-ser-estar-avanzado",
+"title": "ser و estar: الصفات اللي بتغيّر معناها + ponerse, volverse, hacerse",
+"lv": "C1",
+"summary": "مش بس «دائم» و«حالة». فيه صفات معناها بيتغير تمامًا، وفيه أربع أفعال للتغيير كل واحدة لسياق مختلف. هنا الفرق اللي بيبان في الكلام المتقدم.",
+"blocks": [
+["h", "صفات بتغيّر معناها"],
+["t", [["الصفة", "ser", "estar"], ["listo", "شاطر", "جاهز"], ["vivo", "ذكي/حي", "عايش"], ["negro", "أسود (لون)", "غضبان جدًا (عامية)"], ["abierto", "اجتماعي/منفتح", "مفتوح"], ["despierto", "صحصح/ذكي", "صاحي"]]],
+["h", "أفعال التغيير الأربعة"],
+["t", [["الفعل", "النوع", "مثال"], ["ponerse", "تغيير مؤقت (حالة)", "Se puso triste."], ["volverse", "تغيير تدريجي في الشخصية", "Se volvió desconfiado."], ["hacerse", "تغيير اختياري/مهني", "Se hizo médico."], ["llegar a ser", "تغيير بعد جهد طويل", "Llegó a ser director."]]],
+["p", "«ponerse» للصحة والمزاج: ponerse enfermo, ponerse nervioso. «volverse» لصفة ثابتة بتتكون مع الوقت، وغالبًا سلبية."],
+["p", "«hacerse» مع المهنة والدين والأيديولوجية: se hizo profesor, se hizo musulmán. وممكن مع الصفات لو التغيير مقصود."],
+["h", "estar + صفة = نتيجة"],
+["p", "الفكرة المهمة: «ser» بيوصف الطبيعة، و«estar» بيوصف نتيجة تغيير. «Es guapo» (طبيعته)، «Está guapo» (بقى حلو النهاردة/متأنق). نفس الكلمة، دلالة مختلفة."],
+["p", "مع الأفعال دي، الصفة بتاخد estar مش ser: «Se puso contento» مش «se puso contenta» — خد بالك من المطابقة مع الفاعل."]
+],
+"ex": [
+{"q": "«الأكل جاهز»", "opts": ["La comida está lista.", "La comida es lista.", "La comida está lista ya siempre."], "a": 0, "why": "«listo» مع estar = جاهز. مع ser = شاطر."},
+{"q": "«بقى دكتور» (اختيار ومهنة)", "opts": ["Se hizo médico.", "Se puso médico.", "Se volvió médico de repente."], "a": 0, "why": "«hacerse» للمهنة والاختيار."},
+{"q": "«بقى متشكك مع الوقت»", "opts": ["Se volvió desconfiado.", "Se puso desconfiado.", "Se hizo desconfiado."], "a": 0, "why": "«volverse» لتغير تدريجي في الطبع."},
+{"q": "«زعل» (حالة مؤقتة)", "opts": ["Se puso triste.", "Se hizo triste.", "Se volvió triste."], "a": 0, "why": "«ponerse» للحالة المؤقتة."},
+{"q": "«هو شاطر» (طبيعته)", "opts": ["Es listo.", "Está listo.", "Es listo hoy."], "a": 0, "why": "«ser listo» = شاطر. «estar listo» = جاهز."}
+]
+},
+{
+"id": "es-c1-pasiva-impersonal",
+"title": "المبني للمجهول و«se» غير الشخصية",
+"lv": "C1",
+"summary": "الإسباني بيفضّل «se» على المبني للمجهول الطويل. الفرق بين «se venden pisos» و«se vende piso» مش شكلي، هو الفرق بين الجمع والمفرد.",
+"blocks": [
+["h", "ثلاث صيغ للمجهول"],
+["t", [["الصيغة", "المثال", "الاستخدام"], ["pasiva con ser", "La ley fue aprobada por el congreso.", "رسمي، لما الفاعل مهم"], ["pasiva refleja", "Se aprobó la ley.", "الأكثر شيوعًا في الكلام"], ["impersonal con se", "Se dice que… / Se vive bien aquí.", "لما مفيش فاعل محدد"]]],
+["h", "المطابقة في pasiva refleja"],
+["p", "الفعل بيطابق المفعول مش الفاعل: «Se vende piso» (مفرد)، «Se venden pisos» (جمع). الغلط الشائع: «Se vende pisos»."],
+["p", "مع الشخص العاقل بنستخدم «a»: «Se vio a los ladrones» — أو الأفضل «Se vio a los ladrones salir»."],
+["h", "impersonal مع الأفعال اللي مش بتاخد مفعول"],
+["p", "«Aquí se trabaja mucho» — مفيش مفعول، فالفعل بيبقى مفرد دايماً. نفس الحاجة: «Se vive bien», «Se come temprano»."],
+["h", "بدائل أرقى في الكتابة"],
+["p", "في التقارير: «Se ha detectado un error» أحسن من «Alguien ha detectado un error». وفي الإعلانات: «Se busca camarero» هو الشكل المعتاد."],
+["p", "لما تحتاج تسمّي المسؤول، المبني للمجهول بـ «por» أنسب: «El informe fue revisado por el comité» — ده بيحمّل المسؤولية لجهة محددة."]
+],
+"ex": [
+{"q": "«الشقق للبيع» (جمع)", "opts": ["Se venden pisos.", "Se vende pisos.", "Se venden piso."], "a": 0, "why": "pasiva refleja: الفعل بيطابق المفعول (pisos) فيبقى venden."},
+{"q": "«هنا بيشتغلوا كتير»", "opts": ["Aquí se trabaja mucho.", "Aquí se trabajan mucho.", "Aquí se trabajan muchos."], "a": 0, "why": "impersonal مع فعل مش متعدي: مفرد دايماً."},
+{"q": "«التقرير اتراجع من الكوميتي»", "opts": ["El informe fue revisado por el comité.", "El informe se revisó por el comité.", "El informe fue revisar por el comité."], "a": 0, "why": "لما تسمي المسؤول: ser + participio + por."},
+{"q": "«اتقال إن الأسعار هتزيد»", "opts": ["Se dice que los precios subirán.", "Se dicen que los precios subirán.", "Se dice que los precios subir."], "a": 0, "why": "impersonal: se dice (مفرد) + جملة كاملة."},
+{"q": "«مطلوب جرسون» (إعلان)", "opts": ["Se busca camarero.", "Se buscan camarero.", "Se busca a camarero."], "a": 0, "why": "المفعول مفرد (camarero) فالفعل مفرد، ومن غير «a» في الإعلانات."}
+]
+},
+{
+"id": "es-c1-subjuntivo-temporal",
+"title": "subjuntivo في الزمن والغاية: antes de que, para que, en cuanto",
+"lv": "C1",
+"summary": "كل رابط بيشاور على حاجة لسه ما حصلتش بياخد subjuntivo. القاعدة واحدة، والتطبيق على عشر روابط.",
+"blocks": [
+["h", "الروابط اللي بتفرض subjuntivo"],
+["t", [["الرابط", "المعنى", "مثال"], ["antes de que", "قبل ما", "Antes de que llegues."], ["para que", "عشان", "Te lo digo para que lo sepas."], ["en cuanto", "بمجرد ما (مستقبل)", "En cuanto termine, te llamo."], ["hasta que", "لحد ما (مستقبل)", "Espera hasta que vuelva."], ["a menos que", "إلا إذا", "No voy a menos que insistas."], ["de modo que", "بطريقة إن", "Habla de modo que todos entiendan."]]],
+["h", "إمتى مش subjuntivo"],
+["p", "لو الرابط بيشاور على حاجة متكررة أو ماضية، بنرجع لـ indicative: «Siempre habla antes de que yo diga nada» (عادة)، «Cuando llegó, salimos» (ماضي)."],
+["p", "«cuando» مش دايماً subjunctive: «Cuando era niño…» ماضي، «Cuando llego a casa, ceno» عادة. subjunctive بس للمستقبل غير المؤكد: «Cuando llegues, avísame»."],
+["h", "para que + فاعل مختلف"],
+["p", "لو الفاعل واحد، بنستخدم «para + مصدر»: «Estudio para aprender». لو الفاعل مختلف: «Te lo explico para que lo entiendas». الغلط الشائع: «para que yo aprenda» لما تكون بتتكلم عن نفسك."],
+["h", "الفخ: en cuanto + indicative"],
+["p", "«En cuanto llega, se pone a trabajar» (عادة) صح. «En cuanto llegue, te aviso» (مستقبل) صح. الغلط إنك تخلط: «En cuanto llegue siempre…» — العادة بترجّعك لـ indicative."]
+],
+"ex": [
+{"q": "«هكلمك بمجرد ما أخلص»", "opts": ["Te llamo en cuanto termine.", "Te llamo en cuanto termino siempre.", "Te llamo en cuanto terminé."], "a": 0, "why": "en cuanto + مستقبل = subjuntivo."},
+{"q": "«بشرحلك عشان تفهم»", "opts": ["Te lo explico para que lo entiendas.", "Te lo explico para que lo entiendes.", "Te lo explico para que lo entenderás."], "a": 0, "why": "para que + فاعل مختلف + subjuntivo."},
+{"q": "«بذاكر عشان أتعلم» (نفس الفاعل)", "opts": ["Estudio para aprender.", "Estudio para que aprenda.", "Estudio para que yo aprenda."], "a": 0, "why": "فاعل واحد → para + مصدر."},
+{"q": "«استنى لحد ما أرجع»", "opts": ["Espera hasta que vuelva.", "Espera hasta que vuelvo.", "Espera hasta que volveré."], "a": 0, "why": "hasta que + مستقبل = subjuntivo."},
+{"q": "«لما كنت صغير…»", "opts": ["Cuando era niño, jugaba en la calle.", "Cuando fuera niño, jugaba en la calle.", "Cuando sea niño, jugaba en la calle."], "a": 0, "why": "الماضي المؤكد بياخد indicative."}
+]
+},
+{
+"id": "es-c1-verbos-preposicion",
+"title": "أفعال بتغيّر معناها بحرف الجر: contar con, depender de, insistir en",
+"lv": "C1",
+"summary": "حرف الجر مش تفصيلة — هو اللي بيحدد المعنى. الفرق بين «contar» و«contar con» هو الفرق بين «يعد» و«يعتمد على».",
+"blocks": [
+["h", "أفعال بحرف جر ثابت لازم تحفظها"],
+["t", [["الفعل", "المعنى", "مثال"], ["contar con", "يعتمد على / يملك", "Cuento con tu ayuda."], ["depender de", "يتوقف على", "Depende de ti."], ["insistir en", "يصر على", "Insiste en pagar."], ["consistir en", "يتمثل في", "Consiste en dos partes."], ["acostumbrarse a", "يتعوّد على", "Me acostumbré al ruido."], ["arrepentirse de", "يندم على", "Se arrepintió de decirlo."], ["preocuparse por", "يقلق على", "Se preocupa por sus padres."], ["darse cuenta de", "يلاحظ", "Me di cuenta del error."]]],
+["h", "أفعال بتاخد «de» + مصدر"],
+["p", "«dejar de» = يبطّل: «Dejé de fumar». «tratar de» = يحاول: «Trato de entenderlo». «acordarse de» = يفتكر: «Acuérdate de llamar»."],
+["p", "الفرق بين «tratar de» و«intentar»: الاتنين «يحاول»، لكن «tratar de» أكتر شيوعًا في الكلام."],
+["h", "الأفعال اللي بتغيّر معناها"],
+["t", [["الفعل", "بدون حرف جر", "مع حرف الجر"], ["contar", "يعد/يحكي", "contar con = يعتمد على"], ["quedar", "يفضل/يتفق", "quedar en = يتفق على"], ["pensar", "يفكر", "pensar en = يفكر في"], ["volver", "يرجع", "volverse = يبقى (تغيير)"]]],
+["p", "«Pienso que» + رأي، لكن «Pienso en» + حاجة: «Pienso en ti» (بفكر فيك) مش «Pienso que ti»."],
+["h", "قاعدة عملية"],
+["p", "لما تشك في حرف الجر، اسأل: الفعل ده بيفيد إيه؟ لو المعنى «يعتمد»، فـ «contar con». لو «يعد»، فـ «contar». الحرف بيغيّر المعنى، مش بيجمّله."]
+],
+"ex": [
+{"q": "«بعتمد عليك»", "opts": ["Cuento contigo.", "Cuento a ti.", "Cuento de ti."], "a": 0, "why": "contar con + ضمير: contigo."},
+{"q": "«بطّلت التدخين»", "opts": ["Dejé de fumar.", "Dejé fumar.", "Dejé a fumar."], "a": 0, "why": "dejar de + مصدر = يبطّل."},
+{"q": "«اتفقنا على الاجتماع يوم الجمعة»", "opts": ["Quedamos en reunirnos el viernes.", "Quedamos a reunirnos el viernes.", "Quedamos de reunirnos el viernes."], "a": 0, "why": "quedar en = يتفق على."},
+{"q": "«بفكر فيك»", "opts": ["Pienso en ti.", "Pienso que ti.", "Pienso de ti."], "a": 0, "why": "pensar en = يفكر في."},
+{"q": "«اتعودت على الجو»", "opts": ["Me acostumbré al clima.", "Me acostumbré del clima.", "Me acostumbré en el clima."], "a": 0, "why": "acostumbrarse a + اسم (a + el = al)."}
+]
+},
+{
+"id": "es-c1-condicionales",
+"title": "الشرط المتقدم: si + imperfecto, como si",
+"lv": "C1",
+"summary": "فيه ثلاث حالات للشرط، والفرق بينهم هو مدى إمكانية الحصول. الحالة التالتة (المستحيلة) هي اللي بيفرق فيها المستوى.",
+"blocks": [
+["h", "الحالات الثلاثة"],
+["t", [["النوع", "الشرط", "النتيجة", "مثال"], ["حقيقي", "si + مضارع", "مضارع/مستقبل", "Si llueve, no salimos."], ["غير محتمل", "si + imperfecto de subj.", "condicional", "Si lloviera, no saldríamos."], ["مستحيل في الماضي", "si + pluscuamperfecto de subj.", "condicional perfecto", "Si hubiera llovido, no habríamos salido."]]],
+["h", "como si + imperfecto"],
+["p", "«como si» بتقارن بحاجة مش حقيقية، فبتاخد subjuntivo دايماً: «Habla como si fuera el jefe» (كأنه المدير). لو المقارنة بالماضي: «como si hubiera sido»."],
+["p", "الغلط الشائع: «como si es el jefe» — غلط تمامًا، مهما كان السياق."],
+["h", "الفخ في الحالة التالتة"],
+["p", "لازم pluscuamperfecto de subjuntivo في الشرط، وcondicional perfecto في النتيجة: «Si hubiera sabido, habría venido». لو استخدمت «si tendría» ده غلط شائع جدًا في الإسباني."],
+["p", "في الكلام السريع ممكن تسمع «si habría sabido» — ده مقبول في بعض المناطق لكن مش فصحى، وكتير من المتحدثين بيعتبروه غلط."]
+],
+"ex": [
+{"q": "«لو كان معايا وقت، كنت سافرت»", "opts": ["Si tuviera tiempo, viajaría.", "Si tengo tiempo, viajaría.", "Si tendría tiempo, viajaría."], "a": 0, "why": "شرط غير محتمل: imperfecto de subjuntivo + condicional."},
+{"q": "«لو كنت عرفت، كنت جيت»", "opts": ["Si hubiera sabido, habría venido.", "Si habría sabido, habría venido.", "Si sabía, habría venido."], "a": 0, "why": "المستحيل في الماضي: pluscuamperfecto de subjuntivo + condicional perfecto."},
+{"q": "«بيتكلم كأنه المدير»", "opts": ["Habla como si fuera el jefe.", "Habla como si es el jefe.", "Habla como si será el jefe."], "a": 0, "why": "como si + imperfecto de subjuntivo دايماً."},
+{"q": "«لو نزل مطر، مش بنخرج» (عادة حقيقية)", "opts": ["Si llueve, no salimos.", "Si lloviera, no salimos.", "Si llueva, no salimos."], "a": 0, "why": "شرط حقيقي متكرر: si + مضارع."},
+{"q": "«كأنه كان موجود» (ماضي)", "opts": ["Como si hubiera estado allí.", "Como si había estado allí.", "Como si estuviera allí ayer."], "a": 0, "why": "المقارنة بالماضي: como si + pluscuamperfecto de subjuntivo."}
+]
+}
+]
