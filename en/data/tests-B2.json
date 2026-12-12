@@ -1,0 +1,20 @@
+{
+"lv": "B2",
+"qs": [
+{"t": "g", "q": "«If I ___ more time, I would learn another language.»", "opts": ["had", "have", "will have"], "why": "الشرط غير الحقيقي في الحاضر: if + past simple, would + مصدر."},
+{"t": "g", "q": "«The report ___ by the manager yesterday.»", "opts": ["was written", "wrote", "was wrote"], "why": "المبني للمجهول في الماضي: was + التصريف التالت (written)."},
+{"t": "g", "q": "«She suggested ___ the meeting until Monday.»", "opts": ["postponing", "to postpone", "postpone"], "why": "«suggest» بياخد فعل+ing: suggested postponing."},
+{"t": "g", "q": "«I am used to ___ up early.»", "opts": ["getting", "get", "got"], "why": "«be used to» + فعل+ing = متعوّد على."},
+{"t": "g", "q": "«He is the only person ___ answered all the questions.»", "opts": ["who", "which", "whose"], "why": "«who» للعاقل في الوصل."},
+{"t": "g", "q": "«By next June, we ___ the project.»", "opts": ["will have finished", "will finish", "have finished"], "why": "المستقبل التام: will have + التصريف التالت لحد وقت في المستقبل."},
+{"t": "v", "q": "«to meet a deadline» معناها إيه؟", "opts": ["تسلّم في الميعاد النهائي", "تأجل الميعاد", "تلغي الميعاد"], "why": "«meet a deadline» = تسلّم في الوقت المحدد، و«miss a deadline» = تفوّته."},
+{"t": "v", "q": "«The figures are misleading.» — misleading معناها إيه؟", "opts": ["مضللة", "دقيقة", "ناقصة"], "why": "«misleading» = بتدي انطباع غلط."},
+{"t": "v", "q": "«We need to ___ the costs before the launch.»", "opts": ["cut", "make", "do"], "why": "«cut costs» = يخفّض التكاليف (تعبير ثابت)."},
+{"t": "v", "q": "«He was reluctant to agree.» — reluctant معناها إيه؟", "opts": ["متردد/متحفظ", "متشوق", "متأكد"], "why": "«reluctant» = مش متحمس للموافقة."},
+{"t": "r", "q": "«Although sales rose, profits fell because costs doubled.» — ليه الأرباح قلت؟", "opts": ["التكاليف اتضاعفت", "المبيعات قلت", "الأسعار قلت"], "why": "«because costs doubled» = التكاليف بقت الضعف."},
+{"t": "r", "q": "«The study surveyed 400 people, but only 60 percent replied.» — كام واحد رد؟", "opts": ["٢٤٠", "٤٠٠", "٦٠"], "why": "٦٠٪ من ٤٠٠ = ٢٤٠."},
+{"t": "r", "q": "«Please note that the offer is valid until 30 April and cannot be extended.» — العرض بينتهي إمتى؟", "opts": ["٣٠ أبريل", "قابل للتمديد", "٣٠ مارس"], "why": "«valid until 30 April» و«cannot be extended» = مش هيتمدد."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-b2-1", "text": "The client expects the app next Monday, but we are two weeks behind.", "opts": ["The client expects the app next Monday, but we are two weeks behind.", "The client expects the app next Monday, but we are two days behind.", "The client expects the app next month, but we are two weeks behind."], "why": "«next Monday» و«two weeks behind»."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-b2-2", "text": "I can finish by the twenty-eighth if I get one more developer for a week.", "opts": ["I can finish by the twenty-eighth if I get one more developer for a week.", "I can finish by the eighteenth if I get one more developer for a week.", "I can finish by the twenty-eighth if I get two more developers for a week."], "why": "«the twenty-eighth» و«one more developer»."}
+]
+}

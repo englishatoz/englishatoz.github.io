@@ -1,0 +1,51 @@
+[
+{
+"id": "en-w-b2-report",
+"title": "اكتب تقرير قصير",
+"intro": "اكتب تقرير (١٠٠–١٥٠ كلمة) لمديرك عن تجربة أداة جديدة في الفريق: الخلفية، النتايج، والتوصية.",
+"lv": "B2",
+"model": [
+["Report: trial of the new scheduling tool. Background: for three weeks, the support team tested a scheduling tool to arrange shifts. Aim: to find out whether it reduces the time spent on planning. Findings: planning time fell from about four hours a week to one. Two team members reported confusion in the first week, which was solved by a short training session. No shift was missed during the trial. Recommendation: adopt the tool for the whole department from next month, with a thirty-minute training session for each team and a review after two months.", "تقرير: تجربة أداة الجدولة الجديدة. الخلفية: لمدة تلات أسابيع، فريق الدعم جرب أداة جدولة لترتيب الشيفتات. الهدف: معرفة إذا كانت بتقلل الوقت المصروف في التخطيط. النتايج: وقت التخطيط نزل من حوالي ٤ ساعات في الأسبوع لساعة. اتنين من الفريق قالوا إنهم اتلخبطوا في الأسبوع الأول، واتحلت بجلسة تدريب قصيرة. مفيش شيفت اتلغى خلال التجربة. التوصية: نعتمد الأداة للقسم كله من الشهر الجاي، بجلسة تدريب نص ساعة لكل فريق ومراجعة بعد شهرين."]
+],
+"checks": [
+"التقرير مقسم بعناوين: Background / Findings / Recommendation.",
+"في أرقام واضحة في النتايج (٤ ساعات → ساعة).",
+"ذكرت المشكلة واللي اتحل بيها، مش بس النجاح.",
+"التوصية محددة بموعد وخطوة متابعة.",
+"اللغة محايدة ومهنية، من غير مبالغة."
+]
+},
+{
+"id": "en-w-b2-formal-letter",
+"title": "اكتب خطاب رسمي",
+"intro": "اكتب خطاب (١٢٠–١٨٠ كلمة) لشركة تطالب بتعويض عن خدمة متأخرة، مع تواريخ وأرقام مرجعية.",
+"lv": "B2",
+"model": [
+["Dear Customer Relations Team, I am writing regarding order 44821, placed on 3 December and paid in full on the same day. The delivery was promised within five working days, but the item arrived on 27 December, three weeks late. During that period I called your support line four times and was given three different dates. The delay caused me to miss a work deadline, as the equipment was needed for a project that closed on 15 December. I am therefore requesting a partial refund of thirty percent of the order value, or a written explanation of what went wrong and how it will be prevented. I have attached the order confirmation and the delivery note. I look forward to your reply within fourteen days. Yours faithfully, Karim Mostafa.", "إلى فريق علاقات العملاء، بكتب بخصوص الطلب ٤٤٨٢١، اللي اتعمل في ٣ ديسمبر واتدفع بالكامل في نفس اليوم. التسليم كان موعود خلال خمس أيام عمل، بس الشحنة وصلت ٢٧ ديسمبر، متأخرة تلات أسابيع. خلال الفترة دي كلمت خط الدعم أربع مرات واتقالي تلات تواريخ مختلفة. التأخير خلاني أفوت موعد شغل، لأن الجهاز كان مطلوب لمشروع اتقفل في ١٥ ديسمبر. علشان كده بطلب استرداد جزئي ٣٠٪ من قيمة الطلب، أو توضيح مكتوب إيه اللي حصل وإزاي هيتجنبوه. مرفق تأكيد الطلب وإيصال التسليم. منتظر ردكم خلال أربعتاشر يوم. مع خالص التحيات، كريم مصطفى."]
+],
+"checks": [
+"ذكرت رقم الطلب والتواريخ بدقة.",
+"شرحت الأثر (فوات موعد شغل)، مش بس التأخير.",
+"الطلب محدد: ٣٠٪ أو توضيح مكتوب.",
+"ذكرت المرفقات.",
+"حددت مدة للرد (أربعتاشر يوم).",
+"نبرة رسمية بدون غضب."
+]
+},
+{
+"id": "en-w-b2-essay",
+"title": "اكتب مقال رأي",
+"intro": "اكتب مقال (١٥٠–٢٠٠ كلمة): «التعليم الجامعي لازم يبقى مجاني». خد موقف وادعمه بحجتين واعترض على حجة مضادة.",
+"lv": "B2",
+"model": [
+["Should university education be free? In my view, it should be free for the first degree, for two reasons. First, education is not only a private benefit; a country with more graduates has higher productivity, better health outcomes and lower crime. When the public gains, the public should pay. Second, fees keep talented students out. A young person from a poor family may be perfectly capable of becoming a doctor, but if the choice is between a loan and a job, many will choose the job. The strongest counter-argument is cost: free universities are expensive, and the money must come from somewhere. That is a fair point, but it is a question of priorities, not of principle. Governments already fund roads and defence, which benefit society indirectly. Education benefits it directly. For that reason, I believe the first degree should be free, while professional and postgraduate courses can reasonably be paid for by those who will earn more because of them.", "هل التعليم الجامعي لازم يبقى مجاني؟ في رأيي، لازم يكون مجاني للشهادة الأولى، لسببين. أولًا، التعليم مش فايدة فردية بس؛ بلد فيه خريجين أكتر بيبقى إنتاجه أعلى، وصحته أحسن، وجريمته أقل. ولما المجتمع بيكسب، المجتمع لازم يدفع. ثانيًا، المصاريف بتمنع طلبة موهوبين. شاب من عيلة فقيرة ممكن يبقى قادر تمامًا إنه يبقى دكتور، بس لو الاختيار بين قرض وشغل، كتير هيختاروا الشغل. أقوى حجة مضادة هي التكلفة: الجامعات المجانية مكلفة، والفلوس لازم تيجي من حتة. دي نقطة معقولة، بس هي مسألة أولويات مش مبدأ. الحكومات أصلًا بتموّل طرق ودفاع، والفايدة منهم غير مباشرة. التعليم فايدته مباشرة. علشان كده أعتقد إن الشهادة الأولى لازم تكون مجانية، والدراسات المهنية والعليا ممكن اللي هياخدوا منها دخل أعلى يدفعوا عنها."]
+],
+"checks": [
+"موقف واضح من أول سطرين.",
+"حجتين مختلفتين (فايدة عامة + عدالة).",
+"اعترضت على أقوى حجة مضادة ورديت عليها.",
+"روابط منطقية: First, Second, That is a fair point, For that reason.",
+"خاتمة فيها موقف محدد، مش تلخيص مكرر."
+]
+}
+]

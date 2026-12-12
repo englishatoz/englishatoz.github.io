@@ -1,0 +1,44 @@
+[
+{
+"id": "en-r-b2-ai",
+"title": "الذكاء الاصطناعي في الشغل",
+"intro": "نص تحليلي عن أثر أدوات الذكاء الاصطناعي على المكاتب. ركّز على الحجج والتحفظات.",
+"lv": "B2",
+"text": "Few technologies have entered offices as quickly as AI writing tools. Within two years, they moved from a curiosity to a normal part of daily work: drafting emails, summarising meetings, and turning rough notes into reports. The productivity gains are real but uneven. People who already write well use these tools to work faster; people who struggle to organise their thoughts often produce longer, less clear texts. A second concern is trust. When a document is generated, who is responsible for a mistake in it? Most companies have no clear answer yet. The sensible approach is neither to ban the tools nor to rely on them blindly, but to set simple rules: check every number, keep the final judgement human, and tell colleagues when a text was produced with help.",
+"gloss": [["a curiosity", "حاجة غريبة/للتجربة"], ["uneven", "غير متساوي"], ["blindly", "بدون تفكير"], ["judgement", "الحكم/التقييم"]],
+"qs": [
+{"q": "الفايدة في الإنتاجية بتوصفها إزاي؟", "opts": ["حقيقية بس غير متساوية", "وهمية", "متساوية للجميع"], "why": "«The productivity gains are real but uneven»."},
+{"q": "إيه المشكلة التانية اللي بيذكرها؟", "opts": ["الثقة والمسؤولية عن الأخطاء", "سعر الأدوات", "سرعة الإنترنت"], "why": "«A second concern is trust. … who is responsible for a mistake in it?»"},
+{"q": "الكاتب بيقترح إيه؟", "opts": ["قواعد بسيطة بدل المنع أو الاعتماد الأعمى", "منع الأدوات", "الاعتماد عليها بالكامل"], "why": "«neither to ban the tools nor to rely on them blindly, but to set simple rules»."},
+{"q": "«keep the final judgement human» معناها إيه؟", "opts": ["القرار النهائي يبقى لبني آدم", "الآلة تحكم", "مفيش حكم خالص"], "why": "«judgement» = الحكم/التقييم النهائي."}
+]
+},
+{
+"id": "en-r-b2-city",
+"title": "مدينة بلا سيارات",
+"intro": "تقرير عن تجربة مدينة قللت السيارات في المركز. لاحظ الأرقام والاعتراضات.",
+"lv": "B2",
+"text": "In 2019, the city centre of a mid-sized Spanish city was closed to private cars on weekdays. Shop owners protested loudly: they expected fewer customers and empty streets. Six years later, the numbers tell a different story. Foot traffic in the centre rose by about thirty percent, and small shops reported a modest increase in sales, although a few businesses near the edge of the zone did lose customers. Air pollution fell sharply, and the number of children walking to school alone doubled. The main lesson is about timing: the change was introduced in stages, with buses increased before the first street closed. Residents had an alternative before they lost the option they were used to.",
+"gloss": [["foot traffic", "حركة المشاة"], ["modest", "متواضع/بسيط"], ["in stages", "على مراحل"], ["alternative", "بديل"]],
+"qs": [
+{"q": "أصحاب المحلات كانوا متوقعين إيه؟", "opts": ["عملاء أقل وشوارع فاضية", "زيادة في المبيعات", "زحمة أكتر"], "why": "«they expected fewer customers and empty streets»."},
+{"q": "النتيجة الفعلية على حركة المشاة؟", "opts": ["زادت حوالي ٣٠٪", "قلت ٣٠٪", "مفيش تغيير"], "why": "«Foot traffic in the centre rose by about thirty percent»."},
+{"q": "الدرس الأساسي عن إيه؟", "opts": ["التوقيت والتنفيذ على مراحل", "الأسعار", "الطقس"], "why": "«The main lesson is about timing … introduced in stages»."},
+{"q": "ليه التنفيذ على مراحل مهم؟", "opts": ["الناس كان عندها بديل قبل ما تخسر الخيار القديم", "لأنه أرخص", "لأنه أسرع"], "why": "«Residents had an alternative before they lost the option they were used to»."}
+]
+},
+{
+"id": "en-r-b2-review",
+"title": "مراجعة كتاب",
+"intro": "مراجعة نقدية لكتاب عن العادات. لاحظ رأي الكاتب في الكتاب.",
+"lv": "B2",
+"text": "This book promises to explain why small habits matter more than big decisions, and for the first hundred pages it delivers. The argument is built on clear examples: a cycling team that improved one percent at a time, a hospital that reduced infections by changing one routine. The problem starts in the second half. Once the author moves from description to advice, the examples become repetitive and the advice obvious: sleep more, plan your day, keep a diary. None of it is wrong, but it is not new either. The book would have been stronger at half its length. Still, if you have never read anything about habits, it is a friendly and practical place to start; if you have, you will find little you did not already know.",
+"gloss": [["delivers", "بيوفي بوعده"], ["repetitive", "مكرر"], ["obvious", "بديهي"], ["at half its length", "بنص طوله"]],
+"qs": [
+{"q": "رأي الكاتب في المية صفحة الأولى؟", "opts": ["قوية ومقنعة", "ضعيفة", "مكررة"], "why": "«for the first hundred pages it delivers»."},
+{"q": "المشكلة بتبدأ إمتى؟", "opts": ["في النص التاني", "من الأول", "في آخر صفحة"], "why": "«The problem starts in the second half»."},
+{"q": "نصيحة المراجع لمين؟", "opts": ["اللي ما قراش حاجة عن العادات قبل كده", "اللي قرا كتير في الموضوع", "محدش"], "why": "«if you have never read anything about habits, it is a friendly and practical place to start»."},
+{"q": "«None of it is wrong, but it is not new either» معناها إيه؟", "opts": ["مش غلط بس مش جديد", "غلط وجديد", "جديد ومفيد جدًا"], "why": "«either» في النفي بتوازن الجملتين."}
+]
+}
+]

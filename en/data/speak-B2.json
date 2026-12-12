@@ -1,0 +1,122 @@
+[
+{
+"id": "en-s-b2-meeting",
+"title": "تدير اجتماع",
+"intro": "جمل تفتح بيها اجتماع، تدير الوقت، وتقفل بقرارات واضحة.",
+"lv": "B2",
+"phrases": [
+{"en": "Thanks for coming. We have three items on the agenda, so let us keep it to thirty minutes.", "ar": "شكرًا على حضوركم. عندنا تلات بنود في الأجندة، فخلينا نخلصهم في تلاتين دقيقة.", "tip": "«keep it to» = نلتزم بالمدة. بداية الاجتماع بحد زمني بتخليه أسرع."},
+{"en": "Could we park that point and come back to it at the end?", "ar": "نأجل النقطة دي ونرجع لها في الآخر؟", "tip": "«park a point» تعبير شغل شائع معناه تأجيل النقطة مؤقتًا."},
+{"en": "Let me make sure I have understood: we are delaying the launch by two weeks.", "ar": "خليني أتأكد إني فهمت: إحنا بنأجل الإطلاق أسبوعين.", "tip": "«Let me make sure I have understood» بتلخص وتتأكد من غير إحراج حد."},
+{"en": "Who is taking ownership of this action?", "ar": "مين المسؤول عن المهمة دي؟", "tip": "«take ownership» = يبقى مسؤول بالكامل، مش مجرد مشارك."},
+{"en": "Just to summarise, we agreed on three actions with dates.", "ar": "على سبيل الملخص، اتفقنا على تلات مهام بتواريخ.", "tip": "«Just to summarise» بتقفل الاجتماع بقرارات واضحة."},
+{"en": "I will circulate the notes this afternoon.", "ar": "هبعت الملاحظات بعد الضهر.", "tip": "«circulate» = يوزّع على الجميع."}
+],
+"tips": [
+"افتح الاجتماع بالهدف منه في جملة واحدة: «By the end of this call we need to decide X».",
+"اسأل عن الاعتراضات قبل الإغلاق: «Does anyone see a problem with that?»",
+"الملخص في الآخر أهم جزء: مين هيعمل إيه وإمتى."
+],
+"qs": [
+{"q": "«Let us park that point» معناها إيه؟", "opts": ["نأجلها ونرجع لها بعدين", "نلغيها خالص", "نتكلم فيها دلوقتي"], "why": "«park» هنا تأجيل مؤقت لحد ما نخلص الباقي."},
+{"q": "إزاي تتأكد إنك فهمت قرار بأدب؟", "opts": ["Let me make sure I have understood: …", "You said wrong.", "Repeat, I did not listen."], "why": "الصيغة المهنية: تلخص وتتأكد."},
+{"q": "«Who is taking ownership?» بيسأل عن إيه؟", "opts": ["مين المسؤول عن المهمة", "مين دفع الفلوس", "مين صاحب الشركة"], "why": "«ownership» = المسؤولية الكاملة عن التنفيذ."}
+]
+},
+{
+"id": "en-s-b2-disagree",
+"title": "تخالف رأي بلطف",
+"intro": "مخالفة الرأي في شغل من غير ما تخسر العلاقة: تعترف، توضح، وتقترح بديل.",
+"lv": "B2",
+"phrases": [
+{"en": "I see it slightly differently, and I will explain why.", "ar": "أنا شايفها مختلفة شوية، وهشرح ليه.", "tip": "«slightly differently» بتخفف حدة المخالفة."},
+{"en": "I am not convinced that this will solve the problem.", "ar": "مش مقتنع إن ده هيحل المشكلة.", "tip": "«I am not convinced» بتعترض على الفكرة، مش على الشخص."},
+{"en": "That said, you make a fair point about the cost.", "ar": "ومع كده، كلامك عن التكلفة معقول.", "tip": "«That said» = ومع ذلك. بتوازن الاعتراض."},
+{"en": "What if we tried a smaller test first?", "ar": "إيه رأيك لو جربنا اختبار أصغر الأول؟", "tip": "«What if we tried…» اقتراح بديل بصيغة سؤال."},
+{"en": "I would rather be honest now than fix it later.", "ar": "أفضل أكون صريح دلوقتي بدل ما نصلحها بعدين.", "tip": "«would rather … than …» = أفضل كذا عن كذا."},
+{"en": "Can we agree to disagree on this and move on?", "ar": "نتفق إننا مختلفين في دي ونكمل؟", "tip": "تعبير معتاد لإنهاء خلاف بدون حسم."}
+],
+"tips": [
+"قاعدة: اعترض على الفكرة، متعترضش على الشخص. «this will not work» مش «you are wrong».",
+"اسأل سؤال قبل ما تعترض: «What makes you think the cost will drop?»",
+"لو الخلاف كبير، اقترح تجربة صغيرة بدل مواجهة كاملة."
+],
+"qs": [
+{"q": "إزاي تعترض على فكرة بأدب؟", "opts": ["I am not convinced that this will work.", "This is a bad idea.", "You are wrong."], "why": "«I am not convinced» بتعترض على الفكرة بأدب."},
+{"q": "«That said, you make a fair point» معناها إيه؟", "opts": ["ومع كده، عندك نقطة معقولة", "كلامك غلط خالص", "أنا مش سامعك"], "why": "«That said» بتوازن الاعتراض بالاعتراف بنقطة صح."},
+{"q": "«I would rather be honest now than fix it later» معناها إيه؟", "opts": ["أفضل الصراحة دلوقتي عن الإصلاح بعدين", "أفضل أسكت", "الإصلاح أسهل"], "why": "«would rather X than Y» = أفضل X على Y."}
+]
+},
+{
+"id": "en-s-b2-interview",
+"title": "مقابلة عمل (B2)",
+"intro": "أسئلة المقابلة الصعبة: نقاط ضعفك، خلاف مع مدير، وليه إحنا.",
+"lv": "B2",
+"phrases": [
+{"en": "I would describe myself as someone who plans carefully but adapts quickly when things change.", "ar": "أوصف نفسي إني شخص بيخطط بعناية بس بيتأقلم بسرعة لما الأمور تتغير.", "tip": "«I would describe myself as» بداية قوية ومهنية عن نفسك."},
+{"en": "My main weakness is that I used to take on too much work alone.", "ar": "أكبر نقطة ضعف عندي إني كنت باخد شغل أكتر من اللازم لوحدي.", "tip": "«used to» = في الماضي. وتكمل بإيه اللي عملته: «so I started asking for help earlier»."},
+{"en": "In that situation, I told my manager directly and we agreed on a new plan.", "ar": "في الموقف ده، كلمت مديري مباشرة واتفقنا على خطة جديدة.", "tip": "استخدم STAR: الموقف، المهمة، الإجراء، النتيجة."},
+{"en": "I am interested in this role because it combines analysis with client contact.", "ar": "مهتم بالوظيفة دي لأنها بتجمع بين التحليل والتواصل مع العملاء.", "tip": "«combines X with Y» = بتجمع بين."},
+{"en": "Where do you see the team in two years?", "ar": "شايف الفريق بعد سنتين فين؟", "tip": "سؤال بيوريهم إنك بتفكر في المدى الطويل."},
+{"en": "Do you have any questions for us?", "ar": "عندك أي أسئلة لنا؟", "tip": "جاوب دايماً بسؤال: «How is success measured in this role?»"}
+],
+"tips": [
+"استخدم أرقام في إجاباتك: «we cut the waiting time from ten minutes to four».",
+"لما تسأل عن نقاط الضعف، اختار ضعف حقيقي + الخطوة اللي عملتها.",
+"جهّز سؤالين للشركة: عن الفريق، وعن طريقة قياس النجاح."
+],
+"qs": [
+{"q": "إزاي تصف نفسك بشكل مهني؟", "opts": ["I would describe myself as someone who…", "I am very good man.", "My friends say I am nice."], "why": "الصيغة المهنية: I would describe myself as someone who + صفة + شرح."},
+{"q": "«My main weakness is that I used to take on too much work alone» — إيه اللي اتعلمه؟", "opts": ["يطلب مساعدة بدري", "يشتغل لوحده أكتر", "يشتغل وقت أقل"], "why": "«used to» بتوضح إنها عادة قديمة، والتحسن بييجي بعدها."},
+{"q": "«How is success measured in this role?» بيسأل عن إيه؟", "opts": ["إزاي بيقيسوا النجاح في الوظيفة", "المرتب كام", "مدة الإجازة"], "why": "«measured» = بيتقاس/بيتحدد، وسؤال ذكي في المقابلة."}
+]
+},
+{
+"id": "en-s-b2-negotiate",
+"title": "تتفاوض على مرتب أو عقد",
+"intro": "تفاوض مهني: تعرض وضعك، تسأل، وتطلب زيادة بمنطق.",
+"lv": "B2",
+"phrases": [
+{"en": "Based on my experience and the results I delivered last year, I would like to discuss my salary.", "ar": "بناءً على خبرتي والنتايج اللي حققتها السنة اللي فاتت، عايز نتكلم في المرتب.", "tip": "«Based on» + حقائق، مش مشاعر."},
+{"en": "The market rate for this role is between twenty and twenty-five thousand.", "ar": "سعر السوق للوظيفة دي بين عشرين وخمسة وعشرين ألف.", "tip": "«market rate» = سعر السوق. لازم يكون عندك مصدر أو تقدير معقول."},
+{"en": "I am looking for twenty-three thousand, which is in line with my responsibilities.", "ar": "بستهدف تلاتة وعشرين ألف، وده متوافق مع مسؤولياتي.", "tip": "«in line with» = متوافق مع."},
+{"en": "Is there flexibility on the benefits if the base salary is fixed?", "ar": "فيه مرونة في المزايا لو المرتب الأساسي ثابت؟", "tip": "«flexibility» = مرونة. سؤال ذكي لما المرتب ثابت."},
+{"en": "I would like to think about it and come back to you tomorrow.", "ar": "عايز أفكر فيها وأرجعلك بكرة.", "tip": "وقت التفكير حقك، ومش ضعف."},
+{"en": "Thank you for being open about this.", "ar": "شكرًا إنك كنت منفتح في الموضوع ده.", "tip": "إنهاء إيجابي بيحافظ على العلاقة."}
+],
+"tips": [
+"اطلب رقم واحد محدد، مش نطاق واسع.",
+"اسند طلبك لنتايج: «I reduced costs by fifteen percent».",
+"متقولش رقمك الحالي إلا لو لازم؛ قول «I am looking for»."
+],
+"qs": [
+{"q": "إزاي تعرض طلب مرتب بشكل مهني؟", "opts": ["Based on my results, I would like to discuss my salary.", "I want more money.", "Pay me more or I leave."], "why": "«Based on my results» بيسند الطلب لحقائق."},
+{"q": "«in line with my responsibilities» معناها إيه؟", "opts": ["متوافق مع مسؤولياتي", "أعلى من مسؤولياتي", "أقل من مسؤولياتي"], "why": "«in line with» = متوافق/مناسب لـ."},
+{"q": "لو المرتب الأساسي ثابت، تسأل عن إيه؟", "opts": ["المرونة في المزايا", "تغيير الشركة", "تقليل المسؤوليات"], "why": "«Is there flexibility on the benefits…» سؤال ذكي في التفاوض."}
+]
+},
+{
+"id": "en-s-b2-present",
+"title": "تعرض فكرة",
+"intro": "عرض قصير لفكرة على فريق أو مدير: المشكلة، الحل، الفايدة، والخطوة الجاية.",
+"lv": "B2",
+"phrases": [
+{"en": "The problem we keep hearing is that customers cannot find the return policy.", "ar": "المشكلة اللي بنسمعها باستمرار إن العملاء مش لاقيين سياسة الاسترجاع.", "tip": "«we keep hearing» = بنسمعها بشكل متكرر."},
+{"en": "My proposal is simple: one page that answers the five most common questions.", "ar": "اقتراحي بسيط: صفحة واحدة ترد على أشهر خمس أسئلة.", "tip": "«My proposal is simple» بتخلي الفكرة سهلة المتابعة."},
+{"en": "The expected benefit is fewer support calls and faster returns.", "ar": "الفايدة المتوقعة أقل مكالمات دعم واسترجاع أسرع.", "tip": "«expected benefit» = الفايدة المتوقعة."},
+{"en": "It would take about two weeks and would not need new tools.", "ar": "هياخد حوالي أسبوعين ومش محتاج أدوات جديدة.", "tip": "التكلفة والوقت في جملة واحدة = احترام لوقت المستمع."},
+{"en": "What would you need from me to move this forward?", "ar": "محتاج مني إيه عشان نمشي في الموضوع ده؟", "tip": "«move forward» = نكمل/نتقدم. سؤال بيحوّل الفكرة لفعل."},
+{"en": "Shall I prepare a short document for the next meeting?", "ar": "أجهّز مستند قصير للاجتماع الجاي؟", "tip": "«Shall I…» عرض واضح للخطوة الجاية."}
+],
+"tips": [
+"اعرض المشكلة قبل الحل — الناس بتقتنع بالمشكلة الأول.",
+"قول التكلفة والوقت بصراحة؛ الفكرة من غير تكلفة بتبان غير جدية.",
+"اقفل بطلب واضح: موافقة، وقت، أو خطوة جاية."
+],
+"qs": [
+{"q": "إزاي تبدأ عرض فكرة؟", "opts": ["The problem we keep hearing is…", "I have a great idea.", "Listen to me."], "why": "البداية بالمشكلة بتخلي الحل مقنع."},
+{"q": "«The expected benefit is fewer support calls» معناها إيه؟", "opts": ["الفايدة المتوقعة أقل مكالمات دعم", "المشكلة في الدعم", "الدعم هيزيد"], "why": "«benefit» = فايدة، و«fewer» = أقل عدد."},
+{"q": "«What would you need from me to move this forward?» بيسأل عن إيه؟", "opts": ["إيه المطلوب منه عشان الفكرة تكمل", "ليه الفكرة وحشة", "مين صاحب الفكرة"], "why": "«move forward» = نكمل، والسؤال عن الخطوة الجاية."}
+]
+}
+]
