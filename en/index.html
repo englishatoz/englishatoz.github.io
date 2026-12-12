@@ -7,7 +7,7 @@
 .icon-btn.acc,.icon-btn.spd{font-size:12px;font-weight:700;min-width:46px;padding:0 8px}
 .star{border:0;background:transparent;color:var(--line);font-size:19px;line-height:1;cursor:pointer;padding:0 6px;margin-inline-start:auto}
 .star.on{color:#f0b400}
-</style>
+.ytwrap{position:relative;display:block}</style>
 <script src="/assets/js/theme.js"></script>
 <script src="/assets/js/site.js"></script>
 <script src="/assets/js/progress.js"></script></head>
@@ -51,7 +51,7 @@ function play(id,text,btn,rate){
   a.addEventListener('error',fallback);
   var p=a.play();if(p&&p.catch)p.catch(function(){if(cur===a&&a.error)fallback();else off()});
 }
-document.addEventListener('click',function(e){var y=e.target.closest('[data-yt]');if(y){var id=y.getAttribute('data-yt');y.outerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="فيديو الدرس" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';return}});
+document.addEventListener('click',function(e){var y=e.target.closest('[data-yt]');if(y){var id=y.getAttribute('data-yt');var w=document.createElement('div');w.className='ytwrap';y.parentNode.insertBefore(w,y);w.appendChild(y);var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title='فيديو الدرس';f.setAttribute('allow','autoplay; encrypted-media; picture-in-picture; fullscreen');f.allowFullscreen=true;f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;opacity:0;transition:opacity .2s';f.addEventListener('load',function(){f.style.opacity=1;y.style.visibility='hidden'});w.appendChild(f);return}});
 document.addEventListener('click',function(e){var b=e.target.closest('[data-audio]');if(!b)return;play(b.getAttribute('data-audio'),b.getAttribute('data-text'),b,+b.getAttribute('data-rate')||1)});
 document.addEventListener('click',function(e){
   var a=e.target.closest('[data-accent]');
@@ -605,7 +605,7 @@ function route(){
   var a=parts[0],b=parts[1];
   if(a==='home')r=pages.home();else if(a==='map')r=pages.map();else if(a==='test')r=pages.test();
   else if(a==='abc')r=pages.abc();else if(a==='vocab')r=pages.vocab();else if(a==='gram')r=pages.gram();
-  else if(a==='l')r=pages.letter(b);else if(a==='t')r=pages.topic(b);else if(a==='g')r=pages.grammar(b);else if(a==='lv')r=pages.level(b);else if(a==='w')r=pages.words(b);else if(a==='search')r=pages.search(decodeURIComponent(b||''));
+  else if(a==='l')r=pages.letter(b);else if(a==='t')r=pages.topic(b);else if(a==='g')r=pages.grammar(b);else if(a==='lv')r=pages.level(b);else if(a==='w')r=pages.words(b);else if(a==='search')r=pages.search(decodeURIComponent(b||''));else if(a==='search')r=pages.search(decodeURIComponent(b||''));
   else if(a==='listen')r=b?pages.listenItem(b):pages.listen();
   else if(a==='speak')r=b?pages.speakItem(b):pages.speak();
   else if(a==='read')r=b?pages.readItem(b):pages.read();
