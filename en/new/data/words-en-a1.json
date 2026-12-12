@@ -8213,8 +8213,218 @@
   {
    "id": "a1-numeri2",
    "title": "أرقام وكَمّيات A1",
-   "desc": "كلمات العدد.",
+   "desc": "الأرقام من صفر لعشرين وكلمات العدد.",
    "words": [
+    {
+     "es": "zero",
+     "pron": "زيرو",
+     "pos": "عدد",
+     "ar": "صفر (0)",
+     "ex": "It is zero degrees today.",
+     "exar": "الجو صفر النهاردة.",
+     "a": "zero",
+     "s": "it-is-zero-degrees-today"
+    },
+    {
+     "es": "one",
+     "pron": "وَن",
+     "pos": "عدد",
+     "ar": "واحد (1)",
+     "ex": "I have one brother.",
+     "exar": "عندي أخ واحد.",
+     "a": "one",
+     "s": "i-have-one-brother"
+    },
+    {
+     "es": "two",
+     "pron": "تو",
+     "pos": "عدد",
+     "ar": "اتنين (2)",
+     "ex": "I have two sisters.",
+     "exar": "عندي أختين.",
+     "a": "two",
+     "s": "i-have-two-sisters"
+    },
+    {
+     "es": "three",
+     "pron": "ثري",
+     "pos": "عدد",
+     "ar": "تلاتة (3)",
+     "ex": "Three cats are here.",
+     "exar": "في تلات قطط هنا.",
+     "a": "three",
+     "s": "three-cats-are-here"
+    },
+    {
+     "es": "four",
+     "pron": "فور",
+     "pos": "عدد",
+     "ar": "أربعة (4)",
+     "ex": "Four people came.",
+     "exar": "جه أربعة.",
+     "a": "four",
+     "s": "four-people-came"
+    },
+    {
+     "es": "five",
+     "pron": "فايف",
+     "pos": "عدد",
+     "ar": "خمسة (5)",
+     "ex": "Give me five minutes.",
+     "exar": "اديني خمس دقايق.",
+     "a": "five",
+     "s": "give-me-five-minutes"
+    },
+    {
+     "es": "six",
+     "pron": "سيكس",
+     "pos": "عدد",
+     "ar": "ستة (6)",
+     "ex": "Six eggs, please.",
+     "exar": "ست بيضات لو سمحت.",
+     "a": "six",
+     "s": "six-eggs,-please"
+    },
+    {
+     "es": "seven",
+     "pron": "سيفِن",
+     "pos": "عدد",
+     "ar": "سبعة (7)",
+     "ex": "Seven days in a week.",
+     "exar": "الأسبوع سبع أيام.",
+     "a": "seven",
+     "s": "seven-days-in-a-week"
+    },
+    {
+     "es": "eight",
+     "pron": "إيت",
+     "pos": "عدد",
+     "ar": "تمانية (8)",
+     "ex": "We start at eight.",
+     "exar": "بنبدأ الساعة تمانية.",
+     "a": "eight",
+     "s": "we-start-at-eight"
+    },
+    {
+     "es": "nine",
+     "pron": "ناين",
+     "pos": "عدد",
+     "ar": "تسعة (9)",
+     "ex": "Nine books are on the table.",
+     "exar": "في تسع كتب على الترابيزة.",
+     "a": "nine",
+     "s": "nine-books-are-on-the-table"
+    },
+    {
+     "es": "ten",
+     "pron": "تِن",
+     "pos": "عدد",
+     "ar": "عشرة (10)",
+     "ex": "Ten pounds, please.",
+     "exar": "عشرة جنيه لو سمحت.",
+     "a": "ten",
+     "s": "ten-pounds,-please"
+    },
+    {
+     "es": "eleven",
+     "pron": "إليفِن",
+     "pos": "عدد",
+     "ar": "حداشر (11)",
+     "ex": "Eleven boys play here.",
+     "exar": "حداشر ولد بيلعبوا هنا.",
+     "a": "eleven",
+     "s": "eleven-boys-play-here"
+    },
+    {
+     "es": "twelve",
+     "pron": "تويلف",
+     "pos": "عدد",
+     "ar": "اتناشر (12)",
+     "ex": "Twelve months in a year.",
+     "exar": "السنة اتناشر شهر.",
+     "a": "twelve",
+     "s": "twelve-months-in-a-year"
+    },
+    {
+     "es": "thirteen",
+     "pron": "ثيرتين",
+     "pos": "عدد",
+     "ar": "تلتاشر (13)",
+     "ex": "She is thirteen years old.",
+     "exar": "عندها تلتاشر سنة.",
+     "a": "thirteen",
+     "s": "she-is-thirteen-years-old"
+    },
+    {
+     "es": "fourteen",
+     "pron": "فورتين",
+     "pos": "عدد",
+     "ar": "أربعتاشر (14)",
+     "ex": "Fourteen chairs are ready.",
+     "exar": "أربعتاشر كرسي جاهزين.",
+     "a": "fourteen",
+     "s": "fourteen-chairs-are-ready"
+    },
+    {
+     "es": "fifteen",
+     "pron": "فيفتين",
+     "pos": "عدد",
+     "ar": "خمستاشر (15)",
+     "ex": "Fifteen minutes is enough.",
+     "exar": "خمستاشر دقيقة كفاية.",
+     "a": "fifteen",
+     "s": "fifteen-minutes-is-enough"
+    },
+    {
+     "es": "sixteen",
+     "pron": "سيكستين",
+     "pos": "عدد",
+     "ar": "ستاشر (16)",
+     "ex": "Sixteen students passed.",
+     "exar": "ستاشر طالب نجحوا.",
+     "a": "sixteen",
+     "s": "sixteen-students-passed"
+    },
+    {
+     "es": "seventeen",
+     "pron": "سيفنتين",
+     "pos": "عدد",
+     "ar": "سبعتاشر (17)",
+     "ex": "Seventeen cars are outside.",
+     "exar": "في سبعتاشر عربية بره.",
+     "a": "seventeen",
+     "s": "seventeen-cars-are-outside"
+    },
+    {
+     "es": "eighteen",
+     "pron": "إيتين",
+     "pos": "عدد",
+     "ar": "تمنتاشر (18)",
+     "ex": "He is eighteen now.",
+     "exar": "هو عنده تمنتاشر دلوقتي.",
+     "a": "eighteen",
+     "s": "he-is-eighteen-now"
+    },
+    {
+     "es": "nineteen",
+     "pron": "ناينتين",
+     "pos": "عدد",
+     "ar": "تسعتاشر (19)",
+     "ex": "Nineteen people work here.",
+     "exar": "تسعتاشر واحد بيشتغلوا هنا.",
+     "a": "nineteen",
+     "s": "nineteen-people-work-here"
+    },
+    {
+     "es": "twenty",
+     "pron": "توينتي",
+     "pos": "عدد",
+     "ar": "عشرين (20)",
+     "ex": "Twenty pounds is too much.",
+     "exar": "عشرين جنيه كتير.",
+     "a": "twenty",
+     "s": "twenty-pounds-is-too-much"
+    },
     {
      "es": "thousand",
      "pron": "ثاوزِند",

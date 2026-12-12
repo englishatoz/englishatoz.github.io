@@ -155,7 +155,7 @@
     {
      "es": "outline",
      "pos": "اسم",
-     "ar": "مخطط (خطوط عريضة)",
+     "ar": "ملخّط (إطار)",
      "ex": "Write an outline before the essay.",
      "a": "outline",
      "s": "write-an-outline-before-the-essay",
@@ -4811,7 +4811,7 @@
     },
     {
      "es": "promulgate",
-     "pron": "پرومَلجيت",
+     "pron": "پرومَلگيت",
      "pos": "فعل",
      "ar": "يصدر قانونًا",
      "ex": "They promulgated the rules quietly.",
@@ -4821,7 +4821,7 @@
     },
     {
      "es": "abrogate",
-     "pron": "أبرُجيت",
+     "pron": "أبرُگيت",
      "pos": "فعل",
      "ar": "يلغي",
      "ex": "The clause was abrogated.",
@@ -5008,7 +5008,7 @@
     },
     {
      "es": "jargon",
-     "pron": "جارجِن",
+     "pron": "جارگِن",
      "pos": "اسم",
      "ar": "مصطلحات مهنية",
      "ex": "The jargon hides the point.",
@@ -5185,7 +5185,7 @@
     },
     {
      "es": "angst",
-     "pron": "آنجست",
+     "pron": "آنگست",
      "pos": "اسم",
      "ar": "قلق وجودي",
      "ex": "Teenage angst is normal.",
@@ -5225,7 +5225,7 @@
     },
     {
      "es": "grief",
-     "pron": "جريف",
+     "pron": "گريف",
      "pos": "اسم",
      "ar": "حزن الفقد",
      "ex": "Grief comes in waves.",
@@ -5332,7 +5332,7 @@
     },
     {
      "es": "rugged",
-     "pron": "رَجِد",
+     "pron": "رَگِد",
      "pos": "صفة",
      "ar": "وعر",
      "ex": "The coast is rugged.",
@@ -5499,7 +5499,7 @@
    "words": [
     {
      "es": "gourmet",
-     "pron": "جورميه",
+     "pron": "گورميه",
      "pos": "صفة",
      "ar": "رفيع المستوى",
      "ex": "The gourmet menu is short.",
@@ -5529,7 +5529,7 @@
     },
     {
      "es": "tangy",
-     "pron": "تانجي",
+     "pron": "تانگي",
      "pos": "صفة",
      "ar": "لاذع الطعم",
      "ex": "The sauce tastes tangy.",
@@ -5609,7 +5609,7 @@
     },
     {
      "es": "garnish",
-     "pron": "جارنِش",
+     "pron": "گارنِش",
      "pos": "اسم",
      "ar": "زينة الطبق",
      "ex": "The garnish is parsley.",
@@ -5629,7 +5629,7 @@
     },
     {
      "es": "glaze",
-     "pron": "جليز",
+     "pron": "گليز",
      "pos": "اسم",
      "ar": "طبقة لامعة",
      "ex": "A sugar glaze covers the cake.",
@@ -5716,7 +5716,7 @@
     },
     {
      "es": "gregarious",
-     "pron": "جرِجاريَس",
+     "pron": "گرِگاريَس",
      "pos": "صفة",
      "ar": "اجتماعي",
      "ex": "A gregarious neighbour helped.",
@@ -5806,7 +5806,7 @@
     },
     {
      "es": "pragmatic",
-     "pron": "پراجماتِك",
+     "pron": "پراگماتِك",
      "pos": "صفة",
      "ar": "عملي",
      "ex": "A pragmatic choice saved money.",
@@ -5963,7 +5963,7 @@
     },
     {
      "es": "exacerbate",
-     "pron": "إجزاسِربيت",
+     "pron": "إگزاسِربيت",
      "pos": "فعل",
      "ar": "يفاقم",
      "ex": "Silence exacerbates the problem.",
@@ -5983,7 +5983,7 @@
     },
     {
      "es": "mitigate",
-     "pron": "مِتِجيت",
+     "pron": "مِتِگيت",
      "pos": "فعل",
      "ar": "يحدّ من",
      "ex": "Planting mitigates erosion.",
@@ -6003,7 +6003,7 @@
     },
     {
      "es": "stagnate",
-     "pron": "ستاجنيت",
+     "pron": "ستاگنيت",
      "pos": "فعل",
      "ar": "يركد",
      "ex": "Wages stagnated for years.",
@@ -6367,7 +6367,7 @@
     },
     {
      "es": "gradual",
-     "pron": "جراجُوَل",
+     "pron": "گراجُوَل",
      "pos": "صفة",
      "ar": "تدريجي",
      "ex": "A gradual recovery followed.",
@@ -6534,7 +6534,7 @@
     },
     {
      "es": "prerogative",
-     "pron": "پرِروجَتِڤ",
+     "pron": "پرِروگَتِڤ",
      "pos": "اسم",
      "ar": "حق خاص",
      "ex": "That is the manager's prerogative.",
@@ -6564,7 +6564,7 @@
     },
     {
      "es": "delegate",
-     "pron": "دِلِجيت",
+     "pron": "دِلِگيت",
      "pos": "فعل",
      "ar": "يفوّض",
      "ex": "Delegate the small decisions.",
@@ -6611,7 +6611,7 @@
     },
     {
      "es": "embargo",
-     "pron": "إمبارجو",
+     "pron": "إمبارگو",
      "pos": "اسم",
      "ar": "حظر نشر",
      "ex": "The embargo lifts at noon.",
@@ -6955,7 +6955,7 @@
     },
     {
      "es": "antagonism",
-     "pron": "أنتاجونِزَم",
+     "pron": "أنتاگونِزَم",
      "pos": "اسم",
      "ar": "تنافر",
      "ex": "Antagonism between teams hurt output.",
@@ -7122,7 +7122,7 @@
    "words": [
     {
      "es": "avant-garde",
-     "pron": "آڤانت جارد",
+     "pron": "آڤانت گارد",
      "pos": "صفة",
      "ar": "طليعي",
      "ex": "The avant-garde show divided critics.",
@@ -7152,7 +7152,7 @@
     },
     {
      "es": "grotesque",
-     "pron": "جروتِسك",
+     "pron": "گروتِسك",
      "pos": "صفة",
      "ar": "مشوّه",
      "ex": "Grotesque masks hung above.",
@@ -7202,7 +7202,7 @@
     },
     {
      "es": "figurative",
-     "pron": "فِجيُرَتِڤ",
+     "pron": "فِگيُرَتِڤ",
      "pos": "صفة",
      "ar": "تشخيصي",
      "ex": "Figurative work sells faster.",
@@ -7349,7 +7349,7 @@
     },
     {
      "es": "malignant",
-     "pron": "مَلِجنَنت",
+     "pron": "مَلِگنَنت",
      "pos": "صفة",
      "ar": "خبيث",
      "ex": "Malignant cells spread fast.",
@@ -7489,7 +7489,7 @@
     },
     {
      "es": "prognosis",
-     "pron": "پرُجنوسِس",
+     "pron": "پرُگنوسِس",
      "pos": "اسم",
      "ar": "توقع الشفاء",
      "ex": "The prognosis is good.",
@@ -7526,7 +7526,7 @@
    "words": [
     {
      "es": "frugal",
-     "pron": "فروجَل",
+     "pron": "فروگَل",
      "pos": "صفة",
      "ar": "مقتصد",
      "ex": "A frugal habit saved them.",
@@ -7536,7 +7536,7 @@
     },
     {
      "es": "extravagant",
-     "pron": "إكسترَاڤَجَنت",
+     "pron": "إكسترَاڤَگَنت",
      "pos": "صفة",
      "ar": "مُسرف",
      "ex": "An extravagant purchase hurt them.",
@@ -7556,7 +7556,7 @@
     },
     {
      "es": "exorbitant",
-     "pron": "إجزوربِتَنت",
+     "pron": "إگزوربِتَنت",
      "pos": "صفة",
      "ar": "باهظ",
      "ex": "Exorbitant fees deter buyers.",
@@ -7566,7 +7566,7 @@
     },
     {
      "es": "meagre",
-     "pron": "ميجَر",
+     "pron": "ميگَر",
      "pos": "صفة",
      "ar": "هزيل",
      "ex": "A meagre pension covers little.",
@@ -7733,7 +7733,7 @@
     },
     {
      "es": "pedagogy",
-     "pron": "پِداجوجي",
+     "pron": "پِداگوجي",
      "pos": "اسم",
      "ar": "علم التدريس",
      "ex": "Pedagogy shifted to discussion.",
@@ -7870,7 +7870,7 @@
     },
     {
      "es": "integrate",
-     "pron": "إنتِجريت",
+     "pron": "إنتِگريت",
      "pos": "فعل",
      "ar": "يدمج",
      "ex": "Schools integrate newcomers.",
@@ -7910,7 +7910,7 @@
     },
     {
      "es": "stigma",
-     "pron": "ستِجمَ",
+     "pron": "ستِگمَ",
      "pos": "اسم",
      "ar": "وصمة",
      "ex": "Stigma delays treatment.",
@@ -8017,7 +8017,7 @@
     },
     {
      "es": "negligible",
-     "pron": "نِجلِجِبَل",
+     "pron": "نِگلِجِبَل",
      "pos": "صفة",
      "ar": "ضئيل جدًا",
      "ex": "The effect is negligible.",
@@ -8107,7 +8107,7 @@
     },
     {
      "es": "magnitude",
-     "pron": "ماجنِتيود",
+     "pron": "ماگنِتيود",
      "pos": "اسم",
      "ar": "مقدار",
      "ex": "The magnitude of the error matters.",
@@ -8144,7 +8144,7 @@
    "words": [
     {
      "es": "litigation",
-     "pron": "لِتِجيشِن",
+     "pron": "لِتِگيشِن",
      "pos": "اسم",
      "ar": "تقاضٍ",
      "ex": "Litigation lasted three years.",
@@ -8184,7 +8184,7 @@
     },
     {
      "es": "negligence",
-     "pron": "نِجلِجِنس",
+     "pron": "نِگلِجِنس",
      "pos": "اسم",
      "ar": "إهمال",
      "ex": "Negligence was proved.",
@@ -8558,7 +8558,7 @@
     },
     {
      "es": "oligarchy",
-     "pron": "ألِجاركي",
+     "pron": "ألِگاركي",
      "pos": "اسم",
      "ar": "حكم القلة",
      "ex": "An oligarchy controls the ports.",
@@ -8665,7 +8665,7 @@
    "words": [
     {
      "es": "mitigation",
-     "pron": "مِتِجيشِن",
+     "pron": "مِتِگيشِن",
      "pos": "اسم",
      "ar": "تخفيف",
      "ex": "Mitigation costs less than repair.",
@@ -8715,7 +8715,7 @@
     },
     {
      "es": "degradation",
-     "pron": "دِجرِديشِن",
+     "pron": "دِگرِديشِن",
      "pos": "اسم",
      "ar": "تدهور بيئي",
      "ex": "Soil degradation spreads.",
@@ -8785,7 +8785,7 @@
     },
     {
      "es": "biodegradable",
-     "pron": "بايُدِجرِيدَبَل",
+     "pron": "بايُدِگرِيدَبَل",
      "pos": "صفة",
      "ar": "قابل للتحلل",
      "ex": "Biodegradable packaging costs more.",
@@ -8902,7 +8902,7 @@
     },
     {
      "es": "regression",
-     "pron": "رِجرِشِن",
+     "pron": "رِگرِشِن",
      "pos": "اسم",
      "ar": "خطأ رجعي",
      "ex": "A regression broke the form.",
@@ -8912,7 +8912,7 @@
     },
     {
      "es": "debug",
-     "pron": "ديبَج",
+     "pron": "ديبَگ",
      "pos": "فعل",
      "ar": "يصلح أخطاء",
      "ex": "Debug it before release.",
@@ -9029,7 +9029,7 @@
     },
     {
      "es": "deglaze",
-     "pron": "ديجليز",
+     "pron": "ديگليز",
      "pos": "فعل",
      "ar": "يفك تحمير المقلاة",
      "ex": "Deglaze the pan with stock.",
@@ -9206,7 +9206,7 @@
     },
     {
      "es": "pilgrimage",
-     "pron": "پِلجرِمِج",
+     "pron": "پِلگرِمِج",
      "pos": "اسم",
      "ar": "رحلة حج",
      "ex": "The pilgrimage draws millions.",
@@ -9263,7 +9263,7 @@
     },
     {
      "es": "guardianship",
-     "pron": "جارديَنشِپ",
+     "pron": "گارديَنشِپ",
      "pos": "اسم",
      "ar": "وصاية",
      "ex": "Guardianship passed to an aunt.",
@@ -9363,7 +9363,7 @@
     },
     {
      "es": "consanguinity",
-     "pron": "كونسانجِنِتي",
+     "pron": "كونسانگِنِتي",
      "pos": "اسم",
      "ar": "نسب دم",
      "ex": "Consanguinity affects inheritance.",
@@ -9520,7 +9520,7 @@
     },
     {
      "es": "ambiguity",
-     "pron": "أمبيجيُوِتي",
+     "pron": "أمبيگيُوِتي",
      "pos": "اسم",
      "ar": "غموض",
      "ex": "Ambiguity caused the dispute.",
@@ -9567,7 +9567,7 @@
     },
     {
      "es": "arguably",
-     "pron": "آرجيُوبلي",
+     "pron": "آرگيُوبلي",
      "pos": "ظرف",
      "ar": "يمكن القول",
      "ex": "Arguably the best year yet.",
@@ -9637,7 +9637,7 @@
     },
     {
      "es": "promptly",
-     "pron": "پرامپتلي",
+     "pron": "پرُmpتلي",
      "pos": "ظرف",
      "ar": "فورًا",
      "ex": "She replied promptly.",
@@ -9921,7 +9921,7 @@
     },
     {
      "es": "graft",
-     "pron": "جرافت",
+     "pron": "گرافت",
      "pos": "اسم",
      "ar": "تطعيم نبات",
      "ex": "The graft took well.",
@@ -10636,7 +10636,7 @@
     },
     {
      "es": "gasket",
-     "pron": "جاسكِت",
+     "pron": "گاسكِت",
      "pos": "اسم",
      "ar": "جوان",
      "ex": "The gasket failed.",
@@ -10666,7 +10666,7 @@
     },
     {
      "es": "gearbox",
-     "pron": "جيربوكس",
+     "pron": "گيربوكس",
      "pos": "اسم",
      "ar": "صندوق تروس",
      "ex": "The gearbox slips in third.",
@@ -10793,7 +10793,7 @@
     },
     {
      "es": "galley",
-     "pron": "جالي",
+     "pron": "گالي",
      "pos": "اسم",
      "ar": "مطبخ المركب",
      "ex": "The galley is tiny.",
@@ -10900,7 +10900,7 @@
     },
     {
      "es": "irrigate",
-     "pron": "إرِجيت",
+     "pron": "إرِگيت",
      "pos": "فعل",
      "ar": "يروي",
      "ex": "Irrigate at night to save water.",
@@ -10930,7 +10930,7 @@
     },
     {
      "es": "granary",
-     "pron": "جرانَري",
+     "pron": "گرانَري",
      "pos": "اسم",
      "ar": "مخزن حبوب",
      "ex": "The granary is sealed.",
@@ -10997,7 +10997,7 @@
     },
     {
      "es": "anticoagulant",
-     "pron": "أنتيكوٰجيُلَنت",
+     "pron": "أنتيكوٰگيُلَنت",
      "pos": "اسم",
      "ar": "مضاد تجلط",
      "ex": "The anticoagulant needs monitoring.",
@@ -11164,7 +11164,7 @@
     },
     {
      "es": "legato",
-     "pron": "لِجاتو",
+     "pron": "لِگاتو",
      "pos": "صفة",
      "ar": "متصل",
      "ex": "Play it legato.",
@@ -11241,7 +11241,7 @@
     },
     {
      "es": "gaffer",
-     "pron": "جافَر",
+     "pron": "گافَر",
      "pos": "اسم",
      "ar": "مسؤول إضاءة",
      "ex": "The gaffer rigged two lights.",
@@ -11338,7 +11338,7 @@
     },
     {
      "es": "histogram",
-     "pron": "هِستُجرام",
+     "pron": "هِستُگرام",
      "pos": "اسم",
      "ar": "مدرج تكراري للصورة",
      "ex": "The histogram shows clipping.",
@@ -11408,7 +11408,7 @@
     },
     {
      "es": "wide-angle",
-     "pron": "وايد أنجَل",
+     "pron": "وايد أنگَل",
      "pos": "اسم",
      "ar": "عدسة واسعة",
      "ex": "A wide-angle distorts faces.",
@@ -11455,7 +11455,7 @@
     },
     {
      "es": "tactic",
-     "pron": "تاكتيك",
+     "pron": "تاكتیك",
      "pos": "اسم",
      "ar": "خطة لعب",
      "ex": "The tactic backfired.",
@@ -11856,7 +11856,7 @@
     },
     {
      "es": "gust",
-     "pron": "جَست",
+     "pron": "گَست",
      "pos": "اسم",
      "ar": "هبة ريح",
      "ex": "A gust tore the awning.",
@@ -11973,7 +11973,7 @@
     },
     {
      "es": "signalisation",
-     "pron": "سيجنَلِيزيشِن",
+     "pron": "سيگنَلِيزيشِن",
      "pos": "اسم",
      "ar": "منظومة إشارات",
      "ex": "Signalisation failed at the crossing.",
@@ -12227,7 +12227,7 @@
     },
     {
      "es": "examination",
-     "pron": "إجزَمِنِيشِن",
+     "pron": "إگزَمِنِيشِن",
      "pos": "اسم",
      "ar": "امتحان رسمي",
      "ex": "The examination is oral.",
@@ -12254,7 +12254,7 @@
    "words": [
     {
      "es": "egregious",
-     "pron": "إجريجَس",
+     "pron": "إگريجَس",
      "pos": "صفة",
      "ar": "فادح",
      "ex": "An egregious error ruined the report.",
@@ -12431,7 +12431,7 @@
     },
     {
      "es": "denigrate",
-     "pron": "دِنِجرِيت",
+     "pron": "دِنِگرِيت",
      "pos": "فعل",
      "ar": "يحقّر",
      "ex": "Do not denigrate the effort.",
@@ -12538,7 +12538,7 @@
     },
     {
      "es": "deregulate",
-     "pron": "ديريجيُوليت",
+     "pron": "ديريگيُوليت",
      "pos": "فعل",
      "ar": "يحرر من القيود",
      "ex": "They deregulated the market.",
@@ -12792,7 +12792,7 @@
     },
     {
      "es": "gatekeep",
-     "pron": "جيتكيپ",
+     "pron": "گيتكيپ",
      "pos": "فعل",
      "ar": "يتحكم في الوصول",
      "ex": "Editors gatekeep the front page.",
@@ -12909,7 +12909,7 @@
     },
     {
      "es": "exult",
-     "pron": "إجزَلت",
+     "pron": "إگزَلت",
      "pos": "فعل",
      "ar": "يبتهج بانتصار",
      "ex": "The fans exulted.",
@@ -13006,7 +13006,7 @@
     },
     {
      "es": "clog",
-     "pron": "كلوج",
+     "pron": "كلوگ",
      "pos": "فعل",
      "ar": "يسد",
      "ex": "Hair clogs the drain.",
@@ -13046,7 +13046,7 @@
     },
     {
      "es": "lagging",
-     "pron": "لاجينغ",
+     "pron": "لاگينغ",
      "pos": "اسم",
      "ar": "عزل حراري للمواسير",
      "ex": "Lagging stops heat loss.",
@@ -13200,7 +13200,7 @@
     },
     {
      "es": "lithography",
-     "pron": "لِثُجرَفي",
+     "pron": "لِثُگرَفي",
      "pos": "اسم",
      "ar": "طباعة حجرية",
      "ex": "Lithography gives fine detail.",
@@ -13210,7 +13210,7 @@
     },
     {
      "es": "engrave",
-     "pron": "إنجرِيڤ",
+     "pron": "إنگرِيڤ",
      "pos": "فعل",
      "ar": "ينقش",
      "ex": "They engraved the cover.",
@@ -13277,7 +13277,7 @@
     },
     {
      "es": "gluten",
-     "pron": "جلوتِن",
+     "pron": "گلوتِن",
      "pos": "اسم",
      "ar": "جلوتين",
      "ex": "Gluten gives bread its chew.",
@@ -13431,7 +13431,7 @@
    "words": [
     {
      "es": "tailgate",
-     "pron": "تيلجيت",
+     "pron": "تيلگيت",
      "pos": "فعل",
      "ar": "يقترب جدًا",
      "ex": "Do not tailgate on the highway.",
@@ -13769,7 +13769,7 @@
     },
     {
      "es": "gratuity",
-     "pron": "جرَتيُوِتي",
+     "pron": "گرَتيُوِتي",
      "pos": "اسم",
      "ar": "بقشيش",
      "ex": "Gratuity is added to the bill.",
@@ -13900,7 +13900,7 @@
     },
     {
      "es": "jig",
-     "pron": "جيج",
+     "pron": "جيگ",
      "pos": "اسم",
      "ar": "تثبيت تصنيع",
      "ex": "The jig holds the part.",
@@ -13957,7 +13957,7 @@
     },
     {
      "es": "grout",
-     "pron": "جراوت",
+     "pron": "گراوت",
      "pos": "اسم",
      "ar": "مونة سائلة",
      "ex": "Grout fills the gaps.",
@@ -13987,7 +13987,7 @@
     },
     {
      "es": "snagging",
-     "pron": "سناجينغ",
+     "pron": "سناگينغ",
      "pos": "اسم",
      "ar": "تلافي عيوب التسليم",
      "ex": "Snagging found ten defects.",
@@ -14054,7 +14054,7 @@
     },
     {
      "es": "slag",
-     "pron": "سلاج",
+     "pron": "سلاگ",
      "pos": "اسم",
      "ar": "خبث معدني",
      "ex": "Slag is reused in roads.",
@@ -14292,7 +14292,7 @@
     },
     {
      "es": "segregation",
-     "pron": "سِجريجيشِن",
+     "pron": "سِگريگيشِن",
      "pos": "اسم",
      "ar": "فصل النفايات",
      "ex": "Segregation starts at home.",
@@ -14443,7 +14443,7 @@
     },
     {
      "es": "engagement",
-     "pron": "إنجيج‌مِنت",
+     "pron": "إنگيج‌مِنت",
      "pos": "اسم",
      "ar": "تفاعل",
      "ex": "Engagement drops after lunch.",
@@ -14634,7 +14634,7 @@
     },
     {
      "es": "significance",
-     "pron": "سيجنِفِكِنس",
+     "pron": "سيگنِفِكِنس",
      "pos": "اسم",
      "ar": "دلالة إحصائية",
      "ex": "Statistical significance is marginal.",
@@ -14982,7 +14982,7 @@
     },
     {
      "es": "reconfigure",
-     "pron": "ريكُونفِجَر",
+     "pron": "ريكُونفِگَر",
      "pos": "فعل",
      "ar": "يعيد التشكيل",
      "ex": "Reconfigure the room for meetings.",
@@ -15019,7 +15019,7 @@
    "words": [
     {
      "es": "greet",
-     "pron": "جريت",
+     "pron": "گريت",
      "pos": "فعل",
      "ar": "يرحب",
      "ex": "He greeted every guest.",
@@ -15039,7 +15039,7 @@
     },
     {
      "es": "congratulate",
-     "pron": "كونجراتشُوليت",
+     "pron": "كونگراتشُوليت",
      "pos": "فعل",
      "ar": "يهنئ",
      "ex": "They congratulated the winner.",
@@ -15109,7 +15109,7 @@
     },
     {
      "es": "forgive",
-     "pron": "فورجِڤ",
+     "pron": "فورگِڤ",
      "pos": "فعل",
      "ar": "يغفر",
      "ex": "She forgave the mistake.",
@@ -15243,7 +15243,7 @@
    "words": [
     {
      "es": "glimpse",
-     "pron": "جلِمپس",
+     "pron": "گلِمپس",
      "pos": "فعل",
      "ar": "يلمح سريعًا",
      "ex": "I glimpsed the file.",
@@ -15253,7 +15253,7 @@
     },
     {
      "es": "glance",
-     "pron": "جلانس",
+     "pron": "گلانس",
      "pos": "فعل",
      "ar": "يلقي نظرة",
      "ex": "She glanced at the clock.",
@@ -15273,7 +15273,7 @@
     },
     {
      "es": "gaze",
-     "pron": "جيز",
+     "pron": "گيز",
      "pos": "فعل",
      "ar": "ينظر مطولًا",
      "ex": "They gazed at the sea.",
@@ -15303,7 +15303,7 @@
     },
     {
      "es": "distinguish",
-     "pron": "دِستِنجوِش",
+     "pron": "دِستِنگوِش",
      "pos": "فعل",
      "ar": "يفرق",
      "ex": "Hard to distinguish the twins.",
@@ -15330,7 +15330,7 @@
    "words": [
     {
      "es": "stride",
-     "pron": "سترايد",
+     "pron": "ستراید",
      "pos": "فعل",
      "ar": "يمشي بخطوات واسعة",
      "ex": "He strode to the gate.",
@@ -15390,7 +15390,7 @@
     },
     {
      "es": "stagger",
-     "pron": "ستاجَر",
+     "pron": "ستاگَر",
      "pos": "فعل",
      "ar": "يترنح",
      "ex": "He staggered after the hit.",
@@ -15812,7 +15812,7 @@
     },
     {
      "es": "indignant",
-     "pron": "إندِجنَنت",
+     "pron": "إندِگنَنت",
      "pos": "صفة",
      "ar": "غاضب لظلم",
      "ex": "She was indignant at the delay.",
@@ -15822,7 +15822,7 @@
     },
     {
      "es": "exasperated",
-     "pron": "إجزاسپِريتِد",
+     "pron": "إگزاسپِريتِد",
      "pos": "صفة",
      "ar": "منفعل من الإحباط",
      "ex": "The staff looked exasperated.",
@@ -15959,7 +15959,7 @@
     },
     {
      "es": "categorical",
-     "pron": "كاتِجورِكَل",
+     "pron": "كاتِگورِكَل",
      "pos": "صفة",
      "ar": "قاطع",
      "ex": "A categorical denial followed.",
@@ -16746,7 +16746,7 @@
     },
     {
      "es": "cliffhanger",
-     "pron": "كلِف‌هانجَر",
+     "pron": "كلِف‌هانگَر",
      "pos": "اسم",
      "ar": "نهاية معلقة",
      "ex": "The cliffhanger divided viewers.",
@@ -16776,7 +16776,7 @@
     },
     {
      "es": "dialogue",
-     "pron": "دايَلوج",
+     "pron": "دايَلوگ",
      "pos": "اسم",
      "ar": "حوار",
      "ex": "The dialogue feels real.",
@@ -16822,12 +16822,6 @@
      "s": "the-sky-cleared-by-noon"
     }
    ]
-  },
-  {
-   "id": "c2-farm4",
-   "title": "مزرعة عملية C2",
-   "desc": "كلمات العمل الزراعي.",
-   "words": []
   },
   {
    "id": "c2-bank5",
@@ -16900,7 +16894,7 @@
     },
     {
      "es": "grasp",
-     "pron": "جراسپ",
+     "pron": "گراسپ",
      "pos": "فعل",
      "ar": "يستوعب",
      "ex": "She grasped the concept fast.",
@@ -16964,7 +16958,7 @@
     },
     {
      "es": "grease",
-     "pron": "جريس",
+     "pron": "گريس",
      "pos": "فعل",
      "ar": "يدهن بالزيت",
      "ex": "Grease the tray lightly.",
@@ -17001,7 +16995,7 @@
     },
     {
      "es": "signatory",
-     "pron": "سيجنَتوري",
+     "pron": "سيگنَتوري",
      "pos": "اسم",
      "ar": "موقّع مفوض",
      "ex": "Two signatories are required.",
@@ -17098,7 +17092,7 @@
     },
     {
      "es": "gauge",
-     "pron": "جيج",
+     "pron": "گيج",
      "pos": "فعل",
      "ar": "يقيس الاتجاه",
      "ex": "Gauge the mood first.",
@@ -17272,7 +17266,7 @@
     },
     {
      "es": "gruelling",
-     "pron": "جروٓلينغ",
+     "pron": "گروٓلينغ",
      "pos": "صفة",
      "ar": "مرهق جدًا",
      "ex": "A gruelling schedule broke them.",
@@ -17747,7 +17741,7 @@
     },
     {
      "es": "target",
-     "pron": "تارجِت",
+     "pron": "تارگِت",
      "pos": "اسم",
      "ar": "مستهدف رقمي",
      "ex": "The target is ten thousand.",
@@ -17844,7 +17838,7 @@
     },
     {
      "es": "augment",
-     "pron": "أوجمِنت",
+     "pron": "أوگمِنت",
      "pos": "فعل",
      "ar": "يزيد",
      "ex": "They augmented the budget.",
@@ -18085,7 +18079,7 @@
     },
     {
      "es": "disregard",
-     "pron": "دِسريجارد",
+     "pron": "دِسريگارد",
      "pos": "فعل",
      "ar": "يتجاهل",
      "ex": "They disregarded the advice.",
@@ -18182,7 +18176,7 @@
     },
     {
      "es": "prolonged",
-     "pron": "پرُلونجد",
+     "pron": "پرُلونگد",
      "pos": "صفة",
      "ar": "ممتد",
      "ex": "A prolonged drought hurt crops.",
@@ -18299,7 +18293,7 @@
     },
     {
      "es": "gratitude",
-     "pron": "جراتِتيود",
+     "pron": "گراتِتيود",
      "pos": "اسم",
      "ar": "امتنان",
      "ex": "They expressed gratitude publicly.",
@@ -18396,7 +18390,7 @@
     },
     {
      "es": "navigate",
-     "pron": "ناڤِجيت",
+     "pron": "ناڤِگيت",
      "pos": "فعل",
      "ar": "يوجه المسار",
      "ex": "Navigate using the map.",
@@ -18637,7 +18631,7 @@
     },
     {
      "es": "disguise",
-     "pron": "دِسجايز",
+     "pron": "دِسگايز",
      "pos": "فعل",
      "ar": "يتخفى",
      "ex": "He disguised the loss.",
@@ -18791,7 +18785,7 @@
     },
     {
      "es": "arrogant",
-     "pron": "آروجَنت",
+     "pron": "آروگَنت",
      "pos": "صفة",
      "ar": "متكبر",
      "ex": "An arrogant tone lost the deal.",
@@ -18982,7 +18976,7 @@
     },
     {
      "es": "muggy",
-     "pron": "مَجي",
+     "pron": "مَگي",
      "pos": "صفة",
      "ar": "رطب خانق",
      "ex": "A muggy afternoon drained us.",
@@ -19022,7 +19016,7 @@
     },
     {
      "es": "gusty",
-     "pron": "جَستي",
+     "pron": "گَستي",
      "pos": "صفة",
      "ar": "عاصف متقطع",
      "ex": "It was gusty by the sea.",
@@ -19163,7 +19157,7 @@
     },
     {
      "es": "sluggish",
-     "pron": "سلَجِش",
+     "pron": "سلَگِش",
      "pos": "صفة",
      "ar": "بطيء متثاقل",
      "ex": "Sales stayed sluggish.",
@@ -19260,7 +19254,7 @@
     },
     {
      "es": "guilt",
-     "pron": "جِلت",
+     "pron": "گِلت",
      "pos": "اسم",
      "ar": "ذنب",
      "ex": "Guilt slowed his decisions.",
@@ -19846,7 +19840,7 @@
     },
     {
      "es": "vigorous",
-     "pron": "ڤِجَرَس",
+     "pron": "ڤِگَرَس",
      "pos": "صفة",
      "ar": "نشيط قوي",
      "ex": "A vigorous campaign worked.",
@@ -19866,7 +19860,7 @@
     },
     {
      "es": "exhausted",
-     "pron": "إجزوٓستِد",
+     "pron": "إگزوٓستِد",
      "pos": "صفة",
      "ar": "منهك",
      "ex": "They were exhausted by noon.",
@@ -19913,7 +19907,7 @@
     },
     {
      "es": "backlog",
-     "pron": "باك‌لوج",
+     "pron": "باك‌لوگ",
      "pos": "اسم",
      "ar": "أعمال متراكمة",
      "ex": "The backlog grew for weeks.",
@@ -20208,7 +20202,7 @@
     },
     {
      "es": "vague",
-     "pron": "ڤيج",
+     "pron": "ڤيگ",
      "pos": "صفة",
      "ar": "مبهم",
      "ex": "A vague promise means nothing.",
@@ -20493,7 +20487,7 @@
     },
     {
      "es": "categorise",
-     "pron": "كاتِجُرايز",
+     "pron": "كاتِگُرايز",
      "pos": "فعل",
      "ar": "يصنف",
      "ex": "Categorise them by level.",
@@ -20550,7 +20544,7 @@
     },
     {
      "es": "grievance",
-     "pron": "جريڤَنس",
+     "pron": "گريڤَنس",
      "pos": "اسم",
      "ar": "شكوى رسمية",
      "ex": "A grievance was lodged.",
@@ -20559,12 +20553,6 @@
      "s": "a-grievance-was-lodged"
     }
    ]
-  },
-  {
-   "id": "c2-final2",
-   "title": "كلمات C2 إضافية",
-   "desc": "كلمات إضافية للمستوى.",
-   "words": []
   },
   {
    "id": "c2-final3",
@@ -20837,7 +20825,7 @@
     },
     {
      "es": "sagacity",
-     "pron": "سَجاسِتي",
+     "pron": "سَگاسِتي",
      "pos": "اسم",
      "ar": "فطنة",
      "ex": "Sagacity guided the decision.",
