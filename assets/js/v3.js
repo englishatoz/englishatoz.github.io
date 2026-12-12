@@ -137,7 +137,7 @@ window.V3=(function(){
     {id:'test',  name:'اختبار تحديد المستوى', route:'#test',  desc:'٧ دقايق، وفي الآخر يقولك تبدأ من أنهي مستوى', unit:'سؤال', k:'placement'},
     {id:'abc',   name:'الحروف والنطق',        route:'#abc',   desc:'كل حرف بصوته وأمثلة عليه، وكويز بعد كل مجموعة', unit:'حرف',  k:'letters'},
     {id:'vocab', name:'الكلمات',              route:'#vocab', desc:'بنطق عربي وفلاش كاردز وأمثلة مترجمة',            unit:'كلمة', k:'words'},
-    {id:'gram',  name:'القواعد',              route:'#gram',  desc:'شرح وأمثلة وتمارين لكل مستوى',                    unit:'درس',  k:'grammar'},
+    {id:'gram',  name:'القواعد',              route:'#gram',  desc:'شرح وأمثلة وتمارين من الأساس للإتقان',                    unit:'درس',  k:'grammar'},
     {id:'listen',name:'الاستماع',             route:'#listen',desc:'بطيء وعادي، وبأسئلة بعد كل حوار',                 unit:'حوار', k:'listen'},
     {id:'speak', name:'المحادثة',             route:'#speak', desc:'تدريب نطق وتكرار على مواقف من الحياة',            unit:'موقف', k:'speak'},
     {id:'read',  name:'القراءة',              route:'#read',  desc:'نص قصير وأسئلة فهم عليه',                          unit:'نص',   k:'read'},
@@ -195,6 +195,7 @@ window.V3=(function(){
         var off=n<=0;
         var isHere=here===s.id;
         var sub=s.desc;
+        if(cfg.secDesc&&cfg.secDesc[s.id])sub=cfg.secDesc[s.id];
         if(s.id==='vocab'&&cfg.topics)sub=ar(cfg.topics)+' موضوع، وكل كلمة بنطق عربي وفلاش كاردز';
         var body='<b>'+esc(s.name)+'</b><small>'+(off?'لسه ما اتعملش':esc(sub))+'</small>'+
           (isHere?'<span class="here-tag">بتذاكر هنا</span>':'');

@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0a0a0a"><meta name="description" content="تعلّم الإنجليزي كله بالعربي: الحروف A إلى Z، مفردات بالموضوع، قواعد من A1 لـ C2، نطق وكويز واختبار مستوى.">
+<meta name="theme-color" content="#0a0a0a"><meta name="description" content="تعلّم الإنجليزي كله بالعربي من A1 لـ C2: الحروف، بنك كلمات بالنطق والصوت، قواعد، استماع، محادثة، قراءة، كتابة، واختبارات مستويات.">
 <title>الإنجليزي — من الألف للياء</title><link rel="stylesheet" href="/assets/css/base.css">
 <link rel="stylesheet" href="/assets/css/site.css">
 <script src="/assets/js/theme.js"></script>
@@ -17,10 +17,10 @@ function ar(n){return (window.EAZ&&EAZ.ar)?EAZ.ar(n):String(n)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function rnd(a){var r=a.slice();for(var i=r.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=r[i];r[i]=r[j];r[j]=t}return r}
 var hasEn=/[A-Za-z]/;
-function speak(text){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.85;var vs=speechSynthesis.getVoices().filter(function(v){return /^en/i.test(v.lang)});if(vs.length)u.voice=vs.find(function(v){return /en-US/i.test(v.lang)})||vs[0];speechSynthesis.speak(u);return true}
+function speak(text,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=rate||.85;var vs=speechSynthesis.getVoices().filter(function(v){return /^en/i.test(v.lang)});if(vs.length)u.voice=vs.find(function(v){return /en-US/i.test(v.lang)})||vs[0];speechSynthesis.speak(u);return true}
 function afn(t){var s=t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');if(s.length>70){var h=5381;for(var i=0;i<t.length;i++)h=((h*33)^t.charCodeAt(i))>>>0;s=s.slice(0,70)+'-'+h.toString(16)}return s||'x'}
 window.afn=afn;
-function play(id,text,btn){
+function play(id,text,btn,rate){
   if(cur){try{cur.pause()}catch(e){}cur=null}
   if('speechSynthesis' in window)speechSynthesis.cancel();
   document.querySelectorAll('.play.on').forEach(function(b){b.classList.remove('on')});
@@ -28,11 +28,35 @@ function play(id,text,btn){
   function off(){if(btn)btn.classList.remove('on')}
   var a=new Audio();a.preload='auto';a.src='/audio/'+afn(text)+'.mp3';cur=a;window.__audio=a;
   a.addEventListener('ended',off);
-  a.addEventListener('error',function(){if(cur===a){if(!speak(text))off();else setTimeout(off,1800)}});
-  var p=a.play();if(p&&p.catch)p.catch(function(){if(cur===a&&a.error){if(!speak(text))off();else setTimeout(off,1800)}else off()});
+  a.addEventListener('error',function(){if(cur===a){if(!speak(text,(rate||1)*.85))off();else setTimeout(off,1800)}});
+  var p=a.play();if(p&&p.catch)p.catch(function(){if(cur===a&&a.error){if(!speak(text,(rate||1)*.85))off();else setTimeout(off,1800)}else off()});
 }
-document.addEventListener('click',function(e){var b=e.target.closest('[data-audio]');if(!b)return;play(b.getAttribute('data-audio'),b.getAttribute('data-text'),b)});
-function P(id,text,sm){return '<button type="button" class="play'+(sm?' sm':'')+'" data-audio="'+esc(id)+'" data-text="'+esc(text)+'" aria-label="شغّل النطق">▶</button>'}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-audio]');if(!b)return;play(b.getAttribute('data-audio'),b.getAttribute('data-text'),b,+b.getAttribute('data-rate')||1)});
+function P(id,text,sm,rate){return '<button type="button" class="play'+(sm?' sm':'')+'" data-audio="'+esc(id)+'" data-text="'+esc(text)+'" data-rate="'+(rate||1)+'" aria-label="شغّل النطق">▶</button>'}
+function PA(text,rate,label,sm){return '<button type="button" class="play'+(sm?' sm':'')+'" data-audio="'+esc(afn(text))+'" data-text="'+esc(text)+'" data-rate="'+(rate||1)+'" aria-label="اسمع">▶ '+(label||'')+'</button>'}
+var SEQTXT={};
+function playSeq(texts,btn,rate){
+  var i=0;
+  if('speechSynthesis' in window)speechSynthesis.cancel();
+  if(btn)btn.classList.add('on');
+  function end(){if(btn)btn.classList.remove('on')}
+  function tts(t){
+    if(!('speechSynthesis' in window))return step();
+    var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=(rate||1)*.85;
+    u.onend=function(){setTimeout(step,220)};u.onerror=function(){setTimeout(step,220)};
+    speechSynthesis.speak(u);
+  }
+  function step(){
+    if(i>=texts.length)return end();
+    var t=texts[i++],used=false;
+    var a=new Audio('/audio/'+afn(t)+'.mp3');a.preload='auto';
+    a.addEventListener('ended',function(){if(!used){used=true;setTimeout(step,140)}});
+    a.addEventListener('error',function(){if(!used){used=true;tts(t)}});
+    var p=a.play();if(p&&p.catch)p.catch(function(){});
+  }
+  step();
+}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-seq]');if(!b)return;var t=SEQTXT[b.getAttribute('data-seq')];if(t)playSeq(t,b,+b.getAttribute('data-rate')||1)});
 function bd(s){return esc(s).replace(/\([A-Za-z][^()\u0600-\u06FF]*\)|[A-Za-z][A-Za-z0-9'’+\-\/ ,.:()?!_]*[A-Za-z0-9')?!._]/g,function(m){return '<span class="bi">'+m+'</span>'})}
 function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-')}
 function pr(){return load().p||{}}
@@ -50,7 +74,7 @@ function quiz(box,qs,key){
     box.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){
       if(done)return;done=true;var ok=+b.getAttribute('data-i')===0;if(ok)score++;
       box.querySelectorAll('.opt').forEach(function(x){if(+x.getAttribute('data-i')===0)x.classList.add('ok')});if(!ok)b.classList.add('bad');
-      var f=box.querySelector('.fb');f.innerHTML=(ok?'تمام ✓':'الإجابة الصح باللون الأخضر')+' <button type="button" class="btn ghost" style="margin-top:8px">'+(qi<qs.length-1?'اللي بعده':'شوف النتيجة')+'</button>';
+      var f=box.querySelector('.fb');f.innerHTML=(ok?'تمام ✓':'الإجابة الصح باللون الأخضر')+(q.why?'<br><span class="note">'+bd(q.why)+'</span>':'')+' <button type="button" class="btn ghost" style="margin-top:8px">'+(qi<qs.length-1?'اللي بعده':'شوف النتيجة')+'</button>';
       f.querySelector('button').addEventListener('click',function(){qi++;if(qi<qs.length)render();else finish()});
     })});
   }
@@ -80,11 +104,19 @@ pages.home=function(){
   if(D.wb){for(var kk in D.wb)words+=D.wb[kk]}
   var last=(window.EazProgress?EazProgress.last():null);
   var canCont=!!(last&&last.lang==='en'&&last.href&&last.section&&last.section!=='home');
-  var seen=(window.EazProgress?EazProgress.countIn('en',['test','abc','vocab','gram']):0);
+  var secIds=['test','abc','vocab','gram'];
+  ['listen','speak','read','write','tests'].forEach(function(k){if(secReady(k))secIds.push(k==='tests'?'quiz':k)});
+  var seen=(window.EazProgress?EazProgress.countIn('en',secIds):0);
+  var parts=['الحروف من A لـ Z','بنك الكلمات من A1 لـ C2','القواعد من الأساس للإتقان'];
+  if(secReady('listen'))parts.push('الاستماع');
+  if(secReady('speak'))parts.push('المحادثة');
+  if(secReady('read'))parts.push('القراءة');
+  if(secReady('write'))parts.push('الكتابة');
+  if(secReady('tests'))parts.push('اختبارات المستويات');
   h+='<div class="langhead"><div class="row1"><span class="glyph">EN</span><div><h1>إنجليزي</h1><div class="latin">English from A to Z</div></div></div>'+
-     '<p class="lead">كل الدروس مفتوحة من أول زيارة: الحروف من A لـ Z، وبنك الكلمات من A1 لـ C2، والقواعد من الأساس لحد الإتقان.</p>'+
-     '<div class="bar"><i style="width:'+Math.round(100*seen/4)+'%"></i></div>'+
-     '<p class="note" style="margin:0 0 10px">'+ar(seen)+' من ٤ أقسام فتحتها</p>'+
+     '<p class="lead">كل الدروس مفتوحة من أول زيارة: '+parts.join('، ')+'.</p>'+
+     '<div class="bar"><i style="width:'+Math.round(100*seen/secIds.length)+'%"></i></div>'+
+     '<p class="note" style="margin:0 0 10px">'+ar(seen)+' من '+ar(secIds.length)+' أقسام فتحتها</p>'+
      (canCont?'<a class="go" href="'+esc(last.href)+'">كمّل من حيث وقفت</a>':'<a class="go" href="#test">ابدأ من اختبار المستوى</a>')+
      '</div>';
   h+='<div class="chips" role="tablist" aria-label="المستويات">';
@@ -99,6 +131,16 @@ pages.home=function(){
   h+='<a class="scard" href="#abc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg></span><span class="t">الحروف والنطق</span><span class="m">'+D.letters.length+' حرف، كل حرف بصوته وكلماته وكويز</span></a>';
   h+='<a class="scard" href="#vocab"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="t">الكلمات</span><span class="m">'+words+' كلمة من A1 لـ C2، و'+D.topics.length+' موضوع</span></a>';
   h+='<a class="scard" href="#gram"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="t">القواعد</span><span class="m">'+D.grammar.length+' درس، شرح وأمثلة وتمارين</span></a>';
+  var MORE=[['listen','الاستماع','M3 18v-6a9 9 0 0 1 18 0v6','M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z','حوارات لكل مستوى، بسرعة عادية وبطيئة وأسئلة بعد كل حوار'],
+        ['speak','المحادثة','M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z','','مواقف يومية وجمل جاهزة مع تدريب نطق'],
+        ['read','القراءة','M4 19.5A2.5 2.5 0 0 1 6.5 17H20','M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z','نصوص قصيرة وأسئلة فهم عليها'],
+        ['write','الكتابة','M12 20h9','M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z','اكتب وبعدها تشوف نموذج الإجابة'],
+        ['tests','اختبارات المستويات','M9 11l3 3L22 4','M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11','اختبار شامل لكل مستوى، بتصحيح وشرح كل سؤال']];
+  MORE.forEach(function(m){
+    if(!secReady(m[0]))return;
+    var info=secInfo(m[0]);
+    h+='<a class="scard" href="#'+(m[0]==='tests'?'quiz':m[0])+'"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+m[2]+'"/><path d="'+m[3]+'"/></svg></span><span class="t">'+m[1]+'</span><span class="m">'+(info.items?ar(info.items)+' '+(m[0]==='tests'?'سؤال':'وحدة')+' · ':'')+m[4]+'</span></a>';
+  });
   h+='</div>';
   h+='<h2 class="sec">إزاي تذاكر؟</h2><ol class="steps"><li>اسمع الكلمة أو الجملة بضغطة ▶ وكررها بصوت عالي.</li><li>اقرا المعنى والمثال.</li><li>اعمل الكويز في آخر الدرس، ولو غلطت اسمع تاني.</li><li>اعمل ٣٠ دقيقة في اليوم أحسن من ٣ ساعات في الأسبوع.</li></ol>';
   h+='<p class="note">موقع مستقل، مش تابع لكامبريدج ولا معتمد منها. اختيار كلمات بنك الكلمات مبني على قوائم مفردات كامبريدج المنشورة، أما المعاني بالعربي والأمثلة فكلها من كتابتنا.</p>';
@@ -115,9 +157,23 @@ pages.map=function(){
   D.topics.forEach(function(t){h+='<a class="li" href="#t/'+t.id+'"><span>'+bd(t.title)+'</span><small>'+lvBadge(t.level)+' '+t.words.length+' كلمة</small></a>'});
   h+='</div><h2>القواعد</h2><div class="list">';
   D.grammar.forEach(function(t){h+='<a class="li" href="#g/'+t.id+'"><span>'+bd(t.title)+'</span><small>'+lvBadge(t.level)+'</small></a>'});
-  h+='</div><h2>حسب المستوى</h2><div class="grid">';
+  h+='</div>';
+  if(secReady('listen')){h+='<h2>الاستماع</h2><div class="list" id="maplisten"><p class="note">بيحمّل...</p></div>'}
+  if(secReady('speak')){h+='<h2>المحادثة</h2><div class="list" id="mapspeak"><p class="note">بيحمّل...</p></div>'}
+  if(secReady('read')){h+='<h2>القراءة</h2><div class="list" id="mapread"><p class="note">بيحمّل...</p></div>'}
+  if(secReady('write')){h+='<h2>الكتابة</h2><div class="list" id="mapwrite"><p class="note">بيحمّل...</p></div>'}
+  if(secReady('tests')){h+='<h2>اختبارات المستويات</h2><div class="list">'+secInfo('tests').levels.map(function(c){return '<a class="li" href="#quiz/'+c+'"><span>اختبار مستوى <span class="en">'+c+'</span></span><small>'+(secInfo('tests').per&&secInfo('tests').per[c]?ar(secInfo('tests').per[c])+' سؤال':'اختبار' )+'</small></a>'}).join('')+'</div>'}
+  h+='<h2>حسب المستوى</h2><div class="grid">';
   D.levels.forEach(function(l){h+=tile('#lv/'+l.code,l.code,l.title)});
   h+='</div>';
+  var box={'listen':['maplisten','l'],'speak':['mapspeak','s'],'read':['mapread','r'],'write':['mapwrite','w']};
+  Object.keys(box).forEach(function(k){
+    if(!secReady(k))return;
+    loadSec(k,function(all){
+      var el=document.getElementById(box[k][0]);if(!el)return;
+      el.innerHTML=all.map(function(x){return '<a class="li" href="#'+k+'/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+lvBadge(x.lv)+'</small></a>'}).join('')||'<p class="note">مفيش.</p>';
+    });
+  });
   return h;
 };
 pages.abc=function(){
@@ -196,6 +252,7 @@ pages.level=function(code){
   if((D.wb||{})[code])h+='<h2>بنك الكلمات</h2><div class="list"><a class="li" href="#w/'+code+'"><span>كل كلمات مستوى '+code+'</span><small>'+D.wb[code]+' كلمة</small></a></div>';var ts=D.topics.filter(function(t){return t.level===code}),gs=D.grammar.filter(function(t){return t.level===code});
   if(gs.length){h+='<h2>القواعد</h2><div class="list">'+gs.map(function(t){return '<a class="li" href="#g/'+t.id+'"><span>'+bd(t.title)+'</span><small>'+(p['g:'+t.id]!=null?'✓':'')+'</small></a>'}).join('')+'</div>'}
   if(ts.length){h+='<h2>المفردات</h2><div class="list">'+ts.map(function(t){return '<a class="li" href="#t/'+t.id+'"><span>'+esc(t.title)+'</span><small>'+t.words.length+' كلمة '+(p['t:'+t.id]!=null?'✓':'')+'</small></a>'}).join('')+'</div>'}
+  h+=secLinks(code);
   var i=D.levels.map(function(l){return l.code}).indexOf(code);
   h+='<div class="pager">'+(i?'<a class="btn ghost" href="#lv/'+D.levels[i-1].code+'">← '+D.levels[i-1].code+'</a>':'<span></span>')+(i<D.levels.length-1?'<a class="btn" href="#lv/'+D.levels[i+1].code+'">'+D.levels[i+1].code+' →</a>':'<span></span>')+'</div>';
   return h;
@@ -279,7 +336,198 @@ function startTest(){
   }
   ask();
 }
-var SECNAME={home:'الرئيسية',map:'كل الدروس',test:'اختبار المستوى',abc:'الحروف والنطق',vocab:'الكلمات',gram:'القواعد',l:'حرف',t:'موضوع',g:'درس قواعد',lv:'مستوى',w:'بنك كلمات'};
+/* ===== sections: listening, speaking, reading, writing, level tests ===== */
+var SECM={ready:{},loaded:false};
+function secLoad(cb){if(SECM.loaded)return cb();fetch('/en/data/sections.json').then(function(r){return r.json()}).then(function(j){SECM.ready=j||{};SECM.loaded=true;cb()}).catch(function(){SECM.loaded=true;cb()})}
+function secInfo(s){return (SECM.ready&&SECM.ready[s])||{}}
+function secReady(s){return !!(secInfo(s).levels&&secInfo(s).levels.length)}
+var SD={};
+function loadSec(s,cb){
+  var lv=secInfo(s).levels||[],res={},left=lv.length;
+  if(!left)return cb([]);
+  function done(){if(--left>0)return;var out=[];lv.forEach(function(c){out=out.concat(res[c]||[])});cb(out)}
+  lv.forEach(function(c){
+    var k=s+'-'+c;
+    if(SD[k]){res[c]=SD[k];return done()}
+    fetch('/en/data/'+k+'.json').then(function(r){return r.json()}).then(function(j){SD[k]=j;res[c]=j}).catch(function(){res[c]=[]}).then(done);
+  });
+}
+function soon(name){return '<h1>'+esc(name)+'</h1><p class="lead">القسم ده لسه بيتعمل، وهيتفتح أول ما يخلص. اللي مبني دلوقتي مفتوح كله.</p><p><a class="btn ghost" href="#map">شوف كل الدروس</a> <a class="btn ghost" href="#home">الرئيسية</a></p>'}
+function secLinks(code){
+  var out=[],m=[['listen','الاستماع'],['speak','المحادثة'],['read','القراءة'],['write','الكتابة']];
+  m.forEach(function(x){if(secReady(x[0]))out.push('<a class="li" href="#'+x[0]+'"><span>'+x[1]+'</span><small>كل المستويات</small></a>')});
+  if(secReady('tests'))out.push('<a class="li" href="#quiz/'+code+'"><span>اختبار مستوى <span class="en">'+code+'</span></span><small>بتصحيح وشرح</small></a>');
+  return out.length?'<h2>أقسام المستوى</h2><div class="list">'+out.join('')+'</div>':'';
+}
+function secIntro(txt){return '<p class="lead">'+txt+'</p>'}
+pages.listen=function(){
+  if(!secReady('listen'))return soon('الاستماع');
+  return {html:crumb(['home','الرئيسية'],'الاستماع')+'<h1>الاستماع</h1>'+secIntro('حوارات قصيرة لكل مستوى. اسمع الحوار كامل، أو جملة جملة، عادي وبطيء، وبعدها جاوب على الأسئلة.')+'<div id="sl"><p class="note">بيحمّل الحوارات...</p></div>',after:function(){
+    loadSec('listen',function(all){
+      var box=document.getElementById('sl'),h='';
+      D.levels.forEach(function(l){
+        var ls=all.filter(function(x){return x.lv===l.code});if(!ls.length)return;
+        h+='<h2>مستوى <span class="en">'+l.code+'</span> · '+esc(l.title)+'</h2><div class="list">'+ls.map(function(x){
+          return '<a class="li" href="#listen/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+x.lines.length+' جملة · '+x.qs.length+' أسئلة</small></a>'}).join('')+'</div>';
+      });
+      box.innerHTML=h||'<p class="note">مفيش حوارات لسه.</p>';
+    });
+  }};
+};
+pages.listenItem=function(id){
+  if(!secReady('listen'))return soon('الاستماع');
+  return {html:crumb(['home','الرئيسية'],'الاستماع')+'<div id="li"><p class="note">بيحمّل...</p></div>',after:function(){
+    loadSec('listen',function(all){
+      var k=all.map(function(x){return x.id}).indexOf(id),it=all[k],box=document.getElementById('li');
+      if(!it){box.innerHTML='<h1>الحوار مش موجود</h1><p><a href="#listen">كل الحوارات</a></p>';return}
+      SEQTXT[it.id]=it.lines.map(function(l){return l.en});
+      var h='<h1>'+esc(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
+      h+='<div class="card"><b>الحوار كامل</b><div class="row" style="margin-top:8px;flex-wrap:wrap">'+
+         '<button type="button" class="btn" data-seq="'+esc(it.id)+'" data-rate="1">▶ عادي</button>'+
+         '<button type="button" class="btn ghost" data-seq="'+esc(it.id)+'" data-rate=".6">▶ بطيء</button></div>'+
+         '<p class="note" style="margin-top:8px">اسمعه الأول من غير ما تبص على النص، وبعدين افتح الجمل تحت.</p></div>';
+      h+='<h2>جملة جملة</h2>';
+      it.lines.forEach(function(l,i){
+        h+='<div class="card"><div class="row" style="flex-wrap:wrap">'+PA(l.en,1,'عادي',1)+PA(l.en,.6,'بطيء',1)+'</div>'+
+           '<p class="q" style="margin:10px 0 4px;direction:ltr;text-align:left">'+esc(l.en)+'</p><p class="note" style="font-size:16px">'+esc(l.ar)+'</p></div>';
+      });
+      h+='<h2>أسئلة</h2><div class="card" id="quiz"></div>';
+      var pv=k?'<a class="btn ghost" href="#listen/'+all[k-1].id+'">← '+esc(all[k-1].title)+'</a>':'<span></span>';
+      var nx=k<all.length-1?'<a class="btn" href="#listen/'+all[k+1].id+'">'+esc(all[k+1].title)+' →</a>':'<a class="btn" href="#speak">المحادثة →</a>';
+      h+='<div class="pager">'+pv+nx+'</div>';
+      box.innerHTML=h;
+      quiz(document.getElementById('quiz'),it.qs,'l:'+it.id);
+    });
+  }};
+};
+pages.speak=function(){
+  if(!secReady('speak'))return soon('المحادثة');
+  return {html:crumb(['home','الرئيسية'],'المحادثة')+'<h1>المحادثة</h1>'+secIntro('مواقف يومية بجمل جاهزة تقولها بنفسك. اسمع الجملة عادي وبطيء، كررها بصوت عالي، واقرا النصيحة تحتها.')+'<div id="sl"><p class="note">بيحمّل...</p></div>',after:function(){
+    loadSec('speak',function(all){
+      var box=document.getElementById('sl'),h='';
+      D.levels.forEach(function(l){
+        var ls=all.filter(function(x){return x.lv===l.code});if(!ls.length)return;
+        h+='<h2>مستوى <span class="en">'+l.code+'</span> · '+esc(l.title)+'</h2><div class="list">'+ls.map(function(x){
+          return '<a class="li" href="#speak/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+x.phrases.length+' جمل · '+x.qs.length+' أسئلة</small></a>'}).join('')+'</div>';
+      });
+      box.innerHTML=h||'<p class="note">لسه.</p>';
+    });
+  }};
+};
+pages.speakItem=function(id){
+  if(!secReady('speak'))return soon('المحادثة');
+  return {html:crumb(['home','الرئيسية'],'المحادثة')+'<div id="li"><p class="note">بيحمّل...</p></div>',after:function(){
+    loadSec('speak',function(all){
+      var k=all.map(function(x){return x.id}).indexOf(id),it=all[k],box=document.getElementById('li');
+      if(!it){box.innerHTML='<h1>الموقف مش موجود</h1><p><a href="#speak">كل المواقف</a></p>';return}
+      SEQTXT[it.id]=it.phrases.map(function(p){return p.en});
+      var h='<h1>'+esc(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
+      h+='<div class="card"><b>الجمل كلها ورا بعض</b><div class="row" style="margin-top:8px;flex-wrap:wrap"><button type="button" class="btn" data-seq="'+esc(it.id)+'" data-rate="1">▶ عادي</button><button type="button" class="btn ghost" data-seq="'+esc(it.id)+'" data-rate=".6">▶ بطيء</button></div></div>';
+      h+='<h2>الجمل</h2>';
+      it.phrases.forEach(function(p){
+        h+='<div class="card"><p class="q" style="direction:ltr;text-align:left;margin:0 0 6px">'+esc(p.en)+'</p><p class="note" style="font-size:16px">'+esc(p.ar)+'</p>'+
+           '<div class="row" style="margin-top:8px;flex-wrap:wrap">'+PA(p.en,1,'عادي',1)+PA(p.en,.6,'بطيء للتدريب',1)+'</div>'+
+           (p.tip?'<p class="note" style="margin-top:8px">'+bd(p.tip)+'</p>':'')+'</div>';
+      });
+      if(it.tips&&it.tips.length)h+='<h2>تدريب النطق</h2><div class="card"><ol class="steps">'+it.tips.map(function(t){return '<li>'+bd(t)+'</li>'}).join('')+'</ol></div>';
+      h+='<h2>اختبر نفسك</h2><div class="card" id="quiz"></div>';
+      var pv=k?'<a class="btn ghost" href="#speak/'+all[k-1].id+'">← '+esc(all[k-1].title)+'</a>':'<span></span>';
+      var nx=k<all.length-1?'<a class="btn" href="#speak/'+all[k+1].id+'">'+esc(all[k+1].title)+' →</a>':'<a class="btn" href="#read">القراءة →</a>';
+      h+='<div class="pager">'+pv+nx+'</div>';
+      box.innerHTML=h;
+      quiz(document.getElementById('quiz'),it.qs,'sp:'+it.id);
+    });
+  }};
+};
+pages.read=function(){
+  if(!secReady('read'))return soon('القراءة');
+  return {html:crumb(['home','الرئيسية'],'القراءة')+'<h1>القراءة</h1>'+secIntro('نصوص قصيرة لكل مستوى: اقرا مرة بسرعة، ومرة تانية وأنت بتدور على تفاصيل الأسئلة. تحت كل نص كلمات صعبة بمعناها.')+'<div id="sl"><p class="note">بيحمّل...</p></div>',after:function(){
+    loadSec('read',function(all){
+      var box=document.getElementById('sl'),h='';
+      D.levels.forEach(function(l){
+        var ls=all.filter(function(x){return x.lv===l.code});if(!ls.length)return;
+        h+='<h2>مستوى <span class="en">'+l.code+'</span> · '+esc(l.title)+'</h2><div class="list">'+ls.map(function(x){
+          return '<a class="li" href="#read/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+x.qs.length+' أسئلة</small></a>'}).join('')+'</div>';
+      });
+      box.innerHTML=h||'<p class="note">لسه.</p>';
+    });
+  }};
+};
+pages.readItem=function(id){
+  if(!secReady('read'))return soon('القراءة');
+  return {html:crumb(['home','الرئيسية'],'القراءة')+'<div id="li"><p class="note">بيحمّل...</p></div>',after:function(){
+    loadSec('read',function(all){
+      var k=all.map(function(x){return x.id}).indexOf(id),it=all[k],box=document.getElementById('li');
+      if(!it){box.innerHTML='<h1>النص مش موجود</h1><p><a href="#read">كل النصوص</a></p>';return}
+      var h='<h1>'+esc(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
+      h+='<div class="card"><div class="row" style="margin-bottom:10px;flex-wrap:wrap">'+PA(it.text,1,'اسمع النص',1)+PA(it.text,.6,'بطيء',1)+'</div>'+
+         '<p class="en" style="direction:ltr;text-align:left;line-height:2">'+esc(it.text)+'</p></div>';
+      if(it.gloss&&it.gloss.length)h+='<h2>كلمات صعبة</h2><div class="tw"><table><tr><th class="en">English</th><th>المعنى</th></tr>'+it.gloss.map(function(g){return '<tr><td class="en">'+esc(g[0])+'</td><td>'+esc(g[1])+'</td></tr>'}).join('')+'</table></div>';
+      h+='<h2>أسئلة الفهم</h2><div class="card" id="quiz"></div>';
+      var pv=k?'<a class="btn ghost" href="#read/'+all[k-1].id+'">← '+esc(all[k-1].title)+'</a>':'<span></span>';
+      var nx=k<all.length-1?'<a class="btn" href="#read/'+all[k+1].id+'">'+esc(all[k+1].title)+' →</a>':'<a class="btn" href="#write">الكتابة →</a>';
+      h+='<div class="pager">'+pv+nx+'</div>';
+      box.innerHTML=h;
+      quiz(document.getElementById('quiz'),it.qs,'r:'+it.id);
+    });
+  }};
+};
+pages.write=function(){
+  if(!secReady('write'))return soon('الكتابة');
+  return {html:crumb(['home','الرئيسية'],'الكتابة')+'<h1>الكتابة</h1>'+secIntro('تمرين كتابة قصير في كل مستوى: اكتب في ورقة أو في الملاحظات، وبعدين قارن بالنموذج وراجع كتابتك على النقط.')+'<div id="sl"><p class="note">بيحمّل...</p></div>',after:function(){
+    loadSec('write',function(all){
+      var box=document.getElementById('sl'),h='';
+      D.levels.forEach(function(l){
+        var ls=all.filter(function(x){return x.lv===l.code});if(!ls.length)return;
+        h+='<h2>مستوى <span class="en">'+l.code+'</span> · '+esc(l.title)+'</h2><div class="list">'+ls.map(function(x){
+          return '<a class="li" href="#write/'+x.id+'"><span>✍ '+esc(x.title)+'</span><small>'+(x.checks?x.checks.length+' نقط مراجعة':'تمرين')+'</small></a>'}).join('')+'</div>';
+      });
+      box.innerHTML=h||'<p class="note">لسه.</p>';
+    });
+  }};
+};
+pages.writeItem=function(id){
+  if(!secReady('write'))return soon('الكتابة');
+  return {html:crumb(['home','الرئيسية'],'الكتابة')+'<div id="li"><p class="note">بيحمّل...</p></div>',after:function(){
+    loadSec('write',function(all){
+      var k=all.map(function(x){return x.id}).indexOf(id),it=all[k],box=document.getElementById('li');
+      if(!it){box.innerHTML='<h1>التمرين مش موجود</h1><p><a href="#write">كل التمارين</a></p>';return}
+      var h='<h1>'+esc(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
+      h+='<div class="card"><b>اكتب في ورقة أو في الملاحظات بتاعتك، وبعدين قارن بالنموذج.</b><p class="note">النموذج مش الإجابة الوحيدة الصح، هو شكل الإجابة الصح.</p><button type="button" class="btn ghost" id="show">شوف النموذج</button></div>';
+      h+='<div id="model" style="display:none"><h2>نموذج إجابة</h2><div class="card">'+it.model.map(function(m,i){return '<div class="sent'+(i?'':' first')+'"><div><div class="e en" style="line-height:1.9;direction:ltr;text-align:left">'+esc(m[0])+'</div><div class="note" style="font-size:16px">'+esc(m[1])+'</div></div></div>'}).join('')+'</div></div>';
+      if(it.checks&&it.checks.length)h+='<h2>راجع كتابتك على النقط دي</h2><div class="card"><ol class="steps">'+it.checks.map(function(c){return '<li>'+bd(c)+'</li>'}).join('')+'</ol></div>';
+      h+='<p style="margin-top:16px"><button type="button" class="btn" id="fin">خلصت الكتابة</button></p>';
+      var pv=k?'<a class="btn ghost" href="#write/'+all[k-1].id+'">← '+esc(all[k-1].title)+'</a>':'<a class="btn ghost" href="#read">← القراءة</a>';
+      var nx=k<all.length-1?'<a class="btn" href="#write/'+all[k+1].id+'">'+esc(all[k+1].title)+' →</a>':'<a class="btn" href="#quiz">الاختبارات →</a>';
+      h+='<div class="pager">'+pv+nx+'</div>';
+      box.innerHTML=h;
+      document.getElementById('show').addEventListener('click',function(){document.getElementById('model').style.display='block';this.style.display='none'});
+      document.getElementById('fin').addEventListener('click',function(){setP('w:'+it.id,1);this.textContent='اتسجل ✓';this.className='btn ghost'});
+    });
+  }};
+};
+pages.quiz=function(){
+  if(!secReady('tests'))return soon('اختبارات المستويات');
+  var info=secInfo('tests'),p=pr(),h=crumb(['home','الرئيسية'],'الاختبارات')+'<h1>اختبارات المستويات</h1>'+secIntro('اختبار شامل بعد كل مستوى: قواعد ومفردات وقراءة واستماع. كل سؤال بيقولك ليه الإجابة صح أو غلط، وفي الآخر تقييم لمستواك.');
+  h+='<div class="list">';
+  info.levels.forEach(function(c){var n=(info.per&&info.per[c])||0;h+='<a class="li" href="#quiz/'+c+'"><span>اختبار مستوى <span class="en">'+c+'</span></span><small>'+(n?ar(n)+' سؤال':'اختبار')+(p['test:'+c]!=null?' · '+ar(p['test:'+c])+' صح':'')+'</small></a>'});
+  h+='</div>';
+  h+='<h2>اختبار تحديد المستوى</h2><p class="note">لو مش عارف تبدأ منين، الاختبار التكيفي ده بيحدد مستوى البداية.</p><a class="btn" href="#test">اختبار تحديد المستوى</a>';
+  return h;
+};
+pages.levelTest=function(code){
+  if(!secReady('tests'))return soon('اختبارات المستويات');
+  return {html:crumb(['home','الرئيسية'],'اختبارات')+'<div id="lt"><p class="note">بيحمّل الاختبار...</p></div>',after:function(){
+    loadSec('tests',function(all){
+      var it=all.filter(function(x){return x.lv===code})[0],box=document.getElementById('lt');
+      if(!it){box.innerHTML='<h1>الاختبار مش موجود</h1><p><a href="#quiz">كل الاختبارات</a></p>';return}
+      var lv=D.levels.filter(function(l){return l.code===code})[0];
+      box.innerHTML='<h1>اختبار مستوى <span class="en">'+code+'</span>'+(lv?' · '+esc(lv.title):'')+'</h1>'+secIntro(ar(it.qs.length)+' سؤال على كل حاجة في المستوى: قواعد، مفردات، قراءة، واستماع. جاوب واقرا شرح كل سؤال.')+'<div class="card" id="quiz"></div>';
+      quiz(document.getElementById('quiz'),it.qs,'test:'+code);
+    });
+  }};
+};
+var SECNAME={home:'الرئيسية',map:'كل الدروس',test:'اختبار المستوى',abc:'الحروف والنطق',vocab:'الكلمات',gram:'القواعد',l:'حرف',t:'موضوع',g:'درس قواعد',lv:'مستوى',w:'بنك كلمات',listen:'الاستماع',speak:'المحادثة',read:'القراءة',write:'الكتابة',quiz:'الاختبارات'};
 function notFound(){return '<h1>الصفحة دي مش موجودة</h1><p class="lead"><a href="#home">ارجع للرئيسية</a></p>'}
 function route(){
   var h=(location.hash||'#home').slice(1),parts=h.split('/'),r;
@@ -287,14 +535,20 @@ function route(){
   var a=parts[0],b=parts[1];
   if(a==='home')r=pages.home();else if(a==='map')r=pages.map();else if(a==='test')r=pages.test();
   else if(a==='abc')r=pages.abc();else if(a==='vocab')r=pages.vocab();else if(a==='gram')r=pages.gram();
-  else if(a==='l')r=pages.letter(b);else if(a==='t')r=pages.topic(b);else if(a==='g')r=pages.grammar(b);else if(a==='lv')r=pages.level(b);else if(a==='w')r=pages.words(b);else r=pages.home();
+  else if(a==='l')r=pages.letter(b);else if(a==='t')r=pages.topic(b);else if(a==='g')r=pages.grammar(b);else if(a==='lv')r=pages.level(b);else if(a==='w')r=pages.words(b);
+  else if(a==='listen')r=b?pages.listenItem(b):pages.listen();
+  else if(a==='speak')r=b?pages.speakItem(b):pages.speak();
+  else if(a==='read')r=b?pages.readItem(b):pages.read();
+  else if(a==='write')r=b?pages.writeItem(b):pages.write();
+  else if(a==='quiz')r=b?pages.levelTest(b):pages.quiz();
+  else r=pages.home();
   var html=typeof r==='string'?r:r.html;
   app.innerHTML=top()+html;window.scrollTo(0,0);
   try{if(window.EazProgress)EazProgress.visit('en',a||'home',SECNAME[a]?(SECNAME[a]+(a==='lv'&&b?' '+b:'')):'قسم')}catch(e){}
   if(r&&r.after)r.after();
   if(location.protocol==='file:'){document.querySelectorAll('.video').forEach(function(v){var f=v.querySelector('iframe');var id=f.src.split('/embed/')[1].split('?')[0];v.outerHTML='<div class="card" style="text-align:center"><p>اليوتيوب بيمنع التشغيل جوه ملف على الجهاز، فاتفرج على الفيديو من هنا (وعلى الموقع الأونلاين بيشتغل جوه الصفحة).</p><a class="btn" href="https://www.youtube.com/shorts/'+id+'">▶ شغّل الفيديو على يوتيوب</a></div>'})}
 }
-window.addEventListener('hashchange',route);route();
+window.addEventListener('hashchange',route);secLoad(route);
 })();
 </script>
 </body></html>

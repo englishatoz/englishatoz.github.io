@@ -105,7 +105,7 @@ pages.home=function(){
   var last=(window.EazProgress?EazProgress.last():null);
   var canCont=!!(last&&last.lang==='es'&&last.href&&last.section&&last.section!=='home');
   h+='<div class="langhead"><div class="row1"><span class="glyph">ES</span><div><h1>إسباني</h1><div class="latin">Español desde cero</div></div></div>'+
-     '<p class="lead">من الصفر للإتقان، بالعربي. كل الأقسام مفتوحة من أول زيارة، والشرح كله بالمصري.</p>'+
+     '<p class="lead">من الصفر للإتقان، بالعربي. الأقسام التسعة مفتوحة من أول زيارة لحد B2، وفي C1 وC2 كلمات بس. الشرح كله بالمصري.</p>'+
      '<div class="bar"><i style="width:'+pct+'%"></i></div>'+
      '<p class="note" style="margin:0 0 10px">'+(tot?('خلصت '+ar(dn)+' من '+ar(tot)+' وحدة ('+ar(pct)+'٪)'):'لسه مبدأناش')+'</p>'+
      (canCont?'<a class="go" href="'+esc(last.href)+'">كمّل من حيث وقفت</a>':'<a class="go" href="#test">ابدأ من اختبار المستوى</a>')+
@@ -433,7 +433,7 @@ pages.levelTest=function(code){
 /* ---------- adaptive placement ---------- */
 var SKILL={g:'قواعد',v:'كلمات',r:'قراءة',l:'استماع'};
 pages.test=function(){
-  return {html:'<h1>اختبار تحديد المستوى</h1><p class="lead">الاختبار بيغطي القواعد والكلمات والقراءة والاستماع، من A1 لـ C2. الأسئلة بتصعب لو جاوبت صح، وبتسهّل لو غلطت، فمش هتجاوب حتى ٣٦ سؤال · هتجاوب حوالي ٢٤. في الآخر بيطلع مستواك ونقاط قوتك وضعفك، وبيوديك على الدرس المناسب.</p><p class="note">ده تقدير لمستوى البداية على الموقع ده، مش شهادة معتمدة: مفيش كلام ولا كتابة هنا.</p><div class="card" id="placement"><button type="button" class="btn" id="go">ابدأ الاختبار</button></div>',after:function(){
+  return {html:'<h1>اختبار تحديد المستوى</h1><p class="lead">الاختبار بيغطي القواعد والكلمات والقراءة والاستماع، من A1 لـ C2. بنك ٣٦ سؤال، والأسئلة بتصعب لو جاوبت صح وبتسهّل لو غلطت، فبتوصل لمستواك قبل ما تخلصهم كلهم. في الآخر بيطلع مستواك ونقاط قوتك وضعفك، وبيوديك على الدرس المناسب.</p><p class="note">ده تقدير لمستوى البداية على الموقع ده، مش شهادة معتمدة: مفيش كلام ولا كتابة هنا.</p><div class="card" id="placement"><button type="button" class="btn" id="go">ابدأ الاختبار</button></div>',after:function(){
     document.getElementById('go').addEventListener('click',function(){startTest()});
   }};
 };
@@ -616,7 +616,8 @@ function boot(){
     });
     return V3.langPage({
       id:'es',name:'الإسباني',latin:'Español desde cero',img:'/assets/img/v3/lang-es.png',
-      note:'من الصفر للإتقان، بالعربي. كل الأقسام مفتوحة من أول زيارة، والشرح كله بالمصري.',
+      note:'من الصفر للإتقان، بالعربي. الأقسام التسعة مفتوحة من أول زيارة لحد B2، وفي C1 وC2 كلمات بس. الشرح كله بالمصري.',
+      secDesc:{gram:'شرح وأمثلة وتمارين من A1 لـ B2 (C1 وC2 كلمات بس)'},
       words:wc,topics:tt,grammar:(DB.grammar||[]).length,
       listen:(DB.listen||[]).length,speak:(DB.speak||[]).length,
       read:(DB.read||[]).length,write:(DB.write||[]).length,
