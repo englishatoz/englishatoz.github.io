@@ -484,7 +484,7 @@ pages.readItem=function(id){
   var it=DB.read[k],h=crumb('القراءة')+'<h1>'+bidi(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
   h+='<div class="card"><div class="row" style="margin-bottom:10px"><button type="button" class="btn ghost" data-a="'+it.a+'">▶ اسمع النص</button><button type="button" class="btn ghost" data-a="'+it.s+'">▶ بطيء</button></div>'+
      '<p class="en" style="direction:ltr;text-align:left;line-height:2">'+esc(it.text)+'</p></div>';
-  if(it.gloss&&it.gloss.length){h+='<h2>كلمات صعبة</h2><div class="tw"><table><tr><th class="en">Español</th><th>المعنى</th></tr>'+it.gloss.map(function(g){return '<tr><td class="en">'+esc(g[0])+'</td><td>'+esc(g[1])+'</td></tr>'}).join('')+'</table></div>'}
+  if(it.gloss&&it.gloss.length){h+='<h2>كلمات صعبة</h2><div class="tw"><table><tr><th class="en">Italiano</th><th>المعنى</th></tr>'+it.gloss.map(function(g){return '<tr><td class="en">'+esc(g[0])+'</td><td>'+esc(g[1])+'</td></tr>'}).join('')+'</table></div>'}
   h+='<h2>أسئلة الفهم</h2><div class="card" id="quiz"></div>';
   var pv=k?'<a class="btn ghost" href="#read/'+DB.read[k-1].id+'">← '+esc(DB.read[k-1].title)+'</a>':'<span></span>';
   var nx=k<DB.read.length-1?'<a class="btn" href="#read/'+DB.read[k+1].id+'">'+esc(DB.read[k+1].title)+' →</a>':'<a class="btn" href="#write">الكتابة →</a>';
