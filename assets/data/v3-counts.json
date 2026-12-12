@@ -40,10 +40,10 @@
    "href": "/en/",
    "img": "/assets/img/v3/lang-en.png",
    "on": true,
-   "words": 8398,
-   "topics": 576,
+   "words": 8437,
+   "topics": 574,
    "grammar": 90,
-   "audio": 16463,
+   "audio": 16462,
    "range": "A1 → C2",
    "sectionIds": [
     "abc",
@@ -63,7 +63,7 @@
     "a": "/audio/add.mp3"
    },
    "sections": "٩",
-   "sub": "٩ من ٩ أقسام في كل المستويات A1 → C2 · ٥٬٤٥٧ كلمة بالنطق والصوت"
+   "sub": "٩ من ٩ أقسام في كل المستويات A1 → C2 · ٥٬٤٧٨ كلمة بالنطق والصوت"
   },
   {
    "id": "it",
