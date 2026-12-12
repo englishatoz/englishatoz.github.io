@@ -10,6 +10,10 @@ function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){re
 function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
 function ar(n){return (window.EAZ&&EAZ.ar)?EAZ.ar(n):String(n)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function bidi(s){var t=String(s==null?'':s),out='',i=0,isAr=/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/;
+  while(i<t.length){var ar=isAr.test(t[i]),j=i;while(j<t.length&&isAr.test(t[j])===ar)j++;var seg=t.slice(i,j);
+    out+=ar?esc(seg):'<span dir="ltr" style="unicode-bidi:isolate">'+esc(seg)+'</span>';i=j}
+  return out}
 function rnd(a){var r=a.slice();for(var i=r.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=r[i];r[i]=r[j];r[j]=t}return r}
 var hasLatin=/[A-Za-zÁÉÍÓÚÜÑáéíóúüñ¿¡]/;
 function bi(s){return esc(s).replace(/(¿[^¿?]{0,80}\?|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ][A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9'’\- ,.:;!?()]*)/g,function(m){return '<span class="bi">'+m+'</span>'})}
@@ -247,17 +251,17 @@ pages.level=function(code){
     h+='<h2>ابدأ بالحروف</h2><p class="note">لو دي أول مرة تتعلم إيطالي، الحروف والنطق أول خطوة.</p><a class="btn ghost" href="#abc">الحروف والنطق →</a>';
   }
   var gs=(DB.grammar||[]).filter(function(x){return x.lv===code});
-  if(gs.length){h+='<h2>القواعد</h2><div class="list">'+gs.map(function(x){return '<a class="li" href="#gram/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+(s.done['g:'+x.id]?'✓ خلص':'')+'</small></a>'}).join('')+'</div>'}
+  if(gs.length){h+='<h2>القواعد</h2><div class="list">'+gs.map(function(x){return '<a class="li" href="#gram/'+x.id+'"><span>'+bidi(x.title)+'</span><small>'+(s.done['g:'+x.id]?'✓ خلص':'')+'</small></a>'}).join('')+'</div>'}
   var ts=(DB.vocab||[]).filter(function(x){return x.lv===code});
-  if(ts.length){h+='<h2>الكلمات</h2><div class="list">'+ts.map(function(x){return '<a class="li" href="#vocab/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+x.words.length+' كلمة '+(s.done['t:'+x.id]?'✓':'')+'</small></a>'}).join('')+'</div>'}
+  if(ts.length){h+='<h2>الكلمات</h2><div class="list">'+ts.map(function(x){return '<a class="li" href="#vocab/'+x.id+'"><span>'+bidi(x.title)+'</span><small>'+x.words.length+' كلمة '+(s.done['t:'+x.id]?'✓':'')+'</small></a>'}).join('')+'</div>'}
   var ls=(DB.listen||[]).filter(function(x){return x.lv===code});
-  if(ls.length){h+='<h2>الاستماع</h2><div class="list">'+ls.map(function(x){return '<a class="li" href="#listen/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+(s.done['l:'+x.id]?'✓':'')+'</small></a>'}).join('')+'</div>'}
+  if(ls.length){h+='<h2>الاستماع</h2><div class="list">'+ls.map(function(x){return '<a class="li" href="#listen/'+x.id+'"><span>'+bidi(x.title)+'</span><small>'+(s.done['l:'+x.id]?'✓':'')+'</small></a>'}).join('')+'</div>'}
   var sp=(DB.speak||[]).filter(function(x){return x.lv===code});
-  if(sp.length){h+='<h2>المحادثة</h2><div class="list">'+sp.map(function(x){return '<a class="li" href="#speak/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+(s.done['sp:'+x.id]?'✓':'')+'</small></a>'}).join('')+'</div>'}
+  if(sp.length){h+='<h2>المحادثة</h2><div class="list">'+sp.map(function(x){return '<a class="li" href="#speak/'+x.id+'"><span>'+bidi(x.title)+'</span><small>'+(s.done['sp:'+x.id]?'✓':'')+'</small></a>'}).join('')+'</div>'}
   var rd=(DB.read||[]).filter(function(x){return x.lv===code});
-  if(rd.length){h+='<h2>القراءة والكتابة</h2><div class="list">'+rd.map(function(x){return '<a class="li" href="#read/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+(s.done['r:'+x.id]?'✓':'')+'</small></a>'}).join('')+'</div>'}
+  if(rd.length){h+='<h2>القراءة والكتابة</h2><div class="list">'+rd.map(function(x){return '<a class="li" href="#read/'+x.id+'"><span>'+bidi(x.title)+'</span><small>'+(s.done['r:'+x.id]?'✓':'')+'</small></a>'}).join('')+'</div>'}
   var wr=(DB.write||[]).filter(function(x){return x.lv===code});
-  if(wr.length){h+='<div class="list" style="margin-top:8px">'+wr.map(function(x){return '<a class="li" href="#write/'+x.id+'"><span>✍ '+esc(x.title)+'</span><small>'+(s.done['w:'+x.id]?'✓':'')+'</small></a>'}).join('')+'</div>'}
+  if(wr.length){h+='<div class="list" style="margin-top:8px">'+wr.map(function(x){return '<a class="li" href="#write/'+x.id+'"><span>✍ '+bidi(x.title)+'</span><small>'+(s.done['w:'+x.id]?'✓':'')+'</small></a>'}).join('')+'</div>'}
   if(DB.test&&DB.test[code])h+='<h2>اختبار المستوى</h2><div class="list"><a class="li" href="#quiz/'+code+'"><span>اختبار '+code+' الكامل</span><small>'+DB.test[code].qs.length+' سؤال</small></a></div>';
   var parts=lvParts(code),miss=[];
   if(!parts.grammar)miss.push('القواعد');
@@ -311,7 +315,7 @@ pages.vocab=function(){
     h+='<h2>مستوى <span class="en">'+c+'</span> · '+LVNAME[c]+' <small class="note">· '+((DB.wordCount&&DB.wordCount[c])||0)+' كلمة</small></h2>';
     if(wm&&wm.source)h+='<p class="note">المصدر: '+esc(wm.source.name)+' — <a href="'+esc(wm.source.url)+'" target="_blank" rel="noopener">القائمة الرسمية</a></p>';
     h+='<div class="list">';
-    ts.forEach(function(t){h+='<a class="li" href="#vocab/'+t.id+'"><span>'+esc(t.title)+'</span><small>'+t.words.length+' كلمة '+(s.done['t:'+t.id]?'✓':'')+'</small></a>'});
+    ts.forEach(function(t){h+='<a class="li" href="#vocab/'+t.id+'"><span>'+bidi(t.title)+'</span><small>'+t.words.length+' كلمة '+(s.done['t:'+t.id]?'✓':'')+'</small></a>'});
     h+='</div>';
   });
   return h;
@@ -319,7 +323,7 @@ pages.vocab=function(){
 pages.topic=function(id){
   var k=(DB.vocab||[]).map(function(t){return t.id}).indexOf(id);
   if(k<0)return notFound();
-  var t=DB.vocab[k],h=crumb('الكلمات')+'<h1>'+esc(t.title)+' '+lvBadge(t.lv)+'</h1><p class="lead">'+esc(t.intro)+'</p>';
+  var t=DB.vocab[k],h=crumb('الكلمات')+'<h1>'+bidi(t.title)+' '+lvBadge(t.lv)+'</h1><p class="lead">'+esc(t.intro)+'</p>';
   h+='<p><a class="btn ghost" href="#cards/'+t.id+'">فلاش كاردز الموضوع ('+t.words.length+' كارت)</a></p><div class="card">';
   t.words.forEach(function(w){
     h+=wordRow({es:w.es,ar:w.ar,pron:w.pron,pos:w.pos,ex:w.ex,exar:w.exar,a:w.a,s:w.s,lv:t.lv});
@@ -344,13 +348,13 @@ pages.cards=function(id){
     LV.forEach(function(c){
       var ts=(DB.vocab||[]).filter(function(x){return x.lv===c});
       if(!ts.length)return;
-      hh+='<h2>مستوى <span class="en">'+c+'</span></h2><div class="list">'+ts.map(function(t){return '<a class="li" href="#cards/'+t.id+'"><span>'+esc(t.title)+'</span><small>'+t.words.length+' كارت</small></a>'}).join('')+'</div>';
+      hh+='<h2>مستوى <span class="en">'+c+'</span></h2><div class="list">'+ts.map(function(t){return '<a class="li" href="#cards/'+t.id+'"><span>'+bidi(t.title)+'</span><small>'+t.words.length+' كارت</small></a>'}).join('')+'</div>';
     });
     return hh;
   }
   var k=(DB.vocab||[]).map(function(t){return t.id}).indexOf(id);
   if(k<0)return notFound();
-  var t=DB.vocab[k],s=st(),h=crumb('فلاش كاردز')+'<h1>فلاش كاردز · '+esc(t.title)+'</h1><p class="lead">الكارت بيوريك الكلمة الإيطالي. قول معناها بصوت عالي، بعدين اقلبه. لو عرفت اضغط «عرفتها»، لو لأ «مش عارف» — والكلمة الغلط بترجع في المراجعة في صفحة التقدم.</p><div id="deck"></div>';
+  var t=DB.vocab[k],s=st(),h=crumb('فلاش كاردز')+'<h1>فلاش كاردز · '+bidi(t.title)+'</h1><p class="lead">الكارت بيوريك الكلمة الإيطالي. قول معناها بصوت عالي، بعدين اقلبه. لو عرفت اضغط «عرفتها»، لو لأ «مش عارف» — والكلمة الغلط بترجع في المراجعة في صفحة التقدم.</p><div id="deck"></div>';
   return {html:h,after:function(){
     var deck=rnd(t.words).slice(),i=0,know=0,no=0,box=document.getElementById('deck');
     function draw(){
@@ -381,7 +385,7 @@ pages.gram=function(){
     var gs=(DB.grammar||[]).filter(function(g){return g.lv===c});
     if(!gs.length)return;
     h+='<h2>مستوى <span class="en">'+c+'</span> · '+LVNAME[c]+'</h2><div class="list">';
-    gs.forEach(function(g){h+='<a class="li" href="#gram/'+g.id+'"><span>'+esc(g.title)+'</span><small>'+(s.done['g:'+g.id]?'✓ خلص':'')+'</small></a>'});
+    gs.forEach(function(g){h+='<a class="li" href="#gram/'+g.id+'"><span>'+bidi(g.title)+'</span><small>'+(s.done['g:'+g.id]?'✓ خلص':'')+'</small></a>'});
     h+='</div>';
   });
   return h;
@@ -389,7 +393,7 @@ pages.gram=function(){
 pages.lesson=function(id){
   var k=(DB.grammar||[]).map(function(g){return g.id}).indexOf(id);
   if(k<0)return notFound();
-  var g=DB.grammar[k],h=crumb('القواعد')+'<h1>'+esc(g.title)+' '+lvBadge(g.lv)+'</h1><p class="lead">'+esc(g.summary)+'</p>';
+  var g=DB.grammar[k],h=crumb('القواعد')+'<h1>'+bidi(g.title)+' '+lvBadge(g.lv)+'</h1><p class="lead">'+esc(g.summary)+'</p>';
   g.blocks.forEach(function(b){
     if(b[0]==='h')h+='<h2>'+esc(b[1])+'</h2>';
     else if(b[0]==='p')h+='<p>'+bi(b[1])+'</p>';
@@ -409,7 +413,7 @@ pages.listen=function(){
     var ls=(DB.listen||[]).filter(function(x){return x.lv===c});
     if(!ls.length)return;
     h+='<h2>مستوى <span class="en">'+c+'</span></h2><div class="list">';
-    ls.forEach(function(x){h+='<a class="li" href="#listen/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+x.lines.length+' جملة · '+x.qs.length+' أسئلة '+(s.done['l:'+x.id]?'✓':'')+'</small></a>'});
+    ls.forEach(function(x){h+='<a class="li" href="#listen/'+x.id+'"><span>'+bidi(x.title)+'</span><small>'+x.lines.length+' جملة · '+x.qs.length+' أسئلة '+(s.done['l:'+x.id]?'✓':'')+'</small></a>'});
     h+='</div>';
   });
   return h;
@@ -417,7 +421,7 @@ pages.listen=function(){
 pages.listenItem=function(id){
   var k=(DB.listen||[]).map(function(x){return x.id}).indexOf(id);
   if(k<0)return notFound();
-  var it=DB.listen[k],h=crumb('الاستماع')+'<h1>'+esc(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
+  var it=DB.listen[k],h=crumb('الاستماع')+'<h1>'+bidi(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
   h+='<div class="card"><b>القصة كاملة</b><div class="row" style="margin-top:8px">'+
      '<button type="button" class="btn" data-a="'+it.full.a+'">▶ عادي</button>'+
      '<button type="button" class="btn ghost" data-a="'+it.full.s+'">▶ بطيء</button></div></div>';
@@ -439,7 +443,7 @@ pages.speak=function(){
     var sp=(DB.speak||[]).filter(function(x){return x.lv===c});
     if(!sp.length)return;
     h+='<h2>مستوى <span class="en">'+c+'</span></h2><div class="list">';
-    sp.forEach(function(x){h+='<a class="li" href="#speak/'+x.id+'"><span>'+esc(x.title)+'</span><small>'+x.phrases.length+' جمل '+(s.done['sp:'+x.id]?'✓':'')+'</small></a>'});
+    sp.forEach(function(x){h+='<a class="li" href="#speak/'+x.id+'"><span>'+bidi(x.title)+'</span><small>'+x.phrases.length+' جمل '+(s.done['sp:'+x.id]?'✓':'')+'</small></a>'});
     h+='</div>';
   });
   return h;
@@ -447,7 +451,7 @@ pages.speak=function(){
 pages.speakItem=function(id){
   var k=(DB.speak||[]).map(function(x){return x.id}).indexOf(id);
   if(k<0)return notFound();
-  var it=DB.speak[k],h=crumb('المحادثة')+'<h1>'+esc(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
+  var it=DB.speak[k],h=crumb('المحادثة')+'<h1>'+bidi(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
   h+='<h2>الجمل</h2>';
   it.phrases.forEach(function(p){
     h+='<div class="card"><p class="q" style="direction:ltr;text-align:left;margin:0 0 6px">'+esc(p.es)+'</p><p class="note" style="font-size:16px">'+esc(p.ar)+'</p>'+
@@ -468,8 +472,8 @@ pages.read=function(){
     var rd=(DB.read||[]).filter(function(x){return x.lv===c}),wr=(DB.write||[]).filter(function(x){return x.lv===c});
     if(!rd.length&&!wr.length)return;
     h+='<h2>مستوى <span class="en">'+c+'</span></h2><div class="list">';
-    rd.forEach(function(x){h+='<a class="li" href="#read/'+x.id+'"><span>قراءة: '+esc(x.title)+'</span><small>'+x.qs.length+' أسئلة '+(s.done['r:'+x.id]?'✓':'')+'</small></a>'});
-    wr.forEach(function(x){h+='<a class="li" href="#write/'+x.id+'"><span>كتابة: '+esc(x.title)+'</span><small>'+(s.done['w:'+x.id]?'✓':'')+'</small></a>'});
+    rd.forEach(function(x){h+='<a class="li" href="#read/'+x.id+'"><span>قراءة: '+bidi(x.title)+'</span><small>'+x.qs.length+' أسئلة '+(s.done['r:'+x.id]?'✓':'')+'</small></a>'});
+    wr.forEach(function(x){h+='<a class="li" href="#write/'+x.id+'"><span>كتابة: '+bidi(x.title)+'</span><small>'+(s.done['w:'+x.id]?'✓':'')+'</small></a>'});
     h+='</div>';
   });
   return h;
@@ -477,7 +481,7 @@ pages.read=function(){
 pages.readItem=function(id){
   var k=(DB.read||[]).map(function(x){return x.id}).indexOf(id);
   if(k<0)return notFound();
-  var it=DB.read[k],h=crumb('القراءة')+'<h1>'+esc(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
+  var it=DB.read[k],h=crumb('القراءة')+'<h1>'+bidi(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
   h+='<div class="card"><div class="row" style="margin-bottom:10px"><button type="button" class="btn ghost" data-a="'+it.a+'">▶ اسمع النص</button><button type="button" class="btn ghost" data-a="'+it.s+'">▶ بطيء</button></div>'+
      '<p class="en" style="direction:ltr;text-align:left;line-height:2">'+esc(it.text)+'</p></div>';
   if(it.gloss&&it.gloss.length){h+='<h2>كلمات صعبة</h2><div class="tw"><table><tr><th class="en">Español</th><th>المعنى</th></tr>'+it.gloss.map(function(g){return '<tr><td class="en">'+esc(g[0])+'</td><td>'+esc(g[1])+'</td></tr>'}).join('')+'</table></div>'}
@@ -490,7 +494,7 @@ pages.readItem=function(id){
 pages.writeItem=function(id){
   var k=(DB.write||[]).map(function(x){return x.id}).indexOf(id);
   if(k<0)return notFound();
-  var it=DB.write[k],h=crumb('الكتابة')+'<h1>'+esc(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
+  var it=DB.write[k],h=crumb('الكتابة')+'<h1>'+bidi(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
   h+='<div class="card"><b>اكتب في ورقة أو في الملاحظات بتاعتك، وبعدين قارن بالنموذج.</b><p class="note">النموذج مش الإجابة الوحيدة الصح، هو شكل الإجابة الصح.</p><button type="button" class="btn ghost" id="show">شوف النموذج</button></div>';
   h+='<div id="model" style="display:none"><h2>نموذج إجابة</h2><div class="card">'+it.model.map(function(m,i){return '<div class="sent'+(i?'':' first')+'"><div><div class="e en" style="line-height:1.9">'+esc(m[0])+'</div><div class="note" style="font-size:16px">'+esc(m[1])+'</div></div></div>'}).join('')+'</div></div>';
   if(it.checks&&it.checks.length)h+='<h2>راجع كتابتك على النقط دي</h2><div class="card"><ol class="steps">'+it.checks.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ol></div>';
@@ -696,9 +700,9 @@ pages.map=function(){
   h+='<h2>الحروف</h2><div class="grid ltr">';
   (DB.letters||[]).forEach(function(l){h+=tile('#abc/'+l.id,l.l,l.video?'▶ فيديو':'درس')});
   h+='</div><h2>المفردات بالموضوع</h2><div class="list">';
-  (DB.vocab||[]).forEach(function(t){h+='<a class="li" href="#vocab/'+t.id+'"><span>'+esc(t.title)+'</span><small>'+lvBadge(t.lv)+' '+ar(t.words.length)+' كلمة</small></a>'});
+  (DB.vocab||[]).forEach(function(t){h+='<a class="li" href="#vocab/'+t.id+'"><span>'+bidi(t.title)+'</span><small>'+lvBadge(t.lv)+' '+ar(t.words.length)+' كلمة</small></a>'});
   h+='</div><h2>القواعد</h2><div class="list">';
-  (DB.grammar||[]).forEach(function(g){h+='<a class="li" href="#gram/'+g.id+'"><span>'+esc(g.title)+'</span><small>'+lvBadge(g.lv)+'</small></a>'});
+  (DB.grammar||[]).forEach(function(g){h+='<a class="li" href="#gram/'+g.id+'"><span>'+bidi(g.title)+'</span><small>'+lvBadge(g.lv)+'</small></a>'});
   h+='</div>';
   return h;
 };
