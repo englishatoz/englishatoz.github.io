@@ -422,9 +422,10 @@ pages.listenItem=function(id){
   var k=(DB.listen||[]).map(function(x){return x.id}).indexOf(id);
   if(k<0)return notFound();
   var it=DB.listen[k],h=crumb('الاستماع')+'<h1>'+bidi(it.title)+' '+lvBadge(it.lv)+'</h1><p class="lead">'+esc(it.intro)+'</p>';
+  var _f=(typeof it.full==='string')?{a:it.full,s:it.full+'-slow'}:(it.full||{});
   h+='<div class="card"><b>القصة كاملة</b><div class="row" style="margin-top:8px">'+
-     '<button type="button" class="btn" data-a="'+it.full.a+'">▶ عادي</button>'+
-     '<button type="button" class="btn ghost" data-a="'+it.full.s+'">▶ بطيء</button></div></div>';
+     (_f.a?'<button type="button" class="btn" data-a="'+_f.a+'">▶ عادي</button>':'')+
+     (_f.s?'<button type="button" class="btn ghost" data-a="'+_f.s+'">▶ بطيء</button>':'')+'</div></div>';
   h+='<h2>جملة جملة</h2>';
   it.lines.forEach(function(l){
     h+='<div class="card"><div class="row"><button type="button" class="btn ghost" data-a="'+l.a+'">▶ عادي</button><button type="button" class="btn ghost" data-a="'+l.s+'">▶ بطيء</button></div>'+
