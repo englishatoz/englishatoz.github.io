@@ -1,0 +1,22 @@
+{"lv":"C1","qs":[
+{"t":"g","q":"Se ___ prima, avremmo evitato tutto.","opts":["fossimo intervenuti","intervenissimo","saremmo intervenuti"],"a":0,"why":"شرط مستحيل في الماضي: congiuntivo trapassato."},
+{"t":"g","q":"Agisce come se ___ lui il responsabile.","opts":["fosse","è","era"],"a":0,"why":"come se + congiuntivo imperfetto."},
+{"t":"g","q":"«Parto domani» → Ha detto che ___ il giorno dopo.","opts":["sarebbe partito","partirà","partiva"],"a":0,"why":"مستقبل في الكلام غير المباشر → condizionale passato."},
+{"t":"g","q":"Il modulo ___ firmato da tutti.","opts":["va","viene stato","è andato"],"a":0,"why":"andare + participio = لازم."},
+{"t":"g","q":"___ biglietti solo online.","opts":["Si vendono","Si vende","Si vende i"],"a":0,"why":"si passivante مع فاعل جمع."},
+{"t":"g","q":"Il treno ___ per partire.","opts":["sta","è","ha"],"a":0,"why":"stare per + infinito = على وشك."},
+{"t":"g","q":"Alla fine è ___ per accettare.","opts":["finito","riuscito","messo"],"a":0,"why":"finire per = ينتهي بـ."},
+{"t":"g","q":"___ nessuno obietta, procediamo.","opts":["Giacché","Ancorché","Purché"],"a":0,"why":"سبب: giacché."},
+{"t":"g","q":"___ difficile, il progetto va concluso.","opts":["Ancorché","Poiché","Quindi"],"a":0,"why":"تنازل + congiuntivo: ancorché."},
+{"t":"g","q":"___ lui che ha preso la decisione.","opts":["È","Ha","Fu"],"a":0,"why":"frase scissa: È lui che…"},
+{"t":"g","q":"La relazione, ___ consegnata ieri.","opts":["l ho","ho","ne ho"],"a":0,"why":"dislocazione a sinistra بضمير المفعول."},
+{"t":"g","q":"Firmo, a condizione che ___ la clausola.","opts":["cambino","cambiano","cambieranno"],"a":0,"why":"a condizione che + congiuntivo."},
+{"t":"t","q":"I dati ___ una tendenza negativa.","opts":["evidenziano","evidenza","evidente"],"a":0,"why":"فعل: i dati evidenziano."},
+{"t":"t","q":"___ opportuno rinviare la decisione.","opts":["Si ritiene","Si ritengono","Ritiene"],"a":0,"why":"si impersonale + صفة مفردة: si ritiene opportuno."},
+{"t":"t","q":"Il condizionamento passa dalle opportunità, non dai ___.","opts":["divieti","divieto","divietare"],"a":0,"why":"جمع: i divieti."},
+{"t":"t","q":"La proposta non tiene conto dei costi ___.","opts":["indiretti","indiretto","indirettamente"],"a":0,"why":"صفة تطابق الجمع: costi indiretti."},
+{"t":"t","q":"È una scelta politica, non una soluzione ___.","opts":["tecnica","tecnico","tecnicamente"],"a":0,"why":"مطابقة المؤنث: soluzione tecnica."},
+{"t":"t","q":"La perdita è una riduzione del patrimonio ___ collettivo.","opts":["cognitivo","cognitiva","cognizione"],"a":0,"why":"patrimonio مذكر: cognitivo."},
+{"t":"t","q":"Chiediamo un riscontro scritto con l indicazione dell ufficio ___.","opts":["competente","competenza","competenti"],"a":0,"why":"ufficio مفرد: competente."},
+{"t":"t","q":"Ove tali misure non ___ sufficienti, si rinvia la consegna.","opts":["fossero","sono","saranno"],"a":0,"why":"ove + congiuntivo imperfetto في السياق الماضي."}
+]}

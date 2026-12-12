@@ -1,0 +1,48 @@
+[
+{"id":"it-l-c1-etica-ai","title":"نقاش: أخلاقيات الذكاء الاصطناعي","lv":"C1","intro":"طاولة نقاش إذاعية. متخصصة أخلاقيات ومهندس بيانات بيتناقشوا مسؤولية الأنظمة الذكية. ركّز على أدوات التحفّظ والاعتراض.","lines":[
+{"es":"Quando un algoritmo sbaglia una diagnosi, di chi è la responsabilità?","ar":"لما خوارزمية تغلط في تشخيص، المسؤولية على مين؟","a":"it-l-c1-ai-1","s":"it-l-c1-ai-1-slow"},
+{"es":"Dal punto di vista tecnico, il sistema riflette i dati con cui è stato addestrato.","ar":"من الناحية التقنية، النظام بيعكس البيانات اللي اتدرب عليها.","a":"it-l-c1-ai-2","s":"it-l-c1-ai-2-slow"},
+{"es":"Appunto: se i dati sono distorti, la responsabilità non può essere della macchina.","ar":"بالظبط: لو البيانات متحيزة، المسؤولية مش ممكن تكون على الماكينة.","a":"it-l-c1-ai-3","s":"it-l-c1-ai-3-slow"},
+{"es":"Però chi sviluppa il sistema sa che quei dati sono distorti e va avanti lo stesso.","ar":"بس اللي بيطوّر النظام عارف إن البيانات متحيزة وبيكمّل برضه.","a":"it-l-c1-ai-4","s":"it-l-c1-ai-4-slow"},
+{"es":"Non necessariamente: molti team non hanno gli strumenti per accorgersene.","ar":"مش بالضرورة: فرق كتير ماعندهاش الأدوات عشان تدرك ده.","a":"it-l-c1-ai-5","s":"it-l-c1-ai-5-slow"},
+{"es":"Allora il problema è di trasparenza, non di intenzione.","ar":"يبقى المشكلة في الشفافية، مش في النية.","a":"it-l-c1-ai-6","s":"it-l-c1-ai-6-slow"},
+{"es":"Su questo sono d accordo, purché la trasparenza non diventi un alibi.","ar":"في دي موافق، بشرط الشفافية ماتبقاش عذر.","a":"it-l-c1-ai-7","s":"it-l-c1-ai-7-slow"},
+{"es":"Direi piuttosto che serve un obbligo di verifica indipendente prima dell uso clinico.","ar":"أقول بالأحرى إن لازم إلزام بمراجعة مستقلة قبل الاستخدام الطبي.","a":"it-l-c1-ai-8","s":"it-l-c1-ai-8-slow"},
+{"es":"E chi paga quella verifica? Se la paga chi sviluppa, il conflitto di interessi resta.","ar":"ومين هيدفع المراجعة دي؟ لو اللي طوّر هو اللي دفع، تضارب المصالح بيفضل.","a":"it-l-c1-ai-9","s":"it-l-c1-ai-9-slow"}],
+"full":{"a":"it-l-c1-ai-full","s":"it-l-c1-ai-full-slow"},
+"qs":[
+{"q":"المهندس بيرجّع سبب الخطأ لإيه؟","opts":["البيانات اللي اتدرب عليها النظام","سوء استخدام الأطباء","قلة السرعة"],"a":0,"why":"«il sistema riflette i dati con cui è stato addestrato»."},
+{"q":"المتخصصة قبلت إيه بشرط؟","opts":["الشفافية ماتبقاش عذر","إلغاء الأنظمة","تأجيل الاستخدام"],"a":0,"why":"«purché la trasparenza non diventi un alibi»."},
+{"q":"إيه المشكلة اللي طرحتها في الآخر؟","opts":["مين يدفع المراجعة المستقلة","مين يشتري النظام","مين يعلّم الأطباء"],"a":0,"why":"«chi paga quella verifica? … il conflitto di interessi resta»."}]},
+{"id":"it-l-c1-linguaggio-politico","title":"تحليل خطاب سياسي","lv":"C1","intro":"حلقة تحليل لغوي. اتنين بيفكّكوا خطاب سياسي: إزاي الكلمات بتخفي المسؤولية وتوجّه الرأي.","lines":[
+{"es":"Nel discorso di ieri ricorre spesso la formula «si è deciso».","ar":"في خطاب امبارح بتتكرر صيغة «اتقرر».","a":"it-l-c1-pol-1","s":"it-l-c1-pol-1-slow"},
+{"es":"Esatto, ed è un modo per non dire chi ha deciso.","ar":"بالظبط، ودي طريقة عشان ماتقولش مين قرر.","a":"it-l-c1-pol-2","s":"it-l-c1-pol-2-slow"},
+{"es":"Il passivo impersonale scarica la responsabilità su un soggetto invisibile.","ar":"المبني للمجهول غير الشخصي بيحمّل المسؤولية على فاعل مختفي.","a":"it-l-c1-pol-3","s":"it-l-c1-pol-3-slow"},
+{"es":"Però in italiano è anche una forma di cortesia istituzionale.","ar":"بس في الإيطالي دي كمان صيغة لياقة مؤسسية.","a":"it-l-c1-pol-4","s":"it-l-c1-pol-4-slow"},
+{"es":"Vero, ma quando diventa sistematico non è più cortesia, è strategia.","ar":"صح، بس لما تبقى منهجية مش بتبقى لياقة، بتبقى استراتيجية.","a":"it-l-c1-pol-5","s":"it-l-c1-pol-5-slow"},
+{"es":"C è poi l uso di «priorità» al posto di «tagli».","ar":"وفيه كمان استخدام «أولويات» بدل «تخفيضات».","a":"it-l-c1-pol-6","s":"it-l-c1-pol-6-slow"},
+{"es":"Quella è lessicalizzazione: cambi la parola e cambi la percezione del fatto.","ar":"دي معجمية: تغيّر الكلمة فتغيّر إدراك الواقعة.","a":"it-l-c1-pol-7","s":"it-l-c1-pol-7-slow"},
+{"es":"Aggiungerei l appello emotivo finale, che sposta il piano dal merito ai valori.","ar":"هضيف النداء العاطفي في الآخر، اللي بينقل المستوى من الجوهر للقيم.","a":"it-l-c1-pol-8","s":"it-l-c1-pol-8-slow"},
+{"es":"Insomma, un testo che va letto due volte: una per il contenuto e una per il metodo.","ar":"باختصار، نص لازم يتقرا مرتين: مرة للمحتوى ومرة للأسلوب.","a":"it-l-c1-pol-9","s":"it-l-c1-pol-9-slow"}],
+"full":{"a":"it-l-c1-pol-full","s":"it-l-c1-pol-full-slow"},
+"qs":[
+{"q":"«si è deciso» بتعمل إيه حسب التحليل؟","opts":["بتخفي مين اللي قرر","بتوضّح المسؤول","بتسرّع القرار"],"a":0,"why":"«un modo per non dire chi ha deciso»."},
+{"q":"إمتى المبني للمجهول يبقى استراتيجية مش لياقة؟","opts":["لما يبقى منهجي","لما يتكرر مرتين","لما ييجي في الآخر"],"a":0,"why":"«quando diventa sistematico non è più cortesia, è strategia»."},
+{"q":"إيه وظيفة النداء العاطفي؟","opts":["بينقل النقاش من الجوهر للقيم","بيقدّم أرقام","بيختم بالحل"],"a":0,"why":"«sposta il piano dal merito ai valori»."}]},
+{"id":"it-l-c1-ricerca","title":"مقابلة: تمويل البحث العلمي","lv":"C1","intro":"مقابلة مع باحثة عن شروط البحث المستقل، وضغط التمويل، وعلاقة الجامعة بالشركات.","lines":[
+{"es":"Professoressa, quanto pesa il finanziamento privato sulla ricerca oggi?","ar":"أستاذة، التمويل الخاص بيثقل قد إيه على البحث النهارده؟","a":"it-l-c1-ric-1","s":"it-l-c1-ric-1-slow"},
+{"es":"Moltissimo, e non solo in termini economici: orienta anche le domande che ci poniamo.","ar":"أوي، ومش بس اقتصاديًا: بيوجّه كمان الأسئلة اللي بنسألها.","a":"it-l-c1-ric-2","s":"it-l-c1-ric-2-slow"},
+{"es":"In che senso?","ar":"إزاي يعني؟","a":"it-l-c1-ric-3","s":"it-l-c1-ric-3-slow"},
+{"es":"Se un ente finanzia solo certi temi, gli altri spariscono lentamente dal dibattito.","ar":"لو جهة بتموّل مواضيع معينة بس، الباقي بيختفي بالراحة من النقاش.","a":"it-l-c1-ric-4","s":"it-l-c1-ric-4-slow"},
+{"es":"Non c è il rischio che questo limiti la libertà accademica?","ar":"مش فيه خطر إن ده يحد من الحرية الأكاديمية؟","a":"it-l-c1-ric-5","s":"it-l-c1-ric-5-slow"},
+{"es":"Il rischio c è, ma è più sottile di quanto si pensi: nessuno ti vieta nulla.","ar":"الخطر موجود، بس أدق مما الناس فاكرة: محدش بيمنعك من حاجة.","a":"it-l-c1-ric-6","s":"it-l-c1-ric-6-slow"},
+{"es":"Cioè il condizionamento passa dalle opportunità, non dai divieti.","ar":"يعني التأثير بيمر من الفرص، مش من المنع.","a":"it-l-c1-ric-7","s":"it-l-c1-ric-7-slow"},
+{"es":"Esattamente. Per questo servono fondi pubblici stabili, non bandi occasionali.","ar":"بالظبط. عشان كده لازم تمويل عام مستقر، مش مناقصات عابرة.","a":"it-l-c1-ric-8","s":"it-l-c1-ric-8-slow"},
+{"es":"E come si difende l indipendenza dei risultati?","ar":"وتدافعوا عن استقلال النتايج إزاي؟","a":"it-l-c1-ric-9","s":"it-l-c1-ric-9-slow"},
+{"es":"Con la trasparenza dei dati e la revisione tra pari, anche quando i risultati non piacciono.","ar":"بشفافية البيانات والتحكيم بين الزملاء، حتى لما النتايج ماتعجبش حد.","a":"it-l-c1-ric-10","s":"it-l-c1-ric-10-slow"}],
+"full":{"a":"it-l-c1-ric-full","s":"it-l-c1-ric-full-slow"},
+"qs":[
+{"q":"إيه أثر التمويل الخاص غير الفلوس؟","opts":["بيوجّه الأسئلة البحثية","بيقلل عدد الباحثين","بيبطّأ النشر"],"a":0,"why":"«orienta anche le domande che ci poniamo»."},
+{"q":"التأثير بيمر إزاي حسب كلامها؟","opts":["عن طريق الفرص مش المنع","عن طريق القوانين","عن طريق الرقابة"],"a":0,"why":"«il condizionamento passa dalle opportunità, non dai divieti»."},
+{"q":"إيه الحل اللي اقترحته؟","opts":["تمويل عام مستقر","تمويل خاص أكتر","إلغاء التحكيم"],"a":0,"why":"«servono fondi pubblici stabili, non bandi occasionali»."}]}
+]

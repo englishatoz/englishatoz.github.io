@@ -1,0 +1,34 @@
+[
+{"id":"it-s-c1-dibattito","title":"شارك في مناظرة منظمة","lv":"C1","intro":"مناظرة رسمية. اتعلم تاخد الكلمة، تعترض بالدليل، وتلخّص موقفك في الآخر بلغة محترمة وحاسمة.","phrases":[
+{"es":"Vorrei intervenire brevemente su un punto che è stato trascurato.","ar":"عايز أتدخل باختصار في نقطة اتجاهلت.","tip":"«vorrei intervenire» صيغة مهنية لأخذ الكلمة.","a":"it-s-c1-dib-1","s":"it-s-c1-dib-1-slow"},
+{"es":"La mia obiezione non riguarda i principi, ma l ordine delle priorità.","ar":"اعتراضي مش على المبادئ، لكن على ترتيب الأولويات.","tip":"«non riguarda… ma…» بتحوّل الهجوم لنقاش.","a":"it-s-c1-dib-2","s":"it-s-c1-dib-2-slow"},
+{"es":"Se mi è consentito, i dati citati si riferiscono a un campione molto ristretto.","ar":"لو تسمحوا، البيانات المذكورة بتخص عينة صغيرة جدًا.","tip":"«se mi è consentito» بتهدّي الاعتراض.","a":"it-s-c1-dib-3","s":"it-s-c1-dib-3-slow"},
+{"es":"Su questo punto devo dissentire, e provo a spiegare perché.","ar":"في النقطة دي لازم أختلف، وهحاول أشرح ليه.","tip":"dissentire فعل راقٍ لـ«أختلف».","a":"it-s-c1-dib-4","s":"it-s-c1-dib-4-slow"},
+{"es":"Il mio timore è che una soluzione affrettata crei più problemi di quanti ne risolva.","ar":"خوفي إن حل متسرّع يعمل مشاكل أكتر مما يحل.","tip":"«più… di quanti» مقارنة دقيقة.","a":"it-s-c1-dib-5","s":"it-s-c1-dib-5-slow"},
+{"es":"Per concludere, resto convinto che serva una verifica indipendente.","ar":"في الختام، بفضل مقتنع إن لازم مراجعة مستقلة.","tip":"«per concludere» ختام واضح بلا تكرار.","a":"it-s-c1-dib-6","s":"it-s-c1-dib-6-slow"}],
+"qs":[{"q":"إزاي تعترض بأدب على بيانات؟","opts":["Se mi è consentito, i dati…","I dati sono falsi.","Non è vero."],"a":0,"why":"صيغة مهنية + إشارة للعينة."}]},
+{"id":"it-s-c1-negoziato","title":"تفاوض على أولويات وميزانية","lv":"C1","intro":"مفاوضة داخل مؤسسة على ميزانية محدودة. اللغة هنا فيها تحفّظ، مقايضة، وتوثيق.","phrases":[
+{"es":"Prima di entrare nel merito, vorrei chiarire i criteri di valutazione.","ar":"قبل الدخول في التفاصيل، عايز أوضّح معايير التقييم.","tip":"«entrare nel merito» = الدخول في الجوهر.","a":"it-s-c1-neg-1","s":"it-s-c1-neg-1-slow"},
+{"es":"La proposta è ragionevole, ma non tiene conto dei costi indiretti.","ar":"الاقتراح معقول، بس مش حاسب التكاليف غير المباشرة.","tip":"«tenere conto di» في سياق النقد.","a":"it-s-c1-neg-2","s":"it-s-c1-neg-2-slow"},
+{"es":"Sarei disposto a rinunciare a una parte, a condizione che resti garantito il personale.","ar":"مستعد أتنازل عن جزء، بشرط يفضل الفريق مضمون.","tip":"مقايضة واضحة: تنازل مقابل شرط.","a":"it-s-c1-neg-3","s":"it-s-c1-neg-3-slow"},
+{"es":"Se non c è margine, allora conviene rinviare invece di ridurre la qualità.","ar":"لو مفيش مجال، يبقى الأفضل التأجيل بدل تقليل الجودة.","tip":"«invece di» بتعرض بديل.","a":"it-s-c1-neg-4","s":"it-s-c1-neg-4-slow"},
+{"es":"Propongo di mettere per iscritto gli impegni assunti oggi.","ar":"باقترح نكتب الالتزامات اللي اتاخدت النهارده.","tip":"«mettere per iscritto» = توثيق.","a":"it-s-c1-neg-5","s":"it-s-c1-neg-5-slow"},
+{"es":"Direi che abbiamo raggiunto un equilibrio accettabile per entrambi.","ar":"أقول إننا وصلنا لتوازن مقبول للطرفين.","tip":"ختام بلا مبالغة: «accettabile».","a":"it-s-c1-neg-6","s":"it-s-c1-neg-6-slow"}],
+"qs":[{"q":"إزاي تعبّر عن مقايضة؟","opts":["Sarei disposto a… a condizione che…","Devo avere tutto.","Non accetto niente."],"a":0,"why":"تنازل مشروط = لغة تفاوض."}]},
+{"id":"it-s-c1-presentazione","title":"قدّم نتائج بحث أو تقرير","lv":"C1","intro":"عرض نتائج في اجتماع رسمي: منهج، نتايج، حدود، وتوصيات. الترتيب هو اللي بيخلي العرض مقنع.","phrases":[
+{"es":"Esporrò prima il metodo, poi i risultati, e infine i limiti dello studio.","ar":"هعرض الأول المنهج، بعدها النتايج، وأخيرًا حدود الدراسة.","tip":"إعلان الخطة بيبني مصداقية.","a":"it-s-c1-pre-1","s":"it-s-c1-pre-1-slow"},
+{"es":"Il campione comprendeva trecento casi, selezionati in modo casuale.","ar":"العينة كانت تلاتمية حالة، مختارة عشوائيًا.","tip":"أرقام محددة بدل كلام عام.","a":"it-s-c1-pre-2","s":"it-s-c1-pre-2-slow"},
+{"es":"I risultati mostrano una correlazione netta, ma non dimostrano causalità.","ar":"النتايج بتوضح ارتباط واضح، بس مابتثبتش سببية.","tip":"دقة علمية في الصياغة.","a":"it-s-c1-pre-3","s":"it-s-c1-pre-3-slow"},
+{"es":"Va detto che il margine di errore resta significativo.","ar":"لازم نقول إن هامش الخطأ لسه دالّ.","tip":"«va detto che» اعتراف يزوّد الثقة.","a":"it-s-c1-pre-4","s":"it-s-c1-pre-4-slow"},
+{"es":"Alla luce di questi dati, raccomanderei una sperimentazione più ampia.","ar":"في ضوء البيانات دي، أنصح بتجريب أوسع.","tip":"«alla luce di» ربط النتايج بالتوصية.","a":"it-s-c1-pre-5","s":"it-s-c1-pre-5-slow"},
+{"es":"Resto a disposizione per eventuali approfondimenti.","ar":"مستعد لأي تعمّق إضافي.","tip":"ختام مهني بلا إطالة.","a":"it-s-c1-pre-6","s":"it-s-c1-pre-6-slow"}],
+"qs":[{"q":"إزاي تعرض نتيجة بحذر علمي؟","opts":["c è correlazione, ma non causalità","è dimostrato tutto","non ci sono dubbi"],"a":0,"why":"التمييز بين الارتباط والسببية."}]},
+{"id":"it-s-c1-mediazione","title":"وسّط بين طرفين متخاصمين","lv":"C1","intro":"موقف وساطة: طرف غاضب وطرف متحفّظ. اتعلم تعيد صياغة الكلام وتفصل الشخص عن المشكلة.","phrases":[
+{"es":"Se ho capito bene, la questione principale è il rispetto dei tempi.","ar":"لو فهمت صح، القضية الأساسية هي الالتزام بالمواعيد.","tip":"إعادة صياغة = أساس الوساطة.","a":"it-s-c1-med-1","s":"it-s-c1-med-1-slow"},
+{"es":"Capisco la frustrazione, e vorrei che fosse chiara anche all altra parte.","ar":"فاهم الإحباط، وعايز الطرف التاني يفهمه كمان.","tip":"الاعتراف بالمشاعر قبل الحلول.","a":"it-s-c1-med-2","s":"it-s-c1-med-2-slow"},
+{"es":"Proviamo a separare il problema dalle persone coinvolte.","ar":"خلينا نفصل المشكلة عن الأشخاص.","tip":"مبدأ وساطة معروف: problem vs people.","a":"it-s-c1-med-3","s":"it-s-c1-med-3-slow"},
+{"es":"Che cosa servirebbe, concretamente, per ricostruire la fiducia?","ar":"إيه اللي محتاجينه بالظبط عشان نرجّع الثقة؟","tip":"سؤال مفتوح بيحرّك الجمود.","a":"it-s-c1-med-4","s":"it-s-c1-med-4-slow"},
+{"es":"Propongo un impegno verificabile entro due settimane.","ar":"باقترح التزام قابل للتحقق في خلال أسبوعين.","tip":"«verificabile» بتمنع الوعود العامة.","a":"it-s-c1-med-5","s":"it-s-c1-med-5-slow"},
+{"es":"Se entrambi siete d accordo, metto tutto nel verbale.","ar":"لو الطرفين موافقين، هحط كله في المحضر.","tip":"ختام إجرائي بيقفل النقاش.","a":"it-s-c1-med-6","s":"it-s-c1-med-6-slow"}],
+"qs":[{"q":"أول خطوة في الوساطة إيه؟","opts":["إعادة صياغة المشكلة","إصدار حكم","تحديد الغلطان"],"a":0,"why":"إعادة الصياغة بتفصل المشكلة عن الأشخاص."}]}
+]
