@@ -296,7 +296,7 @@ pages.level=function(code){
 };
 
 var WB={};
-function wbLoad(code,cb){if(WB[code])return cb(WB[code]);fetch('/data/words-en-'+String(code).toLowerCase()+'.json').then(function(r){return r.json()}).then(function(j){var out=[];((j&&j.topics)||[]).forEach(function(t){(t.words||[]).forEach(function(w){out.push({w:w.es,p:(w.pos||'')+(w.pron?' · '+w.pron:''),ar:w.ar,e:w.ex||'',a:w.a,s:w.s})})});WB[code]=out;cb(out)}).catch(function(){cb(null)})}
+function wbLoad(code,cb){if(WB[code])return cb(WB[code]);fetch('/en/data/words-en-'+String(code).toLowerCase()+'.json').then(function(r){return r.json()}).then(function(j){var out=[];((j&&j.topics)||[]).forEach(function(t){(t.words||[]).forEach(function(w){out.push({w:w.es,p:(w.pos||'')+(w.pron?' · '+w.pron:''),ar:w.ar,e:w.ex||'',a:w.a,s:w.s})})});WB[code]=out;cb(out)}).catch(function(){cb(null)})}
 var POSAR={n:'اسم',v:'فعل',adj:'صفة',adv:'ظرف','phr v':'فعل مركّب',exclam:'تعبير',dis:'تعبير',prep:'حرف جر',pron:'ضمير',conj:'حرف ربط'};
 pages.words=function(code){
   var lv=D.levels.filter(function(l){return l.code===code})[0],n=(D.wb||{})[code];if(!lv||!n)return notFound();
