@@ -124,7 +124,7 @@ function allWords(){var a=[];D.letters.forEach(function(l){l.words.forEach(funct
 function top(){
   var b=(window.EAZ&&EAZ.brandHTML)?EAZ.brandHTML():'من الألف للياء';
   return '<div class="top"><a class="brand" href="/">'+b+'</a>'+
-   '<nav class="nav"><a href="#test">اختبار المستوى</a><a href="#map">كل الدروس</a><a href="/es/">Español</a></nav>'+
+   '<nav class="nav"><a href="#search">بحث</a><a href="#test">اختبار المستوى</a><a href="#map">كل الدروس</a><a href="/es/">Español</a></nav>'+
    '<button class="icon-btn acc" type="button" data-accent aria-label="اللكنة" title="اللكنة: أمريكي أو بريطاني">'+((pref('accent')==='uk')?'UK':'US')+'</button>'+
    '<button class="icon-btn spd" type="button" data-speed aria-label="سرعة الكلام" title="سرعة الكلام">'+speedLabel()+'</button>'+
    '<button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الداكن">'+
@@ -319,6 +319,31 @@ pages.words=function(code){
       qm.querySelectorAll('[data-qm]').forEach(function(b){b.addEventListener('click',function(){quiz(qbox,build(b.getAttribute('data-qm')),'w:'+code+':'+b.getAttribute('data-qm'))})})}
     window.__wdraw=draw;
   })}};
+};
+pages.search=function(q0){
+  var h=crumb(['home','الرئيسية'],'بحث')+'<h1>بحث في كل الكلمات</h1><p class="lead">اكتب كلمة إنجليزي أو معناها بالمصري، وهنرجّعها من كل المستويات الستة، مع النوع والنطق والجملة والصوت. تقدر تحفظ أي كلمة بنجمة.</p>'+
+    '<input type="search" id="sq" value="'+esc(q0||'')+'" placeholder="اكتب كلمة (إنجليزي أو عربي)" style="width:100%;box-sizing:border-box;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:17px;margin:8px 0">'+
+    '<p class="note" id="sinfo"></p><div class="card" id="sres"><p class="note">بيحمّل الكلمات...</p></div>';
+  return {html:h,after:function(){
+    var inp=document.getElementById('sq'),info=document.getElementById('sinfo'),res=document.getElementById('sres');
+    var ALL=[],left=D.levels.length;
+    D.levels.forEach(function(l){
+      wbLoad(l.code,function(list){
+        if(list)list.forEach(function(w){ALL.push({lv:l.code,w:w.w,p:w.p,ar:w.ar,e:w.e})});
+        if(--left===0){info.textContent='اتحمّل '+ar(ALL.length)+' كلمة من '+ar(D.levels.length)+' مستويات';draw()}
+      })
+    });
+    function row(o){var k=o.lv+'|'+o.w;return '<div class="wrow" style="display:block"><div class="wrow" style="border:0;padding:0">'+P('w',o.w,1)+'<span class="en we">'+esc(o.w)+' <small class="note">'+esc(o.p)+'</small></span><span class="wa">'+esc(o.ar)+'</span><span class="note" style="margin:0 6px">'+o.lv+'</span><button type="button" class="star'+(isSaved(k)?' on':'')+'" data-star="'+esc(k)+'" aria-label="احفظ الكلمة" title="احفظ الكلمة">★</button></div>'+(o.e?'<div class="sent" style="margin:6px 0 2px">'+P('s',o.e,1)+'<div class="e en" style="font-size:16px">'+esc(o.e)+'</div></div>':'')+'</div>'}
+    function draw(){
+      var q=(inp.value||'').trim().toLowerCase();
+      if(!q){res.innerHTML='<p class="note">اكتب حاجة فوق. مثلاً «travel» أو «سفر».</p>';return}
+      var f=ALL.filter(function(o){return o.w.toLowerCase().indexOf(q)>=0||o.ar.indexOf(q)>=0});
+      res.innerHTML=f.length?('<p class="note">'+ar(f.length)+' نتيجة</p>'+f.slice(0,200).map(row).join('')+(f.length>200?'<p class="note">بيّنا أول ٢٠٠. ضيّق البحث أكتر.</p>':'')):'<p>مفيش نتيجة لـ «'+esc(q)+'».</p>';
+    }
+    inp.addEventListener('input',draw);
+    if(q0)draw();else draw();
+    inp.focus();
+  }};
 };
 pages.test=function(){
   return {html:'<h1>اختبار تحديد المستوى</h1><p class="lead">٤٠ سؤال من A1 لـ C2: قواعد ومفردات وقراءة قصيرة، وستة أسئلة سمع. مرتبين من الأسهل للأصعب. النتيجة اقتراح لمستوى البداية، مش شهادة: الاختبار مافيهوش كلام ولا كتابة. جاوب اللي تعرفه، ولو مش عارف اختار «مش عارف» وكمّل. في الآخر بنقولك مستواك، وتقييم كل مستوى لوحده، وتبدأ منين.</p><div class="card"><p class="note">مفيش وقت محسوب. الأسئلة السمعية محتاجة الصوت شغال.</p><button type="button" class="btn" id="tstart">ابدأ الاختبار · 40 سؤال</button></div><div id="placement"></div>',after:function(){var b=document.getElementById('tstart');if(b)b.addEventListener('click',function(){if(b.getAttribute('data-started'))return;b.setAttribute('data-started','1');b.style.display='none';startTest()})}};
@@ -578,7 +603,7 @@ function route(){
   var a=parts[0],b=parts[1];
   if(a==='home')r=pages.home();else if(a==='map')r=pages.map();else if(a==='test')r=pages.test();
   else if(a==='abc')r=pages.abc();else if(a==='vocab')r=pages.vocab();else if(a==='gram')r=pages.gram();
-  else if(a==='l')r=pages.letter(b);else if(a==='t')r=pages.topic(b);else if(a==='g')r=pages.grammar(b);else if(a==='lv')r=pages.level(b);else if(a==='w')r=pages.words(b);
+  else if(a==='l')r=pages.letter(b);else if(a==='t')r=pages.topic(b);else if(a==='g')r=pages.grammar(b);else if(a==='lv')r=pages.level(b);else if(a==='w')r=pages.words(b);else if(a==='search')r=pages.search(decodeURIComponent(b||''));
   else if(a==='listen')r=b?pages.listenItem(b):pages.listen();
   else if(a==='speak')r=b?pages.speakItem(b):pages.speak();
   else if(a==='read')r=b?pages.readItem(b):pages.read();
