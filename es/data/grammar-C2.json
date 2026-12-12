@@ -1,0 +1,168 @@
+[
+{
+"id": "es-c2-subjuntivo-avanzado",
+"title": "subjuntivo في التعبيرات الثابتة: no es que, el hecho de que",
+"lv": "C2",
+"summary": "في C2 المشكلة مش في تصريف subjuntivo، في اختيار المزاج حسب ما بتقصده. بعض التعبيرات بتفرضه، وبعضها بيتنقل بين المزاجين ومعناها بيتغير.",
+"blocks": [
+["h", "تعبيرات بتفرض subjuntivo"],
+["t", [["التعبير", "المعنى", "مثال"], ["no es que…", "مش إن… (تبرير)", "No es que no quiera, es que no puedo."], ["el hecho de que…", "كون إن…", "El hecho de que lo sepas cambia todo."], ["por más que…", "مهما…", "Por más que insistas, no voy."], ["a riesgo de que…", "على خطر إن…", "Lo dijo a riesgo de que lo echaran."]]],
+["h", "اللي بيتنقل بين المزاجين"],
+["p", "«el hecho de que» بياخد subjuntivo لما تكون المعلومة جديدة أو مش مؤكدة، وindicative لما تكون حقيقة معروفة للطرفين: «El hecho de que ganó el premio es público» (معلوم) / «El hecho de que haya ganado sorprendió» (جديد)."],
+["p", "«el que» بعد «me molesta / es importante»: الفاعل اللي بعده بيحدد المزاج — «Me molesta que llegues tarde» (أنت) / «Me molesta el que llega tarde» (شخص معروف)."],
+["h", "no es que + indicative = سبب حقيقي"],
+["p", "«No es que no me gusta» (بالمزاج التاني) معناها «مش إنه مش عاجبني» — تبرير. لكن «no es que no me guste» نفس المعنى تقريبًا مع فرق في الدرجة. القاعدة العملية: «no es que» بتاخد subjuntivo إلا لو الكلام عن حقيقة مستقلة."],
+["p", "الفخ الشائع: نسيان «es que» في التبرير. «Es que no tengo tiempo» تبرير مباشر، و«No es que no quiera» تبرير دفاعي. الاتنين مستخدمين، والفرق في النبرة."],
+["h", "por más que وpor mucho que"],
+["p", "الاتنين بمعنى «مهما»، والاتنين ب subjuntivo: «Por mucho que estudies, no aprobarás». الفرق أسلوبي — «por mucho que» أكتر شيوعًا في الكلام."]
+],
+"ex": [
+{"q": "«مش إني مش عايز، بس مش قادر»", "opts": ["No es que no quiera, es que no puedo.", "No es que no quiero, es que no puedo.", "No es que no querré, es que no puedo."], "a": 0, "why": "«no es que» + subjuntivo في التبرير."},
+{"q": "«مهما حاولت، مش هتقنعه»", "opts": ["Por más que lo intentes, no lo convencerás.", "Por más que lo intentas, no lo convencerás.", "Por más que lo intentarás, no lo convencerás."], "a": 0, "why": "«por más que» + subjuntivo دايماً."},
+{"q": "«كون إنه فاز بالجايزة معروف» (حقيقة معلومة)", "opts": ["El hecho de que ganó el premio es público.", "El hecho de que haya ganado el premio es público.", "El hecho de que gane el premio es público."], "a": 0, "why": "حقيقة معلومة للطرفين → indicative."},
+{"q": "«كون إنك تعرف بيغير كل حاجة» (معلومة جديدة)", "opts": ["El hecho de que lo sepas cambia todo.", "El hecho de que lo sabes cambia todo.", "El hecho de que lo sabrás cambia todo."], "a": 0, "why": "معلومة جديدة/مؤثرة → subjuntivo."},
+{"q": "«بضايقني إنك بتتأخر»", "opts": ["Me molesta que llegues tarde.", "Me molesta que llegas tarde.", "Me molesta el que llegas tarde."], "a": 0, "why": "مع «me molesta que» + فاعل بنستخدم subjuntivo."}
+]
+},
+{
+"id": "es-c2-tiempos-compuestos",
+"title": "الأزمنة المركبة المتقدمة: hubiera, futuro compuesto, condicional compuesto",
+"lv": "C2",
+"summary": "الأزمنة دي بتخليك تحدد ترتيب الأحداث بدقة، وتستخدمها في الافتراض والاستنتاج. الفرق بينهم مش شكلي — كل واحد بيقول حاجة عن علاقة الحدث بالحاضر.",
+"blocks": [
+["h", "ثلاث صيغ بتغطي الافتراض"],
+["t", [["الصيغة", "الاستخدام", "مثال"], ["hubiera/hubiese + participio", "افتراض مستحيل في الماضي", "Si lo hubiera sabido, habría venido."], ["habría + participio", "نتيجة افتراضية في الماضي", "Habría llamado, pero no tenía saldo."], ["habré + participio", "استنتاج عن الماضي / مستقبل مكتمل", "Ya habrá llegado."]]],
+["h", "habré للماضي"],
+["p", "«Ya habrá llegado» = أكيد وصل (استنتاج عن حاجة في الماضي). و«A las ocho habré terminado» = هكون خلصت (مستقبل مكتمل). السياق بيفرق، والسياق غالبًا موجود في الجملة."],
+["h", "hubiera في غير الشرط"],
+["p", "«hubiera» بتستخدم في التمني: «¡Ojalá hubiera estudiado más!» وفي التعبيرات الرسمية: «Hubiera preferido otro resultado»."],
+["p", "الغلط الشائع: «si tendría» بدل «si tuviera»، و«si habría sabido» بدل «si hubiera sabido». الاتنين غلط في الفصحى."],
+["h", "condicional compuesto للتخفيف"],
+["p", "في الكلام المهذب: «Habría preferido no decirlo» أهدى من «Preferí no decirlo». وفي الشكوى الرسمية: «Les habría agradecido una respuesta antes»."]
+],
+"ex": [
+{"q": "«لو كنت عرفت، كنت جيت»", "opts": ["Si lo hubiera sabido, habría venido.", "Si lo habría sabido, habría venido.", "Si lo sabía, habría venido."], "a": 0, "why": "pluscuamperfecto de subjuntivo + condicional compuesto."},
+{"q": "«أكيد وصل دلوقتي»", "opts": ["Ya habrá llegado.", "Ya habría llegado siempre.", "Ya habrá llegar."], "a": 0, "why": "futuro compuesto للاستنتاج عن الماضي."},
+{"q": "«يا ريتني ذاكرت أكتر»", "opts": ["¡Ojalá hubiera estudiado más!", "¡Ojalá habría estudiado más!", "¡Ojalá estudiara más ayer!"], "a": 0, "why": "ojalá + pluscuamperfecto de subjuntivo للتمني في الماضي."},
+{"q": "«هكون خلصت الساعة تمانية»", "opts": ["A las ocho habré terminado.", "A las ocho habría terminado.", "A las ocho habré terminar."], "a": 0, "why": "futuro compuesto للمستقبل المكتمل."},
+{"q": "«كنت أفضل إني مسكتش»", "opts": ["Habría preferido no decirlo.", "Habré preferido no decirlo.", "Hubiera preferir no decirlo."], "a": 0, "why": "condicional compuesto للتخفيف."}
+]
+},
+{
+"id": "es-c2-pasiva-estar",
+"title": "estar + participio وquedar + participio: الحالة والنتيجة",
+"lv": "C2",
+"summary": "«está cerrado» و«queda cerrado» و«fue cerrado» — تلاتة مختلفين في المعنى مش في الشكل. اختيار واحد منهم بيغيّر مين المسؤول وإيه الحالة.",
+"blocks": [
+["h", "الفرق في سطر"],
+["t", [["الصيغة", "المعنى", "مثال"], ["fue cerrado", "حدث (مبني للمجهول)", "El local fue cerrado por la policía."], ["está cerrado", "حالة حالية", "El local está cerrado."], ["queda cerrado", "نتيجة ثابتة بعد إجراء", "El acuerdo queda cerrado."]]],
+["p", "«está cerrado» بتقول الحالة بس، من غير ما تقول مين قفل. «fue cerrado» بتقول إن فيه فاعل (حتى لو مش مذكور). الفرق ده مهم في الأخبار والتقارير."],
+["h", "quedar + participio في اللغة الرسمية"],
+["p", "«queda prohibido», «queda demostrado», «queda claro» — كلها صيغ رسمية بتثبت نتيجة. في العقود: «Las partes quedan obligadas a…»."],
+["p", "«quedar» لوحدها بمعنى «يفضل» أو «يتفق»: «Quedamos en vernos», «Queda poco tiempo». المعنى من السياق."],
+["h", "estar + participio مع الأفعال اللي مش متعدية"],
+["p", "مينفعش «está llegado» لأن «llegar» مش متعدي. لكن «está ido» موجودة بمعنى «سرحان/بعيد» — تعبير ثابت مش قاعدة."],
+["p", "الفخ: «está roto» (حالة) مش «es roto». الصفة المشتقة من participio مع estar دايماً للحالة."]
+],
+"ex": [
+{"q": "«المحل اتقفل من البلدية» (حدث)", "opts": ["El local fue cerrado por el ayuntamiento.", "El local está cerrado por el ayuntamiento.", "El local queda cerrado por el ayuntamiento."], "a": 0, "why": "حدث مع فاعل → ser + participio."},
+{"q": "«المحل قافل» (حالة)", "opts": ["El local está cerrado.", "El local fue cerrado.", "El local queda cerrado."], "a": 0, "why": "الحالة الحالية → estar + participio."},
+{"q": "«كده الاتفاق اتقفل» (لغة رسمية)", "opts": ["El acuerdo queda cerrado.", "El acuerdo está cerrar.", "El acuerdo queda cerrar."], "a": 0, "why": "quedar + participio لتثبيت النتيجة."},
+{"q": "«واضح إن المشروع محتاج وقت» (رسمي)", "opts": ["Queda claro que el proyecto necesita tiempo.", "Está claro que el proyecto quedar tiempo.", "Queda claro que el proyecto necesitar."], "a": 0, "why": "«queda claro que» + جملة كاملة."},
+{"q": "«اتفقنا نتقابل بكرة»", "opts": ["Quedamos en vernos mañana.", "Quedamos a vernos mañana.", "Quedamos de vernos mañana."], "a": 0, "why": "quedar en = يتفق على."}
+]
+},
+{
+"id": "es-c2-se-dativo",
+"title": "«se» والضمائر غير المقصودة: se me olvidó, se le rompió",
+"lv": "C2",
+"summary": "الإسباني بيعبّر عن الأحداث غير المقصودة بضمير الشخص المتأثر، مش بفاعل. الفرق بين «olvidé» و«se me olvidó» هو الفرق بين المسؤولية والحياد.",
+"blocks": [
+["h", "التركيب"],
+["t", [["الصيغة", "المعنى", "مثال"], ["se me olvidó", "نسيته (من غير ما أقصد)", "Se me olvidó el nombre."], ["se me rompió", "اتكسر (من غير قصد)", "Se me rompió el vaso."], ["se le perdió", "ضاع منه", "Se le perdió la cartera."], ["se nos acabó", "خلص عندنا", "Se nos acabó el café."]]],
+["p", "الضمير (me/te/le/nos/os/les) بيشاور على المتأثر، والفعل بيطابق الشيء: «Se me olvidaron las llaves» (جمع)."],
+["h", "الاختيار بين الصيغتين"],
+["p", "«Olvidé el nombre» = نسيت (مسؤولية). «Se me olvidó» = نسيت من غير ما أقصد (أخف). في الشغل، التانية أهدى وأقل اتهامًا للنفس."],
+["p", "«Se me cayó» (وقع مني) / «Se me ocurrió» (خطر في بالي) / «Se me hizo tarde» (اتأخرت). التلاتة بنفس التركيب ومعاني مختلفة — احفظهم كتعبيرات."],
+["h", "«se» في المبني للمجهول مع الشخص"],
+["p", "«Se le acusó de fraude» = اتهموه بالاحتيال (مجهول). «Se le olvidó» = نسي. الفرق في الفعل مش في se."],
+["p", "الفخ: «se me olvidé» غلط — الفعل بيطابق الشيء المنسي مش الشخص."]
+],
+"ex": [
+{"q": "«نسيت المفاتيح» (من غير قصد)", "opts": ["Se me olvidaron las llaves.", "Se me olvidé las llaves.", "Me olvidé de las llaves ayer siempre."], "a": 0, "why": "الفعل بيطابق «las llaves» (جمع) → olvidaron."},
+{"q": "«اتكسر الكوباية مني»", "opts": ["Se me rompió el vaso.", "Se me rompí el vaso.", "Me rompí el vaso por accidente."], "a": 0, "why": "se + me + فعل مطابق للشيء."},
+{"q": "«خطر في بالي فكرة»", "opts": ["Se me ocurrió una idea.", "Se me ocurrió una idea mía.", "Me ocurrió a mí una idea."], "a": 0, "why": "«se me ocurrió» تعبير ثابت."},
+{"q": "«فات الوقت واتأخرت»", "opts": ["Se me hizo tarde.", "Se me hizo tarde a mí.", "Me hizo tarde."], "a": 0, "why": "«se me hizo tarde» تعبير ثابت معناه اتأخرت."},
+{"q": "«ضاعت منه المحفظة»", "opts": ["Se le perdió la cartera.", "Se le perdí la cartera.", "Se le perdieron la cartera."], "a": 0, "why": "«la cartera» مفرد → perdió."}
+]
+},
+{
+"id": "es-c2-perifrasis-gerundio",
+"title": "التراكيب بالـ gerundio: ir, venir, llevar + gerundio",
+"lv": "C2",
+"summary": "gerundio مع أفعال الحركة بيدي معنى التدرج والاستمرار. التركيب ده بيحل مشكلة التعبير عن التغيير التدريجي من غير كلام كتير.",
+"blocks": [
+["h", "أربع تراكيب"],
+["t", [["التركيب", "المعنى", "مثال"], ["ir + gerundio", "تدرّج بطيء", "Poco a poco va mejorando."], ["venir + gerundio", "استمرار من الماضي", "Vengo notando algo raro."], ["llevar + gerundio", "بقالي مدة", "Llevo dos años trabajando aquí."], ["seguir + gerundio", "لسه مستمر", "Sigue lloviendo."]]],
+["p", "«ir + gerundio» بيدي إحساس العملية: «La situación va empeorando» (بيسوء شوية بشوية). «estar + gerundio» بيدي إنه بيحصل دلوقتي بس."],
+["p", "«venir + gerundio» بيربط بالماضي: «Vengo diciéndolo desde enero» = بقوله من يناير. مش «جاي أقول»."],
+["h", "الفرق بين seguir وcontinuar"],
+["p", "الاتنين «يستمر»، لكن «seguir + gerundio» أكتر شيوعًا في الكلام، و«continuar» أكتر في الكتابة الرسمية."],
+["p", "«llevar + gerundio» مع النفي: «Llevo un mes sin fumar» (بقالي شهر مش بدخن) — الفعل اللي مش مستمر بياخد sin + مصدر."],
+["h", "فخ شائع"],
+["p", "«Voy a mejorando» غلط. يا «voy mejorando» (تدرج) يا «voy a mejorar» (نية مستقبلية). الخلط بينهم بيغير المعنى تمامًا."]
+],
+"ex": [
+{"q": "«الوضع بيسوء شوية بشوية»", "opts": ["La situación va empeorando.", "La situación va a empeorando.", "La situación va empeorar."], "a": 0, "why": "ir + gerundio للتدرج (من غير «a»)."},
+{"q": "«بقوله من يناير»", "opts": ["Vengo diciéndolo desde enero.", "Voy diciéndolo desde enero.", "Vengo a decirlo desde enero."], "a": 0, "why": "venir + gerundio = استمرار من الماضي."},
+{"q": "«لسه بيمطر»", "opts": ["Sigue lloviendo.", "Sigue llover.", "Sigue a llover."], "a": 0, "why": "seguir + gerundio."},
+{"q": "«بقالي شهر مش بدخن»", "opts": ["Llevo un mes sin fumar.", "Llevo un mes no fumando.", "Llevo un mes sin fumo."], "a": 0, "why": "llevar + مدة + sin + مصدر."},
+{"q": "«هحسّن شغلي» (نية)", "opts": ["Voy a mejorar mi trabajo.", "Voy mejorando mi trabajo ahora.", "Voy a mejorando mi trabajo."], "a": 0, "why": "ir a + مصدر = نية مستقبلية."}
+]
+},
+{
+"id": "es-c2-modalidad",
+"title": "درجات اليقين: deber, deber de, quizá, a lo mejor",
+"lv": "C2",
+"summary": "الإسباني بيفرّق بين الالتزام والاحتمال بأدوات صغيرة. الفرق بين «debe estar» و«debe de estar» هو الفرق بين «لازم» و«أكيد».",
+"blocks": [
+["h", "الالتزام والاحتمال"],
+["t", [["الصيغة", "المعنى", "مثال"], ["debe + مصدر", "لازم (التزام)", "Debes llamar a tu madre."], ["debe de + مصدر", "أكيد (استنتاج)", "Debe de estar en casa."], ["quizá / tal vez + subjuntivo", "ربما", "Quizá venga mañana."], ["a lo mejor + indicative", "يمكن (كلام عادي)", "A lo mejor viene mañana."]]],
+["p", "«a lo mejor» بتاخد indicative دايماً، و«quizá» بتاخد subjuntivo في الأغلب. الفرق مش قاعدة صارمة، لكن الاتجاه واضح في الاستخدام الحقيقي."],
+["p", "«puede que + subjuntivo» = ممكن. «puede ser que + subjuntivo» نفس المعنى بدرجة أقل يقينًا. «es posible que» أكتر رسمية."],
+["h", "درجات اليقين بالترتيب"],
+["p", "من الأكيد للأقل: «sin duda» > «seguramente» > «probablemente» > «quizá» > «puede que» > «a lo mejor». استخدم الدرجة اللي تقصدها بالظبط — ده الفرق بين كلام دقيق وكلام عام."],
+["h", "الفخ: deber de"],
+["p", "في الكلام السريع كتير بينسوا «de» ويستخدموا «debe» للاستنتاج. ده مقبول في العامية لكن مش دقيق: «debe de» للاستنتاج، «debe» للالتزام."]
+],
+"ex": [
+{"q": "«لازم تدرس»", "opts": ["Debes estudiar.", "Debes de estudiar.", "Debes a estudiar."], "a": 0, "why": "الالتزام بـ deber + مصدر."},
+{"q": "«أكيد هو في البيت» (استنتاج)", "opts": ["Debe de estar en casa.", "Debe estar en casa por obligación.", "Debe a estar en casa."], "a": 0, "why": "الاستنتاج بـ deber de + مصدر."},
+{"q": "«يمكن يجي بكرة» (كلام عادي)", "opts": ["A lo mejor viene mañana.", "A lo mejor venga mañana.", "A lo mejor vendrá mañana siempre."], "a": 0, "why": "«a lo mejor» + indicative."},
+{"q": "«ربما يجي بكرة»", "opts": ["Quizá venga mañana.", "Quizá viene mañana siempre.", "Quizá vendrá mañana seguro."], "a": 0, "why": "«quizá» + subjuntivo في الأغلب."},
+{"q": "«ممكن يكون اتأخر»", "opts": ["Puede que se haya retrasado.", "Puede que se ha retrasado.", "Puede que se retrasará."], "a": 0, "why": "puede que + subjuntivo (perfecto للحدث المكتمل)."}
+]
+},
+{
+"id": "es-c2-orden-marcado",
+"title": "التركيز وترتيب الجملة: lo que, es … el que",
+"lv": "C2",
+"summary": "الإسباني بيغيّر ترتيب الجملة عشان يبرز حاجة. التركيب ده هو اللي بيفرق بين كلام عادي وكلام ليه وزن في الكتابة والمقابلات.",
+"blocks": [
+["h", "ثلاث أدوات للتركيز"],
+["t", [["التركيب", "الوظيفة", "مثال"], ["Lo que + فعل + es …", "إبراز الفكرة", "Lo que necesitamos es tiempo."], ["Es … el que / la que", "إبراز الفاعل", "Es Juan el que decidió."], ["Fue … cuando / donde", "إبراز الزمان/المكان", "Fue entonces cuando lo entendí."]]],
+["p", "«Lo que me sorprende es que…» بتقدم رد فعلك قبل المعلومة. الترتيب العادي «Me sorprende que…» أضعف في التأثير."],
+["p", "«Es Juan el que decidió» — لاحظ إن الفعل «decidió» بيفضل في صيغته الأصلية، والضمير «el que» بيطابق المبرز (Juan → el que)."],
+["h", "التكرار للتأكيد"],
+["p", "في الكلام: «Lo que es no tener dinero» أو «Lo que es a mí me gusta» — تركيب فيه تكرار للضمير للتأكيد، شائع في العامية ومقبول في الحوار مش في الكتابة الرسمية."],
+["p", "في الكتابة الأكاديمية استخدم «cabe destacar que», «conviene subrayar que» — نفس وظيفة التركيز بشكل رسمي."]
+],
+"ex": [
+{"q": "«اللي محتاجينه هو وقت»", "opts": ["Lo que necesitamos es tiempo.", "Lo que necesitamos tiempo es.", "Es lo que necesitamos tiempo."], "a": 0, "why": "«lo que + فعل + es + المبرز»."},
+{"q": "«خوان هو اللي قرر»", "opts": ["Es Juan el que decidió.", "Es Juan el que decide ayer.", "Es Juan quien decidió a él."], "a": 0, "why": "«es … el que» مع الماضي."},
+{"q": "«ساعتها فهمت»", "opts": ["Fue entonces cuando lo entendí.", "Fue entonces cuando lo entendía ayer.", "Era entonces cuando lo entendí siempre."], "a": 0, "why": "«fue … cuando» لإبراز الزمان."},
+{"q": "«اللي بيضايقني إنه مبيردش»", "opts": ["Lo que me molesta es que no contesta.", "Lo que me molesta que no contesta.", "Me molesta lo que no contesta es."], "a": 0, "why": "«lo que me molesta es que…»."},
+{"q": "«اللي عايز أقوله إن الموضوع مش سهل»", "opts": ["Lo que quiero decir es que el tema no es fácil.", "Lo que quiero decir que el tema no es fácil.", "Quiero decir lo que es el tema no fácil."], "a": 0, "why": "التركيز بـ «lo que … es que»."}
+]
+}
+]

@@ -1,0 +1,52 @@
+[
+{
+"id": "es-c2-ensayo",
+"title": "اكتب مقال جدلي C2",
+"intro": "مستوى C2: مقال (٢٥٠–٣٠٠ كلمة): «حرية التعبير تشمل الحق في أن تُنسى». خد موقف وتعامل مع تعارض الحقين.",
+"lv": "C2",
+"model": [
+["¿Existe un derecho a ser olvidado? La pregunta suele plantearse como un conflicto entre privacidad y libertad de expresión, pero ese marco esconde el problema más difícil: el poder sobre el pasado. Quien no puede escapar de un registro antiguo no solo pasa vergüenza; queda gobernado por una versión de sí mismo que ya no existe. En un mundo donde los resultados de búsqueda funcionan como memoria pública permanente, la ausencia de remedio es en sí una decisión política, y favorece a quien puede pagar la gestión de su reputación. La objeción más sólida es que borrar información permite a los poderosos reescribir la historia. Es un peligro real, y precisamente por eso el derecho debería ser estrecho y procedimental, no amplio y discrecional. Una versión viable se aplica a particulares, a información que ya no es relevante y solo cuando el interés público no es decisivo. Deberían ponderarlo los tribunales, no las plataformas. Lo que no debería ocurrir es el arreglo actual, en el que decide un algoritmo que optimiza el tiempo de pantalla y la persona afectada no tiene forma de discutirlo. La libertad de expresión no se debilita con un procedimiento que pregunta por qué una información debe seguir siendo lo primero que un desconocido aprende de alguien.", "هل فيه حق إنك تتنسى؟ السؤال بيتطرح عادة كصراع بين الخصوصية وحرية التعبير، بس التأطير ده بيخفي المشكلة الأصعب: السلطة على الماضي. اللي مش قادر يهرب من سجل قديم مش بس بيتبهدل؛ بيبقى محكوم بنسخة من نفسه مبقتش موجودة. في عالم نتايج البحث فيه بتشتغل كذاكرة عامة دائمة، غياب العلاج نفسه قرار سياسة، وبيخدم اللي يقدر يدفع لإدارة سمعته. أقوى اعتراض إن الحذف بيسمح للأقوياء بإعادة كتابة التاريخ. ده خطر حقيقي، وعلشان كده بالظبط الحق لازم يكون ضيق وإجرائي مش واسع وتقديري. النسخة القابلة للتطبيق بتخص الأفراد، ومعلومة مبقتش ذات صلة، وبس لما المصلحة العامة مش حاسمة. المحاكم هي اللي توزن، مش المنصات. اللي مش لازم يحصل هو الوضع الحالي اللي القرار فيه بيتاخد بألجوريثم بيحسّن وقت الشاشة، والشخص المتأثر مالوش طريق يجادل. حرية التعبير مش بتضعف بإجراء بيسأل ليه معلومة معينة تفضل أول حاجة غريب يعرفها عن حد."]
+],
+"checks": [
+"أعدت تأطير السؤال بدل قبول الصياغة الجاهزة.",
+"عرضت أقوى اعتراض ورديت عليه بشرط عملي.",
+"حددت معايير قابلة للتطبيق.",
+"ذكرت من بيقرر (محاكم مش منصات).",
+"خاتمة بتقلب التوقع.",
+"الطول في الحدود (٢٥٠–٣٠٠)."
+]
+},
+{
+"id": "es-c2-discurso",
+"title": "اكتب كلمة قصيرة",
+"intro": "مستوى C2: كلمة (٢٠٠–٢٥٠ كلمة) لفريق في نهاية مشروع صعب — ماذا تحقق، ماذا تعلمنا، وماذا بعد.",
+"lv": "C2",
+"model": [
+["Lo hemos entregado. No en la fecha que prometimos al principio y no con todas las funciones que diseñamos, pero funciona y quien lo usa confía en él. Quiero ser preciso sobre lo que ha costado, porque un agradecimiento vago es una manera de no mirarlo. Tres de ustedes trabajaron durante un puente. Dos rehicieron algo que ya habían terminado porque yo cambié de idea sobre el alcance. Esa fue mi decisión y el retraso fue su precio. Esto es lo que creo que aprendimos, y prefiero decirlo sin adornos. Somos buenos resolviendo problemas difíciles y malos diciendo que no a tiempo. Nuestras estimaciones fueron optimistas no por descuido, sino porque negociábamos con nosotros mismos en lugar de negociar con la realidad. La próxima vez escribiremos lo que no vamos a construir antes de escribir lo que vamos a construir. Esta noche no es para lecciones. Es para el hecho de que hace un año esto no existía y ahora existe, y eso se debe a la gente de esta sala.", "إحنا سلّمنا. مش في التاريخ اللي وعدنا بيه في الأول ومش بكل الخصايص اللي صممناها، بس شغال واللي بيستخدمه بيثق فيه. عايز أكون دقيق في التكلفة، لأن شكر غامض هو طريقة إننا منبصّش. تلاتة منكم اشتغلوا في أجازة رسمية. اتنين أعادوا بناء حاجة كانوا خلصوها لأني غيّرت رأيي في النطاق. ده كان قراري والتأخير كان تمنه. ده اللي أعتقد إننا اتعلمناه، وأفضل أقوله من غير تزيين. إحنا كويسين في حل المشاكل الصعبة وضعاف في قول «لأ» بدري. تقديراتنا كانت متفائلة مش بإهمال، لكن لأننا كنا بنتفاوض مع نفسنا بدل الواقع. المرة الجاية هنكتب إيه اللي مش هنعمله قبل إيه اللي هنعمله. الليلة مش للدروس. الليلة للحقيقة إن الحاجة دي من سنة مكانتش موجودة ودلوقتي موجودة، وده بفضل الناس اللي في الأوضة دي."]
+],
+"checks": [
+"اعتراف محدد بالتكلفة (مين اشتغل في الأجازة).",
+"تحمل مسؤولية القرار.",
+"درس واحد واضح مش قائمة.",
+"تحول في النبرة في النهاية بدون مبالغة.",
+"جمل قصيرة ووقفات طبيعية للكلام المسموع."
+]
+},
+{
+"id": "es-c2-informe-escenarios",
+"title": "اكتب تقرير بسيناريوهات",
+"intro": "مستوى C2: تقرير (٢٠٠–٢٥٠ كلمة) بسيناريوهات لموقف فيه عدم يقين — السؤال، السيناريوهات، والمؤشرات.",
+"lv": "C2",
+"model": [
+["Nota de escenarios: demanda del curso nocturno. Pregunta. ¿Abrimos un tercer grupo el próximo trimestre? Los datos pasados no bastan, porque los dos últimos trimestres incluyeron una oferta con descuento que ya ha terminado. Escenarios. Base (más probable): la demanda cae un diez por ciento al retirar el descuento, lo que llena dos grupos con holgura. Al alza: la demanda se mantiene y quedan unos quince alumnos en lista de espera. A la baja: la demanda cae un treinta por ciento y el tercer grupo funcionaría a media capacidad. Recomendación. No abrir el tercer grupo antes de llenar los dos primeros. Mantener lista de espera y liberar el tercer grupo solo si hay veinticinco inscritos cuatro semanas antes del inicio. Indicadores a vigilar. Ritmo semanal de inscripción frente al mismo periodo del trimestre anterior, porcentaje de alumnos que renuevan y número de consultas que mencionan el precio. Punto de revisión. A cuatro semanas y a dos semanas del inicio, cuando la decisión se toma o se descarta.", "مذكرة سيناريوهات: الطلب على الكورس المسائي. السؤال. نفتح جروب تالت الترم الجاي؟ بيانات الماضي مش كفاية، لأن الترمين الأخيرين كان فيهم عرض خصم انتهى. السيناريوهات. الأساسي (الأرجح): الطلب يقل ١٠٪ بعد سحب الخصم، وده بيملا جروبين براحة. الأعلى: الطلب يفضل ويتبقى حوالي ١٥ طالب في قائمة انتظار. الأوطى: الطلب يقل ٣٠٪ والجروب التالت يشتغل بنص السعة. التوصية. منفتحش الجروب التالت قبل ما الأولين يتملوا. نحتفظ بقائمة انتظار ونفتح التالت بس لو فيه ٢٥ مسجل قبل البداية بأربع أسابيع. المؤشرات. معدل التسجيل الأسبوعي مقابل نفس الفترة من الترم اللي فات، ونسبة الطلبة اللي بيجددوا، وعدد الاستفسارات اللي بتذكر السعر. نقطة المراجعة. أربع أسابيع وقبل البداية بأسبوعين."]
+],
+"checks": [
+"السؤال محدد وقابل للقرار.",
+"ذكرت ليه البيانات السابقة غير كافية.",
+"ثلاثة سيناريوهات باحتمالات وأرقام.",
+"التوصية مشروطة بمؤشر واضح.",
+"مؤشرات قابلة للقياس.",
+"نقطة مراجعة بتاريخين."
+]
+}
+]

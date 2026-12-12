@@ -1,0 +1,416 @@
+[
+ {
+  "id": "es-c2-debate-publicidad",
+  "title": "مناظرة: حظر الإعلانات السياسية المدفوعة",
+  "intro": "مستوى C2: مناظرة إذاعية. اسمع الحجتين والردود، وركّز على الفروق المنطقية.",
+  "lv": "C2",
+  "lines": [
+   {
+    "es": "Mi posición es que la publicidad política pagada en plataformas debería prohibirse, no solo etiquetarse.",
+    "ar": "موقفي إن الإعلانات السياسية المدفوعة على المنصات لازم تتحظر، مش تتحط عليها لافتة بس.",
+    "a": "es-c2-t-mi-posici-n-es-que-la-publicidad-pol-tica-pagada-en-pla",
+    "s": "es-c2-t-mi-posici-n-es-que-la-publicidad-pol-tica-pagada-en-pla-slow"
+   },
+   {
+    "es": "Y mi objeción es que usted trata un síntoma mientras afirma curar la enfermedad.",
+    "ar": "واعتراضي إن حضرتك بتعالج عَرَض وبتقول إنك بتشفي المرض.",
+    "a": "es-c2-t-y-mi-objeci-n-es-que-usted-trata-un-s-ntoma-mientras-af",
+    "s": "es-c2-t-y-mi-objeci-n-es-que-usted-trata-un-s-ntoma-mientras-af-slow"
+   },
+   {
+    "es": "La enfermedad es comprar atención sin responder por lo que esa atención produce.",
+    "ar": "المرض هو شراء الانتباه بدون مسؤولية عن اللي الانتباه ده بينتجه.",
+    "a": "es-c2-t-la-enfermedad-es-comprar-atenci-n-sin-responder-por-lo-",
+    "s": "es-c2-t-la-enfermedad-es-comprar-atenci-n-sin-responder-por-lo--slow"
+   },
+   {
+    "es": "Pero prohibir el pago no elimina el incentivo: lo empuja a canales que nadie puede auditar.",
+    "ar": "بس حظر الدفع مش بيشيل الدافع: بينقله لقنوات محدش يقدر يراجعها.",
+    "a": "es-c2-t-pero-prohibir-el-pago-no-elimina-el-incentivo-lo-empuja",
+    "s": "es-c2-t-pero-prohibir-el-pago-no-elimina-el-incentivo-lo-empuja-slow"
+   },
+   {
+    "es": "Eso es un argumento para regular esos canales también, no para conservar la forma más industrial de manipulación.",
+    "ar": "دي حجة لتنظيم القنوات دي كمان، مش للحفاظ على أكتر شكل صناعي من التلاعب.",
+    "a": "es-c2-t-eso-es-un-argumento-para-regular-esos-canales-tambi-n-n",
+    "s": "es-c2-t-eso-es-un-argumento-para-regular-esos-canales-tambi-n-n-slow"
+   },
+   {
+    "es": "También asume que los votantes no pueden evaluar un anuncio etiquetado. Eso es paternalismo.",
+    "ar": "كمان بتفترض إن الناخبين مش قادرين يقيّموا إعلان مكتوب عليه مصدره. ده استعلاء.",
+    "a": "es-c2-t-tambi-n-asume-que-los-votantes-no-pueden-evaluar-un-anu",
+    "s": "es-c2-t-tambi-n-asume-que-los-votantes-no-pueden-evaluar-un-anu-slow"
+   },
+   {
+    "es": "Asumo que nadie puede evaluar mil variantes dirigidas del mismo mensaje, y eso es lo que ofrece la tecnología.",
+    "ar": "بفترض إن محدش يقدر يقيّم ألف نسخة موجهة من نفس الرسالة، وده اللي التقنية بتقدمه.",
+    "a": "es-c2-t-asumo-que-nadie-puede-evaluar-mil-variantes-dirigidas-d",
+    "s": "es-c2-t-asumo-que-nadie-puede-evaluar-mil-variantes-dirigidas-d-slow"
+   },
+   {
+    "es": "En ese punto estamos de acuerdo. La cuestión es si prohibir es proporcionado.",
+    "ar": "في النقطة دي إحنا متفقين. السؤال إذا كان الحظر متناسب.",
+    "a": "es-c2-t-en-ese-punto-estamos-de-acuerdo-la-cuesti-n-es-si-prohi",
+    "s": "es-c2-t-en-ese-punto-estamos-de-acuerdo-la-cuesti-n-es-si-prohi-slow"
+   }
+  ],
+  "qs": [
+   {
+    "q": "موقف المتحدث الأول؟",
+    "opts": [
+     "حظر الإعلانات السياسية المدفوعة",
+     "وضع لافتة عليها",
+     "تنظيم المؤثرين بس"
+    ],
+    "a": 0,
+    "why": "«debería prohibirse, no solo etiquetarse»."
+   },
+   {
+    "q": "اعتراض المتحدث التاني؟",
+    "opts": [
+     "الحظر ينقل الإنفاق لقنوات غير قابلة للمراجعة",
+     "الحظر مكلف",
+     "الإعلانات مفيدة"
+    ],
+    "a": 0,
+    "why": "«lo empuja a canales que nadie puede auditar»."
+   },
+   {
+    "q": "رد الأول على الاعتراض؟",
+    "opts": [
+     "حجة لتنظيم القنوات دي كمان",
+     "الاعتراض غلط",
+     "مفيش مشكلة"
+    ],
+    "a": 0,
+    "why": "«un argumento para regular esos canales también»."
+   },
+   {
+    "q": "على أي نقطة اتفقوا؟",
+    "opts": [
+     "إن محدش يقدر يقيّم ألف نسخة موجهة",
+     "إن الحظر ضروري",
+     "إن الناخبين مش فاهمين"
+    ],
+    "a": 0,
+    "why": "«En ese punto estamos de acuerdo»."
+   }
+  ],
+  "full": {
+   "a": "es-c2-full-publicidad",
+   "s": "es-c2-full-publicidad-slow"
+  }
+ },
+ {
+  "id": "es-c2-lengua-identidad",
+  "title": "محاضرة: اللغة والهوية",
+  "intro": "مستوى C2: مقطع من محاضرة في علم اللغة الاجتماعي. ركّز على التمييز بين المفاهيم.",
+  "lv": "C2",
+  "lines": [
+   {
+    "es": "Se dice a menudo que una lengua es una forma de ver el mundo. La afirmación es atractiva y, tomada al pie de la letra, falsa.",
+    "ar": "بيتقال كتير إن اللغة طريقة لرؤية العالم. الادعاء جاذب، ومأخوذ حرفيًا، غلط.",
+    "a": "es-c2-t-se-dice-a-menudo-que-una-lengua-es-una-forma-de-ver-el-",
+    "s": "es-c2-t-se-dice-a-menudo-que-una-lengua-es-una-forma-de-ver-el--slow"
+   },
+   {
+    "es": "Lo defendible es más débil y más interesante: una lengua facilita ciertas distinciones y permite ignorar otras.",
+    "ar": "اللي يمكن الدفاع عنه أضعف وأكثر تشويقًا: اللغة بتسهّل فروق معينة وتسمح بتجاهل غيرها.",
+    "a": "es-c2-t-lo-defendible-es-m-s-d-bil-y-m-s-interesante-una-lengua",
+    "s": "es-c2-t-lo-defendible-es-m-s-d-bil-y-m-s-interesante-una-lengua-slow"
+   },
+   {
+    "es": "¿Puede darme un ejemplo que no sea el de la nieve?",
+    "ar": "تقدر تديني مثال غير مثال التلج؟",
+    "a": "es-c2-t-puede-darme-un-ejemplo-que-no-sea-el-de-la-nieve",
+    "s": "es-c2-t-puede-darme-un-ejemplo-que-no-sea-el-de-la-nieve-slow"
+   },
+   {
+    "es": "Las lenguas que obligan a marcar si uno fue testigo fuerzan a atender a la evidencia cada vez que se habla.",
+    "ar": "اللغات اللي بتفرض تحدد إذا كنت شاهد بتجبرك تنتبه للأدلة كل مرة تتكلم.",
+    "a": "es-c2-t-las-lenguas-que-obligan-a-marcar-si-uno-fue-testigo-fue",
+    "s": "es-c2-t-las-lenguas-que-obligan-a-marcar-si-uno-fue-testigo-fue-slow"
+   },
+   {
+    "es": "¿Eso los hace pensadores más cuidadosos?",
+    "ar": "ده بيخليهم مفكرين أدق؟",
+    "a": "es-c2-t-eso-los-hace-pensadores-m-s-cuidadosos",
+    "s": "es-c2-t-eso-los-hace-pensadores-m-s-cuidadosos-slow"
+   },
+   {
+    "es": "No necesariamente. Hace habitual cierta cautela en el habla, que no es lo mismo que escepticismo en el pensamiento.",
+    "ar": "مش بالضرورة. بيخلي نوع من الحذر عادة في الكلام، وده مش زي الشك في التفكير.",
+    "a": "es-c2-t-no-necesariamente-hace-habitual-cierta-cautela-en-el-ha",
+    "s": "es-c2-t-no-necesariamente-hace-habitual-cierta-cautela-en-el-ha-slow"
+   },
+   {
+    "es": "Entonces la versión fuerte de la tesis falla, pero algo sobrevive.",
+    "ar": "يعني النسخة القوية من الأطروحة بتفشل، بس فيه حاجة بتفضل.",
+    "a": "es-c2-t-entonces-la-versi-n-fuerte-de-la-tesis-falla-pero-algo-",
+    "s": "es-c2-t-entonces-la-versi-n-fuerte-de-la-tesis-falla-pero-algo--slow"
+   },
+   {
+    "es": "Algo sobrevive, y basta para que la política lingüística sea un asunto serio y no sentimental.",
+    "ar": "فيه حاجة بتفضل، وكفاية إن سياسة اللغة تبقى موضوع جدي مش عاطفي.",
+    "a": "es-c2-t-algo-sobrevive-y-basta-para-que-la-pol-tica-ling-stica-",
+    "s": "es-c2-t-algo-sobrevive-y-basta-para-que-la-pol-tica-ling-stica--slow"
+   }
+  ],
+  "qs": [
+   {
+    "q": "رأي المحاضر في «اللغة نظرة للعالم»؟",
+    "opts": [
+     "جاذب بس غلط لو أخذناه حرفيًا",
+     "صح تمامًا",
+     "غير مفهوم"
+    ],
+    "a": 0,
+    "why": "«tomada al pie de la letra, falsa»."
+   },
+   {
+    "q": "النسخة اللي بيدافع عنها؟",
+    "opts": [
+     "اللغة بتسهّل فروق وتسمح بتجاهل غيرها",
+     "اللغة بتحدد التفكير بالكامل",
+     "اللغة مجرد أداة"
+    ],
+    "a": 0,
+    "why": "«facilita ciertas distinciones y permite ignorar otras»."
+   },
+   {
+    "q": "مثال الأدلة بيثبت إيه؟",
+    "opts": [
+     "حذر في الكلام مش شك في التفكير",
+     "إنهم أشك",
+     "إن لغتهم أقدم"
+    ],
+    "a": 0,
+    "why": "«cautela en el habla… no es lo mismo que escepticismo en el pensamiento»."
+   },
+   {
+    "q": "النتيجة العملية؟",
+    "opts": [
+     "سياسة اللغة موضوع جدي",
+     "تغيير اللغات",
+     "اللغة مش مهمة"
+    ],
+    "a": 0,
+    "why": "«un asunto serio y no sentimental»."
+   }
+  ],
+  "full": {
+   "a": "es-c2-full-lengua",
+   "s": "es-c2-full-lengua-slow"
+  }
+ },
+ {
+  "id": "es-c2-traductor",
+  "title": "مقابلة مع مترجم أدبي",
+  "intro": "مستوى C2: مترجم بيتكلم عن الخيانة والأمانة في الترجمة.",
+  "lv": "C2",
+  "lines": [
+   {
+    "es": "La gente me pregunta si siento que traiciono el original. Yo digo que traducir es una serie de decisiones, no un acto de lealtad.",
+    "ar": "الناس بتسألني إذا كنت حاسس إني بخون الأصل. بقول إن الترجمة سلسلة قرارات مش فعل وفاء واحد.",
+    "a": "es-c2-t-la-gente-me-pregunta-si-siento-que-traiciono-el-origina",
+    "s": "es-c2-t-la-gente-me-pregunta-si-siento-que-traiciono-el-origina-slow"
+   },
+   {
+    "es": "¿Cuál es la decisión más difícil?",
+    "ar": "أنهي قرار أصعب؟",
+    "a": "es-c2-t-cu-l-es-la-decisi-n-m-s-dif-cil",
+    "s": "es-c2-t-cu-l-es-la-decisi-n-m-s-dif-cil-slow"
+   },
+   {
+    "es": "Reproducir el efecto o las palabras. Un chiste que funciona en una lengua muere en otra, y la traducción literal mata la escena.",
+    "ar": "إعادة إنتاج الأثر ولا الكلمات. نكتة بتشتغل في لغة بتموت في تانية، والترجمة الحرفية بتقتل المشهد.",
+    "a": "es-c2-t-reproducir-el-efecto-o-las-palabras-un-chiste-que-funci",
+    "s": "es-c2-t-reproducir-el-efecto-o-las-palabras-un-chiste-que-funci-slow"
+   },
+   {
+    "es": "¿Entonces reescribe?",
+    "ar": "يعني بتعيد الكتابة؟",
+    "a": "es-c2-t-entonces-reescribe",
+    "s": "es-c2-t-entonces-reescribe-slow"
+   },
+   {
+    "es": "Reescribo localmente y lo declaro en las notas. El lector merece saber dónde está la mano del traductor.",
+    "ar": "بعيد الكتابة محليًا وبصرّح بها في الهوامش. القارئ يستحق يعرف فين إيد المترجم.",
+    "a": "es-c2-t-reescribo-localmente-y-lo-declaro-en-las-notas-el-lecto",
+    "s": "es-c2-t-reescribo-localmente-y-lo-declaro-en-las-notas-el-lecto-slow"
+   },
+   {
+    "es": "¿Hay un límite para esa libertad?",
+    "ar": "فيه حد للحرية دي؟",
+    "a": "es-c2-t-hay-un-l-mite-para-esa-libertad",
+    "s": "es-c2-t-hay-un-l-mite-para-esa-libertad-slow"
+   },
+   {
+    "es": "Sí: no puedes hacer que el autor diga algo contra lo que argumentó. La libertad de estilo es amplia; la intelectual no.",
+    "ar": "أيوه: مينفعش تخلي المؤلف يقول حاجة كان ضدها. حرية الأسلوب واسعة؛ الفكرية لأ.",
+    "a": "es-c2-t-s-no-puedes-hacer-que-el-autor-diga-algo-contra-lo-que-",
+    "s": "es-c2-t-s-no-puedes-hacer-que-el-autor-diga-algo-contra-lo-que--slow"
+   },
+   {
+    "es": "¿Y si el autor está muerto y no puede objetar?",
+    "ar": "ولو المؤلف ميت ومش قادر يعترض؟",
+    "a": "es-c2-t-y-si-el-autor-est-muerto-y-no-puede-objetar",
+    "s": "es-c2-t-y-si-el-autor-est-muerto-y-no-puede-objetar-slow"
+   },
+   {
+    "es": "Entonces el texto se convierte en la autoridad, y esa es una responsabilidad mayor, no menor.",
+    "ar": "ساعتها النص نفسه يبقى المرجع، ودي مسؤولية أكبر مش أقل.",
+    "a": "es-c2-t-entonces-el-texto-se-convierte-en-la-autoridad-y-esa-es",
+    "s": "es-c2-t-entonces-el-texto-se-convierte-en-la-autoridad-y-esa-es-slow"
+   }
+  ],
+  "qs": [
+   {
+    "q": "المترجم بيشوف الترجمة إيه؟",
+    "opts": [
+     "سلسلة قرارات",
+     "فعل وفاء واحد",
+     "خيانة دايماً"
+    ],
+    "a": 0,
+    "why": "«una serie de decisiones, no un acto de lealtad»."
+   },
+   {
+    "q": "أصعب قرار؟",
+    "opts": [
+     "إعادة إنتاج الأثر ولا الكلمات",
+     "اختيار الناشر",
+     "طول الهوامش"
+    ],
+    "a": 0,
+    "why": "«Reproducir el efecto o las palabras»."
+   },
+   {
+    "q": "حد الحرية؟",
+    "opts": [
+     "مينفعش تخلي المؤلف يقول عكس رأيه",
+     "مينفعش تغيّر الأسلوب",
+     "مينفعش تكتب هوامش"
+    ],
+    "a": 0,
+    "why": "«no puedes hacer que el autor diga algo contra lo que argumentó»."
+   },
+   {
+    "q": "«el texto se convierte en la autoridad» معناها؟",
+    "opts": [
+     "النص يبقى المرجع والمسؤولية أكبر",
+     "النص مش مهم",
+     "المترجم حر تمامًا"
+    ],
+    "a": 0,
+    "why": "«una responsabilidad mayor, no menor»."
+   }
+  ],
+  "full": {
+   "a": "es-c2-full-traductor",
+   "s": "es-c2-full-traductor-slow"
+  }
+ },
+ {
+  "id": "es-c2-ciudad-inteligente",
+  "title": "المدن الذكية والخصوصية",
+  "intro": "مستوى C2: نقاش بين مهندس ومسؤولة خصوصية عن بيانات المدينة.",
+  "lv": "C2",
+  "lines": [
+   {
+    "es": "Los sensores redujeron las pérdidas de agua en un tercio. Eso no es una mejora marginal.",
+    "ar": "الحساسات قللت فاقد المياه بالتلت. ده مش تحسين هامشي.",
+    "a": "es-c2-t-los-sensores-redujeron-las-p-rdidas-de-agua-en-un-terci",
+    "s": "es-c2-t-los-sensores-redujeron-las-p-rdidas-de-agua-en-un-terci-slow"
+   },
+   {
+    "es": "No discuto el beneficio. Discuto que el beneficio exija datos individuales continuos.",
+    "ar": "أنا مش بجادل في الفايدة. بجادل إن الفايدة مش محتاجة بيانات فردية مستمرة.",
+    "a": "es-c2-t-no-discuto-el-beneficio-discuto-que-el-beneficio-exija-",
+    "s": "es-c2-t-no-discuto-el-beneficio-discuto-que-el-beneficio-exija--slow"
+   },
+   {
+    "es": "El sistema necesita granularidad para localizar una fuga rápido.",
+    "ar": "النظام محتاج تفصيل عشان يحدد تسريب بسرعة.",
+    "a": "es-c2-t-el-sistema-necesita-granularidad-para-localizar-una-fug",
+    "s": "es-c2-t-el-sistema-necesita-granularidad-para-localizar-una-fug-slow"
+   },
+   {
+    "es": "La granularidad espacial no es la granularidad personal. Puedes localizar una fuga en un edificio sin saber quién se ducha a las seis.",
+    "ar": "التفصيل المكاني مش التفصيل الشخصي. تقدر تحدد تسريب في مبنى بدون ما تعرف مين بيستحمى الساعة ستة.",
+    "a": "es-c2-t-la-granularidad-espacial-no-es-la-granularidad-personal",
+    "s": "es-c2-t-la-granularidad-espacial-no-es-la-granularidad-personal-slow"
+   },
+   {
+    "es": "En la práctica, los dos se mezclan en el mismo flujo de datos.",
+    "ar": "عمليًا الاتنين بيتلخبطوا في نفس تدفق البيانات.",
+    "a": "es-c2-t-en-la-pr-ctica-los-dos-se-mezclan-en-el-mismo-flujo-de-",
+    "s": "es-c2-t-en-la-pr-ctica-los-dos-se-mezclan-en-el-mismo-flujo-de--slow"
+   },
+   {
+    "es": "Entonces es un problema de ingeniería que resolver, no una justificación para recoger más de lo necesario.",
+    "ar": "يبقى دي مشكلة هندسية تتحل، مش مبرر لتجميع أكتر من اللازم.",
+    "a": "es-c2-t-entonces-es-un-problema-de-ingenier-a-que-resolver-no-u",
+    "s": "es-c2-t-entonces-es-un-problema-de-ingenier-a-que-resolver-no-u-slow"
+   },
+   {
+    "es": "Puedo aceptar un principio de datos mínimos, siempre que no sea un veto a cada proyecto.",
+    "ar": "أقدر أقبل مبدأ الحد الأدنى من البيانات، بشرط ما يبقاش فيتو على كل مشروع.",
+    "a": "es-c2-t-puedo-aceptar-un-principio-de-datos-m-nimos-siempre-que",
+    "s": "es-c2-t-puedo-aceptar-un-principio-de-datos-m-nimos-siempre-que-slow"
+   },
+   {
+    "es": "Un principio con una prueba documentada no es un veto; es un filtro.",
+    "ar": "مبدأ باختبار موثّق مش فيتو؛ هو فلتر.",
+    "a": "es-c2-t-un-principio-con-una-prueba-documentada-no-es-un-veto-e",
+    "s": "es-c2-t-un-principio-con-una-prueba-documentada-no-es-un-veto-e-slow"
+   }
+  ],
+  "qs": [
+   {
+    "q": "المهندس بيقول إيه عن الحساسات؟",
+    "opts": [
+     "قللت فاقد المياه بالتلت",
+     "قللته ١٠٪",
+     "مش مفيدة"
+    ],
+    "a": 0,
+    "why": "«redujeron las pérdidas de agua en un tercio»."
+   },
+   {
+    "q": "اعتراض مسؤولة الخصوصية؟",
+    "opts": [
+     "الفايدة مش محتاجة بيانات فردية مستمرة",
+     "التكلفة عالية",
+     "الحساسات مش دقيقة"
+    ],
+    "a": 0,
+    "why": "«Discuto que el beneficio exija datos individuales continuos»."
+   },
+   {
+    "q": "الفرق اللي بتعمله؟",
+    "opts": [
+     "التفصيل المكاني مش الشخصي",
+     "البيانات مش مهمة",
+     "المياه مش مشكلة"
+    ],
+    "a": 0,
+    "why": "«La granularidad espacial no es la granularidad personal»."
+   },
+   {
+    "q": "«no es un veto; es un filtro» معناها؟",
+    "opts": [
+     "بينقّي المشاريع مش بيرفضها كلها",
+     "بيرفض كل مشروع",
+     "مش محتاج اختبار"
+    ],
+    "a": 0,
+    "why": "«filtro» بينقّي، و«veto» بيرفض."
+   }
+  ],
+  "full": {
+   "a": "es-c2-full-ciudad",
+   "s": "es-c2-full-ciudad-slow"
+  }
+ }
+]

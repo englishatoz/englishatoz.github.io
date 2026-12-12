@@ -1,0 +1,437 @@
+[
+ {
+  "id": "es-c2-refutar",
+  "title": "تفنيد حجة",
+  "intro": "مستوى C2: جمل تفكك حجة الخصم بمنطق — تسمّي الافتراض، تطلب الدليل، وتعرض البديل.",
+  "lv": "C2",
+  "phrases": [
+   {
+    "es": "Su conclusión solo se sostiene si aceptamos una premisa que usted no ha defendido: que más rápido siempre es mejor.",
+    "ar": "نتيجتك مبنية بس لو قبلنا مقدمة ما دافعتش عنها: إن الأسرع دايمًا أحسن.",
+    "tip": "«solo se sostiene si» بتكشف الافتراض المخفي.",
+    "a": "es-c2-p-su-conclusi-n-solo-se-sostiene-si-aceptamos-una-premisa",
+    "s": "es-c2-p-su-conclusi-n-solo-se-sostiene-si-aceptamos-una-premisa-slow"
+   },
+   {
+    "es": "Eso es una correlación presentada como causa.",
+    "ar": "ده ارتباط بيتقدم كأنه سببية.",
+    "tip": "تمييز منطقي أساسي في أي مناظرة.",
+    "a": "es-c2-p-eso-es-una-correlaci-n-presentada-como-causa",
+    "s": "es-c2-p-eso-es-una-correlaci-n-presentada-como-causa-slow"
+   },
+   {
+    "es": "¿Qué evidencia le haría cambiar de opinión?",
+    "ar": "أنهي دليل يغيّر رأيك؟",
+    "tip": "سؤال قوي بيكشف إذا كان الموقف قابل للاختبار.",
+    "a": "es-c2-p-qu-evidencia-le-har-a-cambiar-de-opini-n",
+    "s": "es-c2-p-qu-evidencia-le-har-a-cambiar-de-opini-n-slow"
+   },
+   {
+    "es": "Acepto la primera mitad de su afirmación y rechazo la segunda.",
+    "ar": "بقبل النص الأول من كلامك وبرفض التاني.",
+    "tip": "تفنيد دقيق مش رفض شامل.",
+    "a": "es-c2-p-acepto-la-primera-mitad-de-su-afirmaci-n-y-rechazo-la-s",
+    "s": "es-c2-p-acepto-la-primera-mitad-de-su-afirmaci-n-y-rechazo-la-s-slow"
+   },
+   {
+    "es": "Si eso fuera cierto, veríamos el mismo patrón en los países que no adoptaron la medida.",
+    "ar": "لو ده صح، كنا شفنا نفس النمط في البلاد اللي ما اتبعتش الإجراء.",
+    "tip": "اختبار مضاد بيفضح السببية الضعيفة.",
+    "a": "es-c2-p-si-eso-fuera-cierto-ver-amos-el-mismo-patr-n-en-los-pa-",
+    "s": "es-c2-p-si-eso-fuera-cierto-ver-amos-el-mismo-patr-n-en-los-pa--slow"
+   },
+   {
+    "es": "Mi explicación alternativa da cuenta de los mismos hechos con menos supuestos.",
+    "ar": "تفسيري البديل بيفسر نفس الحقائق بافتراضات أقل.",
+    "tip": "«dar cuenta de» = يفسر/يغطي. معيار البساطة التفسيرية.",
+    "a": "es-c2-p-mi-explicaci-n-alternativa-da-cuenta-de-los-mismos-hech",
+    "s": "es-c2-p-mi-explicaci-n-alternativa-da-cuenta-de-los-mismos-hech-slow"
+   }
+  ],
+  "tips": [
+   "لخص حجة الخصم بشكل أقوى مما قالها، وبعدين رد.",
+   "اسأل عن الدليل والافتراض، مش عن النية.",
+   "لو خصمك محق في جزء، قوله — ده بيقوي باقي حجتك."
+  ],
+  "qs": [
+   {
+    "q": "«Eso es una correlación presentada como causa» بتنتقد؟",
+    "opts": [
+     "خلط الارتباط بالسببية",
+     "ضعف الأرقام",
+     "طول الكلام"
+    ],
+    "a": 0,
+    "why": "التمييز بين الارتباط والسببية أساس التفنيد."
+   },
+   {
+    "q": "أقوى سؤال للخصم؟",
+    "opts": [
+     "¿Qué evidencia le haría cambiar de opinión?",
+     "¿Por qué está equivocado?",
+     "¿Está de acuerdo conmigo?"
+    ],
+    "a": 0,
+    "why": "سؤال الدليل بيكشف قابلية الموقف للاختبار."
+   },
+   {
+    "q": "«con menos supuestos» معناها؟",
+    "opts": [
+     "تفسير أبسط بافتراضات أقل",
+     "تفسير أطول",
+     "تفسير بدون دليل"
+    ],
+    "a": 0,
+    "why": "معيار البساطة التفسيرية."
+   }
+  ]
+ },
+ {
+  "id": "es-c2-cambio",
+  "title": "تقود تغيير مؤسسي",
+  "intro": "مستوى C2: خطاب لفريق كبير عن تغيير صعب — لماذا الآن، ماذا سيتغير، وماذا لن يتغير.",
+  "lv": "C2",
+  "phrases": [
+   {
+    "es": "Quiero ser directo sobre por qué lo hacemos ahora y, con la misma claridad, sobre lo que cuesta.",
+    "ar": "عايز أكون صريح ليه بنعمل ده دلوقتي، وبنفس الوضوح عن تكلفته.",
+    "tip": "«con la misma claridad» بتبني مصداقية فورًا.",
+    "a": "es-c2-p-quiero-ser-directo-sobre-por-qu-lo-hacemos-ahora-y-con-",
+    "s": "es-c2-p-quiero-ser-directo-sobre-por-qu-lo-hacemos-ahora-y-con--slow"
+   },
+   {
+    "es": "La respuesta honesta es que nuestro modelo funciona y dejará de funcionar en dos años.",
+    "ar": "الإجابة الصادقة إن نموذجنا شغال وهيبطل يشتغل في سنتين.",
+    "tip": "«funciona y dejará de funcionar» بتوضح إن التغيير مش بسبب فشل.",
+    "a": "es-c2-p-la-respuesta-honesta-es-que-nuestro-modelo-funciona-y-d",
+    "s": "es-c2-p-la-respuesta-honesta-es-que-nuestro-modelo-funciona-y-d-slow"
+   },
+   {
+    "es": "Tres cosas cambiarán y dos no. Nuestros estándares y nuestra promesa al cliente se quedan como están.",
+    "ar": "تلات حاجات هتتغير واتنين لأ. معاييرنا ووعدنا للعميل بيفضلوا زي ما هما.",
+    "tip": "«lo que no cambia» مهم زي «lo que cambia».",
+    "a": "es-c2-p-tres-cosas-cambiar-n-y-dos-no-nuestros-est-ndares-y-nue",
+    "s": "es-c2-p-tres-cosas-cambiar-n-y-dos-no-nuestros-est-ndares-y-nue-slow"
+   },
+   {
+    "es": "No voy a fingir que es indoloro. Algunos puestos cambiarán de forma y no me esconderé detrás de la palabra «reestructuración».",
+    "ar": "مش هدّعي إنه بدون ألم. بعض الوظايف هتتغير ومش هختفي ورا كلمة «إعادة هيكلة».",
+    "tip": "الصراحة في التكلفة بتمنع الشائعات.",
+    "a": "es-c2-p-no-voy-a-fingir-que-es-indoloro-algunos-puestos-cambiar",
+    "s": "es-c2-p-no-voy-a-fingir-que-es-indoloro-algunos-puestos-cambiar-slow"
+   },
+   {
+    "es": "Cada equipo tendrá una persona con nombre y apellidos a la que preguntar.",
+    "ar": "كل فريق هيكون له شخص بالاسم يسأله.",
+    "tip": "«con nombre y apellidos» بتحول الوعود لإجراء.",
+    "a": "es-c2-p-cada-equipo-tendr-una-persona-con-nombre-y-apellidos-a-",
+    "s": "es-c2-p-cada-equipo-tendr-una-persona-con-nombre-y-apellidos-a--slow"
+   },
+   {
+    "es": "Júzguennos en seis meses, no por el anuncio.",
+    "ar": "احكموا علينا بعد ست شهور، مش على الإعلان.",
+    "tip": "ختام بيحول التركيز من الكلام للنتايج.",
+    "a": "es-c2-p-j-zguennos-en-seis-meses-no-por-el-anuncio",
+    "s": "es-c2-p-j-zguennos-en-seis-meses-no-por-el-anuncio-slow"
+   }
+  ],
+  "tips": [
+   "قول «إيه اللي مش هيتغير» — ده بيقلل القلق أكتر من أي وعد.",
+   "حدد اسم شخص لكل فريق.",
+   "اربط التغيير بسبب خارجي حقيقي."
+  ],
+  "qs": [
+   {
+    "q": "ليه التغيير دلوقتي؟",
+    "opts": [
+     "النموذج هيقف عن الشغل خلال سنتين",
+     "النموذج فشل",
+     "الإدارة عايزة"
+    ],
+    "a": 0,
+    "why": "«funciona y dejará de funcionar en dos años»."
+   },
+   {
+    "q": "إيه اللي مش هيتغير؟",
+    "opts": [
+     "المعايير والوعد للعميل",
+     "أسماء الوظايف",
+     "هيكل الفرق"
+    ],
+    "a": 0,
+    "why": "«Nuestros estándares y nuestra promesa al cliente se quedan como están»."
+   },
+   {
+    "q": "«no me esconderé detrás de la palabra reestructuración» بتقول؟",
+    "opts": [
+     "هيسمي التكلفة بوضوح",
+     "مفيش تغيير",
+     "التغيير سهل"
+    ],
+    "a": 0,
+    "why": "رفض اللغة الإدارية اللي بتخفي الأثر."
+   }
+  ]
+ },
+ {
+  "id": "es-c2-crisis",
+  "title": "تتعامل مع أزمة",
+  "intro": "مستوى C2: تصريح في أزمة (خلل خدمة) — الاعتراف، الحقائق، الإجراء، والمتابعة.",
+  "lv": "C2",
+  "phrases": [
+   {
+    "es": "A las seis de esta mañana, un fallo en nuestro sistema de pagos afectó a unos nueve mil clientes. Esto es lo que sabemos.",
+    "ar": "الساعة ستة الصبح، خلل في نظام الدفع أثر على حوالي تسعة آلاف عميل. ده اللي نعرفه.",
+    "tip": "«Esto es lo que sabemos» بتفصل المعلوم عن غير المعلوم.",
+    "a": "es-c2-p-a-las-seis-de-esta-ma-ana-un-fallo-en-nuestro-sistema-d",
+    "s": "es-c2-p-a-las-seis-de-esta-ma-ana-un-fallo-en-nuestro-sistema-d-slow"
+   },
+   {
+    "es": "Todavía no conocemos la causa raíz; lo diremos cuando lo sepamos en lugar de especular.",
+    "ar": "لسه مش عارفين السبب الجذري؛ هنقول لما نعرف بدل ما نُخمّن.",
+    "tip": "رفض التخمين بيبني ثقة.",
+    "a": "es-c2-p-todav-a-no-conocemos-la-causa-ra-z-lo-diremos-cuando-lo",
+    "s": "es-c2-p-todav-a-no-conocemos-la-causa-ra-z-lo-diremos-cuando-lo-slow"
+   },
+   {
+    "es": "A todos los clientes afectados se les ha devuelto el importe automáticamente.",
+    "ar": "كل العملاء المتأثرين اترجعلهم المبلغ تلقائيًا.",
+    "tip": "«se les ha devuelto» مبني للمجهول مع المتأثر.",
+    "a": "es-c2-p-a-todos-los-clientes-afectados-se-les-ha-devuelto-el-im",
+    "s": "es-c2-p-a-todos-los-clientes-afectados-se-les-ha-devuelto-el-im-slow"
+   },
+   {
+    "es": "Lo sentimos. No es una fórmula: el fallo fue nuestro y las molestias fueron suyas.",
+    "ar": "إحنا آسفين. دي مش صيغة جاهزة: الخلل كان مننا والإزعاج كان عليكم.",
+    "tip": "اعتذار بدون شروط.",
+    "a": "es-c2-p-lo-sentimos-no-es-una-f-rmula-el-fallo-fue-nuestro-y-la",
+    "s": "es-c2-p-lo-sentimos-no-es-una-f-rmula-el-fallo-fue-nuestro-y-la-slow"
+   },
+   {
+    "es": "A las cuatro de la tarde publicaremos un informe breve con la cronología y los cambios.",
+    "ar": "الساعة أربعة بعد الضهر هننشر تقرير قصير بالخط الزمني والتغييرات.",
+    "tip": "ميعاد محدد للمتابعة.",
+    "a": "es-c2-p-a-las-cuatro-de-la-tarde-publicaremos-un-informe-breve-",
+    "s": "es-c2-p-a-las-cuatro-de-la-tarde-publicaremos-un-informe-breve--slow"
+   },
+   {
+    "es": "Si sigue afectado, nuestra línea está abierta hasta medianoche.",
+    "ar": "لو لسه متأثر، خطنا مفتوح لحد نص الليل.",
+    "tip": "قناة واضحة للمتأثرين.",
+    "a": "es-c2-p-si-sigue-afectado-nuestra-l-nea-est-abierta-hasta-media",
+    "s": "es-c2-p-si-sigue-afectado-nuestra-l-nea-est-abierta-hasta-media-slow"
+   }
+  ],
+  "tips": [
+   "في الأزمة: مين، إيه، إمتى، والخطوة الجاية في أول ٣٠ ثانية.",
+   "قول اللي مش عارفه بصراحة.",
+   "ميعاد المتابعة أهم من التفاصيل الكاملة."
+  ],
+  "qs": [
+   {
+    "q": "أهم حاجة في أول ٣٠ ثانية؟",
+    "opts": [
+     "مين وإيه وإمتى والخطوة الجاية",
+     "شرح تقني طويل",
+     "اعتذار قانوني"
+    ],
+    "a": 0,
+    "why": "التصريح بيبدأ بالوقت والأثر والخطوة."
+   },
+   {
+    "q": "ليه مبيخمّنش السبب؟",
+    "opts": [
+     "التخمين بيتحول لخبر كاذب",
+     "مش مهم",
+     "سري"
+    ],
+    "a": 0,
+    "why": "«lo diremos cuando lo sepamos en lugar de especular»."
+   },
+   {
+    "q": "«No es una fórmula» بتضيف؟",
+    "opts": [
+     "اعتذار حقيقي مش شكلي",
+     "اعتذار قانوني",
+     "شرح تقني"
+    ],
+    "a": 0,
+    "why": "الجملة بتفصل الاعتذار الحقيقي عن المجاملة."
+   }
+  ]
+ },
+ {
+  "id": "es-c2-contrato",
+  "title": "تفاوض عقد معقد",
+  "intro": "مستوى C2: تفاوض على بند في عقد — المخاطرة، الضمانات، والخروج.",
+  "lv": "C2",
+  "phrases": [
+   {
+    "es": "Las condiciones comerciales son aceptables; mi preocupación es la cláusula de responsabilidad, que está abierta.",
+    "ar": "الشروط التجارية مقبولة؛ قلقي في بند المسؤولية، وهو مفتوح بلا حد.",
+    "tip": "«estar abierta» = بلا سقف.",
+    "a": "es-c2-p-las-condiciones-comerciales-son-aceptables-mi-preocupac",
+    "s": "es-c2-p-las-condiciones-comerciales-son-aceptables-mi-preocupac-slow"
+   },
+   {
+    "es": "Podemos aceptar un límite, siempre que sea proporcional al valor del contrato.",
+    "ar": "نقدر نقبل سقف، بشرط يكون متناسب مع قيمة العقد.",
+    "tip": "«siempre que sea» + subjuntivo = شرط.",
+    "a": "es-c2-p-podemos-aceptar-un-l-mite-siempre-que-sea-proporcional-",
+    "s": "es-c2-p-podemos-aceptar-un-l-mite-siempre-que-sea-proporcional--slow"
+   },
+   {
+    "es": "¿Qué ocurre si cualquiera de las partes quiere salir después del primer año?",
+    "ar": "يحصل إيه لو أي طرف عايز يخرج بعد السنة الأولى؟",
+    "tip": "بند الخروج أهم من السعر في العقود الطويلة.",
+    "a": "es-c2-p-qu-ocurre-si-cualquiera-de-las-partes-quiere-salir-desp",
+    "s": "es-c2-p-qu-ocurre-si-cualquiera-de-las-partes-quiere-salir-desp-slow"
+   },
+   {
+    "es": "Necesitaríamos un preaviso de sesenta días y el pago del trabajo ya entregado.",
+    "ar": "محتاجين إشعار ستين يوم ودفع الشغل اللي اتسلّم بالفعل.",
+    "tip": "«preaviso» = إشعار مسبق.",
+    "a": "es-c2-p-necesitar-amos-un-preaviso-de-sesenta-d-as-y-el-pago-de",
+    "s": "es-c2-p-necesitar-amos-un-preaviso-de-sesenta-d-as-y-el-pago-de-slow"
+   },
+   {
+    "es": "Puedo aceptarlo si el preaviso es recíproco.",
+    "ar": "أقدر أقبله لو الإشعار متبادل.",
+    "tip": "«recíproco» = على الطرفين.",
+    "a": "es-c2-p-puedo-aceptarlo-si-el-preaviso-es-rec-proco",
+    "s": "es-c2-p-puedo-aceptarlo-si-el-preaviso-es-rec-proco-slow"
+   },
+   {
+    "es": "Pongamos por escrito los puntos en disputa y resolvámoslos antes de firmar, no después.",
+    "ar": "خلينا نكتب النقط الخلافية ونحلها قبل التوقيع مش بعده.",
+    "tip": "قاعدة تفاوض سليمة.",
+    "a": "es-c2-p-pongamos-por-escrito-los-puntos-en-disputa-y-resolv-mos",
+    "s": "es-c2-p-pongamos-por-escrito-los-puntos-en-disputa-y-resolv-mos-slow"
+   }
+  ],
+  "tips": [
+   "افصل الشروط التجارية عن بند المخاطرة.",
+   "أي سقف مسؤولية لازم يكون مرتبط بقيمة العقد.",
+   "اتفق على بند الخروج وإشعار متبادل قبل التوقيع."
+  ],
+  "qs": [
+   {
+    "q": "قلق المتحدث الأساسي؟",
+    "opts": [
+     "بند المسؤولية المفتوح",
+     "السعر",
+     "مدة العقد"
+    ],
+    "a": 0,
+    "why": "«la cláusula de responsabilidad, que está abierta»."
+   },
+   {
+    "q": "«proporcional al valor del contrato» معناها؟",
+    "opts": [
+     "متناسب مع قيمة العقد",
+     "أكبر من القيمة",
+     "ثابت"
+    ],
+    "a": 0,
+    "why": "«proporcional» = متناسب."
+   },
+   {
+    "q": "شرط قبول بند الخروج؟",
+    "opts": [
+     "إشعار ستين يوم متبادل",
+     "إشعار من طرف واحد",
+     "بدون إشعار"
+    ],
+    "a": 0,
+    "why": "«si el preaviso es recíproco»."
+   }
+  ]
+ },
+ {
+  "id": "es-c2-liderazgo",
+  "title": "مقابلة قيادة C2",
+  "intro": "مستوى C2: أسئلة عن فلسفة القيادة والقرارات تحت عدم اليقين.",
+  "lv": "C2",
+  "phrases": [
+   {
+    "es": "Mi idea del liderazgo es poco glamurosa: es el diseño de decisiones, no la entrega de discursos.",
+    "ar": "فكرتي عن القيادة مش لامعة: هي تصميم القرارات، مش إلقاء الخطب.",
+    "tip": "«poco glamurosa» بتبني صورة واقعية وواثقة.",
+    "a": "es-c2-p-mi-idea-del-liderazgo-es-poco-glamurosa-es-el-dise-o-de",
+    "s": "es-c2-p-mi-idea-del-liderazgo-es-poco-glamurosa-es-el-dise-o-de-slow"
+   },
+   {
+    "es": "Bajo incertidumbre optimizo la reversibilidad: apuestas pequeñas, retroalimentación rápida, salidas baratas.",
+    "ar": "تحت عدم اليقين بحسّن القابلية للتراجع: رهانات صغيرة، تغذية راجعة سريعة، خروج رخيص.",
+    "tip": "«optimizar la reversibilidad» مبدأ إداري واضح.",
+    "a": "es-c2-p-bajo-incertidumbre-optimizo-la-reversibilidad-apuestas-",
+    "s": "es-c2-p-bajo-incertidumbre-optimizo-la-reversibilidad-apuestas--slow"
+   },
+   {
+    "es": "El modo de fallo que vigilo en mí mismo es confundir estar ocupado con ser eficaz.",
+    "ar": "نمط الفشل اللي براقبه في نفسي هو الخلط بين الانشغال والفاعلية.",
+    "tip": "«modo de fallo» بتوضح وعي ذاتي.",
+    "a": "es-c2-p-el-modo-de-fallo-que-vigilo-en-m-mismo-es-confundir-est",
+    "s": "es-c2-p-el-modo-de-fallo-que-vigilo-en-m-mismo-es-confundir-est-slow"
+   },
+   {
+    "es": "Prefiero que me den malas noticias pronto a buenas noticias tarde.",
+    "ar": "أفضل أسمع خبر وحش بدري عن خبر حلو متأخر.",
+    "tip": "«prefiero X a Y» = أفضل X عن Y.",
+    "a": "es-c2-p-prefiero-que-me-den-malas-noticias-pronto-a-buenas-noti",
+    "s": "es-c2-p-prefiero-que-me-den-malas-noticias-pronto-a-buenas-noti-slow"
+   },
+   {
+    "es": "¿Cómo decide cuando los datos están incompletos y el plazo no es negociable?",
+    "ar": "إزاي تقرر والبيانات ناقصة والموعد غير قابل للتفاوض؟",
+    "tip": "سؤال بيختبر المنهج مش المعلومة.",
+    "a": "es-c2-p-c-mo-decide-cuando-los-datos-est-n-incompletos-y-el-pla",
+    "s": "es-c2-p-c-mo-decide-cuando-los-datos-est-n-incompletos-y-el-pla-slow"
+   },
+   {
+    "es": "¿Qué le gustaría que dijera su equipo de usted dentro de dos años?",
+    "ar": "تحب فريقك يقول عنك إيه بعد سنتين؟",
+    "tip": "سؤال بيربط الأثر بالعلاقة.",
+    "a": "es-c2-p-qu-le-gustar-a-que-dijera-su-equipo-de-usted-dentro-de-",
+    "s": "es-c2-p-qu-le-gustar-a-que-dijera-su-equipo-de-usted-dentro-de--slow"
+   }
+  ],
+  "tips": [
+   "اربط كل مبدأ بمثال حقيقي قصير.",
+   "قول نمط فشلك بصراحة.",
+   "اسأل سؤال عن طريقة القرار مش عن المعلومة."
+  ],
+  "qs": [
+   {
+    "q": "فلسفة القيادة؟",
+    "opts": [
+     "تصميم القرارات مش الخطابات",
+     "الإلهام بالكلام",
+     "السيطرة الكاملة"
+    ],
+    "a": 0,
+    "why": "«el diseño de decisiones, no la entrega de discursos»."
+   },
+   {
+    "q": "«optimizo la reversibilidad» معناها؟",
+    "opts": [
+     "تفضيل القرارات القابلة للتراجع",
+     "تفضيل القرارات النهائية",
+     "تجنب القرارات"
+    ],
+    "a": 0,
+    "why": "«apuestas pequeñas, salidas baratas»."
+   },
+   {
+    "q": "«Prefiero que me den malas noticias pronto» بتوضح؟",
+    "opts": [
+     "ثقافة صراحة ومعلومة بدري",
+     "تفضيل الأخبار الحلوة",
+     "تجنب الأخبار"
+    ],
+    "a": 0,
+    "why": "«prefiero… a…» بتفضّل الصراحة المبكرة."
+   }
+  ]
+ }
+]

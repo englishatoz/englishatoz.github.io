@@ -1,0 +1,50 @@
+[
+{
+"id": "es-c2-libertad",
+"title": "الحرية والاختيار",
+"intro": "مستوى C2: نص فلسفي مبسط. اقراه ببطء — الحجة مبنية على تعريفات.",
+"lv": "C2",
+"text": "Decir que somos libres porque podemos hacer lo que queremos es trivial o falso, según lo que signifique «querer». Si querer es solo el estado en que nos encontramos, la libertad no describe más que la ausencia de obstáculo, y un río es libre de fluir. Si querer es algo que podemos examinar y revisar, entonces la libertad no es una condición de partida sino una capacidad, y las capacidades se desarrollan o se descuidan. La distinción tiene consecuencias prácticas. Explica por qué se puede ser libre sin cadenas: una adicción, un miedo o el hábito de ceder ante los demás limitan la elección con la misma eficacia que un muro. También explica por qué la educación no es solo instrumental. Aprender a ver las propias preferencias como objeto de juicio es precisamente el ejercicio de esa capacidad. La implicación incómoda es que la libertad es una tarea y no una posesión, y que la mayoría la ejercemos menos de lo que suponemos.",
+"gloss": [["trivial", "تافه/بديهي"], ["revisar", "تراجع/تعدّل"], ["instrumental", "وسيلة لغاية"], ["ceder ante", "تتنازل لـ"]],
+"a": "es-c2-r-libertad",
+"s": "es-c2-r-libertad-slow",
+"qs": [
+{"q": "ادعاء «إحنا أحرار لأننا بنعمل اللي عايزينه»؟", "opts": ["إما تافه أو غلط حسب معنى «عايزين»", "صح دايمًا", "غلط دايمًا"], "a": 0, "why": "«trivial o falso, según lo que signifique querer»."},
+{"q": "الحرية في المعنى التاني؟", "opts": ["قدرة قابلة للتطوير أو الإهمال", "غياب العوائق بس", "حالة ثابتة"], "a": 0, "why": "«no es una condición de partida sino una capacidad»."},
+{"q": "ليه التعليم مش مجرد وسيلة؟", "opts": ["لأنه تمرين على الحكم على رغباتك", "لأنه بيجيب فلوس", "لأنه إجباري"], "a": 0, "why": "«Aprender a ver las propias preferencias como objeto de juicio»."},
+{"q": "الاستنتاج المقلق؟", "opts": ["الحرية مهمة مش ملكية", "الحرية مستحيلة", "الحرية ملكية دائمة"], "a": 0, "why": "«la libertad es una tarea y no una posesión»."}
+]
+},
+{
+"id": "es-c2-retorica",
+"title": "تحليل خطاب سياسي",
+"intro": "مستوى C2: مقطع من خطاب مع تحليل لأساليبه البلاغية.",
+"lv": "C2",
+"text": "El orador empezó con una lista de tres: hospitales, escuelas y las carreteras que los unen. La lista hace un trabajo que va más allá de la información. Tres elementos crean un ritmo que un cuarto rompería, y el tercero, las carreteras, conecta en silencio dos instituciones que de otro modo estarían separadas. Nótese la ausencia de cifras en los dos primeros minutos; las cifras invitan a comprobar, y la apertura está diseñada para invitar al acuerdo. Cuando por fin aparecen, son relativas («el doble que antes») y no absolutas, lo que resulta persuasivo y casi imposible de verificar solo con el discurso. El movimiento más eficaz llega al final: el orador concede una debilidad real de la política, y la concesión hace que el resto parezca probado y no vendido. Quien quiera resistir el argumento tendrá que resistir el ritmo, la secuencia y la honestidad, no solo los datos.",
+"gloss": [["ritmo", "إيقاع"], ["cifras relativas", "أرقام نسبية"], ["concede", "يعترف"], ["vendido", "مسوّق/مُباع"]],
+"a": "es-c2-r-retorica",
+"s": "es-c2-r-retorica-slow",
+"qs": [
+{"q": "القائمة الثلاثية بتعمل إيه؟", "opts": ["إيقاع وربط بين مؤسستين", "توفير وقت", "إخفاء الحقائق"], "a": 0, "why": "«Tres elementos crean un ritmo… las carreteras conecta»."},
+{"q": "ليه مفيش أرقام في الأول؟", "opts": ["الأرقام بتدعو للتحقق والبداية عايزة موافقة", "مفيش أرقام", "الجمهور مش فاهم"], "a": 0, "why": "«las cifras invitan a comprobar… invitar al acuerdo»."},
+{"q": "أقوى حركة في الخطاب؟", "opts": ["الاعتراف بضعف حقيقي", "الختام العالي", "التكرار"], "a": 0, "why": "«el orador concede una debilidad real»."},
+{"q": "«probado y no vendido» معناها؟", "opts": ["مُختبر مش مسوّق", "مُختبر ومُباع", "مسوّق بس"], "a": 0, "why": "الاعتراف بيخلي الخطاب يبان مُختبَر مش دعائي."}
+]
+},
+{
+"id": "es-c2-incertidumbre",
+"title": "عدم اليقين في النماذج",
+"intro": "مستوى C2: نص علمي عن كيفية تعامل الباحثين مع عدم اليقين.",
+"lv": "C2",
+"text": "Un modelo que da un número único y ningún rango está haciendo una afirmación que no puede sostener. En clima, economía y medicina, la salida honesta de un modelo es una distribución, y la parte más útil de esa distribución suele ser su cola: el caso improbable que sería catastrófico. Pero la cola es justo lo que omite la comunicación pública, porque una probabilidad de una entre mil suena a tranquilidad y no informa sobre la consecuencia. El resultado es un desajuste sistemático. Los expertos describen la incertidumbre como una forma; el público la recibe como un nivel. No es sobre todo un fallo de comprensión: es un fallo de traducción. La información existe, pero el formato en que se publica elimina la parte que importa. El arreglo práctico es poco glamuroso: publicar rangos, nombrar los supuestos y decir en lenguaje llano qué pasaría si el modelo se equivoca.",
+"gloss": [["rango", "نطاق"], ["cola", "ذيل التوزيع"], ["desajuste", "عدم تطابق"], ["lenguaje llano", "لغة واضحة"]],
+"a": "es-c2-r-incertidumbre",
+"s": "es-c2-r-incertidumbre-slow",
+"qs": [
+{"q": "الموديل اللي بيدي رقم واحد؟", "opts": ["بيدعي حاجة مش قادر يدعمها", "بيدي إجابة دقيقة", "بيقلل التكلفة"], "a": 0, "why": "«una afirmación que no puede sostener»."},
+{"q": "ليه الذيل مهم؟", "opts": ["ممكن يكون كارثي", "الأكثر احتمالًا", "سهل الشرح"], "a": 0, "why": "«el caso improbable que sería catastrófico»."},
+{"q": "المشكلة الأساسية؟", "opts": ["مشكلة ترجمة مش فهم", "فشل الجمهور", "غياب البيانات"], "a": 0, "why": "«No es sobre todo un fallo de comprensión: es un fallo de traducción»."},
+{"q": "الحل العملي؟", "opts": ["نطاقات + افتراضات + نتيجة الخطأ بلغة واضحة", "أرقام أدق", "عدم النشر"], "a": 0, "why": "«publicar rangos, nombrar los supuestos…»."}
+]
+}
+]

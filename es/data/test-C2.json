@@ -1,0 +1,20 @@
+{
+"lv": "C2",
+"qs": [
+{"t": "g", "q": "«No es que no ___, es que no puedo.»", "opts": ["quiera", "quiero", "querré"], "a": 0, "why": "«no es que» + subjuntivo في التبرير."},
+{"t": "g", "q": "«Por más que lo ___, no lo convencerás.»", "opts": ["intentes", "intentas", "intentarás"], "a": 0, "why": "«por más que» + subjuntivo دايماً."},
+{"t": "g", "q": "«Si lo ___ sabido, habría venido.»", "opts": ["hubiera", "habría", "había"], "a": 0, "why": "المستحيل في الماضي: hubiera + participio."},
+{"t": "g", "q": "«Se me ___ las llaves.»", "opts": ["olvidaron", "olvidé", "olvidó"], "a": 0, "why": "الفعل بيطابق الشيء (las llaves) → olvidaron."},
+{"t": "g", "q": "«El local ___ cerrado por la policía ayer.»", "opts": ["fue", "está", "queda"], "a": 0, "why": "حدث مع فاعل في الماضي → fue cerrado."},
+{"t": "g", "q": "«___ que sea proporcional al valor del contrato.»", "opts": ["Siempre", "Siempre es", "Siempre será"], "a": 0, "why": "«siempre que sea» + subjuntivo = بشرط إن."},
+{"t": "g", "q": "«Debe ___ estar en casa, no contesta.»", "opts": ["de", "a", "que"], "a": 0, "why": "الاستنتاج بـ deber de + مصدر."},
+{"t": "v", "q": "«dar por sentado» معناها؟", "opts": ["يعتبره مسلّمًا به", "يشك فيه", "يشرحه"], "a": 0, "why": "«dar por sentado» = يفترض إنه مسلّم به."},
+{"t": "v", "q": "«hacer caso omiso» معناها؟", "opts": ["يتجاهل", "يطيع", "يسأل"], "a": 0, "why": "«hacer caso omiso» = يتجاهل تمامًا."},
+{"t": "v", "q": "«echar de menos» معناها؟", "opts": ["يفتقد", "يطرد", "ينسى"], "a": 0, "why": "«echar de menos a alguien» = يفتقد حد."},
+{"t": "v", "q": "«a riesgo de que» معناها؟", "opts": ["على خطر إن", "بسبب إن", "بدل إن"], "a": 0, "why": "«a riesgo de que» + subjuntivo."},
+{"t": "r", "q": "«El modelo da un número único y ningún rango.» — المشكلة؟", "opts": ["بيدعي حاجة مش قادر يدعمها", "الرقم غلط دايماً", "الموديل قديم"], "a": 0, "why": "«una afirmación que no puede sostener»."},
+{"t": "r", "q": "«El tercero de la lista conecta dos instituciones en silencio.» — المقصود؟", "opts": ["الاختيار البلاغي بيربط بينهم بدون تصريح", "القائمة عشوائية", "الخطاب طويل"], "a": 0, "why": "«conecta en silencio dos instituciones»."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "es-c2-lq-1", "txt": "La afirmación es atractiva y, tomada al pie de la letra, falsa.", "opts": ["La afirmación es atractiva y, tomada al pie de la letra, falsa.", "La afirmación es atractiva y, tomada al pie de la letra, cierta.", "La afirmación es atractiva y, tomada con calma, falsa."], "a": 0, "why": "«al pie de la letra, falsa»."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "es-c2-lq-2", "txt": "No voy a fingir que es indoloro: algunos puestos cambiarán de forma.", "opts": ["No voy a fingir que es indoloro: algunos puestos cambiarán de forma.", "No voy a fingir que es indoloro: algunos puestos cambiarán de nombre.", "No voy a decir que es indoloro: algunos puestos cambiarán de forma."], "a": 0, "why": "«No voy a fingir» و«cambiarán de forma»."}
+]
+}
