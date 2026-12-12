@@ -1,0 +1,34 @@
+[
+{"id":"it-s-b2-reclamo","title":"شكوى رسمية بالتليفون","lv":"B2","intro":"خدمة عملاء مش بتجاوب. اتعلم تعبّر عن مشكلتك بهدوء ووضوح وتطلب حل بمدة محددة.","phrases":[
+{"es":"Chiamo per segnalare un problema con l ordine 4821.","ar":"بتصل أبلّغ عن مشكلة في الأوردر ٤٨٢١.","tip":"«segnalare un problema» أرقى من «c è un problema».","a":"it-s-b2-rec-1","s":"it-s-b2-rec-1-slow"},
+{"es":"Il pacco è arrivato con una settimana di ritardo.","ar":"الباكو وصل متأخر أسبوع.","tip":"«con una settimana di ritardo» قالب جاهز.","a":"it-s-b2-rec-2","s":"it-s-b2-rec-2-slow"},
+{"es":"Ho già scritto due volte, ma non ho ricevuto nessuna risposta.","ar":"كتبت مرتين، بس مستلمتش أي رد.","tip":"«non ho ricevuto nessuna risposta» أكتر رسمية من «nessuno mi ha risposto».","a":"it-s-b2-rec-3","s":"it-s-b2-rec-3-slow"},
+{"es":"Vorrei sapere quali opzioni avete.","ar":"عايز أعرف إيه الخيارات المتاحة عندكم.","tip":"سؤال مؤدب يفتح الباب بدل الاتهام.","a":"it-s-b2-rec-4","s":"it-s-b2-rec-4-slow"},
+{"es":"Chiedo la sostituzione del prodotto o, in alternativa, il rimborso.","ar":"بطلب تبديل المنتج أو، بدل كده، استرداد الفلوس.","tip":"«in alternativa» للبديل التاني.","a":"it-s-b2-rec-5","s":"it-s-b2-rec-5-slow"},
+{"es":"Vi chiedo una risposta entro dieci giorni lavorativi.","ar":"بطلب رد في خلال عشرة أيام عمل.","tip":"«entro» + مدة = موعد نهائي واضح.","a":"it-s-b2-rec-6","s":"it-s-b2-rec-6-slow"}],
+"qs":[{"q":"إزاي تقول «في خلال عشرة أيام عمل»؟","opts":["entro dieci giorni lavorativi","per dieci giorni lavorativi","da dieci giorni lavorativi"],"a":0,"why":"«entro» بتحدد آخر موعد."}]},
+{"id":"it-s-b2-opinione-forte","title":"تدافع عن رأي في نقاش","lv":"B2","intro":"مش بس تقول رأيك، لازم تعرف توافق جزئيًا وتعترض بأدب وتدعم كلامك بدليل.","phrases":[
+{"es":"Sono d accordo in parte, ma c è un aspetto che non mi convince.","ar":"موافق جزئيًا، بس فيه جانب مش مقنعني.","tip":"«in parte» بتخفف الموافقة وتفتح الاعتراض.","a":"it-s-b2-op-1","s":"it-s-b2-op-1-slow"},
+{"es":"Capisco la tua posizione, però i dati raccontano un altra storia.","ar":"فاهم موقفك، بس البيانات بتحكي حاجة تانية.","tip":"«però» بعد اعتراف = اعتراض مؤدب.","a":"it-s-b2-op-2","s":"it-s-b2-op-2-slow"},
+{"es":"Mi permetto di dubitarne, per una ragione semplice.","ar":"أسمح لنفسي أشك في ده، لسبب بسيط.","tip":"صيغة رسمية للشك من غير مواجهة.","a":"it-s-b2-op-3","s":"it-s-b2-op-3-slow"},
+{"es":"Da quanto ho capito, il problema è un altro.","ar":"على حسب ما فهمت، المشكلة حاجة تانية.","tip":"«da quanto ho capito» بتمهّد لإعادة صياغة.","a":"it-s-b2-op-4","s":"it-s-b2-op-4-slow"},
+{"es":"Se non sbaglio, la ricerca dice il contrario.","ar":"لو مش غلطان، البحث بيقول العكس.","tip":"«se non sbaglio» بتقلل حِدّة التصحيح.","a":"it-s-b2-op-5","s":"it-s-b2-op-5-slow"},
+{"es":"Su questo punto, però, dovremmo sentirci con chi ci lavora ogni giorno.","ar":"بس في النقطة دي، لازم نسمع اللي بيشتغلوا فيها كل يوم.","tip":"بدل الرفض، اقترح خطوة.","a":"it-s-b2-op-6","s":"it-s-b2-op-6-slow"}],
+"qs":[{"q":"إيه أهدى طريقة تعترض بيها؟","opts":["Capisco la tua posizione, però…","Hai torto.","Non è vero niente."],"a":0,"why":"اعتراف + però = اعتراض مؤدب."}]},
+{"id":"it-s-b2-negoziazione","title":"تفاوض على شروط","lv":"B2","intro":"بتفاوض على سعر أو موعد أو شروط شغل. اللغة هنا فيها تحفّظ ومرونة في نفس الوقت.","phrases":[
+{"es":"Il prezzo mi sembra alto rispetto al mercato.","ar":"السعر باين عالي بالنسبة للسوق.","tip":"«rispetto a» للمقارنة بلا اتهام.","a":"it-s-b2-neg-1","s":"it-s-b2-neg-1-slow"},
+{"es":"C è margine per uno sconto se firmiamo oggi?","ar":"فيه مجال لخصم لو مضيّنا النهارده؟","tip":"«c è margine» أسلوب تفاوض مهني.","a":"it-s-b2-neg-2","s":"it-s-b2-neg-2-slow"},
+{"es":"Possiamo arrivare a un compromesso: stesso prezzo, ma consegna più rapida.","ar":"نقدر نوصل لحل وسط: نفس السعر بس تسليم أسرع.","tip":"«compromesso» = تنازل متبادل.","a":"it-s-b2-neg-3","s":"it-s-b2-neg-3-slow"},
+{"es":"A queste condizioni non posso decidere da solo.","ar":"بالشروط دي مش أقدر أقرر لوحدي.","tip":"«a queste condizioni» بتحدد النقطة.","a":"it-s-b2-neg-4","s":"it-s-b2-neg-4-slow"},
+{"es":"Le faccio una proposta: paghiamo metà adesso e metà alla consegna.","ar":"هقدملك عرض: ندفع نص دلوقتي ونص عند التسليم.","tip":"«le faccio una proposta» صيغة رسمية للعرض.","a":"it-s-b2-neg-5","s":"it-s-b2-neg-5-slow"},
+{"es":"Se accettate, vi confermo l ordine entro domani.","ar":"لو وافقتم، بأكد الأوردر قبل بكرة.","tip":"«se accettate… confermo» = مقابل واضح.","a":"it-s-b2-neg-6","s":"it-s-b2-neg-6-slow"}],
+"qs":[{"q":"إيه معنى «c è margine per uno sconto»؟","opts":["فيه مجال لخصم","الخصم ممنوع","السعر ثابت"],"a":0,"why":"margine = مساحة للتفاوض."}]},
+{"id":"it-s-b2-presentazione","title":"تعرض فكرة في اجتماع","lv":"B2","intro":"عرض قصير في اجتماع عمل: تبدأ بالخلاصة، تقسّم النقاط، وتختم بطلب واضح.","phrases":[
+{"es":"Vorrei partire dal punto principale, poi entro nei dettagli.","ar":"عايز أبدأ بالنقطة الأساسية، وبعدها أدخل في التفاصيل.","tip":"«partire da» بتوضح ترتيب الكلام.","a":"it-s-b2-pre-1","s":"it-s-b2-pre-1-slow"},
+{"es":"In sintesi, la situazione è questa: i costi crescono più dei ricavi.","ar":"باختصار، الوضع كده: التكاليف بتزيد أكتر من الإيرادات.","tip":"«in sintesi» بتلخّص قبل التفاصيل.","a":"it-s-b2-pre-2","s":"it-s-b2-pre-2-slow"},
+{"es":"Ci sono tre aspetti da considerare.","ar":"فيه تلات جوانب لازم نعتبرها.","tip":"ترقيم النقاط بيسهّل المتابعة.","a":"it-s-b2-pre-3","s":"it-s-b2-pre-3-slow"},
+{"es":"Il primo riguarda i tempi, il secondo i costi, il terzo il personale.","ar":"الأول بيتعلق بالمواعيد، التاني بالتكاليف، والتالت بالفريق.","tip":"«riguardare» = يتعلق بـ.","a":"it-s-b2-pre-4","s":"it-s-b2-pre-4-slow"},
+{"es":"Su questo punto ho i dati aggiornati, se volete li condivido.","ar":"في النقطة دي عندي بيانات محدثة، لو تحبوا أشاركها.","tip":"عرض الدليل بيبني الثقة.","a":"it-s-b2-pre-5","s":"it-s-b2-pre-5-slow"},
+{"es":"Chiudo con una richiesta concreta: mi serve una decisione entro venerdì.","ar":"بختم بطلب محدد: محتاج قرار قبل الجمعة.","tip":"«chiudo con» + طلب = ختام واضح.","a":"it-s-b2-pre-6","s":"it-s-b2-pre-6-slow"}],
+"qs":[{"q":"إزاي تلخّص قبل التفاصيل؟","opts":["In sintesi…","Invece…","Per esempio…"],"a":0,"why":"«in sintesi» = باختصار."}]}
+]

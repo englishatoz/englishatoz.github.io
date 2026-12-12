@@ -1,0 +1,47 @@
+[
+{"id":"it-l-b2-recensione","title":"مناقشة كتاب في نادي القراءة","lv":"B2","intro":"حلقة نادي قراءة. اتنين بيتناقشوا رواية جديدة: واحد شايفها مهمة والتاني شايفها مبالغ فيها. ركّز على الحجج وأسلوب الاعتراض.","lines":[
+{"es":"Allora, che cosa ne pensate del nuovo romanzo di Ferri?","ar":"طيب، رأيكم إيه في رواية فيرّي الجديدة؟","a":"it-l-b2-recensione-1","s":"it-l-b2-recensione-1-slow"},
+{"es":"A me è sembrato ambizioso, ma la seconda parte perde ritmo.","ar":"بالنسبة لي باين عليها الطموح، بس الجزء التاني بيفقد الإيقاع.","a":"it-l-b2-recensione-2","s":"it-l-b2-recensione-2-slow"},
+{"es":"Non sono d accordo: la lentezza è voluta, serve a far sentire il peso del tempo.","ar":"مش موافق: البطء مقصود، عشان تحس بثقل الوقت.","a":"it-l-b2-recensione-3","s":"it-l-b2-recensione-3-slow"},
+{"es":"Va bene, ma un lettore non deve per forza sopportare cento pagine senza fatti.","ar":"ماشي، بس القارئ مش لازم يستحمل مية صفحة من غير أحداث.","a":"it-l-b2-recensione-4","s":"it-l-b2-recensione-4-slow"},
+{"es":"Il punto è che il romanzo non racconta una storia, descrive una condizione.","ar":"الموضوع إن الرواية مش بتحكي حكاية، هي بتوصف حالة.","a":"it-l-b2-recensione-5","s":"it-l-b2-recensione-5-slow"},
+{"es":"Se è così, allora perché usa la voce del detective? Sembra un espediente commerciale.","ar":"لو كده، يبقى ليه بيستخدم صوت المحقق؟ باين إنها حيلة تجارية.","a":"it-l-b2-recensione-6","s":"it-l-b2-recensione-6-slow"},
+{"es":"Secondo me la voce del detective serve proprio a mostrare che la verità resta fuori portata.","ar":"من رأيي صوت المحقق بالظبط عشان يوضّح إن الحقيقة بتفضل بعيدة المنال.","a":"it-l-b2-recensione-7","s":"it-l-b2-recensione-7-slow"},
+{"es":"Può darsi. Resta il fatto che la fine è troppo aperta per i miei gusti.","ar":"يمكن. بس يفضل إن النهاية مفتوحة أوي على ذوقي.","a":"it-l-b2-recensione-8","s":"it-l-b2-recensione-8-slow"},
+{"es":"Su questo siamo d accordo: la chiusura lascia troppe domande senza risposta.","ar":"في دي إحنا متفقين: الخاتمة بتسيب أسئلة كتير من غير إجابة.","a":"it-l-b2-recensione-9","s":"it-l-b2-recensione-9-slow"}],
+"full":{"a":"it-l-b2-recensione-full","s":"it-l-b2-recensione-full-slow"},
+"qs":[
+{"q":"إيه رأي المتكلم التاني في بطء الرواية؟","opts":["إنه مقصود ومهم","إنه غلطة تحرير","إنه بسبب الترجمة"],"a":0,"why":"«la lentezza è voluta, serve a far sentire il peso del tempo»."},
+{"q":"الاتنين اتفقوا على إيه في الآخر؟","opts":["إن النهاية مفتوحة أوي","إن الرواية تجارية","إن البطل مش مقنع"],"a":0,"why":"«la chiusura lascia troppe domande senza risposta»."},
+{"q":"المتكلم الأول شايف إن المشكلة فين؟","opts":["الجزء التاني فقد الإيقاع","الشخصيات كتير","اللغة صعبة"],"a":0,"why":"«la seconda parte perde ritmo»."}]},
+{"id":"it-l-b2-lavoro-remoto","title":"اجتماع فريق عن الشغل عن بعد","lv":"B2","intro":"اجتماع أسبوعي لفريق بيشتغل من البيت. بيتكلموا عن المواعيد والتواصل والمشاكل اللي ظهرت.","lines":[
+{"es":"Prima di tutto, come sta andando la settimana con il nuovo orario?","ar":"قبل أي حاجة، الأسبوع ماشي إزاي مع المواعيد الجديدة؟","a":"it-l-b2-remoto-1","s":"it-l-b2-remoto-1-slow"},
+{"es":"Meglio di prima, ma le riunioni sono raddoppiate e non riesco a lavorare.","ar":"أحسن من قبل، بس الاجتماعات اتضاعفت ومش قادر أشتغل.","a":"it-l-b2-remoto-2","s":"it-l-b2-remoto-2-slow"},
+{"es":"Hai ragione. Propongo di tenerle solo il martedì e il giovedì.","ar":"معاك حق. أقترح نخليها يوم التلات والخميس بس.","a":"it-l-b2-remoto-3","s":"it-l-b2-remoto-3-slow"},
+{"es":"Va bene, purché le decisioni importanti non restino ferme tre giorni.","ar":"ماشي، بشرط القرارات المهمة ماتقفش تلات أيام.","a":"it-l-b2-remoto-4","s":"it-l-b2-remoto-4-slow"},
+{"es":"Possiamo aprire un canale scritto per le urgenze.","ar":"نقدر نفتح قناة مكتوبة للحاجات المستعجلة.","a":"it-l-b2-remoto-5","s":"it-l-b2-remoto-5-slow"},
+{"es":"E chi risponde su quel canale? Se nessuno lo controlla, è inutile.","ar":"ومين هيرد على القناة دي؟ لو محدش بيراجعها تبقى مالهاش لازمة.","a":"it-l-b2-remoto-6","s":"it-l-b2-remoto-6-slow"},
+{"es":"Facciamo a turni, una persona alla settimana.","ar":"نعملها بالتناوب، شخص كل أسبوع.","a":"it-l-b2-remoto-7","s":"it-l-b2-remoto-7-slow"},
+{"es":"D accordo. Però va scritto nel calendario condiviso, altrimenti ce ne dimentichiamo.","ar":"متفقين. بس لازم تتكتب في التقويم المشترك، وإلا هننساها.","a":"it-l-b2-remoto-8","s":"it-l-b2-remoto-8-slow"},
+{"es":"Lo aggiungo io oggi stesso e vi mando il link.","ar":"هضيفها أنا النهارده وهابعتلكم اللينك.","a":"it-l-b2-remoto-9","s":"it-l-b2-remoto-9-slow"}],
+"full":{"a":"it-l-b2-remoto-full","s":"it-l-b2-remoto-full-slow"},
+"qs":[
+{"q":"المشكلة الأساسية عند المتكلم التاني إيه؟","opts":["الاجتماعات كترت ومش لاقي وقت للشغل","الإنترنت ضعيف","المدير مش متجاوب"],"a":0,"why":"«le riunioni sono raddoppiate e non riesco a lavorare»."},
+{"q":"اقترحوا إيه للحاجات المستعجلة؟","opts":["قناة مكتوبة بتناوب أسبوعي","اجتماع يومي","إيميلات للمدير"],"a":0,"why":"«Possiamo aprire un canale scritto… Facciamo a turni»."},
+{"q":"شرط المتكلم التاني على تقليل الاجتماعات إيه؟","opts":["القرارات المهمة ماتستناش","تقل ساعات العمل","يوافق المدير"],"a":0,"why":"«purché le decisioni importanti non restino ferme tre giorni»."}]},
+{"id":"it-l-b2-citta-verde","title":"مقابلة عن التنقل في المدينة","lv":"B2","intro":"مقابلة إذاعية مع مسؤولة التخطيط في البلدية عن خطط تقليل الزحمة وتوسيع مسارات الدراجات.","lines":[
+{"es":"Assessore, perché avete deciso di chiudere il centro alle auto?","ar":"حضرتك، ليه قررتوا تقفلوا الوسط على العربيات؟","a":"it-l-b2-citta-1","s":"it-l-b2-citta-1-slow"},
+{"es":"Perché l aria è irrespirabile e il traffico costa alla città due ore al giorno.","ar":"لأن الهوا مش بيتنفس والتزاحم بيكلّف المدينة ساعتين في اليوم.","a":"it-l-b2-citta-2","s":"it-l-b2-citta-2-slow"},
+{"es":"Ma i commercianti dicono che perdono clienti.","ar":"بس التجار بيقولوا إنهم بيخسروا زباين.","a":"it-l-b2-citta-3","s":"it-l-b2-citta-3-slow"},
+{"es":"I dati dicono il contrario: dopo sei mesi le vendite sono cresciute del quattro per cento.","ar":"البيانات بتقول العكس: بعد ست شهور المبيعات زادت أربعة في المية.","a":"it-l-b2-citta-4","s":"it-l-b2-citta-4-slow"},
+{"es":"E chi abita in periferia e lavora in centro?","ar":"واللي ساكن في الضواحي وبيشتغل في الوسط؟","a":"it-l-b2-citta-5","s":"it-l-b2-citta-5-slow"},
+{"es":"Abbiamo aggiunto tre linee di autobus e duemila posti di parcheggio scambiatore.","ar":"ضفنا تلات خطوط أتوبيس وألفين مكان في مواقف التبديل.","a":"it-l-b2-citta-6","s":"it-l-b2-citta-6-slow"},
+{"es":"Quanto è costato tutto questo?","ar":"كل ده كلّف كام؟","a":"it-l-b2-citta-7","s":"it-l-b2-citta-7-slow"},
+{"es":"Quattro milioni, coperti per metà da un fondo europeo.","ar":"أربع مليون، نصهم مغطى من صندوق أوروبي.","a":"it-l-b2-citta-8","s":"it-l-b2-citta-8-slow"},
+{"es":"Se i risultati saranno confermati, estenderemo il modello ad altri quartieri.","ar":"لو النتايج اتأكدت، هنعمّم النموذج على أحياء تانية.","a":"it-l-b2-citta-9","s":"it-l-b2-citta-9-slow"}],
+"full":{"a":"it-l-b2-citta-full","s":"it-l-b2-citta-full-slow"},
+"qs":[
+{"q":"إيه اللي حصل لمبيعات التجار بعد ست شهور؟","opts":["زادت ٤٪","قلّت ٤٪","مفيش تغيير"],"a":0,"why":"«le vendite sono cresciute del quattro per cento»."},
+{"q":"اتعمل إيه لسكان الضواحي؟","opts":["تلات خطوط أتوبيس ومواقف تبديل","تقليل أسعار البنزين","منع الدخول للوسط"],"a":0,"why":"«tre linee di autobus e duemila posti di parcheggio scambiatore»."},
+{"q":"التكلفة اتغطت إزاي؟","opts":["نصها من صندوق أوروبي","كلها من البلدية","قرض من البنك"],"a":0,"why":"«coperti per metà da un fondo europeo»."}]}
+]

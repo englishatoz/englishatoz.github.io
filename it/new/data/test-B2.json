@@ -1,0 +1,22 @@
+{"lv":"B2","qs":[
+{"t":"g","q":"Se ___ più coraggio, glielo direi.","opts":["avessi","avevo","avrei"],"a":0,"why":"se + congiuntivo imperfetto: avessi."},
+{"t":"g","q":"Pensavo che lui ___ già partito.","opts":["fosse","era","è"],"a":0,"why":"رئيسية ماضي + che + congiuntivo trapassato: fosse partito."},
+{"t":"g","q":"Se avessi studiato, ora ___ un lavoro migliore.","opts":["avrei","avessi","avevo"],"a":0,"why":"شرط مختلط: شرط ماضي + نتيجة في الحاضر بـ condizionale presente."},
+{"t":"g","q":"Non sapevo che voi ___ già la risposta.","opts":["aveste","avete","avreste"],"a":0,"why":"concordanza: ماضي + congiuntivo trapassato (aveste)."},
+{"t":"g","q":"Ti telefono ___ tu sappia la verità.","opts":["affinché","tuttavia","pertanto"],"a":0,"why":"هدف + congiuntivo: affinché."},
+{"t":"g","q":"Vengo ___ non faccia troppo tardi.","opts":["purché","perché","quindi"],"a":0,"why":"شرط: purché + congiuntivo."},
+{"t":"g","q":"___ la riunione, siamo usciti.","opts":["Finita","Finendo","Finire"],"a":0,"why":"participio assoluto: Finita la riunione."},
+{"t":"g","q":"___ perso il treno, ha preso il taxi.","opts":["Avendo","Avente","Avuto"],"a":0,"why":"gerundio composto: Avendo perso."},
+{"t":"g","q":"Il progetto dipende ___ finanziamento europeo.","opts":["dal","del","al"],"a":0,"why":"dipendere da: dal finanziamento."},
+{"t":"g","q":"Non possiamo contare ___ suo aiuto.","opts":["sul","del","al"],"a":0,"why":"contare su: sul suo aiuto."},
+{"t":"t","q":"___ dei prezzi ha ridotto i consumi.","opts":["L aumento","L aumentare","Aumentato"],"a":0,"why":"اسم مصدر: l aumento dei prezzi."},
+{"t":"t","q":"Hanno ___ il rischio: era molto più grave.","opts":["sottovalutato","rivalutato","valutato"],"a":0,"why":"sottovalutare = يقلل من قيمة شيء."},
+{"t":"t","q":"La ___ dei servizi richiede investimenti.","opts":["digitalizzazione","digitale","digitalmente"],"a":0,"why":"digitalizzare → digitalizzazione."},
+{"t":"t","q":"Il governo ha varato una ___ fiscale.","opts":["riforma","riformare","riformato"],"a":0,"why":"اسم لازم هنا: una riforma fiscale."},
+{"t":"t","q":"La notizia è stata ___ da tutte le testate.","opts":["smentita","smentire","smentendo"],"a":0,"why":"اسم مفعول مؤنث: smentita."},
+{"t":"t","q":"Hanno accusato l azienda di ___ ambientale.","opts":["danno","danneggiare","dannoso"],"a":0,"why":"اسم: il danno ambientale."},
+{"t":"t","q":"C è un evidente conflitto di ___.","opts":["interessi","interessato","interessare"],"a":0,"why":"تعبير ثابت: conflitto di interessi."},
+{"t":"t","q":"L accordo è vincolante per tutte le ___ coinvolte.","opts":["parti","parte","partire"],"a":0,"why":"جمع: le parti coinvolte."},
+{"t":"t","q":"La ___ del marchio protegge il prodotto.","opts":["tutela","tutelare","tutelato"],"a":0,"why":"اسم: la tutela del marchio."},
+{"t":"t","q":"Il provvedimento è entrato in ___ a luglio.","opts":["vigore","vigoroso","vigoreggiare"],"a":0,"why":"تعبير ثابت: entrare in vigore."}
+]}

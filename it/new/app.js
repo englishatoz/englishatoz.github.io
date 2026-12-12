@@ -194,7 +194,7 @@ pages.home=function(){
   var last=(window.EazProgress?EazProgress.last():null);
   var canCont=!!(last&&last.lang==='it'&&last.href&&last.section&&last.section!=='home');
   h+='<div class="langhead"><div class="row1"><span class="glyph">IT</span><div><h1>إيطالي</h1><div class="latin">Italiano da zero</div></div></div>'+
-     '<p class="lead">من الصفر للإتقان، بالعربي. الأقسام التسعة مفتوحة من أول زيارة في A1–B1. الشرح كله بالمصري.</p>'+
+     '<p class="lead">من الصفر للإتقان، بالعربي. الأقسام التسعة مفتوحة من أول زيارة في '+esc((lvHave[0]||'A1'))+'–'+esc((lvHave[lvHave.length-1]||'A1'))+'. الشرح كله بالمصري.</p>'+
      '<div class="bar"><i style="width:'+pct+'%"></i></div>'+
      '<p class="note" style="margin:0 0 10px">'+(tot?('خلصت '+ar(dn)+' من '+ar(tot)+' وحدة ('+ar(pct)+'٪)'):'لسه مبدأناش')+'</p>'+
      (canCont?'<a class="go" href="'+esc(last.href)+'">كمّل من حيث وقفت</a>':'<a class="go" href="#test">ابدأ من اختبار المستوى</a>')+
