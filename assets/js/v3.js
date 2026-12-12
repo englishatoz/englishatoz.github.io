@@ -166,7 +166,7 @@ window.V3=(function(){
           '<div><b>'+ar(avail)+'</b><span>أقسام شغالة</span></div>'+
         '</div>'+
         (p.n>0?'<div class="lc-bar"><i style="width:'+p.pct+'%"></i></div>'+
-          '<div class="lc-prog"><span><b>'+ar(p.pct)+'٪</b> من الأقسام</span>'+
+          '<div class="lc-prog"><span>تقدمك: <b>'+ar(p.n)+' من '+ar(p.total)+'</b> أقسام ('+ar(p.pct)+'٪)</span>'+
           (p.last&&p.last.title?'<span>آخر موضع: '+esc(p.last.title)+'</span>':'')+'</div>':'')+
         '<a class="v3btn" href="'+esc(p.n>0&&p.last&&p.last.href?p.last.href:(cfg.start||'#lv/A1'))+'">'+
           (p.n>0?'كمّل من حيث وقفت':'ابدأ من المستوى الأول')+'</a>'+
