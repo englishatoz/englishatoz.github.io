@@ -86,7 +86,7 @@ function quiz(box,qs,key,done){
 function top(){
   var nm=(window.EAZ&&EAZ.name)||'من الألف للياء';
   return '<div class="top"><a class="brand" href="/">'+esc(nm)+'</a>'+
-   '<nav class="nav"><a href="#test">اختبار المستوى</a><a href="#progress">تقدمي</a><a href="/en/">English</a></nav>'+
+   '<nav class="nav"><a href="#search">بحث</a><a href="#test">اختبار المستوى</a><a href="#progress">تقدمي</a><a href="/en/">English</a></nav>'+
    '<button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الداكن">'+
    '<svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'+
    '<svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>';
@@ -514,6 +514,25 @@ function startTest(){
   ask();
 }
 /* ---------- progress ---------- */
+pages.search=function(q0){
+  var h=crumb('بحث')+'<h1>بحث في كل الكلمات</h1><p class="lead">اكتب كلمة إسباني أو معناها بالمصري، وهنرجّعها من كل المستويات، مع النوع والنطق والجملة والصوت.</p>'+
+    '<input type="search" id="sq" value="'+esc(q0||'')+'" placeholder="اكتب كلمة (إسباني أو عربي)" style="width:100%;box-sizing:border-box;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:17px;margin:8px 0">'+
+    '<p class="note" id="sinfo"></p><div class="card" id="sres"></div>';
+  return {html:h,after:function(){
+    var inp=document.getElementById('sq'),info=document.getElementById('sinfo'),res=document.getElementById('sres');
+    var ALL=[];
+    (DB.vocab||[]).forEach(function(t){(t.words||[]).forEach(function(w){ALL.push({lv:t.lv,w:w})})});
+    info.textContent='اتحمّل '+ALL.length+' كلمة';
+    function row(o){var w=o.w;return '<div style="border-bottom:1px dashed var(--line);padding:10px 0"><div class="wrow" style="border:0;padding:0">'+P(w.a,w.es)+'<span class="en we">'+esc(w.es)+'</span><span class="wa">'+esc(w.ar)+' <small class="note">'+esc(w.pron)+' · '+esc(w.pos)+'</small></span><span class="note" style="margin:0 6px">'+o.lv+'</span></div>'+(w.ex?'<div class="sent" style="margin:6px 0 0">'+P(w.s,'اسمع الجملة',' sm')+'<div><div class="e en">'+esc(w.ex)+'</div><div class="note" style="font-size:15px">'+esc(w.exar)+'</div></div></div>':'')+'</div>'}
+    function draw(){
+      var q=(inp.value||'').trim().toLowerCase();
+      if(!q){res.innerHTML='<p class="note">اكتب حاجة فوق. مثلاً «viaje» أو «سفر».</p>';return}
+      var f=ALL.filter(function(o){return o.w.es.toLowerCase().indexOf(q)>=0||(o.w.ar||'').indexOf(q)>=0});
+      res.innerHTML=f.length?('<p class="note">'+f.length+' نتيجة</p>'+f.slice(0,200).map(row).join('')+(f.length>200?'<p class="note">بيّنا أول ٢٠٠. ضيّق البحث أكتر.</p>':'')):'<p>مفيش نتيجة لـ «'+esc(q)+'».</p>';
+    }
+    inp.addEventListener('input',draw);draw();inp.focus();
+  }};
+};
 pages.progress=function(){
   var s=st(),h='<h1>تقدّمي والمراجعة</h1>';
   var lp=levelProgress('A1');
@@ -564,6 +583,7 @@ function route(){
   else if(a==='quiz')r=b?pages.levelTest(b):pages.quiz();
   else if(a==='test')r=pages.test();
   else if(a==='progress')r=pages.progress();
+  else if(a==='search')r=pages.search(decodeURIComponent(b||''));
   else if(a==='lv')r=pages.level(b);
   else r=notFound();
   var html=typeof r==='string'?r:r.html;
