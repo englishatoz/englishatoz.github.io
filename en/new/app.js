@@ -104,8 +104,8 @@ function starBtn(w){
 function wordRow(w,extra){
   return '<div style="border-bottom:1px dashed var(--line);padding:12px 0">'+
    '<div class="wrow" style="border:0;padding:0">'+P(w.a,w.es)+'<span class="en we">'+esc(w.es)+'</span>'+
-   '<span class="wa">'+esc(w.ar)+' <small class="note">'+esc(w.pron)+' · '+esc(w.pos)+'</small></span></div>'+
-   '<div class="sent" style="margin:8px 0 0">'+P(w.s,'اسمع الجملة',' sm')+'<div><div class="e en">'+esc(w.ex)+'</div><div class="note" style="font-size:16px">'+esc(w.exar)+'</div></div></div>'+
+   '<span class="wa">'+esc(w.ar)+' <small class="note">'+(w.pron?esc(w.pron)+' · ':'')+esc(w.pos)+'</small></span></div>'+
+   '<div class="sent" style="margin:8px 0 0">'+P(w.s,'اسمع الجملة',' sm')+'<div><div class="e en">'+esc(w.ex)+'</div>'+(w.exar?'<div class="note" style="font-size:16px">'+esc(w.exar)+'</div>':'')+'</div></div>'+
    '<div class="wfoot">'+(w.lv?'<span class="lv">'+w.lv+'</span>':'')+starBtn(w)+(extra||'')+'</div></div>';
 }
 function searchWords(q){
@@ -287,7 +287,7 @@ pages.letter=function(id){
   if(l.sound)h+='<p class="note">صوته جوه الكلمة: <span class="ipa">'+esc(l.sound)+'</span></p>';
   if(l.video)h+='<h2>فيديو الحرف</h2><div class="card" style="padding:0;overflow:hidden"><div style="position:relative;padding-top:56.25%"><iframe src="https://www.youtube-nocookie.com/embed/'+esc(l.video)+'" title="فيديو حرف '+esc(l.l)+'" style="position:absolute;inset:0;width:100%;height:100%;border:0" allowfullscreen></iframe></div></div>';
   h+='<h2>كلمات على الحرف</h2>';
-  l.words.forEach(function(w){h+='<div class="card"><div class="word">'+P(w.a,w.es)+'<div><h3>'+esc(w.es)+'</h3><span class="ipa">'+esc(w.pron)+'</span><div class="ar">'+esc(w.ar)+'</div></div></div><div class="sent">'+P(w.s,'اسمع الجملة'," sm")+'<div><div class="e en">'+esc(w.ex)+'</div><div class="note" style="font-size:16px">'+esc(w.exar)+'</div></div></div></div>'});
+  l.words.forEach(function(w){h+='<div class="card"><div class="word">'+P(w.a,w.es)+'<div><h3>'+esc(w.es)+'</h3>'+(w.pron?'<span class="ipa">'+esc(w.pron)+'</span>':'')+'<div class="ar">'+esc(w.ar)+'</div></div></div><div class="sent">'+P(w.s,'اسمع الجملة'," sm")+'<div><div class="e en">'+esc(w.ex)+'</div>'+(w.exar?'<div class="note" style="font-size:16px">'+esc(w.exar)+'</div>':'')+'</div></div></div>'});
   h+='<h2>كويز الحرف</h2><div class="card" id="quiz"></div>';
   var pv=k?'<a class="btn ghost" href="#abc/'+DB.letters[k-1].id+'">← '+DB.letters[k-1].l+'</a>':'<span></span>';
   var nx=k<DB.letters.length-1?'<a class="btn" href="#abc/'+DB.letters[k+1].id+'">'+DB.letters[k+1].l+' →</a>':'<a class="btn" href="#vocab">الكلمات →</a>';
@@ -356,7 +356,7 @@ pages.cards=function(id){
         '<div class="card" style="text-align:center;min-height:200px;display:flex;flex-direction:column;justify-content:center;gap:10px">'+
         '<h3 style="font-size:32px;direction:ltr;margin:0">'+esc(w.es)+'</h3>'+
         '<p style="margin:0">'+P(w.a,w.es)+'</p>'+
-        '<div id="back" class="hideback"><p class="wa" style="font-size:22px">'+esc(w.ar)+'</p><p class="note" style="direction:ltr">'+esc(w.ex)+'</p><p class="note">'+esc(w.exar)+'</p></div>'+
+        '<div id="back" class="hideback"><p class="wa" style="font-size:22px">'+esc(w.ar)+'</p><p class="note" style="direction:ltr">'+esc(w.ex)+'</p>'+(w.exar?'<p class="note">'+esc(w.exar)+'</p>':'')+'</div>'+
         '<button type="button" class="btn ghost" id="flip">اقلب الكارت</button></div>'+
         '<div class="row" id="ans" style="display:none;justify-content:center"><button type="button" class="btn" id="yes">عرفتها</button><button type="button" class="btn ghost" id="no">مش عارف</button></div>';
       document.getElementById('flip').addEventListener('click',function(){document.getElementById('back').classList.remove('hideback');document.getElementById('flip').style.display='none';document.getElementById('ans').style.display='flex'});
