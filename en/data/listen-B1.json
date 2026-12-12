@@ -1,0 +1,88 @@
+[
+{
+"id": "en-l-b1-return",
+"title": "ترجيع حاجة للمحل",
+"intro": "حاجة اتكسرت وانت بتستخدمها عادي، والموظف بيحاول يتهرب. ركّز على السياسة والمدة.",
+"lv": "B1",
+"lines": [
+{"en": "Hi, I would like to return this kettle. It stopped working after two days.", "ar": "أهلاً، عايز أرجّع الغلاية دي. وقفت عن الشغل بعد يومين."},
+{"en": "Do you have the receipt?", "ar": "معاك الفاتورة؟"},
+{"en": "Yes, here it is. I bought it last Tuesday.", "ar": "أيوه، اتفضل. اشتريتها التلات الماضي."},
+{"en": "Our policy is a refund within fourteen days, but the box must be complete.", "ar": "سياستنا استرداد الفلوس خلال أربعتاشر يوم، بس العلبة لازم تكون كاملة."},
+{"en": "The box is complete. I only used the kettle itself.", "ar": "العلبة كاملة. أنا استخدمت الغلاية بس."},
+{"en": "Fine. I can give you a refund or a new one. Which do you prefer?", "ar": "تمام. أقدر أرجّعلك فلوسك أو أديك واحدة جديدة. تفضل إيه؟"},
+{"en": "A refund, please. I do not want the same model again.", "ar": "فلوسي لو سمحت. مش عايز نفس الموديل تاني."},
+{"en": "No problem. The money will be back on your card in three working days.", "ar": "مفيش مشكلة. الفلوس هترجع على كارتك في تلات أيام عمل."}
+],
+"qs": [
+{"q": "ليه بيرجّع الغلاية؟", "opts": ["وقفت عن الشغل بعد يومين", "لونها مش عاجبه", "اشترى واحدة أكبر"], "why": "«It stopped working after two days» — باظت بعد يومين."},
+{"q": "اخد إيه في الآخر؟", "opts": ["فلوسه ترجع على الكارت", "غلاية جديدة", "كوبون خصم"], "why": "«A refund, please» و«The money will be back on your card in three working days»."},
+{"q": "شرط الاسترداد إيه؟", "opts": ["خلال ١٤ يوم والعلبة كاملة", "خلال شهر والفاتورة بس", "مفيش استرداد خالص"], "why": "«a refund within fourteen days, but the box must be complete»."},
+{"q": "«three working days» يعني إيه؟", "opts": ["تلات أيام عمل من غير الويكند", "تلات أيام بالويكند", "تلات أسابيع"], "why": "«working days» أيام العمل، يعني من غير الجمعة والسبت (أو الويكند)."}
+]
+},
+{
+"id": "en-l-b1-interview",
+"title": "مقابلة عمل",
+"intro": "مقابلة قصيرة لوظيفة خدمة عملاء. ركّز على الخبرة والسبب والمواعيد.",
+"lv": "B1",
+"lines": [
+{"en": "Tell me a little about your last job.", "ar": "كلمني شوية عن شغلك الأخير."},
+{"en": "I worked in a call centre for two years, answering customer questions.", "ar": "اشتغلت في مركز خدمة عملاء سنتين، برد على أسئلة العملاء."},
+{"en": "What was the hardest part?", "ar": "إيه أصعب حاجة فيه؟"},
+{"en": "Angry customers. I learned to listen first and then offer a clear solution.", "ar": "العملاء الغضبانين. اتعلمت أسمع الأول وبعدين أقدم حل واضح."},
+{"en": "Why do you want to leave your current job?", "ar": "ليه عايز تسيب شغلك الحالي؟"},
+{"en": "I want to work with international clients and improve my English.", "ar": "عايز أشتغل مع عملاء دوليين وأحسّن إنجليزيتي."},
+{"en": "Good. Can you start at eight in the morning?", "ar": "كويس. تقدر تبدأ الساعة تمانية الصبح؟"},
+{"en": "Yes. I am available from next Sunday.", "ar": "أيوه. متاح من الحد الجاي."}
+],
+"qs": [
+{"q": "اشتغل فين قبل كده؟", "opts": ["مركز خدمة عملاء", "مطعم", "مدرسة"], "why": "«I worked in a call centre for two years»."},
+{"q": "اتعلم إيه من أصعب جزء في الشغل؟", "opts": ["يسمع الأول وبعدين يقدم حل", "يتكلم أسرع", "يتجاهل الشكاوى"], "why": "«I learned to listen first and then offer a clear solution»."},
+{"q": "ليه عايز يسيب شغله؟", "opts": ["عايز عملاء دوليين وإنجليزي أحسن", "الشغل بعيد", "المرتب قليل"], "why": "«I want to work with international clients and improve my English»."},
+{"q": "«available from next Sunday» يعني إيه؟", "opts": ["متاح من الحد الجاي", "مسافر الحد", "مش متاح خالص"], "why": "«available» متاح، و«from next Sunday» من الحد الجاي."}
+]
+},
+{
+"id": "en-l-b1-flat",
+"title": "مكالمة مع صاحب الشقة",
+"intro": "بتسأل عن شقة للإيجار. ركّز على الإيجار والفاتورة والمواعيد.",
+"lv": "B1",
+"lines": [
+{"en": "Hello, I am calling about the flat in Mohandessin.", "ar": "أهلاً، بتكلم بخصوص الشقة في المهندسين."},
+{"en": "It is still available. Two bedrooms, fifth floor, with a lift.", "ar": "لسه متاحة. أوضتين، الدور الخامس، وفيه أسانسير."},
+{"en": "How much is the rent, and are bills included?", "ar": "الإيجار كام، والفاتورة داخلة؟"},
+{"en": "Six thousand a month, and you pay electricity and water separately.", "ar": "ستة آلاف في الشهر، والكهربا والمياه عليك لوحدهم."},
+{"en": "Is there a deposit?", "ar": "فيه تأمين؟"},
+{"en": "One month in advance, returned when you leave.", "ar": "شهر مقدم، بيترجع لما تسيب."},
+{"en": "Can I see it tomorrow evening?", "ar": "أقدر أشوفها بكرة بالليل؟"},
+{"en": "Tomorrow at seven works. Please call me when you arrive.", "ar": "بكرة الساعة سبعة مناسب. كلمني لما توصل."}
+],
+"qs": [
+{"q": "الشقة في الدور الكام؟", "opts": ["الخامس", "التاني", "الأول"], "why": "«fifth floor, with a lift»."},
+{"q": "الفاتورة داخلة في الإيجار؟", "opts": ["لأ، الكهربا والمياه لوحدهم", "أيوه كله داخل", "الكهربا بس"], "why": "«you pay electricity and water separately» — منفصلين."},
+{"q": "التأمين بترجع إمتى؟", "opts": ["لما تسيب الشقة", "كل شهر", "مش بترجع"], "why": "«returned when you leave» — بيترجع لما تسيب."},
+{"q": "هيشوف الشقة إمتى؟", "opts": ["بكرة الساعة سبعة", "النهاردة", "الأسبوع الجاي"], "why": "«Tomorrow at seven works»."}
+]
+},
+{
+"id": "en-l-b1-sleep",
+"title": "محاضرة قصيرة عن النوم",
+"intro": "مقطع من محاضرة عن النوم وتأثيره على الذاكرة. اسمع الأرقام والنصيحة.",
+"lv": "B1",
+"lines": [
+{"en": "Most adults need between seven and nine hours of sleep, but many get less than six.", "ar": "معظم الكبار محتاجين بين سبع وتسع ساعات نوم، بس كتير بينام أقل من ستة."},
+{"en": "Sleep is not wasted time. While you sleep, the brain saves what you learned during the day.", "ar": "النوم مش وقت ضايع. وانت نايم، المخ بيحفظ اللي اتعلمته في اليوم."},
+{"en": "Students who sleep after studying remember more than students who stay up all night.", "ar": "الطلبة اللي بيناموا بعد المذاكرة بيفتكروا أكتر من اللي بيسهروا طول الليل."},
+{"en": "The biggest problem is the phone. The light from the screen tells the brain that it is still daytime.", "ar": "أكبر مشكلة هي الموبايل. النور من الشاشة بيقول للمخ إنه لسه نهار."},
+{"en": "Try to leave your phone in another room for the last thirty minutes before bed.", "ar": "جرّب تسيب موبايلك في أوضة تانية في آخر تلاتين دقيقة قبل النوم."},
+{"en": "Small changes like this often work better than sleeping pills.", "ar": "تغييرات صغيرة زي دي غالبًا بتشتغل أحسن من حبوب النوم."}
+],
+"qs": [
+{"q": "الكبار محتاجين كام ساعة نوم؟", "opts": ["بين سبع وتسع", "خمسة بالظبط", "أكتر من عشر"], "why": "«between seven and nine hours of sleep»."},
+{"q": "المخ بيعمل إيه وانت نايم؟", "opts": ["بيحفظ اللي اتعلمته", "بيرتاح خالص ومش بيشتغل", "بيبطّل التنفس"], "why": "«the brain saves what you learned during the day»."},
+{"q": "ليه الموبايل مشكلة؟", "opts": ["نوره بيقول للمخ إنه لسه نهار", "صوته عالي", "بيخلص شحن"], "why": "«The light from the screen tells the brain that it is still daytime»."},
+{"q": "النصيحة الأخيرة إيه؟", "opts": ["تسيب الموبايل في أوضة تانية قبل النوم بنص ساعة", "تاخد حبوب نوم", "تنام أقل"], "why": "«leave your phone in another room for the last thirty minutes before bed»."}
+]
+}
+]

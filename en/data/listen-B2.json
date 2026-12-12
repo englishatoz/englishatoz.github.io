@@ -1,0 +1,87 @@
+[
+{
+"id": "en-l-b2-delay",
+"title": "اجتماع عن تأخير المشروع",
+"intro": "اجتماع شغل قصير: المشروع اتأخر أسبوعين، والمدير بيسأل عن السبب والحل.",
+"lv": "B2",
+"lines": [
+{"en": "Thanks for joining. The client expects the app next Monday, but we are two weeks behind.", "ar": "شكرًا على حضوركم. العميل مستني التطبيق الاتنين الجاي، بس إحنا متأخرين أسبوعين."},
+{"en": "The main reason is the payment step. The third-party service changed its rules last month.", "ar": "السبب الأساسي هو خطوة الدفع. الخدمة الخارجية غيّرت شروطها الشهر اللي فات."},
+{"en": "Could we launch without payments and add them later?", "ar": "نقدر نطلق من غير الدفع ونضيفه بعدين؟"},
+{"en": "That would work, but the client sells online, so payments are the point.", "ar": "ده ممكن، بس العميل بيبيع أونلاين، فالدفع هو الأساس."},
+{"en": "Then let us agree on a realistic date instead of promising Monday again.", "ar": "يبقى نتفق على تاريخ واقعي بدل ما نوعد بالاتنين تاني."},
+{"en": "I can finish by the twenty-eighth if I get one more developer for a week.", "ar": "أقدر أخلص يوم ٢٨ لو جبت مطور كمان لمدة أسبوع."},
+{"en": "I will ask for the extra person today and tell the client the new date tomorrow morning.", "ar": "هطلب الشخص الزيادة النهاردة وهقول للعميل التاريخ الجديد بكرة الصبح."}
+],
+"qs": [
+{"q": "إيه سبب التأخير الأساسي؟", "opts": ["خدمة الدفع الخارجية غيّرت شروطها", "الفريق مش موجود", "العميل غيّر الطلب"], "why": "«The third-party service changed its rules last month»."},
+{"q": "ليه مش ممكن يطلقوا من غير الدفع؟", "opts": ["لأن العميل بيبيع أونلاين فالدفع أساسي", "لأن المدير رافض", "لأنه صعب تقنيًا"], "why": "«the client sells online, so payments are the point»."},
+{"q": "الاقتراح العملي إيه؟", "opts": ["تاريخ واقعي ومطور إضافي أسبوع", "يشتغلوا ويكند", "يسيبوا المشروع"], "why": "«agree on a realistic date» و«one more developer for a week»."},
+{"q": "«two weeks behind» يعني إيه؟", "opts": ["متأخرين أسبوعين", "فاضل أسبوعين", "شغالين أسبوعين"], "why": "«behind» في الشغل معناها متأخر عن الجدول."}
+]
+},
+{
+"id": "en-l-b2-remote",
+"title": "بودكاست عن الشغل من البيت",
+"intro": "مقطع من بودكاست بيتكلم عن الشغل عن بعد: الفوايد والمشاكل والحل.",
+"lv": "B2",
+"lines": [
+{"en": "Five years ago, working from home was a rare favour. Today it is a normal part of many jobs.", "ar": "من خمس سنين، الشغل من البيت كان استثناء نادر. النهاردة بقى جزء عادي من وظايف كتير."},
+{"en": "Studies show that people do not become less productive at home. In fact, many work longer hours.", "ar": "الدراسات بتقول إن الناس مش بيبقوا أقل إنتاجية في البيت. بالعكس، كتير بيشتغلوا ساعات أطول."},
+{"en": "But longer hours are not good news. The line between work and life disappears.", "ar": "بس الساعات الأطول مش خبر حلو. الخط بين الشغل والحياة بيختفي."},
+{"en": "Another problem is that new employees learn much more slowly when nobody sits next to them.", "ar": "مشكلة تانية إن الموظفين الجدد بيتعلموا أبطأ بكتير لما مفيش حد قاعد جانبهم."},
+{"en": "So the successful companies do not choose between office and home. They mix the two.", "ar": "فالشركات الناجحة مش بتختار بين المكتب والبيت. بتخلط الاتنين."},
+{"en": "Two or three days in the office, the rest at home, with clear rules about meetings.", "ar": "يومين أو تلاتة في المكتب، والباقي في البيت، مع قواعد واضحة للاجتماعات."},
+{"en": "The rule matters more than the place. Without it, people are always half at work.", "ar": "القاعدة أهم من المكان. من غيرها، الناس دايمًا نصهم في الشغل."}
+],
+"qs": [
+{"q": "الإنتاجية في البيت عاملة إيه حسب الدراسات؟", "opts": ["مش أقل، وكثير بيشتغلوا ساعات أطول", "أقل بكتير", "زيها زي المكتب بالظبط"], "why": "«people do not become less productive at home. In fact, many work longer hours»."},
+{"q": "إيه مشكلة الساعات الأطول؟", "opts": ["الخط بين الشغل والحياة بيختفي", "المرتب بيقل", "الإنترنت بيقطع"], "why": "«The line between work and life disappears»."},
+{"q": "الموظفين الجدد بيتعلموا إزاي في البيت؟", "opts": ["أبطأ بكتير", "أسرع", "نفس السرعة"], "why": "«new employees learn much more slowly when nobody sits next to them»."},
+{"q": "الحل اللي البودكاست بيقترحه؟", "opts": ["خلط المكتب والبيت بقواعد واضحة", "شغل من البيت دائم", "رجوع كامل للمكتب"], "why": "«They mix the two» مع «clear rules about meetings»، و«The rule matters more than the place»."}
+]
+},
+{
+"id": "en-l-b2-university",
+"title": "مشكلة في جدول الجامعة",
+"intro": "طالب بيتكلم مع مكتب التسجيل: مادتين متعارضتين في نفس الوقت.",
+"lv": "B2",
+"lines": [
+{"en": "Good morning. I have a timetable problem. Two of my courses are at the same time.", "ar": "صباح الخير. عندي مشكلة في الجدول. مادتين عندي في نفس الوقت."},
+{"en": "Which ones?", "ar": "أنهي مواد؟"},
+{"en": "Statistics on Tuesday at nine, and Economics also on Tuesday at nine.", "ar": "الإحصاء يوم التلات الساعة تسعة، والاقتصاد برضه التلات الساعة تسعة."},
+{"en": "The Economics group is full, but there is a second group on Thursday afternoon.", "ar": "جروب الاقتصاد كامل، بس فيه جروب تاني الخميس بعد الضهر."},
+{"en": "Thursday afternoon I have a lab. Is there an evening group?", "ar": "الخميس بعد الضهر عندي معمل. فيه جروب بالليل؟"},
+{"en": "No, but you can take Statistics next term and keep Economics now.", "ar": "لأ، بس تقدر تاخد الإحصاء الترم الجاي وتفضل في الاقتصاد دلوقتي."},
+{"en": "That would delay my degree by a term. Is there any other option?", "ar": "ده هيأخر شهادتي ترم. فيه أي اختيار تاني؟"},
+{"en": "You can ask the Economics professor for permission to join the Thursday group and skip the lab.", "ar": "تقدر تطلب من دكتور الاقتصاد إذن تنضم لجروب الخميس وتسيب المعمل."}
+],
+"qs": [
+{"q": "المشكلة إيه؟", "opts": ["مادتين في نفس الوقت", "مادة مسجلة مرتين", "مش لاقي قاعة"], "why": "«Two of my courses are at the same time»."},
+{"q": "الجروب التاني للاقتصاد إمتى؟", "opts": ["الخميس بعد الضهر", "التلات بالليل", "الأحد الصبح"], "why": "«a second group on Thursday afternoon»."},
+{"q": "ليه الجروب التاني مشكلة؟", "opts": ["عنده معمل في نفس الوقت", "بعيد عن البيت", "كامل"], "why": "«Thursday afternoon I have a lab»."},
+{"q": "الحل اللي مكتب التسجيل اقترحه؟", "opts": ["إذن من الدكتور ينضم لجروب الخميس ويسيب المعمل", "يأجل الترم كله", "يسيب المادتين"], "why": "«ask the Economics professor for permission to join the Thursday group and skip the lab»."}
+]
+},
+{
+"id": "en-l-b2-travel",
+"title": "السفر من غير طيارة",
+"intro": "حوار عن السفر بالقطر بدل الطيارة، والتكلفة والوقت والأثر.",
+"lv": "B2",
+"lines": [
+{"en": "You took the train to Aswan? That must have taken a whole day.", "ar": "خدت القطر لأسوان؟ أكيد خدت يوم كامل."},
+{"en": "Twelve hours, but I slept, read, and watched the villages from the window.", "ar": "اتناشر ساعة، بس نمت وقريت وشفت القرى من الشباك."},
+{"en": "Was it cheaper than flying?", "ar": "كان أرخص من الطيارة؟"},
+{"en": "About half the price, and my bag was included. With the plane, the bag costs extra.", "ar": "حوالي نص السعر، وشنطتي كانت داخلة. مع الطيارة، الشنطة بتتكلف زيادة."},
+{"en": "But you lost a day of your holiday.", "ar": "بس خسرت يوم من أجازتك."},
+{"en": "I do not see it as lost. The journey was part of the trip, not a gap between two places.", "ar": "أنا مش شايفه ضايع. الرحلة كانت جزء من السفر، مش فراغ بين مكانين."},
+{"en": "Fair enough. Next time I will compare the train before I book a flight.", "ar": "كلام معقول. المرة الجاية هقارن القطر قبل ما أحجز طيارة."}
+],
+"qs": [
+{"q": "الرحلة بالقطر خدت قد إيه؟", "opts": ["اتناشر ساعة", "ست ساعات", "يومين"], "why": "«Twelve hours»."},
+{"q": "ليه القطر طلع أرخص؟", "opts": ["نص السعر والشنطة داخلة", "لأنه أسرع", "لأنه مجاني"], "why": "«About half the price, and my bag was included»."},
+{"q": "المتحدث شايف وقت الرحلة إيه؟", "opts": ["جزء من السفر مش وقت ضايع", "وقت ضايع", "فرصة للشغل بس"], "why": "«The journey was part of the trip, not a gap between two places»."},
+{"q": "«Fair enough» معناها إيه هنا؟", "opts": ["كلام معقول، اقتنعت", "مش موافق خالص", "متأكد؟"], "why": "تعبير بيقول «معاك حق/فهمت وجهة نظرك»."}
+]
+}
+]

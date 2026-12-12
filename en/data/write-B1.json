@@ -1,0 +1,50 @@
+[
+{
+"id": "en-w-b1-email-complaint",
+"title": "اكتب شكوى رسمية",
+"intro": "اكتب إيميل شكوى لشركة إنترنت: المشكلة، من إمتى، اللي جربته، واللي عايزه.",
+"lv": "B1",
+"model": [
+["Dear Sir or Madam, I am writing to complain about my internet service. Since Monday 8 December, the connection has stopped several times a day, usually in the evening. I have already restarted the router and checked all the cables, but the problem continues. I called your support line twice and was told that an engineer would visit, but nobody came. I would like you to send an engineer this week, or to reduce my bill for the days without service. Please reply with a reference number. Yours faithfully, Karim Mostafa.", "السادة المحترمين، بكتب لأشتكي من خدمة الإنترنت. من الاتنين ٨ ديسمبر، الاتصال بيقطع كذا مرة في اليوم، غالبًا بالليل. عملت ريستارت للراوتر وراجعت الكابلات، بس المشكلة مستمرة. كلمت الدعم مرتين واتقالي مهندس هيجي، ومحدش جه. عايزكم تبعتوا مهندس الأسبوع ده، أو تخفّضوا الفاتورة عن الأيام اللي بدون خدمة. أرجو الرد برقم مرجعي. مع خالص التحيات، كريم مصطفى."]
+],
+"checks": [
+"بداية رسمية (Dear Sir or Madam) ونهاية رسمية (Yours faithfully).",
+"المشكلة بتواريخ محددة مش كلام عام.",
+"قلت إيه اللي جربته بنفسك قبل الشكوى.",
+"طلبت حل واضح، مش بس شكوى.",
+"اللغة محترمة: مفيش كلام غاضب أو تهديد."
+]
+},
+{
+"id": "en-w-b1-opinion-paragraph",
+"title": "اكتب فقرة رأي",
+"intro": "اكتب فقرة (٦–٨ جمل) عن السؤال ده: هل الشغل من البيت أحسن من المكتب؟",
+"lv": "B1",
+"model": [
+["In my opinion, working from home is better for some jobs but not for all. The biggest advantage is time: I save two hours a day on transport, and I can start work when I am most focused. It is also cheaper, because I eat at home instead of buying lunch every day. On the other hand, young employees learn more slowly when they work alone, because they cannot hear how experienced people solve problems. For this reason, I believe the best solution is a mix: three days at home and two days in the office. In this way, people keep their time and still learn from each other.", "في رأيي، الشغل من البيت أحسن لبعض الوظايف ومش لكلها. أكبر ميزة هي الوقت: بوفر ساعتين مواصلات في اليوم، وأقدر أبدأ شغل وأنا مركّز. كمان أرخص، لأني باكل في البيت بدل ما أشتري غدا كل يوم. على الجانب الآخر، الموظفين الشباب بيتعلموا أبطأ لما يشتغلوا لوحدهم، لأنهم مش بيسمعوا إزاي الناس الخبيرة بتحل المشاكل. علشان كده أعتقد إن أفضل حل هو الخلط: تلات أيام في البيت ويومين في المكتب. كده الناس بتحافظ على وقتها وبرضه بتتعلم من بعض."]
+],
+"checks": [
+"بدأت برأي واضح في جملة واحدة.",
+"اديت ميزة واحدة على الأقل وعيب واحد على الأقل.",
+"استخدمت روابط: on the other hand, because, for this reason.",
+"ختمت بحل أو توصية، مش بس رأي.",
+"كل جملة فيها فعل أساسي واضح."
+]
+},
+{
+"id": "en-w-b1-story",
+"title": "اكتب قصة قصيرة",
+"intro": "اكتب قصة (٨–١٠ جمل) عن يوم اتأخرت فيه عن ميعاد مهم. استخدم الماضي البسيط والماضي المستمر.",
+"lv": "B1",
+"model": [
+["Last Thursday I had an interview at nine in the morning. I left home early, but the bus did not come. While I was waiting, I checked the time every two minutes. At half past eight I decided to walk to the metro station. On the way, it started to rain and I had no umbrella. When I finally arrived, I was fifteen minutes late and completely wet. The manager smiled and said that the traffic that morning was terrible. In the end, the interview went well, and I got the job. I now leave home an hour earlier than I need to.", "الخميس اللي فات كان عندي مقابلة الساعة تسعة الصبح. خرجت من البيت بدري، بس الأتوبيس مجاش. وأنا مستني، كنت بص على الساعة كل دقيقتين. الساعة تمانية ونص قررت أمشي لمحطة المترو. في الطريق بدأ المطر ومكنش معايا شمسية. لما وصلت في الآخر، كنت متأخر ربع ساعة ومبلول بالكامل. المدير ابتسم وقال إن المرور الصبح كان فظيع. في الآخر، المقابلة مشيت كويس، واتقبلت في الشغل. دلوقتي بخرج من البيت قبل ميعادي بساعة."]
+],
+"checks": [
+"القصة بترتيب زمني واضح (last Thursday, at half past eight, when, in the end).",
+"استخدمت الماضي المستمر للخلفية (I was waiting) والماضي البسيط للأحداث (I left, I decided).",
+"في تفاصيل حسّية (rain, umbrella, wet).",
+"في نهاية ودرس أو تعليق.",
+"الجمل متنوعة الطول، مش كلها قصيرة أو كلها طويلة."
+]
+}
+]

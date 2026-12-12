@@ -1,0 +1,44 @@
+[
+{
+"id": "en-r-b1-remote",
+"title": "الشغل من البيت: تجربة شخصية",
+"intro": "مقال قصير عن تجربة سنة كاملة في الشغل عن بعد. ركّز على الأسباب والنتايج.",
+"lv": "B1",
+"text": "A year ago, I left my office job and started working from home for a small design company. At first, I loved it. I saved two hours a day on transport and I could work when I was most awake. After three months, however, I noticed two problems. First, I was working longer hours because there was no clear end to the day. Second, I missed the small conversations that teach you how a team really works. I solved the first problem by setting a fixed finish time. The second problem was harder; now I meet my colleagues once a month for a full day. I still prefer working from home, but I no longer believe it is perfect.",
+"gloss": [["transport", "المواصلات"], ["noticed", "لاحظت"], ["fixed finish time", "ميعاد نهاية ثابت"], ["no longer", "مش بعد كده"]],
+"qs": [
+{"q": "إيه أول حاجة عجبته في الشغل من البيت؟", "opts": ["وفّر وقت المواصلات", "المرتب أعلى", "مفيش مدير"], "why": "«I saved two hours a day on transport»."},
+{"q": "إيه المشكلة التانية اللي لاحظها؟", "opts": ["وحشه الكلام الصغير مع الفريق", "الإنترنت بطيء", "الشغل صعب"], "why": "«I missed the small conversations that teach you how a team really works»."},
+{"q": "حل مشكلة الساعات الطويلة إزاي؟", "opts": ["حدد ميعاد نهاية ثابت", "قلل شغله", "رجع المكتب"], "why": "«I solved the first problem by setting a fixed finish time»."},
+{"q": "رأيه النهائي إيه؟", "opts": ["بيفضل الشغل من البيت بس مش مثالي", "رجع للمكتب خالص", "الشغل من البيت أحسن في كل حاجة"], "why": "«I still prefer working from home, but I no longer believe it is perfect»."}
+]
+},
+{
+"id": "en-r-b1-app",
+"title": "تطبيق بيوفر فلوس",
+"intro": "نص عن تطبيق ميزانية. ركّز على الأرقام وطريقة العمل.",
+"lv": "B1",
+"text": "My bank now has a feature that sorts my spending into categories: food, transport, bills, and so on. Every Sunday evening it sends me a short report. The first month was a shock: I was spending almost a third of my salary on eating out. I did not stop eating out, but I changed two habits. I now cook three times a week, and I take coffee from home on workdays. My food spending went down by forty percent in two months, and I did not feel that I was suffering. The lesson was simple: you cannot fix what you cannot see.",
+"gloss": [["sorts", "يرتّب/يصنّف"], ["a shock", "صدمة"], ["eating out", "الأكل برة"], ["suffering", "بتعاني"]],
+"qs": [
+{"q": "الميزة بتعمل إيه؟", "opts": ["بتصنّف المصاريف وتبعت تقرير أسبوعي", "بتدي فلوس", "بتلغي الاشتراكات"], "why": "«sorts my spending into categories» و«Every Sunday evening it sends me a short report»."},
+{"q": "الصدمة كانت إيه؟", "opts": ["كان بيصرف تقريبًا تلت مرتبه على الأكل برة", "مرتبه قل", "البنك قفل حسابه"], "why": "«I was spending almost a third of my salary on eating out»."},
+{"q": "غيّر إيه في عاداته؟", "opts": ["بيطبخ ٣ مرات في الأسبوع وبياخد قهوة من البيت", "بطّل ياكل برة خالص", "غيّر البنك"], "why": "«I now cook three times a week, and I take coffee from home on workdays»."},
+{"q": "الدرس اللي اتعلمه إيه؟", "opts": ["مش تقدر تصلح حاجة مش شايفها", "الفلوس مش مهمة", "الأكل برة وحش"], "why": "«you cannot fix what you cannot see»."}
+]
+},
+{
+"id": "en-r-b1-course",
+"title": "إعلان كورس",
+"intro": "إعلان عن كورس مسائي. اقرا الشروط والمواعيد والسعر.",
+"lv": "B1",
+"text": "Evening English Course — Level B1. This course is for people who can already understand simple texts and want to speak more confidently at work. Classes are on Sunday and Tuesday from 7 to 9 p.m. for ten weeks. The group is limited to twelve students so that everyone gets speaking time. The course fee is 1,800 pounds, and it must be paid before the first class. If you miss more than three classes, you cannot take the final test, but you can join the next course for half price. To register, send a short voice message in English to the number below. We will reply within two days.",
+"gloss": [["confidently", "بثقة"], ["limited to", "محدود بـ"], ["fee", "رسوم"], ["register", "تسجّل"]],
+"qs": [
+{"q": "الكورس لمين؟", "opts": ["اللي بيفهموا نصوص بسيطة وعايزين يتكلموا بثقة في الشغل", "المبتدئين خالص", "الأطفال"], "why": "«for people who can already understand simple texts and want to speak more confidently at work»."},
+{"q": "الكورس كام أسبوع؟", "opts": ["عشرة أسابيع", "أسبوعين", "شهر"], "why": "«for ten weeks»."},
+{"q": "لو غاب أكتر من ٣ حصص؟", "opts": ["مش يقدر يعمل الاختبار النهائي", "يتطرد", "يدفع غرامة"], "why": "«If you miss more than three classes, you cannot take the final test»."},
+{"q": "إزاي تسجّل؟", "opts": ["تبعت رسالة صوتية بالإنجليزي", "تملا استمارة ورقية", "تدفع أونلاين بس"], "why": "«send a short voice message in English to the number below»."}
+]
+}
+]

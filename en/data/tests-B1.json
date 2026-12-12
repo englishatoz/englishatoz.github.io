@@ -1,0 +1,20 @@
+{
+"lv": "B1",
+"qs": [
+{"t": "g", "q": "«If it rains tomorrow, we ___ at home.» — «لو نزل مطر بكرة، هنقعد في البيت»", "opts": ["will stay", "stayed", "would stay"], "why": "الشرط الحقيقي: if + مضارع بسيط، والنتيجة will + مصدر."},
+{"t": "g", "q": "«I have worked here ___ three years.»", "opts": ["for", "since", "ago"], "why": "«for» مع مدة (three years)، و«since» مع نقطة بداية."},
+{"t": "g", "q": "«She asked me ___ I could help.» — «سألتني أقدر أساعد»", "opts": ["if", "that", "what"], "why": "الكلام المنقول للسؤال بنستخدم if: asked me if I could help."},
+{"t": "g", "q": "«This is the man ___ car was stolen.»", "opts": ["whose", "who", "which"], "why": "الملكية في الوصل بـ whose: the man whose car…"},
+{"t": "g", "q": "«You ___ smoke here; it is a hospital.»", "opts": ["must not", "do not have to", "should not to"], "why": "«must not» = ممنوع. «do not have to» = مش لازم، وده معنى تاني."},
+{"t": "g", "q": "«By the time we arrived, the film ___.»", "opts": ["had started", "has started", "starts"], "why": "حدث قبل حدث ماضي تاني: had started."},
+{"t": "v", "q": "«reliable» إيه؟", "opts": ["يُعتمد عليه", "غالي", "سريع"], "why": "«reliable» = موثوق/يُعتمد عليه. Reliability = الاعتمادية."},
+{"t": "v", "q": "«I need to ___ an appointment with the dentist.»", "opts": ["make", "do", "take"], "why": "التعبير الثابت: make an appointment."},
+{"t": "v", "q": "«He apologised ___ being late.»", "opts": ["for", "of", "about"], "why": "«apologise for» + السبب أو الفعل+ing."},
+{"t": "v", "q": "«afford» معناها إيه؟", "opts": ["يقدر يتحمل التكلفة", "يقترض", "يوفر"], "why": "«afford» = عنده القدرة المالية. «I cannot afford it» = مش قادر عليه ماليًا."},
+{"t": "r", "q": "«The meeting was put off until Thursday.» — الاجتماع اتأجل لإمتى؟", "opts": ["الخميس", "اتلغى", "اتقدم"], "why": "«put off» = أجّل، فالاجتماع بقى الخميس."},
+{"t": "r", "q": "«Although the room was small, it was very comfortable.» — الأوضة كانت إيه؟", "opts": ["صغيرة بس مريحة", "كبيرة ومريحة", "صغيرة ومش مريحة"], "why": "«Although» بتوضح التناقض: صغيرة لكن مريحة."},
+{"t": "r", "q": "«Please note that the office closes at 2 p.m. on Fridays.» — الجمعة المكتب بيقفل إمتى؟", "opts": ["٢ بعد الضهر", "٢ الصبح", "١٢ الضهر"], "why": "«2 p.m.» = اتنين بعد الضهر."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-b1-1", "text": "The manager asked me to send the report before Wednesday.", "opts": ["The manager asked me to send the report before Wednesday.", "The manager asked me to read the report before Wednesday.", "The manager asked me to send the report before Thursday."], "why": "«send the report» و«before Wednesday» — قبل الأربع."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-b1-2", "text": "We have been waiting for the engineer since nine o'clock.", "opts": ["We have been waiting for the engineer since nine o'clock.", "We have been waiting for the engineer since ten o'clock.", "We waited for the engineer until nine o'clock."], "why": "«since nine o'clock» = من الساعة تسعة، و«have been waiting» مستمر."}
+]
+}

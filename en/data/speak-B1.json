@@ -1,0 +1,122 @@
+[
+{
+"id": "en-s-b1-negotiate",
+"title": "تتفاوض على سعر",
+"intro": "في محل أو سوق: بتسأل عن السعر، بتفاوض بهدوء، وبتقفل الاتفاق.",
+"lv": "B1",
+"phrases": [
+{"en": "Is there any chance of a discount if I buy two?", "ar": "فيه إمكانية خصم لو اشتريت اتنين؟", "tip": "«Is there any chance of…» طريقة مهذبة جدًا لطلب حاجة."},
+{"en": "That is a bit more than I expected.", "ar": "ده أكتر شوية من اللي توقعته.", "tip": "«a bit more than» بتخفف الاعتراض. «too expensive» أوضح بس أخشن."},
+{"en": "Could you do it for a hundred and fifty?", "ar": "تقدّر تعملها بمية وخمسين؟", "tip": "«Could you do it for…» هي الجملة المعتادة في التفاوض."},
+{"en": "If I pay in cash, is the price different?", "ar": "لو دفعت كاش، السعر بيختلف؟", "tip": "«If» + مضارع بسيط للسؤال عن احتمال حقيقي."},
+{"en": "I will take it at that price.", "ar": "هاخدها بالسعر ده.", "tip": "«I will take it» بتقفل التفاوض بشكل نهائي ومهذب."},
+{"en": "Thanks, but I will think about it.", "ar": "شكرًا، بس هفكر فيها.", "tip": "أسلوب مهذب للانسحاب من غير ما تحرج حد."}
+],
+"tips": [
+"ابدأ بسؤال، مش برقم: «What is your best price?» أحسن من رقم عشوائي.",
+"ابتسم في الصوت: النغمة الودودة بتخلي التفاوض أسهل بكتير.",
+"لو السعر مش مناسب، قول «I will leave it for now» بدل ما تمشي من غير كلام."
+],
+"qs": [
+{"q": "إزاي تطلب خصم بأدب؟", "opts": ["Is there any chance of a discount?", "Give me a discount.", "Discount now, please."], "why": "«Is there any chance of…» سؤال مهذب، والأمر المباشر مش مناسب."},
+{"q": "«That is a bit more than I expected» معناها إيه؟", "opts": ["أكتر شوية من اللي توقعته", "غالي أوي ومش هشتري", "رخيص جدًا"], "why": "«a bit more than I expected» اعتراض مهذب على السعر."},
+{"q": "«I will take it at that price» معناها إيه؟", "opts": ["هاخدها بالسعر ده", "مش هاخدها", "هاخدها بسعر أقل"], "why": "«I will take it» = قررت أشتري."}
+]
+},
+{
+"id": "en-s-b1-meeting",
+"title": "تشارك في اجتماع",
+"intro": "جمل تحط بيها نفسك في اجتماع شغل: توافق، تعترض، تقترح، وتسأل عن التفاصيل.",
+"lv": "B1",
+"phrases": [
+{"en": "Could I just add something here?", "ar": "أقدر أضيف حاجة هنا؟", "tip": "«just add something» بتدخل بيها الكلام من غير ما تقاطع بخشونة."},
+{"en": "I see your point, but I am not sure it will work.", "ar": "فاهم وجهة نظرك، بس مش متأكد إنها هتشتغل.", "tip": "«I see your point, but…» = اعتراض مهني."},
+{"en": "Shall we move on to the next item?", "ar": "ننتقل للبند اللي بعده؟", "tip": "«Shall we…» بتقترح خطوة وتخليك تدير الوقت."},
+{"en": "What do you mean by that exactly?", "ar": "قصدك إيه بالظبط بكده؟", "tip": "سؤال توضيح محترم، مش هجوم."},
+{"en": "I will take care of that and send an update tomorrow.", "ar": "هتولى الموضوع ده وأبعت تحديث بكرة.", "tip": "«take care of» = يتولى. و«send an update» = يبعت تحديث."},
+{"en": "Let us agree on the deadline before we finish.", "ar": "نتفق على الموعد النهائي قبل ما نخلص.", "tip": "«deadline» = آخر ميعاد. «Let us agree on» = خلينا نتفق على."}
+],
+"tips": [
+"في الاجتماع، الجملة القصيرة أقوى من الطويلة: «I agree, but we need more time».",
+"لو مش فاهم، اسأل على طول: «Sorry, could you clarify what you mean?»",
+"خد ملاحظات بأسماء اللي هياخدوا كل مهمة — ده بيقلل سوء الفهم بعد الاجتماع."
+],
+"qs": [
+{"q": "إزاي تدخل الكلام في اجتماع بأدب؟", "opts": ["Could I just add something here?", "Listen to me now.", "I want to talk."], "why": "«Could I just add something» بتفتح الكلام بلطف."},
+{"q": "«I see your point, but I am not sure» معناها إيه؟", "opts": ["فاهمك بس عندي تحفظ", "متفق تمامًا", "مش سامعك"], "why": "اعتراف بوجهة النظر مع تحفظ مهني."},
+{"q": "«Shall we move on?» معناها إيه؟", "opts": ["ننتقل للبند اللي بعده؟", "نقفل الاجتماع؟", "نرجع للأول؟"], "why": "«move on» = ننتقل/نكمل للجزء التالي."}
+]
+},
+{
+"id": "en-s-b1-complaint",
+"title": "شكوى في مطعم",
+"intro": "الطلب جه غلط أو متأخر. إزاي تشتكي بوضوح من غير ما تعلي صوتك.",
+"lv": "B1",
+"phrases": [
+{"en": "Excuse me, I think there has been a mistake with my order.", "ar": "لو سمحت، أعتقد فيه غلطة في طلبي.", "tip": "«there has been a mistake» أهدى من «you made a mistake»."},
+{"en": "I ordered the chicken, but this is fish.", "ar": "أنا طلبت الفراخ، وده سمك.", "tip": "قول الحقائق في جملة قصيرة: طلبت كذا، وصل كذا."},
+{"en": "We have been waiting for forty minutes.", "ar": "إحنا مستنيين أربعين دقيقة.", "tip": "«have been waiting» = مستمر من الماضي لحد دلوقتي."},
+{"en": "Could you check with the kitchen, please?", "ar": "تقدروا تتأكدوا من المطبخ؟", "tip": "«check with» = يتأكد من حد."},
+{"en": "I would like this changed, please.", "ar": "عايز ده يتغير لو سمحت.", "tip": "«I would like this changed» طلب واضح ومهذب."},
+{"en": "I understand it is busy tonight, but we are in a hurry.", "ar": "فاهم إن المكان زحمة الليلة، بس إحنا مستعجلين.", "tip": "الاعتراف بظرف المكان بيخلي الشكوى مقبولة."}
+],
+"tips": [
+"قول المشكلة في جملة واحدة، وبعدين الحل اللي عايزه.",
+"متستخدمش «always» و«never» في الشكوى: بتخلي الكلام هجومي.",
+"لو مفيش حل، اطلب المدير بهدوء: «Could I speak to the manager, please?»"
+],
+"qs": [
+{"q": "إزاي تقول إن فيه غلطة في الطلب بأدب؟", "opts": ["I think there has been a mistake with my order.", "You made a mistake.", "This is wrong, fix it."], "why": "الصيغة المجهولة «there has been a mistake» أهدى وأكثر مهنية."},
+{"q": "«We have been waiting for forty minutes» معناها إيه؟", "opts": ["مستنيين من ٤٠ دقيقة ولسه", "استنينا ٤٠ دقيقة وخلصنا", "هنستنى ٤٠ دقيقة"], "why": "«have been waiting» = مستمر لحد دلوقتي."},
+{"q": "«I am in a hurry» معناها إيه؟", "opts": ["مستعجل", "مش مستعجل", "مشغول في الشغل"], "why": "«in a hurry» = مستعجل."}
+]
+},
+{
+"id": "en-s-b1-story",
+"title": "تحكي قصة حصلت لك",
+"intro": "جمل بتحكي بيها موقف: البداية، المشكلة، والحل، بترتيب واضح.",
+"lv": "B1",
+"phrases": [
+{"en": "Something funny happened to me yesterday.", "ar": "حصللي موقف مضحك امبارح.", "tip": "«Something funny happened» بداية قصة جاهزة."},
+{"en": "I was walking to work when I realised I had no keys.", "ar": "كنت ماشي على الشغل لما لقيت إن معنديش مفاتيح.", "tip": "«was walking … when» = حدث كان مستمر وقاطعه حدث تاني."},
+{"en": "At first I did not know what to do.", "ar": "في الأول مكنتش عارف أعمل إيه.", "tip": "«At first» = في البداية، و«in the end» = في الآخر."},
+{"en": "Luckily, my neighbour was at home.", "ar": "لحسن الحظ، جاري كان في البيت.", "tip": "«Luckily» و«Unfortunately» بتحط إحساس في القصة."},
+{"en": "In the end, everything was fine.", "ar": "في الآخر، كل حاجة بقت تمام.", "tip": "«In the end» بتقفل القصة."},
+{"en": "You will not believe what happened next.", "ar": "مش هتصدق حصل إيه بعد كده.", "tip": "جملة تشويق بتستخدمها قبل الجزء المضحك."}
+],
+"tips": [
+"القصة الحلوة فيها ٣ أجزاء: البداية، المشكلة، الحل.",
+"استخدم الماضي البسيط للأحداث، والماضي المستمر للخلفية.",
+"الوقفات الصغيرة في الكلام بتخلي القصة أوضح من السرعة."
+],
+"qs": [
+{"q": "«I was walking when I realised…» — الحدث اللي قاطع المشي إيه؟", "opts": ["لما لقى إن معندوش مفاتيح", "لما وصل الشغل", "لما رجع البيت"], "why": "«when I realised» هو الحدث القاطع."},
+{"q": "إزاي تقول «في الآخر»؟", "opts": ["In the end", "At first", "By the way"], "why": "«In the end» = في الآخر، و«At first» = في الأول."},
+{"q": "«Luckily» معناها إيه؟", "opts": ["لحسن الحظ", "للأسف", "بصراحة"], "why": "«Luckily» = لحسن الحظ، و«Unfortunately» = للأسف."}
+]
+},
+{
+"id": "en-s-b1-phone-formal",
+"title": "مكالمة رسمية",
+"intro": "بتكلم شركة أو مؤسسة: تعرّف بنفسك، تشرح مشكلتك، وتطلب متابعة.",
+"lv": "B1",
+"phrases": [
+{"en": "Good morning. My name is Karim Mostafa and I am calling about my internet connection.", "ar": "صباح الخير. اسمي كريم مصطفى وبتكلم بخصوص خط الإنترنت.", "tip": "الاسم + سبب المكالمة في جملة واحدة = بداية احترافية."},
+{"en": "I have had no connection since Monday.", "ar": "معنديش اتصال من يوم الاتنين.", "tip": "«since Monday» = من الاتنين لحد دلوقتي."},
+{"en": "Could you tell me what the problem is?", "ar": "تقدروا تقولوا لي المشكلة إيه؟", "tip": "سؤال مباشر بس مهذب."},
+{"en": "How long will it take to fix?", "ar": "هياخد وقت قد إيه يتصلح؟", "tip": "«take to fix» = الوقت اللازم للإصلاح."},
+{"en": "Could I have a reference number, please?", "ar": "ممكن رقم مرجعي؟", "tip": "«reference number» مهم جدًا لمتابعة الشكوى."},
+{"en": "I will expect a call back today, then.", "ar": "يبقى مستني مكالمة منكم النهاردة.", "tip": "«I will expect» بتثبت الاتفاق بهدوء."}
+],
+"tips": [
+"اكتب النقط قبل المكالمة: المشكلة، من إمتى، وإيه اللي جربته.",
+"اطلب رقم مرجعي في كل مكالمة — بيمنعك من إعادة الشرح كل مرة.",
+"سجّل اسم الشخص اللي كلمته ووقت المكالمة."
+],
+"qs": [
+{"q": "«I have had no connection since Monday» معناها إيه؟", "opts": ["معنديش اتصال من الاتنين لحد دلوقتي", "الاتصال قطع يوم الاتنين ورجع", "هيقطع الاتنين"], "why": "«since» + نقطة زمنية مع المضارع التام = مستمر لحد دلوقتي."},
+{"q": "إزاي تطلب رقم مرجعي؟", "opts": ["Could I have a reference number, please?", "Give me number.", "What is reference?"], "why": "«Could I have…» الصيغة المهنية."},
+{"q": "«How long will it take to fix?» بيسأل عن إيه؟", "opts": ["الوقت اللازم للإصلاح", "تكلفة الإصلاح", "مين هصلحه"], "why": "«how long will it take» = هياخد وقت قد إيه."}
+]
+}
+]
