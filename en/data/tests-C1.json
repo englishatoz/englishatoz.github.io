@@ -1,0 +1,20 @@
+{
+"lv": "C1",
+"qs": [
+{"t": "g", "q": "«Had I known about the delay, I ___ differently.»", "opts": ["would have acted", "would act", "had acted"], "why": "الشرط المستحيل في الماضي: Had I known… I would have + التصريف التالت."},
+{"t": "g", "q": "«The proposal, ___ was submitted last week, needs revision.»", "opts": ["which", "that", "who"], "why": "الوصل غير المحدد (بين فاصلتين) بياخد which، مش that."},
+{"t": "g", "q": "«She is believed ___ the report before the meeting.»", "opts": ["to have read", "to read", "reading"], "why": "المبني للمجهول مع فعل تقريري: is believed to have + التصريف التالت (حدث قبل)."},
+{"t": "g", "q": "«I would rather you ___ me before deciding.»", "opts": ["had told", "told", "tell"], "why": "«would rather + فاعل» بياخد الماضي: I would rather you told/had told me."},
+{"t": "g", "q": "«Not only ___ late, but he also forgot the files.»", "opts": ["was he", "he was", "he is"], "why": "بعد Not only في بداية الجملة بنقلب الفعل: Not only was he late…"},
+{"t": "g", "q": "«The data ___ that the trend is slowing.»", "opts": ["suggest", "suggests", "is suggesting"], "why": "«data» جمع في الاستخدام الأكاديمي، فالفعل بيبقى suggest."},
+{"t": "v", "q": "«to hedge» في الكلام المهني معناها إيه؟", "opts": ["تتحفظ/متلتزمش بشكل قاطع", "تقطع الكلام", "توعد بوضوح"], "why": "«hedge» = تتحفظ، و«hedging language» زي «it may be»."},
+{"t": "v", "q": "«a substantive change» معناها إيه؟", "opts": ["تغيير جوهري", "تغيير شكلي", "تغيير مؤقت"], "why": "«substantive» = جوهري/مهم، عكس «cosmetic»."},
+{"t": "v", "q": "«The two reports are at odds.» معناها إيه؟", "opts": ["بيتناقضوا", "متطابقين", "ناقصين"], "why": "«at odds» = في خلاف/تناقض."},
+{"t": "v", "q": "«to draw on evidence» معناها إيه؟", "opts": ["يستند لأدلة", "يرسم أدلة", "يرفض الأدلة"], "why": "«draw on» = يستخدم/يستند لـ."},
+{"t": "r", "q": "«The policy reduced errors but increased processing time by a third; the net effect remains contested.» — إيه اللي محل خلاف؟", "opts": ["صافي الأثر", "نسبة الأخطاء", "وقت المعالجة"], "why": "«the net effect remains contested» = صافي الأثر محل خلاف."},
+{"t": "r", "q": "«Although the sample was small, the effect size was large enough to justify a follow-up study.» — إيه اللي بيبرر دراسة تانية؟", "opts": ["حجم التأثير الكبير", "حجم العينة الكبير", "عدد الباحثين"], "why": "«the effect size was large enough to justify a follow-up study»."},
+{"t": "r", "q": "«The committee stopped short of recommending a ban.» — الكوميتي عمل إيه؟", "opts": ["مشى لحد قرب الحظر بس مطلبوش", "طلب حظر", "رفض الدراسة"], "why": "«stopped short of» = وقف قبل ما يطلب الحظر."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-c1-1", "text": "A memory system that kept everything would be paralysed by irrelevant detail.", "opts": ["A memory system that kept everything would be paralysed by irrelevant detail.", "A memory system that kept everything would be paralysed by irrelevant data.", "A memory system that lost everything would be paralysed by irrelevant detail."], "why": "«kept everything» و«irrelevant detail»."},
+{"t": "l", "q": "اسمع واختار اللي سمعته", "audio": "t-c1-2", "text": "The fee was introduced last year, and customers were informed by email.", "opts": ["The fee was introduced last year, and customers were informed by email.", "The fee was introduced last month, and customers were informed by email.", "The fee was introduced last year, and customers were informed by letter."], "why": "«last year» و«by email»."}
+]
+}

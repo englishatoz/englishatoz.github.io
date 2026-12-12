@@ -1,0 +1,122 @@
+[
+{
+"id": "en-s-c1-persuade",
+"title": "تقنع حد بفكرة",
+"intro": "إقناع في شغل: تعرض المشكلة، تعالج الاعتراضات، وتطلب قرار.",
+"lv": "C1",
+"phrases": [
+{"en": "Before I make the case, may I check what would need to be true for you to say yes?", "ar": "قبل ما أعرض الفكرة، ممكن أعرف إيه اللي لازم يكون صح عشان توافق؟", "tip": "سؤال ذكي بيكشف شروط الموافقة قبل الإقناع."},
+{"en": "The evidence points in one direction: the current process costs us four working days a month.", "ar": "الدليل بيشاور في اتجاه واحد: العملية الحالية بتكلفنا أربع أيام عمل في الشهر.", "tip": "«points in one direction» = واضح ومتفق عليه."},
+{"en": "I anticipate one objection: the transition period. Let me address it directly.", "ar": "أتوقع اعتراض واحد: فترة الانتقال. خليني أرد عليه مباشرة.", "tip": "«anticipate an objection» بتتكلم في الاعتراض قبل ما يتقال."},
+{"en": "If we do nothing, the cost does not stay the same; it grows.", "ar": "لو عملنا ولا حاجة، التكلفة مش هتفضل زي ما هي؛ هتزيد.", "tip": "«do nothing» خيار له تكلفة كمان — حجة قوية."},
+{"en": "All I am asking for is a two-week trial with a clear success measure.", "ar": "كل اللي بطلبه تجربة أسبوعين بمقياس نجاح واضح.", "tip": "«All I am asking for» بتصغّر الطلب وتخليه سهل الموافقة."},
+{"en": "Would you be willing to decide by Thursday, or should I bring it to the wider group?", "ar": "تحب تقرر قبل الخميس، ولا أعرضها على الجروب الأوسع؟", "tip": "«willing to decide by» بتحدد وقت للقرار من غير ضغط مباشر."}
+],
+"tips": [
+"الإقناع مش معلومات أكتر، هو تقليل مخاطرة القرار عند الطرف التاني.",
+"اعرض الاعتراض المتوقع بنفسك، وبعدين رُد عليه.",
+"اقفل بطلب صغير ومحدد، وبميعاد."
+],
+"qs": [
+{"q": "«I anticipate one objection» معناها إيه؟", "opts": ["أتوقع اعتراض واحد", "أنا موافق على الاعتراض", "عندي سؤال"], "why": "«anticipate» = يتوقع مسبقًا."},
+{"q": "إزاي تقلل مخاطرة القرار؟", "opts": ["تطلب تجربة قصيرة بمقياس نجاح", "تطلب قرار نهائي فوري", "تعرض بيانات أكتر بس"], "why": "«a two-week trial with a clear success measure» بتخلي القرار قابل للتراجع."},
+{"q": "«If we do nothing, the cost grows» — الحجة إيه؟", "opts": ["عدم التحرك له تكلفة", "التكلفة ثابتة", "التكلفة مش مهمة"], "why": "الحجة إن الوضع الحالي خيار ليه تكلفة متزايدة."}
+]
+},
+{
+"id": "en-s-c1-conflict",
+"title": "تحل خلاف في فريق",
+"intro": "خلاف بين اتنين في الفريق بيأثر على الشغل. جمل للتهدئة والوصول لاتفاق.",
+"lv": "C1",
+"phrases": [
+{"en": "I want to understand both positions before we decide anything.", "ar": "عايز أفهم الموقفين قبل ما نقرر أي حاجة.", "tip": "«both positions» بتفتح الحوار بدون تحيز."},
+{"en": "It sounds as though the real issue is not the deadline but who owns the decision.", "ar": "بيبان إن المشكلة الحقيقية مش الموعد، لكن مين صاحب القرار.", "tip": "«It sounds as though» بتعيد صياغة المشكلة بهدوء."},
+{"en": "Can we separate the facts from how each of you felt about them?", "ar": "نقدر نفصل الحقائق عن إحساس كل واحد فيها؟", "tip": "الفصل بين الحقائق والمشاعر بيقلل التصعيد."},
+{"en": "I hear that you felt bypassed. Was that the intention, or was it a misunderstanding?", "ar": "سامع إنك حسيت إنك اتخطيت. كان ده مقصود ولا سوء فهم؟", "tip": "سؤال بيفتح الباب للتوضيح بدون اتهام."},
+{"en": "Let us agree on who decides what, and write it down today.", "ar": "خلينا نتفق مين بيقرر إيه، ونكتبها النهاردة.", "tip": "الاتفاق المكتوب بيمنع تكرار الخلاف."},
+{"en": "I am not asking either of you to accept blame; I am asking for a workable rule.", "ar": "مش بطلب من حد فيكم يعترف بالغلط؛ بطلب قاعدة قابلة للشغل.", "tip": "«workable rule» بتحوّل الخلاف لحل عملي."}
+],
+"tips": [
+"ابدأ بالهدف المشترك: «we both want this project to land».",
+"افصل الشخص عن المشكلة: اتكلم عن العملية مش عن النية.",
+"اكتب الاتفاق في نفس اليوم — الذاكرة بتختلف بعد أسبوع."
+],
+"qs": [
+{"q": "«It sounds as though the real issue is…» بتعمل إيه؟", "opts": ["بتعيد صياغة المشكلة بهدوء", "بتتهم حد", "بتنهي النقاش"], "why": "إعادة الصياغة بتفصل المشكلة عن الأشخاص."},
+{"q": "إزاي تمنع تكرار الخلاف؟", "opts": ["تكتب قاعدة مين بيقرر إيه", "تغير الموضوع", "تفصل الفريق"], "why": "«agree on who decides what, and write it down»."},
+{"q": "«I am not asking either of you to accept blame» معناها إيه؟", "opts": ["مش بطلب من حد يعترف بالغلط", "مطلوب اعتذار", "أنا اللي غلطت"], "why": "الجملة بتشيل الاتهام وتطلب قاعدة عملية."}
+]
+},
+{
+"id": "en-s-c1-interview",
+"title": "مقابلة عمل C1",
+"intro": "أسئلة سلوكية واستراتيجية: فشل، قيادة، وقرار صعب.",
+"lv": "C1",
+"phrases": [
+{"en": "The project failed, and my part in that was underestimating the integration work.", "ar": "المشروع فشل، وجزئي في ده إني قللت من تقدير شغل الدمج.", "tip": "«my part in that was» بتتحمل مسؤولية محددة بدون تبرير."},
+{"en": "What I changed afterwards was to insist on a technical review before any estimate.", "ar": "اللي غيرته بعدها إني بقيت أصر على مراجعة تقنية قبل أي تقدير.", "tip": "«What I changed afterwards» بتخلي الإجابة عن التعلم مش عن الفشل."},
+{"en": "I led a team of six through a change that removed two roles.", "ar": "قدت فريق من ستة أشخاص خلال تغيير شال وظيفتين.", "tip": "قيادة التغيير الصعب أقوى من قيادة النجاح السهل."},
+{"en": "The hardest decision was to tell a strong performer that his role no longer existed.", "ar": "أصعب قرار كان إني أقول لشخص شغال كويس إن وظيفته مبقتش موجودة.", "tip": "«strong performer» بتوضح إن القرار كان صعب مش واضح."},
+{"en": "I would do it again, but I would communicate earlier and more often.", "ar": "هعملها تاني، بس هتواصل بدري وأكتر.", "tip": "«I would do it again, but…» إجابة متوازنة."},
+{"en": "What does success look like for this role in the first six months?", "ar": "النجاح في الوظيفة دي شكله إيه في أول ست شهور؟", "tip": "سؤال بيوريهم إنك بتفكر في النتايج."}
+],
+"tips": [
+"استخدم STAR باختصار: ٢٠٪ للموقف، ٨٠٪ للإجراء والنتيجة.",
+"اختار مثال فشل حقيقي، مش «أنا بشتغل كتير».",
+"اقفل كل إجابة بنتيجة قابلة للقياس أو درس واضح."
+],
+"qs": [
+{"q": "إزاي تحمل مسؤولية فشل بشكل مهني؟", "opts": ["my part in that was…", "It was not my fault.", "The team failed."], "why": "«my part in that was» مسؤولية محددة وواضحة."},
+{"q": "«I would do it again, but I would communicate earlier» بتوضح إيه؟", "opts": ["تعلّم مع الاحتفاظ بالقرار", "ندم كامل", "رفض القرار"], "why": "الصيغة بتوازن بين قبول القرار وتصحيح التنفيذ."},
+{"q": "أفضل سؤال تسأله في الآخر؟", "opts": ["What does success look like in six months?", "How much holiday do I get?", "Can I leave early?"], "why": "سؤال النتايج بيبني صورة مهنية قوية."}
+]
+},
+{
+"id": "en-s-c1-apology",
+"title": "تعتذر عن خطأ مهني",
+"intro": "حصل خطأ منك أثر على عميل. اعتذار واضح من غير تبرير، مع خطة منع التكرار.",
+"lv": "C1",
+"phrases": [
+{"en": "I want to apologise without qualifications: the report went out with the wrong figures, and that was our mistake.", "ar": "عايز أعتذر من غير أي مبررات: التقرير خرج بأرقام غلط، وده كان غلطنا.", "tip": "«without qualifications» بتشيل كل «بس» من الاعتذار."},
+{"en": "The impact was that your board saw a cost figure that was twenty percent too low.", "ar": "الأثر كان إن مجلسكم شاف رقم تكلفة أقل بعشرين في المية.", "tip": "سمّي الأثر بالظبط — الاعتذار من غير أثر بيبان شكلي."},
+{"en": "Here is what we have already done, and here is what changes next week.", "ar": "ده اللي عملناه بالفعل، وده اللي هيتغير الأسبوع الجاي.", "tip": "«already done» + «changes next week» = خطة مش وعود."},
+{"en": "I am not going to explain how it happened in a way that sounds like an excuse.", "ar": "مش هشرح إزاي حصل بشكل يبان كأنه عذر.", "tip": "الشرح مفيد بس لازم مايبانش كتبرير."},
+{"en": "Would you like me to join the next board call to answer questions directly?", "ar": "تحب أحضر مكالمة المجلس الجاية وأرد على الأسئلة مباشرة؟", "tip": "عرض المساءلة بيبني ثقة أسرع من أي كلام."},
+{"en": "I understand if you want to review the account, and I will support whatever you decide.", "ar": "فاهم لو عايزين تراجعوا الحساب، وهساند أي قرار تاخدوه.", "tip": "قبول العواقب بدون مقاومة."}
+],
+"tips": [
+"اعتذار كامل فيه ٤ أجزاء: الاعتراف، الأثر، الإصلاح، المنع.",
+"متستخدمش «if» في الاعتذار: «I am sorry if you felt…» بيلغي الاعتذار.",
+"اتفق على متابعة مكتوبة بعد ٣٠ يوم."
+],
+"qs": [
+{"q": "«I want to apologise without qualifications» معناها إيه؟", "opts": ["اعتذار من غير مبررات", "اعتذار مشروط", "اعتذار رسمي بالبريد"], "why": "«without qualifications» = بدون أي «بس» أو شروط."},
+{"q": "إيه أهم جزء في الاعتذار المهني؟", "opts": ["تسمية الأثر وخطة المنع", "شرح الظروف", "طول الرسالة"], "why": "الأثر + الإصلاح + المنع بيبنوا الثقة."},
+{"q": "«I am not going to explain … in a way that sounds like an excuse» بتقول إيه؟", "opts": ["هشرح من غير ما يبان تبرير", "مش هشرح خالص", "الشرح مش مهم"], "why": "الشرح مقبول لو مش تبرير."}
+]
+},
+{
+"id": "en-s-c1-feedback",
+"title": "تدي تغذية راجعة صعبة",
+"intro": "تدي ملاحظات لزميل شغله مش على المستوى، بشكل يبني مش يهدم.",
+"lv": "C1",
+"phrases": [
+{"en": "Can I share an observation about the last two reports? It comes from a good place.", "ar": "ممكن أشارك ملاحظة عن التقريرين الأخيرين؟ جاية بنية كويسة.", "tip": "«It comes from a good place» بتوضح النية قبل المحتوى."},
+{"en": "The structure was clear, but the analysis stopped one step short of a conclusion.", "ar": "الهيكل كان واضح، بس التحليل وقف خطوة قبل النتيجة.", "tip": "«stopped one step short of» بتوصف المشكلة بدقة بدون تعميم."},
+{"en": "What was the constraint? Time, data, or something else?", "ar": "كان القيد إيه؟ وقت، بيانات، ولا حاجة تانية؟", "tip": "السؤال عن القيد بيفتح باب المساعدة."},
+{"en": "What would help you get there next time?", "ar": "إيه اللي هيساعدك توصل لكده المرة الجاية؟", "tip": "سؤال بيمنح الملكية بدل الأمر."},
+{"en": "I would rather tell you now than have a client tell you later.", "ar": "أفضل أقولك أنا دلوقتي بدل ما عميل يقولك بعدين.", "tip": "«would rather … than» بتوضح إن الملاحظة في مصلحته."},
+{"en": "You have improved a lot in the last month, and I want to say that as clearly as this.", "ar": "اتحسنت كتير الشهر اللي فات، وعايز أقول ده بوضوح زي ده بالظبط.", "tip": "التوازن بين الملاحظة والتقدير بيمنع الإحباط."}
+],
+"tips": [
+"تغذية راجعة محددة: «the analysis stopped one step short» مش «شغلك ضعيف».",
+"اسأل عن القيد قبل ما تقترح حل — غالبًا هتفهم الوضع الحقيقي.",
+"قول الملاحظة الإيجابية بوضوح زي السلبية، مش مجاملة سريعة."
+],
+"qs": [
+{"q": "«The analysis stopped one step short of a conclusion» بتوصف إيه؟", "opts": ["التحليل ناقص النتيجة", "التحليل غلط تمامًا", "التحليل ممتاز"], "why": "«one step short» = ناقص خطوة واحدة."},
+{"q": "ليه تسأل «What was the constraint?»", "opts": ["تفهم القيد قبل ما تقترح حل", "تعرف مين الغلطان", "تخلص الكلام بسرعة"], "why": "السؤال عن القيد بيمنع افتراضات غلط."},
+{"q": "«It comes from a good place» معناها إيه؟", "opts": ["النية كويسة", "المكان كويس", "الكلام رسمي"], "why": "تعبير معناه إن الدافع مساعدة مش نقد."}
+]
+}
+]

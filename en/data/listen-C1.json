@@ -1,0 +1,90 @@
+[
+{
+"id": "en-l-c1-memory",
+"title": "مقابلة: الذاكرة والنسيان",
+"intro": "مقابلة إذاعية مع باحثة في علم النفس المعرفي. ركّز على الحجج والتصحيح.",
+"lv": "C1",
+"lines": [
+{"en": "We tend to think of forgetting as a failure, but you argue it is a feature.", "ar": "إحنا عادة بنشوف النسيان كفشل، بس حضرتك بتقولي إنه ميزة."},
+{"en": "Exactly. A memory system that kept everything would be paralysed by irrelevant detail. Forgetting tells us what matters.", "ar": "بالظبط. أي نظام ذاكرة يحتفظ بكل حاجة هيبقى مشلول بالتفاصيل غير المهمة. النسيان بيقولنا إيه اللي مهم."},
+{"en": "Then why do we remember the wrong things with such confidence?", "ar": "يبقى ليه بنفتكر الحاجات الغلط بثقة كبيرة كده؟"},
+{"en": "Because memory is reconstructive, not a recording. Each time we recall an event, we rebuild it, and we can add what we expect to have happened.", "ar": "لأن الذاكرة بتُعاد بناؤها، مش تسجيل. كل مرة بنستدعي حدث، بنعيد بناءه، وممكن نضيف اللي متوقعين إنه حصل."},
+{"en": "Does that mean eyewitness testimony is unreliable?", "ar": "يعني شهادة الشاهد غير موثوقة؟"},
+{"en": "Not worthless, but it should never be the only evidence. Confidence and accuracy are surprisingly weakly linked.", "ar": "مش بلا قيمة، بس مينفعش تكون الدليل الوحيد. الثقة والدقة مرتبطين بشكل ضعيف بشكل مفاجئ."},
+{"en": "So what should we do differently?", "ar": "فإيه اللي لازم نعمله بشكل مختلف؟"},
+{"en": "Record statements as early as possible, and ask open questions rather than showing a set of faces.", "ar": "نسجّل الأقوال في أقرب وقت ممكن، ونسأل أسئلة مفتوحة بدل ما نعرض مجموعة صور."}
+],
+"qs": [
+{"q": "الباحثة شايفة النسيان إيه؟", "opts": ["ميزة مش فشل", "فشل في الذاكرة", "مرض"], "why": "«forgetting … is a feature» — النسيان بيقولنا إيه المهم."},
+{"q": "الذاكرة بتشتغل إزاي حسب كلامها؟", "opts": ["بتُعاد بناؤها كل مرة", "بتتسجل زي الفيديو", "بتتشال بالكامل"], "why": "«memory is reconstructive, not a recording»."},
+{"q": "علاقة الثقة بالدقة إيه؟", "opts": ["ضعيفة بشكل مفاجئ", "قوية جدًا", "مفيش علاقة خالص"], "why": "«Confidence and accuracy are surprisingly weakly linked»."},
+{"q": "توصيتها العملية إيه؟", "opts": ["تسجيل الأقوال بدري وأسئلة مفتوحة", "عرض صور للمشتبه بهم", "الاعتماد على الحدس"], "why": "«Record statements as early as possible, and ask open questions»."}
+]
+},
+{
+"id": "en-l-c1-bank",
+"title": "مكالمة مع البنك",
+"intro": "شكوى عن رسوم متكررة. اسمع الحجج والنتيجة.",
+"lv": "C1",
+"lines": [
+{"en": "I am calling about a charge of forty pounds that appears on my statement every month.", "ar": "بتكلم بخصوص رسم أربعين جنيه بيظهر في كشف حسابي كل شهر."},
+{"en": "That would be the account maintenance fee, sir.", "ar": "ده رسم إدارة الحساب يا فندم."},
+{"en": "I was told when I opened the account that there were no monthly fees.", "ar": "اتقالي وقت ما فتحت الحساب إن مفيش رسوم شهرية."},
+{"en": "The fee was introduced last year, and customers were informed by email.", "ar": "الرسم اتفرض السنة اللي فاتت، والعملاء اتبلغوا بالإيميل."},
+{"en": "I never received that email, and a charge that changes the terms of an account should be agreed, not announced.", "ar": "أنا معملتش استلام للإيميل ده، والرسم اللي بيغيّر شروط الحساب لازم يتوافق عليه، مش يتعلن."},
+{"en": "I understand. I can refund the last three months as a goodwill gesture.", "ar": "فاهم. أقدر أرجّعلك تلات شهور أخيرة كبادرة حسن نية."},
+{"en": "That covers the past, not the future. Can the fee be removed from my account permanently?", "ar": "ده بيغطي الماضي مش المستقبل. ممكن الرسم يتشال من حسابي نهائيًا؟"},
+{"en": "I will escalate it to the retention team and you will have an answer within five working days.", "ar": "هرفّع الموضوع لفريق الاستبقاء وهيكون عندك رد خلال خمس أيام عمل."}
+],
+"qs": [
+{"q": "الرسم بيظهر كل قد إيه؟", "opts": ["كل شهر", "كل سنة", "مرة واحدة"], "why": "«appears on my statement every month»."},
+{"q": "البنك بيقول إن العملاء اتبلغوا إزاي؟", "opts": ["بإيميل", "بمكالمة", "بخطاب ورقي"], "why": "«customers were informed by email»."},
+{"q": "اعتراض العميل الأساسي إيه؟", "opts": ["تغيير شروط الحساب لازم موافقة مش إعلان", "الرسم غالي", "البنك بطيء"], "why": "«should be agreed, not announced»."},
+{"q": "النتيجة في الآخر؟", "opts": ["الموضوع اترفع لفريق تاني ورد في ٥ أيام عمل", "الرسم اتشال فورًا", "البنك رفض"], "why": "«I will escalate it … answer within five working days»."}
+]
+},
+{
+"id": "en-l-c1-ai-education",
+"title": "الذكاء الاصطناعي في التعليم",
+"intro": "حوار بين مدرّس وطالب عن استخدام الذكاء الاصطناعي في الواجب.",
+"lv": "C1",
+"lines": [
+{"en": "You marked my essay as not my own work. That is not fair; I used a tool to improve my writing.", "ar": "حضرتك حطيت على مقالي إنه مش شغلي. ده مش عدل؛ أنا استخدمت أداة عشان أحسّن كتابتي."},
+{"en": "Improving a sentence is one thing. Every paragraph had the same rhythm, and none of the ideas were yours.", "ar": "تحسين جملة حاجة، إنما كل فقرة كان لها نفس الإيقاع، ومفيش فكرة واحدة كانت منك."},
+{"en": "But that is how everyone will work in five years.", "ar": "بس كده كل الناس هتشتغل بعد خمس سنين."},
+{"en": "Perhaps. But the point of the essay is to practise thinking, and you outsourced the thinking.", "ar": "ممكن. بس الهدف من المقال إنك تتمرن على التفكير، وإنت فوّضت التفكير لغيرك."},
+{"en": "So what would count as acceptable use?", "ar": "يبقى إيه اللي يعتبر استخدام مقبول؟"},
+{"en": "Use it after you write, not before. Ask it to challenge your argument, then answer the challenge yourself.", "ar": "استخدمها بعد ما تكتب، مش قبل. اطلب منها تتحدى حجتك، وبعدين رد على التحدي بنفسك."},
+{"en": "And if I cannot tell the difference in the final text?", "ar": "ولو مقدرتش أفرق في النص النهائي؟"},
+{"en": "Then we will talk through your argument in class. If you can defend it, you wrote it.", "ar": "ساعتها هنتكلم في حجتك في الحصة. لو قدرت تدافع عنها، يبقى إنت اللي كتبتها."}
+],
+"qs": [
+{"q": "المدرّس اعترض على إيه بالظبط؟", "opts": ["الأفكار مش أفكار الطالب وإيقاع الفقرات واحد", "الطالب كتب بلغة ضعيفة", "المقال طويل"], "why": "«Every paragraph had the same rhythm, and none of the ideas were yours»."},
+{"q": "الطالب حجته إيه؟", "opts": ["كده كل الناس هتشتغل بعد ٥ سنين", "الأداة مسموحة", "المقال كان صعب"], "why": "«that is how everyone will work in five years»."},
+{"q": "الاستخدام المقبول حسب المدرّس؟", "opts": ["بعد الكتابة، لتحدي الحجة", "قبل الكتابة للتخطيط", "ممنوع خالص"], "why": "«Use it after you write, not before … Ask it to challenge your argument»."},
+{"q": "«If you can defend it, you wrote it» معناها إيه؟", "opts": ["لو قدرت تدافع عن الحجة تبقى منك", "لو قدرت تحفظه تبقى منك", "لو قدرت تكتبه تاني"], "why": "المعيار هو القدرة على الدفاع عن الحجة."}
+]
+},
+{
+"id": "en-l-c1-restructure",
+"title": "إعادة هيكلة فريق",
+"intro": "نقاش داخلي عن دمج فريقين. ركّز على المخاوف والحلول.",
+"lv": "C1",
+"lines": [
+{"en": "The plan merges the design and content teams into one unit of twelve people.", "ar": "الخطة بتدمج فريق التصميم وفريق المحتوى في وحدة واحدة من اتناشر شخص."},
+{"en": "On paper that saves two managers. In practice, who decides when design and content disagree?", "ar": "على الورق ده بيوفر مديرين. عمليًا، مين بيقرر لما التصميم والمحتوى يختلفوا؟"},
+{"en": "The unit lead decides, with a written rule: content accuracy outranks visual preference.", "ar": "قايد الوحدة بيقرر، بقاعدة مكتوبة: دقة المحتوى أهم من التفضيل البصري."},
+{"en": "And the people whose titles disappear?", "ar": "والناس اللي مسمياتهم الوظيفية بتختفي؟"},
+{"en": "Nobody loses pay or seniority. Titles change; the salary bands stay as they are.", "ar": "محدش بيخسر مرتب أو أقدمية. المسميات بتتغير؛ شرائح المرتبات زي ما هي."},
+{"en": "That addresses the money, not the anxiety. People need to see the new career path.", "ar": "ده بيحل موضوع الفلوس، مش القلق. الناس محتاجة تشوف المسار الوظيفي الجديد."},
+{"en": "Fair. We will publish the new paths before the change, not after.", "ar": "كلام معقول. هننشر المسارات الجديدة قبل التغيير مش بعده."},
+{"en": "Then I can support it, provided the rule about content is written down and visible.", "ar": "ساعتها أقدر أدعمها، بشرط إن قاعدة المحتوى تكون مكتوبة وواضحة."}
+],
+"qs": [
+{"q": "الخطة بتعمل إيه؟", "opts": ["بتدمج فريقين في وحدة واحدة", "بتفصل فريقين", "بتقلل المرتبات"], "why": "«merges the design and content teams into one unit»."},
+{"q": "مين بيقرر عند الخلاف؟", "opts": ["قايد الوحدة، والمحتوى أهم من الشكل", "فريق التصميم", "الإدارة العليا"], "why": "«The unit lead decides … content accuracy outranks visual preference»."},
+{"q": "المخاوف اللي فضلت إيه؟", "opts": ["المسار الوظيفي مش واضح", "المرتبات هتقل", "الأقدمية هتضيع"], "why": "«That addresses the money, not the anxiety. People need to see the new career path»."},
+{"q": "«provided the rule is written down» معناها إيه؟", "opts": ["بشرط إن القاعدة تكون مكتوبة", "لأن القاعدة مكتوبة", "بدون شرط"], "why": "«provided» = بشرط."}
+]
+}
+]

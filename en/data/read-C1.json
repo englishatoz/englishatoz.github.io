@@ -1,0 +1,44 @@
+[
+{
+"id": "en-r-c1-sleep",
+"title": "الذاكرة بين النوم واليقظة",
+"intro": "نص علمي مبسط عن دور النوم في تثبيت الذاكرة. ركّز على العلاقات السببية والتحفظات.",
+"lv": "C1",
+"text": "For decades, sleep was treated as a passive state in which the brain simply rested. Research over the past twenty years has undermined that view. During deep sleep, the hippocampus replays sequences of activity recorded during the day, transferring them to the cortex for longer-term storage. This process, known as consolidation, is not a simple copy: the brain appears to prioritise information that is emotionally significant or that will be needed soon. The practical implications are considerable. Students who sleep after studying retain more than those who study the same material and stay awake, and the difference is largest for factual recall rather than for understanding. Yet the finding is often oversimplified in popular advice. Sleeping more cannot compensate for never having studied, and sleep quality matters as much as quantity. The most defensible conclusion is modest: sleep is part of learning, not a break from it.",
+"gloss": [["undermined", "ضعّف/هدم"], ["consolidation", "التثبيت"], ["prioritise", "يعطي أولوية"], ["oversimplified", "مبسّط زيادة"]],
+"qs": [
+{"q": "النظرة القديمة للنوم كانت إيه؟", "opts": ["حالة سلبية للراحة", "عملية تعلم نشطة", "مرض"], "why": "«sleep was treated as a passive state in which the brain simply rested»."},
+{"q": "التثبيت (consolidation) بيوصفه إزاي؟", "opts": ["مش نسخة بسيطة، فيه أولويات", "نسخة حرفية", "عملية عشوائية"], "why": "«This process … is not a simple copy: the brain appears to prioritise…»"},
+{"q": "الفرق بين اللي بينام واللي بيسهر بيبان أكتر في إيه؟", "opts": ["استرجاع الحقائق", "الفهم العميق", "السرعة"], "why": "«the difference is largest for factual recall rather than for understanding»."},
+{"q": "الاستنتاج اللي بيدافع عنه الكاتب؟", "opts": ["النوم جزء من التعلم مش راحة منه", "النوم بيغني عن المذاكرة", "جودة النوم مش مهمة"], "why": "«sleep is part of learning, not a break from it» مع التحفظ إنه مش بديل عن المذاكرة."}
+]
+},
+{
+"id": "en-r-c1-media",
+"title": "قراءة نقدية لخبر",
+"intro": "نص بيحلل طريقة كتابة خبر اقتصادي. ركّز على الاختيارات اللغوية.",
+"lv": "C1",
+"text": "The headline read: \"Prices soar as government fails to act.\" The article below it contained three facts: inflation had risen from 4.1 to 4.3 percent, the rise was driven mainly by imported fuel, and the government had announced a review two weeks earlier. Notice the gap between the facts and the framing. A rise of 0.2 percentage points may be significant or trivial depending on the period and the comparison, neither of which the headline offers. \"Soar\" implies an uncontrolled upward movement that the data do not support, and \"fails to act\" presents an interpretation as a fact. None of this makes the article false. It makes it persuasive in a particular direction. Readers who want to judge economic news need to do one thing above all: find the number, the period, and the comparison before accepting the verb.",
+"gloss": [["soar", "ترتفع بقوة"], ["framing", "صياغة/تأطير"], ["trivial", "تافه/بسيط"], ["persuasive", "مقنع"]],
+"qs": [
+{"q": "العنوان بيقول إيه؟", "opts": ["الأسعار بترتفع بشدة والحكومة مش بتعمل حاجة", "الأسعار بتنزل", "الحكومة نجحت"], "why": "«Prices soar as government fails to act»."},
+{"q": "الكاتب شايف العلاقة بين الحقائق والصياغة إيه؟", "opts": ["في فجوة بينهم", "متطابقة", "مفيش حقائق أصلًا"], "why": "«Notice the gap between the facts and the framing»."},
+{"q": "«fails to act» بتقدم إيه؟", "opts": ["تفسير كأنه حقيقة", "رقم مؤكد", "مقارنة زمنية"], "why": "«presents an interpretation as a fact»."},
+{"q": "نصيحة الكاتب للقارئ؟", "opts": ["يدور على الرقم والفترة والمقارنة", "يقرا العنوان بس", "يتجاهل الأخبار"], "why": "«find the number, the period, and the comparison before accepting the verb»."}
+]
+},
+{
+"id": "en-r-c1-jobs",
+"title": "تقرير عن سوق العمل",
+"intro": "تقرير عن تغيّر المهارات المطلوبة. ركّز على الأدلة والاستثناءات.",
+"lv": "C1",
+"text": "The report, based on job advertisements from twelve countries, finds that demand for routine administrative tasks has fallen by a fifth since 2019, while demand for roles combining technical and social skills has grown. The authors are careful not to claim that technology destroyed the jobs in question. In several countries, the decline began before the tools existed, and in others the same tasks were simply moved to different job titles. What has changed is the entry point: a first job that once consisted of routine tasks now requires judgement, communication and the ability to work with software. This matters for training policy, because the skills that protect a career are no longer the skills that get someone through the door. The report recommends that employers describe roles in terms of decisions rather than tasks, so that training can target what is actually valued.",
+"gloss": [["routine", "روتيني"], ["entry point", "نقطة الدخول للوظيفة"], ["get someone through the door", "تخليك تدخل السوق"], ["target", "يستهدف"]],
+"qs": [
+{"q": "الطلب على المهام الإدارية الروتينية اتغير إزاي؟", "opts": ["قل بمقدار الخُمس", "زاد ٢٠٪", "ثابت"], "why": "«has fallen by a fifth since 2019» = خُمس."},
+{"q": "المؤلفين حذرين في إيه؟", "opts": ["مش بيقولوا إن التقنية دمرت الوظايف دي", "بيقولوا إن التقنية السبب الوحيد", "بيتجاهلوا الأرقام"], "why": "«careful not to claim that technology destroyed the jobs»."},
+{"q": "إيه اللي اتغير في نقطة الدخول؟", "opts": ["أول شغل بقى محتاج حكم وتواصل", "بقى أسهل", "بقى مهام روتينية أكتر"], "why": "«a first job that once consisted of routine tasks now requires judgement, communication»."},
+{"q": "التوصية إيه؟", "opts": ["توصيف الوظايف بالقرارات مش المهام", "زيادة الرواتب", "تقليل التدريب"], "why": "«describe roles in terms of decisions rather than tasks»."}
+]
+}
+]

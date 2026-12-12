@@ -1,0 +1,52 @@
+[
+{
+"id": "en-w-c1-essay",
+"title": "اكتب مقال حجة",
+"intro": "اكتب مقال (٢٠٠–٢٥٠ كلمة): «الحكومات لازم تنظم الذكاء الاصطناعي في التوظيف». خد موقف واضح وتعامل مع الحجة المضادة.",
+"lv": "C1",
+"model": [
+["Should governments regulate AI in hiring? The case for regulation rests on a simple asymmetry. Employers who use automated screening gain efficiency, but the costs of a bad decision fall on applicants who may never learn why they were rejected. Where a decision cannot be explained, it cannot be challenged, and a right that cannot be exercised is not much of a right. A second argument concerns scale: a biased human manager affects dozens of candidates, while a biased model affects thousands in the same way. Regulation is often opposed on the grounds that it will slow innovation and that existing anti-discrimination law already covers the field. Both objections deserve attention, but neither is decisive. Existing law was written for a world in which someone made each decision and could be asked to justify it; it struggles with statistical patterns that no individual intended. Nor is regulation necessarily heavy: requiring documentation of training data and a human review route is modest and predictable. The more persuasive objection is that rules written too quickly may lock in today's technology. That is a reason to design regulation around principles such as explainability and appeal, not a reason to postpone it indefinitely. The question is not whether hiring will be automated, but whether the people affected will have a way to answer back.", "هل لازم الحكومات تنظم الذكاء الاصطناعي في التوظيف؟ الحجة لصالح التنظيم قائمة على عدم تماثل بسيط. صاحب العمل اللي بيستخدم فرز آلي بيكسب كفاءة، لكن تكلفة القرار الغلط بتقع على متقدمين ممكن ما يعرفوش أبدًا ليه اترفضوا. ولما قرار ما يتفسرش، ما يتعرضش للطعن، والحق اللي مش تقدر تمارسه مش حق كبير. حجة تانية بتخص الحجم: مدير متحيز بيأثر على عشرات، بينما موديل متحيز بيأثر على آلاف بنفس الطريقة. التنظيم بيتعارض عادة بحجة إنه هيبطّأ الابتكار وإن قوانين مكافحة التمييز الموجودة كفاية. الاعتراضين يستحقوا الاهتمام، بس مفيش واحد فيهم حاسم. القانون الحالي اتكتب لعالم كان فيه حد بياخد كل قرار ويمكن مطالبتة بتبريره؛ وهو بيتعثر مع أنماط إحصائية محدش قصدها. والتنظيم مش لازم يكون تقيل: إلزام بتوثيق بيانات التدريب ومسار مراجعة بشري حاجة بسيطة ومتوقعة. الاعتراض الأقوى إن القواعد السريعة ممكن تحبس تقنية النهاردة. ده سبب لتصميم التنظيم حول مبادئ زي القابلية للتفسير وحق الاعتراض، مش سبب لتأجيله للأبد. السؤال مش إذا كان التوظيف هيتأتمت، لكن إذا كان المتأثرين هيكون عندهم طريقة يردوا بيها."]
+],
+"checks": [
+"موقف واضح في أول فقرة.",
+"حجتين مستقلتين (الشفافية + الحجم).",
+"عرضت اعتراضين مضادين ورديت على الأقوى.",
+"استخدمت لغة تحليل: asymmetry, decisive, modest, predictable.",
+"خاتمة بتعيد صياغة السؤال بدل تكرار الموقف.",
+"الطول في الحدود (٢٠٠–٢٥٠ كلمة)."
+]
+},
+{
+"id": "en-w-c1-memo",
+"title": "اكتب مذكرة سياسة داخلية",
+"intro": "اكتب مذكرة (١٥٠–٢٠٠ كلمة) لمديرك عن سياسة استخدام أدوات الذكاء الاصطناعي في الشغل: المشكلة، السياسة المقترحة، والتنفيذ.",
+"lv": "C1",
+"model": [
+["Policy memo: use of AI writing tools. Issue. Staff are already using AI tools to draft client documents. There is no agreed rule on disclosure, review, or data handling, which creates both quality and confidentiality risk. Proposal. Three rules. First, no client data may be entered into tools that have not been approved by IT. Second, any document produced with substantial AI assistance must be reviewed line by line by the author, who remains responsible for its accuracy. Third, external documents that include analysis must be disclosed as AI-assisted to the client relationship owner. Implementation. A list of approved tools will be published this month. A thirty-minute briefing will be held for each team, and a short checklist added to the document template. Review. We will review incidents and time savings after eight weeks and adjust the rules accordingly.", "مذكرة سياسة: استخدام أدوات كتابة الذكاء الاصطناعي. الموضوع. الفريق بيستخدم بالفعل أدوات ذكاء اصطناعي في صياغة مستندات العملاء. مفيش قاعدة متفق عليها للكشف أو المراجعة أو التعامل مع البيانات، وده بيخلق مخاطر جودة وسرية. المقترح. تلات قواعد. أولًا، ممنوع إدخال بيانات عملاء في أدوات مش معتمدة من الـIT. ثانيًا، أي مستند اتعمل بمساعدة كبيرة من الذكاء الاصطناعي لازم يراجعه المؤلف سطر بسطر، وهو يبقى مسؤول عن دقته. ثالثًا، المستندات الخارجية اللي فيها تحليل لازم يتذكر إنها بمساعدة ذكاء اصطناعي لمسؤول علاقة العميل. التنفيذ. قائمة الأدوات المعتمدة هتتنشر الشهر ده. هيبقى فيه بريفينج نص ساعة لكل فريق، وتشيك ليست قصيرة تتضاف لقالب المستند. المراجعة. هنراجع الحوادث والوقت اللي اتوفر بعد تمانية أسابيع ونعدل القواعد على أساسها."]
+],
+"checks": [
+"بنية واضحة: Issue / Proposal / Implementation / Review.",
+"القواعد قابلة للتنفيذ ومحددة (مين، إيه، إمتى).",
+"ذكرت المخاطر (جودة وسرية) مش بس الفوايد.",
+"في مسؤولية واضحة (المؤلف مسؤول).",
+"في موعد مراجعة وقياس.",
+"اللغة رسمية ومختصرة، بدون حشو."
+]
+},
+{
+"id": "en-w-c1-review",
+"title": "اكتب مراجعة نقدية",
+"intro": "اكتب مراجعة (١٥٠–٢٠٠ كلمة) لكتاب أو كورس أو أداة استخدمتها: الحجة، نقاط القوة، والحدود.",
+"lv": "C1",
+"model": [
+["Review: \"Deep Work\" as a working method. The book makes one strong claim: that the ability to concentrate without interruption is becoming rarer and therefore more valuable. The argument is persuasive where it stays concrete. The examples of professionals who structure their day around long blocks of focus are useful, and the advice to schedule distraction rather than resist it is practical. Its limits appear when it generalises. The method assumes control over one's calendar that most people in service roles do not have, and it says little about work that is genuinely interrupt-driven by design. I tried the core practice for six weeks: two hours without notifications each morning. The gain was real but smaller than promised, and it came mostly from the first hour. My conclusion is that the book is worth reading for the framing rather than the system: it names a problem accurately, then oversells a single solution to it.", "مراجعة: «Deep Work» كطريقة شغل. الكتاب بيقدم ادعاء قوي واحد: إن القدرة على التركيز بدون مقاطعة بتبقى أندر وبالتالي أغلى. الحجة مقنعة لما تفضل ملموسة. الأمثلة عن محترفين بينظموا يومهم في بلوكات تركيز طويلة مفيدة، والنصيحة إنك تجدول التشتيت بدل ما تقاومه عملية. حدودها بتظهر لما تعمّم. الطريقة بتفترض تحكم في الأجندة مش متاح لمعظم الناس في وظايف خدمية، وبتقول قليل جدًا عن الشغل اللي بطبيعته مبني على المقاطعة. جربت الممارسة الأساسية ست أسابيع: ساعتين بدون إشعارات كل صباح. المكسب كان حقيقي بس أقل من الموعود، وجايه أكتر من الساعة الأولى. استنتاجي إن الكتاب يستحق القراءة للتأطير مش للنظام: بيسمّي المشكلة بدقة، وبعدين بيبيع حل واحد أكبر من حجمه."]
+],
+"checks": [
+"لخصت الحجة المركزية في جملة واحدة.",
+"فصلت بين نقاط القوة والحدود بأمثلة.",
+"ذكرت تجربة شخصية بتواريخ/مدة.",
+"الحكم النهائي متوازن ومحدد.",
+"مفيش مبالغة أو كلام دعائي."
+]
+}
+]
