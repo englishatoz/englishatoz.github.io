@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>English A1 → C1 — تعلّم الإنجليزي</title>
+<title>English A1 → C2 — تعلّم الإنجليزي</title>
 <meta name="description" content="تطبيق تعلم الإنجليزية A1 → C1: كلمات، جمل، قواعد، استماع، اختبارات.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0f766e">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="English A1-C1">
+<meta name="apple-mobile-web-app-title" content="English A1-C2">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
@@ -115,7 +115,7 @@
 <body>
 <header>
   <div class="hd">
-    <h1 dir="ltr" style="text-align:right">English A1 → C1</h1>
+    <h1 dir="ltr" style="text-align:right">English A1 → C2</h1>
     <div class="sub">كلمات وجمل وقواعد واستماع واختبارات — لكل مستوى</div>
     <div class="levels" id="levels"></div>
     <nav class="tabs" id="tabs"></nav>
@@ -129,7 +129,7 @@
 
 <script>
 /* ================= English A1-C1 study app (site content) ================= */
-const LEVELS = ['A1','A2','B1','B2','C1'];
+const LEVELS = ['A1','A2','B1','B2','C1','C2'];
 const DATA = {levels:{}};
 let META = {levels:{}, letters:[], placement:[]};
 let META_ERR = false;
@@ -235,7 +235,7 @@ function renderShell(){
   el('tabs').innerHTML = TABS.map(t=>`<button class="tab ${t.id===S.tab?'on':''}" data-tab="${t.id}">${t.label}</button>`).join('');
   el('levels').querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>gotoLevel(b.dataset.lv));
   el('tabs').querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{ S.tab=b.dataset.tab; render(); window.scrollTo(0,0); });
-  el('foot').textContent = 'محتوى الموقع كامل من A1 لـ C1 — يشتغل أوفلاين بعد أول تحميل';
+  el('foot').textContent = 'محتوى الموقع كامل من A1 لـ C2 — يشتغل أوفلاين بعد أول تحميل';
 }
 function loadingCard(){
   return `<div class="card"><b>بيحمّل محتوى ${S.level}…</b><p class="muted" style="margin:6px 0 0">أول مرة بس. بعد كده المحتوى متخزن على الجهاز وبيشتغل من غير نت.</p></div>`;
@@ -576,7 +576,7 @@ const VIEWS = {
         <div class="muted">نتيجتك</div>
         <div class="score">${score} / ${Q.length}</div>
         <p style="margin:10px 0 0">مستوى البداية المقترح: <b class="en">${lv}</b></p>
-        <p class="muted" style="margin:6px 0 0">التطبيق فيه محتوى A1 → C1 كامل.</p>
+        <p class="muted" style="margin:6px 0 0">التطبيق فيه محتوى من A1 لـ C2 كامل.</p>
         <div class="row" style="justify-content:center;margin-top:14px">
           <button class="btn primary" id="startPlacement">اختبار جديد</button>
           <button class="btn ghost" id="gotoLv" data-target="${lv}">افتح ${lv}</button>

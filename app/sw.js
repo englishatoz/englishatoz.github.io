@@ -1,5 +1,5 @@
 /* English A1-C1 PWA service worker: precache the app shell and all text content, serve offline. */
-const CACHE = 'eng-a1c1-v3';
+const CACHE = 'eng-a1c1-v4';
 const AUDIO_CACHE = 'eng-audio-v1';
 const ASSETS = [
   './',
@@ -14,7 +14,8 @@ const ASSETS = [
   'data/A2.json',
   'data/B1.json',
   'data/B2.json',
-  'data/C1.json'
+  'data/C1.json',
+  'data/C2.json'
 ];
 
 self.addEventListener('install', (event) => {
