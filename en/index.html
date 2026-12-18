@@ -7,7 +7,10 @@
 .icon-btn.acc,.icon-btn.spd{font-size:12px;font-weight:700;min-width:46px;padding:0 8px}
 .star{border:0;background:transparent;color:var(--line);font-size:19px;line-height:1;cursor:pointer;padding:0 6px;margin-inline-start:auto}
 .star.on{color:#f0b400}
-.ytwrap{position:relative;display:block}</style>
+.ytwrap{position:relative;display:block}
+@media(max-width:520px){.top .nav{flex-wrap:nowrap;gap:6px;min-width:0}.top .nav a{padding:7px 10px;font-size:14px;white-space:nowrap}}
+@media(max-width:400px){.top .nav{gap:4px}.top .nav a{padding:6px 8px;font-size:13px}}
+@media(max-width:340px){.top .nav{gap:3px}.top .nav a{padding:5px 6px;font-size:12px}}.top .nav a.lang{font-weight:700;letter-spacing:.02em}</style>
 <script src="/assets/js/theme.js"></script>
 <script src="/assets/js/site.js"></script>
 <script src="/assets/js/progress.js"></script></head>
@@ -127,7 +130,7 @@ function allWords(){var a=[];D.letters.forEach(function(l){l.words.forEach(funct
 function top(){
   var b=(window.EAZ&&EAZ.brandHTML)?EAZ.brandHTML():'من الألف للياء';
   return '<div class="top"><a class="brand" href="/">'+b+'</a>'+
-   '<nav class="nav"><a href="#search">بحث</a><a href="#test">اختبار المستوى</a><a href="#map">كل الدروس</a><a href="#ph">الأصوات</a><a href="/es/">Español</a></nav>'+
+   '<nav class="nav"><a href="#search">بحث</a><a href="#test">اختبار المستوى</a><a href="#map">كل الدروس</a><a href="#ph">الأصوات</a><a href="/es/" class="lang" lang="es" hreflang="es" title="Español" aria-label="Español">ES</a></nav>'+
    '<button class="icon-btn acc" type="button" data-accent aria-label="اللكنة" title="اللكنة: أمريكي أو بريطاني">'+((pref('accent')==='uk')?'UK':'US')+'</button>'+
    '<button class="icon-btn spd" type="button" data-speed aria-label="سرعة الكلام" title="سرعة الكلام">'+speedLabel()+'</button>'+
    '<button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الداكن">'+
