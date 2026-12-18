@@ -127,7 +127,7 @@ function allWords(){var a=[];D.letters.forEach(function(l){l.words.forEach(funct
 function top(){
   var b=(window.EAZ&&EAZ.brandHTML)?EAZ.brandHTML():'من الألف للياء';
   return '<div class="top"><a class="brand" href="/">'+b+'</a>'+
-   '<nav class="nav"><a href="#search">بحث</a><a href="#test">اختبار المستوى</a><a href="#map">كل الدروس</a><a href="/es/">Español</a></nav>'+
+   '<nav class="nav"><a href="#search">بحث</a><a href="#test">اختبار المستوى</a><a href="#map">كل الدروس</a><a href="#ph">الأصوات</a><a href="/es/">Español</a></nav>'+
    '<button class="icon-btn acc" type="button" data-accent aria-label="اللكنة" title="اللكنة: أمريكي أو بريطاني">'+((pref('accent')==='uk')?'UK':'US')+'</button>'+
    '<button class="icon-btn spd" type="button" data-speed aria-label="سرعة الكلام" title="سرعة الكلام">'+speedLabel()+'</button>'+
    '<button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الداكن">'+
@@ -168,6 +168,7 @@ pages.home=function(){
   h+='<a class="scard wide" href="#test"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 13l2 2 4-4"/></svg></span>'+
      '<span class="body"><span class="t">اختبار تحديد المستوى</span><span class="m">'+(s.level?('آخر مستوى طلع لك: '+esc(s.level)):'٤٠ سؤال من A1 لـ C2، قواعد ومفردات واستماع')+'</span></span></a>';
   h+='<a class="scard" href="#abc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg></span><span class="t">الحروف والنطق</span><span class="m">'+D.letters.length+' حرف، كل حرف بصوته وكلماته وكويز</span></a>';
+  h+='<a class="scard" href="#ph"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9 9 0 0 1 0 14"/></svg></span><span class="t">الأصوات</span><span class="m">الصوت القصير وعائلات الكلمات، بفيديو ونطق وكلمات وكويز</span></a>';
   h+='<a class="scard" href="#vocab"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="t">الكلمات</span><span class="m">'+ar(words)+' كلمة من A1 لـ C2، و'+ar(D.topics.length)+' موضوع</span></a>';
   h+='<a class="scard" href="#gram"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="t">القواعد</span><span class="m">'+D.grammar.length+' درس، شرح وأمثلة وتمارين</span></a>';
   var MORE=[['listen','الاستماع','M3 18v-6a9 9 0 0 1 18 0v6','M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z','حوارات لكل مستوى، بسرعة عادية وبطيئة وأسئلة بعد كل حوار'],
@@ -254,6 +255,74 @@ pages.letter=function(id){
     quiz(document.getElementById('quiz'),qs,'l:'+l.id);
   }};
 };
+/* ===== قسم الأصوات (phonics) — يقرا /en/data/phonics.json وقت التحميل ===== */
+var PH=null,PHP=null;
+function phLoad(){
+  if(PHP)return PHP;
+  PHP=fetch('/en/data/phonics.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){PH=(j&&j.lessons)?j:{lessons:[]};return PH}).catch(function(){PH={lessons:[]};return PH});
+  return PHP;
+}
+function phWait(render,sec){
+  phLoad().then(function(d){
+    var now=(location.hash||'#home').slice(1).split('/');
+    if(now[0]!==sec)return;
+    var r=render(d),html=typeof r==='string'?r:r.html;
+    app.innerHTML=top()+html;window.scrollTo(0,0);
+    if(r&&r.after)r.after();
+  });
+  return '<h1>الأصوات</h1><p class="lead">بيحمّل الدروس…</p>';
+}
+function phGrid(arr,p){
+  return '<div class="grid ltr">'+arr.map(function(l){
+    var sc=p['p:'+l.id];
+    return tile('#p/'+l.id,l.l,esc(l.ipa)+' · '+(sc!=null?sc+' من '+(l.words.length+1):l.words.length+' كلمات'),sc!=null&&sc>=l.words.length+1);
+  }).join('')+'</div>';
+}
+pages.phonics=function(){
+  if(!PH)return phWait(pages.phonics,'ph');
+  var p=pr(),list=PH.lessons||[];
+  var h=crumb(['home','الرئيسية'],'الأصوات')+'<h1>الأصوات</h1><p class="lead">'+list.length+' درس أصوات: الصوت القصير وعائلات الكلمات، كل درس بفيديو ونطق وكلمات وكويز.</p>';
+  var vowels=list.filter(function(x){return x.kind==='vowel'}),fams=list.filter(function(x){return x.kind!=='vowel'});
+  if(vowels.length)h+='<h2>الأصوات القصيرة</h2>'+phGrid(vowels,p);
+  if(fams.length)h+='<h2>عائلات الكلمات</h2>'+phGrid(fams,p);
+  return h;
+};
+pages.phonicsLesson=function(id){
+  if(!PH)return phWait(function(){return pages.phonicsLesson(id)},'p');
+  var list=PH.lessons||[],k=-1,i;
+  for(i=0;i<list.length;i++){if(list[i].id===id){k=i;break}}
+  if(k<0)return notFound();
+  var l=list[k];
+  var h=crumb(['home','الرئيسية'],'صوت '+l.ipa)+'<h1>صوت <span class="en">'+esc(l.ipa)+'</span> <span class="note" style="font-size:17px">'+esc(l.ar)+'</span></h1>';
+  var itxt=String(l.a||'').replace(/-/g,' ');
+  h+='<div class="card"><div class="row">'+P('p-'+l.id,itxt)+'<div><b>الصوت:</b> <span class="ipa">'+esc(l.ipa)+'</span>'+(l.example?' · <b>مثال:</b> <span class="en">'+esc(l.example)+'</span>':'')+'</div></div><p>'+esc(l.tip)+'</p></div>';
+  h+='<h2>فيديو الدرس</h2>';
+  if(l.video){
+    h+='<div class="video"><button type="button" class="ytfacade" data-yt="'+esc(l.video)+'" aria-label="شغّل فيديو الصوت '+esc(l.ipa)+'"><img src="https://i.ytimg.com/vi/'+esc(l.video)+'/hqdefault.jpg" alt="" loading="lazy"><span class="ytplay">▶</span></button></div><p class="note" style="text-align:center">لو الفيديو مش بيظهر: <a href="https://www.youtube.com/shorts/'+esc(l.video)+'">افتحه على يوتيوب</a></p>';
+  }
+  h+='<h2>الكلمات</h2>';
+  l.words.forEach(function(w){
+    var wid=slug(w.es||w.a||'');
+    h+='<div class="card"><div class="word">'+P('w-'+wid,w.es)+'<div><h3>'+esc(w.es)+'</h3><span class="ipa">'+esc(w.pron)+'</span><div class="ar">'+esc(w.ar)+'</div></div></div><div class="sent">'+P('s-'+wid,w.ex,1)+'<div><div class="e en">'+esc(w.ex)+'</div><div class="note" style="font-size:16px">'+esc(w.exar)+'</div></div></div></div>';
+  });
+  h+='<h2>كويز الصوت</h2><div class="card" id="quiz"></div>';
+  var pv=k?'<a class="btn ghost" href="#p/'+list[k-1].id+'">← '+esc(list[k-1].ipa)+'</a>':'<span></span>',
+      nx=k<list.length-1?'<a class="btn" href="#p/'+list[k+1].id+'">'+esc(list[k+1].ipa)+' →</a>':'<a class="btn" href="#ph">كل الأصوات →</a>';
+  h+='<div class="pager">'+pv+nx+'</div>';
+  return {html:h,after:function(){
+    var aw=[];list.forEach(function(x){(x.words||[]).forEach(function(w){aw.push(w)})});
+    var qs=[];
+    l.words.forEach(function(w){
+      var others=rnd(aw.filter(function(x){return x.ar!==w.ar}).map(function(x){return x.ar})).slice(0,3);
+      qs.push({q:'اسمع الكلمة واختار معناها',audio:'w-'+slug(w.es||w.a||''),text:w.es,opts:[w.ar].concat(others)});
+    });
+    var tgt=l.words[0].es;
+    var wo=rnd(aw.filter(function(x){return x.es!==tgt}).map(function(x){return x.es})).slice(0,3);
+    qs.push({q:'أنهي كلمة فيها الصوت '+l.ipa+'؟',opts:[tgt].concat(wo)});
+    quiz(document.getElementById('quiz'),qs,'p:'+l.id);
+  }};
+};
+
 pages.topic=function(id){
   var k=D.topics.map(function(t){return t.id}).indexOf(id);if(k<0)return notFound();var t=D.topics[k];
   var h=crumb(['home','الرئيسية'],'مفردات')+'<h1>'+esc(t.title)+' '+lvBadge(t.level)+'</h1><p class="lead">'+esc(t.intro)+'</p><div class="card">';
@@ -599,7 +668,7 @@ pages.levelTest=function(code){
     });
   }};
 };
-var SECNAME={home:'الرئيسية',map:'كل الدروس',test:'اختبار المستوى',abc:'الحروف والنطق',vocab:'الكلمات',gram:'القواعد',l:'حرف',t:'موضوع',g:'درس قواعد',lv:'مستوى',w:'بنك كلمات',listen:'الاستماع',speak:'المحادثة',read:'القراءة',write:'الكتابة',quiz:'الاختبارات'};
+var SECNAME={ph:'الأصوات',p:'درس صوت',home:'الرئيسية',map:'كل الدروس',test:'اختبار المستوى',abc:'الحروف والنطق',vocab:'الكلمات',gram:'القواعد',l:'حرف',t:'موضوع',g:'درس قواعد',lv:'مستوى',w:'بنك كلمات',listen:'الاستماع',speak:'المحادثة',read:'القراءة',write:'الكتابة',quiz:'الاختبارات'};
 function notFound(){return '<h1>الصفحة دي مش موجودة</h1><p class="lead"><a href="#home">ارجع للرئيسية</a></p>'}
 function route(){
   var h=(location.hash||'#home').slice(1),parts=h.split('/'),r;
@@ -607,7 +676,7 @@ function route(){
   var a=parts[0],b=parts[1];
   if(a==='home')r=pages.home();else if(a==='map')r=pages.map();else if(a==='test')r=pages.test();
   else if(a==='abc')r=pages.abc();else if(a==='vocab')r=pages.vocab();else if(a==='gram')r=pages.gram();
-  else if(a==='l')r=pages.letter(b);else if(a==='t')r=pages.topic(b);else if(a==='g')r=pages.grammar(b);else if(a==='lv')r=pages.level(b);else if(a==='w')r=pages.words(b);else if(a==='search')r=pages.search(decodeURIComponent(b||''));else if(a==='search')r=pages.search(decodeURIComponent(b||''));
+  else if(a==='l')r=pages.letter(b);else if(a==='ph')r=pages.phonics();else if(a==='p')r=pages.phonicsLesson(b);else if(a==='t')r=pages.topic(b);else if(a==='g')r=pages.grammar(b);else if(a==='lv')r=pages.level(b);else if(a==='w')r=pages.words(b);else if(a==='search')r=pages.search(decodeURIComponent(b||''));else if(a==='search')r=pages.search(decodeURIComponent(b||''));
   else if(a==='listen')r=b?pages.listenItem(b):pages.listen();
   else if(a==='speak')r=b?pages.speakItem(b):pages.speak();
   else if(a==='read')r=b?pages.readItem(b):pages.read();
