@@ -1,5 +1,6 @@
-/* English A1-C1 PWA service worker: precache the whole app, serve it offline. */
-const CACHE = 'eng-a1c1-v1';
+/* English A1-C1 PWA service worker: precache the app shell and all text content, serve offline. */
+const CACHE = 'eng-a1c1-v2';
+const AUDIO_CACHE = 'eng-audio-v1';
 const ASSETS = [
   './',
   'index.html',
@@ -7,7 +8,13 @@ const ASSETS = [
   'icon-180.png',
   'icon-192.png',
   'icon-512.png',
-  'icon-512-maskable.png'
+  'icon-512-maskable.png',
+  'data/meta.json',
+  'data/A1.json',
+  'data/A2.json',
+  'data/B1.json',
+  'data/B2.json',
+  'data/C1.json'
 ];
 
 self.addEventListener('install', (event) => {
@@ -22,7 +29,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== AUDIO_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
