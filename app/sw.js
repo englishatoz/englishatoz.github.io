@@ -1,5 +1,5 @@
 /* English A1-C1 PWA service worker: precache the app shell and all text content, serve offline. */
-const CACHE = 'eng-a1c1-v2';
+const CACHE = 'eng-a1c1-v3';
 const AUDIO_CACHE = 'eng-audio-v1';
 const ASSETS = [
   './',
@@ -41,8 +41,16 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
 
   if (req.mode === 'navigate') {
+    /* network first so a new app version reaches phones as soon as it is online;
+       the cached copy keeps the app working with no connection */
     event.respondWith(
-      caches.match('index.html').then((hit) => hit || fetch(req).catch(() => caches.match('./')))
+      fetch(req).then((res) => {
+        if (res && res.status === 200) {
+          const copy = res.clone();
+          caches.open(CACHE).then((cache) => cache.put('index.html', copy)).catch(() => null);
+        }
+        return res;
+      }).catch(() => caches.match('index.html').then((hit) => hit || caches.match('./')))
     );
     return;
   }
