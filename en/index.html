@@ -278,16 +278,17 @@ function phWait(render,sec){
 function phGrid(arr,p){
   return '<div class="grid ltr">'+arr.map(function(l){
     var sc=p['p:'+l.id];
-    return tile('#p/'+l.id,l.l,esc(l.ipa)+' · '+(sc!=null?sc+' من '+(l.words.length+1):l.words.length+' كلمات'),sc!=null&&sc>=l.words.length+1);
+    return tile('#p/'+l.id,l.l,(l.ipa?esc(l.ipa)+' · ':'')+(sc!=null?sc+' من '+(l.words.length+1):l.words.length+' كلمات'),sc!=null&&sc>=l.words.length+1);
   }).join('')+'</div>';
 }
 pages.phonics=function(){
   if(!PH)return phWait(pages.phonics,'ph');
   var p=pr(),list=PH.lessons||[];
   var h=crumb(['home','الرئيسية'],'الأصوات')+'<h1>الأصوات</h1><p class="lead">'+list.length+' درس أصوات: الصوت القصير وعائلات الكلمات، كل درس بفيديو ونطق وكلمات وكويز.</p>';
-  var vowels=list.filter(function(x){return x.kind==='vowel'}),fams=list.filter(function(x){return x.kind!=='vowel'});
+  var vowels=list.filter(function(x){return x.kind==='vowel'}),revs=list.filter(function(x){return x.kind==='review'}),fams=list.filter(function(x){return x.kind!=='vowel'&&x.kind!=='review'});
   if(vowels.length)h+='<h2>الأصوات القصيرة</h2>'+phGrid(vowels,p);
   if(fams.length)h+='<h2>عائلات الكلمات</h2>'+phGrid(fams,p);
+  if(revs.length)h+='<h2>مراجعة</h2>'+phGrid(revs,p);
   return h;
 };
 pages.phonicsLesson=function(id){
@@ -296,9 +297,10 @@ pages.phonicsLesson=function(id){
   for(i=0;i<list.length;i++){if(list[i].id===id){k=i;break}}
   if(k<0)return notFound();
   var l=list[k];
-  var h=crumb(['home','الرئيسية'],'صوت '+l.ipa)+'<h1>صوت <span class="en">'+esc(l.ipa)+'</span> <span class="note" style="font-size:17px">'+esc(l.ar)+'</span></h1>';
+  var isRev=l.kind==='review';
+  var h=crumb(['home','الرئيسية'],isRev?'مراجعة':('صوت '+l.ipa))+(isRev?'<h1>'+esc(l.ar)+'</h1>':('<h1>صوت <span class="en">'+esc(l.ipa)+'</span> <span class="note" style="font-size:17px">'+esc(l.ar)+'</span></h1>'));
   var itxt=String(l.a||'').replace(/-/g,' ');
-  h+='<div class="card"><div class="row">'+P('p-'+l.id,itxt)+'<div><b>الصوت:</b> <span class="ipa">'+esc(l.ipa)+'</span>'+(l.example?' · <b>مثال:</b> <span class="en">'+esc(l.example)+'</span>':'')+'</div></div><p>'+esc(l.tip)+'</p></div>';
+  h+='<div class="card"><div class="row">'+P('p-'+l.id,itxt)+'<div>'+(l.ipa?'<b>الصوت:</b> <span class="ipa">'+esc(l.ipa)+'</span>':'<b>مراجعة</b>')+(l.example?' · <b>مثال:</b> <span class="en">'+esc(l.example)+'</span>':'')+'</div></div><p>'+esc(l.tip)+'</p></div>';
   h+='<h2>فيديو الدرس</h2>';
   if(l.video){
     h+='<div class="video"><button type="button" class="ytfacade" data-yt="'+esc(l.video)+'" aria-label="شغّل فيديو الصوت '+esc(l.ipa)+'"><img src="https://i.ytimg.com/vi/'+esc(l.video)+'/hqdefault.jpg" alt="" loading="lazy"><span class="ytplay">▶</span></button></div><p class="note" style="text-align:center">لو الفيديو مش بيظهر: <a href="https://www.youtube.com/shorts/'+esc(l.video)+'">افتحه على يوتيوب</a></p>';
