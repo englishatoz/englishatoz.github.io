@@ -146,7 +146,7 @@ pages.home=function(){
   if(D.wb){for(var kk in D.wb)words+=D.wb[kk]}
   var last=(window.EazProgress?EazProgress.last():null);
   var canCont=!!(last&&last.lang==='en'&&last.href&&last.section&&last.section!=='home');
-  var secIds=['test','abc','vocab','gram'];
+  var secIds=['test','abc','ph','vocab','gram'];
   ['listen','speak','read','write','tests'].forEach(function(k){if(secReady(k))secIds.push(k==='tests'?'quiz':k)});
   var seen=(window.EazProgress?EazProgress.countIn('en',secIds):0);
   var parts=['الحروف من A لـ Z','بنك الكلمات من A1 لـ C2','القواعد من الأساس للإتقان'];
@@ -690,7 +690,8 @@ function route(){
   else r=pages.home();
   var html=typeof r==='string'?r:r.html;
   app.innerHTML=top()+html;window.scrollTo(0,0);
-  try{if(window.EazProgress)EazProgress.visit('en',a||'home',SECNAME[a]?(SECNAME[a]+(a==='lv'&&b?' '+b:'')):'قسم')}catch(e){}
+  var ps=(a==='p')?'ph':(a||'home');
+  try{if(window.EazProgress)EazProgress.visit('en',ps,SECNAME[a]?(SECNAME[a]+(a==='lv'&&b?' '+b:'')):'قسم')}catch(e){}
   if(r&&r.after)r.after();
   if(location.protocol==='file:'){document.querySelectorAll('.video').forEach(function(v){var f=v.querySelector('iframe');var yb=v.querySelector('[data-yt]');var id=yb?yb.getAttribute('data-yt'):(f?f.src.split('/embed/')[1].split('?')[0]:'');if(!id)return;v.outerHTML='<div class="card" style="text-align:center"><p>اليوتيوب بيمنع التشغيل جوه ملف على الجهاز، فاتفرج على الفيديو من هنا (وعلى الموقع الأونلاين بيشتغل جوه الصفحة).</p><a class="btn" href="https://www.youtube.com/shorts/'+id+'">▶ شغّل الفيديو على يوتيوب</a></div>'})}
 }
