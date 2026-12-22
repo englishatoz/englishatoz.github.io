@@ -626,6 +626,50 @@
      "s": "the-theme-of-the-story-is-friendship"
     }
    ]
+  },
+  {
+   "id": "long-i",
+   "kind": "long-vowel",
+   "long": true,
+   "lesson": 41,
+   "l": "i",
+   "name": "/aɪ/",
+   "ipa": "/aɪ/",
+   "ar": "صوت i الطويل",
+   "sound": "/aɪ/",
+   "tip": "صوت i الطويل /aɪ/ زي أول صوت في كلمة Bike: صوت طويل بيبدأ مفتوح وينتهي بكسرة خفيفة.",
+   "example": "bike",
+   "a": "long-i-as-in-bike",
+   "video": "CgPbyxFNKtc",
+   "words": [
+    {
+     "a": "bike",
+     "es": "Bike",
+     "pron": "/baɪk/",
+     "ar": "دراجة",
+     "ex": "My bike is red.",
+     "exar": "دراجتي حمرا.",
+     "s": "my-bike-is-red"
+    },
+    {
+     "a": "kite",
+     "es": "Kite",
+     "pron": "/kaɪt/",
+     "ar": "طايرة ورقية",
+     "ex": "The kite flies high.",
+     "exar": "الطايرة الورقية بتطير عالي.",
+     "s": "the-kite-flies-high"
+    },
+    {
+     "a": "rice",
+     "es": "Rice",
+     "pron": "/raɪs/",
+     "ar": "أرز",
+     "ex": "We eat rice every day.",
+     "exar": "بناكل أرز كل يوم.",
+     "s": "we-eat-rice-every-day"
+    }
+   ]
   }
  ]
 }
