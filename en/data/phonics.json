@@ -582,6 +582,50 @@
      "s": "the-lake-is-very-quiet"
     }
    ]
+  },
+  {
+   "id": "long-e",
+   "kind": "long-vowel",
+   "long": true,
+   "lesson": 40,
+   "l": "e",
+   "name": "/iː/",
+   "ipa": "/iː/",
+   "ar": "صوت e الطويل",
+   "sound": "/iː/",
+   "tip": "صوت e الطويل /iː/ زي أول صوت في كلمة These: صوت طويل، والـe هنا بتقول اسمها.",
+   "example": "these",
+   "a": "long-e-as-in-these",
+   "video": "N-hqxQHEmq4",
+   "words": [
+    {
+     "a": "these",
+     "es": "These",
+     "pron": "/ðiːz/",
+     "ar": "دول",
+     "ex": "These books are new.",
+     "exar": "الكتب دي جديدة.",
+     "s": "these-books-are-new"
+    },
+    {
+     "a": "scene",
+     "es": "Scene",
+     "pron": "/siːn/",
+     "ar": "مشهد",
+     "ex": "The last scene was sad.",
+     "exar": "آخر مشهد كان حزين.",
+     "s": "the-last-scene-was-sad"
+    },
+    {
+     "a": "theme",
+     "es": "Theme",
+     "pron": "/θiːm/",
+     "ar": "موضوع",
+     "ex": "The theme of the story is friendship.",
+     "exar": "موضوع القصة هو الصداقة.",
+     "s": "the-theme-of-the-story-is-friendship"
+    }
+   ]
   }
  ]
 }
