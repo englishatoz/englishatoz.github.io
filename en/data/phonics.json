@@ -1,543 +1,587 @@
 {
-  "version": 1,
-  "generated_at": "2026-12-19",
-  "source": "https://www.youtube.com/@EnglishAtoZDaily — shorts, lessons 27-38 (phonics)",
-  "audio_base": "/audio/",
-  "notes": "Field names match en/data/letters.json so one renderer can serve both sections. kind: 'vowel' = short vowel sound, 'family' = word family. l is the label shown on the card, name/ipa is the sound, a is the intro audio slug, words[].a is the word audio, words[].s is the sentence audio. Append new lessons with the next lesson number and the matching video id; the section reads this file so it grows on its own.",
-  "lessons": [
+ "version": 1,
+ "generated_at": "2026-12-22",
+ "source": "https://www.youtube.com/@EnglishAtoZDaily — shorts, lessons 27-38 (phonics)",
+ "audio_base": "/audio/",
+ "notes": "Field names match en/data/letters.json so one renderer can serve both sections. kind: 'vowel' = short vowel sound, 'family' = word family. l is the label shown on the card, name/ipa is the sound, a is the intro audio slug, words[].a is the word audio, words[].s is the sentence audio. Append new lessons with the next lesson number and the matching video id; the section reads this file so it grows on its own.",
+ "lessons": [
+  {
+   "id": "short-a",
+   "kind": "vowel",
+   "lesson": 27,
+   "l": "a",
+   "name": "/æ/",
+   "ipa": "/æ/",
+   "ar": "صوت a القصير",
+   "sound": "/æ/",
+   "tip": "صوت a القصير /æ/ زي أول صوت في كلمة Cat: افتح بقك واسحب الفك لتحت.",
+   "example": "cat",
+   "a": "short-a-as-in-cat",
+   "video": "H-X3IjduyoA",
+   "words": [
     {
-      "id": "short-a",
-      "kind": "vowel",
-      "lesson": 27,
-      "l": "a",
-      "name": "/æ/",
-      "ipa": "/æ/",
-      "ar": "صوت a القصير",
-      "sound": "/æ/",
-      "tip": "صوت a القصير /æ/ زي أول صوت في كلمة Cat: افتح بقك واسحب الفك لتحت.",
-      "example": "cat",
-      "a": "short-a-as-in-cat",
-      "video": "H-X3IjduyoA",
-      "words": [
-        {
-          "a": "cat",
-          "es": "Cat",
-          "pron": "/kæt/",
-          "ar": "قطة",
-          "ex": "The cat is sleeping on the chair.",
-          "exar": "القطة نايمة على الكرسي.",
-          "s": "the-cat-is-sleeping-on-the-chair"
-        },
-        {
-          "a": "hat",
-          "es": "Hat",
-          "pron": "/hæt/",
-          "ar": "قبعة",
-          "ex": "He wears a red hat.",
-          "exar": "بيلبس قبعة حمرا.",
-          "s": "he-wears-a-red-hat"
-        },
-        {
-          "a": "bat",
-          "es": "Bat",
-          "pron": "/bæt/",
-          "ar": "خفاش",
-          "ex": "A bat flies at night.",
-          "exar": "الخفاش بيطير بالليل.",
-          "s": "a-bat-flies-at-night"
-        }
-      ]
+     "a": "cat",
+     "es": "Cat",
+     "pron": "/kæt/",
+     "ar": "قطة",
+     "ex": "The cat is sleeping on the chair.",
+     "exar": "القطة نايمة على الكرسي.",
+     "s": "the-cat-is-sleeping-on-the-chair"
     },
     {
-      "id": "short-e",
-      "kind": "vowel",
-      "lesson": 28,
-      "l": "e",
-      "name": "/e/",
-      "ipa": "/e/",
-      "ar": "صوت e القصير",
-      "sound": "/e/",
-      "tip": "صوت e القصير /e/ زي أول صوت في كلمة Pen: فتحة صغيرة في بقك من غير ما تشد الشفايف.",
-      "example": "pen",
-      "a": "short-e-as-in-pen",
-      "video": "-7LUvdoxJ9o",
-      "words": [
-        {
-          "a": "pen",
-          "es": "Pen",
-          "pron": "/pen/",
-          "ar": "قلم",
-          "ex": "I write with a blue pen.",
-          "exar": "بكتب بقلم أزرق.",
-          "s": "i-write-with-a-blue-pen"
-        },
-        {
-          "a": "bed",
-          "es": "Bed",
-          "pron": "/bed/",
-          "ar": "سرير",
-          "ex": "My bed is next to the window.",
-          "exar": "سريري جنب الشباك.",
-          "s": "my-bed-is-next-to-the-window"
-        },
-        {
-          "a": "hen",
-          "es": "Hen",
-          "pron": "/hen/",
-          "ar": "دجاجة",
-          "ex": "The hen has three eggs.",
-          "exar": "الدجاجة عندها تلات بيضات.",
-          "s": "the-hen-has-three-eggs"
-        }
-      ]
+     "a": "hat",
+     "es": "Hat",
+     "pron": "/hæt/",
+     "ar": "قبعة",
+     "ex": "He wears a red hat.",
+     "exar": "بيلبس قبعة حمرا.",
+     "s": "he-wears-a-red-hat"
     },
     {
-      "id": "short-i",
-      "kind": "vowel",
-      "lesson": 29,
-      "l": "i",
-      "name": "/ɪ/",
-      "ipa": "/ɪ/",
-      "ar": "صوت i القصير",
-      "sound": "/ɪ/",
-      "tip": "صوت i القصير /ɪ/ زي أول صوت في كلمة Pig: كسرة سريعة قصيرة.",
-      "example": "pig",
-      "a": "short-i-as-in-pig",
-      "video": "_VDh-oI4YzI",
-      "words": [
-        {
-          "a": "pig",
-          "es": "Pig",
-          "pron": "/pɪɡ/",
-          "ar": "خنزير",
-          "ex": "The pig is in the mud.",
-          "exar": "الخنزير في الطين.",
-          "s": "the-pig-is-in-the-mud"
-        },
-        {
-          "a": "six",
-          "es": "Six",
-          "pron": "/sɪks/",
-          "ar": "ستة",
-          "ex": "I have six pens.",
-          "exar": "عندي ست أقلام.",
-          "s": "i-have-six-pens"
-        },
-        {
-          "a": "pin",
-          "es": "Pin",
-          "pron": "/pɪn/",
-          "ar": "دبوس",
-          "ex": "She lost the pin.",
-          "exar": "ضيّعت الدبوس.",
-          "s": "she-lost-the-pin"
-        }
-      ]
-    },
-    {
-      "id": "short-o",
-      "kind": "vowel",
-      "lesson": 30,
-      "l": "o",
-      "name": "/ɒ/",
-      "ipa": "/ɒ/",
-      "ar": "صوت o القصير",
-      "sound": "/ɒ/",
-      "tip": "صوت o القصير /ɒ/ زي أول صوت في كلمة Dog: بق مستدير مفتوح من غير ما تمد الصوت.",
-      "example": "dog",
-      "a": "short-o-as-in-dog",
-      "video": "7XZcv3E24hk",
-      "words": [
-        {
-          "a": "dog",
-          "es": "Dog",
-          "pron": "/dɒɡ/",
-          "ar": "كلب",
-          "ex": "The dog runs in the garden.",
-          "exar": "الكلب بيجري في الجنينة.",
-          "s": "the-dog-runs-in-the-garden"
-        },
-        {
-          "a": "box",
-          "es": "Box",
-          "pron": "/bɒks/",
-          "ar": "صندوق",
-          "ex": "Put the books in the box.",
-          "exar": "حط الكتب في الصندوق.",
-          "s": "put-the-books-in-the-box"
-        },
-        {
-          "a": "pot",
-          "es": "Pot",
-          "pron": "/pɒt/",
-          "ar": "حلة",
-          "ex": "The pot is on the fire.",
-          "exar": "الحلة على النار.",
-          "s": "the-pot-is-on-the-fire"
-        }
-      ]
-    },
-    {
-      "id": "short-u",
-      "kind": "vowel",
-      "lesson": 31,
-      "l": "u",
-      "name": "/ʌ/",
-      "ipa": "/ʌ/",
-      "ar": "صوت u القصير",
-      "sound": "/ʌ/",
-      "tip": "صوت u القصير /ʌ/ زي أول صوت في كلمة Sun: صوت قصير طالع من نص بقك.",
-      "example": "sun",
-      "a": "short-u-as-in-sun",
-      "video": "3ae6kGihQJY",
-      "words": [
-        {
-          "a": "sun",
-          "es": "Sun",
-          "pron": "/sʌn/",
-          "ar": "شمس",
-          "ex": "The sun rises early.",
-          "exar": "الشمس بتطلع بدري.",
-          "s": "the-sun-rises-early"
-        },
-        {
-          "a": "bus",
-          "es": "Bus",
-          "pron": "/bʌs/",
-          "ar": "أتوبيس",
-          "ex": "I go to school by bus.",
-          "exar": "بروح المدرسة بالأتوبيس.",
-          "s": "i-go-to-school-by-bus"
-        },
-        {
-          "a": "cup",
-          "es": "Cup",
-          "pron": "/kʌp/",
-          "ar": "كوب",
-          "ex": "She drinks a cup of tea.",
-          "exar": "بتشرب كوباية شاي.",
-          "s": "she-drinks-a-cup-of-tea"
-        }
-      ]
-    },
-    {
-      "id": "family-at",
-      "kind": "family",
-      "lesson": 32,
-      "l": "at",
-      "name": "/æt/",
-      "ipa": "/æt/",
-      "ar": "عيلة at",
-      "sound": "/æt/",
-      "tip": "عيلة at: الـa القصيرة مع t، فيطلع صوت /æt/ زي آخر كلمة Cat.",
-      "example": "mat",
-      "a": "at-as-in-mat",
-      "video": "WSEu52LnIqE",
-      "words": [
-        {
-          "a": "mat",
-          "es": "Mat",
-          "pron": "/mæt/",
-          "ar": "سجادة",
-          "ex": "The mat is on the floor.",
-          "exar": "السجادة على الأرض.",
-          "s": "the-mat-is-on-the-floor"
-        },
-        {
-          "a": "rat",
-          "es": "Rat",
-          "pron": "/ræt/",
-          "ar": "فأر",
-          "ex": "A small rat ran under the table.",
-          "exar": "فأر صغير جري تحت الترابيزة.",
-          "s": "a-small-rat-ran-under-the-table"
-        },
-        {
-          "a": "bat",
-          "es": "Bat",
-          "pron": "/bæt/",
-          "ar": "خفاش",
-          "ex": "The bat hangs from the tree.",
-          "exar": "الخفاش متعلق في الشجرة.",
-          "s": "the-bat-hangs-from-the-tree"
-        }
-      ]
-    },
-    {
-      "id": "family-an",
-      "kind": "family",
-      "lesson": 33,
-      "l": "an",
-      "name": "/æn/",
-      "ipa": "/æn/",
-      "ar": "عيلة an",
-      "sound": "/æn/",
-      "tip": "عيلة an: الـa القصيرة مع n، صوت /æn/ زي آخر كلمة Man.",
-      "example": "man",
-      "a": "an-as-in-man",
-      "video": "AZwumvWhTGA",
-      "words": [
-        {
-          "a": "man",
-          "es": "Man",
-          "pron": "/mæn/",
-          "ar": "راجل",
-          "ex": "The man is reading a book.",
-          "exar": "الراجل بيقرا كتاب.",
-          "s": "the-man-is-reading-a-book"
-        },
-        {
-          "a": "pan",
-          "es": "Pan",
-          "pron": "/pæn/",
-          "ar": "طاسة",
-          "ex": "The pan is hot.",
-          "exar": "الطاسة سخنة.",
-          "s": "the-pan-is-hot"
-        },
-        {
-          "a": "fan",
-          "es": "Fan",
-          "pron": "/fæn/",
-          "ar": "مروحة",
-          "ex": "Turn on the fan, please.",
-          "exar": "شغّل المروحة لو سمحت.",
-          "s": "turn-on-the-fan-please"
-        }
-      ]
-    },
-    {
-      "id": "family-ap",
-      "kind": "family",
-      "lesson": 34,
-      "l": "ap",
-      "name": "/æp/",
-      "ipa": "/æp/",
-      "ar": "عيلة ap",
-      "sound": "/æp/",
-      "tip": "عيلة ap: الـa القصيرة مع p، صوت /æp/ زي آخر كلمة Cap.",
-      "example": "cap",
-      "a": "ap-as-in-cap",
-      "video": "AM4Hv3hpO5w",
-      "words": [
-        {
-          "a": "cap",
-          "es": "Cap",
-          "pron": "/kæp/",
-          "ar": "كاب",
-          "ex": "He wears a blue cap.",
-          "exar": "بيلبس كاب أزرق.",
-          "s": "he-wears-a-blue-cap"
-        },
-        {
-          "a": "map",
-          "es": "Map",
-          "pron": "/mæp/",
-          "ar": "خريطة",
-          "ex": "Look at the map.",
-          "exar": "بص على الخريطة.",
-          "s": "look-at-the-map"
-        },
-        {
-          "a": "tap",
-          "es": "Tap",
-          "pron": "/tæp/",
-          "ar": "حنفية",
-          "ex": "Close the tap, please.",
-          "exar": "اقفل الحنفية لو سمحت.",
-          "s": "close-the-tap-please"
-        }
-      ]
-    },
-    {
-      "id": "family-ig",
-      "kind": "family",
-      "lesson": 35,
-      "l": "ig",
-      "name": "/ɪɡ/",
-      "ipa": "/ɪɡ/",
-      "ar": "عيلة ig",
-      "sound": "/ɪɡ/",
-      "tip": "عيلة ig: الـi القصيرة مع g، صوت /ɪɡ/ زي آخر كلمة Pig.",
-      "example": "pig",
-      "a": "ig-as-in-pig",
-      "video": "JYDa8Kcw6Io",
-      "words": [
-        {
-          "a": "pig",
-          "es": "Pig",
-          "pron": "/pɪɡ/",
-          "ar": "خنزير",
-          "ex": "The pig is very fat.",
-          "exar": "الخنزير تخين جدًا.",
-          "s": "the-pig-is-very-fat"
-        },
-        {
-          "a": "wig",
-          "es": "Wig",
-          "pron": "/wɪɡ/",
-          "ar": "باروكة",
-          "ex": "She wears a long wig.",
-          "exar": "لابسة باروكة طويلة.",
-          "s": "she-wears-a-long-wig"
-        },
-        {
-          "a": "fig",
-          "es": "Fig",
-          "pron": "/fɪɡ/",
-          "ar": "تين",
-          "ex": "I eat a fig every day.",
-          "exar": "بأكل تينة كل يوم.",
-          "s": "i-eat-a-fig-every-day"
-        }
-      ]
-    },
-    {
-      "id": "family-og",
-      "kind": "family",
-      "lesson": 36,
-      "l": "og",
-      "name": "/ɒɡ/",
-      "ipa": "/ɒɡ/",
-      "ar": "عيلة og",
-      "sound": "/ɒɡ/",
-      "tip": "عيلة og: الـo القصيرة مع g، صوت /ɒɡ/ زي آخر كلمة Dog.",
-      "example": "dog",
-      "a": "og-as-in-dog",
-      "video": "UWga0jWFzy0",
-      "words": [
-        {
-          "a": "dog",
-          "es": "Dog",
-          "pron": "/dɒɡ/",
-          "ar": "كلب",
-          "ex": "The dog barks at night.",
-          "exar": "الكلب بينبح بالليل.",
-          "s": "the-dog-barks-at-night"
-        },
-        {
-          "a": "log",
-          "es": "Log",
-          "pron": "/lɒɡ/",
-          "ar": "خشبة",
-          "ex": "He sat on a log.",
-          "exar": "قعد على خشبة.",
-          "s": "he-sat-on-a-log"
-        },
-        {
-          "a": "cog",
-          "es": "Cog",
-          "pron": "/kɒɡ/",
-          "ar": "ترس",
-          "ex": "The cog turns the wheel.",
-          "exar": "الترس بيلف العجلة.",
-          "s": "the-cog-turns-the-wheel"
-        }
-      ]
-    },
-    {
-      "id": "family-un",
-      "kind": "family",
-      "lesson": 37,
-      "l": "un",
-      "name": "/ʌn/",
-      "ipa": "/ʌn/",
-      "ar": "عيلة un",
-      "sound": "/ʌn/",
-      "tip": "عيلة un بتتنطق /ʌn/ زي آخر صوت في كلمة sun: الـu قصير والنون مقفولة، من غير أي صوت زيادة في الآخر.",
-      "example": "sun",
-      "a": "un-as-in-sun",
-      "video": "HoIt2_82Cqc",
-      "words": [
-        {
-          "a": "sun",
-          "es": "Sun",
-          "pron": "/sʌn/",
-          "ar": "شمس",
-          "ex": "The sun rises early.",
-          "exar": "الشمس بتطلع بدري.",
-          "s": "the-sun-rises-early"
-        },
-        {
-          "a": "run",
-          "es": "Run",
-          "pron": "/rʌn/",
-          "ar": "يجري",
-          "ex": "The boy can run fast.",
-          "exar": "الولد يقدر يجري بسرعة.",
-          "s": "the-boy-can-run-fast"
-        },
-        {
-          "a": "bun",
-          "es": "Bun",
-          "pron": "/bʌn/",
-          "ar": "كعكة",
-          "ex": "The bun is hot.",
-          "exar": "الكعكة سخنة.",
-          "s": "the-bun-is-hot"
-        }
-      ]
-    },
-    {
-      "id": "review-short-vowels",
-      "kind": "review",
-      "lesson": 38,
-      "l": "مراجعة",
-      "name": "مراجعة",
-      "ipa": "",
-      "ar": "مراجعة الأصوات القصيرة والدمج",
-      "sound": "",
-      "tip": "مراجعة سريعة: خمس كلمات من الأصوات القصيرة اللي فاتت. اسمع كل كلمة، ولو نسيت صوتها ارجع لدرسها.",
-      "example": "",
-      "a": "review-short-vowels",
-      "video": "cGTqsEDxZCc",
-      "words": [
-        {
-          "a": "cat",
-          "es": "Cat",
-          "pron": "/kæt/",
-          "ar": "قطة",
-          "ex": "The cat is sleeping on the chair.",
-          "exar": "القطة نايمة على الكرسي.",
-          "s": "the-cat-is-sleeping-on-the-chair"
-        },
-        {
-          "a": "pen",
-          "es": "Pen",
-          "pron": "/pen/",
-          "ar": "قلم",
-          "ex": "I write with a blue pen.",
-          "exar": "بكتب بقلم أزرق.",
-          "s": "i-write-with-a-blue-pen"
-        },
-        {
-          "a": "pig",
-          "es": "Pig",
-          "pron": "/pɪɡ/",
-          "ar": "خنزير",
-          "ex": "The pig is in the mud.",
-          "exar": "الخنزير في الطين.",
-          "s": "the-pig-is-in-the-mud"
-        },
-        {
-          "a": "dog",
-          "es": "Dog",
-          "pron": "/dɒɡ/",
-          "ar": "كلب",
-          "ex": "The dog runs in the garden.",
-          "exar": "الكلب بيجري في الجنينة.",
-          "s": "the-dog-runs-in-the-garden"
-        },
-        {
-          "a": "sun",
-          "es": "Sun",
-          "pron": "/sʌn/",
-          "ar": "شمس",
-          "ex": "The sun rises early.",
-          "exar": "الشمس بتطلع بدري.",
-          "s": "the-sun-rises-early"
-        }
-      ]
+     "a": "bat",
+     "es": "Bat",
+     "pron": "/bæt/",
+     "ar": "خفاش",
+     "ex": "A bat flies at night.",
+     "exar": "الخفاش بيطير بالليل.",
+     "s": "a-bat-flies-at-night"
     }
-  ]
+   ]
+  },
+  {
+   "id": "short-e",
+   "kind": "vowel",
+   "lesson": 28,
+   "l": "e",
+   "name": "/e/",
+   "ipa": "/e/",
+   "ar": "صوت e القصير",
+   "sound": "/e/",
+   "tip": "صوت e القصير /e/ زي أول صوت في كلمة Pen: فتحة صغيرة في بقك من غير ما تشد الشفايف.",
+   "example": "pen",
+   "a": "short-e-as-in-pen",
+   "video": "-7LUvdoxJ9o",
+   "words": [
+    {
+     "a": "pen",
+     "es": "Pen",
+     "pron": "/pen/",
+     "ar": "قلم",
+     "ex": "I write with a blue pen.",
+     "exar": "بكتب بقلم أزرق.",
+     "s": "i-write-with-a-blue-pen"
+    },
+    {
+     "a": "bed",
+     "es": "Bed",
+     "pron": "/bed/",
+     "ar": "سرير",
+     "ex": "My bed is next to the window.",
+     "exar": "سريري جنب الشباك.",
+     "s": "my-bed-is-next-to-the-window"
+    },
+    {
+     "a": "hen",
+     "es": "Hen",
+     "pron": "/hen/",
+     "ar": "دجاجة",
+     "ex": "The hen has three eggs.",
+     "exar": "الدجاجة عندها تلات بيضات.",
+     "s": "the-hen-has-three-eggs"
+    }
+   ]
+  },
+  {
+   "id": "short-i",
+   "kind": "vowel",
+   "lesson": 29,
+   "l": "i",
+   "name": "/ɪ/",
+   "ipa": "/ɪ/",
+   "ar": "صوت i القصير",
+   "sound": "/ɪ/",
+   "tip": "صوت i القصير /ɪ/ زي أول صوت في كلمة Pig: كسرة سريعة قصيرة.",
+   "example": "pig",
+   "a": "short-i-as-in-pig",
+   "video": "_VDh-oI4YzI",
+   "words": [
+    {
+     "a": "pig",
+     "es": "Pig",
+     "pron": "/pɪɡ/",
+     "ar": "خنزير",
+     "ex": "The pig is in the mud.",
+     "exar": "الخنزير في الطين.",
+     "s": "the-pig-is-in-the-mud"
+    },
+    {
+     "a": "six",
+     "es": "Six",
+     "pron": "/sɪks/",
+     "ar": "ستة",
+     "ex": "I have six pens.",
+     "exar": "عندي ست أقلام.",
+     "s": "i-have-six-pens"
+    },
+    {
+     "a": "pin",
+     "es": "Pin",
+     "pron": "/pɪn/",
+     "ar": "دبوس",
+     "ex": "She lost the pin.",
+     "exar": "ضيّعت الدبوس.",
+     "s": "she-lost-the-pin"
+    }
+   ]
+  },
+  {
+   "id": "short-o",
+   "kind": "vowel",
+   "lesson": 30,
+   "l": "o",
+   "name": "/ɒ/",
+   "ipa": "/ɒ/",
+   "ar": "صوت o القصير",
+   "sound": "/ɒ/",
+   "tip": "صوت o القصير /ɒ/ زي أول صوت في كلمة Dog: بق مستدير مفتوح من غير ما تمد الصوت.",
+   "example": "dog",
+   "a": "short-o-as-in-dog",
+   "video": "7XZcv3E24hk",
+   "words": [
+    {
+     "a": "dog",
+     "es": "Dog",
+     "pron": "/dɒɡ/",
+     "ar": "كلب",
+     "ex": "The dog runs in the garden.",
+     "exar": "الكلب بيجري في الجنينة.",
+     "s": "the-dog-runs-in-the-garden"
+    },
+    {
+     "a": "box",
+     "es": "Box",
+     "pron": "/bɒks/",
+     "ar": "صندوق",
+     "ex": "Put the books in the box.",
+     "exar": "حط الكتب في الصندوق.",
+     "s": "put-the-books-in-the-box"
+    },
+    {
+     "a": "pot",
+     "es": "Pot",
+     "pron": "/pɒt/",
+     "ar": "حلة",
+     "ex": "The pot is on the fire.",
+     "exar": "الحلة على النار.",
+     "s": "the-pot-is-on-the-fire"
+    }
+   ]
+  },
+  {
+   "id": "short-u",
+   "kind": "vowel",
+   "lesson": 31,
+   "l": "u",
+   "name": "/ʌ/",
+   "ipa": "/ʌ/",
+   "ar": "صوت u القصير",
+   "sound": "/ʌ/",
+   "tip": "صوت u القصير /ʌ/ زي أول صوت في كلمة Sun: صوت قصير طالع من نص بقك.",
+   "example": "sun",
+   "a": "short-u-as-in-sun",
+   "video": "3ae6kGihQJY",
+   "words": [
+    {
+     "a": "sun",
+     "es": "Sun",
+     "pron": "/sʌn/",
+     "ar": "شمس",
+     "ex": "The sun rises early.",
+     "exar": "الشمس بتطلع بدري.",
+     "s": "the-sun-rises-early"
+    },
+    {
+     "a": "bus",
+     "es": "Bus",
+     "pron": "/bʌs/",
+     "ar": "أتوبيس",
+     "ex": "I go to school by bus.",
+     "exar": "بروح المدرسة بالأتوبيس.",
+     "s": "i-go-to-school-by-bus"
+    },
+    {
+     "a": "cup",
+     "es": "Cup",
+     "pron": "/kʌp/",
+     "ar": "كوب",
+     "ex": "She drinks a cup of tea.",
+     "exar": "بتشرب كوباية شاي.",
+     "s": "she-drinks-a-cup-of-tea"
+    }
+   ]
+  },
+  {
+   "id": "family-at",
+   "kind": "family",
+   "lesson": 32,
+   "l": "at",
+   "name": "/æt/",
+   "ipa": "/æt/",
+   "ar": "عيلة at",
+   "sound": "/æt/",
+   "tip": "عيلة at: الـa القصيرة مع t، فيطلع صوت /æt/ زي آخر كلمة Cat.",
+   "example": "mat",
+   "a": "at-as-in-mat",
+   "video": "WSEu52LnIqE",
+   "words": [
+    {
+     "a": "mat",
+     "es": "Mat",
+     "pron": "/mæt/",
+     "ar": "سجادة",
+     "ex": "The mat is on the floor.",
+     "exar": "السجادة على الأرض.",
+     "s": "the-mat-is-on-the-floor"
+    },
+    {
+     "a": "rat",
+     "es": "Rat",
+     "pron": "/ræt/",
+     "ar": "فأر",
+     "ex": "A small rat ran under the table.",
+     "exar": "فأر صغير جري تحت الترابيزة.",
+     "s": "a-small-rat-ran-under-the-table"
+    },
+    {
+     "a": "bat",
+     "es": "Bat",
+     "pron": "/bæt/",
+     "ar": "خفاش",
+     "ex": "The bat hangs from the tree.",
+     "exar": "الخفاش متعلق في الشجرة.",
+     "s": "the-bat-hangs-from-the-tree"
+    }
+   ]
+  },
+  {
+   "id": "family-an",
+   "kind": "family",
+   "lesson": 33,
+   "l": "an",
+   "name": "/æn/",
+   "ipa": "/æn/",
+   "ar": "عيلة an",
+   "sound": "/æn/",
+   "tip": "عيلة an: الـa القصيرة مع n، صوت /æn/ زي آخر كلمة Man.",
+   "example": "man",
+   "a": "an-as-in-man",
+   "video": "AZwumvWhTGA",
+   "words": [
+    {
+     "a": "man",
+     "es": "Man",
+     "pron": "/mæn/",
+     "ar": "راجل",
+     "ex": "The man is reading a book.",
+     "exar": "الراجل بيقرا كتاب.",
+     "s": "the-man-is-reading-a-book"
+    },
+    {
+     "a": "pan",
+     "es": "Pan",
+     "pron": "/pæn/",
+     "ar": "طاسة",
+     "ex": "The pan is hot.",
+     "exar": "الطاسة سخنة.",
+     "s": "the-pan-is-hot"
+    },
+    {
+     "a": "fan",
+     "es": "Fan",
+     "pron": "/fæn/",
+     "ar": "مروحة",
+     "ex": "Turn on the fan, please.",
+     "exar": "شغّل المروحة لو سمحت.",
+     "s": "turn-on-the-fan-please"
+    }
+   ]
+  },
+  {
+   "id": "family-ap",
+   "kind": "family",
+   "lesson": 34,
+   "l": "ap",
+   "name": "/æp/",
+   "ipa": "/æp/",
+   "ar": "عيلة ap",
+   "sound": "/æp/",
+   "tip": "عيلة ap: الـa القصيرة مع p، صوت /æp/ زي آخر كلمة Cap.",
+   "example": "cap",
+   "a": "ap-as-in-cap",
+   "video": "AM4Hv3hpO5w",
+   "words": [
+    {
+     "a": "cap",
+     "es": "Cap",
+     "pron": "/kæp/",
+     "ar": "كاب",
+     "ex": "He wears a blue cap.",
+     "exar": "بيلبس كاب أزرق.",
+     "s": "he-wears-a-blue-cap"
+    },
+    {
+     "a": "map",
+     "es": "Map",
+     "pron": "/mæp/",
+     "ar": "خريطة",
+     "ex": "Look at the map.",
+     "exar": "بص على الخريطة.",
+     "s": "look-at-the-map"
+    },
+    {
+     "a": "tap",
+     "es": "Tap",
+     "pron": "/tæp/",
+     "ar": "حنفية",
+     "ex": "Close the tap, please.",
+     "exar": "اقفل الحنفية لو سمحت.",
+     "s": "close-the-tap-please"
+    }
+   ]
+  },
+  {
+   "id": "family-ig",
+   "kind": "family",
+   "lesson": 35,
+   "l": "ig",
+   "name": "/ɪɡ/",
+   "ipa": "/ɪɡ/",
+   "ar": "عيلة ig",
+   "sound": "/ɪɡ/",
+   "tip": "عيلة ig: الـi القصيرة مع g، صوت /ɪɡ/ زي آخر كلمة Pig.",
+   "example": "pig",
+   "a": "ig-as-in-pig",
+   "video": "JYDa8Kcw6Io",
+   "words": [
+    {
+     "a": "pig",
+     "es": "Pig",
+     "pron": "/pɪɡ/",
+     "ar": "خنزير",
+     "ex": "The pig is very fat.",
+     "exar": "الخنزير تخين جدًا.",
+     "s": "the-pig-is-very-fat"
+    },
+    {
+     "a": "wig",
+     "es": "Wig",
+     "pron": "/wɪɡ/",
+     "ar": "باروكة",
+     "ex": "She wears a long wig.",
+     "exar": "لابسة باروكة طويلة.",
+     "s": "she-wears-a-long-wig"
+    },
+    {
+     "a": "fig",
+     "es": "Fig",
+     "pron": "/fɪɡ/",
+     "ar": "تين",
+     "ex": "I eat a fig every day.",
+     "exar": "بأكل تينة كل يوم.",
+     "s": "i-eat-a-fig-every-day"
+    }
+   ]
+  },
+  {
+   "id": "family-og",
+   "kind": "family",
+   "lesson": 36,
+   "l": "og",
+   "name": "/ɒɡ/",
+   "ipa": "/ɒɡ/",
+   "ar": "عيلة og",
+   "sound": "/ɒɡ/",
+   "tip": "عيلة og: الـo القصيرة مع g، صوت /ɒɡ/ زي آخر كلمة Dog.",
+   "example": "dog",
+   "a": "og-as-in-dog",
+   "video": "UWga0jWFzy0",
+   "words": [
+    {
+     "a": "dog",
+     "es": "Dog",
+     "pron": "/dɒɡ/",
+     "ar": "كلب",
+     "ex": "The dog barks at night.",
+     "exar": "الكلب بينبح بالليل.",
+     "s": "the-dog-barks-at-night"
+    },
+    {
+     "a": "log",
+     "es": "Log",
+     "pron": "/lɒɡ/",
+     "ar": "خشبة",
+     "ex": "He sat on a log.",
+     "exar": "قعد على خشبة.",
+     "s": "he-sat-on-a-log"
+    },
+    {
+     "a": "cog",
+     "es": "Cog",
+     "pron": "/kɒɡ/",
+     "ar": "ترس",
+     "ex": "The cog turns the wheel.",
+     "exar": "الترس بيلف العجلة.",
+     "s": "the-cog-turns-the-wheel"
+    }
+   ]
+  },
+  {
+   "id": "family-un",
+   "kind": "family",
+   "lesson": 37,
+   "l": "un",
+   "name": "/ʌn/",
+   "ipa": "/ʌn/",
+   "ar": "عيلة un",
+   "sound": "/ʌn/",
+   "tip": "عيلة un بتتنطق /ʌn/ زي آخر صوت في كلمة sun: الـu قصير والنون مقفولة، من غير أي صوت زيادة في الآخر.",
+   "example": "sun",
+   "a": "un-as-in-sun",
+   "video": "HoIt2_82Cqc",
+   "words": [
+    {
+     "a": "sun",
+     "es": "Sun",
+     "pron": "/sʌn/",
+     "ar": "شمس",
+     "ex": "The sun rises early.",
+     "exar": "الشمس بتطلع بدري.",
+     "s": "the-sun-rises-early"
+    },
+    {
+     "a": "run",
+     "es": "Run",
+     "pron": "/rʌn/",
+     "ar": "يجري",
+     "ex": "The boy can run fast.",
+     "exar": "الولد يقدر يجري بسرعة.",
+     "s": "the-boy-can-run-fast"
+    },
+    {
+     "a": "bun",
+     "es": "Bun",
+     "pron": "/bʌn/",
+     "ar": "كعكة",
+     "ex": "The bun is hot.",
+     "exar": "الكعكة سخنة.",
+     "s": "the-bun-is-hot"
+    }
+   ]
+  },
+  {
+   "id": "review-short-vowels",
+   "kind": "review",
+   "lesson": 38,
+   "l": "مراجعة",
+   "name": "مراجعة",
+   "ipa": "",
+   "ar": "مراجعة الأصوات القصيرة والدمج",
+   "sound": "",
+   "tip": "مراجعة سريعة: خمس كلمات من الأصوات القصيرة اللي فاتت. اسمع كل كلمة، ولو نسيت صوتها ارجع لدرسها.",
+   "example": "",
+   "a": "review-short-vowels",
+   "video": "cGTqsEDxZCc",
+   "words": [
+    {
+     "a": "cat",
+     "es": "Cat",
+     "pron": "/kæt/",
+     "ar": "قطة",
+     "ex": "The cat is sleeping on the chair.",
+     "exar": "القطة نايمة على الكرسي.",
+     "s": "the-cat-is-sleeping-on-the-chair"
+    },
+    {
+     "a": "pen",
+     "es": "Pen",
+     "pron": "/pen/",
+     "ar": "قلم",
+     "ex": "I write with a blue pen.",
+     "exar": "بكتب بقلم أزرق.",
+     "s": "i-write-with-a-blue-pen"
+    },
+    {
+     "a": "pig",
+     "es": "Pig",
+     "pron": "/pɪɡ/",
+     "ar": "خنزير",
+     "ex": "The pig is in the mud.",
+     "exar": "الخنزير في الطين.",
+     "s": "the-pig-is-in-the-mud"
+    },
+    {
+     "a": "dog",
+     "es": "Dog",
+     "pron": "/dɒɡ/",
+     "ar": "كلب",
+     "ex": "The dog runs in the garden.",
+     "exar": "الكلب بيجري في الجنينة.",
+     "s": "the-dog-runs-in-the-garden"
+    },
+    {
+     "a": "sun",
+     "es": "Sun",
+     "pron": "/sʌn/",
+     "ar": "شمس",
+     "ex": "The sun rises early.",
+     "exar": "الشمس بتطلع بدري.",
+     "s": "the-sun-rises-early"
+    }
+   ]
+  },
+  {
+   "id": "long-a",
+   "kind": "vowel",
+   "long": true,
+   "lesson": 39,
+   "l": "a",
+   "name": "/eɪ/",
+   "ipa": "/eɪ/",
+   "ar": "صوت a الطويل",
+   "sound": "/eɪ/",
+   "tip": "صوت a الطويل /eɪ/ زي أول صوت في كلمة Cake: الحرف بيقول اسمه، والصوت بيطلع أطول من القصير.",
+   "example": "cake",
+   "a": "long-a-as-in-cake",
+   "video": "4XrzBH9GMAo",
+   "words": [
+    {
+     "a": "cake",
+     "es": "Cake",
+     "pron": "/keɪk/",
+     "ar": "كعكة",
+     "ex": "The cake is on the table.",
+     "exar": "الكعكة على الترابيزة.",
+     "s": "the-cake-is-on-the-table"
+    },
+    {
+     "a": "gate",
+     "es": "Gate",
+     "pron": "/ɡeɪt/",
+     "ar": "بوابة",
+     "ex": "The gate is open.",
+     "exar": "البوابة مفتوحة.",
+     "s": "the-gate-is-open"
+    },
+    {
+     "a": "lake",
+     "es": "Lake",
+     "pron": "/leɪk/",
+     "ar": "بحيرة",
+     "ex": "The lake is very quiet.",
+     "exar": "البحيرة هادية جدًا.",
+     "s": "the-lake-is-very-quiet"
+    }
+   ]
+  }
+ ]
 }
