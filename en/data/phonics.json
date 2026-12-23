@@ -904,7 +904,8 @@
      "exar": "ساعتي جديدة.",
      "s": "my-watch-is-new"
     }
-   ]
+   ],
+   "premiere": "2026-12-23T19:00:00+02:00"
   },
   {
    "id": "digraph-th",
@@ -947,7 +948,8 @@
      "exar": "افتح بقك.",
      "s": "open-your-mouth"
     }
-   ]
+   ],
+   "premiere": "2026-12-24T19:00:00+02:00"
   },
   {
    "id": "digraph-ph",
@@ -990,7 +992,8 @@
      "exar": "الفيل كبير جدًا.",
      "s": "the-elephant-is-very-big"
     }
-   ]
+   ],
+   "pending": true
   }
  ]
 }

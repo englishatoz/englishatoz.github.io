@@ -306,7 +306,17 @@ pages.phonicsLesson=function(id){
   h+='<div class="card"><div class="row">'+P('p-'+l.id,itxt)+'<div>'+(l.ipa?'<b>الصوت:</b> <span class="ipa">'+esc(l.ipa)+'</span>':'<b>مراجعة</b>')+(l.example?' · <b>مثال:</b> <span class="en">'+esc(l.example)+'</span>':'')+'</div></div><p>'+esc(l.tip)+'</p></div>';
   h+='<h2>فيديو الدرس</h2>';
   if(l.video){
-    h+='<div class="video"><button type="button" class="ytfacade" data-yt="'+esc(l.video)+'" aria-label="شغّل فيديو الصوت '+esc(l.ipa)+'"><img src="https://i.ytimg.com/vi/'+esc(l.video)+'/hqdefault.jpg" alt="" loading="lazy"><span class="ytplay">▶</span></button></div><p class="note" style="text-align:center">لو الفيديو مش بيظهر: <a href="https://www.youtube.com/shorts/'+esc(l.video)+'">افتحه على يوتيوب</a></p>';
+    var pt=l.premiere?Date.parse(l.premiere):NaN,pending=(l.pending===true||(!isNaN(pt)&&pt>Date.now()));
+    if(pending){
+      var when='الفيديو لسه مش منشور على يوتيوب';
+      if(!isNaN(pt)){
+        try{when='هينشر '+new Intl.DateTimeFormat('ar-EG',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}).format(new Date(pt));}
+        catch(e){when='هينشر قريب';}
+      }
+      h+='<div class="card"><p style="margin:0 0 8px"><b>'+esc(when)+'</b></p><p class="note" style="margin:0">الكلمات والصوت والكويز شغالين عادي. المشغل هيتفتح هنا لوحده أول ما الفيديو يبقى Public.</p></div>';
+    } else {
+      h+='<div class="video"><button type="button" class="ytfacade" data-yt="'+esc(l.video)+'" aria-label="شغّل فيديو الصوت '+esc(l.ipa)+'"><img src="https://i.ytimg.com/vi/'+esc(l.video)+'/hqdefault.jpg" alt="" loading="lazy"><span class="ytplay">▶</span></button></div><p class="note" style="text-align:center">لو الفيديو مش بيظهر: <a href="https://www.youtube.com/shorts/'+esc(l.video)+'">افتحه على يوتيوب</a></p>';
+    }
   }
   h+='<h2>الكلمات</h2>';
   l.words.forEach(function(w){
