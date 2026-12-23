@@ -278,7 +278,7 @@ function phWait(render,sec){
 function phGrid(arr,p){
   return '<div class="grid ltr">'+arr.map(function(l){
     var sc=p['p:'+l.id];
-    return tile('#p/'+l.id,l.l,(l.ipa?esc(l.ipa)+' · ':'')+(sc!=null?sc+' من '+(l.words.length+1):l.words.length+' كلمات'),sc!=null&&sc>=l.words.length+1);
+    return tile('#p/'+l.id,l.l,(l.kind==='review'&&l.ar?esc(l.ar)+' · ':'')+(l.ipa?esc(l.ipa)+' · ':'')+(sc!=null?sc+' من '+(l.words.length+1):l.words.length+' كلمات'),sc!=null&&sc>=l.words.length+1);
   }).join('')+'</div>';
 }
 pages.phonics=function(){
