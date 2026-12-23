@@ -862,6 +862,135 @@
      "s": "the-fish-can-swim"
     }
    ]
+  },
+  {
+   "id": "digraph-ch",
+   "kind": "digraph",
+   "lesson": 46,
+   "l": "ch",
+   "name": "/tʃ/",
+   "ipa": "/tʃ/",
+   "ar": "صوت ch",
+   "sound": "/tʃ/",
+   "tip": "الصوتين c و h مع بعض بيعملوا صوت واحد /tʃ/ زي أول صوت في كلمة chair — زي «تش» في العربي.",
+   "example": "chair",
+   "a": "ch-as-in-chair",
+   "video": "r3ap72srKXI",
+   "words": [
+    {
+     "a": "chair",
+     "es": "Chair",
+     "pron": "/tʃeə/",
+     "ar": "كرسي",
+     "ex": "The chair is near the window.",
+     "exar": "الكرسي جنب الشباك.",
+     "s": "the-chair-is-near-the-window"
+    },
+    {
+     "a": "cheese",
+     "es": "Cheese",
+     "pron": "/tʃiːz/",
+     "ar": "جبنة",
+     "ex": "I like cheese on bread.",
+     "exar": "بحب الجبنة على العيش.",
+     "s": "i-like-cheese-on-bread"
+    },
+    {
+     "a": "watch",
+     "es": "Watch",
+     "pron": "/wɒtʃ/",
+     "ar": "ساعة",
+     "ex": "My watch is new.",
+     "exar": "ساعتي جديدة.",
+     "s": "my-watch-is-new"
+    }
+   ]
+  },
+  {
+   "id": "digraph-th",
+   "kind": "digraph",
+   "lesson": 47,
+   "l": "th",
+   "name": "/θ/",
+   "ipa": "/θ/",
+   "ar": "صوت th",
+   "sound": "/θ/",
+   "tip": "th صوته /θ/ زي حرف الثا في العربي — زي أول صوت في كلمة three. طرف اللسان بين الأسنان.",
+   "example": "three",
+   "a": "th-as-in-three",
+   "video": "wMpSmjoHiLk",
+   "words": [
+    {
+     "a": "three",
+     "es": "Three",
+     "pron": "/θriː/",
+     "ar": "تلاتة",
+     "ex": "I have three books.",
+     "exar": "عندي تلات كتب.",
+     "s": "i-have-three-books"
+    },
+    {
+     "a": "thumb",
+     "es": "Thumb",
+     "pron": "/θʌm/",
+     "ar": "الإبهام",
+     "ex": "My thumb is small.",
+     "exar": "إبهامي صغير.",
+     "s": "my-thumb-is-small"
+    },
+    {
+     "a": "mouth",
+     "es": "Mouth",
+     "pron": "/maʊθ/",
+     "ar": "بق",
+     "ex": "Open your mouth.",
+     "exar": "افتح بقك.",
+     "s": "open-your-mouth"
+    }
+   ]
+  },
+  {
+   "id": "digraph-ph",
+   "kind": "digraph",
+   "lesson": 48,
+   "l": "ph",
+   "name": "/f/",
+   "ipa": "/f/",
+   "ar": "صوت ph",
+   "sound": "/f/",
+   "tip": "ph صوته /f/ زي حرف الفا في العربي — زي أول صوت في كلمة phone.",
+   "example": "phone",
+   "a": "ph-as-in-phone",
+   "video": "c_K9OIxuoS4",
+   "words": [
+    {
+     "a": "phone",
+     "es": "Phone",
+     "pron": "/fəʊn/",
+     "ar": "تليفون",
+     "ex": "My phone is on the table.",
+     "exar": "تليفوني على الترابيزة.",
+     "s": "my-phone-is-on-the-table"
+    },
+    {
+     "a": "photo",
+     "es": "Photo",
+     "pron": "/ˈfəʊtəʊ/",
+     "ar": "صورة",
+     "ex": "This photo is old.",
+     "exar": "الصورة دي قديمة.",
+     "s": "this-photo-is-old"
+    },
+    {
+     "a": "elephant",
+     "es": "Elephant",
+     "pron": "/ˈelɪfənt/",
+     "ar": "فيل",
+     "ex": "The elephant is very big.",
+     "exar": "الفيل كبير جدًا.",
+     "s": "the-elephant-is-very-big"
+    }
+   ]
   }
  ]
 }
