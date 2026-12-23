@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22",
+ "generated_at": "2026-12-23",
  "source": "https://www.youtube.com/@EnglishAtoZDaily — shorts, lessons 27-38 (phonics)",
  "audio_base": "/audio/",
  "notes": "Field names match en/data/letters.json so one renderer can serve both sections. kind: 'vowel' = short vowel sound, 'family' = word family. l is the label shown on the card, name/ipa is the sound, a is the intro audio slug, words[].a is the word audio, words[].s is the sentence audio. Append new lessons with the next lesson number and the matching video id; the section reads this file so it grows on its own.",
@@ -668,6 +668,198 @@
      "ex": "We eat rice every day.",
      "exar": "بناكل أرز كل يوم.",
      "s": "we-eat-rice-every-day"
+    }
+   ]
+  },
+  {
+   "id": "long-o",
+   "kind": "long-vowel",
+   "long": true,
+   "lesson": 42,
+   "l": "o",
+   "name": "/oʊ/",
+   "ipa": "/oʊ/",
+   "ar": "صوت o الطويل",
+   "sound": "/oʊ/",
+   "tip": "صوت o الطويل /oʊ/ زي أول صوت في كلمة home: الحرف بيقول اسمه، والصوت بيطلع أطول من القصير.",
+   "example": "home",
+   "a": "long-o-as-in-home",
+   "video": "0ABC8ZMFfSM",
+   "words": [
+    {
+     "a": "home",
+     "es": "Home",
+     "pron": "/hoʊm/",
+     "ar": "بيت",
+     "ex": "I go home after school.",
+     "exar": "بروح البيت بعد المدرسة.",
+     "s": "i-go-home-after-school"
+    },
+    {
+     "a": "nose",
+     "es": "Nose",
+     "pron": "/noʊz/",
+     "ar": "أنف",
+     "ex": "My nose is small.",
+     "exar": "أنفي صغير.",
+     "s": "my-nose-is-small"
+    },
+    {
+     "a": "rope",
+     "es": "Rope",
+     "pron": "/roʊp/",
+     "ar": "حبل",
+     "ex": "He pulls the rope.",
+     "exar": "هو بيشد الحبل.",
+     "s": "he-pulls-the-rope"
+    }
+   ]
+  },
+  {
+   "id": "long-u",
+   "kind": "long-vowel",
+   "long": true,
+   "lesson": 43,
+   "l": "u",
+   "name": "/juː/",
+   "ipa": "/juː/",
+   "ar": "صوت u الطويل",
+   "sound": "/juː/",
+   "tip": "صوت u الطويل /juː/ زي أول صوت في كلمة cube: الحرف بيقول اسمه، والصوت بيطلع أطول من القصير.",
+   "example": "cube",
+   "a": "long-u-as-in-cube",
+   "video": "JT7g676HYsA",
+   "words": [
+    {
+     "a": "cube",
+     "es": "Cube",
+     "pron": "/kjuːb/",
+     "ar": "مكعب",
+     "ex": "The ice cube is cold.",
+     "exar": "مكعب التلج ساقع.",
+     "s": "the-ice-cube-is-cold"
+    },
+    {
+     "a": "tube",
+     "es": "Tube",
+     "pron": "/tjuːb/",
+     "ar": "أنبوب",
+     "ex": "The tube is empty.",
+     "exar": "الأنبوب فاضي.",
+     "s": "the-tube-is-empty"
+    },
+    {
+     "a": "cute",
+     "es": "Cute",
+     "pron": "/kjuːt/",
+     "ar": "لطيف",
+     "ex": "The cat is cute.",
+     "exar": "القطة لطيفة.",
+     "s": "the-cat-is-cute"
+    }
+   ]
+  },
+  {
+   "id": "review-long-vowels",
+   "kind": "review",
+   "lesson": 44,
+   "l": "مراجعة",
+   "name": "مراجعة",
+   "ipa": "",
+   "ar": "مراجعة الأصوات الطويلة",
+   "sound": "",
+   "tip": "مراجعة سريعة: خمس كلمات من الأصوات الطويلة اللي فاتت. اسمع كل كلمة، ولو نسيت صوتها ارجع لدرسها.",
+   "example": "",
+   "a": "review-long-vowels",
+   "video": "faUzpZlZLxc",
+   "words": [
+    {
+     "a": "cake",
+     "es": "Cake",
+     "pron": "/keɪk/",
+     "ar": "كعكة",
+     "ex": "The cake is on the table.",
+     "exar": "الكعكة على الترابيزة.",
+     "s": "the-cake-is-on-the-table"
+    },
+    {
+     "a": "these",
+     "es": "These",
+     "pron": "/ðiːz/",
+     "ar": "دول",
+     "ex": "These books are new.",
+     "exar": "الكتب دي جديدة.",
+     "s": "these-books-are-new"
+    },
+    {
+     "a": "bike",
+     "es": "Bike",
+     "pron": "/baɪk/",
+     "ar": "دراجة",
+     "ex": "I ride my bike.",
+     "exar": "بركب عجلي.",
+     "s": "i-ride-my-bike"
+    },
+    {
+     "a": "home",
+     "es": "Home",
+     "pron": "/hoʊm/",
+     "ar": "بيت",
+     "ex": "I go home after school.",
+     "exar": "بروح البيت بعد المدرسة.",
+     "s": "i-go-home-after-school"
+    },
+    {
+     "a": "cube",
+     "es": "Cube",
+     "pron": "/kjuːb/",
+     "ar": "مكعب",
+     "ex": "The ice cube is cold.",
+     "exar": "مكعب التلج ساقع.",
+     "s": "the-ice-cube-is-cold"
+    }
+   ]
+  },
+  {
+   "id": "digraph-sh",
+   "kind": "digraph",
+   "lesson": 45,
+   "l": "sh",
+   "name": "/ʃ/",
+   "ipa": "/ʃ/",
+   "ar": "صوت sh",
+   "sound": "/ʃ/",
+   "tip": "الصوتين s و h مع بعض بيعملوا صوت واحد /ʃ/ زي أول صوت في كلمة ship — زي «ش» في العربي.",
+   "example": "ship",
+   "a": "sh-as-in-ship",
+   "video": "eqEsjDniN4g",
+   "words": [
+    {
+     "a": "ship",
+     "es": "Ship",
+     "pron": "/ʃɪp/",
+     "ar": "سفينة",
+     "ex": "The ship is big.",
+     "exar": "السفينة كبيرة.",
+     "s": "the-ship-is-big"
+    },
+    {
+     "a": "shop",
+     "es": "Shop",
+     "pron": "/ʃɒp/",
+     "ar": "محل",
+     "ex": "The shop is closed.",
+     "exar": "المحل مقفول.",
+     "s": "the-shop-is-closed"
+    },
+    {
+     "a": "fish",
+     "es": "Fish",
+     "pron": "/fɪʃ/",
+     "ar": "سمكة",
+     "ex": "The fish can swim.",
+     "exar": "السمكة بتعرف تعوم.",
+     "s": "the-fish-can-swim"
     }
    ]
   }

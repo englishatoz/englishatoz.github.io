@@ -284,11 +284,12 @@ function phGrid(arr,p){
 pages.phonics=function(){
   if(!PH)return phWait(pages.phonics,'ph');
   var p=pr(),list=PH.lessons||[];
-  var h=crumb(['home','الرئيسية'],'الأصوات')+'<h1>الأصوات</h1><p class="lead">'+list.length+' درس أصوات: الأصوات القصيرة والطويلة وعائلات الكلمات، كل درس بفيديو ونطق وكلمات وكويز.</p>';
+  var h=crumb(['home','الرئيسية'],'الأصوات')+'<h1>الأصوات</h1><p class="lead">'+list.length+' درس أصوات: الأصوات القصيرة والطويلة والمركبة وعائلات الكلمات، كل درس بفيديو ونطق وكلمات وكويز.</p>';
   var isLong=function(x){return x.kind==='long-vowel'||x.long===true};
-  var longs=list.filter(isLong),vowels=list.filter(function(x){return x.kind==='vowel'&&!isLong(x)}),revs=list.filter(function(x){return x.kind==='review'}),fams=list.filter(function(x){return !isLong(x)&&x.kind!=='vowel'&&x.kind!=='review'});
+  var longs=list.filter(isLong),vowels=list.filter(function(x){return x.kind==='vowel'&&!isLong(x)}),digs=list.filter(function(x){return !isLong(x)&&x.kind==='digraph'}),revs=list.filter(function(x){return x.kind==='review'}),fams=list.filter(function(x){return !isLong(x)&&x.kind!=='vowel'&&x.kind!=='digraph'&&x.kind!=='review'});
   if(vowels.length)h+='<h2>الأصوات القصيرة</h2>'+phGrid(vowels,p);
   if(longs.length)h+='<h2>الأصوات الطويلة</h2>'+phGrid(longs,p);
+  if(digs.length)h+='<h2>الأصوات المركبة</h2>'+phGrid(digs,p);
   if(fams.length)h+='<h2>عائلات الكلمات</h2>'+phGrid(fams,p);
   if(revs.length)h+='<h2>مراجعة</h2>'+phGrid(revs,p);
   return h;
