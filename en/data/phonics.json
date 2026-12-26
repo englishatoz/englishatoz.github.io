@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-23",
+ "generated_at": "2026-12-26",
  "source": "https://www.youtube.com/@EnglishAtoZDaily — shorts, lessons 27-38 (phonics)",
  "audio_base": "/audio/",
  "notes": "Field names match en/data/letters.json so one renderer can serve both sections. kind: 'vowel' = short vowel sound, 'family' = word family. l is the label shown on the card, name/ipa is the sound, a is the intro audio slug, words[].a is the word audio, words[].s is the sentence audio. Append new lessons with the next lesson number and the matching video id; the section reads this file so it grows on its own.",
@@ -994,6 +994,49 @@
     }
    ],
    "premiere": "2026-12-25T19:00:00+02:00"
+  },
+  {
+   "id": "digraph-wh",
+   "kind": "digraph",
+   "lesson": 49,
+   "l": "wh",
+   "name": "/w/",
+   "ipa": "/w/",
+   "ar": "صوت wh",
+   "sound": "/w/",
+   "tip": "الحرفين w و h مع بعض بيعملوا صوت واحد /w/ — بالظبط زي صوت حرف w لوحده، زي أول صوت في كلمة what.",
+   "example": "what",
+   "a": "wh-as-in-what",
+   "video": "Mnh3Qxs5uow",
+   "words": [
+    {
+     "a": "what",
+     "es": "What",
+     "pron": "/wɒt/",
+     "ar": "أداة سؤال",
+     "ex": "What is your name?",
+     "exar": "إيه اسمك؟",
+     "s": "what-is-your-name"
+    },
+    {
+     "a": "when",
+     "es": "When",
+     "pron": "/wen/",
+     "ar": "امتى",
+     "ex": "When do you go to school?",
+     "exar": "امتى بتروح المدرسة؟",
+     "s": "when-do-you-go-to-school"
+    },
+    {
+     "a": "white",
+     "es": "White",
+     "pron": "/waɪt/",
+     "ar": "أبيض",
+     "ex": "The snow is white.",
+     "exar": "التلج أبيض.",
+     "s": "the-snow-is-white"
+    }
+   ]
   }
  ]
 }
