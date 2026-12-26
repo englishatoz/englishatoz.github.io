@@ -1004,7 +1004,7 @@
    "ipa": "/w/",
    "ar": "صوت wh",
    "sound": "/w/",
-   "tip": "الحرفين w و h مع بعض بيعملوا صوت واحد /w/ — بالظبط زي صوت حرف w لوحده، زي أول صوت في كلمة what.",
+   "tip": "wh صوته /w/ زي صوت w في العربي — زي أول صوت في كلمة what. الشفايف بتتدور لبره.",
    "example": "what",
    "a": "wh-as-in-what",
    "video": "Mnh3Qxs5uow",
@@ -1015,7 +1015,7 @@
      "pron": "/wɒt/",
      "ar": "أداة سؤال",
      "ex": "What is your name?",
-     "exar": "إيه اسمك؟",
+     "exar": "اسمك إيه؟",
      "s": "what-is-your-name"
     },
     {
@@ -1024,7 +1024,7 @@
      "pron": "/wen/",
      "ar": "امتى",
      "ex": "When do you go to school?",
-     "exar": "امتى بتروح المدرسة؟",
+     "exar": "بتروح المدرسة امتى؟",
      "s": "when-do-you-go-to-school"
     },
     {
@@ -1032,9 +1032,9 @@
      "es": "White",
      "pron": "/waɪt/",
      "ar": "أبيض",
-     "ex": "The snow is white.",
-     "exar": "التلج أبيض.",
-     "s": "the-snow-is-white"
+     "ex": "My shirt is white.",
+     "exar": "قميصي أبيض.",
+     "s": "my-shirt-is-white"
     }
    ]
   }
