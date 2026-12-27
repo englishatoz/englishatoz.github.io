@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-26",
+ "generated_at": "2026-12-27",
  "source": "https://www.youtube.com/@EnglishAtoZDaily — shorts, lessons 27-38 (phonics)",
  "audio_base": "/audio/",
  "notes": "Field names match en/data/letters.json so one renderer can serve both sections. kind: 'vowel' = short vowel sound, 'family' = word family. l is the label shown on the card, name/ipa is the sound, a is the intro audio slug, words[].a is the word audio, words[].s is the sentence audio. Append new lessons with the next lesson number and the matching video id; the section reads this file so it grows on its own.",
@@ -1035,6 +1035,67 @@
      "ex": "My shirt is white.",
      "exar": "قميصي أبيض.",
      "s": "my-shirt-is-white"
+    }
+   ]
+  },
+  {
+   "id": "review-digraphs",
+   "kind": "review",
+   "lesson": 50,
+   "l": "مركبة",
+   "name": "مراجعة",
+   "ipa": "",
+   "ar": "مراجعة الأصوات المركبة",
+   "sound": "",
+   "tip": "مراجعة سريعة: خمس كلمات من الأصوات المركبة اللي فاتت — sh, ch, th, ph, wh. اسمع كل كلمة، ولو نسيت صوتها ارجع لدرسها.",
+   "example": "",
+   "a": "review-digraphs",
+   "video": "JFVO5hLd9Ms",
+   "words": [
+    {
+     "a": "ship",
+     "es": "Ship",
+     "pron": "/ʃɪp/",
+     "ar": "سفينة",
+     "ex": "The ship is big.",
+     "exar": "السفينة كبيرة.",
+     "s": "the-ship-is-big"
+    },
+    {
+     "a": "chair",
+     "es": "Chair",
+     "pron": "/tʃeə/",
+     "ar": "كرسي",
+     "ex": "The chair is near the window.",
+     "exar": "الكرسي جنب الشباك.",
+     "s": "the-chair-is-near-the-window"
+    },
+    {
+     "a": "three",
+     "es": "Three",
+     "pron": "/θriː/",
+     "ar": "تلاتة",
+     "ex": "I have three books.",
+     "exar": "عندي تلات كتب.",
+     "s": "i-have-three-books"
+    },
+    {
+     "a": "phone",
+     "es": "Phone",
+     "pron": "/fəʊn/",
+     "ar": "تليفون",
+     "ex": "My phone is on the table.",
+     "exar": "تليفوني على الترابيزة.",
+     "s": "my-phone-is-on-the-table"
+    },
+    {
+     "a": "what",
+     "es": "What",
+     "pron": "/wɒt/",
+     "ar": "أداة سؤال",
+     "ex": "What is your name?",
+     "exar": "اسمك إيه؟",
+     "s": "what-is-your-name"
     }
    ]
   }
