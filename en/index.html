@@ -130,7 +130,7 @@ function allWords(){var a=[];D.letters.forEach(function(l){l.words.forEach(funct
 function top(){
   var b=(window.EAZ&&EAZ.brandHTML)?EAZ.brandHTML():'من الألف للياء';
   return '<div class="top"><a class="brand" href="/">'+b+'</a>'+
-   '<nav class="nav"><a href="#search">بحث</a><a href="#test">اختبار المستوى</a><a href="#map">كل الدروس</a><a href="#ph">الأصوات</a><a href="/es/" class="lang" lang="es" hreflang="es" title="Español" aria-label="Español">ES</a></nav>'+
+   '<nav class="nav"><a href="#search">بحث</a><a href="#test">اختبار المستوى</a><a href="#map">كل الدروس</a><a href="#ph">الأصوات</a><a href="#cw">الكلمات الشائعة</a><a href="/es/" class="lang" lang="es" hreflang="es" title="Español" aria-label="Español">ES</a></nav>'+
    '<button class="icon-btn acc" type="button" data-accent aria-label="اللكنة" title="اللكنة: أمريكي أو بريطاني">'+((pref('accent')==='uk')?'UK':'US')+'</button>'+
    '<button class="icon-btn spd" type="button" data-speed aria-label="سرعة الكلام" title="سرعة الكلام">'+speedLabel()+'</button>'+
    '<button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الداكن">'+
@@ -275,6 +275,82 @@ function phWait(render,sec){
   });
   return '<h1>الأصوات</h1><p class="lead">بيحمّل الدروس…</p>';
 }
+/* ===== قسم الكلمات الشائعة (common words) — يقرا /en/data/common.json ===== */
+var CW=null,CWP=null;
+function cwLoad(){
+  if(CWP)return CWP;
+  CWP=fetch('/en/data/common.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){CW=(j&&j.lessons)?j:{lessons:[]};return CW}).catch(function(){CW={lessons:[]};return CW});
+  return CWP;
+}
+function cwWait(render,sec){
+  cwLoad().then(function(d){
+    var now=(location.hash||'#home').slice(1).split('/');
+    if(now[0]!==sec)return;
+    var r=render(d),html=typeof r==='string'?r:r.html;
+    app.innerHTML=top()+html;window.scrollTo(0,0);
+    if(r&&r.after)r.after();
+  });
+  return '<h1>الكلمات الشائعة</h1><p class="lead">بيحمّل الدروس…</p>';
+}
+function cwList(){
+  return ((CW&&CW.lessons)||[]).slice().sort(function(a,b){return (a.lesson||0)-(b.lesson||0)});
+}
+pages.commonWords=function(){
+  if(!CW)return cwWait(pages.commonWords,'cw');
+  var list=cwList();
+  var h=crumb(['home','الرئيسية'],'الكلمات الشائعة')+'<h1>الكلمات الشائعة</h1><p class="lead">'+(list.length?list.length+' درس كلمات شائعة: كل درس بفيديو ونطق وكلمات وكويز.':'لسه مفيش دروس في القسم ده — أول بلوك هيظهر هنا أول ما ينزل.')+'</p>';
+  if(list.length)h+='<div class="grid ltr">'+list.map(function(l){
+    var sc=pr()['c:'+l.id];
+    return tile('#c/'+l.id,l.l||String(l.lesson),(l.ipa?esc(l.ipa)+' · ':'')+(sc!=null?sc+' من '+(l.words.length+1):l.words.length+' كلمات'),sc!=null&&sc>=l.words.length+1);
+  }).join('')+'</div>';
+  return h;
+};
+pages.commonLesson=function(id){
+  if(!CW)return cwWait(function(){return pages.commonLesson(id)},'c');
+  var list=cwList(),k=-1,i;
+  for(i=0;i<list.length;i++){if(list[i].id===id){k=i;break}}
+  if(k<0)return notFound();
+  var l=list[k];
+  var h=crumb(['home','الرئيسية'],'الكلمات الشائعة')+'<h1>'+esc(l.title||l.ar||('درس '+l.lesson))+'</h1>';
+  h+='<div class="card"><div class="row">'+P('c-'+l.id,String(l.a||'').replace(/-/g,' '))+'<div><b>الدرس:</b> '+esc(String(l.lesson))+'</div></div><p>'+esc(l.tip||'')+'</p></div>';
+  h+='<h2>فيديو الدرس</h2>';
+  if(l.video){
+    var pt=l.premiere?Date.parse(l.premiere):NaN,pending=(l.pending===true||(!isNaN(pt)&&pt>Date.now()));
+    if(pending){
+      var when='الفيديو لسه مش منشور على يوتيوب';
+      if(!isNaN(pt)){
+        try{when='هينشر '+new Intl.DateTimeFormat('ar-EG',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}).format(new Date(pt));}
+        catch(e){when='هينشر قريب';}
+      }
+      h+='<div class="card"><p style="margin:0 0 8px"><b>'+esc(when)+'</b></p><p class="note" style="margin:0">الكلمات والصوت والكويز شغالين عادي. المشغل هيتفتح هنا لوحده أول ما الفيديو يبقى Public.</p></div>';
+    } else {
+      h+='<div class="video"><button type="button" class="ytfacade" data-yt="'+esc(l.video)+'" aria-label="شغّل فيديو الدرس '+esc(String(l.lesson))+'"><img src="https://i.ytimg.com/vi/'+esc(l.video)+'/hqdefault.jpg" alt="" loading="lazy"><span class="ytplay">▶</span></button></div><p class="note" style="text-align:center">لو الفيديو مش بيظهر: <a href="https://www.youtube.com/shorts/'+esc(l.video)+'">افتحه على يوتيوب</a></p>';
+    }
+  }
+  h+='<h2>الكلمات</h2>';
+  (l.words||[]).forEach(function(w){
+    var wid=slug(w.es||w.a||'');
+    h+='<div class="card"><div class="word">'+P('w-'+wid,w.es)+'<div><h3>'+esc(w.es)+'</h3><span class="ipa">'+esc(w.pron||'')+'</span><div class="ar">'+esc(w.ar)+'</div></div></div><div class="sent">'+P('s-'+wid,w.ex,1)+'<div><div class="e en">'+esc(w.ex)+'</div><div class="note" style="font-size:16px">'+esc(w.exar||'')+'</div></div></div></div>';
+  });
+  h+='<h2>كويز الكلمات</h2><div class="card" id="quiz"></div>';
+  var pv=k?'<a class="btn ghost" href="#c/'+list[k-1].id+'">← '+esc(String(list[k-1].lesson))+'</a>':'<span></span>',
+      nx=k<list.length-1?'<a class="btn" href="#c/'+list[k+1].id+'">'+esc(String(list[k+1].lesson))+' →</a>':'<a class="btn" href="#cw">كل الكلمات الشائعة →</a>';
+  h+='<div class="pager">'+pv+nx+'</div>';
+  return {html:h,after:function(){
+    var aw=[];list.forEach(function(x){(x.words||[]).forEach(function(w){aw.push(w)})});
+    var qs=[];
+    (l.words||[]).forEach(function(w){
+      var others=rnd(aw.filter(function(x){return x.ar!==w.ar}).map(function(x){return x.ar})).slice(0,3);
+      qs.push({q:'اسمع الكلمة واختار معناها',audio:'w-'+slug(w.es||w.a||''),text:w.es,opts:[w.ar].concat(others)});
+    });
+    var tgt=(l.words&&l.words[0])?l.words[0].es:'';
+    if(tgt){
+      var wo=rnd(aw.filter(function(x){return x.es!==tgt}).map(function(x){return x.es})).slice(0,3);
+      qs.push({q:'أنهي كلمة من درس النهاردة؟',opts:[tgt].concat(wo)});
+    }
+    quiz(document.getElementById('quiz'),qs,'c:'+l.id);
+  }};
+};
 function phGrid(arr,p){
   return '<div class="grid ltr">'+arr.map(function(l){
     var sc=p['p:'+l.id];
@@ -694,7 +770,7 @@ function route(){
   var a=parts[0],b=parts[1];
   if(a==='home')r=pages.home();else if(a==='map')r=pages.map();else if(a==='test')r=pages.test();
   else if(a==='abc')r=pages.abc();else if(a==='vocab')r=pages.vocab();else if(a==='gram')r=pages.gram();
-  else if(a==='l')r=pages.letter(b);else if(a==='ph')r=pages.phonics();else if(a==='p')r=pages.phonicsLesson(b);else if(a==='t')r=pages.topic(b);else if(a==='g')r=pages.grammar(b);else if(a==='lv')r=pages.level(b);else if(a==='w')r=pages.words(b);else if(a==='search')r=pages.search(decodeURIComponent(b||''));else if(a==='search')r=pages.search(decodeURIComponent(b||''));
+  else if(a==='l')r=pages.letter(b);else if(a==='ph')r=pages.phonics();else if(a==='p')r=pages.phonicsLesson(b);else if(a==='cw')r=pages.commonWords();else if(a==='c')r=pages.commonLesson(b);else if(a==='t')r=pages.topic(b);else if(a==='g')r=pages.grammar(b);else if(a==='lv')r=pages.level(b);else if(a==='w')r=pages.words(b);else if(a==='search')r=pages.search(decodeURIComponent(b||''));else if(a==='search')r=pages.search(decodeURIComponent(b||''));
   else if(a==='listen')r=b?pages.listenItem(b):pages.listen();
   else if(a==='speak')r=b?pages.speakItem(b):pages.speak();
   else if(a==='read')r=b?pages.readItem(b):pages.read();
