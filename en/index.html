@@ -336,6 +336,7 @@ pages.commonLesson=function(id){
     h+='<div class="card"><div class="word">'+P('w-'+wid,w.es)+'<div><h3>'+esc(w.es)+'</h3><span class="ipa">'+esc(w.pron||'')+'</span><div class="ar">'+esc(w.ar)+'</div></div></div><div class="sent">'+P('s-'+wid,w.ex,1)+'<div><div class="e en">'+esc(w.ex)+'</div><div class="note" style="font-size:16px">'+esc(w.exar||'')+'</div></div></div></div>';
   });
   h+='<h2>كويز الكلمات</h2><div class="card" id="quiz"></div>';
+  if(l.id==='article-a-an-the')h+='<p class="note" style="text-align:center;margin-top:14px">شرح أكتر؟ <a href="#g/articles">درس القواعد: a / an / the (A1)</a> · <a href="#g/articles-advanced">النسخة المتقدمة (B1)</a></p>';
   var pv=k?'<a class="btn ghost" href="#c/'+list[k-1].id+'">← '+esc(String(list[k-1].lesson))+'</a>':'<span></span>',
       nx=k<list.length-1?'<a class="btn" href="#c/'+list[k+1].id+'">'+esc(String(list[k+1].lesson))+' →</a>':'<a class="btn" href="#cw">كل الكلمات الشائعة →</a>';
   h+='<div class="pager">'+pv+nx+'</div>';
@@ -447,6 +448,7 @@ pages.grammar=function(id){
     else if(b[0]==='t'){h+='<div class="tw"><table>';b[1].forEach(function(r,i){h+='<tr>'+r.map(function(c){var tag=i?'td':'th';return '<'+tag+(hasEn.test(c)&&!/[\u0600-\u06FF]/.test(c)?' class="en"':'')+'>'+esc(c)+'</'+tag+'>'}).join('')+'</tr>'});h+='</table></div>'}
   });
   h+='<h2>كويز</h2><div class="card" id="quiz"></div>';
+  if(t.id==='articles'||t.id==='articles-advanced')h+='<p class="note" style="text-align:center;margin-top:14px">الشرح بالفيديو: <a href="#c/article-a-an-the">الدرس ٥١ — أدوات التعريف والتنكير</a></p>';
   var pv=k?'<a class="btn ghost" href="#g/'+D.grammar[k-1].id+'">← '+esc(D.grammar[k-1].title.split(' (')[0])+'</a>':'<span></span>',nx=k<D.grammar.length-1?'<a class="btn" href="#g/'+D.grammar[k+1].id+'">'+esc(D.grammar[k+1].title.split(' (')[0])+' →</a>':'<span></span>';
   h+='<div class="pager">'+pv+nx+'</div>';
   return {html:h,after:function(){quiz(document.getElementById('quiz'),t.quiz.map(function(q){return {q:q.q,opts:q.opts}}),'g:'+t.id)}};
