@@ -336,7 +336,7 @@ pages.commonLesson=function(id){
     h+='<div class="card"><div class="word">'+P('w-'+wid,w.es)+'<div><h3>'+esc(w.es)+'</h3><span class="ipa">'+esc(w.pron||'')+'</span><div class="ar">'+esc(w.ar)+'</div></div></div><div class="sent">'+P('s-'+wid,w.ex,1)+'<div><div class="e en">'+esc(w.ex)+'</div><div class="note" style="font-size:16px">'+esc(w.exar||'')+'</div></div></div></div>';
   });
   h+='<h2>كويز الكلمات</h2><div class="card" id="quiz"></div>';
-  if(l.id==='article-a-an-the')h+='<p class="note" style="text-align:center;margin-top:14px">شرح أكتر؟ <a href="#g/articles">درس القواعد: <span class="en" dir="ltr">a / an / the</span> (A1)</a> · <a href="#g/articles-advanced">النسخة المتقدمة (B1)</a></p>';
+  if(l.id==='article-a-an-the')h+='<p class="note" style="text-align:center;margin-top:14px">شرح أكتر؟ <a href="#g/articles">درس القواعد (A1)</a> · <a href="#g/articles-advanced">النسخة المتقدمة (B1)</a></p>';
   var pv=k?'<a class="btn ghost" href="#c/'+list[k-1].id+'">← '+esc(String(list[k-1].lesson))+'</a>':'<span></span>',
       nx=k<list.length-1?'<a class="btn" href="#c/'+list[k+1].id+'">'+esc(String(list[k+1].lesson))+' →</a>':'<a class="btn" href="#cw">كل الكلمات الشائعة →</a>';
   h+='<div class="pager">'+pv+nx+'</div>';
