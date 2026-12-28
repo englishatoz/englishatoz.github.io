@@ -301,7 +301,7 @@ pages.commonWords=function(){
   var h=crumb(['home','الرئيسية'],'الكلمات الشائعة')+'<h1>الكلمات الشائعة</h1><p class="lead">'+(list.length?list.length+' درس كلمات شائعة: كل درس بفيديو ونطق وكلمات وكويز.':'لسه مفيش دروس في القسم ده — أول بلوك هيظهر هنا أول ما ينزل.')+'</p>';
   if(list.length)h+='<div class="grid ltr">'+list.map(function(l){
     var sc=pr()['c:'+l.id];
-    return tile('#c/'+l.id,l.l||String(l.lesson),(l.ipa?esc(l.ipa)+' · ':'')+(sc!=null?sc+' من '+(l.words.length+1):l.words.length+' كلمات'),sc!=null&&sc>=l.words.length+1);
+    return tile('#c/'+l.id,l.l||String(l.lesson),((l.ipa||l.name)?esc(l.ipa||l.name)+' · ':'')+(sc!=null?sc+' من '+(l.words.length+1):l.words.length+' كلمات'),sc!=null&&sc>=l.words.length+1);
   }).join('')+'</div>';
   return h;
 };

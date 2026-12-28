@@ -1,4 +1,46 @@
 {
- "generated_at": "2026-12-27",
- "lessons": []
+ "generated_at": "2026-12-28",
+ "lessons": [
+  {
+   "id": "article-a-an-the",
+   "kind": "article",
+   "lesson": 51,
+   "l": "the",
+   "name": "a / an / the",
+   "ar": "أدوات التعريف والتنكير",
+   "tip": "the بنستخدمها لما الحاجة معروفة ومحددة، a قبل الصوت الساكن زي a book، و an قبل الصوت المتحرك زي an apple.",
+   "example": "the book",
+   "a": "articles-a-an-the",
+   "video": "rC3cfDsWuWg",
+   "words": [
+    {
+     "a": "the",
+     "es": "The",
+     "pron": "/ðə/",
+     "ar": "أداة تعريف",
+     "ex": "The book is on the table.",
+     "exar": "الكتاب على الترابيزة.",
+     "s": "the-book-is-on-the-table"
+    },
+    {
+     "a": "a",
+     "es": "A",
+     "pron": "/ə/",
+     "ar": "أداة تنكير",
+     "ex": "I have a pen.",
+     "exar": "عندي قلم.",
+     "s": "i-have-a-pen"
+    },
+    {
+     "a": "an",
+     "es": "An",
+     "pron": "/ən/",
+     "ar": "قبل الصوت المتحرك",
+     "ex": "I eat an apple.",
+     "exar": "باكل تفاحة.",
+     "s": "i-eat-an-apple"
+    }
+   ]
+  }
+ ]
 }
