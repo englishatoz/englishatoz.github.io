@@ -8,7 +8,7 @@
    "l": "the",
    "name": "a / an / the",
    "ar": "أدوات التعريف والتنكير",
-   "tip": "the بنستخدمها لما الحاجة معروفة ومحددة، a قبل الصوت الساكن زي a book، و an قبل الصوت المتحرك زي an apple.",
+   "tip": "the بنستخدمها لما الحاجة معروفة ومحددة. a بتيجي قبل الصوت الساكن، و an قبل الصوت المتحرك.",
    "example": "the book",
    "a": "articles-a-an-the",
    "video": "rC3cfDsWuWg",
@@ -40,6 +40,11 @@
      "exar": "باكل تفاحة.",
      "s": "i-eat-an-apple"
     }
+   ],
+   "examples": [
+    "the book",
+    "a book",
+    "an apple"
    ]
   }
  ]
