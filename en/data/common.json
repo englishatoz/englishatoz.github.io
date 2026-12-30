@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28",
+ "generated_at": "2026-12-30",
  "lessons": [
   {
    "id": "article-a-an-the",
@@ -45,6 +45,52 @@
     "the book",
     "a book",
     "an apple"
+   ]
+  },
+  {
+   "id": "prep-in-on-at",
+   "kind": "preposition",
+   "lesson": 52,
+   "l": "in",
+   "name": "in / on / at",
+   "ar": "حروف المكان: in / on / at",
+   "tip": "التلاتة بنترجمهم «في»، لكن كل واحد بيوصف مكان مختلف: in جوه حاجة، on على السطح، at عند نقطة محددة.",
+   "examples": [
+    "in the box",
+    "on the table",
+    "at the door"
+   ],
+   "example": "in the box",
+   "a": "prepositions-in-on-at",
+   "video": "xatvi9ONbb0",
+   "words": [
+    {
+     "a": "in",
+     "es": "In",
+     "pron": "/ɪn/",
+     "ar": "جوه",
+     "ex": "The key is in the drawer.",
+     "exar": "المفتاح في الدرج.",
+     "s": "the-key-is-in-the-drawer"
+    },
+    {
+     "a": "on",
+     "es": "On",
+     "pron": "/ɒn/",
+     "ar": "على",
+     "ex": "The cup is on the table.",
+     "exar": "الكوباية على الترابيزة.",
+     "s": "the-cup-is-on-the-table"
+    },
+    {
+     "a": "at",
+     "es": "At",
+     "pron": "/æt/",
+     "ar": "عند",
+     "ex": "She is at the door.",
+     "exar": "هي عند الباب.",
+     "s": "she-is-at-the-door"
+    }
    ]
   }
  ]
