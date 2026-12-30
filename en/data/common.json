@@ -92,6 +92,62 @@
      "s": "i-am-at-the-door"
     }
    ]
+  },
+  {
+   "id": "demo-this-that",
+   "kind": "demonstrative",
+   "lesson": 53,
+   "l": "this",
+   "name": "this / that / these / those",
+   "ar": "أدوات الإشارة",
+   "tip": "this للقريب المفرد، that للبعيد المفرد، these للقريب الجمع، و those للبعيد الجمع.",
+   "example": "this book",
+   "a": "demonstratives-this-that",
+   "video": "WZzwW29xybE",
+   "words": [
+    {
+     "a": "this",
+     "es": "This",
+     "pron": "/ðɪs/",
+     "ar": "ده، قريب ومفرد",
+     "ex": "This book is new.",
+     "exar": "الكتاب ده جديد.",
+     "s": "this-book-is-new"
+    },
+    {
+     "a": "that",
+     "es": "That",
+     "pron": "/ðæt/",
+     "ar": "ده، بعيد ومفرد",
+     "ex": "That car is fast.",
+     "exar": "العربية دي سريعة.",
+     "s": "that-car-is-fast"
+    },
+    {
+     "a": "these",
+     "es": "These",
+     "pron": "/ðiːz/",
+     "ar": "دول، قريب وجمع",
+     "ex": "These books are mine.",
+     "exar": "الكتب دي بتاعتي.",
+     "s": "these-books-are-mine"
+    },
+    {
+     "a": "those",
+     "es": "Those",
+     "pron": "/ðoʊz/",
+     "ar": "دول، بعيد وجمع",
+     "ex": "Those houses are old.",
+     "exar": "البيوت دي قديمة.",
+     "s": "those-houses-are-old"
+    }
+   ],
+   "examples": [
+    "this book",
+    "that car",
+    "these books",
+    "those houses"
+   ]
   }
  ]
 }
