@@ -140,7 +140,7 @@
    "lesson": 30,
    "l": "o",
    "name": "/ɒ/",
-   "ipa": "/ɒ/",
+   "ipa": "/ɑ/",
    "ar": "صوت o القصير",
    "sound": "/ɒ/",
    "tip": "صوت o القصير /ɒ/ زي أول صوت في كلمة Dog: بق مستدير مفتوح من غير ما تمد الصوت.",
@@ -151,7 +151,7 @@
     {
      "a": "dog",
      "es": "Dog",
-     "pron": "/dɒɡ/",
+     "pron": "/dɑɡ/",
      "ar": "كلب",
      "ex": "The dog runs in the garden.",
      "exar": "الكلب بيجري في الجنينة.",
@@ -160,7 +160,7 @@
     {
      "a": "box",
      "es": "Box",
-     "pron": "/bɒks/",
+     "pron": "/bɑks/",
      "ar": "صندوق",
      "ex": "Put the books in the box.",
      "exar": "حط الكتب في الصندوق.",
@@ -169,7 +169,7 @@
     {
      "a": "pot",
      "es": "Pot",
-     "pron": "/pɒt/",
+     "pron": "/pɑt/",
      "ar": "حلة",
      "ex": "The pot is on the fire.",
      "exar": "الحلة على النار.",
@@ -398,7 +398,7 @@
    "lesson": 36,
    "l": "og",
    "name": "/ɒɡ/",
-   "ipa": "/ɒɡ/",
+   "ipa": "/ɑɡ/",
    "ar": "عيلة og",
    "sound": "/ɒɡ/",
    "tip": "عيلة og: الـo القصيرة مع g، صوت /ɒɡ/ زي آخر كلمة Dog.",
@@ -409,7 +409,7 @@
     {
      "a": "dog",
      "es": "Dog",
-     "pron": "/dɒɡ/",
+     "pron": "/dɑɡ/",
      "ar": "كلب",
      "ex": "The dog barks at night.",
      "exar": "الكلب بينبح بالليل.",
@@ -418,7 +418,7 @@
     {
      "a": "log",
      "es": "Log",
-     "pron": "/lɒɡ/",
+     "pron": "/lɑɡ/",
      "ar": "خشبة",
      "ex": "He sat on a log.",
      "exar": "قعد على خشبة.",
@@ -427,7 +427,7 @@
     {
      "a": "cog",
      "es": "Cog",
-     "pron": "/kɒɡ/",
+     "pron": "/kɑɡ/",
      "ar": "ترس",
      "ex": "The cog turns the wheel.",
      "exar": "الترس بيلف العجلة.",
@@ -522,7 +522,7 @@
     {
      "a": "dog",
      "es": "Dog",
-     "pron": "/dɒɡ/",
+     "pron": "/dɑɡ/",
      "ar": "كلب",
      "ex": "The dog runs in the garden.",
      "exar": "الكلب بيجري في الجنينة.",
@@ -742,7 +742,7 @@
     {
      "a": "tube",
      "es": "Tube",
-     "pron": "/tjuːb/",
+     "pron": "/tuːb/",
      "ar": "أنبوب",
      "ex": "The tube is empty.",
      "exar": "الأنبوب فاضي.",
@@ -846,7 +846,7 @@
     {
      "a": "shop",
      "es": "Shop",
-     "pron": "/ʃɒp/",
+     "pron": "/ʃɑp/",
      "ar": "محل",
      "ex": "The shop is closed.",
      "exar": "المحل مقفول.",
@@ -880,7 +880,7 @@
     {
      "a": "chair",
      "es": "Chair",
-     "pron": "/tʃeə/",
+     "pron": "/tʃer/",
      "ar": "كرسي",
      "ex": "The chair is near the window.",
      "exar": "الكرسي جنب الشباك.",
@@ -898,7 +898,7 @@
     {
      "a": "watch",
      "es": "Watch",
-     "pron": "/wɒtʃ/",
+     "pron": "/wɑtʃ/",
      "ar": "ساعة",
      "ex": "My watch is new.",
      "exar": "ساعتي جديدة.",
@@ -968,7 +968,7 @@
     {
      "a": "phone",
      "es": "Phone",
-     "pron": "/fəʊn/",
+     "pron": "/foʊn/",
      "ar": "تليفون",
      "ex": "My phone is on the table.",
      "exar": "تليفوني على الترابيزة.",
@@ -977,7 +977,7 @@
     {
      "a": "photo",
      "es": "Photo",
-     "pron": "/ˈfəʊtəʊ/",
+     "pron": "/ˈfoʊtoʊ/",
      "ar": "صورة",
      "ex": "This photo is old.",
      "exar": "الصورة دي قديمة.",
@@ -1012,7 +1012,7 @@
     {
      "a": "what",
      "es": "What",
-     "pron": "/wɒt/",
+     "pron": "/wɑt/",
      "ar": "أداة سؤال",
      "ex": "What is your name?",
      "exar": "اسمك إيه؟",
@@ -1064,7 +1064,7 @@
     {
      "a": "chair",
      "es": "Chair",
-     "pron": "/tʃeə/",
+     "pron": "/tʃer/",
      "ar": "كرسي",
      "ex": "The chair is near the window.",
      "exar": "الكرسي جنب الشباك.",
@@ -1082,7 +1082,7 @@
     {
      "a": "phone",
      "es": "Phone",
-     "pron": "/fəʊn/",
+     "pron": "/foʊn/",
      "ar": "تليفون",
      "ex": "My phone is on the table.",
      "exar": "تليفوني على الترابيزة.",
@@ -1091,7 +1091,7 @@
     {
      "a": "what",
      "es": "What",
-     "pron": "/wɒt/",
+     "pron": "/wɑt/",
      "ar": "أداة سؤال",
      "ex": "What is your name?",
      "exar": "اسمك إيه؟",
