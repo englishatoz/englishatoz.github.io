@@ -53,8 +53,8 @@
    "lesson": 52,
    "l": "in",
    "name": "in / on / at",
-   "ar": "حروف المكان: in / on / at",
-   "tip": "التلاتة بنترجمهم «في»، لكن كل واحد بيوصف مكان مختلف: in جوه حاجة، on على السطح، at عند نقطة محددة.",
+   "ar": "حروف المكان",
+   "tip": "in جوّه الحاجة، on على السطح، و at عند نقطة محددة.",
    "examples": [
     "in the box",
     "on the table",
@@ -68,28 +68,28 @@
      "a": "in",
      "es": "In",
      "pron": "/ɪn/",
-     "ar": "جوه",
-     "ex": "The key is in the drawer.",
-     "exar": "المفتاح في الدرج.",
-     "s": "the-key-is-in-the-drawer"
+     "ar": "جوّه",
+     "ex": "The pen is in the bag.",
+     "exar": "القلم في الشنطة.",
+     "s": "the-pen-is-in-the-bag"
     },
     {
      "a": "on",
      "es": "On",
      "pron": "/ɑn/",
      "ar": "على",
-     "ex": "The cup is on the table.",
-     "exar": "الكوباية على الترابيزة.",
-     "s": "the-cup-is-on-the-table"
+     "ex": "The book is on the table.",
+     "exar": "الكتاب على الترابيزة.",
+     "s": "the-book-is-on-the-table"
     },
     {
      "a": "at",
      "es": "At",
      "pron": "/æt/",
      "ar": "عند",
-     "ex": "She is at the door.",
-     "exar": "هي عند الباب.",
-     "s": "she-is-at-the-door"
+     "ex": "I am at the door.",
+     "exar": "أنا عند الباب.",
+     "s": "i-am-at-the-door"
     }
    ]
   }
