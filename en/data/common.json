@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30",
+ "generated_at": "2026-12-31",
  "lessons": [
   {
    "id": "article-a-an-the",
@@ -147,6 +147,52 @@
     "that car",
     "these books",
     "those houses"
+   ]
+  },
+  {
+   "id": "be-am-is-are",
+   "kind": "verb",
+   "lesson": 54,
+   "l": "am",
+   "name": "am / is / are",
+   "ar": "فعل يكون",
+   "tip": "am مع I، is مع he و she و it، و are مع you و we و they.",
+   "example": "I am",
+   "a": "verb-be-am-is-are",
+   "video": "KzQf0uObHCw",
+   "words": [
+    {
+     "a": "am",
+     "es": "Am",
+     "pron": "/æm/",
+     "ar": "مع I",
+     "ex": "I am a teacher.",
+     "exar": "أنا مدرس.",
+     "s": "i-am-a-teacher"
+    },
+    {
+     "a": "is",
+     "es": "Is",
+     "pron": "/ɪz/",
+     "ar": "مع he و she و it",
+     "ex": "She is happy.",
+     "exar": "هي مبسوطة.",
+     "s": "she-is-happy"
+    },
+    {
+     "a": "are",
+     "es": "Are",
+     "pron": "/ɑr/",
+     "ar": "مع you و we و they",
+     "ex": "They are students.",
+     "exar": "هما طلبة.",
+     "s": "they-are-students"
+    }
+   ],
+   "examples": [
+    "I am",
+    "she is",
+    "they are"
    ]
   }
  ]
