@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31",
+ "generated_at": "2027-01-02",
  "lessons": [
   {
    "id": "article-a-an-the",
@@ -193,6 +193,61 @@
     "I am",
     "she is",
     "they are"
+   ]
+  },
+  {
+   "id": "this-is",
+   "kind": "sentence",
+   "lesson": 55,
+   "l": "This is",
+   "name": "this is / that is / it is",
+   "ar": "إزاي تقول «ده كتاب»",
+   "tip": "عشان تقول «ده كتاب» أو «دي كوباية» بتستخدم This is. this is للقريب، that is للبعيد، و it is لما تتكلم عن حاجة مش شخص.",
+   "examples": [
+    "This is a book.",
+    "That is a pen.",
+    "It is a cup."
+   ],
+   "example": "This is a book.",
+   "a": "this-is-that-is-it-is",
+   "video": "oDW7GHeKRkM",
+   "words": [
+    {
+     "a": "this-is",
+     "es": "This is",
+     "pron": "/ðɪs ɪz/",
+     "ar": "ده",
+     "ex": "This is a book.",
+     "exar": "ده كتاب.",
+     "s": "this-is-a-book"
+    },
+    {
+     "a": "that-is",
+     "es": "That is",
+     "pron": "/ðæt ɪz/",
+     "ar": "ده هناك",
+     "ex": "That is a pen.",
+     "exar": "ده قلم هناك.",
+     "s": "that-is-a-pen"
+    },
+    {
+     "a": "it-is",
+     "es": "It is",
+     "pron": "/ɪt ɪz/",
+     "ar": "بيتكلم عن حاجة مش شخص",
+     "ex": "It is a cup.",
+     "exar": "دي كوباية.",
+     "s": "it-is-a-cup"
+    },
+    {
+     "a": "what-is-this",
+     "es": "What is this?",
+     "pron": "/wʌt ɪz ðɪs/",
+     "ar": "إيه ده؟",
+     "ex": "What is this? This is a phone.",
+     "exar": "إيه ده؟ ده موبايل.",
+     "s": "what-is-this-this-is-a-phone"
+    }
    ]
   }
  ]
