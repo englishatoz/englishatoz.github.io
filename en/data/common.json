@@ -249,6 +249,61 @@
      "s": "what-is-this-this-is-a-phone"
     }
    ]
+  },
+  {
+   "id": "have-want-need",
+   "kind": "verb",
+   "lesson": 56,
+   "l": "have",
+   "name": "have / want / need",
+   "ar": "عندي / عايز / محتاج",
+   "tip": "have معناها عندي، want عايز، و need محتاج. ومع he و she بنزود s: he has و she wants.",
+   "examples": [
+    "I have a phone.",
+    "I want water.",
+    "I need a pen."
+   ],
+   "example": "I have a phone.",
+   "a": "have-want-need",
+   "video": "I-W-I7_to9U",
+   "words": [
+    {
+     "a": "have",
+     "es": "Have",
+     "pron": "/hæv/",
+     "ar": "عندي",
+     "ex": "I have a phone.",
+     "exar": "عندي تليفون.",
+     "s": "i-have-a-phone"
+    },
+    {
+     "a": "want",
+     "es": "Want",
+     "pron": "/wɑnt/",
+     "ar": "عايز",
+     "ex": "I want water.",
+     "exar": "عايز ميه.",
+     "s": "i-want-water"
+    },
+    {
+     "a": "need",
+     "es": "Need",
+     "pron": "/niːd/",
+     "ar": "محتاج",
+     "ex": "I need a pen.",
+     "exar": "محتاج قلم.",
+     "s": "i-need-a-pen"
+    },
+    {
+     "a": "has",
+     "es": "Has",
+     "pron": "/hæz/",
+     "ar": "عندي مع he و she",
+     "ex": "She has a car.",
+     "exar": "عندها عربية.",
+     "s": "she-has-a-car"
+    }
+   ]
   }
  ]
 }
